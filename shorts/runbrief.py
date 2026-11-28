@@ -100,6 +100,11 @@ def brief(now: dt.datetime | None = None) -> str:
     except Exception:                                                                      # the Videosly line must never break the morning brief
         pass
     try:
+        from . import experiments
+        L += ["", experiments.brief_line(today)]
+    except Exception:                                                                      # the experiment line must never break the morning brief
+        pass
+    try:
         from . import lineart
         L += ["", lineart.brief_line(today)]
     except Exception:                                                                      # the line-art line must never break the morning brief

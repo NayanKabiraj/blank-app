@@ -99,6 +99,9 @@ class Plan(BaseModel):
     cluster: str = Field(default="", description="The content cluster this video belongs to (e.g. 'The Moon'); 5-10 videos grow from one.")
     follow_ups: List[str] = Field(default_factory=list, description="Three follow-up video ideas that continue the cluster.")
     gate_score: int = Field(default=0, description="The /100 quality-gate score from the video-strategy skill (85+ strong, 75-84 improve, below 75 rework).")
+    format_test: Literal["", "curiosity"] = Field(default="", description="Controlled format test (28 Nov 2026). 'curiosity' = a 25-40 s Short that opens on "
+                                                  "the most interesting fact or question, shows a visible change in the first 2 seconds and gives the answer with NO intro "
+                                                  "scene (60-85 English words, 4-7 scenes). Empty = the normal 40-59 s Short (the control arm).")
     english: LangScript
     hindi: Optional[LangScript] = None   # English-only by default (config.LANGS); required when Hindi is produced
 
@@ -262,22 +265,28 @@ def _thumb_problems(lang: str, s) -> list[str]:
 def validate(plan: Plan) -> list[str]:
     """Extra checks beyond the schema. Returns a list of problems."""
     problems = _strategy_problems(plan)
-    for lang, s, (lo, hi) in [(l, x, {"english": (100, 142), "hindi": (85, 125)}[l]) for l, x in _present(plan)]:
+    cur = plan.format_test == "curiosity"
+    limits = {"english": (60, 85), "hindi": (50, 78)} if cur else {"english": (100, 142), "hindi": (85, 125)}
+    for lang, s, (lo, hi) in [(l, x, limits[l]) for l, x in _present(plan)]:
         words = sum(len(sc.text.split()) for sc in s.scenes)
         if not lo <= words <= hi:
-            problems.append(f"{lang}: {words} narration words, expected {lo}-{hi} for 40-59s (the closing like/share/subscribe line is added automatically; do not write it)")
-        if not 5 <= len(s.scenes) <= 10:
-            problems.append(f"{lang}: {len(s.scenes)} scenes, expected 6-9")
+            problems.append(f"{lang}: {words} narration words, expected {lo}-{hi} for {'25-40' if cur else '40-59'}s (the closing like/share/subscribe line is added automatically; do not write it)")
+        if not (4 <= len(s.scenes) <= 7 if cur else 5 <= len(s.scenes) <= 10):
+            problems.append(f"{lang}: {len(s.scenes)} scenes, expected {'4-7' if cur else '6-9'}")
         problems += _seo_problems(lang, s)
         problems += _thumb_problems(lang, s)
         first = s.scenes[0].text if s.scenes else ""
-        if len(first.split()) > 18:
-            problems.append(f"{lang}: the hook (scene 1) is {len(first.split())} words, aim for 14 or fewer")
+        if len(first.split()) > (12 if cur else 18):
+            problems.append(f"{lang}: the hook (scene 1) is {len(first.split())} words, aim for {'12' if cur else '14'} or fewer")
         if WEAK_OPENER.match(first.strip()):
             problems.append(f"{lang}: the hook opens with a greeting or filler ({first.strip()[:25]!r}); start with the surprising fact")
         if len(s.hook_text.split()) > 6:
             problems.append(f"{lang}: hook_text has {len(s.hook_text.split())} words, max 6 (5 is better)")
-        problems += _intro_problems(s.scenes, lang, 22)
+        if cur:   # the test arm: no introduction; scene 2 already moves toward the answer
+            if len(s.scenes) > 1 and INTRO_CUE.search(s.scenes[1].text):
+                problems.append(f"{lang}: curiosity test - scene 2 must not be an intro ('in this video...'); go straight toward the answer")
+        else:
+            problems += _intro_problems(s.scenes, lang, 22)
         for i, sc in enumerate(s.scenes, 1):
             if len(sc.text.split()) > 30:
                 problems.append(f"{lang} scene {i}: {len(sc.text.split())} words, split it (max about 30)")
@@ -285,8 +294,8 @@ def validate(plan: Plan) -> list[str]:
             problems += _scene_problems(sc, f"{lang} scene {i}")
         # conversational feel: the narrator keeps asking and answering, and ends by asking the viewer
         qs = [i for i, sc in enumerate(s.scenes, 1) if "?" in sc.text]
-        if len(qs) < 3:
-            problems.append(f"{lang}: only {len(qs)} scenes ask a question, make it a conversation (3 or more)")
+        if len(qs) < (2 if cur else 3):
+            problems.append(f"{lang}: only {len(qs)} scenes ask a question, make it a conversation ({'2' if cur else '3'} or more)")
         if not any(i <= 2 for i in qs):
             problems.append(f"{lang}: no question in the first two scenes (open the conversation early)")
         if s.scenes and "?" not in s.scenes[-1].text:
@@ -294,8 +303,8 @@ def validate(plan: Plan) -> list[str]:
         if not any(sc.graphic and sc.graphic.kind in CONVO_KINDS for sc in s.scenes):
             problems.append(f"{lang}: use at least one chat, quiz or myth scene")
         kinds = [sc.graphic.kind for sc in s.scenes if sc.graphic]
-        if len(set(kinds)) < 4:
-            problems.append(f"{lang}: only {len(set(kinds))} different graphic kinds, vary the scenes (4 or more)")
+        if len(set(kinds)) < (3 if cur else 4):
+            problems.append(f"{lang}: only {len(set(kinds))} different graphic kinds, vary the scenes ({'3' if cur else '4'} or more)")
     if "candidate" not in plan.research_summary.lower():
         problems.append("research_summary should start with 'Candidates:' (top 3 with scores) and say why the winner won")
     from .niches import NAMES

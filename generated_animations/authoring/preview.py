@@ -63,6 +63,8 @@ def main() -> int:
         video, _ch = compose.build_documentary(script, a.lang, plan.mood, out_dir / "work", plan.niche)
     else:
         plan = Plan.model_validate_json(text)
+        from shorts import config
+        config.apply_format_test(plan.format_test)     # a format-test plan previews in its own length window
         script = plan.english if a.lang == "en" else plan.hindi
         video = compose.build(script, a.lang, plan.mood, out_dir / "work", plan.niche)
     sheet = contact_sheet(Path(video), out_dir / f"sheet_{a.lang}.png", n=24 if a.doc else 12, width=400 if a.doc else 270, cols=4 if a.doc else 6)

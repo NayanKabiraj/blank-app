@@ -52,6 +52,9 @@ def main() -> int:
     out.mkdir(parents=True)
 
     plan = Plan.model_validate_json(Path(args.plan_file).read_text(encoding="utf-8"))
+    config.apply_format_test(plan.format_test)
+    if plan.format_test:
+        log.info("Format test %r: Short length window %.0f-%.0f s", plan.format_test, config.MIN_DURATION, config.MAX_DURATION)
     for problem in validate(plan):
         log.warning("Plan check: %s", problem)
     (out / "plan.json").write_text(plan.model_dump_json(indent=2), encoding="utf-8")
@@ -86,7 +89,7 @@ def main() -> int:
         hist.append({"date": dt.date.today().isoformat(), "niche": plan.niche,
                      "topic": plan.topic, "mood": plan.mood, "cluster": plan.cluster,
                      "follow_ups": plan.follow_ups, "next_video": plan.english.next_video, "gate_score": plan.gate_score,
-                     "thumbnail_text": plan.english.thumbnail_text, "videos": results})
+                     "thumbnail_text": plan.english.thumbnail_text, "format_test": plan.format_test, "videos": results})
         plans_dir = config.DATA_DIR / "plans"
         plans_dir.mkdir(exist_ok=True)
         (plans_dir / f"{dt.date.today().isoformat()}.json").write_text(

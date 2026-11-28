@@ -15,6 +15,17 @@ VIDEOS_DIR = ROOT / "videos"  # every rendered video is kept here
 WIDTH, HEIGHT, FPS = 1080, 1920, 30
 MIN_DURATION = 40.0   # seconds (final video)
 MAX_DURATION = 59.0   # seconds (final video, stays under 60)
+# Controlled format tests (owner request, 28 Nov 2026): a plan with format_test set renders in its own length window.
+FORMAT_TESTS = {"curiosity": (25.0, 40.0)}   # 25-40 s curiosity-first Short: the answer, no intro scene; the closing line is included
+
+
+def apply_format_test(name: str) -> None:
+    """Switch the Short length window for this run when the plan is a format test (no-op otherwise)."""
+    global MIN_DURATION, MAX_DURATION
+    if name in FORMAT_TESTS:
+        MIN_DURATION, MAX_DURATION = FORMAT_TESTS[name]
+
+
 LEAD_IN = 0.4         # silence before the voice starts
 TAIL = 1.8            # music-only tail after the voice ends
 SCENE_GAP = 0.25      # pause between scenes
