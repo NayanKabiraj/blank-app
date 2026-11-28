@@ -1,73 +1,43 @@
 {
-  "niche": "Myth Busters",
-  "topic": "Does Lightning Never Strike the Same Place Twice?",
-  "research_summary": "Channel check: 28 Nov 2026 (channel_trends, YouTube Analytics 28 d): 48 subscribers (952 to 1,000), Shorts 2,220 views / 39.9 % viewed, long-form 88 views / 14.9 % viewed, 0.9 subscribers per 1,000 views; top: Hindi GPS video 912 views (228/day), flute cover 687, Haunted Hotel 505; Partner Program eligibility: fan-funding tier 0.1 %, ads tier 0.0 % (slowest: subscribers and long-form hours 1.9 h). Patterns brief 28 Nov: slots 1) space+nature 1.26x (n=15, viewed 60 %), 2) tech 0.91x (n=8, viewed 54 %), 3) myth explore (n=0 at the brief; the first myth video is 1 day old). Videosly horror step: the connector rejected a prompt-only generate call today (it demanded composition, title and description), so it was skipped. Learning applied: rules 1 (payoff before 22 s), 5 (series promise 'Myth series, part two' in scene 2 plus the next-myth question), 7 (Myth explore slot). Second Myth Busters video: yesterday's brain myth is 1 day old with 1.0 views, so this tests whether a nature myth with a visual (lightning on a tower) does better. Candidates (/40): (1) Does lightning never strike the same place twice 32 (a famous idiom, a clean visual, settled science), (2) Can you see the Great Wall from space 30 (space overlap with slot 1), (3) Is the Sun yellow 28. Winner (1). Titles (/50): 'Does Lightning Strike the Same Place Twice? (Myth)' 40 (chosen, 50 chars, the autocomplete wording), 'Lightning DOES Strike Twice (Myth Busted)' 39. Thumbnails: A a tower with three bolts and a red MYTH stamp (chosen). Hooks: 'Lightning never strikes the same place twice. Everyone says so. Is it true?' (chosen), 'The Empire State Building is hit 25 times a year.'. Gap: SEO run 28 Nov 02:54 UTC: autocomplete 'does lightning strike the same place twice' (18.9, used in the English title) and 'can lightning strike the same place twice' (10.3); outliers are 3-5 minute explainers (share_shorts 0.07); outliers are 2-5 minute lightning-myth explainers; none pairs the repeated-strike count with the easiest-path idea in 50 s; structure = a myth card, a strike counter and a path diagram, different from the other two videos. Claims: (1) lightning can and does strike the same place more than once - VERIFIED (Britannica, Science Notes); (2) tall, pointed, conductive objects are struck repeatedly because they offer the easiest path to the ground - VERIFIED (HowStuffWorks, Fox Weather); (3) the Empire State Building is struck about 25 times in a typical year (estimates vary, some sources say more) - PARTIALLY VERIFIED (Weather Channel citing the National Weather Service, HowStuffWorks; narration says 'about twenty-five' and 'a typical year'); (4) the 'eight strikes in one storm' report is left out of the narration (secondary source only). No safety advice is given (no health or safety claims). Sources: Britannica, Science Notes, HowStuffWorks, Fox Weather. Growth: lever = a new-family test with an idiom-as-fact hook and a series promise (next myth, pinned comment asking for it); policy check: settled science only, no health or safety advice, nothing sensitive. Quality gate 80/100.",
-  "mood": "dramatic",
-  "cluster": "Myth Busters",
+  "niche": "Space & Universe",
+  "topic": "The Sun is not yellow, it's white (why it looks yellow)",
+  "research_summary": "Candidates: (1) The Sun is white, not yellow (space+nature, the top family 1.27x on 16; universal everyday object; one-line paradox) 88; (2) Why stars twinkle but planets don't 80; (3) Why the sky is blue but sunsets are red 78 (too familiar). Titles: 'The Sun Is Not Yellow. It's White.' / 'Why Does the Sun Look Yellow If It's White?'. Thumbnails: white Sun, a yellow crayon struck out. Hooks: A) 'The Sun is not yellow. It's white.' (pick: a contradiction of what everyone believes, 7 words) B) 'Astronauts see a white Sun.' C) 'You have never seen the Sun's real colour.' Loops: primary = why does it look yellow if it is white; micro = what makes light white, what the air removes; reversal = yellow is white minus blue; payoff = sunset orange and the crayon question. Claims: Sun appears white from space (NASA eclipse2017.nasa.gov/what-color-sun; Scientific American 'What color is the Sun') VERIFIED. Sunlight is a broad mix of visible colours that the eye reads as white (snexplores.org 'Much of the sun's light is green'; sciencefocus.com) VERIFIED. Air scatters short blue wavelengths more, so the direct beam looks yellow and orange near the horizon where it crosses more air (NASA Space Place via eclipse2017 page; snexplores) VERIFIED. Gap: SEO data NOT AVAILABLE for this run (vidIQ credits exhausted; seo-research not dispatched for a test); phrasing 'the sun is actually white' used in title and first tag. Channel check: 2026-11-28: 48 subscribers, Shorts 2747 views / 38.6 % viewed (28 d). Changes: chose the top family; FORMAT TEST. Learning applied: payoff early, concrete object hook, viewer's own life (you have seen the Sun). Growth: lever = curiosity-first format test (owner request 28 Nov: 25-40 s, open on the most interesting fact, visible change in the first 2 seconds, answer without intro); policy check = settled science, two sources each, no sensitive topic. Test design: format_test=curiosity vs the normal 40-59 s Shorts with an intro scene (control); compare average viewed %, stayed-to-watch where available and views/day at 48 h.",
+  "mood": "inspiring",
+  "cluster": "Light and colour in the sky",
   "follow_ups": [
-    "Can you really see the Great Wall of China from space?",
-    "Is the Sun really yellow?",
-    "Do bulls hate the colour red?"
+    "Why are sunsets red but noon is white?",
+    "Why do stars twinkle but planets don't?",
+    "What colour is the sky on Mars?"
   ],
-  "gate_score": 80,
+  "gate_score": 86,
+  "format_test": "curiosity",
   "english": {
-    "title": "Does Lightning Strike the Same Place Twice? (Myth)",
-    "description": "Does lightning never strike the same place twice? A short myth-buster: why tall towers get hit again and again, and the easiest-path idea behind it. #Shorts #Lightning #MythBusters",
+    "title": "The Sun Is Not Yellow. It's White.",
+    "description": "The Sun is actually white. So why does it look yellow from the ground? The air takes some blue out of the light on its way down. #Shorts #Space #Science",
     "tags": [
-      "does lightning strike the same place twice",
-      "can lightning strike the same place twice",
-      "lightning never strikes twice",
-      "lightning myths",
-      "empire state building lightning",
-      "myth busted",
-      "weather science"
+      "the sun is actually white",
+      "what colour is the sun",
+      "why does the sun look yellow",
+      "sun colour",
+      "rayleigh scattering",
+      "space facts"
     ],
-    "hook_text": "Lightning never strikes twice?",
-    "thumbnail_text": "LIGHTNING MYTH",
-    "thumbnail_question": "Can lightning strike twice?",
-    "next_video": "Can you really see the Great Wall from space?",
-    "pinned_comment": "Which myth should I bust next? Tell me below!",
+    "hook_text": "The Sun is white",
+    "thumbnail_text": "It's white",
+    "thumbnail_question": "Why does it look yellow?",
+    "next_video": "Why are sunsets red but noon is white?",
+    "pinned_comment": "Which crayon did you use for the Sun as a kid: yellow, orange or white?",
     "scenes": [
       {
-        "text": "Lightning never strikes the same place twice. Everyone says so. Is it true?",
-        "keyword": "twice",
-        "graphic": {
-          "kind": "title",
-          "headline": "Strikes twice?",
-          "caption": "",
-          "items": [],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "In this video: why that is a myth, and where lightning strikes again and again. Myth series, part two.",
-        "keyword": "In this video",
-        "graphic": {
-          "kind": "chat",
-          "headline": "This video",
-          "caption": "",
-          "items": [
-            "The myth",
-            "Tall towers",
-            "Myth part 2"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "It's false. Lightning favours tall, pointed things, so the same spot gets hit again and again.",
-        "keyword": "It's false",
+        "text": "The Sun you see every day isn't yellow. It's white.",
+        "keyword": "white",
         "graphic": {
           "kind": "myth",
-          "headline": "Myth vs fact",
+          "headline": "What colour is the Sun?",
           "caption": "",
           "items": [
-            "Never twice",
-            "Again and again"
+            "The Sun is yellow",
+            "The Sun is white"
           ],
           "values": [],
           "answer": null,
@@ -75,47 +45,11 @@
         }
       },
       {
-        "text": "The Empire State Building is struck about twenty-five times in a typical year.",
-        "keyword": "twenty-five",
-        "graphic": {
-          "kind": "stat",
-          "headline": "Strikes",
-          "caption": "",
-          "items": [
-            "Tower per year",
-            "Quiet field per year"
-          ],
-          "values": [
-            25.0,
-            1.0
-          ],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "Why? Lightning takes the easiest path to the ground, and a tall metal tower is the easiest path around.",
-        "keyword": "easiest path",
-        "graphic": {
-          "kind": "steps",
-          "headline": "The path",
-          "caption": "",
-          "items": [
-            "Cloud charge",
-            "Easiest path",
-            "Tall tower"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "Lightning doesn't keep track of where it has been. It just takes the easiest path again.",
-        "keyword": "where it has been",
+        "text": "So why does it look yellow to you?",
+        "keyword": "yellow",
         "graphic": {
           "kind": "keyword",
-          "headline": "No memory",
+          "headline": "Why yellow?",
           "caption": "",
           "items": [],
           "values": [],
@@ -124,15 +58,17 @@
         }
       },
       {
-        "text": "The truth: lightning can strike the same place twice, and does.",
-        "keyword": "The truth",
+        "text": "Sunlight is every colour mixed together, and mixed light looks white.",
+        "keyword": "white",
         "graphic": {
-          "kind": "compare",
-          "headline": "Truth",
+          "kind": "build",
+          "headline": "Sunlight",
           "caption": "",
           "items": [
-            "Rule of luck",
-            "Rule of paths"
+            "Red",
+            "Green",
+            "Blue",
+            "= White"
           ],
           "values": [],
           "answer": null,
@@ -140,77 +76,104 @@
         }
       },
       {
-        "text": "Which myth should I bust next? Tell me below!",
-        "keyword": "next",
+        "text": "But on its way down, air scatters the blue out of the beam.",
+        "keyword": "blue",
         "graphic": {
-          "kind": "title",
-          "headline": "Next myth?",
+          "kind": "flow",
+          "headline": "Through the air",
           "caption": "",
-          "items": [],
+          "items": [
+            "Sunlight",
+            "Air",
+            "Blue scattered"
+          ],
           "values": [],
           "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Remove some blue from white, and what's left looks yellow.",
+        "keyword": "yellow",
+        "graphic": {
+          "kind": "steps",
+          "headline": "White minus blue",
+          "caption": "",
+          "items": [
+            "White",
+            "- Blue",
+            "= Yellow"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Near sunset, the light crosses even more air, so it turns orange.",
+        "keyword": "orange",
+        "graphic": {
+          "kind": "compare",
+          "headline": "Air the light crosses",
+          "caption": "",
+          "items": [
+            "Noon",
+            "Sunset"
+          ],
+          "values": [
+            1.0,
+            4.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "From space it's white. Which crayon would you have picked?",
+        "keyword": "crayon",
+        "graphic": {
+          "kind": "quiz",
+          "headline": "Which colour is the Sun?",
+          "caption": "",
+          "items": [
+            "Yellow",
+            "White"
+          ],
+          "values": [],
+          "answer": 1,
           "prop": null
         }
       }
     ],
-    "animation_pack": "lightning_twice_vox"
+    "animation_pack": "sun_white_vox"
   },
   "hindi": {
-    "title": "क्या बिजली कभी एक ही जगह दो बार नहीं गिरती?",
-    "description": "क्या बिजली कभी एक ही जगह दो बार नहीं गिरती? ऊँचे टॉवर पर बार-बार क्यों गिरती है और आसान रास्ते का नियम क्या है, एक छोटा मिथक-बस्टर। #Shorts #बिजली #मिथक",
+    "title": "सूरज पीला नहीं, सफ़ेद है",
+    "description": "सूरज असल में सफ़ेद है। तो ज़मीन से वो पीला क्यों दिखता है? हवा रोशनी में से थोड़ा नीला निकाल देती है। #Shorts #Space #विज्ञान",
     "tags": [
-      "बिजली एक जगह दो बार",
-      "बिजली के मिथक",
-      "क्या बिजली दो बार गिरती है",
-      "मिथक बनाम सच",
-      "मौसम विज्ञान"
+      "सूरज का असली रंग",
+      "सूरज सफ़ेद है",
+      "सूरज पीला क्यों दिखता है",
+      "सूरज का रंग",
+      "अंतरिक्ष तथ्य",
+      "the sun is actually white"
     ],
-    "hook_text": "बिजली दो बार नहीं गिरती?",
-    "thumbnail_text": "बिजली मिथक",
-    "thumbnail_question": "क्या बिजली दो बार गिर सकती है?",
-    "next_video": "क्या चीन की दीवार अंतरिक्ष से दिखती है?",
-    "pinned_comment": "अगला कौन-सा मिथक तोड़ूँ? बताइए!",
+    "hook_text": "सूरज सफ़ेद है",
+    "thumbnail_text": "सफ़ेद है",
+    "thumbnail_question": "पीला क्यों दिखता है?",
+    "next_video": "शाम को सूरज लाल क्यों होता है?",
+    "pinned_comment": "बचपन में आपने सूरज किस रंग से बनाया था: पीला, नारंगी या सफ़ेद?",
     "scenes": [
       {
-        "text": "बिजली एक ही जगह दो बार नहीं गिरती। सब यही कहते हैं। क्या यह सच है?",
-        "keyword": "दो बार",
-        "graphic": {
-          "kind": "title",
-          "headline": "दो बार?",
-          "caption": "",
-          "items": [],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "इस वीडियो में: यह मिथक क्यों है, और बिजली बार-बार कहाँ गिरती है। मिथक सीरीज़ का भाग दो।",
-        "keyword": "इस वीडियो में",
-        "graphic": {
-          "kind": "chat",
-          "headline": "इस वीडियो में",
-          "caption": "",
-          "items": [
-            "मिथक",
-            "ऊँचे टॉवर",
-            "मिथक भाग 2"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "यह ग़लत है। बिजली ऊँची नुकीली चीज़ें पसंद करती है, इसलिए एक ही जगह बार-बार गिरती है।",
-        "keyword": "यह ग़लत है",
+        "text": "जो सूरज आप रोज़ देखते हैं, वो पीला नहीं, सफ़ेद है।",
+        "keyword": "सफ़ेद",
         "graphic": {
           "kind": "myth",
-          "headline": "मिथक बनाम सच",
+          "headline": "सूरज किस रंग का है?",
           "caption": "",
           "items": [
-            "कभी दो बार नहीं",
-            "बार-बार"
+            "सूरज पीला है",
+            "सूरज सफ़ेद है"
           ],
           "values": [],
           "answer": null,
@@ -218,47 +181,11 @@
         }
       },
       {
-        "text": "एम्पायर स्टेट बिल्डिंग पर आम साल में लगभग पच्चीस बार बिजली गिरती है।",
-        "keyword": "पच्चीस",
-        "graphic": {
-          "kind": "stat",
-          "headline": "बिजली",
-          "caption": "",
-          "items": [
-            "टॉवर पर, साल में",
-            "खुले मैदान पर"
-          ],
-          "values": [
-            25.0,
-            1.0
-          ],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "क्यों? बिजली ज़मीन तक का सबसे आसान रास्ता पकड़ती है, और ऊँचा धातु का टॉवर वही रास्ता है।",
-        "keyword": "आसान रास्ता",
-        "graphic": {
-          "kind": "steps",
-          "headline": "रास्ता",
-          "caption": "",
-          "items": [
-            "बादल का चार्ज",
-            "आसान रास्ता",
-            "ऊँचा टॉवर"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "बिजली को याद नहीं रहता कि वह कहाँ गिरी थी। वह फिर वही आसान रास्ता लेती है।",
-        "keyword": "याद नहीं",
+        "text": "तो आपको वो पीला क्यों दिखता है?",
+        "keyword": "पीला",
         "graphic": {
           "kind": "keyword",
-          "headline": "याददाश्त नहीं",
+          "headline": "पीला क्यों?",
           "caption": "",
           "items": [],
           "values": [],
@@ -267,15 +194,17 @@
         }
       },
       {
-        "text": "सच यह है: बिजली एक ही जगह दो बार गिर सकती है, और गिरती है।",
-        "keyword": "सच यह है",
+        "text": "धूप में सारे रंग मिले हैं, और मिली रोशनी सफ़ेद दिखती है।",
+        "keyword": "सफ़ेद",
         "graphic": {
-          "kind": "compare",
-          "headline": "सच",
+          "kind": "build",
+          "headline": "धूप",
           "caption": "",
           "items": [
-            "क़िस्मत का नियम",
-            "रास्ते का नियम"
+            "लाल",
+            "हरा",
+            "नीला",
+            "= सफ़ेद"
           ],
           "values": [],
           "answer": null,
@@ -283,19 +212,75 @@
         }
       },
       {
-        "text": "अगला कौन-सा मिथक तोड़ूँ? बताइए!",
-        "keyword": "अगला",
+        "text": "नीचे आते हुए, हवा उसमें से नीला बिखेर देती है।",
+        "keyword": "नीला",
         "graphic": {
-          "kind": "title",
-          "headline": "अगला मिथक?",
+          "kind": "flow",
+          "headline": "हवा से होकर",
           "caption": "",
-          "items": [],
+          "items": [
+            "धूप",
+            "हवा",
+            "नीला बिखरा"
+          ],
           "values": [],
           "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "सफ़ेद में से नीला हटाइए, तो बचा रंग पीला दिखता है।",
+        "keyword": "पीला",
+        "graphic": {
+          "kind": "steps",
+          "headline": "सफ़ेद माइनस नीला",
+          "caption": "",
+          "items": [
+            "सफ़ेद",
+            "- नीला",
+            "= पीला"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "शाम को रोशनी और ज़्यादा हवा पार करती है, तो सूरज नारंगी दिखता है।",
+        "keyword": "नारंगी",
+        "graphic": {
+          "kind": "compare",
+          "headline": "रोशनी कितनी हवा पार करे",
+          "caption": "",
+          "items": [
+            "दोपहर",
+            "शाम"
+          ],
+          "values": [
+            1.0,
+            4.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "अंतरिक्ष से सूरज सफ़ेद दिखता है। आप उसे किस रंग से बनाते?",
+        "keyword": "सफ़ेद",
+        "graphic": {
+          "kind": "quiz",
+          "headline": "सूरज किस रंग का है?",
+          "caption": "",
+          "items": [
+            "पीला",
+            "सफ़ेद"
+          ],
+          "values": [],
+          "answer": 1,
           "prop": null
         }
       }
     ],
-    "animation_pack": "lightning_twice_vox"
+    "animation_pack": "sun_white_vox"
   }
 }

@@ -1164,5 +1164,33 @@
         "video_id": "Od_4UDzXLqQ"
       }
     }
+  },
+  {
+    "date": "2026-11-28",
+    "niche": "Space & Universe",
+    "topic": "The Sun is not yellow, it's white (why it looks yellow)",
+    "mood": "inspiring",
+    "cluster": "Light and colour in the sky",
+    "follow_ups": [
+      "Why are sunsets red but noon is white?",
+      "Why do stars twinkle but planets don't?",
+      "What colour is the sky on Mars?"
+    ],
+    "next_video": "Why are sunsets red but noon is white?",
+    "gate_score": 86,
+    "thumbnail_text": "It's white",
+    "format_test": "curiosity",
+    "videos": {
+      "en": {
+        "file": "2026-11-28_en.mp4",
+        "saved_to": "videos/2026-11-28/en.mp4",
+        "video_id": "2tCuuVP78Vw"
+      },
+      "hi": {
+        "file": "2026-11-28_hi.mp4",
+        "saved_to": "videos/2026-11-28/hi.mp4",
+        "video_id": "SFpawVrYS90"
+      }
+    }
   }
 ]
