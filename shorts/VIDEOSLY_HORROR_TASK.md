@@ -23,7 +23,7 @@ Real crimes (`case-file`) are NOT used: real victims and private people are off 
 7. `python3 -m shorts.videosly record entry.json` ({"series","topic","videoId","title","postId","privacy","duration_seconds","posted":true}); commit ONLY `data/videosly/history.json` to `main` (rule 7 exception).
 8. Final summary: for each series the topic, title, duration, privacy, post status/URL, or why it was skipped.
 
-Horror is produced in English AND Hindi (same story, `language` "hi", Devanagari narration, English captions, voice Mortimer); mystery stays English unless the owner asks.
+Horror is produced in English AND Hindi in the SAME Mortimer voice (owner approved 28 Nov 2026): the Hindi composition is written with `language` "hi" and Devanagari narration; `shorts.videosly` sends it as `language` "en-IN" + `eng-mortimer-male`, because with "hi" Videosly replaces any voice with its Hindi default (Kiran Sharma). After generating, check `get_scene` shows `eng-mortimer-male`. Videosly allows 2 YouTube posts a day: EN+HI horror use both, so on such days skip the mystery or schedule it for the next day (`python3 -m shorts.runbrief` shows how many are used); mystery stays English unless the owner asks.
 
 ## Honest limits
 - Videosly's picture style and narrators are its own; Claude can set `visualStyle` and `voiceId` but cannot list the voices. AI-drawn stills are always labelled synthetic.

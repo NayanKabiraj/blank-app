@@ -48,3 +48,14 @@ def test_composition_checks_and_generate_args():
     assert vs.generate_args("mystery", a)["skill"] == "short-mystery" and "visualStyle" in vs.generate_args("mystery", a)["composition"]
     bad = {**a, "composition": {"language": "en", "segments": [{"narration": "blood on the floor", "images": [cap.replace("The place:", "Place:")]}]}}
     assert vs.composition_problems("horror", bad)
+
+
+def test_hindi_horror_uses_mortimer_via_en_in():
+    place = " The place: a self-storage yard at night, rows of grey roller doors, one orange lamp, a small glass office."
+    cap = "Low wide shot from ground level along a row of grey roller doors, door nine open one hand's width, pale mist on the concrete, one orange lamp high on a pole giving hard light from above." + place
+    comp = {"language": "hi", "segments": [{"narration": " ".join(["शब्द"] * 30), "images": [cap]} for _ in range(5)]}
+    a = {"composition": comp, "title": "यूनिट नौ (काल्पनिक)", "description": "काल्पनिक कहानी #Shorts", "hashtags": ["horror", "scary", "fiction", "short", "story"]}
+    assert vs.composition_problems("horror", a) == []
+    g = vs.generate_args("horror", a)
+    assert g["composition"]["language"] == "en-IN" and g["voiceId"] == "eng-mortimer-male"
+    assert vs.generate_args("mystery", a)["composition"]["language"] == "hi"

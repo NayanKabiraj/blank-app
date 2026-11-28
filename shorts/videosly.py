@@ -25,7 +25,10 @@ from . import config
 
 SERIES = {
     "horror": {"skill": "horror-story", "voice": os.getenv("VIDEOSLY_HORROR_VOICE", "eng-mortimer-male"), "name": "Quiet Dark",
-               "label": "A fictional AI-made horror story", "hashtags": "#Shorts #HorrorStory #Fiction", "style": ""},
+               "label": "A fictional AI-made horror story", "hashtags": "#Shorts #HorrorStory #Fiction", "style": "",
+               # Hindi in the SAME Mortimer voice (owner, 28 Nov 2026): Videosly swaps any voice to its Hindi default (Kiran Sharma) when language is "hi",
+               # so the Hindi (Devanagari) narration is sent with language "en-IN" + eng-mortimer-male (tested 28 Nov: voice kept, owner approved the sound)
+               "lang_code": {"hi": "en-IN"}},
     "mystery": {"skill": "short-mystery", "voice": os.getenv("VIDEOSLY_MYSTERY_VOICE", ""), "name": "The Fair Clue",
                 "label": "A fictional AI-made mystery", "hashtags": "#Shorts #Mystery #Fiction",
                 "style": "Warm graphic-novel illustration, clean ink outlines, flat muted colours with golden evening light, quiet suspenseful mood"},
@@ -94,7 +97,7 @@ def composition_problems(series: str, args: dict) -> list[str]:
         return [f"series must be one of {sorted(SERIES)}"]
     c = args.get("composition") or {}
     segs = c.get("segments") or []
-    if c.get("language") not in ("en", "hi"):
+    if c.get("language") not in ("en", "hi", "en-IN"):
         p.append("composition.language must be 'en' or 'hi' (horror is made in both; the Hindi one has Devanagari narration, English captions, the same Mortimer voice)")
     if not segs or not segs[0].get("images"):
         p.append("the first segment needs a picture")
@@ -133,6 +136,7 @@ def generate_args(series: str, args: dict, day: dt.date | None = None) -> dict:
     day = day or dt.date.today()
     cfg = SERIES[series]
     comp = dict(args["composition"])
+    comp["language"] = cfg.get("lang_code", {}).get(comp.get("language"), comp.get("language"))
     if cfg["style"]:
         comp.setdefault("visualStyle", cfg["style"])
     out = {"composition": comp, "skill": cfg["skill"], "title": args["title"], "description": args["description"], "hashtags": args["hashtags"], "aspectRatio": ASPECT,
@@ -175,10 +179,17 @@ def record(entry: dict) -> None:
     HISTORY.write_text(json.dumps(h, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def posts_on(day: str) -> int:
+    """Videosly YouTube posts already used or scheduled for a date (limit 2 a day)."""
+    return sum(1 for h in history() if h.get("posted") and (h.get("scheduled_for") or h.get("date")) == day)
+
+
 def brief_line() -> str:
     rec = recent_topics(6)
+    used = posts_on(dt.date.today().isoformat())
     return ("VIDEOSLY (2 Shorts a day, owner decisions 27-28 Nov 2026): one HORROR ('Quiet Dark', skill horror-story, mysterious voice) and one MYSTERY/CRIME ('The Fair Clue', skill short-mystery); follow shorts/VIDEOSLY_HORROR_TASK.md - "
-            "the connector needs a COMPOSITION, so you write the story with .claude/skills/dopamine-storyteller, check it with `python3 -m shorts.videosly check-comp`, generate, then post (privacy " + PRIVACY + "). Recent topics: "
+            f"YouTube posts already used/scheduled today: {used} of 2 (skip new Videosly videos when 2). "
+            "The connector needs a COMPOSITION, so you write the story with .claude/skills/dopamine-storyteller, check it with `python3 -m shorts.videosly check-comp`, generate, then post (privacy " + PRIVACY + "). Recent topics: "
             + (" | ".join(t[:60] for t in rec) if rec else "none yet"))
 
 
