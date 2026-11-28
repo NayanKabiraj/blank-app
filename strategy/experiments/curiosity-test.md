@@ -28,4 +28,4 @@ The validator (`python -m shorts.plan validate`) checks the test-arm rules when 
 ## Log
 | Date | Topic | Slot | Video ids | 48 h viewed % | views/day | verdict |
 |---|---|---|---|---|---|---|
-| 2026-11-28 | The Sun is not yellow, it's white (pack `sun_white_vox`) | extra (first test) | pending | n/a | n/a | n/a |
+| 2026-11-28 | The Sun is not yellow, it's white (pack `sun_white_vox`) | extra (first test) | EN 2tCuuVP78Vw, HI SFpawVrYS90 (private) | read after 30 Nov | read after 30 Nov | n/a |
