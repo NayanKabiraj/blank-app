@@ -7,7 +7,7 @@ The Videosly MCP connector (tools `mcp__Videously__videosly_*`) is called by Cla
 Two series, one video each per day (Videosly allows 2 YouTube posts a day, so keep it to these two):
 | Series | skill | voice | look |
 |---|---|---|---|
-| Quiet Dark (horror, invented, bloodless) | `horror-story` | voice **Mortimer** (owner choice, 28 Nov 2026) for ALL horror videos, English and Hindi (`VIDEOSLY_HORROR_VOICE`; Videosly has no voice list tool: after generating, `get_scene` shows `voiceId`; if it is not Mortimer, say so) | skill's own dark cinematic horror look |
+| Quiet Dark (horror, invented, bloodless) | `horror-story` | voice **Mortimer** (owner choice, 28 Nov 2026) for ALL horror videos, English and Hindi: Videosly's id for it is `eng-mortimer-male` (confirmed accepted 28 Nov: the plain name `Mortimer`/`mortimer`/`Mortimer Wright` silently fell back to `James Carter`; ids look like `<lang>-<name>-<gender>`). `VIDEOSLY_HORROR_VOICE` overrides it. After generating, `get_scene` shows the applied `voiceId`: if it is not Mortimer, say so | skill's own dark cinematic horror look |
 | The Fair Clue (invented mystery / crime, one fair clue, bloodless; episode numbered in the description) | `short-mystery` | Videosly default narrator (`VIDEOSLY_MYSTERY_VOICE` to pick one) | warm graphic-novel noir `visualStyle` set by `shorts.videosly` |
 
 Real crimes (`case-file`) are NOT used: real victims and private people are off limits. Everything is invented: no real person, brand, place or event; no gore; no child in danger.

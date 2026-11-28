@@ -24,7 +24,7 @@ import sys
 from . import config
 
 SERIES = {
-    "horror": {"skill": "horror-story", "voice": os.getenv("VIDEOSLY_HORROR_VOICE", "Mortimer"), "name": "Quiet Dark",
+    "horror": {"skill": "horror-story", "voice": os.getenv("VIDEOSLY_HORROR_VOICE", "eng-mortimer-male"), "name": "Quiet Dark",
                "label": "A fictional AI-made horror story", "hashtags": "#Shorts #HorrorStory #Fiction", "style": ""},
     "mystery": {"skill": "short-mystery", "voice": os.getenv("VIDEOSLY_MYSTERY_VOICE", ""), "name": "The Fair Clue",
                 "label": "A fictional AI-made mystery", "hashtags": "#Shorts #Mystery #Fiction",
