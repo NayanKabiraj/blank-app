@@ -1,0 +1,248 @@
+{
+  "niche": "Space & Universe",
+  "topic": "Why is space black if the Sun is so bright?",
+  "research_summary": "Candidates: (1) Why is space black if the Sun is so bright? (space+nature, top family; continues 'Light and colour in the sky' after the white-Sun video) 87; (2) Why are sunsets red? 82 (overlaps yesterday's scene 6); (3) Why do stars twinkle but planets don't? 80. Titles: 'Why Is Space Black If the Sun Is So Bright?' / 'Space Is Full of Sunlight. So Why Is It Black?'. Thumbnails: astronaut in a sunbeam with a black sky. Hooks: A) 'Space is full of sunlight. So why is it black?' (pick: a contradiction plus the question, 10 words) B) 'Astronauts stand in sunlight under a black sky.' C) 'The sky in space is black at noon.' Loops: primary = why black if full of light; micro = light is invisible until it bounces; reversal = space is not dark, it is empty; payoff = one inch from the Sun is black. Claims: in orbit there is not enough air to scatter sunlight, so the sky is black and shadows are dark (NASA APOD 'Dark Sky, Bright Sun'; Astronomy magazine Feb 2015 Q&A) VERIFIED. Space is a near vacuum with almost nothing to scatter light toward the eye (Live Science 'Why does outer space look black?'; Popular Science) VERIFIED. Light is only seen when it enters the eye, travelling in straight lines (Union University physics page; Live Science) VERIFIED. Gap: seo-research dispatched 29 Nov (why is space black | why is space dark if the sun is bright); title uses 'why is space black'. Channel check: 2026-11-29 (28 d): 48 subscribers, Shorts 2747 views / 38.6 % viewed, 1.09 subscribers per 1,000 views; top GPS (Hindi) 912. Changes: slot 1 space+nature (1.19x on 20) is today's curiosity test arm; slot 2 tech (0.89x on 12) stays control. Learning applied: payoff early, viewer's own sky as the hook object, question title shape (question/why 1.26x). Growth: lever = curiosity-first format test arm 2/6 (25-40 s, art from frame 0, sky drains to black in the first second, no intro); series 'Light and colour in the sky' part 2; policy check = settled physics, two sources each.",
+  "mood": "mysterious",
+  "cluster": "Light and colour in the sky",
+  "follow_ups": [
+    "Why are sunsets red?",
+    "Why do stars twinkle but planets don't?",
+    "What colour is the sky on Mars?"
+  ],
+  "gate_score": 87,
+  "format_test": "curiosity",
+  "english": {
+    "title": "Why Is Space Black If the Sun Is So Bright?",
+    "description": "Space is full of sunlight, yet the sky up there is black. Light only shows up when something bounces it into your eye, and space has nothing to bounce it. #Shorts #Space #Science",
+    "tags": [
+      "why is space black",
+      "why is space dark",
+      "space facts",
+      "why is the sky black in space",
+      "astronaut sky",
+      "light and colour"
+    ],
+    "hook_text": "Full of light. Still black.",
+    "thumbnail_text": "Black at noon",
+    "thumbnail_question": "Why is space black?",
+    "next_video": "Why are sunsets red?",
+    "pinned_comment": "If you could float in space for one minute, what would you look at first?",
+    "scenes": [
+      {
+        "text": "Space is full of sunlight. So why is it black?",
+        "keyword": "black",
+        "graphic": {
+          "kind": "myth",
+          "headline": "Is space dark?",
+          "caption": "",
+          "items": [
+            "Space is dark",
+            "Space is full of light"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Light is invisible until it hits something and bounces into your eye.",
+        "keyword": "bounces",
+        "graphic": {
+          "kind": "flow",
+          "headline": "How you see light",
+          "caption": "",
+          "items": [
+            "Sunlight",
+            "Bounce",
+            "Your eye"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "On Earth, the air is that something. It scatters sunlight across the whole sky.",
+        "keyword": "air",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "Air scatters light",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "cloud"
+        }
+      },
+      {
+        "text": "In space there's no air. The light just flies straight past you.",
+        "keyword": "air",
+        "graphic": {
+          "kind": "compare",
+          "headline": "Air to scatter light",
+          "caption": "",
+          "items": [
+            "Earth",
+            "Space"
+          ],
+          "values": [
+            4.0,
+            1.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Look at the Sun and it blinds you. Look one inch away, and it's black.",
+        "keyword": "black",
+        "graphic": {
+          "kind": "steps",
+          "headline": "Where you look",
+          "caption": "",
+          "items": [
+            "At the Sun",
+            "One inch away"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Space isn't dark, it's empty. What would you look at first up there?",
+        "keyword": "empty",
+        "graphic": {
+          "kind": "chat",
+          "headline": "What would you look at?",
+          "caption": "",
+          "items": [
+            "What would you look at first?",
+            "Earth, every time!"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "animation_pack": "space_black_vox"
+  },
+  "hindi": {
+    "title": "सूरज इतना तेज़, फिर अंतरिक्ष काला क्यों?",
+    "description": "अंतरिक्ष धूप से भरा है, फिर भी वहाँ आसमान काला है। रोशनी तभी दिखती है जब कुछ उसे आँख तक टकराकर भेजे, और अंतरिक्ष में ऐसा कुछ नहीं है। #Shorts #Space #विज्ञान",
+    "tags": [
+      "अंतरिक्ष काला क्यों है",
+      "why is space black",
+      "अंतरिक्ष तथ्य",
+      "आसमान नीला क्यों",
+      "space facts hindi",
+      "रोशनी कैसे दिखती है"
+    ],
+    "hook_text": "रोशनी भरा, फिर भी काला",
+    "thumbnail_text": "दोपहर में काला",
+    "thumbnail_question": "अंतरिक्ष काला क्यों?",
+    "next_video": "शाम को सूरज लाल क्यों होता है?",
+    "pinned_comment": "अंतरिक्ष में एक मिनट मिले, तो आप सबसे पहले क्या देखेंगे?",
+    "scenes": [
+      {
+        "text": "अंतरिक्ष धूप से भरा है। तो वो काला क्यों है?",
+        "keyword": "काला",
+        "graphic": {
+          "kind": "myth",
+          "headline": "क्या अंतरिक्ष अँधेरा है?",
+          "caption": "",
+          "items": [
+            "अंतरिक्ष अँधेरा है",
+            "अंतरिक्ष रोशनी से भरा है"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "रोशनी तब तक नहीं दिखती, जब तक टकराकर आँख तक न आए।",
+        "keyword": "रोशनी",
+        "graphic": {
+          "kind": "flow",
+          "headline": "रोशनी कैसे दिखती है",
+          "caption": "",
+          "items": [
+            "धूप",
+            "टकराना",
+            "आपकी आँख"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "धरती पर वो चीज़ हवा है। वो धूप को पूरे आसमान में बिखेर देती है।",
+        "keyword": "हवा",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "हवा रोशनी बिखेरती है",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "cloud"
+        }
+      },
+      {
+        "text": "अंतरिक्ष में हवा नहीं है। रोशनी सीधी आपके पास से निकल जाती है।",
+        "keyword": "हवा",
+        "graphic": {
+          "kind": "compare",
+          "headline": "रोशनी बिखेरने वाली हवा",
+          "caption": "",
+          "items": [
+            "धरती",
+            "अंतरिक्ष"
+          ],
+          "values": [
+            4.0,
+            1.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "सूरज को देखो तो आँखें चौंधिया जाएँ। ज़रा हटकर देखो, तो सब काला।",
+        "keyword": "काला",
+        "graphic": {
+          "kind": "steps",
+          "headline": "कहाँ देखते हैं",
+          "caption": "",
+          "items": [
+            "सूरज की ओर",
+            "ज़रा हटकर"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "अंतरिक्ष अँधेरा नहीं, ख़ाली है। आप वहाँ सबसे पहले क्या देखते?",
+        "keyword": "ख़ाली",
+        "graphic": {
+          "kind": "chat",
+          "headline": "आप क्या देखते?",
+          "caption": "",
+          "items": [
+            "आप पहले क्या देखते?",
+            "हमेशा धरती!"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "animation_pack": "space_black_vox"
+  }
+}

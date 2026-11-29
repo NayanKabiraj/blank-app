@@ -1192,5 +1192,33 @@
         "video_id": "SFpawVrYS90"
       }
     }
+  },
+  {
+    "date": "2026-11-29",
+    "niche": "Space & Universe",
+    "topic": "Why is space black if the Sun is so bright?",
+    "mood": "mysterious",
+    "cluster": "Light and colour in the sky",
+    "follow_ups": [
+      "Why are sunsets red?",
+      "Why do stars twinkle but planets don't?",
+      "What colour is the sky on Mars?"
+    ],
+    "next_video": "Why are sunsets red?",
+    "gate_score": 87,
+    "thumbnail_text": "Black at noon",
+    "format_test": "curiosity",
+    "videos": {
+      "en": {
+        "file": "2026-11-29_en.mp4",
+        "saved_to": "videos/2026-11-29/en.mp4",
+        "video_id": "4qDde9GrEcc"
+      },
+      "hi": {
+        "file": "2026-11-29_hi.mp4",
+        "saved_to": "videos/2026-11-29/hi.mp4",
+        "video_id": "NiYGh9ExVc8"
+      }
+    }
   }
 ]
