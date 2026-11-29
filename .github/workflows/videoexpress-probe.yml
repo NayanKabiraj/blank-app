@@ -1,0 +1,50 @@
+name: Video Express probe
+
+# READ-ONLY check of a public web page with a headless browser (owner request 29 Nov 2026): screenshots, visible text, links (terms, pricing, login, api) and
+# sign-in / CAPTCHA signals. It signs in to nothing, types nothing, submits nothing and spends nothing. Results are uploaded as the artifact "probe" and
+# summarised in the run summary. The same browser setup is what a later, approved generator workflow would use.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Public page to read (no tracking parameters needed)"
+        type: string
+        default: "https://videoexpress.ai/gdeal/"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install Playwright
+        working-directory: tools/videoexpress
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Probe (read-only)
+        working-directory: tools/videoexpress
+        env:
+          PROBE_URL: ${{ inputs.url }}
+        run: node probe.mjs "$PROBE_URL" ../../probe-out | tee ../../probe-summary.json
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## Video Express probe"
+            echo '```json'
+            head -c 6000 probe-summary.json 2>/dev/null || echo "no summary"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: probe
+          path: probe-out/
+          retention-days: 7
