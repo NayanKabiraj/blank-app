@@ -71,6 +71,16 @@ def render_picture(scenes, timeline, total: float, lang: str, work: Path, voice_
     return out
 
 
+def _record_answer(script, timeline, total: float, lang: str, work: Path) -> None:
+    """Retention check on the REAL voice: when the main answer (answer_scene) finishes, written to work/retention.json for the history."""
+    k = getattr(script, "answer_scene", 0) or 0
+    if not k or k > len(timeline):
+        return
+    at = round(float(timeline[k - 1][1]), 2)
+    (work / "retention.json").write_text(json.dumps({"answer_scene": k, "answer_at": at, "duration": round(total, 2)}), encoding="utf-8")
+    logging.getLogger(__name__).log(logging.WARNING if at > 22.0 else logging.INFO, "%s: main answer (scene %d) ends at %.1f s of %.1f s (target < 22 s)", lang, k, at, total)
+
+
 def build(script, lang: str, mood: str, work: Path, niche: str = "") -> Path:
     """A Short: vertical, 40-59 s."""
     from shorts import compose, config, outro
@@ -79,6 +89,7 @@ def build(script, lang: str, mood: str, work: Path, niche: str = "") -> Path:
     script = outro.with_outro(script, lang)
     voice, timeline, voice_end = compose._voice_track(script.scenes, lang, work, window=(config.MIN_DURATION, config.MAX_DURATION))
     total = min(config.MAX_DURATION, max(config.MIN_DURATION, voice_end + config.TAIL))
+    _record_answer(script, timeline, total, lang, work)
     render_picture(script.scenes, timeline, total, lang, work, voice, landscape=False, pack=getattr(script, "animation_pack", ""))
     out = work / f"short_{lang}.mp4"
     compose._mix(work, voice, total, mood, out)

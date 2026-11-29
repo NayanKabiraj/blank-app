@@ -10,6 +10,7 @@ Shorts average 38.6 % viewed (28 days to 28 Nov) and 4 Shorts are under 40 %. Th
 | Opening | scene 1 = the most interesting fact or question, 12 words max | hook, then an intro scene ("In this video ...") |
 | Picture | a meaningful VISIBLE change in the first 2 s, art on screen from frame 0 (`b.t0 = 0.0` in the first beat) | normal |
 | Story | straight to the answer, no introduction; 4-7 scenes; ends on a question | normal |
+| Answer | the MAIN answer (plan field `answer_scene`) ends before second 22 (added 29 Nov 2026; estimated by the validator, measured on the real voice at render and stored as `answer_at` in `data/history.json`) | not required |
 The validator (`python -m shorts.plan validate`) checks the test-arm rules when `format_test` is set; the renderer switches the length window (`config.apply_format_test`). Everything else (voices, look, Hindi, closing line, SEO, sources) is the same.
 
 ## Design
@@ -18,7 +19,7 @@ The validator (`python -m shorts.plan validate`) checks the test-arm rules when 
 - Topics: strong curiosity subjects only (a belief contradicted, an everyday paradox); never a repeat.
 
 ## Metrics (from YouTube Analytics via channel_trends; never estimated)
-1. Average viewed % (primary). 2. Views per day at 48 h, relative to the family's lift. 3. "Stayed to watch" (swipe-away) where the API returns it, else n/a. 4. Subscribers gained per 1,000 views.
+1. Average viewed % (primary). 2. Views per day at 48 h, relative to the family's lift. 3. "Stayed to watch" (swipe-away) where the API returns it, else n/a. 4. Subscribers gained per 1,000 views. 5. `answer_at` (second the main answer ends, from the render) against the audience-retention curve where available: does the drop come before or after the answer?
 
 ## Decision rule (after 6 test videos, each >= 48 h old)
 - Adopt for all Shorts if the test median viewed % beats the control median by >= 10 points AND views/day is not lower.

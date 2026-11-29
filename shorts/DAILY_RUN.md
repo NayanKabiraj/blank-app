@@ -24,6 +24,10 @@ thumbnail_question, title <= 65, 5-8 tags, 2-3 hashtags, >= 3 question scenes (o
 `generated_animations/scenes/<id>/`: `shots.json` {"topic","look":"vox","shots":[{"module","scenes":[..]}]}, `scene_NNN.py` modules, `__init__.py`. Start every scene module with
 `from generated_animations.shared.packkit import *` (Beat helpers, figure/phone/plane..., vox, level/show/window). Wrap each beat in its own function (`def beat0(b): ...; beat0(B[0])`), bilingual text via `vox.L(ctx, "EN", "हिन्दी")`, motion tied to `ctx.elapsed()`
 (always `b.live`/`b.mover`), fade with the beat, stage inside about +-3.2 x / -2.6..+2.9 y for Shorts. Patterns: `generated_animations/scenes/phone_prox_vox/`, `bh_fall_vox/`, `last_train_vox/`.
+**Distinct animation (rule 26, 29 Nov 2026):** design the pack's own film grammar BEFORE coding (AUTHORING.md "Distinct animation"): at least one
+continuous camera move (`Shot(ctx, n).world(make, keys)`), mixed shot lengths (a one-scene punch, a long one-take), two or more label devices
+(tape / `callout` / `counter` / text, tape on at most half the beats), no beat recipe on more than half the beats. Reference: `scenes/grammar_demo/`.
+`python3 -m generated_animations.authoring.distinct <id>` must say OK (the plan validator runs it too).
 Then `python3 -m generated_animations scan <id>`; preview EN **and** HI: `python3 -m generated_animations.authoring.preview <plan.json> --lang en` (and `--lang hi`), open each printed sheet PNG ONCE, fix overlaps/clipping/dead moments, re-render only if you changed something.
 
 ## 5. Commit and publish (cheap path)
@@ -65,5 +69,5 @@ Prepared plan ready: dispatch it as it is (re-check the title). Otherwise write 
 (one plan per dispatch; the other two Shorts go in their own batch with the usual format). Rendering takes about 7 minutes per language. After 6 line-art videos compare views/day and average viewed % with the channel median and record the verdict in `strategy/learnings.md`.
 
 ## Curiosity-first test (28 Nov 2026, rule 25)
-Volume stays the same. For the next 6 Short topics the brief names one slot a day as the test arm: that plan sets `"format_test": "curiosity"` (25-40 s, 60-85 EN / 50-78 HI words, 4-7 scenes, scene 1 = the most interesting fact or question in 12 words or fewer, NO intro scene, ends on a question) and its pack puts art on screen from frame 0 (`b.t0 = 0.0` in the first beat) with a VISIBLE change in the first 2 seconds. Everything else is unchanged. Details, metrics and the decision rule: `strategy/experiments/curiosity-test.md`; log each test video there.
+Volume stays the same. For the next 6 Short topics the brief names one slot a day as the test arm: that plan sets `"format_test": "curiosity"` (25-40 s, 60-85 EN / 50-78 HI words, 4-7 scenes, scene 1 = the most interesting fact or question in 12 words or fewer, NO intro scene, ends on a question) and its pack puts art on screen from frame 0 (`b.t0 = 0.0` in the first beat) with a VISIBLE change in the first 2 seconds. The test plan also sets `answer_scene` (each language): the 1-based scene that gives the MAIN answer, which must end before second 22 (the validator estimates it; the render logs the real second and stores it in the history as `answer_at`). Everything else is unchanged. Details, metrics and the decision rule: `strategy/experiments/curiosity-test.md`; log each test video there.
 For EVERY Short (both arms): the first sentence is the most interesting fact or question (never setup), and something on screen changes in the first 2 seconds.
