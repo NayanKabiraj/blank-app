@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   probe:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04      # ubuntu-latest is now 26.04, where Playwright --with-deps cannot find its font packages
     timeout-minutes: 15
     strategy:
       fail-fast: false
