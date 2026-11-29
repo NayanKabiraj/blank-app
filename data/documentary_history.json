@@ -853,5 +853,89 @@
         "video_id": "ZKKnfOx5xUQ"
       }
     }
+  },
+  {
+    "date": "2026-11-29",
+    "niche": "How Tech Works",
+    "topic": "How GPS really finds you (and why it needs Einstein)",
+    "minutes": 5,
+    "cluster": "How GPS works",
+    "follow_ups": [
+      "Why does GPS go wrong between tall buildings?",
+      "How does your phone find you indoors?",
+      "What is India's NavIC and how is it different from GPS?"
+    ],
+    "next_video": "What is India's NavIC and how is it different from GPS?",
+    "gate_score": 86,
+    "videos": {
+      "en": {
+        "file": "2026-11-29_documentary_en.mp4",
+        "chapters": [
+          {
+            "title": "Cold open: a whisper from space",
+            "start": 0.0
+          },
+          {
+            "title": "The clocks in the sky",
+            "start": 25.5
+          },
+          {
+            "title": "Turning time into distance",
+            "start": 69.5
+          },
+          {
+            "title": "A millionth of a second",
+            "start": 104.0
+          },
+          {
+            "title": "Einstein's correction",
+            "start": 140.4
+          },
+          {
+            "title": "Your phone takes shortcuts",
+            "start": 178.6
+          },
+          {
+            "title": "Free for the whole world",
+            "start": 221.3
+          }
+        ],
+        "video_id": "MH2cOIYOR10"
+      },
+      "hi": {
+        "file": "2026-11-29_documentary_hi.mp4",
+        "chapters": [
+          {
+            "title": "कोल्ड ओपन: अंतरिक्ष से एक फुसफुसाहट",
+            "start": 0.0
+          },
+          {
+            "title": "आसमान की घड़ियाँ",
+            "start": 30.3
+          },
+          {
+            "title": "समय से दूरी",
+            "start": 79.6
+          },
+          {
+            "title": "एक सेकंड का दस लाखवाँ हिस्सा",
+            "start": 119.5
+          },
+          {
+            "title": "आइंस्टाइन का सुधार",
+            "start": 160.0
+          },
+          {
+            "title": "आपका फ़ोन शॉर्टकट लेता है",
+            "start": 202.2
+          },
+          {
+            "title": "पूरी दुनिया के लिए मुफ़्त",
+            "start": 250.4
+          }
+        ],
+        "video_id": "-ELPQkjhADw"
+      }
+    }
   }
 ]
