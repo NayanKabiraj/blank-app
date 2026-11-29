@@ -31,11 +31,11 @@
   "postId": "h1hAOhUitMBD",
   "privacy": "private",
   "duration_seconds": 72,
-  "posted": true,
-  "scheduled_for": "2026-11-29",
+  "posted": false,
   "lang": "en",
   "voice": "eng-mortimer-male",
-  "note": "written by Claude (composition route), Mortimer voice"
+  "note": "written by Claude (composition route), Mortimer voice",
+  "post_error": "YouTube API: the user has exceeded the number of videos they may upload (channel upload limit, 29 Nov 00:34/00:49 UTC); re-post pending"
  },
  {
   "date": "2026-11-28",
@@ -46,10 +46,10 @@
   "postId": "noSexTnBxqKk",
   "privacy": "private",
   "duration_seconds": 72,
-  "posted": true,
-  "scheduled_for": "2026-11-29",
+  "posted": false,
   "lang": "hi",
   "voice": "eng-mortimer-male",
-  "note": "Hindi narration sent as language en-IN so Videosly keeps the Mortimer voice (owner approved 28 Nov)"
+  "note": "Hindi narration sent as language en-IN so Videosly keeps the Mortimer voice (owner approved 28 Nov)",
+  "post_error": "YouTube API: the user has exceeded the number of videos they may upload (channel upload limit, 29 Nov 00:34/00:49 UTC); re-post pending"
  }
 ]
