@@ -4,6 +4,9 @@ name: Video Express probe
 # sign-in / CAPTCHA signals. It signs in to nothing, types nothing, submits nothing and spends nothing. Results are uploaded as the artifact "probe" and
 # summarised in the run summary. The same browser setup is what a later, approved generator workflow would use.
 on:
+  push:                       # runs from its own branch without being merged (a manual dispatch only works for files on the default branch)
+    branches: [claude/videoexpress-probe]
+    paths: [".github/workflows/videoexpress-probe.yml", "tools/videoexpress/**"]
   workflow_dispatch:
     inputs:
       url:
@@ -18,6 +21,10 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        url: ${{ fromJSON(inputs.url && format('["{0}"]', inputs.url) || '["https://videoexpress.ai/gdeal/","https://app.videoexpress.ai/","https://app.clonevoice.ai/"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,13 +38,13 @@ jobs:
       - name: Probe (read-only)
         working-directory: tools/videoexpress
         env:
-          PROBE_URL: ${{ inputs.url }}
+          PROBE_URL: ${{ matrix.url }}
         run: node probe.mjs "$PROBE_URL" ../../probe-out | tee ../../probe-summary.json
       - name: Summary
         if: always()
         run: |
           {
-            echo "## Video Express probe"
+            echo "## Probe: ${{ matrix.url }}"
             echo '```json'
             head -c 6000 probe-summary.json 2>/dev/null || echo "no summary"
             echo '```'
@@ -45,6 +52,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: probe
+          name: probe-${{ strategy.job-index }}
           path: probe-out/
           retention-days: 7
