@@ -21,7 +21,34 @@
     "hi": 5
    },
    "upload_streak_days": 3
+  },
+  {
+   "date": "2026-11-29",
+   "available": true,
+   "subscribers": 48,
+   "total_views": 12474,
+   "videos": 186,
+   "watch_hours_28d": 6.3,
+   "watch_hours_365d": 1.9,
+   "shorts_watch_hours_365d": 8.6,
+   "shorts_views_28d": 2881,
+   "shorts_views_90d": 3070,
+   "shorts_avg_view_pct": 38.74,
+   "best_video_views": 912,
+   "subs_per_1000_views": 1.05,
+   "uploads_7d": 39,
+   "uploads_7d_detail": {
+    "short": 35,
+    "documentary": 4,
+    "en": 23,
+    "hi": 16
+   },
+   "upload_streak_days": 8,
+   "eligibility_fan_pct": 0.1,
+   "eligibility_ads_pct": 0.0
   }
  ],
- "reached": {}
+ "reached": {
+  "upload_streak_days>=7": "2026-11-29"
+ }
 }

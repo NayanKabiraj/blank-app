@@ -1,11 +1,11 @@
 {
  "available": true,
- "generated": "2026-11-29T10:17:19+00:00",
+ "generated": "2026-11-29T22:13:42+00:00",
  "days": 28,
  "channel": {
-  "viewCount": 12400,
+  "viewCount": 12474,
   "subscriberCount": 48,
-  "videoCount": 184
+  "videoCount": 186
  },
  "channel_status": {
   "privacyStatus": "public",
@@ -15,12 +15,32 @@
  },
  "videos": [
   {
+   "id": "TBVkB03Dpag",
+   "title": "यूनिट नौ हर रात थोड़ा और खुलती है (काल्पनिक)",
+   "published": "2026-11-29T18:16:34Z",
+   "duration": "PT1M12S",
+   "privacy": "public",
+   "views": 2,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "f8pkTgdgSXM",
+   "title": "Unit Nine Opens One Hand Wider Each Night (Fiction)",
+   "published": "2026-11-29T18:15:03Z",
+   "duration": "PT1M12S",
+   "privacy": "public",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "-ELPQkjhADw",
    "title": "GPS आपको कैसे ढूँढता है (और आइंस्टाइन क्यों ज़रूरी है)",
    "published": "2026-11-29T07:09:03Z",
    "duration": "PT5M2S",
    "privacy": "public",
-   "views": 0,
+   "views": 10,
    "likes": 0,
    "comments": 0
   },
@@ -30,7 +50,7 @@
    "published": "2026-11-29T07:08:41Z",
    "duration": "PT4M28S",
    "privacy": "public",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 0
   },
@@ -40,7 +60,7 @@
    "published": "2026-11-29T05:08:01Z",
    "duration": "PT50S",
    "privacy": "public",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -60,7 +80,7 @@
    "published": "2026-11-29T03:34:43Z",
    "duration": "PT34S",
    "privacy": "public",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0
   },
@@ -70,7 +90,7 @@
    "published": "2026-11-29T03:34:32Z",
    "duration": "PT37S",
    "privacy": "public",
-   "views": 10,
+   "views": 98,
    "likes": 0,
    "comments": 0
   },
@@ -80,7 +100,7 @@
    "published": "2026-11-28T17:12:07Z",
    "duration": "PT34S",
    "privacy": "public",
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "comments": 0
   },
@@ -150,7 +170,7 @@
    "published": "2026-11-28T04:15:42Z",
    "duration": "PT51S",
    "privacy": "public",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0
   },
@@ -160,7 +180,7 @@
    "published": "2026-11-28T04:15:33Z",
    "duration": "PT54S",
    "privacy": "public",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0
   },
@@ -220,7 +240,7 @@
    "published": "2026-11-27T03:39:09Z",
    "duration": "PT50S",
    "privacy": "public",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -320,7 +340,7 @@
    "published": "2026-11-26T04:03:03Z",
    "duration": "PT58S",
    "privacy": "public",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0
   },
@@ -2003,6 +2023,14 @@
    "subscribersGained": 0
   },
   {
+   "video": "dT9CZznRbSg",
+   "views": 14,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 48.65,
+   "subscribersGained": 0
+  },
+  {
    "video": "qf-UeA0pKao",
    "views": 13,
    "estimatedMinutesWatched": 6,
@@ -2011,19 +2039,19 @@
    "subscribersGained": 0
   },
   {
-   "video": "dT9CZznRbSg",
-   "views": 12,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 48.65,
-   "subscribersGained": 0
-  },
-  {
    "video": "GOmKtQvKMX8",
    "views": 11,
    "estimatedMinutesWatched": 15,
    "averageViewDuration": 135,
    "averageViewPercentage": 41.45,
+   "subscribersGained": 0
+  },
+  {
+   "video": "VebRF5A94dw",
+   "views": 10,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 41.65,
    "subscribersGained": 0
   },
   {
@@ -2107,6 +2135,14 @@
    "subscribersGained": 0
   },
   {
+   "video": "6PQciVURhqE",
+   "views": 7,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 5.13,
+   "subscribersGained": 0
+  },
+  {
    "video": "QEDE7B2SeBc",
    "views": 7,
    "estimatedMinutesWatched": 2,
@@ -2147,14 +2183,6 @@
    "subscribersGained": 0
   },
   {
-   "video": "6PQciVURhqE",
-   "views": 6,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 6.25,
-   "subscribersGained": 0
-  },
-  {
    "video": "7GCONoW8dcM",
    "views": 6,
    "estimatedMinutesWatched": 0,
@@ -2168,14 +2196,6 @@
    "estimatedMinutesWatched": 2,
    "averageViewDuration": 23,
    "averageViewPercentage": 50.63999999999999,
-   "subscribersGained": 0
-  },
-  {
-   "video": "VebRF5A94dw",
-   "views": 6,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 41.65,
    "subscribersGained": 0
   },
   {
@@ -2235,6 +2255,14 @@
    "subscribersGained": 0
   },
   {
+   "video": "Wv7Hv1hdU2w",
+   "views": 5,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 64.48,
+   "subscribersGained": 0
+  },
+  {
    "video": "Z9_cGM9Jb9Y",
    "views": 5,
    "estimatedMinutesWatched": 0,
@@ -2251,43 +2279,35 @@
    "subscribersGained": 0
   },
   {
-   "video": "vUuPXfpnTEg",
+   "video": "a8xv3kEBwDU",
    "views": 5,
    "estimatedMinutesWatched": 1,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 59.56,
-   "subscribersGained": 0
-  },
-  {
-   "video": "3VeZpL_RQ2U",
-   "views": 4,
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 95,
-   "averageViewPercentage": 31.540000000000003,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 56.38000000000001,
    "subscribersGained": 0
   }
  ],
  "split": [
   {
    "creatorContentType": "shorts",
-   "views": 2864,
-   "estimatedMinutesWatched": 390,
-   "averageViewPercentage": 38.6
+   "views": 2881,
+   "estimatedMinutesWatched": 395,
+   "averageViewPercentage": 38.74
   },
   {
    "creatorContentType": "videoOnDemand",
-   "views": 98,
+   "views": 101,
    "estimatedMinutesWatched": 54,
-   "averageViewPercentage": 14.08
+   "averageViewPercentage": 13.86
   }
  ],
  "totals_365d": {
   "minutes": 112,
-  "shorts_minutes": 508,
+  "shorts_minutes": 513,
   "subscribersGained": 4
  },
  "shorts_90d": {
-  "views": 3053
+  "views": 3070
  },
  "search_terms": [
   {
