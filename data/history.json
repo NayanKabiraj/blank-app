@@ -1220,5 +1220,33 @@
         "video_id": "NiYGh9ExVc8"
       }
     }
+  },
+  {
+    "date": "2026-11-29",
+    "niche": "How Tech Works",
+    "topic": "How does your phone charge without a wire? (wireless charging, induction)",
+    "mood": "upbeat",
+    "cluster": "How your phone works",
+    "follow_ups": [
+      "Why does your phone get hot when it charges?",
+      "How does a QR code hold a link?",
+      "How does tap-to-pay work?"
+    ],
+    "next_video": "Why does your phone get hot when it charges?",
+    "gate_score": 84,
+    "thumbnail_text": "A coil hides inside",
+    "format_test": "",
+    "videos": {
+      "en": {
+        "file": "2026-11-29_en.mp4",
+        "saved_to": "videos/2026-11-29/en.mp4",
+        "video_id": "CYV5l20wnQs"
+      },
+      "hi": {
+        "file": "2026-11-29_hi.mp4",
+        "saved_to": "videos/2026-11-29/hi.mp4",
+        "video_id": "VWzoWnHY_lg"
+      }
+    }
   }
 ]
