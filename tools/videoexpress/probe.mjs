@@ -59,6 +59,13 @@ try {
   report.error = String(e).slice(0, 400);
   await page.screenshot({ path: path.join(out, "error.png") }).catch(() => {});
 }
+// print the sentences of every saved sub page that matter for automation / commercial use / money, so they can be read in the run log
+const rx = /automat|\bbot\b|scrap|crawl|\bapi\b|script|commercial|youtube|monetiz|publish|licen|ownership|you own|credit|refund|subscription|price|pricing|\$|per month|per year|cancel|ai-generated|prohibit|not allowed|may not|must not|terminate|account sharing|multiple accounts/i;
+for (const f of fs.readdirSync(out).filter((n) => n.startsWith("sub_") && n.endsWith(".txt"))) {
+  const lines = fs.readFileSync(path.join(out, f), "utf8").split(/\n+/).map((l) => l.trim()).filter((l) => l.length > 25 && rx.test(l));
+  console.log(`\n=== ${f} (${lines.length} relevant lines) ===`);
+  for (const l of lines.slice(0, 60)) console.log("- " + l.slice(0, 420));
+}
 report.finished = new Date().toISOString();
 fs.writeFileSync(path.join(out, "report.json"), JSON.stringify(report, null, 2));
 await browser.close();
