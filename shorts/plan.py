@@ -86,6 +86,8 @@ class LangScript(BaseModel):
     pinned_comment: str = Field(default="", description="One viewer decision tied to the central dilemma, to pin as the first "
                                 "comment (saved in the *_youtube.txt file).")
     scenes: List[Scene] = Field(description="6-9 scenes; first is the hook, last is a call to follow.")
+    answer_scene: int = Field(default=0, description="1-based number of the scene that delivers the MAIN answer to the hook's question. Required for "
+                              "the curiosity format test, where that scene must end before second 22 (shorts.plan.answer_time).")
     animation_pack: str = Field(default="", description="id of the animation pack Claude wrote for this video: the folder "
                                 "generated_animations/scenes/<id>/ with shots.json + one Python module per shot (scene-specific "
                                 "motion animation). Required: the generic graphic kinds are only a fallback.")
@@ -195,6 +197,13 @@ def _animation_problems(plan) -> list[str]:
             out.append(f"{lang}: animation pack {pack!r} must use the vox look: shots.json needs \"look\": \"vox\" and the shots must draw with generated_animations/shared/vox.py (paper cut-outs, ink text; see AUTHORING.md)")
         if lang == "hindi" and not _pack_is_bilingual(pack):
             out.append(f"hindi: animation pack {pack!r} has no Hindi text - write every on-screen string with vox.L(ctx, en, hi) or T[ctx.lang] so the Hindi video is vox style too (AUTHORING.md, 'Hindi')")
+        if lang == "english" or not any(l == "english" for l, _ in _present(plan)):
+            try:
+                from generated_animations.authoring import distinct
+                if distinct.gated(pack):     # new packs only (owner request 29 Nov 2026): each topic its own animation, not one re-skinned skeleton
+                    out += [f"{lang}: animation pack {pack!r} is not distinct - {p}" for p in distinct.problems(pack)[0]]
+            except Exception as exc:  # noqa: BLE001
+                out.append(f"{lang}: distinct-animation check failed on {pack!r} ({exc})")
         missing = [i + 1 for i in range(len(s.scenes)) if i not in have]
         if not have:
             out.append(f"{lang}: animation pack {pack!r} has no shots.json / shots")
@@ -262,6 +271,32 @@ def _thumb_problems(lang: str, s) -> list[str]:
     return out
 
 
+# Retention (owner request 29 Nov 2026): a 25-40 s curiosity Short delivers its MAIN answer before second 22.
+ANSWER_BY = 22.0
+ANSWER_WPS = {"en": 2.9, "hi": 2.7}   # a little slower than measured on the 28 Nov uploads (edge Andrew ~3.1, Piper pratham ~2.95 words/s): errs late
+ANSWER_LEAD, ANSWER_PAUSE = 0.3, 0.4
+
+
+def answer_time(s, lang: str) -> float:
+    """Estimated second at which scene `answer_scene` finishes being spoken (lead-in + words + one pause per scene)."""
+    k = getattr(s, "answer_scene", 0) or 0
+    words = sum(len(sc.text.split()) for sc in s.scenes[:k])
+    return round(ANSWER_LEAD + words / ANSWER_WPS["hi" if lang in ("hi", "hindi") else "en"] + ANSWER_PAUSE * k, 1)
+
+
+def _answer_problems(lang: str, s) -> list[str]:
+    k = getattr(s, "answer_scene", 0) or 0
+    n = len(s.scenes)
+    if not k:
+        return [f"{lang}: curiosity test - set answer_scene (the 1-based scene that gives the main answer; it must end before {ANSWER_BY:.0f} s)"]
+    if not 2 <= k <= n - 1:
+        return [f"{lang}: answer_scene {k} must be between 2 and {n - 1} (after the hook, before the closing question)"]
+    t = answer_time(s, lang)
+    if t > ANSWER_BY:
+        return [f"{lang}: the main answer (scene {k}) ends at about {t:.1f} s - it must land before {ANSWER_BY:.0f} s: cut words before it or move it earlier"]
+    return []
+
+
 def validate(plan: Plan) -> list[str]:
     """Extra checks beyond the schema. Returns a list of problems."""
     problems = _strategy_problems(plan)
@@ -285,6 +320,7 @@ def validate(plan: Plan) -> list[str]:
         if cur:   # the test arm: no introduction; scene 2 already moves toward the answer
             if len(s.scenes) > 1 and INTRO_CUE.search(s.scenes[1].text):
                 problems.append(f"{lang}: curiosity test - scene 2 must not be an intro ('in this video...'); go straight toward the answer")
+            problems += _answer_problems(lang, s)
         else:
             problems += _intro_problems(s.scenes, lang, 22)
         for i, sc in enumerate(s.scenes, 1):

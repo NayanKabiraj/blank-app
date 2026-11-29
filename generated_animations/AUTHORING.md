@@ -76,6 +76,25 @@ New packs start with `from generated_animations.shared.packkit import *` (Beat h
 
 Measured easings, durations, borders, palette and pacing rules for the paper cut-out look: `generated_animations/VOX_STYLE_V2.md` and `shared/vox_style.py` (example pack `vox2_demo`). Use `vs.enter` for entrances, `vs.rim` for the yellow offset echo, one slow push-in per shot, one accent colour. Paid AI-video skills are NOT used (rule 10).
 
+## Distinct animation (29 Nov 2026, CLAUDE.md rule 26)
+An audit of the 23-29 Nov packs found ONE skeleton re-skinned for every topic: shots of exactly two scenes, every beat `backdrop -> one live drawing -> tape strip`,
+a hard cut and a new gradient on every beat, a camera that never moves. Viewers feel that sameness even when the drawings differ. Every new pack now designs its own film grammar:
+
+1. **Pick the grammar from the topic before writing code** - one line in the pack's first module docstring. Examples: a *journey* (the camera rides a light packet from
+   the Sun to your eye), *scale* (push from a phone to a coil to an electron), *before/after* (the same place, a wipe in time), *assembly* (a machine builds part by
+   part on one stage), *map* (pan along a route), *zoom-out reveal* (start on a detail, end on the whole planet).
+2. **Camera**: at least one continuous move - `sh = Shot(ctx, n)`, `sh.backdrop(...)` once, `sh.world(make, keys)` where `make(tm, a)` draws the world and
+   `keys = [(t, zoom, x, y), ...]` push in, pan and pull back (`sh.t(i, frac)` = a time inside beat i). One take across beats = no cut, no flash.
+3. **Shot lengths vary**: a one-scene punch for the hook or the reveal, a 3-4 scene one-take for the mechanism. Not the same grouping as a recent pack.
+4. **Label devices vary**: `callout(ctx, text, target, offset, t_in, t_out)` points at the part that matters; `counter(ctx, pos, a0, a1, t_in)` turns a number into
+   motion; `text`; the tape strip on at most half the beats.
+5. **Transitions with intent** where a cut stays: `transition(ctx, t, "wipe" | "iris" | "blinds" | "flash")`.
+6. **No beat recipe on more than half the beats**; each beat shows its idea its own way.
+
+`python3 -m generated_animations.authoring.distinct <pack>` checks all of it statically (and compares with every earlier pack, similarity < 0.70); the plan validator
+runs it for every pack that is not grandfathered. Reference pack: `scenes/grammar_demo/` (the Sun-is-white Short rebuilt: a pull-back punch, a one-take ride down a
+sunbeam with callouts, a wipe into a paint-bar subtraction and a pan to sunset with a counter, an iris into the crayon vote). Do not copy it either - it is a vocabulary, not a template.
+
 ## Full-screen art (26 Nov 2026)
 `shots.json` `"stage": "full"` + `b.backdrop(top, bottom, seed=n)` per beat (instead of `b.card`): a full-bleed gradient with stars behind everything, caption pill and presenter on top, and a taller art zone
 (`b.C` = (0, 2.65), x +-4.4, local y -4.8..+4.8; keep key art above the caption). Example pack: `silent_space_vox`. Text on a dark backdrop is white; the cartoon character is `shared/cartoon.py`.

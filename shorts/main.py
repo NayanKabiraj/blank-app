@@ -73,6 +73,9 @@ def main() -> int:
             # Always keep a copy first, so the video is saved even if the upload fails
             desc = strategy.with_subscribe(strategy.with_sources(strategy.up_next(scripts[lang].description, scripts[lang].next_video, lang), plan.research_summary), lang)
             entry = {"file": final.name, "saved_to": _store(final, scripts[lang], lang, thumb, desc)}
+            ret = out / f"work_{lang}" / "retention.json"      # when the main answer landed (curiosity test metric)
+            if ret.exists():
+                entry.update(json.loads(ret.read_text(encoding="utf-8")))
             if args.dry_run:
                 log.info("Dry run: not uploading %s", final)
             else:   # uploads, or queues the video in videos/unpublished/ when YouTube refuses (daily limit)

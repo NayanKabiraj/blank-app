@@ -2,7 +2,12 @@
 
 `Beat(ctx, i, n)` = narration scene i of an n-scene shot (`b.t0` start, `b.t1` end, `b.card/put/text/tape/live/mover` helpers that fade with the beat).
 WRAP EACH BEAT IN ITS OWN FUNCTION (`def beat0(b): ...; beat0(B[0])`): closures over a loop/reused variable `b` would all see the last beat.
-Drawing helpers: figure(), phone(), plane(), recorder(), flame(), sea(), sub(), ring_pings(); vox.* from shared/vox.py; vox.L(ctx, en, hi) for bilingual text."""
+Drawing helpers: figure(), phone(), plane(), recorder(), flame(), sea(), sub(), ring_pings(); vox.* from shared/vox.py; vox.L(ctx, en, hi) for bilingual text.
+
+Film grammar (29 Nov 2026, so packs stop sharing one structure - see AUTHORING.md "Distinct animation"):
+`Shot(ctx, n)` plays a whole shot as ONE continuous world the camera moves through (`sh.world(make, keys)`: push in, pan, pull back) instead of a
+cut per beat; `transition(ctx, t, kind)` hides a change behind a wipe / iris / blinds / flash; `callout(...)` points at a part with a leader line and
+`counter(...)` ticks a number - label devices other than the tape strip."""
 from __future__ import annotations
 
 import math
@@ -14,8 +19,14 @@ from generated_animations.shared import vox
 from generated_animations.shared.vox import BLUE, CREAM, GREEN, INK, ORANGE, PINK, RED, YEL
 from generated_animations.timed import level, show, window
 
-__all__ = ["v", "ease", "Beat", "plane", "recorder", "flame", "sea", "sub", "ring_pings", "figure", "phone", "np", "math", "vox", "level", "show", "window",
+__all__ = ["v", "ease", "Beat", "Shot", "campath", "transition", "callout", "counter", "plane", "recorder", "flame", "sea", "sub", "ring_pings", "figure", "phone", "np", "math", "vox", "level", "show", "window",
            "BLUE", "CREAM", "GREEN", "INK", "ORANGE", "PINK", "RED", "YEL", "Circle", "Ellipse", "Line", "Polygon", "Rectangle", "RoundedRectangle", "VGroup", "always_redraw"]
+
+
+def _z(g, z):
+    """Give a freshly drawn group its layer: parts that appear after the first frame would otherwise get z 0 and hide behind the backdrop."""
+    g.set_z_index(z)
+    return g
 
 
 def v(x, y):
@@ -78,7 +89,7 @@ class Beat:
 
     def live(self, make, t_in=None, z=5):
         """An always_redraw mobject whose alpha follows this beat."""
-        m = always_redraw(lambda: make(window(self.ctx, self.t0 + 0.1 if t_in is None else t_in, self.t1)()))
+        m = always_redraw(lambda: _z(make(window(self.ctx, self.t0 + 0.1 if t_in is None else t_in, self.t1)()), z))
         m._dynamic = True
         self.ctx.add(m, z=z)
         return m
@@ -137,7 +148,7 @@ def ring_pings(ctx, center, t_in, t_out, period=1.2, rmax=1.6, col=YEL, z=4):
             f = ((ctx.elapsed() - t_in) / period + k / 3.0) % 1.0
             g.add(Circle(radius=0.05 + rmax * f, stroke_color=col, stroke_width=5, stroke_opacity=a * (1 - f), fill_opacity=0).move_to(center))
         return g
-    m = always_redraw(make)
+    m = always_redraw(lambda: _z(make(), z))
     m._dynamic = True
     ctx.add(m, z=z)
     return m
@@ -206,7 +217,127 @@ def ring_pings(ctx, center, t_in, t_out, period=1.2, rmax=1.6, col=YEL, z=4):
             f = ((ctx.elapsed() - t_in) / period + k / 3.0) % 1.0
             g.add(Circle(radius=0.05 + rmax * f, stroke_color=col, stroke_width=5, stroke_opacity=a * (1 - f), fill_opacity=0).move_to(center))
         return g
-    m = always_redraw(make)
+    m = always_redraw(lambda: _z(make(), z))
+    m._dynamic = True
+    ctx.add(m, z=z)
+    return m
+
+
+# ------------------------------------------------------------------ film grammar: one-take shots, camera, transitions, other label devices
+def campath(keys, tm):
+    """Camera at time tm from keyframes [(t, zoom, x, y), ...] (shot seconds), eased between keys. Returns (zoom, x, y)."""
+    keys = sorted(keys)
+    if tm <= keys[0][0]:
+        return keys[0][1:]
+    for (t0, z0, x0, y0), (t1, z1, x1, y1) in zip(keys, keys[1:]):
+        if tm <= t1:
+            f = ease((tm - t0) / max(1e-6, t1 - t0))
+            return z0 + (z1 - z0) * f, x0 + (x1 - x0) * f, y0 + (y1 - y0) * f
+    return keys[-1][1:]
+
+
+class Shot:
+    """A whole shot (n narration scenes) as ONE continuous world: no cut between its beats, the camera travels instead.
+
+    sh = Shot(ctx, n); sh.beats[i] are ordinary Beats (labels, tapes); sh.t(i, frac) = time inside beat i.
+    sh.world(make, keys): make(tm) returns a VGroup drawn in world coordinates around sh.C; keys = [(t, zoom, x, y)] moves the camera
+    (zoom 2 = push in two times on world point (x, y) relative to sh.C). The world fades in at the start of the shot and stays to its end."""
+
+    def __init__(self, ctx, n):
+        self.ctx, self.n = ctx, n
+        self.C, self.W, self.H = ctx.stage
+        self.beats = [Beat(ctx, i, n) for i in range(n)]
+        self.beats[0].t0 = 0.0            # the world starts on the shot's first frame (no blank paper flash)
+
+    def t(self, i, frac=0.0):
+        b = self.beats[i]
+        end = b.t1 + 0.25 if b.t1 is not None else self.ctx.duration
+        return b.t0 + (end - b.t0) * frac
+
+    def backdrop(self, top="#0E1A3A", bottom="#3B2A66", stars=False, seed=1, strips=16):
+        """One backdrop for the whole shot (no flash between beats)."""
+        b0 = self.beats[0]
+        keep = b0.t1
+        b0.t1 = None
+        g = b0.backdrop(top, bottom, stars, seed, strips)
+        b0.t1 = keep
+        return g
+
+    def world(self, make, keys=((0.0, 1.0, 0.0, 0.0),), z=4, t_in=0.0):
+        C = self.C
+        alpha = window(self.ctx, t_in, None)
+
+        def draw():
+            tm = self.ctx.elapsed()
+            zf, x, y = campath(keys, tm)
+            g = make(tm, alpha())
+            g.shift(-v(x, y))
+            g.scale(zf, about_point=C)
+            return _z(g, z)
+        m = always_redraw(draw)
+        m._dynamic = True
+        self.ctx.add(m, z=z)
+        return m
+
+
+def transition(ctx, t, kind="wipe", col=INK, dur=0.6, z=9):
+    """Cover the frame around time t (shot seconds) so a change behind it reads as a cut with intent.
+    kind: 'wipe' (band sweeps across), 'iris' (circle closes and reopens), 'blinds' (strips flip), 'flash' (white pop)."""
+    C, W, H = ctx.stage
+
+    def make():
+        u = (ctx.elapsed() - (t - dur / 2)) / dur          # 0..1 across the transition
+        g = VGroup()
+        if not 0.0 < u < 1.0:
+            return g
+        if kind == "wipe":
+            x = -14 + 28 * u
+            g.add(Rectangle(width=12, height=20, stroke_width=0, fill_color=col, fill_opacity=1).move_to(C + v(x, 0)).rotate(0.25))
+        elif kind == "iris":
+            from manim import Annulus
+            r = 11 * abs(1 - 2 * u)
+            g.add(Annulus(inner_radius=max(0.01, r), outer_radius=30, stroke_width=0, fill_color=col, fill_opacity=1).move_to(C))
+        elif kind == "blinds":
+            k = 1 - abs(1 - 2 * u)
+            for j in range(10):
+                g.add(Rectangle(width=W + 4, height=max(0.01, 1.9 * k), stroke_width=0, fill_color=col, fill_opacity=1).move_to(C + v(0, -9 + j * 2.0)))
+        else:  # flash
+            g.add(Rectangle(width=W + 4, height=H + 4, stroke_width=0, fill_color="#FFFFFF", fill_opacity=1 - abs(1 - 2 * u)).move_to(C))
+        return _z(g, z)
+    m = always_redraw(lambda: _z(make(), z))
+    m._dynamic = True
+    ctx.add(m, z=z)
+    return m
+
+
+def callout(ctx, s, target, offset, t_in, t_out=None, col=INK, size=28, z=8):
+    """Point at a part of the picture: a dot on `target` (a point or a callable returning one), a leader line that draws on, and a label box."""
+    def make():
+        a = window(ctx, t_in, t_out)()
+        p = target() if callable(target) else target
+        q = p + offset
+        f = ease((ctx.elapsed() - t_in) / 0.45)
+        lab = ctx.text(s, size, "#FFFFFF", 3.4)
+        box = RoundedRectangle(corner_radius=0.12, width=lab.width + 0.4, height=lab.height + 0.3, stroke_width=0, fill_color=col, fill_opacity=a).move_to(q)
+        lab.move_to(q)
+        on = a if f > 0.9 else 0.0             # same structure every frame; the label appears when the line arrives
+        box.set_fill(opacity=on)
+        lab.set_opacity(on)
+        return _z(VGroup(Circle(radius=0.12, stroke_width=0, fill_color=col, fill_opacity=a).move_to(p),
+                         Line(p, p + (q - p) * max(0.01, f), color=col, stroke_width=5, stroke_opacity=a), box, lab), z)
+    m = always_redraw(lambda: _z(make(), z))
+    m._dynamic = True
+    ctx.add(m, z=z)
+    return m
+
+
+def counter(ctx, pos, a0, a1, t_in, dur=1.5, fmt="{:,.0f}", size=90, col="#FFFFFF", t_out=None, z=8):
+    """A big number that ticks from a0 to a1 (eased) at `pos` (absolute point): sizes, distances and times become motion."""
+    def make():
+        a = window(ctx, t_in, t_out)()
+        f = ease((ctx.elapsed() - t_in) / dur)
+        return _z(ctx.text(fmt.format(a0 + (a1 - a0) * f), size, col, 6.0).move_to(pos).set_opacity(a), z)
+    m = always_redraw(lambda: _z(make(), z))
     m._dynamic = True
     ctx.add(m, z=z)
     return m
