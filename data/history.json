@@ -1248,5 +1248,33 @@
         "video_id": "VWzoWnHY_lg"
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "niche": "Space & Universe",
+    "topic": "Why does the Moon look huge at the horizon? (it isn't bigger)",
+    "mood": "inspiring",
+    "cluster": "Moon mysteries",
+    "follow_ups": [
+      "Why does the Moon always show the same face?",
+      "How does the Moon move the tides?",
+      "What if the Moon disappeared?"
+    ],
+    "next_video": "Why does the Moon always show the same face?",
+    "gate_score": 84,
+    "thumbnail_text": "Same size",
+    "format_test": "",
+    "videos": {
+      "en": {
+        "file": "2026-11-30_en.mp4",
+        "saved_to": "videos/2026-11-30/en.mp4",
+        "video_id": "b11U-x5_TAY"
+      },
+      "hi": {
+        "file": "2026-11-30_hi.mp4",
+        "saved_to": "videos/2026-11-30/hi.mp4",
+        "video_id": "U6PLTbyF-3w"
+      }
+    }
   }
 ]

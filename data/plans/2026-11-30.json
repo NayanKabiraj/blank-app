@@ -1,0 +1,278 @@
+{
+  "niche": "Space & Universe",
+  "topic": "Why does the Moon look huge at the horizon? (it isn't bigger)",
+  "research_summary": "Candidates: (1) Why the horizon Moon looks huge (it isn't) - researched queue entry, space+nature top family 1.1x on 24 videos, everyday sky, a test the viewer can do tonight 84; (2) Why stars twinkle but planets don't 78; (3) What colour is the sky on Mars 70. Titles: 'The Horizon Moon Isn't Bigger. Here's Proof.' 44/50; 'Why Does the Moon Look Huge Near the Horizon?' 43; 'Your Brain Inflates the Rising Moon' 40. Thumbnails: two identical Moons, one low and orange, one high and white, big '=' sign. Hooks: A) 'The horizon Moon is not bigger. So why does it look huge?' (pick: contradicts what everyone sees, 12 words) B) 'Cover the rising Moon with a coin. It fits.' C) 'Your brain adds size to the Moon for free.' Loops: primary = why does it look huge if it is the same size; micro = does a coin cover it both times, is it closer; reversal = it is slightly FARTHER at the horizon; payoff = nobody has a rock-solid explanation yet, and the viewer's own vote. Self-score 12/14. Claims: Photographs show the Moon's width is the same near the horizon and high in the sky (NASA Science 'The Moon Illusion: Why does the Moon look so big sometimes?'; Scientific American 'Why does the Moon look bigger near the horizon?') VERIFIED. A coin at arm's length covers the Moon at the horizon and again high in the sky (Farmers' Almanac 'Moon Illusion, explained'; Universe Today 'Explaining the Moon Illusion', Science@NASA reprint) VERIFIED. The Moon is about 1.5 percent FARTHER away at the horizon (NASA Science moon-illusion page; Universe Today reprint of Science@NASA) VERIFIED. There is still no rock-solid scientific explanation, the illusion is a brain effect (NASA Science; Scientific American; Wikipedia 'Moon illusion' for the competing theories) VERIFIED (no single theory is asserted). Gap: seo-research 30 Nov: best autocomplete phrase 'why does the moon look bigger on the horizon' is in the title and first tag; the 12 outlier videos are 2-4 minute explainers (median 204 s), none is a Short, so a 50 s Short with a coin test fills the gap; vidIQ credits exhausted so outlier scores NOT AVAILABLE. Channel check: 2026-11-30: 48 subscribers, Shorts 2881 views / 38.7 % viewed (28 d), long-form 101 views / 13.9 % viewed, 1.05 subscribers per 1,000 views; top video the Hindi GPS Short (912 views). Changes: followed the recommended slots (space+nature, myth, mind+body explore); the myth slot is the curiosity test arm (3/6). Learning applied: payoff early, concrete object or animal hook, viewer's own life, series promise in the first 20 s, question-led titles (1.25x), questions every 2-3 scenes. Hooks: three variants A/B/C above, pick A. Loops: primary open loop = why it looks huge; reversal = farther, not closer; payoff = unsolved, vote. Growth: lever = top family plus a no-equipment test the viewer repeats tonight (shares, returning viewers) and series promise 'Moon mysteries'; policy check = settled astronomy, two sources per claim, no health or sensitive topic.",
+  "mood": "inspiring",
+  "cluster": "Moon mysteries",
+  "follow_ups": [
+    "Why does the Moon always show the same face?",
+    "How does the Moon move the tides?",
+    "What if the Moon disappeared?"
+  ],
+  "gate_score": 84,
+  "format_test": "",
+  "english": {
+    "title": "Why the Moon Looks Bigger on the Horizon (It Isn't)",
+    "description": "The Moon looks huge near the horizon, but it is the same size. Test it with a coin, then see why even NASA says the illusion is still not fully explained. Part of our Moon mysteries series. #Shorts #Moon #Space",
+    "tags": [
+      "why does the moon look bigger on the horizon",
+      "moon illusion",
+      "moon illusion explained",
+      "horizon moon",
+      "space facts",
+      "moon mysteries"
+    ],
+    "hook_text": "It isn't bigger",
+    "thumbnail_text": "Same size",
+    "thumbnail_question": "Why does it look huge?",
+    "next_video": "Why does the Moon always show the same face?",
+    "pinned_comment": "Which looked bigger to you tonight: the rising Moon or the high Moon?",
+    "scenes": [
+      {
+        "text": "The horizon Moon is not bigger. So why does it look huge?",
+        "keyword": "bigger",
+        "graphic": {
+          "kind": "myth",
+          "headline": "Is the horizon Moon bigger?",
+          "caption": "",
+          "items": [
+            "The horizon Moon is bigger",
+            "It's the same size"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "In this video you'll test it with a coin. Follow for more Moon mysteries.",
+        "keyword": "coin",
+        "graphic": {
+          "kind": "steps",
+          "headline": "The plan",
+          "caption": "",
+          "items": [
+            "Test it",
+            "Check it",
+            "Why?"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Hold a coin at arm's length to cover the low Moon. Two hours later, cover the high Moon. The same coin fits both.",
+        "keyword": "coin",
+        "graphic": {
+          "kind": "build",
+          "headline": "The coin test",
+          "caption": "",
+          "items": [
+            "Low Moon",
+            "High Moon",
+            "Same coin"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Photos agree. NASA says the Moon's width is the same near the horizon and high up.",
+        "keyword": "Photos",
+        "graphic": {
+          "kind": "compare",
+          "headline": "Moon width in a photo",
+          "caption": "",
+          "items": [
+            "Horizon",
+            "High up"
+          ],
+          "values": [
+            1.0,
+            1.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Is it closer at the horizon? No. It's about one and a half percent farther away.",
+        "keyword": "farther",
+        "graphic": {
+          "kind": "stat",
+          "headline": "1.5%",
+          "caption": "farther away at the horizon",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "So who is stretching it? Your brain, and NASA says nobody has a rock-solid explanation yet.",
+        "keyword": "brain",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "Still unsolved",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "brain"
+        }
+      },
+      {
+        "text": "Tonight, watch the Moon rise, then check it when it's high. Which one looks bigger to you?",
+        "keyword": "bigger",
+        "graphic": {
+          "kind": "chat",
+          "headline": "Your vote",
+          "caption": "",
+          "items": [
+            "The rising Moon looks huge!",
+            "Now try the coin."
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "answer_scene": 0,
+    "animation_pack": "moon_horizon_vox"
+  },
+  "hindi": {
+    "title": "क्षितिज का चाँद बड़ा नहीं होता, सबूत देखिए",
+    "description": "क्षितिज के पास चाँद विशाल दिखता है, पर उसका आकार वही रहता है। सिक्के से जाँचिए, और जानिए कि NASA के मुताबिक यह भ्रम अब भी पूरी तरह समझा नहीं गया। हमारी चाँद के रहस्य सीरीज़ का हिस्सा। #Shorts #चाँद #अंतरिक्ष",
+    "tags": [
+      "चाँद बड़ा क्यों दिखता है",
+      "moon illusion",
+      "क्षितिज का चाँद",
+      "चाँद का भ्रम",
+      "अंतरिक्ष तथ्य",
+      "चाँद के रहस्य"
+    ],
+    "hook_text": "बड़ा नहीं है",
+    "thumbnail_text": "आकार वही",
+    "thumbnail_question": "बड़ा क्यों दिखता है?",
+    "next_video": "चाँद हमेशा एक ही चेहरा क्यों दिखाता है?",
+    "pinned_comment": "आज रात आपको कौन सा चाँद बड़ा लगा: उगता हुआ या ऊपर वाला?",
+    "scenes": [
+      {
+        "text": "क्षितिज का चाँद बड़ा नहीं होता। तो वह इतना विशाल क्यों दिखता है?",
+        "keyword": "बड़ा",
+        "graphic": {
+          "kind": "myth",
+          "headline": "क्या क्षितिज का चाँद बड़ा?",
+          "caption": "",
+          "items": [
+            "क्षितिज का चाँद बड़ा है",
+            "आकार वही है"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "इस वीडियो में आप इसे सिक्के से जाँचेंगे। चाँद के और रहस्यों के लिए फ़ॉलो कीजिए।",
+        "keyword": "सिक्के",
+        "graphic": {
+          "kind": "steps",
+          "headline": "योजना",
+          "caption": "",
+          "items": [
+            "जाँचिए",
+            "परखिए",
+            "क्यों?"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "हाथ फैलाकर सिक्के से नीचे वाला चाँद ढकिए। दो घंटे बाद ऊपर वाला चाँद ढकिए। वही सिक्का दोनों को ढक लेता है।",
+        "keyword": "सिक्के",
+        "graphic": {
+          "kind": "build",
+          "headline": "सिक्के की जाँच",
+          "caption": "",
+          "items": [
+            "नीचे का चाँद",
+            "ऊपर का चाँद",
+            "वही सिक्का"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "तस्वीरें भी यही कहती हैं। NASA के मुताबिक चाँद की चौड़ाई क्षितिज पर और ऊपर, दोनों जगह बराबर है।",
+        "keyword": "तस्वीरें",
+        "graphic": {
+          "kind": "compare",
+          "headline": "तस्वीर में चाँद की चौड़ाई",
+          "caption": "",
+          "items": [
+            "क्षितिज",
+            "ऊपर"
+          ],
+          "values": [
+            1.0,
+            1.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "क्या क्षितिज पर वह पास होता है? नहीं। वह लगभग डेढ़ प्रतिशत और दूर होता है।",
+        "keyword": "दूर",
+        "graphic": {
+          "kind": "stat",
+          "headline": "1.5%",
+          "caption": "क्षितिज पर और दूर",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "तो उसे बड़ा कौन करता है? आपका दिमाग़, और NASA कहता है कि इसकी पक्की वजह अब भी किसी के पास नहीं है।",
+        "keyword": "दिमाग़",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "अब भी अनसुलझा",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "brain"
+        }
+      },
+      {
+        "text": "आज रात चाँद को उगते देखिए, फिर ऊपर आने पर दोबारा। आपको कौन सा बड़ा लगा?",
+        "keyword": "बड़ा",
+        "graphic": {
+          "kind": "chat",
+          "headline": "आपका वोट",
+          "caption": "",
+          "items": [
+            "उगता चाँद विशाल लगता है!",
+            "अब सिक्का आज़माइए।"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "answer_scene": 0,
+    "animation_pack": "moon_horizon_vox"
+  }
+}
