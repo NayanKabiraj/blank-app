@@ -1310,5 +1310,33 @@
         "video_id": "mDYeJcvAIwY"
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "niche": "Brain & Psychology",
+    "topic": "Why can't you tickle yourself? (the brain predicts your touch)",
+    "mood": "mysterious",
+    "cluster": "How your brain tricks you",
+    "follow_ups": [
+      "Why does your own voice sound different on a recording?",
+      "Why does a yawn spread?",
+      "Why do you get goosebumps?"
+    ],
+    "next_video": "Why does your own voice sound different on a recording?",
+    "gate_score": 83,
+    "thumbnail_text": "Brain trick",
+    "format_test": "",
+    "videos": {
+      "en": {
+        "file": "2026-11-30_en.mp4",
+        "saved_to": "videos/2026-11-30/en.mp4",
+        "video_id": "JEDjb9rBorg"
+      },
+      "hi": {
+        "file": "2026-11-30_hi.mp4",
+        "saved_to": "videos/2026-11-30/hi.mp4",
+        "video_id": "SW5D1JXnBm8"
+      }
+    }
   }
 ]
