@@ -1405,5 +1405,33 @@
         "video_id": "D_tILVfUn58"
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "niche": "Myth Busters",
+    "topic": "The tongue map is a myth",
+    "mood": "upbeat",
+    "cluster": "Myth busters",
+    "follow_ups": [
+      "Why does spicy food feel hot?",
+      "Do we only use 10 percent of our brain?",
+      "Does the Great Wall show from space?"
+    ],
+    "next_video": "Why does your tongue feel hot with spicy food?",
+    "gate_score": 82,
+    "thumbnail_text": "Tongue map? Wrong",
+    "format_test": "",
+    "videos": {
+      "en": {
+        "file": "2026-12-01_en.mp4",
+        "saved_to": "videos/2026-12-01/en.mp4",
+        "video_id": "M3s5gySKyRw"
+      },
+      "hi": {
+        "file": "2026-12-01_hi.mp4",
+        "saved_to": "videos/2026-12-01/hi.mp4",
+        "video_id": "XEcrshYB0Ck"
+      }
+    }
   }
 ]
