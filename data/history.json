@@ -1338,5 +1338,36 @@
         "video_id": "SW5D1JXnBm8"
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "niche": "Line-art Stories",
+    "topic": "The Lamplighter's Last Drop",
+    "mood": "calm",
+    "cluster": "Ash Lane stories",
+    "follow_ups": [
+      "The Clockmaker Who Stopped One Clock",
+      "The Ferryman's Last Coin",
+      "The Baker Who Left the Light On"
+    ],
+    "next_video": "Next in Ash Lane: The Clockmaker Who Stopped One Clock",
+    "gate_score": 84,
+    "engine": "lineart",
+    "videos": {
+      "en": {
+        "file": "2026-12-01_en.mp4",
+        "engine": "lineart",
+        "saved_to": "videos/2026-12-01/lineart_en.mp4",
+        "queued": "videos/unpublished/2026-12-01_short_en",
+        "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domai"
+      },
+      "hi": {
+        "file": "2026-12-01_hi.mp4",
+        "engine": "lineart",
+        "saved_to": "videos/2026-12-01/lineart_hi.mp4",
+        "queued": "videos/unpublished/2026-12-01_short_hi",
+        "error": "daily upload limit already reached in this run"
+      }
+    }
   }
 ]
