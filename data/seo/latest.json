@@ -1,490 +1,1047 @@
 {
- "generated": "2026-11-30T03:17:20+00:00",
+ "generated": "2026-12-01T02:57:36+00:00",
  "queries": {
-  "चाँद बड़ा क्यों दिखता है": {
+  "why do stars twinkle but planets dont": {
    "suggest": [
     {
-     "phrase": "चांद कैसा दिखाई देता है",
+     "phrase": "why do stars twinkle but planets do not",
      "score": 1.5
+    },
+    {
+     "phrase": "why stars twinkle but planets do not",
+     "score": 1.0
+    },
+    {
+     "phrase": "why do stars twinkle but planets don't",
+     "score": 0.83
+    },
+    {
+     "phrase": "stars twinkle but planets do not why",
+     "score": 0.33
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 284,
-    "share_shorts": 0.2,
-    "share_questions": 0.73,
-    "median_title_chars": 90,
+    "median_seconds": 263,
+    "share_shorts": 0.07,
+    "share_questions": 0.8,
+    "median_title_chars": 46,
     "recurring_words": [
-     "moon"
+     "stars",
+     "twinkle",
+     "planets",
+     "don't"
     ],
     "common_tags": [
-     "facts"
+     "why do stars twinkle",
+     "stars",
+     "stars for kids",
+     "adaptive optics",
+     "astronomical seeing",
+     "stars vs planets",
+     "scintillation"
     ],
     "outliers": [
      {
-      "title": "चांद कब और कैसे बना? ओर ये छोटा बड़ा क्यों होता है ?\nWhen and how did the moon make?",
-      "channel": "Abhishek Sen Vlogs",
-      "views": 5499,
-      "subs": 161,
-      "ratio": 5.5,
-      "age_days": 2688,
-      "seconds": 233,
+      "title": "Why do stars twinkle, but planets don’t?",
+      "channel": "Science For Us",
+      "views": 30633,
+      "subs": 551,
+      "ratio": 30.6,
+      "age_days": 2345,
+      "seconds": 92,
       "tags": []
      },
      {
-      "title": "चांद छोटा बड़ा कैसे होता है? सूर्यग्रहण और चंद्रग्रहण कैसे लगता है?Why The Moon Is Small?Gyanvigyan!",
-      "channel": "ज्ञान विज्ञान GYAN VIGYAN",
-      "views": 1165825,
-      "subs": 243000,
-      "ratio": 4.8,
-      "age_days": 1640,
-      "seconds": 559,
+      "title": "⭐ Why Stars Twinkle and Planets Don’t! | Space Facts for Kids",
+      "channel": "Toy Time Town",
+      "views": 852681,
+      "subs": 312000,
+      "ratio": 2.7,
+      "age_days": 1523,
+      "seconds": 331,
       "tags": [
-       "surya grahan aur Chandra grahan kab lagta hai",
-       "surya grahan aur Chandra grahan kaise lagta hai",
-       "surya grahan aur Chandra grahan kyon lagta hai",
-       "Chand hamen Chhota bada kyon dikhai deta hai",
-       "Chand Chhota bada kyon hota hai",
-       "amavasya ka Chand kaisa hota hai aur Purnima ka Chand kaisa hota hai"
+       "The Sun",
+       "planets for kids",
+       "stars for kids",
+       "do stars twinkle",
+       "space for kids",
+       "planet video for kids"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "चांद छोटा बड़ा कैसे होता है? सूर्यग्रहण और चंद्रग्रहण कैसे लगता है?Why The Moon Is Small?Gyanvigyan!",
-      "channel": "ज्ञान विज्ञान GYAN VIGYAN",
-      "views": 1165825,
-      "subs": 243000,
-      "ratio": 4.8,
-      "age_days": 1640,
-      "seconds": 559,
+      "title": "⭐ Why Stars Twinkle and Planets Don’t! | Space Facts for Kids",
+      "channel": "Toy Time Town",
+      "views": 852681,
+      "subs": 312000,
+      "ratio": 2.7,
+      "age_days": 1523,
+      "seconds": 331,
       "tags": [
-       "surya grahan aur Chandra grahan kab lagta hai",
-       "surya grahan aur Chandra grahan kaise lagta hai",
-       "surya grahan aur Chandra grahan kyon lagta hai",
-       "Chand hamen Chhota bada kyon dikhai deta hai",
-       "Chand Chhota bada kyon hota hai",
-       "amavasya ka Chand kaisa hota hai aur Purnima ka Chand kaisa hota hai"
+       "The Sun",
+       "planets for kids",
+       "stars for kids",
+       "do stars twinkle",
+       "space for kids",
+       "planet video for kids"
       ]
      },
      {
-      "title": "EP-1416- सबसे बड़ा ख़ुलासा: चाँद उल्टा क्यों दिखाई दे रहा है? देखिये वीडियो | The Barni Show",
-      "channel": "Barni Studio",
-      "views": 33441,
-      "subs": 957000,
-      "ratio": 0.0,
-      "age_days": 2437,
-      "seconds": 317,
-      "tags": []
+      "title": "Neil deGrasse Tyson Explains Why Stars Twinkle",
+      "channel": "StarTalk",
+      "views": 610482,
+      "subs": 6060000,
+      "ratio": 0.1,
+      "age_days": 2239,
+      "seconds": 1208,
+      "tags": [
+       "startalk",
+       "star talk",
+       "startalk radio",
+       "neil degrasse tyson",
+       "neil tyson",
+       "science"
+      ]
      },
      {
-      "title": "चांद छोटा बड़ा कैसे होता है? सूर्यग्रहण और चंद्रग्रहण कैसे लगता है? Why The Moon Is Small",
-      "channel": "Factonic Tv Hindi",
-      "views": 6146,
-      "subs": 31900,
-      "ratio": 0.2,
-      "age_days": 272,
-      "seconds": 593,
+      "title": "Why Do Stars Twinkle?",
+      "channel": "SciShow",
+      "views": 469208,
+      "subs": 8430000,
+      "ratio": 0.1,
+      "age_days": 4592,
+      "seconds": 153,
       "tags": [
-       "amavasya",
-       "amavasya and purnima",
+       "stars",
+       "twinkling",
        "astronomy",
-       "astronomy explained",
-       "chandra grahan",
-       "chandragrahan 2026"
+       "space science",
+       "observations",
+       "scintillation"
       ]
      },
      {
-      "title": "चांद कब और कैसे बना? ओर ये छोटा बड़ा क्यों होता है ?\nWhen and how did the moon make?",
-      "channel": "Abhishek Sen Vlogs",
-      "views": 5499,
-      "subs": 161,
-      "ratio": 5.5,
-      "age_days": 2688,
-      "seconds": 233,
-      "tags": []
+      "title": "Why do stars twinkle (but planets don't)? | Human eye & colourful world | Khan Academy",
+      "channel": "Khan Academy India - English",
+      "views": 159270,
+      "subs": 622000,
+      "ratio": 0.3,
+      "age_days": 3002,
+      "seconds": 462,
+      "tags": [
+       "Online learning",
+       "Online lesson",
+       "Khan academy",
+       "India science",
+       "Study material",
+       "CBSE"
+      ]
      },
      {
-      "title": "Super Moon में चांद बड़ा क्यों दिखता है ? 30 अगस्त को इस महीने में दोबारा दिखेगा सुपरमून | #tv9d",
-      "channel": "TV9 Bharatvarsh",
-      "views": 1655,
-      "subs": 27400000,
-      "ratio": 0.0,
-      "age_days": 1214,
-      "seconds": 191,
+      "title": "Why do stars twinkle, but planets don’t?",
+      "channel": "Science For Us",
+      "views": 30633,
+      "subs": 551,
+      "ratio": 30.6,
+      "age_days": 2345,
+      "seconds": 92,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "why do stars twinkle": {
+   "suggest": [
+    {
+     "phrase": "why do stars twinkle but planets don't",
+     "score": 4.25
+    },
+    {
+     "phrase": "why do stars twinkle class 10 short answer",
+     "score": 3.12
+    },
+    {
+     "phrase": "why do stars twinkle in the sky",
+     "score": 2.95
+    },
+    {
+     "phrase": "why do stars twinkle and planets don't",
+     "score": 2.35
+    },
+    {
+     "phrase": "why do stars twinkle class 10th",
+     "score": 2.1
+    },
+    {
+     "phrase": "why do stars twinkle at night",
+     "score": 1.7
+    },
+    {
+     "phrase": "why do stars twinkle and planets do not",
+     "score": 1.5
+    },
+    {
+     "phrase": "why do stars twinkle short answer",
+     "score": 1.2
+    },
+    {
+     "phrase": "why do the stars twinkle",
+     "score": 1.2
+    },
+    {
+     "phrase": "why do stars twinkle class 10",
+     "score": 1.14
+    },
+    {
+     "phrase": "how do stars twinkle",
+     "score": 1.0
+    },
+    {
+     "phrase": "what do stars twinkle",
+     "score": 1.0
+    },
+    {
+     "phrase": "why do stars twinkle but planets do not",
+     "score": 0.94
+    },
+    {
+     "phrase": "why does stars twinkle",
+     "score": 0.87
+    },
+    {
+     "phrase": "why stars are twinkling",
+     "score": 0.84
+    },
+    {
+     "phrase": "why do stars shine at night",
+     "score": 0.75
+    },
+    {
+     "phrase": "why stars twinkle and planets do not class 10",
+     "score": 0.39
+    },
+    {
+     "phrase": "why do the stars shine so bright in the sky",
+     "score": 0.33
+    },
+    {
+     "phrase": "why do some stars twinkle",
+     "score": 0.25
+    },
+    {
+     "phrase": "why the stars twinkle",
+     "score": 0.17
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 329,
+    "share_shorts": 0.0,
+    "share_questions": 0.8,
+    "median_title_chars": 56,
+    "recurring_words": [
+     "twinkle",
+     "stars",
+     "planets",
+     "refraction",
+     "don't"
+    ],
+    "common_tags": [
+     "stars",
+     "why do stars twinkle",
+     "science",
+     "why stars twinkle",
+     "animation",
+     "online learning",
+     "online lesson",
+     "khan academy"
+    ],
+    "outliers": [],
+    "top_by_views": [
+     {
+      "title": "Why do stars twinkle (but planets don't)? (Hindi) | Human eye | Physics | Khan Academy",
+      "channel": "Khan Academy India",
+      "views": 765196,
+      "subs": 769000,
+      "ratio": 1.0,
+      "age_days": 2918,
+      "seconds": 381,
       "tags": [
-       "tv9 bharatvarsh",
-       "hindi news",
-       "latest news",
-       "tv9 bharatvarsh news",
-       "tv9",
-       "live hindi news"
+       "Online learning",
+       "Online lesson",
+       "Khan Academy",
+       "India science",
+       "Study material",
+       "Hindi"
+      ]
+     },
+     {
+      "title": "Neil deGrasse Tyson Explains Why Stars Twinkle",
+      "channel": "StarTalk",
+      "views": 610482,
+      "subs": 6060000,
+      "ratio": 0.1,
+      "age_days": 2239,
+      "seconds": 1208,
+      "tags": [
+       "startalk",
+       "star talk",
+       "startalk radio",
+       "neil degrasse tyson",
+       "neil tyson",
+       "science"
+      ]
+     },
+     {
+      "title": "Why Do Stars Twinkle?",
+      "channel": "SciShow",
+      "views": 469211,
+      "subs": 8430000,
+      "ratio": 0.1,
+      "age_days": 4592,
+      "seconds": 153,
+      "tags": [
+       "stars",
+       "twinkling",
+       "astronomy",
+       "space science",
+       "observations",
+       "scintillation"
+      ]
+     },
+     {
+      "title": "Atmospheric Refraction - Why do stars twinkle? | #aumsum #kids #science #education #children",
+      "channel": "It's AumSum Time",
+      "views": 372570,
+      "subs": 4810000,
+      "ratio": 0.1,
+      "age_days": 3358,
+      "seconds": 66,
+      "tags": [
+       "smart learning for all",
+       "animation",
+       "teacher",
+       "student",
+       "school",
+       "lesson"
+      ]
+     },
+     {
+      "title": "Refraction of Light Class 10 SSC - Why do stars twinkle? | Twinkling of Stars",
+      "channel": "LearnFatafat",
+      "views": 284597,
+      "subs": 212000,
+      "ratio": 1.3,
+      "age_days": 2624,
+      "seconds": 229,
+      "tags": [
+       "Refraction of Light Class 10 SSC",
+       "Twinkling of Stars",
+       "Why do stars twinkle",
+       "learnfatafat",
+       "class 10 science",
+       "refraction"
       ]
      }
     ]
    }
   },
-  "क्या चमगादड़ अंधे होते हैं": {
+  "why dont planets twinkle": {
    "suggest": [
     {
-     "phrase": "चमगादड़ आने से क्या होता है",
-     "score": 17.15
+     "phrase": "why don't planets twinkle",
+     "score": 4.0
     },
     {
-     "phrase": "चमगादड़ से क्या होता है",
-     "score": 14.08
+     "phrase": "why planets do not twinkle class 10",
+     "score": 1.0
     },
     {
-     "phrase": "चमगादड़ कहां रहते हैं",
-     "score": 6.23
-    },
-    {
-     "phrase": "चमगादड़ का रहस्य",
-     "score": 5.57
-    },
-    {
-     "phrase": "चमगादड़ का घर में आना शुभ होता है या अशुभ",
-     "score": 3.57
-    },
-    {
-     "phrase": "चमगादड़ के घर में आने से क्या होता है",
-     "score": 3.03
-    },
-    {
-     "phrase": "चमगादड़ का घर में आना कैसा है",
-     "score": 1.03
-    },
-    {
-     "phrase": "चमगादड़ का घर में आना शुभ या अशुभ",
-     "score": 0.9
-    },
-    {
-     "phrase": "चमगादड़ कैसी रहती है",
-     "score": 0.7
-    },
-    {
-     "phrase": "चमगादड़ किसे कहते हैं",
-     "score": 0.67
-    },
-    {
-     "phrase": "चमगादड़ का घर में आना शुभ है या अशुभ",
-     "score": 0.65
-    },
-    {
-     "phrase": "चमगादड़ के बारे में जानकारी",
-     "score": 0.6
-    },
-    {
-     "phrase": "चमगादड़ किस काम में आता है",
-     "score": 0.58
-    },
-    {
-     "phrase": "चमगादड़ घर में आने से क्या होता है",
+     "phrase": "why don't planets twinkle class 10",
      "score": 0.5
     },
     {
-     "phrase": "चमगादड़ किस काम में आती है",
-     "score": 0.45
+     "phrase": "why don't the planets twinkle",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 147,
+    "share_shorts": 0.07,
+    "share_questions": 0.73,
+    "median_title_chars": 61,
+    "recurring_words": [
+     "twinkle",
+     "stars",
+     "planets",
+     "don't",
+     "space",
+     "kids",
+     "science",
+     "explained"
+    ],
+    "common_tags": [
+     "planets for kids",
+     "astronomy for kids",
+     "stars for kids",
+     "space for kids",
+     "why do stars twinkle",
+     "space science for kids",
+     "science for kids"
+    ],
+    "outliers": [
+     {
+      "title": "Why do stars twinkle, but planets don’t?",
+      "channel": "Science For Us",
+      "views": 30633,
+      "subs": 551,
+      "ratio": 30.6,
+      "age_days": 2345,
+      "seconds": 92,
+      "tags": []
+     },
+     {
+      "title": "Why don't planets twinkle? A simulation of a twinkling star.",
+      "channel": "TheHue's SciTech",
+      "views": 20425,
+      "subs": 3610,
+      "ratio": 5.7,
+      "age_days": 4797,
+      "seconds": 84,
+      "tags": [
+       "Star (Taxonomy Subject)"
+      ]
+     },
+     {
+      "title": "⭐ Why Stars Twinkle and Planets Don’t! | Space Facts for Kids",
+      "channel": "Toy Time Town",
+      "views": 852689,
+      "subs": 312000,
+      "ratio": 2.7,
+      "age_days": 1523,
+      "seconds": 331,
+      "tags": [
+       "The Sun",
+       "planets for kids",
+       "stars for kids",
+       "do stars twinkle",
+       "space for kids",
+       "planet video for kids"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "⭐ Why Stars Twinkle and Planets Don’t! | Space Facts for Kids",
+      "channel": "Toy Time Town",
+      "views": 852689,
+      "subs": 312000,
+      "ratio": 2.7,
+      "age_days": 1523,
+      "seconds": 331,
+      "tags": [
+       "The Sun",
+       "planets for kids",
+       "stars for kids",
+       "do stars twinkle",
+       "space for kids",
+       "planet video for kids"
+      ]
+     },
+     {
+      "title": "Neil deGrasse Tyson Explains Why Stars Twinkle",
+      "channel": "StarTalk",
+      "views": 610480,
+      "subs": 6060000,
+      "ratio": 0.1,
+      "age_days": 2239,
+      "seconds": 1208,
+      "tags": [
+       "startalk",
+       "star talk",
+       "startalk radio",
+       "neil degrasse tyson",
+       "neil tyson",
+       "science"
+      ]
+     },
+     {
+      "title": "Atmospheric Refraction - Why do stars twinkle? | #aumsum #kids #science #education #children",
+      "channel": "It's AumSum Time",
+      "views": 372572,
+      "subs": 4810000,
+      "ratio": 0.1,
+      "age_days": 3358,
+      "seconds": 66,
+      "tags": [
+       "smart learning for all",
+       "animation",
+       "teacher",
+       "student",
+       "school",
+       "lesson"
+      ]
+     },
+     {
+      "title": "Why do stars twinkle (but planets don't)? | Human eye & colourful world | Khan Academy",
+      "channel": "Khan Academy India - English",
+      "views": 159271,
+      "subs": 622000,
+      "ratio": 0.3,
+      "age_days": 3002,
+      "seconds": 462,
+      "tags": [
+       "Online learning",
+       "Online lesson",
+       "Khan academy",
+       "India science",
+       "Study material",
+       "CBSE"
+      ]
+     },
+     {
+      "title": "Why do stars twinkle, but planets don’t?",
+      "channel": "Science For Us",
+      "views": 30633,
+      "subs": 551,
+      "ratio": 30.6,
+      "age_days": 2345,
+      "seconds": 92,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "is the tongue map real": {
+   "suggest": [
+    {
+     "phrase": "is moon split real",
+     "score": 1.0
     },
     {
-     "phrase": "घर में चमगादड़ होने से क्या होता है",
+     "phrase": "how to see real map",
+     "score": 1.0
+    },
+    {
+     "phrase": "what is the tongue",
+     "score": 1.0
+    },
+    {
+     "phrase": "is the red moon real",
+     "score": 1.0
+    },
+    {
+     "phrase": "is the map wrong",
+     "score": 1.0
+    },
+    {
+     "phrase": "what is behind mount rushmore",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 352,
+    "share_shorts": 0.0,
+    "share_questions": 0.13,
+    "median_title_chars": 56,
+    "recurring_words": [
+     "tongue",
+     "taste",
+     "your",
+     "myth",
+     "wrong"
+    ],
+    "common_tags": [
+     "taste buds",
+     "tongue taste map",
+     "tongue map myth",
+     "tongue map",
+     "umami",
+     "myth busting",
+     "science explained",
+     "taste"
+    ],
+    "outliers": [],
+    "top_by_views": [
+     {
+      "title": "How Do We Taste our Food? | The Sense of Taste | What Are Taste Buds? | The Dr. Binocs Show",
+      "channel": "Peekaboo Kidz",
+      "views": 1154209,
+      "subs": 7960000,
+      "ratio": 0.1,
+      "age_days": 746,
+      "seconds": 376,
+      "tags": [
+       "how do we taste our food",
+       "sense of taste",
+       "what are taste buds",
+       "dr binocs show",
+       "how we taste food",
+       "how do we taste"
+      ]
+     },
+     {
+      "title": "Things You Didn't Know About the Tongue",
+      "channel": "Institute of Human Anatomy",
+      "views": 112993,
+      "subs": 8960000,
+      "ratio": 0.0,
+      "age_days": 1486,
+      "seconds": 746,
+      "tags": [
+       "anatomy",
+       "anatomy of the tongue",
+       "tongue anatomy",
+       "taste",
+       "taste buds",
+       "muscle"
+      ]
+     },
+     {
+      "title": "How Your Tongue Tastes Food",
+      "channel": "The Brain Maze",
+      "views": 85974,
+      "subs": 448000,
+      "ratio": 0.2,
+      "age_days": 23,
+      "seconds": 178,
+      "tags": [
+       "Science",
+       "Medicine",
+       "tongue",
+       "taste",
+       "food"
+      ]
+     },
+     {
+      "title": "The Tongue Map Myth: Everyone Got This Wrong",
+      "channel": "Rebels Real Facts",
+      "views": 1443,
+      "subs": 383,
+      "ratio": 1.4,
+      "age_days": 178,
+      "seconds": 169,
+      "tags": []
+     },
+     {
+      "title": "The Tongue Map - The Poster That Was Wrong",
+      "channel": "Mythium Loom",
+      "views": 152,
+      "subs": 232,
+      "ratio": 0.2,
+      "age_days": 109,
+      "seconds": 766,
+      "tags": [
+       "myth",
+       "mythology",
+       "greek mythology",
+       "myths",
+       "myth busting",
+       "debunked"
+      ]
+     }
+    ]
+   }
+  },
+  "tongue map myth": {
+   "suggest": [
+    {
+     "phrase": "tongue taste map",
+     "score": 6.42
+    },
+    {
+     "phrase": "tongue map",
+     "score": 5.33
+    },
+    {
+     "phrase": "tongue tricks clover",
+     "score": 4.67
+    },
+    {
+     "phrase": "how tongue is swallowed",
+     "score": 2.0
+    },
+    {
+     "phrase": "normal rare unique tongue",
+     "score": 2.0
+    },
+    {
+     "phrase": "tongue attack",
+     "score": 1.33
+    },
+    {
+     "phrase": "why tongue is white",
+     "score": 1.0
+    },
+    {
+     "phrase": "how rare is your tongue",
+     "score": 1.0
+    },
+    {
+     "phrase": "myth in human culture",
+     "score": 1.0
+    },
+    {
+     "phrase": "tongue in the mind",
+     "score": 0.83
+    },
+    {
+     "phrase": "tongue jtoh",
+     "score": 0.83
+    },
+    {
+     "phrase": "how to clover tongue",
+     "score": 0.5
+    },
+    {
+     "phrase": "why tongue is cracked",
+     "score": 0.5
+    },
+    {
+     "phrase": "what tongue",
+     "score": 0.5
+    },
+    {
+     "phrase": "can you can a can tongue twister",
+     "score": 0.5
+    },
+    {
+     "phrase": "does tongue scraping work",
+     "score": 0.5
+    },
+    {
+     "phrase": "a tongue under a microscope",
+     "score": 0.5
+    },
+    {
+     "phrase": "myth in a tower",
+     "score": 0.5
+    },
+    {
+     "phrase": "tongue bug",
      "score": 0.33
     },
     {
-     "phrase": "चमगादड़ कैसा रहता है",
-     "score": 0.2
+     "phrase": "myth mythology",
+     "score": 0.33
+    },
+    {
+     "phrase": "what makes your tongue go white",
+     "score": 0.25
+    },
+    {
+     "phrase": "tongue clover",
+     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 14,
-    "median_seconds": 218,
+    "median_seconds": 173,
     "share_shorts": 0.07,
-    "share_questions": 0.36,
-    "median_title_chars": 77,
+    "share_questions": 0.07,
+    "median_title_chars": 33,
     "recurring_words": [
-     "life",
-     "cycle",
-     "chamgadar",
-     "facts",
-     "hindi",
-     "video",
-     "bats"
+     "tongue",
+     "myth",
+     "wrong",
+     "school",
+     "your"
     ],
     "common_tags": [
-     "bats",
-     "bat life cycle video",
-     "life cycle bat",
-     "life cycle of a bat",
-     "bat facts",
-     "bat"
+     "tongue map",
+     "taste buds",
+     "taste",
+     "facts",
+     "tongue taste map"
     ],
-    "outliers": [
-     {
-      "title": "Chamgadar/bat bird life information true facts by Hazrat Ali (as) in urdu/hindi",
-      "channel": "Qadeer Irshad Khan",
-      "views": 416979,
-      "subs": 12600,
-      "ratio": 33.1,
-      "age_days": 2802,
-      "seconds": 266,
-      "tags": [
-       "bat",
-       "chamgadar",
-       "bats",
-       "bat bird",
-       "bat bird information",
-       "chamgadar ka ghosla"
-      ]
-     },
-     {
-      "title": "रात में ही क्यों निकलता है चमगादड़? ll Why do bats fly during the night only?",
-      "channel": "Gyan Ganga Barmer",
-      "views": 6287,
-      "subs": 517,
-      "ratio": 6.3,
-      "age_days": 1222,
-      "seconds": 125,
-      "tags": [
-       "#Why_do_bats_fly_during_the_night_only",
-       "#Whydobatsflyduringthenightonly",
-       "#रात_में_ही_क्यों_निकलता_है_चमगादड़",
-       "#रातमेंहीक्योंनिकलताहैचमगादड़"
-      ]
-     },
-     {
-      "title": "चमगादड़ का जीवन चक्र | Bat Life Cycle Video | Life Cycle Of Bat | Chamgadar Kaise Paida Hota Hai",
-      "channel": "Describe Wild ",
-      "views": 2499,
-      "subs": 216,
-      "ratio": 2.5,
-      "age_days": 1013,
-      "seconds": 151,
-      "tags": [
-       "Describe wild",
-       "Bat Life Cycle Video",
-       "Bats",
-       "life cycle bat",
-       "life cycle of a bat",
-       "chamgadar ka janm"
-      ]
-     }
-    ],
+    "outliers": [],
     "top_by_views": [
      {
-      "title": "चमगादड़ का जीवन चक्र | Bat Life Cycle Video | Life Cycle Of Bat  | Chamgadar Kaise Paida Hota Hai",
-      "channel": "Scientific Punya",
-      "views": 438595,
-      "subs": 299000,
-      "ratio": 1.5,
-      "age_days": 1694,
-      "seconds": 304,
-      "tags": [
-       "Bat Life Cycle Video",
-       "Life Cycle Of Bat In Hindi",
-       "life cycle bat",
-       "life cycle of a bat",
-       "life cycle of a bat real video",
-       "life cycle of a bat in hindi"
-      ]
-     },
-     {
-      "title": "Chamgadar/bat bird life information true facts by Hazrat Ali (as) in urdu/hindi",
-      "channel": "Qadeer Irshad Khan",
-      "views": 416979,
-      "subs": 12600,
-      "ratio": 33.1,
-      "age_days": 2802,
-      "seconds": 266,
-      "tags": [
-       "bat",
-       "chamgadar",
-       "bats",
-       "bat bird",
-       "bat bird information",
-       "chamgadar ka ghosla"
-      ]
-     },
-     {
-      "title": "Bat Facts। जानिए कारण कि आखिर पेड़ पर उल्टा क्यों लटकते हैं चमगादड़",
-      "channel": "AUV",
-      "views": 111759,
-      "subs": 205000,
-      "ratio": 0.5,
-      "age_days": 2240,
-      "seconds": 214,
-      "tags": [
-       "amar ujala videos",
-       "hindi news",
-       "latest news",
-       "news today",
-       "bats",
-       "bats are blind"
-      ]
-     },
-     {
-      "title": "चमगादड़ों के बारे में 22 रोचक तथ्य || Interesting facts about bat in Hindi ||",
-      "channel": "Knock Knock",
-      "views": 70771,
-      "subs": 99100,
-      "ratio": 0.7,
-      "age_days": 1998,
-      "seconds": 301,
-      "tags": [
-       "Bat facts",
-       "Chamgadad facts",
-       "Chamgadar facts",
-       "Amazing facts of bat",
-       "Interesting facts of bat",
-       "Unknown facts of bat in Hindi"
-      ]
-     },
-     {
-      "title": "हर ओर प्रकाश से परेशान चमगादड़ [Nocturnal Creatures like Bats facing Light Pollution]",
-      "channel": "DW हिन्दी",
-      "views": 20761,
-      "subs": 4990000,
+      "title": "Why This Taste Map Is Wrong | WIRED",
+      "channel": "WIRED",
+      "views": 138678,
+      "subs": 13000000,
       "ratio": 0.0,
-      "age_days": 2041,
-      "seconds": 364,
+      "age_days": 2437,
+      "seconds": 531,
       "tags": [
-       "Bats",
-       "Light Pollution",
-       "प्रकाश",
-       "चमगादड़"
+       "taste map",
+       "monell chemical senses center",
+       "tasting",
+       "salty taste",
+       "sour tatse",
+       "sour taste"
+      ]
+     },
+     {
+      "title": "Debunking Tongue Maps",
+      "channel": "Demystifying Medicine McMaster",
+      "views": 5597,
+      "subs": 178000,
+      "ratio": 0.0,
+      "age_days": 3165,
+      "seconds": 205,
+      "tags": [
+       "taste",
+       "tongue",
+       "taste buds",
+       "sweet",
+       "salty",
+       "sour"
+      ]
+     },
+     {
+      "title": "The Tongue Map is a Myth",
+      "channel": "University of Florida",
+      "views": 4410,
+      "subs": 15200,
+      "ratio": 0.3,
+      "age_days": 3122,
+      "seconds": 81,
+      "tags": [
+       "tongue map",
+       "wrong",
+       "myth",
+       "taste",
+       "flavor",
+       "Steven Munger"
+      ]
+     },
+     {
+      "title": "The Tongue Map Myth: Everyone Got This Wrong",
+      "channel": "Rebels Real Facts",
+      "views": 1443,
+      "subs": 383,
+      "ratio": 1.4,
+      "age_days": 178,
+      "seconds": 169,
+      "tags": []
+     },
+     {
+      "title": "Remember The Tongue Map? It’s Totally Wrong",
+      "channel": "Karen MacNeil",
+      "views": 581,
+      "subs": 3630,
+      "ratio": 0.2,
+      "age_days": 4373,
+      "seconds": 107,
+      "tags": [
+       "Wine",
+       "Tongue Map",
+       "Karen MacNeil",
+       "The Wine Bible",
+       "Wine for beginners",
+       "Wine lovers"
       ]
      }
     ]
    }
   },
-  "खुद को गुदगुदी क्यों नहीं होती": {
-   "suggest": [],
+  "different parts of tongue taste different things": {
+   "suggest": [
+    {
+     "phrase": "different taste of tongue",
+     "score": 15.17
+    },
+    {
+     "phrase": "parts of the tongue taste",
+     "score": 11.17
+    },
+    {
+     "phrase": "different taste in mouth",
+     "score": 9.5
+    },
+    {
+     "phrase": "how does the tongue taste",
+     "score": 8.03
+    },
+    {
+     "phrase": "different parts of tongue",
+     "score": 4.87
+    },
+    {
+     "phrase": "how does a tongue work",
+     "score": 1.0
+    },
+    {
+     "phrase": "how does the human tongue work",
+     "score": 0.33
+    },
+    {
+     "phrase": "tongue taste parts",
+     "score": 0.25
+    }
+   ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 346,
+    "median_seconds": 233,
     "share_shorts": 0.0,
-    "share_questions": 0.93,
-    "median_title_chars": 71,
+    "share_questions": 0.4,
+    "median_title_chars": 58,
     "recurring_words": [
-     "science",
-     "tickling",
-     "tickle",
-     "can't",
-     "yourself"
+     "taste",
+     "tongue",
+     "kids",
+     "sense",
+     "what",
+     "anatomy",
+     "your",
+     "parts",
+     "science"
     ],
     "common_tags": [
-     "newsbook",
-     "shubhankar mishra",
-     "गुदगुदी क्यों नहीं होती",
-     "खुद को गुदगुदी क्यों नहीं",
-     "why cant you tickle yourself",
-     "facts in hindi"
+     "science",
+     "taste",
+     "brain",
+     "how your tongue works"
     ],
     "outliers": [
      {
-      "title": "खुद को गुदगुदी क्यों नहीं होती? दिमाग का छुपा हुआ राज़ ! Shubhankar Mishra |  LifeBook |",
-      "channel": "LifeBook",
-      "views": 2685,
-      "subs": 1340,
-      "ratio": 2.0,
-      "age_days": 69,
-      "seconds": 347,
+      "title": "How Your Tongue Works",
+      "channel": "Nemours KidsHealth",
+      "views": 1928152,
+      "subs": 261000,
+      "ratio": 7.4,
+      "age_days": 4849,
+      "seconds": 302,
       "tags": [
-       "LifeBook",
-       "NewsBook",
-       "Shubhankar Mishra",
-       "LifeBook By Shubhankar",
-       "गुदगुदी क्यों नहीं होती",
-       "खुद को गुदगुदी क्यों नहीं"
+       "1966968196001",
+       "how the body works",
+       "body",
+       "cartoon",
+       "animation",
+       "youtube"
+      ]
+     },
+     {
+      "title": "Learn Sense of Taste for Kids | Sweet, Salty, Bitter, Sour & Umami | 5 Senses Video in English",
+      "channel": "Little Learners Kids",
+      "views": 19723,
+      "subs": 3770,
+      "ratio": 5.2,
+      "age_days": 428,
+      "seconds": 423,
+      "tags": [
+       "sense of taste for kids",
+       "5 senses for kids",
+       "learn taste in english",
+       "taste learning video for kids",
+       "sweet sour salty bitter umami explained",
+       "preschool science taste"
+      ]
+     },
+     {
+      "title": "Five Tastes | The Five Basic Tastes | Sense of Taste | Science Lesson for Kids",
+      "channel": "OnlineClass4Kids",
+      "views": 160914,
+      "subs": 31400,
+      "ratio": 5.1,
+      "age_days": 1588,
+      "seconds": 312,
+      "tags": [
+       "umami",
+       "five tastes",
+       "sour",
+       "sweet",
+       "salty",
+       "science"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "खुद को गुदगुदी क्यों नहीं होती? दिमाग का छुपा हुआ राज़ ! | Shubhankar Mishra",
-      "channel": "NewsBook",
-      "views": 41570,
-      "subs": 2430000,
-      "ratio": 0.0,
-      "age_days": 69,
-      "seconds": 346,
+      "title": "What Taste Could It Be? | EP93 | Bebefinn Nursery Rhymes | Sweet, Sour, Bitter, Salty!",
+      "channel": "Bebefinn - Nursery Rhymes & Kids Songs",
+      "views": 9570943,
+      "subs": 37500000,
+      "ratio": 0.3,
+      "age_days": 1222,
+      "seconds": 204,
       "tags": [
-       "NewsBook",
-       "Shubhankar Mishra",
-       "Shubhankar Mishra Official News Channel",
-       "News Book Official",
-       "गुदगुदी क्यों नहीं होती",
-       "खुद को गुदगुदी क्यों नहीं"
+       "babies",
+       "baby",
+       "baby shark",
+       "baby shark challenge",
+       "baby shark dance",
+       "baby shark sing along"
       ]
      },
      {
-      "title": "The Dark Reason Evolution Made Humans Ticklish (It Was Never Supposed To Be Funny).",
-      "channel": "Apefully",
-      "views": 20084,
-      "subs": 44100,
-      "ratio": 0.5,
-      "age_days": 24,
-      "seconds": 1354,
+      "title": "Taste & Smell: Crash Course Anatomy & Physiology #16",
+      "channel": "CrashCourse",
+      "views": 3006554,
+      "subs": 17300000,
+      "ratio": 0.2,
+      "age_days": 4236,
+      "seconds": 630,
       "tags": [
-       "why are humans ticklish",
-       "evolutionary purpose of tickling",
-       "why cant you tickle yourself",
-       "gargalesis vs knismesis",
-       "human evolution documentary",
-       "why do we laugh when tickled"
+       "John Green",
+       "Hank Green",
+       "vlogbrothers",
+       "Crash Course",
+       "crashcourse",
+       "Odor"
       ]
      },
      {
-      "title": "खुद को गुदगुदी लगाने पर हंसी क्यों नहीं आती? Why can't You Tickle Yourself?| Health Live",
-      "channel": "Health LIVE",
-      "views": 12457,
-      "subs": 120000,
+      "title": "How Your Tongue Works",
+      "channel": "Nemours KidsHealth",
+      "views": 1928152,
+      "subs": 261000,
+      "ratio": 7.4,
+      "age_days": 4849,
+      "seconds": 302,
+      "tags": [
+       "1966968196001",
+       "how the body works",
+       "body",
+       "cartoon",
+       "animation",
+       "youtube"
+      ]
+     },
+     {
+      "title": "How Your Tongue Works? - The Dr. Binocs Show | Best Learning Videos For Kids | Peekaboo Kidz",
+      "channel": "Peekaboo Kidz",
+      "views": 1254399,
+      "subs": 7960000,
+      "ratio": 0.2,
+      "age_days": 2937,
+      "seconds": 306,
+      "tags": [
+       "How Your Tongue Works",
+       "how your tongue works",
+       "how do we get taste",
+       "peekaboo",
+       "peekaboo kids",
+       "how your nose works"
+      ]
+     },
+     {
+      "title": "How Do We Taste our Food? | The Sense of Taste | What Are Taste Buds? | The Dr. Binocs Show",
+      "channel": "Peekaboo Kidz",
+      "views": 1154200,
+      "subs": 7960000,
       "ratio": 0.1,
-      "age_days": 1353,
-      "seconds": 103,
+      "age_days": 746,
+      "seconds": 376,
       "tags": [
-       "HealthLive",
-       "ABPHealthLive",
-       "HelthLive",
-       "HalthLive",
-       "ABPLive",
-       "ABPNews"
-      ]
-     },
-     {
-      "title": "खुद को गुदगुदी क्यों नहीं होती? दिमाग का छुपा हुआ राज़ ! Shubhankar Mishra |  LifeBook |",
-      "channel": "LifeBook",
-      "views": 2685,
-      "subs": 1340,
-      "ratio": 2.0,
-      "age_days": 69,
-      "seconds": 347,
-      "tags": [
-       "LifeBook",
-       "NewsBook",
-       "Shubhankar Mishra",
-       "LifeBook By Shubhankar",
-       "गुदगुदी क्यों नहीं होती",
-       "खुद को गुदगुदी क्यों नहीं"
-      ]
-     },
-     {
-      "title": "अपने हाथ से गुदगुदी क्यों नहीं होती ? Why can't you tickle yourself?",
-      "channel": "Dhinchak khabare",
-      "views": 676,
-      "subs": 283000,
-      "ratio": 0.0,
-      "age_days": 2031,
-      "seconds": 86,
-      "tags": [
-       "Why can't you tickle yourself?",
-       "Why are people ticklis",
-       "Why don't we feel tickles",
-       "अपने हाथ से गुदगुदी क्यों नहीं होती ?",
-       "amazing facts",
-       "facts in hindi"
+       "how do we taste our food",
+       "sense of taste",
+       "what are taste buds",
+       "dr binocs show",
+       "how we taste food",
+       "how do we taste"
       ]
      }
     ]
