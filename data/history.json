@@ -1358,15 +1358,51 @@
         "file": "2026-12-01_en.mp4",
         "engine": "lineart",
         "saved_to": "videos/2026-12-01/lineart_en.mp4",
-        "queued": "videos/unpublished/2026-12-01_short_en",
-        "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domai"
+        "queued": false,
+        "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domai",
+        "video_id": "x_FNAqPZCiw"
       },
       "hi": {
         "file": "2026-12-01_hi.mp4",
         "engine": "lineart",
         "saved_to": "videos/2026-12-01/lineart_hi.mp4",
-        "queued": "videos/unpublished/2026-12-01_short_hi",
-        "error": "daily upload limit already reached in this run"
+        "queued": false,
+        "error": "daily upload limit already reached in this run",
+        "video_id": "TfYyiSI3Ols"
+      }
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "niche": "Space & Universe",
+    "topic": "Why do stars twinkle but planets don't?",
+    "mood": "inspiring",
+    "cluster": "Sky mysteries",
+    "follow_ups": [
+      "Why does the Moon look bigger on the horizon?",
+      "What colour is the sky on Mars?",
+      "Why is space black?"
+    ],
+    "next_video": "Why does the Moon look bigger on the horizon?",
+    "gate_score": 80,
+    "thumbnail_text": "Star vs planet",
+    "format_test": "curiosity",
+    "videos": {
+      "en": {
+        "file": "2026-12-01_en.mp4",
+        "saved_to": "videos/2026-12-01/en.mp4",
+        "answer_scene": 3,
+        "answer_at": 15.25,
+        "duration": 33.89,
+        "video_id": "wh2ua4VqMWs"
+      },
+      "hi": {
+        "file": "2026-12-01_hi.mp4",
+        "saved_to": "videos/2026-12-01/hi.mp4",
+        "answer_scene": 3,
+        "answer_at": 15.71,
+        "duration": 36.82,
+        "video_id": "D_tILVfUn58"
       }
     }
   }
