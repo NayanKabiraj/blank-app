@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/videoexpress-api-probe]
-    paths: [tools/videoexpress/api_probe.py, .github/workflows/videoexpress-api-probe.yml]
+    paths: [tools/videoexpress/api_probe.py, tools/videoexpress/api_docs.py, .github/workflows/videoexpress-api-probe.yml]
 permissions:
   contents: read
 jobs:
@@ -14,6 +14,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q requests
+      - name: API docs (public)
+        run: python tools/videoexpress/api_docs.py
       - name: Probe
         env:
           VIDEOEXPRESS_API_KEY: ${{ secrets.VIDEOEXPRESS_API_KEY }}
