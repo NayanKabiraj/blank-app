@@ -1,43 +1,43 @@
 {
-  "niche": "How Tech Works",
-  "topic": "How do noise-cancelling headphones make silence?",
-  "research_summary": "Candidates: (1) How noise-cancelling headphones make silence - tech family, an object the viewer owns, a test they do now 82; (2) Why does a microwave heat food unevenly 66; (3) How does a QR code work 62. Titles: 'How Do Noise-Cancelling Headphones Work? Silence Trick' 43/50; 'Headphones Fight Sound With Sound' 41; 'How Headphones Make Silence' 38. Thumbnails: two waves, one flipped, a flat line between them. Hooks: A) 'Noise-cancelling headphones make silence by adding sound. How?' (pick: paradox, 9 words) B) 'Your headphones are secretly playing the noise backwards.' C) 'Silence is not the absence of sound here. It is sound plus its opposite.' Loops: primary = how can adding sound make silence; micro = what do the microphones hear, why not every sound; reversal = it works best on steady hum, voices leak; payoff = the viewer tests which sound fades first. Self-score 12/14. Claims: ANC headphones use microphones to pick up outside sound and play an inverted wave, destructive interference, that cancels it (Sonos blog 'How Do Noise-Cancelling Headphones Work'; Science Focus 'How do noise-cancelling headphones work?') VERIFIED. It works best on steady low-frequency noise such as engine hum, and less on sudden or fast-changing sounds like voices (Sonos blog; Dyson insights 'How do noise-cancelling headphones work'; HowStuffWorks 'How Noise-canceling Headphones Work') VERIFIED. Gap: seo-research 2 Dec: best autocomplete phrase 'how do active noise cancelling headphones work' (2.58) is in a tag and the title keeps 'How Do Noise-Cancelling Headphones Work'; outlier data NOT AVAILABLE (YouTube Data API blocked by the expired sign-in), so no outlier claim is made. Channel check: 2026-12-02: NOT AVAILABLE (the YouTube refresh token was rejected, invalid_grant, on 1 Dec 19:09 UTC; sign-in link shown to the owner). Last known (1 Dec): 48 subscribers, Shorts viewed ~38 %, long-form ~14 %, ~1 subscriber per 1,000 views; patterns brief n/a so slots follow the rotation: tech, mind+body (curiosity test arm 5/6), myth. Learning applied: payoff early, concrete object hook, viewer's own life, series promise in the first 20 s, question-led titles, questions every 2-3 scenes. Growth: lever = everyday-tech object with a self-test and the series promise 'Tech secrets'; policy check = settled physics, two sources, no health advice (hearing-protection warning not needed, the Short makes no safety claim).",
-  "mood": "upbeat",
-  "cluster": "Tech secrets",
+  "niche": "Brain & Psychology",
+  "topic": "Why does your voice sound different on recordings?",
+  "research_summary": "Candidates: (1) Why your voice sounds different on recordings - mind+body mechanism, everyday, the viewer tests it with a phone 85; (2) Why do we yawn when others yawn 60 (mechanism unsettled); (3) Why do you get goosebumps 66. Titles: 'Why Your Voice Sounds Different on Recordings' 44/50; 'Your Recorded Voice Is Not Wrong' 40; 'Why You Hate Your Own Voice' 39. Thumbnails: a head with a skull glow next to a phone speaker, big question mark. Hooks: A) 'Why does your voice sound so different on a recording?' (pick: the viewer's own life, 10 words, answer before 22 s) B) 'You have never heard your own voice. Not the way others do.' C) 'Your skull is secretly changing your voice.' Loops: primary = why the recording sounds like a stranger; micro = what are the two paths; reversal = the recording is how everyone else hears you; payoff = viewer records hello. Self-score 12/14. Claims: You hear your voice through the air and also through vibrations in your skull; the bone path boosts lower frequencies; a recording captures only the air path (Scientific American 'Why does my voice sound different?' with otologist Timothy Hullar; Popular Science 'Why your voice sounds weird on recordings' with audiologist Ben Hornsby) VERIFIED. Recordings tend to sound higher and thinner than the voice you hear in your head, and other people hear the air-conducted version (Popular Science; Scientific American) VERIFIED. Gap: seo-research 2 Dec: best autocomplete phrase 'why my voice sound different on recording' (7.87) and 'why does my voice sound different on recording' are in the title and first tag; outlier data NOT AVAILABLE (expired sign-in). Channel check: 2026-12-02: NOT AVAILABLE (the YouTube refresh token was rejected, invalid_grant, on 1 Dec 19:09 UTC; sign-in link shown to the owner). Last known (1 Dec): 48 subscribers, Shorts viewed ~38 %, long-form ~14 %, ~1 subscriber per 1,000 views; patterns brief n/a so slots follow the rotation: tech, mind+body (curiosity test arm 5/6), myth. Learning applied: payoff early, concrete object hook, viewer's own life, series promise in the first 20 s, question-led titles, questions every 2-3 scenes. Hooks: three variants A/B/C, pick A. Loops: primary open loop = why it sounds like a stranger; reversal = it is how everyone else hears you; payoff = test it yourself. Growth: lever = curiosity-test arm (25-40 s, answer before second 22) on a universal everyday question plus a pinned self-test comment; policy check = settled acoustics, two sources, no medical advice.",
+  "mood": "inspiring",
+  "cluster": "Mind & Body",
   "follow_ups": [
-    "Why does your phone slow down when it gets hot?",
-    "How does a QR code work?",
-    "How does a microwave heat food?"
+    "Why do you get goosebumps?",
+    "Why can't you remember being a baby?",
+    "Why do we dream?"
   ],
-  "gate_score": 82,
-  "format_test": "",
+  "gate_score": 85,
+  "format_test": "curiosity",
   "english": {
-    "title": "How Do Noise-Cancelling Headphones Work? Silence Trick",
-    "description": "Noise-cancelling headphones make silence by adding sound: tiny microphones hear the noise and play its exact opposite. See why steady hum fades first and voices leak. Part of our Tech secrets series. #Shorts #Tech #Headphones",
+    "title": "Why Your Voice Sounds Different on Recordings",
+    "description": "Your recorded voice sounds like a stranger because you hear yourself two ways, through the air and through your skull. See what a recording leaves out. Part of our Mind & Body series. #Shorts #Voice #Science",
     "tags": [
-      "how do active noise cancelling headphones work",
-      "noise cancelling headphones explained",
-      "how noise cancelling works",
-      "anti noise",
-      "tech explained",
-      "tech secrets"
+      "why does my voice sound different on recording",
+      "why my voice sound different on recording",
+      "voice sounds different recorded",
+      "bone conduction",
+      "body facts",
+      "mind and body"
     ],
-    "hook_text": "Adds sound",
-    "thumbnail_text": "Sound + opposite",
-    "thumbnail_question": "How does it make silence?",
-    "next_video": "Why does your phone get slower when it gets hot?",
-    "pinned_comment": "Which sound disappears first on your headphones: the hum or the voices?",
+    "hook_text": "It's not you",
+    "thumbnail_text": "Skull effect",
+    "thumbnail_question": "Why does it sound different?",
+    "next_video": "Why do you get goosebumps?",
+    "pinned_comment": "Record yourself saying hello. Does it sound like you, or a stranger?",
     "scenes": [
       {
-        "text": "Noise-cancelling headphones make silence by adding sound. How?",
-        "keyword": "silence",
+        "text": "Why does your voice sound so different on a recording?",
+        "keyword": "recording",
         "graphic": {
           "kind": "myth",
-          "headline": "Does it block sound?",
+          "headline": "Your real voice?",
           "caption": "",
           "items": [
-            "It blocks the noise",
-            "It adds more sound"
+            "What you hear",
+            "What they hear"
           ],
           "values": [],
           "answer": null,
@@ -45,33 +45,16 @@
         }
       },
       {
-        "text": "In this video you'll see the trick, the tiny microphones, and why bass fades first. Follow for more tech secrets.",
-        "keyword": "trick",
-        "graphic": {
-          "kind": "steps",
-          "headline": "The plan",
-          "caption": "",
-          "items": [
-            "The trick",
-            "The mics",
-            "Why bass first"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "Outside noise is a wave. Tiny microphones in the ear cups hear it.",
-        "keyword": "microphones",
+        "text": "You hear your own voice two ways. First, sound travels through the air.",
+        "keyword": "ways",
         "graphic": {
           "kind": "flow",
-          "headline": "Step 1: listen",
+          "headline": "Path 1: air",
           "caption": "",
           "items": [
-            "Noise",
-            "Mic hears",
-            "Chip reads"
+            "Mouth",
+            "Air",
+            "Ear"
           ],
           "values": [],
           "answer": null,
@@ -79,16 +62,16 @@
         }
       },
       {
-        "text": "Then the headphones play the exact opposite wave. A peak meets a dip, and the two cancel out.",
-        "keyword": "opposite",
+        "text": "Second, vibrations travel through your skull, which boosts the deep tones. A recording captures only the air part.",
+        "keyword": "skull",
         "graphic": {
           "kind": "build",
-          "headline": "Step 2: flip it",
+          "headline": "Path 2: skull",
           "caption": "",
           "items": [
-            "Noise wave",
-            "Opposite wave",
-            "= Silence"
+            "Air sound",
+            "+ Skull buzz",
+            "Deeper voice"
           ],
           "values": [],
           "answer": null,
@@ -96,15 +79,15 @@
         }
       },
       {
-        "text": "Why does it work best on steady low sounds, like an engine hum? Because they are easy to predict.",
-        "keyword": "engine",
+        "text": "That's why your voice sounds deeper inside your head than on playback.",
+        "keyword": "deeper",
         "graphic": {
           "kind": "compare",
-          "headline": "What cancels best",
+          "headline": "Bass you hear",
           "caption": "",
           "items": [
-            "Steady hum",
-            "Sudden bang"
+            "In your head",
+            "On a recording"
           ],
           "values": [
             5.0,
@@ -115,28 +98,28 @@
         }
       },
       {
-        "text": "Voices and sudden bangs change too fast, so more of them leak through.",
-        "keyword": "voices",
+        "text": "Everyone else only ever hears the air version. So the recording is how you really sound to them.",
+        "keyword": "everyone",
         "graphic": {
           "kind": "keyword",
-          "headline": "Fast sounds leak",
+          "headline": "What they hear",
           "caption": "",
           "items": [],
           "values": [],
           "answer": null,
-          "prop": "chip"
+          "prop": "phone"
         }
       },
       {
-        "text": "Next time you put them on, which sound fades first: the hum or the voices?",
-        "keyword": "fades",
+        "text": "Record yourself saying hello. Does it sound like you?",
+        "keyword": "hello",
         "graphic": {
           "kind": "chat",
-          "headline": "Your test",
+          "headline": "Try it",
           "caption": "",
           "items": [
-            "Which fades first?",
-            "The hum!"
+            "Say hello",
+            "That's me?!"
           ],
           "values": [],
           "answer": null,
@@ -144,36 +127,36 @@
         }
       }
     ],
-    "answer_scene": 0,
-    "animation_pack": "anc_waves_vox"
+    "answer_scene": 3,
+    "animation_pack": "voice_skull_vox"
   },
   "hindi": {
-    "title": "नॉइज़ कैंसलिंग हेडफ़ोन कैसे काम करते हैं? सन्नाटे की तरकीब",
-    "description": "नॉइज़-कैंसलिंग हेडफ़ोन आवाज़ जोड़कर सन्नाटा बनाते हैं: छोटे माइक्रोफ़ोन शोर सुनते हैं और उसकी ठीक उलटी तरंग बजाते हैं। देखिए घरघराहट पहले क्यों ग़ायब होती है और बातचीत क्यों रह जाती है। हमारी टेक राज़ सीरीज़ का हिस्सा। #Shorts #Tech #Headphones",
+    "title": "रिकॉर्डिंग में आपकी आवाज़ अलग क्यों लगती है?",
+    "description": "रिकॉर्ड की हुई आवाज़ किसी अजनबी जैसी इसलिए लगती है क्योंकि आप ख़ुद को दो तरह से सुनते हैं, हवा से और खोपड़ी से। देखिए रिकॉर्डिंग क्या छोड़ देती है। हमारी मन और शरीर सीरीज़ का हिस्सा। #Shorts #आवाज़ #विज्ञान",
     "tags": [
-      "नॉइज़ कैंसलिंग हेडफ़ोन कैसे काम करते हैं",
-      "noise cancelling headphones",
-      "एंटी नॉइज़",
-      "टेक समझिए",
-      "टेक राज़",
-      "how noise cancelling works"
+      "रिकॉर्डिंग में आवाज़ अलग क्यों लगती है",
+      "why does my voice sound different",
+      "रिकॉर्ड की आवाज़",
+      "बोन कंडक्शन",
+      "शरीर के तथ्य",
+      "मन और शरीर"
     ],
-    "hook_text": "आवाज़ जोड़ते हैं",
-    "thumbnail_text": "आवाज़ + उलटी",
-    "thumbnail_question": "सन्नाटा कैसे बनता है?",
-    "next_video": "गरम होने पर फ़ोन धीमा क्यों हो जाता है?",
-    "pinned_comment": "आपके हेडफ़ोन पर सबसे पहले कौन सी आवाज़ ग़ायब होती है: घरघराहट या बातचीत?",
+    "hook_text": "आप ग़लत नहीं",
+    "thumbnail_text": "खोपड़ी का असर",
+    "thumbnail_question": "आवाज़ अलग क्यों लगती है?",
+    "next_video": "रोंगटे क्यों खड़े होते हैं?",
+    "pinned_comment": "ख़ुद को हैलो बोलकर रिकॉर्ड कीजिए। क्या यह आपकी आवाज़ लगी या किसी अजनबी की?",
     "scenes": [
       {
-        "text": "नॉइज़-कैंसलिंग हेडफ़ोन आवाज़ रोकते नहीं, और आवाज़ जोड़कर सन्नाटा बनाते हैं। कैसे?",
-        "keyword": "सन्नाटा",
+        "text": "आपकी रिकॉर्ड की हुई आवाज़ इतनी अलग क्यों लगती है?",
+        "keyword": "अलग",
         "graphic": {
           "kind": "myth",
-          "headline": "क्या यह आवाज़ रोकता है?",
+          "headline": "आपकी असली आवाज़?",
           "caption": "",
           "items": [
-            "यह शोर रोकता है",
-            "यह और आवाज़ जोड़ता है"
+            "आप जो सुनते हैं",
+            "वे जो सुनते हैं"
           ],
           "values": [],
           "answer": null,
@@ -181,33 +164,16 @@
         }
       },
       {
-        "text": "इस वीडियो में आप तरकीब, माइक्रोफ़ोन और बास के पहले ग़ायब होने की वजह देखेंगे। और टेक राज़ के लिए फ़ॉलो कीजिए।",
-        "keyword": "तरकीब",
-        "graphic": {
-          "kind": "steps",
-          "headline": "योजना",
-          "caption": "",
-          "items": [
-            "तरकीब",
-            "माइक्रोफ़ोन",
-            "बास पहले क्यों"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "बाहर का शोर एक तरंग है। कप में लगे छोटे माइक्रोफ़ोन उसे सुन लेते हैं।",
-        "keyword": "माइक्रोफ़ोन",
+        "text": "आप आवाज़ दो रास्तों से सुनते हैं। पहला, हवा से।",
+        "keyword": "रास्तों",
         "graphic": {
           "kind": "flow",
-          "headline": "पहला क़दम: सुनना",
+          "headline": "रास्ता 1: हवा",
           "caption": "",
           "items": [
-            "शोर",
-            "माइक सुनता है",
-            "चिप पढ़ती है"
+            "मुँह",
+            "हवा",
+            "कान"
           ],
           "values": [],
           "answer": null,
@@ -215,16 +181,16 @@
         }
       },
       {
-        "text": "फिर हेडफ़ोन ठीक उलटी तरंग बजाते हैं। उभार और गड्ढा मिलते हैं, और दोनों कट जाते हैं।",
-        "keyword": "उलटी",
+        "text": "दूसरा, खोपड़ी से गुज़रते कंपन, जो गहरे सुर बढ़ा देते हैं। रिकॉर्डिंग सिर्फ़ हवा वाला हिस्सा पकड़ती है।",
+        "keyword": "खोपड़ी",
         "graphic": {
           "kind": "build",
-          "headline": "दूसरा क़दम: उलटना",
+          "headline": "रास्ता 2: खोपड़ी",
           "caption": "",
           "items": [
-            "शोर की तरंग",
-            "उलटी तरंग",
-            "= सन्नाटा"
+            "हवा की आवाज़",
+            "+ खोपड़ी का कंपन",
+            "भारी आवाज़"
           ],
           "values": [],
           "answer": null,
@@ -232,15 +198,15 @@
         }
       },
       {
-        "text": "यह लगातार गूँजती नीची आवाज़ों, जैसे इंजन की घरघराहट, पर सबसे अच्छा क्यों चलता है? क्योंकि उन्हें पहले से भाँपना आसान है।",
-        "keyword": "इंजन",
+        "text": "इसीलिए आपके सिर के अंदर आवाज़ रिकॉर्डिंग से ज़्यादा भारी लगती है।",
+        "keyword": "भारी",
         "graphic": {
           "kind": "compare",
-          "headline": "सबसे अच्छा किस पर",
+          "headline": "आपको मिलने वाला बास",
           "caption": "",
           "items": [
-            "लगातार घरघराहट",
-            "अचानक धमाका"
+            "सिर के अंदर",
+            "रिकॉर्डिंग में"
           ],
           "values": [
             5.0,
@@ -251,28 +217,28 @@
         }
       },
       {
-        "text": "इंसानी आवाज़ और अचानक धमाके तेज़ी से बदलते हैं, इसलिए उनका ज़्यादा हिस्सा निकल आता है।",
-        "keyword": "धमाके",
+        "text": "बाक़ी सब हवा वाली आवाज़ ही सुनते हैं, यानी रिकॉर्डिंग वही है जो वे सुनते हैं।",
+        "keyword": "बाक़ी",
         "graphic": {
           "kind": "keyword",
-          "headline": "तेज़ आवाज़ें निकलती हैं",
+          "headline": "वे क्या सुनते हैं",
           "caption": "",
           "items": [],
           "values": [],
           "answer": null,
-          "prop": "chip"
+          "prop": "phone"
         }
       },
       {
-        "text": "अगली बार पहनें तो कौन सी आवाज़ पहले ग़ायब होगी: घरघराहट या बातचीत?",
-        "keyword": "घरघराहट",
+        "text": "ख़ुद को हैलो बोलकर रिकॉर्ड कीजिए। क्या यह आपकी आवाज़ है?",
+        "keyword": "हैलो",
         "graphic": {
           "kind": "chat",
-          "headline": "आपकी जाँच",
+          "headline": "आज़माइए",
           "caption": "",
           "items": [
-            "पहले क्या ग़ायब?",
-            "घरघराहट!"
+            "हैलो बोलिए",
+            "यह मैं हूँ?!"
           ],
           "values": [],
           "answer": null,
@@ -280,7 +246,7 @@
         }
       }
     ],
-    "answer_scene": 0,
-    "animation_pack": "anc_waves_vox"
+    "answer_scene": 3,
+    "animation_pack": "voice_skull_vox"
   }
 }

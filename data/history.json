@@ -1463,5 +1463,41 @@
         "error": "Google authorization required (waiting for the owner)"
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "niche": "Brain & Psychology",
+    "topic": "Why does your voice sound different on recordings?",
+    "mood": "inspiring",
+    "cluster": "Mind & Body",
+    "follow_ups": [
+      "Why do you get goosebumps?",
+      "Why can't you remember being a baby?",
+      "Why do we dream?"
+    ],
+    "next_video": "Why do you get goosebumps?",
+    "gate_score": 85,
+    "thumbnail_text": "Skull effect",
+    "format_test": "curiosity",
+    "videos": {
+      "en": {
+        "file": "2026-12-02_en.mp4",
+        "saved_to": "videos/2026-12-02/en.mp4",
+        "answer_scene": 3,
+        "answer_at": 15.18,
+        "duration": 35.81,
+        "queued": "videos/unpublished/2026-12-02_short_en",
+        "error": "Google authorization required (waiting for the owner)"
+      },
+      "hi": {
+        "file": "2026-12-02_hi.mp4",
+        "saved_to": "videos/2026-12-02/hi.mp4",
+        "answer_scene": 3,
+        "answer_at": 15.23,
+        "duration": 37.91,
+        "queued": "videos/unpublished/2026-12-02_short_hi",
+        "error": "Google authorization required (waiting for the owner)"
+      }
+    }
   }
 ]
