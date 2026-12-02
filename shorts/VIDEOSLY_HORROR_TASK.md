@@ -28,3 +28,6 @@ Horror is produced in English AND Hindi in the SAME Mortimer voice (owner approv
 ## Honest limits
 - Videosly's picture style and narrators are its own; Claude can set `visualStyle` and `voiceId` but cannot list the voices. AI-drawn stills are always labelled synthetic.
 - Horror and mystery are tests: judge each on its own numbers after a week (views per day vs the channel median).
+
+## Daily post limit: post through the repo pipeline (owner instruction, 2 Dec 2026)
+Videosly refuses `videosly_post_video` with `DAILY_POST_LIMIT` once the channel has 2 posts that day (posts made by others count). When that happens, do NOT ask and do NOT wait: download the finished mp4 (`downloadUrl`, host assets.videosly.ai), put it in `videos/unpublished/<date>-<slug>_short_en/` with a `meta.json` (lang en, short true, title, description, tags, privacy private, synthetic true, attempts 0), commit only that folder to `main`, dispatch `flush-queue.yml`, then record the YouTube URL in `data/videosly/history.json` (`published_via`: repo upload queue). The "ScaryStories" Videosly channel is not used unless the owner says so.
