@@ -1,43 +1,43 @@
 {
-  "niche": "Myth Busters",
-  "topic": "Glass does not flow: why old windows are thicker at the bottom",
-  "research_summary": "Candidates: (1) Glass does not flow: old windows are thicker at the bottom for another reason - myth family, a popular school belief with a visual answer 80; (2) The Great Wall is visible from space 70 (space again, done yesterday); (3) A penny dropped from a skyscraper kills 55 (sources disagree on numbers, skipped). Titles: 'Is Glass a Solid or Liquid? The Old Window Myth' 44/50; 'Does Glass Flow? Why Old Windows Are Thicker' 42/50; 'Old Windows Aren't Sagging. Here's Why' 40; 'The Glass Flow Myth' 36. Thumbnails: an old window with a big red X over a melting drip. Hooks: A) 'Old windows are thicker at the bottom because glass flows. True?' (pick: states the belief as a question) B) 'Glass is a liquid. That is what you were told.' C) 'Your old window is not melting.' Loops: primary = if glass doesn't flow, why are old panes thick at the bottom; micro = is it a liquid, how slow is the flow; reversal = they were made uneven, spun into discs; payoff = the heavy edge was set down on purpose, and the viewer's vote on the next myth. Self-score 12/14. Claims: Window glass at room temperature does not flow in any observable time; glass is an amorphous solid (Scientific American 'Fact or Fiction?: Glass Is a (Supercooled) Liquid'; Penn State News 'Researcher uses Westminster Abbey windows to shine light on glass myth') VERIFIED. Calculations on medieval glass show any flow is far too slow to ever be seen (Penn State News, John Mauro; American Ceramic Society 'Glass viscosity calculations definitively debunk the myth of observable flow in medieval windows') VERIFIED. Old panes were cut from non-uniform spun glass discs, thicker in the middle and thinner at the edge, and glaziers often set the thick edge at the bottom as it looked more stable (Penn State News; Scientific American) VERIFIED. Gap: seo-research 2 Dec: best autocomplete phrase 'is glass a solid or liquid' (22.0) is in the title and first tag, 'glass flows' (24.0) is the second;  outlier data NOT AVAILABLE (expired sign-in). Channel check: 2026-12-02: NOT AVAILABLE (the YouTube refresh token was rejected, invalid_grant, on 1 Dec 19:09 UTC; sign-in link shown to the owner). Last known (1 Dec): 48 subscribers, Shorts viewed ~38 %, long-form ~14 %, ~1 subscriber per 1,000 views; patterns brief n/a so slots follow the rotation: tech, mind+body (curiosity test arm 5/6), myth. Learning applied: payoff early, concrete object hook, viewer's own life, series promise in the first 20 s, question-led titles, questions every 2-3 scenes. Growth: lever = Myth Busters family with a visible mechanism and a next-myth vote (comments, returning viewers) and series promise 'myth busters'; policy check = settled physics and history, two sources per claim, no medical, finance, legal, religion or community belief.",
+  "niche": "How Tech Works",
+  "topic": "How do noise-cancelling headphones make silence?",
+  "research_summary": "Candidates: (1) How noise-cancelling headphones make silence - tech family, an object the viewer owns, a test they do now 82; (2) Why does a microwave heat food unevenly 66; (3) How does a QR code work 62. Titles: 'How Do Noise-Cancelling Headphones Work? Silence Trick' 43/50; 'Headphones Fight Sound With Sound' 41; 'How Headphones Make Silence' 38. Thumbnails: two waves, one flipped, a flat line between them. Hooks: A) 'Noise-cancelling headphones make silence by adding sound. How?' (pick: paradox, 9 words) B) 'Your headphones are secretly playing the noise backwards.' C) 'Silence is not the absence of sound here. It is sound plus its opposite.' Loops: primary = how can adding sound make silence; micro = what do the microphones hear, why not every sound; reversal = it works best on steady hum, voices leak; payoff = the viewer tests which sound fades first. Self-score 12/14. Claims: ANC headphones use microphones to pick up outside sound and play an inverted wave, destructive interference, that cancels it (Sonos blog 'How Do Noise-Cancelling Headphones Work'; Science Focus 'How do noise-cancelling headphones work?') VERIFIED. It works best on steady low-frequency noise such as engine hum, and less on sudden or fast-changing sounds like voices (Sonos blog; Dyson insights 'How do noise-cancelling headphones work'; HowStuffWorks 'How Noise-canceling Headphones Work') VERIFIED. Gap: seo-research 2 Dec: best autocomplete phrase 'how do active noise cancelling headphones work' (2.58) is in a tag and the title keeps 'How Do Noise-Cancelling Headphones Work'; outlier data NOT AVAILABLE (YouTube Data API blocked by the expired sign-in), so no outlier claim is made. Channel check: 2026-12-02: NOT AVAILABLE (the YouTube refresh token was rejected, invalid_grant, on 1 Dec 19:09 UTC; sign-in link shown to the owner). Last known (1 Dec): 48 subscribers, Shorts viewed ~38 %, long-form ~14 %, ~1 subscriber per 1,000 views; patterns brief n/a so slots follow the rotation: tech, mind+body (curiosity test arm 5/6), myth. Learning applied: payoff early, concrete object hook, viewer's own life, series promise in the first 20 s, question-led titles, questions every 2-3 scenes. Growth: lever = everyday-tech object with a self-test and the series promise 'Tech secrets'; policy check = settled physics, two sources, no health advice (hearing-protection warning not needed, the Short makes no safety claim).",
   "mood": "upbeat",
-  "cluster": "Myth busters",
+  "cluster": "Tech secrets",
   "follow_ups": [
-    "Is the Great Wall visible from space?",
-    "Do we only use 10 percent of our brain?",
-    "Do bulls hate the colour red?"
+    "Why does your phone slow down when it gets hot?",
+    "How does a QR code work?",
+    "How does a microwave heat food?"
   ],
-  "gate_score": 80,
+  "gate_score": 82,
   "format_test": "",
   "english": {
-    "title": "Is Glass a Solid or Liquid? The Old Window Myth",
-    "description": "Old windows are thicker at the bottom, but glass does not flow. See why: the glass was spun into uneven discs and the heavy edge was set down. Part of our Myth Busters series. #Shorts #Myth #Science",
+    "title": "How Do Noise-Cancelling Headphones Work? Silence Trick",
+    "description": "Noise-cancelling headphones make silence by adding sound: tiny microphones hear the noise and play its exact opposite. See why steady hum fades first and voices leak. Part of our Tech secrets series. #Shorts #Tech #Headphones",
     "tags": [
-      "is glass a solid or liquid",
-      "is glass a liquid",
-      "does glass flow",
-      "old windows thicker at the bottom",
-      "myth busters",
-      "science myths"
+      "how do active noise cancelling headphones work",
+      "noise cancelling headphones explained",
+      "how noise cancelling works",
+      "anti noise",
+      "tech explained",
+      "tech secrets"
     ],
-    "hook_text": "Does glass flow?",
-    "thumbnail_text": "Glass doesn't flow",
-    "thumbnail_question": "Why are old windows thick?",
-    "next_video": "Is the Great Wall visible from space?",
-    "pinned_comment": "Which school fact did you find out was a myth?",
+    "hook_text": "Adds sound",
+    "thumbnail_text": "Sound + opposite",
+    "thumbnail_question": "How does it make silence?",
+    "next_video": "Why does your phone get slower when it gets hot?",
+    "pinned_comment": "Which sound disappears first on your headphones: the hum or the voices?",
     "scenes": [
       {
-        "text": "Old windows are thicker at the bottom because glass flows. True?",
-        "keyword": "flows",
+        "text": "Noise-cancelling headphones make silence by adding sound. How?",
+        "keyword": "silence",
         "graphic": {
           "kind": "myth",
-          "headline": "Does glass flow?",
+          "headline": "Does it block sound?",
           "caption": "",
           "items": [
-            "Old glass sags",
-            "It never flows"
+            "It blocks the noise",
+            "It adds more sound"
           ],
           "values": [],
           "answer": null,
@@ -45,16 +45,16 @@
         }
       },
       {
-        "text": "In this video you'll see the myth, the real reason, and the physics. Follow for more myth busters.",
-        "keyword": "myth",
+        "text": "In this video you'll see the trick, the tiny microphones, and why bass fades first. Follow for more tech secrets.",
+        "keyword": "trick",
         "graphic": {
           "kind": "steps",
           "headline": "The plan",
           "caption": "",
           "items": [
-            "The myth",
-            "Real reason",
-            "The physics"
+            "The trick",
+            "The mics",
+            "Why bass first"
           ],
           "values": [],
           "answer": null,
@@ -62,81 +62,81 @@
         }
       },
       {
-        "text": "That's false. At room temperature glass is an amorphous solid, and it does not visibly flow.",
-        "keyword": "solid",
+        "text": "Outside noise is a wave. Tiny microphones in the ear cups hear it.",
+        "keyword": "microphones",
+        "graphic": {
+          "kind": "flow",
+          "headline": "Step 1: listen",
+          "caption": "",
+          "items": [
+            "Noise",
+            "Mic hears",
+            "Chip reads"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Then the headphones play the exact opposite wave. A peak meets a dip, and the two cancel out.",
+        "keyword": "opposite",
+        "graphic": {
+          "kind": "build",
+          "headline": "Step 2: flip it",
+          "caption": "",
+          "items": [
+            "Noise wave",
+            "Opposite wave",
+            "= Silence"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Why does it work best on steady low sounds, like an engine hum? Because they are easy to predict.",
+        "keyword": "engine",
+        "graphic": {
+          "kind": "compare",
+          "headline": "What cancels best",
+          "caption": "",
+          "items": [
+            "Steady hum",
+            "Sudden bang"
+          ],
+          "values": [
+            5.0,
+            2.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Voices and sudden bangs change too fast, so more of them leak through.",
+        "keyword": "voices",
         "graphic": {
           "kind": "keyword",
-          "headline": "Glass stays put",
+          "headline": "Fast sounds leak",
           "caption": "",
           "items": [],
           "values": [],
           "answer": null,
-          "prop": "atom"
+          "prop": "chip"
         }
       },
       {
-        "text": "Calculations on medieval glass show any flow is far too slow to ever see.",
-        "keyword": "Calculations",
-        "graphic": {
-          "kind": "compare",
-          "headline": "Visible flow",
-          "caption": "",
-          "items": [
-            "Medieval window",
-            "Needed to see it"
-          ],
-          "values": [
-            1.0,
-            6.0
-          ],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "So why are old panes uneven? They were spun into discs by hand, thick in the middle, thin at the edge.",
-        "keyword": "spun",
-        "graphic": {
-          "kind": "flow",
-          "headline": "Crown glass",
-          "caption": "",
-          "items": [
-            "Spin a disc",
-            "Thick middle",
-            "Cut panes"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "Glaziers set the heavy edge down on purpose, because it simply looked more stable.",
-        "keyword": "heavy",
-        "graphic": {
-          "kind": "build",
-          "headline": "Heavy edge down",
-          "caption": "",
-          "items": [
-            "Thick edge",
-            "Set at bottom",
-            "Looks stable"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "Which school myth should we bust next?",
-        "keyword": "next",
+        "text": "Next time you put them on, which sound fades first: the hum or the voices?",
+        "keyword": "fades",
         "graphic": {
           "kind": "chat",
-          "headline": "Your vote",
+          "headline": "Your test",
           "caption": "",
           "items": [
-            "Which myth next?",
-            "Tell us below!"
+            "Which fades first?",
+            "The hum!"
           ],
           "values": [],
           "answer": null,
@@ -145,35 +145,35 @@
       }
     ],
     "answer_scene": 0,
-    "animation_pack": "glass_flow_vox"
+    "animation_pack": "anc_waves_vox"
   },
   "hindi": {
-    "title": "क्या काँच बहता है? पुरानी खिड़कियाँ नीचे से मोटी क्यों?",
-    "description": "पुरानी खिड़कियाँ नीचे से मोटी होती हैं, पर काँच बहता नहीं है। असली वजह देखिए: काँच असमान थाली जैसा घुमाकर बनता था और भारी किनारा नीचे रखा जाता था। हमारी मिथक तोड़ू सीरीज़ का हिस्सा। #Shorts #मिथक #विज्ञान",
+    "title": "नॉइज़ कैंसलिंग हेडफ़ोन कैसे काम करते हैं? सन्नाटे की तरकीब",
+    "description": "नॉइज़-कैंसलिंग हेडफ़ोन आवाज़ जोड़कर सन्नाटा बनाते हैं: छोटे माइक्रोफ़ोन शोर सुनते हैं और उसकी ठीक उलटी तरंग बजाते हैं। देखिए घरघराहट पहले क्यों ग़ायब होती है और बातचीत क्यों रह जाती है। हमारी टेक राज़ सीरीज़ का हिस्सा। #Shorts #Tech #Headphones",
     "tags": [
-      "क्या काँच बहता है",
-      "is glass a liquid",
-      "पुरानी खिड़कियाँ नीचे से मोटी",
-      "काँच का मिथक",
-      "मिथक तोड़ू",
-      "myth busters"
+      "नॉइज़ कैंसलिंग हेडफ़ोन कैसे काम करते हैं",
+      "noise cancelling headphones",
+      "एंटी नॉइज़",
+      "टेक समझिए",
+      "टेक राज़",
+      "how noise cancelling works"
     ],
-    "hook_text": "क्या काँच बहता है?",
-    "thumbnail_text": "काँच नहीं बहता",
-    "thumbnail_question": "खिड़की नीचे से मोटी क्यों?",
-    "next_video": "क्या दीवार अंतरिक्ष से दिखती है?",
-    "pinned_comment": "स्कूल का कौन सा तथ्य आपको मिथक निकला?",
+    "hook_text": "आवाज़ जोड़ते हैं",
+    "thumbnail_text": "आवाज़ + उलटी",
+    "thumbnail_question": "सन्नाटा कैसे बनता है?",
+    "next_video": "गरम होने पर फ़ोन धीमा क्यों हो जाता है?",
+    "pinned_comment": "आपके हेडफ़ोन पर सबसे पहले कौन सी आवाज़ ग़ायब होती है: घरघराहट या बातचीत?",
     "scenes": [
       {
-        "text": "पुरानी खिड़कियाँ नीचे से मोटी हैं क्योंकि काँच बहता है। सच है?",
-        "keyword": "काँच",
+        "text": "नॉइज़-कैंसलिंग हेडफ़ोन आवाज़ रोकते नहीं, और आवाज़ जोड़कर सन्नाटा बनाते हैं। कैसे?",
+        "keyword": "सन्नाटा",
         "graphic": {
           "kind": "myth",
-          "headline": "क्या काँच बहता है?",
+          "headline": "क्या यह आवाज़ रोकता है?",
           "caption": "",
           "items": [
-            "पुराना काँच झुकता है",
-            "वह कभी नहीं बहता"
+            "यह शोर रोकता है",
+            "यह और आवाज़ जोड़ता है"
           ],
           "values": [],
           "answer": null,
@@ -181,16 +181,16 @@
         }
       },
       {
-        "text": "इस वीडियो में आप मिथक, असली वजह और भौतिकी देखेंगे। और मिथक तोड़ू वीडियो के लिए फ़ॉलो कीजिए।",
-        "keyword": "मिथक",
+        "text": "इस वीडियो में आप तरकीब, माइक्रोफ़ोन और बास के पहले ग़ायब होने की वजह देखेंगे। और टेक राज़ के लिए फ़ॉलो कीजिए।",
+        "keyword": "तरकीब",
         "graphic": {
           "kind": "steps",
           "headline": "योजना",
           "caption": "",
           "items": [
-            "मिथक",
-            "असली वजह",
-            "भौतिकी"
+            "तरकीब",
+            "माइक्रोफ़ोन",
+            "बास पहले क्यों"
           ],
           "values": [],
           "answer": null,
@@ -198,81 +198,81 @@
         }
       },
       {
-        "text": "यह ग़लत है। कमरे के तापमान पर काँच एक ठोस है और वह दिखने लायक़ नहीं बहता।",
-        "keyword": "ग़लत",
+        "text": "बाहर का शोर एक तरंग है। कप में लगे छोटे माइक्रोफ़ोन उसे सुन लेते हैं।",
+        "keyword": "माइक्रोफ़ोन",
+        "graphic": {
+          "kind": "flow",
+          "headline": "पहला क़दम: सुनना",
+          "caption": "",
+          "items": [
+            "शोर",
+            "माइक सुनता है",
+            "चिप पढ़ती है"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "फिर हेडफ़ोन ठीक उलटी तरंग बजाते हैं। उभार और गड्ढा मिलते हैं, और दोनों कट जाते हैं।",
+        "keyword": "उलटी",
+        "graphic": {
+          "kind": "build",
+          "headline": "दूसरा क़दम: उलटना",
+          "caption": "",
+          "items": [
+            "शोर की तरंग",
+            "उलटी तरंग",
+            "= सन्नाटा"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "यह लगातार गूँजती नीची आवाज़ों, जैसे इंजन की घरघराहट, पर सबसे अच्छा क्यों चलता है? क्योंकि उन्हें पहले से भाँपना आसान है।",
+        "keyword": "इंजन",
+        "graphic": {
+          "kind": "compare",
+          "headline": "सबसे अच्छा किस पर",
+          "caption": "",
+          "items": [
+            "लगातार घरघराहट",
+            "अचानक धमाका"
+          ],
+          "values": [
+            5.0,
+            2.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "इंसानी आवाज़ और अचानक धमाके तेज़ी से बदलते हैं, इसलिए उनका ज़्यादा हिस्सा निकल आता है।",
+        "keyword": "धमाके",
         "graphic": {
           "kind": "keyword",
-          "headline": "काँच अपनी जगह रहता",
+          "headline": "तेज़ आवाज़ें निकलती हैं",
           "caption": "",
           "items": [],
           "values": [],
           "answer": null,
-          "prop": "atom"
+          "prop": "chip"
         }
       },
       {
-        "text": "मध्ययुगीन काँच पर हुई गणनाएँ बताती हैं कि बहाव इतना धीमा है कि कभी दिख ही नहीं सकता।",
-        "keyword": "गणनाएँ",
-        "graphic": {
-          "kind": "compare",
-          "headline": "दिखने वाला बहाव",
-          "caption": "",
-          "items": [
-            "मध्ययुगीन खिड़की",
-            "दिखने के लिए चाहिए"
-          ],
-          "values": [
-            1.0,
-            6.0
-          ],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "तो पुराने शीशे असमान क्यों हैं? उन्हें हाथ से घुमाकर गोल थाली बनाया जाता था, बीच में मोटी और किनारे पर पतली।",
-        "keyword": "थाली",
-        "graphic": {
-          "kind": "flow",
-          "headline": "क्राउन काँच",
-          "caption": "",
-          "items": [
-            "थाली घुमाओ",
-            "बीच मोटा",
-            "शीशे काटो"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "मिस्त्री भारी किनारा नीचे रखते थे, क्योंकि वह ज़्यादा टिकाऊ दिखता था।",
-        "keyword": "भारी",
-        "graphic": {
-          "kind": "build",
-          "headline": "भारी किनारा नीचे",
-          "caption": "",
-          "items": [
-            "मोटा किनारा",
-            "नीचे रखा",
-            "टिकाऊ दिखा"
-          ],
-          "values": [],
-          "answer": null,
-          "prop": null
-        }
-      },
-      {
-        "text": "स्कूल का कौन सा मिथक हम अगली बार तोड़ें?",
-        "keyword": "अगली",
+        "text": "अगली बार पहनें तो कौन सी आवाज़ पहले ग़ायब होगी: घरघराहट या बातचीत?",
+        "keyword": "घरघराहट",
         "graphic": {
           "kind": "chat",
-          "headline": "आपका वोट",
+          "headline": "आपकी जाँच",
           "caption": "",
           "items": [
-            "अगला कौन सा मिथक?",
-            "नीचे बताइए!"
+            "पहले क्या ग़ायब?",
+            "घरघराहट!"
           ],
           "values": [],
           "answer": null,
@@ -281,6 +281,6 @@
       }
     ],
     "answer_scene": 0,
-    "animation_pack": "glass_flow_vox"
+    "animation_pack": "anc_waves_vox"
   }
 }
