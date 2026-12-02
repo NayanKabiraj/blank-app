@@ -1499,5 +1499,35 @@
         "error": "Google authorization required (waiting for the owner)"
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "niche": "Myth Busters",
+    "topic": "Glass does not flow: why old windows are thicker at the bottom",
+    "mood": "upbeat",
+    "cluster": "Myth busters",
+    "follow_ups": [
+      "Is the Great Wall visible from space?",
+      "Do we only use 10 percent of our brain?",
+      "Do bulls hate the colour red?"
+    ],
+    "next_video": "Is the Great Wall visible from space?",
+    "gate_score": 80,
+    "thumbnail_text": "Glass doesn't flow",
+    "format_test": "",
+    "videos": {
+      "en": {
+        "file": "2026-12-02_en.mp4",
+        "saved_to": "videos/2026-12-02/en.mp4",
+        "queued": "videos/unpublished/2026-12-02_short_en",
+        "error": "Google authorization required (waiting for the owner)"
+      },
+      "hi": {
+        "file": "2026-12-02_hi.mp4",
+        "saved_to": "videos/2026-12-02/hi.mp4",
+        "queued": "videos/unpublished/2026-12-02_short_hi",
+        "error": "Google authorization required (waiting for the owner)"
+      }
+    }
   }
 ]
