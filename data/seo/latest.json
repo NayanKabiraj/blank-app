@@ -1,59 +1,143 @@
 {
- "generated": "2026-12-02T02:59:15+00:00",
+ "generated": "2026-12-02T03:01:51+00:00",
  "queries": {
-  "how do noise cancelling headphones work": {
+  "is glass a liquid": {
    "suggest": [
     {
-     "phrase": "do noise cancelling headphones work without music",
-     "score": 3.29
+     "phrase": "is glass liquid or solid",
+     "score": 2.25
     },
     {
-     "phrase": "how to noise cancelling headphones work",
-     "score": 3.0
+     "phrase": "why is glass considered a supercooled liquid",
+     "score": 2.0
     },
     {
-     "phrase": "how do active noise cancelling headphones work",
+     "phrase": "glass in liquid form",
+     "score": 1.75
+    },
+    {
+     "phrase": "glass is assumed to be a supercooled liquid why",
+     "score": 1.33
+    },
+    {
+     "phrase": "glass is a liquid",
+     "score": 1.0
+    },
+    {
+     "phrase": "glass of water with ice",
+     "score": 1.0
+    },
+    {
+     "phrase": "glass is supercooled liquid",
+     "score": 1.0
+    },
+    {
+     "phrase": "is glass a solid or liquid",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "do old windows flow": {
+   "suggest": [
+    {
+     "phrase": "double glazing old windows",
+     "score": 11.0
+    },
+    {
+     "phrase": "old windows 10",
+     "score": 1.33
+    },
+    {
+     "phrase": "how replace old windows",
+     "score": 1.0
+    },
+    {
+     "phrase": "how to fix old windows",
+     "score": 1.0
+    },
+    {
+     "phrase": "cold frame from old windows",
+     "score": 1.0
+    },
+    {
+     "phrase": "double pane windows dirty inside",
+     "score": 1.0
+    },
+    {
+     "phrase": "old windows version",
+     "score": 1.0
+    },
+    {
+     "phrase": "how remove old windows",
+     "score": 0.5
+    },
+    {
+     "phrase": "old windows",
+     "score": 0.5
+    },
+    {
+     "phrase": "clean double pane windows",
+     "score": 0.5
+    },
+    {
+     "phrase": "old double hung windows",
+     "score": 0.5
+    },
+    {
+     "phrase": "how to do window sills",
+     "score": 0.33
+    },
+    {
+     "phrase": "double pane storm windows",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "why are old windows thicker at the bottom": {
+   "suggest": [
+    {
+     "phrase": "why is my hair not growing evenly",
+     "score": 13.5
+    },
+    {
+     "phrase": "why my hair is growing slow",
+     "score": 4.83
+    },
+    {
+     "phrase": "why is my hair growing unevenly",
+     "score": 4.33
+    },
+    {
+     "phrase": "why is the side of my hair not growing",
      "score": 2.58
     },
     {
-     "phrase": "how noise cancelling headphones work in hindi",
-     "score": 2.14
-    },
-    {
-     "phrase": "how to set noise cancelling headphones work",
-     "score": 1.25
-    },
-    {
-     "phrase": "how noise cancelling headphones work tamil",
-     "score": 1.2
-    },
-    {
-     "phrase": "how noise cancelling headphones work malayalam",
-     "score": 1.17
-    },
-    {
-     "phrase": "how does noise cancelling work on headphones",
+     "phrase": "why the hair is not growing",
      "score": 1.0
     },
     {
-     "phrase": "how noise cancelling headphones work animation",
+     "phrase": "why are my peppers not growing",
+     "score": 1.0
+    },
+    {
+     "phrase": "why is one part of my hair not growing",
+     "score": 0.83
+    },
+    {
+     "phrase": "when to replace windows",
      "score": 0.5
     },
     {
-     "phrase": "how does noise cancelling work in headphones",
-     "score": 0.5
-    },
-    {
-     "phrase": "how to use the noise cancelling headphones work",
-     "score": 0.5
-    },
-    {
-     "phrase": "noise cancelling headphones how do they work",
+     "phrase": "why is my hair getting thicker but not longer",
      "score": 0.33
-    },
-    {
-     "phrase": "how noise cancelling earbuds work",
-     "score": 0.11
     }
    ],
    "outliers": {
@@ -61,39 +145,71 @@
     "reason": "Refresh token expired or was revoked (invalid_grant)."
    }
   },
-  "noise cancelling headphones explained": {
+  "glass flows myth": {
    "suggest": [
     {
-     "phrase": "noise cancelling headphones demo",
-     "score": 1.83
+     "phrase": "glass flows",
+     "score": 24.0
     },
     {
-     "phrase": "noise cancelling work headphones",
-     "score": 1.67
+     "phrase": "glass flows smino",
+     "score": 6.83
     },
     {
-     "phrase": "noise cancelling earbuds explained",
+     "phrase": "glass flows smino lyrics",
+     "score": 3.17
+    },
+    {
+     "phrase": "how glass were made",
+     "score": 1.0
+    },
+    {
+     "phrase": "why glass is transparent",
+     "score": 1.0
+    },
+    {
+     "phrase": "is glass a liquid",
+     "score": 1.0
+    },
+    {
+     "phrase": "how glass is obtained",
      "score": 0.5
     },
     {
-     "phrase": "does noise cancelling headphones work",
+     "phrase": "the glass what glass",
      "score": 0.5
     },
     {
-     "phrase": "is noise cancelling worth it",
+     "phrase": "can glass melt",
      "score": 0.5
     },
     {
-     "phrase": "noise cancelling headphones meaning",
+     "phrase": "glass phantoms",
+     "score": 0.5
+    },
+    {
+     "phrase": "how glass is formed",
      "score": 0.33
     },
     {
-     "phrase": "what is noise cancelling headphones",
+     "phrase": "glass can only spill what it contains",
      "score": 0.33
     },
     {
-     "phrase": "noise cancelling office headset",
+     "phrase": "glass souls",
+     "score": 0.33
+    },
+    {
+     "phrase": "how glass is created",
      "score": 0.25
+    },
+    {
+     "phrase": "can glass",
+     "score": 0.25
+    },
+    {
+     "phrase": "how glass is melted",
+     "score": 0.2
     }
    ],
    "outliers": {
@@ -101,110 +217,27 @@
     "reason": "Refresh token expired or was revoked (invalid_grant)."
    }
   },
-  "why does my voice sound different on recordings": {
+  "is glass a slow moving liquid": {
    "suggest": [
     {
-     "phrase": "why my voice sound different on recording",
-     "score": 7.87
+     "phrase": "is glass a solid or liquid",
+     "score": 22.0
     },
     {
-     "phrase": "why does my voice sound different recorded and how to fix it",
-     "score": 6.33
+     "phrase": "glass in liquid form",
+     "score": 1.33
     },
     {
-     "phrase": "why does my voice sound weird on recording",
-     "score": 6.0
-    },
-    {
-     "phrase": "why my voice is different in recording",
-     "score": 5.48
-    },
-    {
-     "phrase": "why do my voice sounds different recorded",
-     "score": 1.67
-    },
-    {
-     "phrase": "why does my voice sound bad on recording",
-     "score": 1.5
-    },
-    {
-     "phrase": "why does your voice sound different in recordings",
-     "score": 1.25
-    },
-    {
-     "phrase": "why does my voice sound so bad on recording",
+     "phrase": "solid to liquid animation",
      "score": 1.0
     },
     {
-     "phrase": "why does your voice sound different when it's recorded",
+     "phrase": "is glass a liquid",
      "score": 1.0
     },
     {
-     "phrase": "why does your voice sound different in a recording",
+     "phrase": "is glass a solid",
      "score": 0.5
-    },
-    {
-     "phrase": "why do our voices sound different in recordings",
-     "score": 0.5
-    },
-    {
-     "phrase": "why my voice sounds different when recorded",
-     "score": 0.5
-    },
-    {
-     "phrase": "why do we sound different on recordings",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "why do i hate the sound of my own voice": {
-   "suggest": [
-    {
-     "phrase": "why do people hate the sound of their own voice",
-     "score": 0.5
-    },
-    {
-     "phrase": "why do you hate the sound of your own voice",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "can a penny dropped from the empire state building kill you": {
-   "suggest": [],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "penny from empire state building myth": {
-   "suggest": [
-    {
-     "phrase": "penny from empire state building",
-     "score": 24.5
-    },
-    {
-     "phrase": "penny drop from empire state building",
-     "score": 4.17
-    },
-    {
-     "phrase": "penny dropped from empire state building",
-     "score": 3.83
-    },
-    {
-     "phrase": "penny falling from empire state building",
-     "score": 1.83
-    },
-    {
-     "phrase": "mythbusters penny drop from empire state building",
-     "score": 1.0
     }
    ],
    "outliers": {
