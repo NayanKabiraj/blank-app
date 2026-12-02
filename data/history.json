@@ -1453,14 +1453,16 @@
       "en": {
         "file": "2026-12-02_en.mp4",
         "saved_to": "videos/2026-12-02/en.mp4",
-        "queued": "videos/unpublished/2026-12-02_short_en",
-        "error": "Refresh token expired or was revoked (invalid_grant)."
+        "queued": false,
+        "error": "Refresh token expired or was revoked (invalid_grant).",
+        "video_id": "7xaN6iWmO1A"
       },
       "hi": {
         "file": "2026-12-02_hi.mp4",
         "saved_to": "videos/2026-12-02/hi.mp4",
-        "queued": "videos/unpublished/2026-12-02_short_hi",
-        "error": "Google authorization required (waiting for the owner)"
+        "queued": false,
+        "error": "Google authorization required (waiting for the owner)",
+        "video_id": "oljvyVZypAU"
       }
     }
   },
@@ -1486,8 +1488,9 @@
         "answer_scene": 3,
         "answer_at": 15.18,
         "duration": 35.81,
-        "queued": "videos/unpublished/2026-12-02_short_en",
-        "error": "Google authorization required (waiting for the owner)"
+        "queued": false,
+        "error": "Google authorization required (waiting for the owner)",
+        "video_id": "7xaN6iWmO1A"
       },
       "hi": {
         "file": "2026-12-02_hi.mp4",
@@ -1495,8 +1498,9 @@
         "answer_scene": 3,
         "answer_at": 15.23,
         "duration": 37.91,
-        "queued": "videos/unpublished/2026-12-02_short_hi",
-        "error": "Google authorization required (waiting for the owner)"
+        "queued": false,
+        "error": "Google authorization required (waiting for the owner)",
+        "video_id": "oljvyVZypAU"
       }
     }
   },
@@ -1519,14 +1523,16 @@
       "en": {
         "file": "2026-12-02_en.mp4",
         "saved_to": "videos/2026-12-02/en.mp4",
-        "queued": "videos/unpublished/2026-12-02_short_en",
-        "error": "Google authorization required (waiting for the owner)"
+        "queued": false,
+        "error": "Google authorization required (waiting for the owner)",
+        "video_id": "7xaN6iWmO1A"
       },
       "hi": {
         "file": "2026-12-02_hi.mp4",
         "saved_to": "videos/2026-12-02/hi.mp4",
-        "queued": "videos/unpublished/2026-12-02_short_hi",
-        "error": "Google authorization required (waiting for the owner)"
+        "queued": false,
+        "error": "Google authorization required (waiting for the owner)",
+        "video_id": "oljvyVZypAU"
       }
     }
   },
@@ -1549,14 +1555,16 @@
       "en": {
         "file": "2026-12-02_en.mp4",
         "saved_to": "videos/2026-12-02/en.mp4",
-        "queued": "videos/unpublished/2026-12-02_short_en",
-        "error": "Google authorization required (waiting for the owner)"
+        "queued": false,
+        "error": "Google authorization required (waiting for the owner)",
+        "video_id": "7xaN6iWmO1A"
       },
       "hi": {
         "file": "2026-12-02_hi.mp4",
         "saved_to": "videos/2026-12-02/hi.mp4",
-        "queued": "videos/unpublished/2026-12-02_short_hi",
-        "error": "Google authorization required (waiting for the owner)"
+        "queued": false,
+        "error": "Google authorization required (waiting for the owner)",
+        "video_id": "oljvyVZypAU"
       }
     }
   }
