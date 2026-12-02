@@ -13,6 +13,10 @@ on:
         description: "format ytauth only: empty = print the Google sign-in link; otherwise the address the browser shows after approving (http://localhost/?code=...)"
         type: string
         default: ""
+      yt_channel:
+        description: "format ytauth only: which channel the sign-in is for - main (CuriousLoop, the default) or scary (ScaryStories: choose that channel on Google's account screen)"
+        type: string
+        default: "main"
       upload_date:
         description: "format upload only: the day to upload, e.g. 2026-11-16 (videos/<date>/ and data/plans/<date>.json must exist). Empty (and dry_run off) = upload the videos waiting in videos/unpublished/"
         type: string
@@ -212,8 +216,9 @@ jobs:
         if: ${{ inputs.format == 'ytauth' }}
         env:
           IN_CODE: ${{ inputs.auth_code }}
+          IN_CHANNEL: ${{ inputs.yt_channel }}
         run: |
-          if [ -z "$IN_CODE" ]; then python -m shorts.ytauth url; else python -m shorts.ytauth exchange "$IN_CODE"; fi
+          if [ -z "$IN_CODE" ]; then python -m shorts.ytauth url "${IN_CHANNEL:-main}"; else python -m shorts.ytauth exchange "$IN_CODE"; fi
 
       - name: Upload a saved day to YouTube (dry run = only check the credentials)
         if: ${{ inputs.format == 'upload' }}
