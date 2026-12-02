@@ -17,5 +17,5 @@
  "synthetic": true,
  "attempts": 0,
  "queued_at": "2026-12-02T11:51:38+00:00",
- "last_error": "Videosly DAILY_POST_LIMIT; standing owner instruction (2 Dec 2026): post via the repo pipeline"
+ "last_error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
 }
