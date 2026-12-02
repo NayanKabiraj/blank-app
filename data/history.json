@@ -1433,5 +1433,35 @@
         "video_id": "XEcrshYB0Ck"
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "niche": "How Tech Works",
+    "topic": "How do noise-cancelling headphones make silence?",
+    "mood": "upbeat",
+    "cluster": "Tech secrets",
+    "follow_ups": [
+      "Why does your phone slow down when it gets hot?",
+      "How does a QR code work?",
+      "How does a microwave heat food?"
+    ],
+    "next_video": "Why does your phone get slower when it gets hot?",
+    "gate_score": 82,
+    "thumbnail_text": "Sound + opposite",
+    "format_test": "",
+    "videos": {
+      "en": {
+        "file": "2026-12-02_en.mp4",
+        "saved_to": "videos/2026-12-02/en.mp4",
+        "queued": "videos/unpublished/2026-12-02_short_en",
+        "error": "Refresh token expired or was revoked (invalid_grant)."
+      },
+      "hi": {
+        "file": "2026-12-02_hi.mp4",
+        "saved_to": "videos/2026-12-02/hi.mp4",
+        "queued": "videos/unpublished/2026-12-02_short_hi",
+        "error": "Google authorization required (waiting for the owner)"
+      }
+    }
   }
 ]

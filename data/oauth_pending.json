@@ -9,7 +9,10 @@
  "verifier_enc": "gAAAAABrD4jePUQN2nYHvURgWDqX3SM4J6G6O3wP-VnSe0vEZq-KPUAoWWrYbW_HnV9dFgiadeW8ro9aqULegc-nQNfPskcrnVVAefBqRoiZJtNu3ms_KtNip8j0fVId3tU_F0Zd4XrRh4DzTAyKTHLur1vM1ryEiiDNBby9Vihd2_B1yWK-TM13I5L7j8YhFB21fpEeAX3P",
  "operation": {
   "kind": "youtube_upload",
-  "queued": [],
+  "queued": [
+   "2026-12-02_short_en",
+   "2026-12-02_short_hi"
+  ],
   "resume": "python -m shorts.pending flush"
  }
 }
