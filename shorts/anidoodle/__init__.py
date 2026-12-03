@@ -24,6 +24,12 @@ def film_exists(film_id: str) -> bool:
     return bool(film_id) and (film_dir(film_id) / "film.ts").exists()
 
 
+def film_look(film_id: str) -> str:
+    """The look a film declares in its `// LOOK: <name>` header ('' if none)."""
+    m = __import__("re").search(r"^//\s*LOOK:\s*(\S.*)$", (film_dir(film_id) / "film.ts").read_text(encoding="utf-8"), __import__("re").M)
+    return m.group(1).strip() if m else ""
+
+
 def film_problems(film_id: str, lang: str, n_scenes: int) -> list[str]:
     """Static checks of a film file (the render itself is checked by `shorts.anidoodle.preview`)."""
     src = (film_dir(film_id) / "film.ts").read_text(encoding="utf-8")
@@ -32,6 +38,8 @@ def film_problems(film_id: str, lang: str, n_scenes: int) -> list[str]:
         out.append(f"film {film_id!r} must `export const film = chalkFilm(timing, (k) => {{ ... }})`")
     if "chalkFilm(" not in src or "./timing.json" not in src:
         out.append(f"film {film_id!r} must `import timing from \"./timing.json\"` and export a Film built with chalkFilm(timing, (k) => ...)")
+    if not film_look(film_id):
+        out.append(f"film {film_id!r} must declare its look in a header comment: `// LOOK: <name>` (e.g. chalkboard, stickman-ink, pixel, painted) - no two videos in a batch may share a look (rule 29)")
     if lang == "hindi" and "k.L(" not in src:
         out.append(f"hindi: film {film_id!r} has no bilingual text - write every on-screen string with k.L(\"English\", \"हिन्दी\")")
     used = {int(m) for m in __import__("re").findall(r"k\.(?:p|during|scene|on|scoped)\(\s*(\d+)", src)}

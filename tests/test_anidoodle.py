@@ -63,3 +63,16 @@ def test_hindi_narration_is_checked_for_voice_glitches():
     assert _hindi_voice_problems(ok) == []
     text = " ".join(_hindi_voice_problems(bad))
     assert "Latin" in text and "digits" in text and "symbols" in text and "sentence of" in text
+
+
+def test_films_declare_a_look_and_the_library_is_staged(tmp_path, monkeypatch):
+    assert anidoodle.film_look("goosebumps_chalk") == "chalkboard"
+    assert anidoodle.film_look("stick_goosebumps") == "stickman-ink"
+    assert anidoodle.film_problems("stick_goosebumps", "hindi", 7) == []
+    monkeypatch.setattr(anidoodle, "FILMS", tmp_path)
+    d = tmp_path / "nolook"
+    d.mkdir()
+    (d / "film.ts").write_text('import timing from "./timing.json";\nexport const film = chalkFilm(timing, (k) => { k.scoped(0, () => {}); });', encoding="utf-8")
+    assert any("LOOK" in p for p in anidoodle.film_problems("nolook", "english", 1))
+    libs = {p.name for p in (anidoodle.ROOT / "anidoodle" / "chalklib").glob("*.ts")}
+    assert {"chalk.ts", "stick.ts", "pixel.ts", "paint.ts"} <= libs

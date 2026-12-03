@@ -99,6 +99,10 @@ the workflow renders.
 
 28. **Hindi is written natively, not translated** (owner request, 3 Dec 2026; `strategy/story-craft.md` "Hindi is written, not translated"): the `hindi` block of every plan (narration scenes, title, hook, description, tags, pinned comment, on-screen `k.L` strings) is composed fresh for the Hindi viewer from the same facts, scene order and picture - never converted sentence by sentence from the English. Everyday spoken Hindi, short sentences, natural Indian reference points where true, Devanagari only and numbers as words (the Hindi voice glitches on Latin letters and digits); the validator (`shorts.plan._hindi_voice_problems`) flags Latin letters, digits, symbols and sentences over 22 words. Run the Hindi SEO query (`hl=hi gl=IN`) for the Hindi title and tags.
 
+29. **Every video is new: its own animation, its own figures, a growing library** (owner direction, 3 Dec 2026; `anidoodle/AUTHORING.md` "Looks and the library", `anidoodle/LIBRARY.md`, `shorts/anidoodle/looks.py`): the videos must never look the same twice. For every video Claude designs the animation AND the figures/props from scratch for the topic (code-drawn, no image generator, no re-skinned skeleton),
+   choosing a LOOK per video: chalkboard, stickman-ink (`chalklib/stick.ts`), pixel (`pixel.ts`), painted (`paint.ts`) or a new one (`chalkFilm(..., { look: "custom" })`). The day's videos use different looks, a look is not repeated for the same family on consecutive days, and each film declares `// LOOK: <name>` (the validator requires it; `python3 -m shorts.anidoodle.looks` lists looks in use).
+   With every video Claude also BUILDS THE LIBRARY: at least one new reusable element (pose, prop, sprite, brush, camera move or a whole look) is added to `anidoodle/chalklib/` and indexed in `anidoodle/LIBRARY.md`, committed with the film (rule 7). From 4 Dec 2026 all explainers follow this (it extends rule 27); story formats (rule 22, 24) are unchanged.
+
 ## Quick commands
 
 ```bash

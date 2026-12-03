@@ -147,19 +147,25 @@ const outro = (k: K, i: number) => {
 };
 
 /** Build the Film. `draw` is called once per frame with the toolkit `k`; the last timing scene flagged `outro` is drawn by the library. */
-export const chalkFilm = (timing: Timing, draw: (k: K) => void, title = "chalk"): Film => {
+export type FilmOpts = { look?: "chalk" | "custom" };
+/** look "chalk" (default): the slate board is painted for you. look "custom": the board is NOT painted - the film paints its own world (paper, pixel grid, brush strokes ...) with k.g / k.ctx;
+ *  the closing-line outro is still the library's board. Library looks to reuse: stick.ts (stickman cast), pixel.ts (pixel grid + font), paint.ts (brush-stroke painting). */
+export const chalkFilm = (timing: Timing, draw: (k: K) => void, title = "chalk", opts: FilmOpts = {}): Film => {
   const N = Math.ceil(timing.total * timing.fps);
   const frameFn = (ctx: Ctx, f: number, env: Env) => {
     const g = new Gfx(ctx, env, 0, CHALK_M);
     ctx.setTransform(env.scale, 0, 0, env.scale, 0, 0);
-    const gr = ctx.createRadialGradient(540, 900, 80, 540, 900, 1300);
-    gr.addColorStop(0, "#35493f"); gr.addColorStop(0.62, "#27352f"); gr.addColorStop(1, "#1b2622");
-    ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
-    g.paper("coldpress", 0.3);
-    wipeGhosts(g, f, timing.fps);
     const k = new K(g, ctx, f, timing);
     const oi = timing.scenes.findIndex((s) => s.outro);
-    if (oi >= 0 && k.t >= timing.scenes[oi].start) { outro(k, oi); return; }
+    const isOutro = oi >= 0 && k.t >= timing.scenes[oi].start;
+    if (opts.look !== "custom" || isOutro) {
+      const gr = ctx.createRadialGradient(540, 900, 80, 540, 900, 1300);
+      gr.addColorStop(0, "#35493f"); gr.addColorStop(0.62, "#27352f"); gr.addColorStop(1, "#1b2622");
+      ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+      g.paper("coldpress", 0.3);
+      wipeGhosts(g, f, timing.fps);
+    }
+    if (isOutro) { outro(k, oi); return; }
     draw(k);
   };
   return { meta: { title, W, H, fps: timing.fps, bpm: 120, durationFrames: N }, assets: { images: {} }, shots: [{ id: "board", start: 0, end: N, draw: (ctx, local, env) => frameFn(ctx, local, env) }] };

@@ -49,10 +49,11 @@ def stage(film_id: str, timing: dict) -> Path:
     e = ensure_engine()
     lib = e / "src" / "canvas-core" / "chalklib"
     lib.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(ROOT / "anidoodle" / "chalklib" / "chalk.ts", lib / "chalk.ts")
+    for lib_file in sorted((ROOT / "anidoodle" / "chalklib").glob("*.ts")):   # chalk.ts + every look library (stick, pixel, paint, ...)
+        shutil.copy2(lib_file, lib / lib_file.name)
     src = (film_dir(film_id) / "film.ts").read_text(encoding="utf-8")
     # the engine loads a film as `export { <name> as film } from "./src/canvas-core/<name>"`: stage the module under that name
-    src = src.replace('"./timing.json"', f'"./{film_id}.timing.json"').replace('"../../chalklib/chalk"', '"./chalklib/chalk"')
+    src = src.replace('"./timing.json"', f'"./{film_id}.timing.json"').replace('"../../chalklib/', '"./chalklib/')
     src, n = re.subn(r"export const film\b", f"export const {film_id}", src)
     if n != 1:
         raise ValueError(f"film {film_id!r}: it must contain exactly one `export const film = chalkFilm(...)`")

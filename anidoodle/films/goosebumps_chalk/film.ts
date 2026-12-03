@@ -1,6 +1,7 @@
 // GOOSEBUMPS · reference film for the CuriousLoop chalkboard format (EN + HI). Seven narration scenes (+ the closing-line outro, drawn by the library):
 //   1 hook (skin bumps)  2 intro (three cards)  3 tiny muscle (cross-section)  4 fur trick (furry animal)  5 humans lost the fur  6 triggers  7 your turn.
 // One pure function of the frame; every mark has a progress p from k.p(scene, fromSec, toSec).
+// LOOK: chalkboard
 import timing from "./timing.json";
 import { chalkFilm, COL, type K } from "../../chalklib/chalk";
 
