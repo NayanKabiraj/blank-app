@@ -75,7 +75,7 @@ def run_short(plan: Plan, langs: list[str], out: Path, dry_run: bool) -> dict:
             if dry_run:
                 log.info("Dry run: not uploading %s", final)
             else:
-                entry.update(pending.publish(final, script, lang, description=desc, topic=plan.topic, thumbnail=thumb))
+                entry.update(pending.publish(final, script, lang, description=desc, topic=plan.topic, thumbnail=thumb, channel=config.LINEART_CHANNEL))
             results[lang] = entry
         except Exception:  # noqa: BLE001 - keep going so the other language can still be made
             log.exception("Failed to produce the %s line-art Short", lang)

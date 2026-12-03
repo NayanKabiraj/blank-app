@@ -28,28 +28,34 @@ log = logging.getLogger("shorts.pending")
 QUEUE = config.VIDEOS_DIR / "unpublished"
 MAX_MB = 90            # GitHub rejects files over 100 MB: a bigger video is re-encoded to fit
 MAX_ATTEMPTS = 8
-_state = {"quota": False, "auth": False, "scope": False}   # set once during a run: daily limit reached / authorization needed / scope problem
+_state = {"quota": False, "auth": False, "scope": False}   # the main channel: set once during a run: daily limit reached / authorization needed / scope problem
+_states: dict[str, dict] = {"main": _state}                  # one such record per upload channel ("scary" = ScaryStories)
+
+
+def _st(channel: str = "main") -> dict:
+    return _states.setdefault(channel, {"quota": False, "auth": False, "scope": False})
 
 
 def is_quota_error(exc: BaseException) -> bool:
     return "uploadLimitExceeded" in str(exc) or "exceeded the number of videos" in str(exc)
 
 
-def _on_error(e: BaseException, name: str) -> str:
+def _on_error(e: BaseException, name: str, channel: str = "main") -> str:
     """Classify an upload error and react: only invalid_grant asks the owner to authorize again (see shorts.ytauth)."""
     from . import ytauth
     kind = ytauth.classify(e)
+    st = _st(channel)
     if kind == "auth":
-        _state["auth"] = True
+        st["auth"] = True
         rec = ytauth.request_authorization("Refresh token expired or was revoked (invalid_grant)." if "invalid_grant" in str(e).lower() or "revoked" in str(e).lower()
-                                           else (str(e) or "Google authorization is required.")[:160])
+                                           else (str(e) or "Google authorization is required.")[:160], channel=channel)
         ytauth.announce(rec)
         log.warning("Authorization needed: %s stays queued and uploads when the owner has authorized", name)
     elif kind == "quota":
-        _state["quota"] = True
+        st["quota"] = True
         log.warning("YouTube quota / daily upload limit reached: %s stays queued, nothing more is uploaded in this run (no new authorization needed)", name)
     elif kind == "scope":
-        _state["scope"] = True
+        st["scope"] = True
         log.error("The stored Google sign-in lacks a permission (insufficient scopes): a configuration problem; re-authorize ONCE with every box ticked (python -m shorts.ytauth url)")
     else:
         log.error("Upload of %s failed (%s): %s", name, kind, str(e)[:200])
@@ -77,10 +83,19 @@ def _fit(video: Path, dest: Path) -> bool:
 
 def enqueue(video: Path, script, lang: str, short: bool, description: str | None, privacy: str | None,
             topic: str = "", date: str | None = None, error: str = "", thumbnail: Path | None = None,
-            synthetic: bool | None = None) -> Path | None:
+            synthetic: bool | None = None, channel: str = "main") -> Path | None:
     date = date or dt.date.today().isoformat()
-    name = f"{date}_{'short' if short else 'documentary'}_{lang}"
+    name = f"{date}_{'short' if short else 'documentary'}_{lang}" + ("" if channel == "main" else f"_{channel}")
     folder = QUEUE / name
+    n = 1
+    while (folder / "meta.json").exists():      # the same day can queue several videos: never overwrite a different one (2 Dec 2026 bug)
+        try:
+            if json.loads((folder / "meta.json").read_text(encoding="utf-8")).get("title") == script.title:
+                break                              # the same video queued again (a re-run): replace it
+        except Exception:  # noqa: BLE001
+            break
+        n += 1
+        folder = QUEUE / f"{name}-{n}"
     folder.mkdir(parents=True, exist_ok=True)
     if not _fit(Path(video), folder / "video.mp4"):
         shutil.rmtree(folder, ignore_errors=True)
@@ -89,7 +104,7 @@ def enqueue(video: Path, script, lang: str, short: bool, description: str | None
         shutil.copy2(thumbnail, folder / "thumbnail.jpg")
     meta = {"lang": lang, "short": short, "date": date, "topic": topic, "title": script.title,
             "description": description if description is not None else script.description, "tags": list(script.tags),
-            "privacy": privacy or config.YT_PRIVACY, "synthetic": synthetic, "attempts": 0,
+            "privacy": privacy or config.YT_PRIVACY, "synthetic": synthetic, "channel": channel, "attempts": 0,
             "queued_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "last_error": error[:300]}
     (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     log.warning("Queued %s for the next upload (%s)", name, error[:120] or "not uploaded")
@@ -125,16 +140,18 @@ def flush(langs: list[str] | None = None) -> dict:
     done, left = [], 0
     for folder in pending(langs):
         meta = json.loads((folder / "meta.json").read_text(encoding="utf-8"))
-        if _state["quota"] or _state["auth"] or _state["scope"] or not upload.can_upload(meta["lang"]):
+        ch = meta.get("channel", "main")
+        st = _st(ch)
+        if st["quota"] or st["auth"] or st["scope"] or not upload.can_upload(meta["lang"]):
             left += 1
             continue
         script = SimpleNamespace(title=meta["title"], description=meta["description"], tags=meta["tags"])
         try:
             thumb = folder / "thumbnail.jpg"
             vid = upload.upload(folder / "video.mp4", script, meta["lang"], short=meta["short"], description=meta["description"],
-                                privacy=meta["privacy"], thumbnail=thumb if thumb.exists() else None, synthetic=meta.get("synthetic"))
+                                privacy=meta["privacy"], thumbnail=thumb if thumb.exists() else None, synthetic=meta.get("synthetic"), channel=ch)
         except Exception as e:  # noqa: BLE001
-            kind = _on_error(e, folder.name)
+            kind = _on_error(e, folder.name, ch)
             if kind not in ("auth", "quota", "scope"):          # waiting for the owner / the limit is not a failed attempt
                 meta["attempts"] += 1
             meta["last_error"] = str(e)[:300]
@@ -147,34 +164,37 @@ def flush(langs: list[str] | None = None) -> dict:
         log.info("Uploaded queued %s as %s and removed it from the queue", folder.name, vid)
     if QUEUE.is_dir() and not any(QUEUE.iterdir()):
         QUEUE.rmdir()
-    return {"uploaded": done, "left": left, "quota": _state["quota"], "auth_required": _state["auth"], "scope_problem": _state["scope"]}
+    return {"uploaded": done, "left": left, "quota": any(v["quota"] for v in _states.values()), "auth_required": any(v["auth"] for v in _states.values()),
+            "scope_problem": any(v["scope"] for v in _states.values())}
 
 
 def publish(video: Path, script, lang: str, short: bool = True, description: str | None = None, privacy: str | None = None,
-            topic: str = "", date: str | None = None, thumbnail: Path | None = None, synthetic: bool | None = None) -> dict:
-    """Upload a new video, or queue it when the limit was reached (or the upload fails). Returns the history fields."""
+            topic: str = "", date: str | None = None, thumbnail: Path | None = None, synthetic: bool | None = None, channel: str = "main") -> dict:
+    """Upload a new video, or queue it when the limit was reached (or the upload fails). Returns the history fields.
+    `channel`: "main" = CuriousLoop (default), "scary" = ScaryStories."""
     from . import upload
     if not upload.can_upload(lang):
         log.warning("YouTube secrets missing for %s; skipping upload", lang)
         return {}
     err = ""
-    if _state["quota"]:
+    st = _st(channel)
+    if st["quota"]:
         err = "daily upload limit already reached in this run"
-    elif _state["auth"]:
+    elif st["auth"]:
         err = "Google authorization required (waiting for the owner)"
-    elif _state["scope"]:
+    elif st["scope"]:
         err = "the stored Google sign-in lacks a permission (insufficient scopes)"
     else:
         try:
-            return {"video_id": upload.upload(video, script, lang, short=short, description=description, privacy=privacy, thumbnail=thumbnail, synthetic=synthetic)}
+            return {"video_id": upload.upload(video, script, lang, short=short, description=description, privacy=privacy, thumbnail=thumbnail, synthetic=synthetic, channel=channel)}
         except Exception as e:  # noqa: BLE001
             err = str(e)
             log.error("Upload failed: %s", err[:300])
-            _on_error(e, f"{date or ''} {lang} video")
-    folder = enqueue(Path(video), script, lang, short, description, privacy, topic, date, err, thumbnail, synthetic)
-    if _state["auth"]:                                    # list the new queue entry as part of the interrupted operation
+            _on_error(e, f"{date or ''} {lang} video", channel)
+    folder = enqueue(Path(video), script, lang, short, description, privacy, topic, date, err, thumbnail, synthetic, channel)
+    if st["auth"]:                                        # list the new queue entry as part of the interrupted operation
         from . import ytauth
-        ytauth.request_authorization("Refresh token expired or was revoked (invalid_grant).")
+        ytauth.request_authorization("Refresh token expired or was revoked (invalid_grant).", channel=channel)
     return {"queued": f"videos/unpublished/{folder.name}" if folder else None, "error": err[:200]}
 
 

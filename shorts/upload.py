@@ -54,9 +54,9 @@ def set_thumbnail(yt, video_id: str, thumbnail: Path) -> bool:
 
 
 def upload(video: Path, script, lang: str, short: bool = True, description: str | None = None,
-           privacy: str | None = None, thumbnail: Path | None = None, synthetic: bool | None = None) -> str:
+           privacy: str | None = None, thumbnail: Path | None = None, synthetic: bool | None = None, channel: str = "main") -> str:
     """Upload a Short (default) or a long-form video. `description` overrides the script's (chapters added)."""
-    creds = _retry(lambda: ytauth.credentials(lang, SCOPES))     # silent refresh; AuthRequired on invalid_grant
+    creds = _retry(lambda: ytauth.credentials(lang, SCOPES, channel))     # silent refresh; AuthRequired on invalid_grant
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
     title = script.title.replace("<", "").replace(">", "").strip()
     description = (description or script.description).replace("<", "").replace(">", "")

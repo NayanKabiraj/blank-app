@@ -100,13 +100,22 @@ def _fernet():
     return Fernet(key)
 
 
+# Upload channels (owner decision 2 Dec 2026): "main" = CuriousLoop (explainers; tokens per language as before, Hindi uses the English one),
+# "scary" = ScaryStories (story videos). Each extra channel has ONE token of its own, stored in data/yt_token_<channel>.enc.
+CHANNELS = {"main": "CuriousLoop", "scary": "ScaryStories"}
+
+
+def channel_name(channel: str) -> str:
+    return CHANNELS.get(channel, channel)
+
+
 def token_file(lang: str):
     return config.DATA_DIR / f"yt_token_{lang}.enc"
 
 
-def load_saved_token(lang: str) -> str:
+def load_saved_token(lang: str, channel: str = "main") -> str:
     """The refresh token the callback saved (encrypted in data/), or '' (also '' when the client secret changed)."""
-    for name in (lang, "en"):
+    for name in ((lang, "en") if channel == "main" else (channel,)):
         f = token_file(name)
         if f.exists() and config.YT_CLIENT_SECRET:
             try:
@@ -116,24 +125,25 @@ def load_saved_token(lang: str) -> str:
     return ""
 
 
-def candidates(lang: str = "en") -> list[str]:
-    """Refresh tokens to try, newest source first: the one the phone flow stored, then the YT_REFRESH_TOKEN secret."""
+def candidates(lang: str = "en", channel: str = "main") -> list[str]:
+    """Refresh tokens to try, newest source first: the one the phone flow stored, then the YT_REFRESH_TOKEN secret (main channel only:
+    another channel never falls back to the main channel's token, or a video would go to the wrong channel)."""
     out = []
-    for tok in (load_saved_token(lang), config.YT_REFRESH_TOKENS.get(lang, "")):
+    for tok in (load_saved_token(lang, channel), config.YT_REFRESH_TOKENS.get(lang, "") if channel == "main" else ""):
         if tok and tok not in out:
             out.append(tok)
     return out
 
 
-def credentials(lang: str = "en", scopes=None):
+def credentials(lang: str = "en", scopes=None, channel: str = "main"):
     """Google credentials with a fresh access token. Expired access token + valid refresh token -> refreshed silently.
     Raises AuthRequired on invalid_grant (every stored refresh token is dead); network/5xx errors propagate for the caller to retry."""
     from google.auth.exceptions import RefreshError
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
-    toks = candidates(lang)
+    toks = candidates(lang, channel)
     if not toks:
-        raise AuthRequired("No Google refresh token is stored.")
+        raise AuthRequired(f"No Google refresh token is stored for the {channel_name(channel)} channel.")
     for tok in toks:
         creds = Credentials(None, refresh_token=tok, token_uri=TOKEN_URI, client_id=config.YT_CLIENT_ID,
                             client_secret=config.YT_CLIENT_SECRET, scopes=scopes)
@@ -176,10 +186,11 @@ def _queued() -> list[str]:
         return []
 
 
-def request_authorization(reason: str, kind: str = "youtube_upload") -> dict:
-    """Create (or reuse the still-valid) pending authorization and return it. Writes data/oauth_pending.json."""
+def request_authorization(reason: str, kind: str = "youtube_upload", channel: str = "main") -> dict:
+    """Create (or reuse the still-valid) pending authorization and return it. Writes data/oauth_pending.json.
+    `channel` says which channel's token the callback will store ("main" = CuriousLoop, "scary" = ScaryStories)."""
     rec = load_pending()
-    if _live(rec):
+    if _live(rec) and rec.get("channel", "main") == channel:
         rec["operation"]["queued"] = _queued() or rec["operation"].get("queued", [])
         PENDING.write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
         return rec
@@ -190,7 +201,7 @@ def request_authorization(reason: str, kind: str = "youtube_upload") -> dict:
                                 "scope": SCOPE, "access_type": "offline", "prompt": "consent", "include_granted_scopes": "true",
                                 "state": state, "code_challenge": challenge, "code_challenge_method": "S256"})
     rec = {"status": "waiting", "state": state, "created_at": _iso(_now()), "expires_at": _iso(_now() + dt.timedelta(minutes=TTL_MIN)),
-           "redirect_uri": config.OAUTH_REDIRECT_URI, "reason": reason[:200], "auth_url": AUTH_URI + "?" + q,
+           "redirect_uri": config.OAUTH_REDIRECT_URI, "reason": reason[:200], "auth_url": AUTH_URI + "?" + q, "channel": channel,
            "verifier_enc": _fernet().encrypt(verifier.encode()).decode(),
            "operation": {"kind": kind, "queued": _queued(), "resume": "python -m shorts.pending flush"}}
     config.DATA_DIR.mkdir(exist_ok=True)
@@ -206,9 +217,11 @@ def banner(rec: dict | None = None) -> str:
         return ""
     reason = "Refresh token expired or was revoked." if "invalid_grant" in rec["reason"] or "expired" in rec["reason"].lower() else rec["reason"]
     queued = rec.get("operation", {}).get("queued", [])
+    ch = rec.get("channel", "main")
     return ("🔐 Google authorization required\n"
             f"Reason: {reason}\n"
-            "Action: Tap the authorization link below.\n\n"
+            + (f"Channel: {channel_name(ch)} - on Google's account screen choose the {channel_name(ch)} channel, not CuriousLoop.\n" if ch != "main" else "")
+            + "Action: Tap the authorization link below.\n\n"
             "Tap here to authorize YTConnect\n"
             f"{rec['auth_url']}\n\n"
             f"Status: Waiting for authorization (valid until {rec['expires_at'].replace('+00:00', ' UTC')}).\n"
@@ -243,6 +256,7 @@ def complete(code: str, state: str) -> tuple[bool, str]:
     if dt.datetime.fromisoformat(rec["expires_at"]) <= _now():
         _write_status("expired", "authorization request expired")
         return False, "This authorization request has expired; a new link is needed."
+    channel = rec.get("channel", "main")
     verifier = _fernet().decrypt(rec["verifier_enc"].encode()).decode()
     r = requests.post(TOKEN_URI, data={"code": code, "client_id": config.YT_CLIENT_ID, "client_secret": config.YT_CLIENT_SECRET,
                                        "redirect_uri": rec["redirect_uri"], "grant_type": "authorization_code",
@@ -257,7 +271,7 @@ def complete(code: str, state: str) -> tuple[bool, str]:
     new = body.get("refresh_token")
     if not new:                                   # Google sometimes returns only an access token: keep the stored one if it still works
         try:
-            credentials("en")
+            credentials("en") if channel == "main" else credentials("en", channel=channel)
             _write_status("restored", "kept the existing refresh token")
             PENDING.unlink(missing_ok=True)
             return True, "Authorization successful; the existing refresh token is still valid and was kept."
@@ -268,8 +282,8 @@ def complete(code: str, state: str) -> tuple[bool, str]:
     if chk.status_code != 200:
         return False, f"The new refresh token did not work: {chk.json().get('error')}"
     config.DATA_DIR.mkdir(exist_ok=True)
-    token_file("en").write_bytes(_fernet().encrypt(new.encode()))
-    _write_status("restored", "new refresh token stored")
+    token_file("en" if channel == "main" else channel).write_bytes(_fernet().encrypt(new.encode()))
+    _write_status("restored", "new refresh token stored" + ("" if channel == "main" else f" for the {channel_name(channel)} channel"))
     PENDING.unlink(missing_ok=True)
     return True, f"New credentials have been stored securely (scope: {granted})."
 
@@ -311,7 +325,8 @@ def main() -> int:
         print("YT_CLIENT_ID / YT_CLIENT_SECRET are not set.")
         return 1
     if cmd == "url":
-        print(banner(request_authorization("Google authorization was requested by hand.")))
+        ch = (sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "main")
+        print(banner(request_authorization("Google authorization was requested by hand.", channel=ch)))
         return 0
     if cmd == "status":
         rec = load_pending()
