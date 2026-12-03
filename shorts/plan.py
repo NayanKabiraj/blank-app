@@ -188,6 +188,14 @@ def _animation_problems(plan) -> list[str]:
             out.append(f"{lang}: animation_pack is empty - write the scene-specific animation (generated_animations/scenes/<id>/) for this video")
             continue
         try:
+            from . import anidoodle
+            if anidoodle.film_exists(pack):          # a chalkboard film (owner request 3 Dec 2026): its own checks instead of the vox-pack ones
+                out += [f"{lang}: {p}" for p in anidoodle.film_problems(pack, lang, len(s.scenes))]
+                continue
+        except Exception as exc:  # noqa: BLE001
+            out.append(f"{lang}: film {pack!r} cannot be checked ({exc})")
+            continue
+        try:
             from generated_animations import packs
             have = packs.covered(pack)
         except Exception as exc:  # noqa: BLE001

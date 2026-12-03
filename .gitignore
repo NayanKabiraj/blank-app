@@ -183,3 +183,4 @@ output/
 # the line-art library (lineart/lib) is source, not a Python build folder
 !lineart/lib/
 !lineart/lib/**
+.anidoodle-engine/
