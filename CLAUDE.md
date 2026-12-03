@@ -24,8 +24,8 @@ the workflow renders.
 5. **Reuse the repository**: search before building; do not rebuild a working pipeline, duplicate a component or touch unrelated files. Never say
    something works unless it was actually tested.
 6. **Uploads stay private** unless the owner changes `YT_PRIVACY`. Videos YouTube refuses wait in `videos/unpublished/` and upload first next time.
-7. Scheduled tasks commit nothing, with ONE exception the owner explicitly authorised (22 Nov 2026): each run commits that day's animation (rule 10; since 3 Dec 2026 a chalkboard film, rule 27) - only the new folder
-   `anidoodle/films/<id>/` (or, for the old vox packs, `generated_animations/scenes/<pack>/`), never edits to existing packs or other code - straight to `main` before dispatching the workflow, because the workflow
+7. Scheduled tasks commit nothing, with ONE exception the owner explicitly authorised (22 Nov 2026): each run commits that day's animation (rule 10; since 3 Dec 2026 a film, rule 27) - only the new folder
+   `anidoodle/films/<id>/` plus that video's additions to `anidoodle/chalklib/` and `anidoodle/LIBRARY.md` (rule 29) (or, for the old vox packs, `generated_animations/scenes/<pack>/`), never edits to existing packs or other code - straight to `main` before dispatching the workflow, because the workflow
    renders from `main`. A second exception (24 Nov 2026): the weekly research run (`shorts/WEEKLY_RESEARCH.md`) may merge ONE pull request that touches only `strategy/research-queue.json` and `strategy/research/`. A third exception (27 Nov 2026): the Videosly horror run (rule 22) may commit `data/videosly/history.json` straight to `main`. Interactive work goes on a branch and a pull request (direct pushes to `main` are allowed by `.claude/settings.json`).
 
 8. **Every video ends with the closing line** "Thanks for watching the video! Please like, share and subscribe to watch more interesting
