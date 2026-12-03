@@ -1,0 +1,16 @@
+{
+ "status": "waiting",
+ "state": "sWKgdnc6mEWd_wTPbM5FtGJrOuKRWJc5M9iao0gu420",
+ "created_at": "2026-12-03T05:53:29+00:00",
+ "expires_at": "2026-12-04T05:53:29+00:00",
+ "redirect_uri": "https://nayankabiraj.github.io/blank-app/oauth/callback.html",
+ "reason": "Google authorization was requested by hand.",
+ "auth_url": "https://accounts.google.com/o/oauth2/v2/auth?client_id=142817673035-iqkr84gp636v99btpalpsinsvn4nttig.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fnayankabiraj.github.io%2Fblank-app%2Foauth%2Fcallback.html&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyt-analytics.readonly&access_type=offline&prompt=consent&include_granted_scopes=true&state=sWKgdnc6mEWd_wTPbM5FtGJrOuKRWJc5M9iao0gu420&code_challenge=-ufWwwMmia-VHZCn8TbM5kgrGSM6sUu-g0xEdjxGdhE&code_challenge_method=S256",
+ "channel": "scary",
+ "verifier_enc": "gAAAAABrEQPZiFdMn5kM4mdj7PY95SBsuArVJy1NuWDbiKPTRo-9YNU2QRPS3zj3ma64dMExmBjwsyxx7KlJXgBP5uIM2SdAaowkVwQbOFM5qkW7Y2514mQ4u7cBjr4xAA6vEVvyNHnqA88btFXnd9Nf69dcPgxu3e_yR-F4BgRJ0JL5nlGvUv673un0yxSyuh93rAY1MSQ7",
+ "operation": {
+  "kind": "youtube_upload",
+  "queued": [],
+  "resume": "python -m shorts.pending flush"
+ }
+}
