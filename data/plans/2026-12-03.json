@@ -1,0 +1,252 @@
+{
+  "niche": "Space & Universe",
+  "topic": "Why is the sunset red or orange?",
+  "research_summary": "Candidates: (1) Why is the sunset red - Part 2 of the 'space is black' Short (24.8/day), space+nature top slot, everyday sky, a test the viewer does tonight 84; (2) Why is the sky blue on Mars butterscotch 66; (3) What is a green flash at sunset 60. Titles: 'Why Is the Sunset Red or Orange? The Blue Vanishes' 44/50; 'Why Is the Sky Blue but the Sunset Red?' 42; 'Where Does the Sky's Blue Go at Sunset?' 40. Thumbnails: a half blue half red sky with a flat sun, big question mark. Hooks: A) 'Why is the sky blue at noon but red at sunset?' (pick: the viewer's own sky, 11 words) B) 'The sky is not red at sunset. The blue is just missing.' C) 'At sunset, your air eats the blue.' Loops: primary = why does the same sun look red later; micro = what is sunlight made of, what scatters; reversal = the red was always there, the blue was removed; payoff = tonight's sunset test. Self-score 12/14. Claims: Sunlight is a mix of colours; air scatters blue light most because of its short wavelength (NASA Space Place 'Why is the sky blue?'; Met Office 'Why is the sunset red?') VERIFIED. At sunrise and sunset the light crosses far more air, so much of the blue is scattered away and mostly red and orange reach you (NASA Space Place; Met Office; UCAR SciEd 'The Appearance of the Sky') VERIFIED. Dust, pollution and aerosols scatter more blue and can deepen the red (NASA Space Place; UCAR SciEd) VERIFIED. Gap: seo-research 3 Dec: best autocomplete phrase 'why is the sunset red or orange' (23.25) is in the title and first tag, 'why is sunset red and sky blue' (4.33) in a tag; outlier data NOT AVAILABLE (SEO outlier step returned none), so no outlier claim. Channel check: 2026-12-03 (channel_trends, YouTube Analytics 28 d): 48 subscribers, Shorts 3,032 views / 39.4 % viewed, long-form 134 views / 16.9 % viewed, 1.01 subscribers per 1,000 views; top: Hindi GPS Short 912 views. Changes made because of it: followed the recommended slots (space+nature, mind+body, myth explore); the line-art explore slot is skipped today because story content now goes to the ScaryStories channel, whose pipeline code is not merged yet, so myth takes the slot; space slot is curiosity-test arm 6/6. Learning applied: payoff early, concrete everyday hook (the viewer's own sky, skin, school fact), series promise in the first 20 s, question-led titles (question/why 1.14x), questions every 2-3 scenes. Hooks: three variants A/B/C, pick A. Loops: primary open loop = same sun, different colour; reversal = the blue is removed, not the red added; payoff = tonight's test. Growth: lever = Part 2 of a winning Short (24.8/day) in the top family, curiosity-test arm (answer before second 22), series promise 'Sky mysteries'; policy check = settled optics, two sources per claim, no health or sensitive topic.",
+  "mood": "inspiring",
+  "cluster": "Sky mysteries",
+  "follow_ups": [
+    "What is the green flash at sunset?",
+    "Why is the sky blue on Earth but butterscotch on Mars?",
+    "Why are some sunsets purple?"
+  ],
+  "gate_score": 84,
+  "format_test": "curiosity",
+  "english": {
+    "title": "Why Is the Sunset Red or Orange? The Blue Vanishes",
+    "description": "The sky is blue at noon and red at sunset because the Sun's light crosses far more air, scattering the blue away. See what is left, and test it at tonight's sunset. Part of our Sky mysteries series. #Shorts #Sunset #Space",
+    "tags": [
+      "why is the sunset red or orange",
+      "why is sunset red and sky blue",
+      "why is the sky blue",
+      "sunset colors explained",
+      "space facts",
+      "sky mysteries"
+    ],
+    "hook_text": "Where did the blue go?",
+    "thumbnail_text": "Blue vanishes",
+    "thumbnail_question": "Why is the sunset red?",
+    "next_video": "What is the green flash at sunset?",
+    "pinned_comment": "Watch tonight's sunset: which colour is the last one you see?",
+    "scenes": [
+      {
+        "text": "Why is the sky blue at noon but red at sunset?",
+        "keyword": "sunset",
+        "graphic": {
+          "kind": "myth",
+          "headline": "Sky colours",
+          "caption": "",
+          "items": [
+            "Blue at noon",
+            "Red at sunset"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Sunlight is every colour mixed. Air scatters blue light the most.",
+        "keyword": "scatters",
+        "graphic": {
+          "kind": "flow",
+          "headline": "Sunlight",
+          "caption": "",
+          "items": [
+            "Sun",
+            "Air",
+            "Your eye"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "At sunset the light crosses far more air, so the blue is scattered away and mostly red and orange reach you.",
+        "keyword": "blue",
+        "graphic": {
+          "kind": "build",
+          "headline": "The long path",
+          "caption": "",
+          "items": [
+            "Low Sun",
+            "More air",
+            "Red is left"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "At noon the path is short, so blue scatters across the whole sky.",
+        "keyword": "noon",
+        "graphic": {
+          "kind": "compare",
+          "headline": "Path through air",
+          "caption": "",
+          "items": [
+            "Noon",
+            "Sunset"
+          ],
+          "values": [
+            2.0,
+            6.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Dust makes it stronger, so some sunsets glow deep red.",
+        "keyword": "Dust",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "Dust deepens it",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "cloud"
+        }
+      },
+      {
+        "text": "Tonight, watch the Sun go down. Which colour do you see last?",
+        "keyword": "last",
+        "graphic": {
+          "kind": "chat",
+          "headline": "Your test",
+          "caption": "",
+          "items": [
+            "Watch the sunset",
+            "Which colour last?"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "answer_scene": 3,
+    "animation_pack": "sunset_light_vox"
+  },
+  "hindi": {
+    "title": "सूर्यास्त लाल या नारंगी क्यों होता है? नीला कहाँ गया",
+    "description": "आसमान दोपहर में नीला और शाम को लाल इसलिए दिखता है क्योंकि सूरज की रोशनी को बहुत ज़्यादा हवा पार करनी पड़ती है और नीला बिखर जाता है। आज शाम ख़ुद जाँचिए। हमारी आसमान के रहस्य सीरीज़ का हिस्सा। #Shorts #सूर्यास्त #अंतरिक्ष",
+    "tags": [
+      "सूर्यास्त लाल क्यों होता है",
+      "why is the sunset red",
+      "आसमान नीला क्यों होता है",
+      "सूर्यास्त के रंग",
+      "अंतरिक्ष तथ्य",
+      "आसमान के रहस्य"
+    ],
+    "hook_text": "नीला कहाँ गया?",
+    "thumbnail_text": "नीला ग़ायब",
+    "thumbnail_question": "सूर्यास्त लाल क्यों?",
+    "next_video": "सूर्यास्त में हरी चमक क्या है?",
+    "pinned_comment": "आज का सूर्यास्त देखिए: आख़िर में कौन सा रंग दिखा?",
+    "scenes": [
+      {
+        "text": "आसमान दोपहर में नीला, शाम को लाल क्यों?",
+        "keyword": "शाम",
+        "graphic": {
+          "kind": "myth",
+          "headline": "आसमान के रंग",
+          "caption": "",
+          "items": [
+            "दोपहर में नीला",
+            "शाम को लाल"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "सूरज की रोशनी में सभी रंग हैं। हवा नीले को सबसे ज़्यादा बिखेरती है।",
+        "keyword": "बिखेरती",
+        "graphic": {
+          "kind": "flow",
+          "headline": "सूरज की रोशनी",
+          "caption": "",
+          "items": [
+            "सूरज",
+            "हवा",
+            "आपकी आँख"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "शाम को रोशनी को बहुत हवा पार करनी पड़ती है, इसलिए नीला बिखर जाता है और लाल-नारंगी बचता है।",
+        "keyword": "नीला",
+        "graphic": {
+          "kind": "build",
+          "headline": "लंबा रास्ता",
+          "caption": "",
+          "items": [
+            "नीचा सूरज",
+            "ज़्यादा हवा",
+            "लाल बचा"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "दोपहर में रास्ता छोटा है, इसलिए नीला पूरे आसमान में फैलता है।",
+        "keyword": "दोपहर",
+        "graphic": {
+          "kind": "compare",
+          "headline": "हवा में रास्ता",
+          "caption": "",
+          "items": [
+            "दोपहर",
+            "शाम"
+          ],
+          "values": [
+            2.0,
+            6.0
+          ],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "धूल इसे गहरा करती है, इसलिए कुछ सूर्यास्त गहरे लाल होते हैं।",
+        "keyword": "धूल",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "धूल गहरा करती है",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "cloud"
+        }
+      },
+      {
+        "text": "आज शाम सूरज को डूबते देखिए। आख़िर में कौन सा रंग?",
+        "keyword": "आख़िर",
+        "graphic": {
+          "kind": "chat",
+          "headline": "आपकी जाँच",
+          "caption": "",
+          "items": [
+            "सूर्यास्त देखिए",
+            "आख़िर में कौन सा रंग?"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "answer_scene": 3,
+    "animation_pack": "sunset_light_vox"
+  }
+}

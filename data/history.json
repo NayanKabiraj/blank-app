@@ -1567,5 +1567,39 @@
         "video_id": "oljvyVZypAU"
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "niche": "Space & Universe",
+    "topic": "Why is the sunset red or orange?",
+    "mood": "inspiring",
+    "cluster": "Sky mysteries",
+    "follow_ups": [
+      "What is the green flash at sunset?",
+      "Why is the sky blue on Earth but butterscotch on Mars?",
+      "Why are some sunsets purple?"
+    ],
+    "next_video": "What is the green flash at sunset?",
+    "gate_score": 84,
+    "thumbnail_text": "Blue vanishes",
+    "format_test": "curiosity",
+    "videos": {
+      "en": {
+        "file": "2026-12-03_en.mp4",
+        "saved_to": "videos/2026-12-03/en.mp4",
+        "answer_scene": 3,
+        "answer_at": 14.7,
+        "duration": 35.24,
+        "video_id": "ctR9lBfSadA"
+      },
+      "hi": {
+        "file": "2026-12-03_hi.mp4",
+        "saved_to": "videos/2026-12-03/hi.mp4",
+        "answer_scene": 3,
+        "answer_at": 15.24,
+        "duration": 38.05,
+        "video_id": "ryEsCS89O44"
+      }
+    }
   }
 ]
