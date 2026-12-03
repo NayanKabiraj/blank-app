@@ -1601,5 +1601,33 @@
         "video_id": "ryEsCS89O44"
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "niche": "Human Body",
+    "topic": "Why do we get goosebumps?",
+    "mood": "upbeat",
+    "cluster": "Mind & Body",
+    "follow_ups": [
+      "Why can't you remember being a baby?",
+      "Why do you yawn when others yawn?",
+      "Why does music give you chills?"
+    ],
+    "next_video": "Why can't you remember being a baby?",
+    "gate_score": 83,
+    "thumbnail_text": "Tiny muscle",
+    "format_test": "",
+    "videos": {
+      "en": {
+        "file": "2026-12-03_en.mp4",
+        "saved_to": "videos/2026-12-03/en.mp4",
+        "video_id": "tD-m2hWm9ro"
+      },
+      "hi": {
+        "file": "2026-12-03_hi.mp4",
+        "saved_to": "videos/2026-12-03/hi.mp4",
+        "video_id": "GUAppeDZoxA"
+      }
+    }
   }
 ]
