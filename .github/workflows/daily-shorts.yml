@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       format:
-        description: "cinematic (premium motion-graphics Short - deep navy/black, glow, particles, camera drift, FFmpeg crossfades; same plan schema as shorts; renders only, never uploads), shorts (the daily 45-55 second whiteboard Shorts), documentary (5-15 minute whiteboard videos; plan schema: python -m shorts.plan doc-schema), director (Claude-directed dynamic Three.js Short from a manifest in manifest_json), director-documentary (the same, 5-10 minute landscape), lineart (a line-art story Short: ink-on-paper SVG scene lineart/scenes/<animation_pack>/ rendered in headless Chromium; same plan schema as shorts, animation_pack = the scene id), stockreel (real Wikimedia Commons stock-footage Short, Ken Burns pan/zoom, from the same plan schema as shorts; no API key needed), stockreel-documentary (the same, long-form), voicelab (voice samples, no video), ytauth (one-time YouTube sign-in) or upload (upload an already saved day to YouTube, or just check the credentials with dry_run)"
+        description: "cinematic (premium motion-graphics Short - deep navy/black, glow, particles, camera drift, FFmpeg crossfades; same plan schema as shorts; renders only, never uploads), shorts (the daily 45-55 second whiteboard Shorts), documentary (5-15 minute whiteboard videos; plan schema: python -m shorts.plan doc-schema), director (Claude-directed dynamic Three.js Short from a manifest in manifest_json), director-documentary (the same, 5-10 minute landscape), anidoodle (an anidoodle CHALKBOARD Short, the channel format since 3 Dec 2026: a chalkboard film written as code in anidoodle/films/<animation_pack>/film.ts, rendered by the pinned anidoodle engine; same plan schema as shorts), lineart (a line-art story Short: ink-on-paper SVG scene lineart/scenes/<animation_pack>/ rendered in headless Chromium; same plan schema as shorts, animation_pack = the scene id), stockreel (real Wikimedia Commons stock-footage Short, Ken Burns pan/zoom, from the same plan schema as shorts; no API key needed), stockreel-documentary (the same, long-form), voicelab (voice samples, no video), ytauth (one-time YouTube sign-in) or upload (upload an already saved day to YouTube, or just check the credentials with dry_run)"
         type: string
         default: "shorts"
       auth_code:
@@ -170,7 +170,7 @@ jobs:
             || echo "::warning::The local image model could not be installed; AI/Wikimedia photos are used instead"
 
       - uses: actions/setup-node@v4
-        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' }}
+        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' }}
         with:
           node-version: "22"
           cache: npm
@@ -179,14 +179,14 @@ jobs:
             shorts/director/package-lock.json
 
       - name: Install the animation renderer (Playwright + headless Chromium)
-        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && !startsWith(inputs.format, 'director') && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' }}
+        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && !startsWith(inputs.format, 'director') && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' }}
         working-directory: shorts/explainer
         run: |
           npm ci --no-audit --no-fund
           npx playwright install --with-deps chromium
 
       - name: Install the director engine (Three.js + fonts + Playwright + headless Chromium; also draws the thumbnails)
-        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && inputs.format != 'voicelab' && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' }}
+        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && inputs.format != 'voicelab' && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' }}
         working-directory: shorts/director
         run: |
           npm ci --no-audit --no-fund
@@ -205,6 +205,18 @@ jobs:
         run: |
           npm ci --no-audit --no-fund
           npx playwright install --with-deps chromium
+
+      - uses: actions/setup-node@v4
+        if: ${{ inputs.format == 'anidoodle' }}
+        with:
+          node-version: "22"
+
+      - name: Install the anidoodle chalkboard engine (pinned checkout + Playwright Chromium)
+        if: ${{ inputs.format == 'anidoodle' }}
+        run: |
+          python -c "from shorts.anidoodle import engine; print(engine.ensure_engine())"
+          cd .anidoodle-engine/skills/anidoodle/engine
+          npx playwright-core install --with-deps chromium
 
       - name: Voice lab - generate voice samples from several free engines
         if: ${{ inputs.format == 'voicelab' }}
@@ -261,6 +273,7 @@ jobs:
             cp "$SAMPLE" "$RUNNER_TEMP/plan.json"
           fi
           if [ "$IN_FORMAT" = "lineart" ]; then python -m shorts.lineart.run --plan-file "$RUNNER_TEMP/plan.json" --langs "${{ matrix.langs }}" --validate-only || echo "::warning::Line-art plan has warnings (see above)"
+          elif [ "$IN_FORMAT" = "anidoodle" ]; then python -m shorts.anidoodle.run --plan-file "$RUNNER_TEMP/plan.json" --langs "${{ matrix.langs }}" --validate-only || echo "::warning::Anidoodle plan has warnings (see above)"
           else python -m shorts.plan "$CHECK" "$RUNNER_TEMP/plan.json" || echo "::warning::Plan has warnings (see above)"; fi
 
       - name: Render and publish (director, Three.js)
@@ -296,6 +309,8 @@ jobs:
             python -m shorts.stockreel.run "${ARGS[@]}" --documentary
           elif [ "$IN_FORMAT" = "lineart" ]; then
             python -m shorts.lineart.run "${ARGS[@]}"
+          elif [ "$IN_FORMAT" = "anidoodle" ]; then
+            python -m shorts.anidoodle.run "${ARGS[@]}"
           elif [ "$IN_FORMAT" = "stockreel" ]; then
             python -m shorts.stockreel.run "${ARGS[@]}"
           else
@@ -339,6 +354,11 @@ jobs:
             output_lineart/*_youtube.txt
             output_lineart/plan.json
             output_lineart/result.json
+            output_anidoodle/*.mp4
+            output_anidoodle/*.jpg
+            output_anidoodle/*_youtube.txt
+            output_anidoodle/plan.json
+            output_anidoodle/result.json
           retention-days: 14
           if-no-files-found: ignore
 

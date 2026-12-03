@@ -20,7 +20,12 @@ Fields as `shorts/sample_plan.json`. research_summary has Candidates, Titles, Th
 thumbnail_question, title <= 65, 5-8 tags, 2-3 hashtags, >= 3 question scenes (one in the first two), >= 4 graphic kinds; Short 100-112 words EN (validator 100-142), Hindi 85-125; Hindi headline <= 28 characters; mood one of calm/upbeat/dramatic/inspiring/mysterious.
 `python3 -m shorts.plan validate <file>` must be clean.
 
-## 4. Pack (rule 10, vox look; ONE bilingual pack per topic)
+## FORMAT CHANGE (owner request, 3 Dec 2026, CLAUDE.md rule 27): every explainer is an anidoodle CHALKBOARD FILM
+Replace section 4's pack with a film: `anidoodle/films/<id>/film.ts` (guide + toolkit: `anidoodle/AUTHORING.md`, reference `anidoodle/films/goosebumps_chalk/film.ts`; `animation_pack` = `<id>` in both language blocks, every string `k.L("EN","हिन्दी")`).
+Check with `python3 -m shorts.plan validate plan.json` and `python3 -m shorts.anidoodle.preview plan.json --lang en` (and `--lang hi`): open each `sheet_<lang>.png` once, fix, re-render only if you changed something. Commit ONLY the new `anidoodle/films/<id>/` folder to `main`, then dispatch the day's plans once with `daily-batch.yml`
+with `format` = `anidoodle` (not `shorts`). Everything else in this guide (research, plan fields, SEO, curiosity arm, Videosly pair to ScaryStories, summary) is unchanged. If a film cannot be made for a topic, say why and fall back to a vox pack and format `shorts`.
+
+## 4. Pack (rule 10, vox look; ONE bilingual pack per topic) - SUPERSEDED by the film above
 `generated_animations/scenes/<id>/`: `shots.json` {"topic","look":"vox","shots":[{"module","scenes":[..]}]}, `scene_NNN.py` modules, `__init__.py`. Start every scene module with
 `from generated_animations.shared.packkit import *` (Beat helpers, figure/phone/plane..., vox, level/show/window). Wrap each beat in its own function (`def beat0(b): ...; beat0(B[0])`), bilingual text via `vox.L(ctx, "EN", "हिन्दी")`, motion tied to `ctx.elapsed()`
 (always `b.live`/`b.mover`), fade with the beat, stage inside about +-3.2 x / -2.6..+2.9 y for Shorts. Patterns: `generated_animations/scenes/phone_prox_vox/`, `bh_fall_vox/`, `last_train_vox/`.
