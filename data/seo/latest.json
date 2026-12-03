@@ -1,248 +1,1044 @@
 {
- "generated": "2026-12-02T03:01:51+00:00",
+ "generated": "2026-12-03T02:55:13+00:00",
  "queries": {
-  "is glass a liquid": {
+  "why is the sunset red": {
    "suggest": [
     {
-     "phrase": "is glass liquid or solid",
-     "score": 2.25
-    },
-    {
-     "phrase": "why is glass considered a supercooled liquid",
-     "score": 2.0
-    },
-    {
-     "phrase": "glass in liquid form",
-     "score": 1.75
-    },
-    {
-     "phrase": "glass is assumed to be a supercooled liquid why",
-     "score": 1.33
-    },
-    {
-     "phrase": "glass is a liquid",
-     "score": 1.0
-    },
-    {
-     "phrase": "glass of water with ice",
-     "score": 1.0
-    },
-    {
-     "phrase": "glass is supercooled liquid",
-     "score": 1.0
-    },
-    {
-     "phrase": "is glass a solid or liquid",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "do old windows flow": {
-   "suggest": [
-    {
-     "phrase": "double glazing old windows",
-     "score": 11.0
-    },
-    {
-     "phrase": "old windows 10",
-     "score": 1.33
-    },
-    {
-     "phrase": "how replace old windows",
-     "score": 1.0
-    },
-    {
-     "phrase": "how to fix old windows",
-     "score": 1.0
-    },
-    {
-     "phrase": "cold frame from old windows",
-     "score": 1.0
-    },
-    {
-     "phrase": "double pane windows dirty inside",
-     "score": 1.0
-    },
-    {
-     "phrase": "old windows version",
-     "score": 1.0
-    },
-    {
-     "phrase": "how remove old windows",
-     "score": 0.5
-    },
-    {
-     "phrase": "old windows",
-     "score": 0.5
-    },
-    {
-     "phrase": "clean double pane windows",
-     "score": 0.5
-    },
-    {
-     "phrase": "old double hung windows",
-     "score": 0.5
-    },
-    {
-     "phrase": "how to do window sills",
-     "score": 0.33
-    },
-    {
-     "phrase": "double pane storm windows",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "why are old windows thicker at the bottom": {
-   "suggest": [
-    {
-     "phrase": "why is my hair not growing evenly",
-     "score": 13.5
-    },
-    {
-     "phrase": "why my hair is growing slow",
-     "score": 4.83
-    },
-    {
-     "phrase": "why is my hair growing unevenly",
+     "phrase": "why is sunset red and sky blue",
      "score": 4.33
     },
     {
-     "phrase": "why is the side of my hair not growing",
-     "score": 2.58
+     "phrase": "why is the sunset red or orange",
+     "score": 3.5
     },
     {
-     "phrase": "why the hair is not growing",
+     "phrase": "why the sun sets red kingdom hearts",
+     "score": 2.25
+    },
+    {
+     "phrase": "why is the sun red during sunrise and sunset",
+     "score": 1.53
+    },
+    {
+     "phrase": "why is the sky blue and the sunset red",
+     "score": 1.33
+    },
+    {
+     "phrase": "why is the sky red at sunset",
      "score": 1.0
     },
     {
-     "phrase": "why are my peppers not growing",
-     "score": 1.0
-    },
-    {
-     "phrase": "why is one part of my hair not growing",
-     "score": 0.83
-    },
-    {
-     "phrase": "when to replace windows",
+     "phrase": "why sunrise and sunset red-orange in color",
      "score": 0.5
     },
     {
-     "phrase": "why is my hair getting thicker but not longer",
+     "phrase": "why is sunrise and sunset red",
+     "score": 0.45
+    },
+    {
+     "phrase": "why does sunset appear red",
+     "score": 0.33
+    },
+    {
+     "phrase": "why does the setting sun appear red",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 157,
+    "share_shorts": 0.0,
+    "share_questions": 0.8,
+    "median_title_chars": 45,
+    "recurring_words": [
+     "sunset",
+     "sunsets",
+     "science",
+     "blue",
+     "sunrise"
+    ],
+    "common_tags": [
+     "science",
+     "why is the sunset red",
+     "canon",
+     "universe",
+     "blue sky",
+     "why are sunsets red",
+     "scattering of light",
+     "why sun appears red during sunrise and sunset"
+    ],
+    "outliers": [
+     {
+      "title": "Why Is The Sunset Red?",
+      "channel": "Astronomic",
+      "views": 200806,
+      "subs": 44900,
+      "ratio": 4.5,
+      "age_days": 4173,
+      "seconds": 262,
+      "tags": [
+       "space",
+       "cosmos",
+       "universe",
+       "nasa",
+       "science",
+       "astrophysics"
+      ]
+     },
+     {
+      "title": "Beautiful Science - Why does the sky change color at sunset?",
+      "channel": "Beautiful Science",
+      "views": 82620,
+      "subs": 34500,
+      "ratio": 2.4,
+      "age_days": 2806,
+      "seconds": 132,
+      "tags": [
+       "Astronomy",
+       "Physics",
+       "Science",
+       "Universe",
+       "astronomy",
+       "crash course"
+      ]
+     },
+     {
+      "title": "Science Lab: Why is the sky blue? Why is the sunset red?  (Canon Official)",
+      "channel": "Canon",
+      "views": 18159,
+      "subs": 8300,
+      "ratio": 2.2,
+      "age_days": 1915,
+      "seconds": 135,
+      "tags": [
+       "canon",
+       "Canon",
+       "CANON",
+       "children",
+       "kids",
+       "summervacation"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Neil deGrasse Tyson Explains “The Sunset Illusion”",
+      "channel": "StarTalk",
+      "views": 742490,
+      "subs": 6060000,
+      "ratio": 0.1,
+      "age_days": 2318,
+      "seconds": 980,
+      "tags": [
+       "startalk",
+       "star talk",
+       "startalk radio",
+       "neil degrasse tyson",
+       "neil tyson",
+       "science"
+      ]
+     },
+     {
+      "title": "Why are sunsets red? | #aumsum #kids #science #education #children",
+      "channel": "It's AumSum Time",
+      "views": 561667,
+      "subs": 4810000,
+      "ratio": 0.1,
+      "age_days": 3079,
+      "seconds": 82,
+      "tags": [
+       "aum",
+       "aumsum",
+       "aum sum",
+       "it's aumsum time",
+       "smart learning for all",
+       "animation"
+      ]
+     },
+     {
+      "title": "Why Sun Appears Red During Sunrise and Sunset",
+      "channel": "Manocha Academy",
+      "views": 284475,
+      "subs": 1580000,
+      "ratio": 0.2,
+      "age_days": 2439,
+      "seconds": 96,
+      "tags": [
+       "why sun appears red during sunrise and sunset",
+       "why sun appears red during sunrise and sunset class 10",
+       "scattering of light class 10",
+       "why sun appears red during sunset",
+       "why is sun red at sunrise and sunset",
+       "why sun looks red during sunrise and sunset"
+      ]
+     },
+     {
+      "title": "Why Is The Sunset Red?",
+      "channel": "Astronomic",
+      "views": 200806,
+      "subs": 44900,
+      "ratio": 4.5,
+      "age_days": 4173,
+      "seconds": 262,
+      "tags": [
+       "space",
+       "cosmos",
+       "universe",
+       "nasa",
+       "science",
+       "astrophysics"
+      ]
+     },
+     {
+      "title": "Beautiful Science - Why does the sky change color at sunset?",
+      "channel": "Beautiful Science",
+      "views": 82620,
+      "subs": 34500,
+      "ratio": 2.4,
+      "age_days": 2806,
+      "seconds": 132,
+      "tags": [
+       "Astronomy",
+       "Physics",
+       "Science",
+       "Universe",
+       "astronomy",
+       "crash course"
+      ]
+     }
+    ]
+   }
+  },
+  "why are sunsets orange and red": {
+   "suggest": [
+    {
+     "phrase": "why is the sunset red or orange",
+     "score": 23.25
+    },
+    {
+     "phrase": "why are sunsets different colors",
+     "score": 5.5
+    },
+    {
+     "phrase": "why are sunsets red",
+     "score": 2.0
+    },
+    {
+     "phrase": "why is sunset red orange or yellow",
+     "score": 1.5
+    },
+    {
+     "phrase": "why sun is orange at sunset",
+     "score": 1.0
+    },
+    {
+     "phrase": "why is sunset red and sky blue",
      "score": 0.33
     }
    ],
    "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
+    "available": true,
+    "videos": 15,
+    "median_seconds": 262,
+    "share_shorts": 0.07,
+    "share_questions": 0.53,
+    "median_title_chars": 58,
+    "recurring_words": [
+     "sunsets",
+     "orange",
+     "sunset",
+     "science",
+     "turn",
+     "blue"
+    ],
+    "common_tags": [
+     "universe",
+     "science",
+     "why are sunsets red",
+     "rayleigh scattering",
+     "why is the sky blue",
+     "sunrise",
+     "sunset",
+     "astronomy"
+    ],
+    "outliers": [
+     {
+      "title": "Sunset Light Screen - 10 Hours of Orange Sunset Mood Light",
+      "channel": "Mac Paverick Tech",
+      "views": 3273821,
+      "subs": 66100,
+      "ratio": 49.5,
+      "age_days": 816,
+      "seconds": 36001,
+      "tags": []
+     },
+     {
+      "title": "Why Is The Sunset Red?",
+      "channel": "Astronomic",
+      "views": 200806,
+      "subs": 44900,
+      "ratio": 4.5,
+      "age_days": 4173,
+      "seconds": 262,
+      "tags": [
+       "space",
+       "cosmos",
+       "universe",
+       "nasa",
+       "science",
+       "astrophysics"
+      ]
+     },
+     {
+      "title": "Beautiful Science - Why does the sky change color at sunset?",
+      "channel": "Beautiful Science",
+      "views": 82620,
+      "subs": 34500,
+      "ratio": 2.4,
+      "age_days": 2806,
+      "seconds": 132,
+      "tags": [
+       "Astronomy",
+       "Physics",
+       "Science",
+       "Universe",
+       "astronomy",
+       "crash course"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Sunset Light Screen - 10 Hours of Orange Sunset Mood Light",
+      "channel": "Mac Paverick Tech",
+      "views": 3273821,
+      "subs": 66100,
+      "ratio": 49.5,
+      "age_days": 816,
+      "seconds": 36001,
+      "tags": []
+     },
+     {
+      "title": "Why are sunsets red? | #aumsum #kids #science #education #children",
+      "channel": "It's AumSum Time",
+      "views": 561667,
+      "subs": 4810000,
+      "ratio": 0.1,
+      "age_days": 3079,
+      "seconds": 82,
+      "tags": [
+       "aum",
+       "aumsum",
+       "aum sum",
+       "it's aumsum time",
+       "smart learning for all",
+       "animation"
+      ]
+     },
+     {
+      "title": "Why Is The Sunset Red?",
+      "channel": "Astronomic",
+      "views": 200806,
+      "subs": 44900,
+      "ratio": 4.5,
+      "age_days": 4173,
+      "seconds": 262,
+      "tags": [
+       "space",
+       "cosmos",
+       "universe",
+       "nasa",
+       "science",
+       "astrophysics"
+      ]
+     },
+     {
+      "title": "Beautiful Science - Why does the sky change color at sunset?",
+      "channel": "Beautiful Science",
+      "views": 82620,
+      "subs": 34500,
+      "ratio": 2.4,
+      "age_days": 2806,
+      "seconds": 132,
+      "tags": [
+       "Astronomy",
+       "Physics",
+       "Science",
+       "Universe",
+       "astronomy",
+       "crash course"
+      ]
+     },
+     {
+      "title": "Why is a sunset or sunrise never blue or green? | Colourful Weather | ABC Australia",
+      "channel": "ABC Australia",
+      "views": 28851,
+      "subs": 489000,
+      "ratio": 0.1,
+      "age_days": 2793,
+      "seconds": 211,
+      "tags": [
+       "ABC",
+       "Australia",
+       "sunrise",
+       "sunset",
+       "colour spectrum",
+       "sunlight"
+      ]
+     }
+    ]
    }
   },
-  "glass flows myth": {
+  "why do we get goosebumps": {
    "suggest": [
     {
-     "phrase": "glass flows",
-     "score": 24.0
+     "phrase": "why do we get goosebumps when listening to music",
+     "score": 5.0
     },
     {
-     "phrase": "glass flows smino",
-     "score": 6.83
+     "phrase": "why do we get goosebumps dr binocs show",
+     "score": 3.5
     },
     {
-     "phrase": "glass flows smino lyrics",
+     "phrase": "why do i get goosebumps for no reason",
      "score": 3.17
     },
     {
-     "phrase": "how glass were made",
+     "phrase": "why do we get goosebumps and what were they originally made for @synthmotion001",
+     "score": 3.01
+    },
+    {
+     "phrase": "why do we get goosebumps when we are cold",
+     "score": 2.83
+    },
+    {
+     "phrase": "why we get goosebumps",
+     "score": 2.31
+    },
+    {
+     "phrase": "why do i get chills out of nowhere",
+     "score": 1.6
+    },
+    {
+     "phrase": "why do i get goosebumps from music",
+     "score": 1.5
+    },
+    {
+     "phrase": "why do we get chills when sick",
+     "score": 1.46
+    },
+    {
+     "phrase": "why do i get goosebumps when i pray to god",
+     "score": 1.45
+    },
+    {
+     "phrase": "why do we get goosebumps zack d films",
+     "score": 1.08
+    },
+    {
+     "phrase": "how do we get goosebumps",
      "score": 1.0
     },
     {
-     "phrase": "why glass is transparent",
+     "phrase": "why do goosebumps occur",
      "score": 1.0
     },
     {
-     "phrase": "is glass a liquid",
+     "phrase": "why do we have goosebumps",
      "score": 1.0
     },
     {
-     "phrase": "how glass is obtained",
+     "phrase": "why do you get goosebumps when you're cold",
+     "score": 1.0
+    },
+    {
+     "phrase": "mystery doug why do we get goosebumps",
+     "score": 0.83
+    },
+    {
+     "phrase": "why do i get goosebumps",
+     "score": 0.79
+    },
+    {
+     "phrase": "why do i get chills when i listen to music",
+     "score": 0.62
+    },
+    {
+     "phrase": "why do i get chills when i pray",
+     "score": 0.61
+    },
+    {
+     "phrase": "why do we feel goosebumps",
+     "score": 0.53
+    },
+    {
+     "phrase": "why do you get chills with fever",
      "score": 0.5
     },
     {
-     "phrase": "the glass what glass",
+     "phrase": "goosebumps why do we get them",
      "score": 0.5
     },
     {
-     "phrase": "can glass melt",
-     "score": 0.5
-    },
-    {
-     "phrase": "glass phantoms",
-     "score": 0.5
-    },
-    {
-     "phrase": "how glass is formed",
-     "score": 0.33
-    },
-    {
-     "phrase": "glass can only spill what it contains",
-     "score": 0.33
-    },
-    {
-     "phrase": "glass souls",
-     "score": 0.33
-    },
-    {
-     "phrase": "how glass is created",
+     "phrase": "why do people get goosebumps",
      "score": 0.25
     },
     {
-     "phrase": "can glass",
-     "score": 0.25
+     "phrase": "what happens when you get goosebumps",
+     "score": 0.2
     },
     {
-     "phrase": "how glass is melted",
+     "phrase": "what does it mean when you get goosebumps",
+     "score": 0.17
+    },
+    {
+     "phrase": "why do we get chills",
+     "score": 0.11
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 266,
+    "share_shorts": 0.0,
+    "share_questions": 0.87,
+    "median_title_chars": 42,
+    "recurring_words": [
+     "goosebumps",
+     "science",
+     "kids"
+    ],
+    "common_tags": [
+     "science",
+     "goosebumps",
+     "why do we get goosebumps",
+     "goosebumps explained",
+     "chills",
+     "frisson",
+     "arrector pili muscle",
+     "bodyscience"
+    ],
+    "outliers": [],
+    "top_by_views": [
+     {
+      "title": "Why Do We Get Goosebumps? | The Dr. Binocs Show | Best Learning Videos For Kids | Peekaboo Kidz",
+      "channel": "Peekaboo Kidz",
+      "views": 5788300,
+      "subs": 7970000,
+      "ratio": 0.7,
+      "age_days": 2624,
+      "seconds": 363,
+      "tags": [
+       "peekaboo kidz",
+       "learning videos for kids",
+       "kids learning videos",
+       "dr binocs",
+       "dr.binocs show",
+       "the dr. binocs show"
+      ]
+     },
+     {
+      "title": "The Science of Goosebumps and Music Chills",
+      "channel": "AsapSCIENCE",
+      "views": 1977816,
+      "subs": 10800000,
+      "ratio": 0.2,
+      "age_days": 4998,
+      "seconds": 116,
+      "tags": [
+       "Science",
+       "Asap",
+       "AsapSCIENCE",
+       "Goosebumps",
+       "Chills",
+       "Frisson"
+      ]
+     },
+     {
+      "title": "Why do we get goosebumps when we're cold?",
+      "channel": "Mystery Science",
+      "views": 1449870,
+      "subs": 1050000,
+      "ratio": 1.4,
+      "age_days": 3485,
+      "seconds": 295,
+      "tags": [
+       "goosebumps",
+       "science",
+       "kids questions"
+      ]
+     },
+     {
+      "title": "Why do we get Goosebumps? | #aumsum #kids #science #education #children",
+      "channel": "It's AumSum Time",
+      "views": 589356,
+      "subs": 4810000,
+      "ratio": 0.1,
+      "age_days": 3271,
+      "seconds": 76,
+      "tags": [
+       "smart learning for all",
+       "student",
+       "school",
+       "lesson",
+       "education",
+       "science"
+      ]
+     },
+     {
+      "title": "Why Do We Get Goosebumps?",
+      "channel": "Science Channel",
+      "views": 349438,
+      "subs": 5390000,
+      "ratio": 0.1,
+      "age_days": 3882,
+      "seconds": 103,
+      "tags": [
+       "quick and the curious",
+       "science questions",
+       "science videos",
+       "everyday science",
+       "getting goosebumps",
+       "goosebumps"
+      ]
+     }
+    ]
+   }
+  },
+  "what causes goosebumps": {
+   "suggest": [
+    {
+     "phrase": "what causes goosebumps when listening to music",
+     "score": 4.5
+    },
+    {
+     "phrase": "what causes chills without fever",
+     "score": 1.75
+    },
+    {
+     "phrase": "what causes chills when sick",
+     "score": 1.5
+    },
+    {
+     "phrase": "what causes chills in your body",
+     "score": 1.33
+    },
+    {
+     "phrase": "what causes body chills",
+     "score": 1.0
+    },
+    {
+     "phrase": "what causes cold chills",
+     "score": 1.0
+    },
+    {
+     "phrase": "what causes chills",
      "score": 0.2
     }
    ],
    "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
+    "available": true,
+    "videos": 15,
+    "median_seconds": 266,
+    "share_shorts": 0.0,
+    "share_questions": 0.8,
+    "median_title_chars": 41,
+    "recurring_words": [
+     "goosebumps",
+     "science"
+    ],
+    "common_tags": [
+     "goosebumps",
+     "why do we get goosebumps",
+     "science",
+     "what causes goosebumps",
+     "goosebumps explained",
+     "frisson",
+     "bodyscience",
+     "health"
+    ],
+    "outliers": [],
+    "top_by_views": [
+     {
+      "title": "Why Do We Get Goosebumps? | The Dr. Binocs Show | Best Learning Videos For Kids | Peekaboo Kidz",
+      "channel": "Peekaboo Kidz",
+      "views": 5788336,
+      "subs": 7970000,
+      "ratio": 0.7,
+      "age_days": 2624,
+      "seconds": 363,
+      "tags": [
+       "peekaboo kidz",
+       "learning videos for kids",
+       "kids learning videos",
+       "dr binocs",
+       "dr.binocs show",
+       "the dr. binocs show"
+      ]
+     },
+     {
+      "title": "The Science of Goosebumps and Music Chills",
+      "channel": "AsapSCIENCE",
+      "views": 1977816,
+      "subs": 10800000,
+      "ratio": 0.2,
+      "age_days": 4998,
+      "seconds": 116,
+      "tags": [
+       "Science",
+       "Asap",
+       "AsapSCIENCE",
+       "Goosebumps",
+       "Chills",
+       "Frisson"
+      ]
+     },
+     {
+      "title": "Why do we get Goosebumps? | #aumsum #kids #science #education #children",
+      "channel": "It's AumSum Time",
+      "views": 589356,
+      "subs": 4810000,
+      "ratio": 0.1,
+      "age_days": 3271,
+      "seconds": 76,
+      "tags": [
+       "smart learning for all",
+       "student",
+       "school",
+       "lesson",
+       "education",
+       "science"
+      ]
+     },
+     {
+      "title": "What Are Goosebumps??",
+      "channel": "Institute of Human Anatomy",
+      "views": 361514,
+      "subs": 8960000,
+      "ratio": 0.0,
+      "age_days": 2029,
+      "seconds": 617,
+      "tags": [
+       "goosebumps",
+       "what are goosebumps",
+       "why do we get goosebumps",
+       "why do we get goosebumps when listening to music",
+       "why do we get goosebumps from music",
+       "hair follicle"
+      ]
+     },
+     {
+      "title": "Why Do We Get Goosebumps?",
+      "channel": "SciShow Kids",
+      "views": 150506,
+      "subs": 1750000,
+      "ratio": 0.1,
+      "age_days": 3241,
+      "seconds": 187,
+      "tags": [
+       "scishow",
+       "scishowkids",
+       "Jessi Knudsen",
+       "Jessi Knudsen Castaneda",
+       "Squeaks",
+       "science"
+      ]
+     }
+    ]
    }
   },
-  "is glass a slow moving liquid": {
+  "is the great wall of china visible from space": {
    "suggest": [
     {
-     "phrase": "is glass a solid or liquid",
-     "score": 22.0
-    },
-    {
-     "phrase": "glass in liquid form",
-     "score": 1.33
-    },
-    {
-     "phrase": "solid to liquid animation",
-     "score": 1.0
-    },
-    {
-     "phrase": "is glass a liquid",
-     "score": 1.0
-    },
-    {
-     "phrase": "is glass a solid",
-     "score": 0.5
+     "phrase": "can the great wall of china seen from space",
+     "score": 4.5
     }
    ],
    "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
+    "available": true,
+    "videos": 14,
+    "median_seconds": 226,
+    "share_shorts": 0.07,
+    "share_questions": 0.71,
+    "median_title_chars": 50,
+    "recurring_words": [
+     "wall",
+     "great",
+     "from",
+     "space",
+     "china",
+     "visible",
+     "really"
+    ],
+    "common_tags": [
+     "great wall of china",
+     "great wall",
+     "space",
+     "china",
+     "science",
+     "the great wall of china",
+     "history of great wall of china",
+     "great wall of china from space"
+    ],
+    "outliers": [
+     {
+      "title": "Great wall of China view from space satellite image",
+      "channel": "Namaste World",
+      "views": 219799,
+      "subs": 19600,
+      "ratio": 11.2,
+      "age_days": 2420,
+      "seconds": 154,
+      "tags": [
+       "great wall of china",
+       "history of great wall of china",
+       "great wall china",
+       "china great wall",
+       "facts of great wall",
+       "tallest wall in world"
+      ]
+     },
+     {
+      "title": "1MD - Great Wall of China - Visible from space",
+      "channel": "One Minute Debunk",
+      "views": 15263,
+      "subs": 1420,
+      "ratio": 10.7,
+      "age_days": 2626,
+      "seconds": 71,
+      "tags": [
+       "debunk",
+       "science",
+       "one minute",
+       "skeptic",
+       "1md",
+       "great wall"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Great wall of China view from space satellite image",
+      "channel": "Namaste World",
+      "views": 219799,
+      "subs": 19600,
+      "ratio": 11.2,
+      "age_days": 2420,
+      "seconds": 154,
+      "tags": [
+       "great wall of china",
+       "history of great wall of china",
+       "great wall china",
+       "china great wall",
+       "facts of great wall",
+       "tallest wall in world"
+      ]
+     },
+     {
+      "title": "Is the Great Wall of China Really Visible From Space?",
+      "channel": "SciManDan",
+      "views": 70292,
+      "subs": 674000,
+      "ratio": 0.1,
+      "age_days": 1657,
+      "seconds": 100,
+      "tags": [
+       "what shape is the earth",
+       "globe earth",
+       "sphere earth",
+       "science",
+       "physics",
+       "earth science"
+      ]
+     },
+     {
+      "title": "1MD - Great Wall of China - Visible from space",
+      "channel": "One Minute Debunk",
+      "views": 15263,
+      "subs": 1420,
+      "ratio": 10.7,
+      "age_days": 2626,
+      "seconds": 71,
+      "tags": [
+       "debunk",
+       "science",
+       "one minute",
+       "skeptic",
+       "1md",
+       "great wall"
+      ]
+     },
+     {
+      "title": "Can Astronauts See The Great Wall of China?",
+      "channel": "Tech Effect",
+      "views": 1915,
+      "subs": 412,
+      "ratio": 1.9,
+      "age_days": 1591,
+      "seconds": 399,
+      "tags": [
+       "great wall of china",
+       "the great wall of china",
+       "interesting facts about the great wall of china",
+       "great wall of china facts",
+       "history of great wall of china",
+       "great wall of china from space"
+      ]
+     },
+     {
+      "title": "Can You See the Great Wall of China from Space?",
+      "channel": "A Place Called Space",
+      "views": 1653,
+      "subs": 2710,
+      "ratio": 0.6,
+      "age_days": 660,
+      "seconds": 297,
+      "tags": [
+       "Space",
+       "Education"
+      ]
+     }
+    ]
+   }
+  },
+  "can you see the great wall from space": {
+   "suggest": [
+    {
+     "phrase": "the great wall from space",
+     "score": 19.5
+    },
+    {
+     "phrase": "can you see the great wall of china from space",
+     "score": 12.0
+    },
+    {
+     "phrase": "can the great wall of china seen from space",
+     "score": 2.58
+    },
+    {
+     "phrase": "is the great wall of china visible from space",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 12,
+    "median_seconds": 211,
+    "share_shorts": 0.0,
+    "share_questions": 0.83,
+    "median_title_chars": 54,
+    "recurring_words": [
+     "space",
+     "great",
+     "wall",
+     "from",
+     "china",
+     "really"
+    ],
+    "common_tags": [
+     "great wall of china",
+     "can you see the great wall from space",
+     "space myths",
+     "astronauts",
+     "space",
+     "history myths"
+    ],
+    "outliers": [
+     {
+      "title": "Can You See the Great Wall of China from Space?",
+      "channel": "A Place Called Space",
+      "views": 5475,
+      "subs": 2710,
+      "ratio": 2.0,
+      "age_days": 2023,
+      "seconds": 297,
+      "tags": [
+       "Space",
+       "Education",
+       "Great Wall of China",
+       "ISS",
+       "China"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Is the Great Wall of China Really Visible From Space?",
+      "channel": "SciManDan",
+      "views": 70292,
+      "subs": 674000,
+      "ratio": 0.1,
+      "age_days": 1657,
+      "seconds": 100,
+      "tags": [
+       "what shape is the earth",
+       "globe earth",
+       "sphere earth",
+       "science",
+       "physics",
+       "earth science"
+      ]
+     },
+     {
+      "title": "Can You See the Great Wall of China from Space?",
+      "channel": "A Place Called Space",
+      "views": 5475,
+      "subs": 2710,
+      "ratio": 2.0,
+      "age_days": 2023,
+      "seconds": 297,
+      "tags": [
+       "Space",
+       "Education",
+       "Great Wall of China",
+       "ISS",
+       "China"
+      ]
+     },
+     {
+      "title": "You Can’t See The Great Wall Of China From Space, But You Can See Their Giant Solar Farm",
+      "channel": "NewsReadAloud",
+      "views": 1019,
+      "subs": 10,
+      "ratio": 1.0,
+      "age_days": 3565,
+      "seconds": 126,
+      "tags": [
+       "china news",
+       "solar power",
+       "space",
+       "the great wall"
+      ]
+     },
+     {
+      "title": "Can You Really See the Great Wall From Space?",
+      "channel": "The Oddity Test",
+      "views": 137,
+      "subs": 26,
+      "ratio": 0.1,
+      "age_days": 15,
+      "seconds": 520,
+      "tags": [
+       "great wall of china",
+       "great wall from space",
+       "can you see the great wall from space",
+       "great wall moon myth",
+       "iss photo great wall",
+       "space myths"
+      ]
+     },
+     {
+      "title": "The Great Wall of China: What Can You Actually See From Space?",
+      "channel": "Globe Matter",
+      "views": 63,
+      "subs": 126,
+      "ratio": 0.1,
+      "age_days": 110,
+      "seconds": 233,
+      "tags": []
+     }
+    ]
    }
   }
  }
