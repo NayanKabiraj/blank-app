@@ -30,3 +30,15 @@ and the reflex "It's not X. It's Y." unless Y is concrete. Cut an ending that on
 ## Rewrite checklist
 1. Cut the throat-clearing first sentence. 2. Replace category nouns with an instance. 3. Rewrite "not X but Y" as a direct claim. 4. Delete analogies that fail (must be
 familiar, accurate, one step, and visual). 5. Cut hype and bait. 6. Read it aloud: anything you stumble on, shorten.
+
+## Hindi is written, not translated (owner request, 3 Dec 2026; CLAUDE.md rule 28)
+The Hindi video is its own piece of storytelling. Fix the FACTS, the number of scenes and the picture (same film, same claims, same sources) with the English plan, then write the Hindi `scenes[].text`, title, hook, description, tags and pinned comment FRESH, the way a good Hindi
+explainer talks, never by converting the English sentence by sentence.
+- **Start from the scene's idea**, not from the English words. Say it as you would to a friend: spoken connectors (दरअसल, अब ज़रा सोचिए, और यहीं पर कहानी पलटती है), the Hindi hook may use a different pattern-interrupt than the English one (a question the viewer has really asked, a relatable moment) as long as it is the same fact.
+- **Indian reference points** where they are natural AND true (chai, local train, recharge, cricket, school assembly); never invent a fact to fit one.
+- **Everyday Hindi**: आप, short spoken sentences (8-16 words, joined by ।), loanwords as people say them (फ़ोन, बैटरी, सिग्नल, वीडियो), not Sanskritised (दूरभाष). Keep a consistent register for the whole video.
+- **Made for the voice (the Hindi voice glitches on these)**: Devanagari ONLY in the narration (नासा, एआई, वाई-फ़ाई - never Latin letters), numbers and years as WORDS (उन्नीस सौ एक, दो हज़ार तीन - never digits), no symbols or brackets, no long compound sentences (> 22 words fail the validator), units spelled out (किलोमीटर, डिग्री).
+- **On-screen Hindi** (`k.L("English", "हिन्दी")` in the film) is also written, not translated: 1-4 short words that read well on a board.
+- **SEO in Hindi**: run `seo-research.yml` with `hl=hi gl=IN` for the Hindi phrasing and use the winning Hindi phrase in the Hindi title and tags.
+- **Self-check**: read the Hindi aloud. If a sentence has English word order (a long clause before the verb that the English needed), rewrite it. `python3 -m shorts.plan validate` flags Latin letters, digits, symbols and over-long sentences.
+
