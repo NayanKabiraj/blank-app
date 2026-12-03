@@ -18,8 +18,7 @@ from pathlib import Path
 
 from .. import config, pending, strategy, upload
 from ..plan import Plan
-from ..lineart import thumbnail as thumbs
-from . import build
+from . import build, thumbnail as thumbs
 
 log = logging.getLogger("shorts.anidoodle")
 
