@@ -1629,5 +1629,33 @@
         "video_id": "GUAppeDZoxA"
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "niche": "Myth Busters",
+    "topic": "Can you see the Great Wall of China from space?",
+    "mood": "upbeat",
+    "cluster": "Myth busters",
+    "follow_ups": [
+      "Do bulls really hate the colour red?",
+      "Do we only use 10 percent of our brain?",
+      "Is glass a slow liquid?"
+    ],
+    "next_video": "Do bulls really hate the colour red?",
+    "gate_score": 80,
+    "thumbnail_text": "Space myth",
+    "format_test": "",
+    "videos": {
+      "en": {
+        "file": "2026-12-03_en.mp4",
+        "saved_to": "videos/2026-12-03/en.mp4",
+        "video_id": "XHOaMsca7n8"
+      },
+      "hi": {
+        "file": "2026-12-03_hi.mp4",
+        "saved_to": "videos/2026-12-03/hi.mp4",
+        "video_id": "PP1BmPVOPIc"
+      }
+    }
   }
 ]
