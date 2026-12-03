@@ -53,3 +53,13 @@ def test_the_plan_validator_uses_the_film_checks():
         pytest.skip("sample plan not available")
     probs = validate(Plan.model_validate(raw))
     assert not [p for p in probs if "animation pack" in p or "film" in p]
+
+
+def test_hindi_narration_is_checked_for_voice_glitches():
+    from types import SimpleNamespace
+    from shorts.plan import _hindi_voice_problems
+    ok = SimpleNamespace(scenes=[SimpleNamespace(text="आसमान शाम को लाल क्यों दिखता है? यह नासा भी बताता है।")])
+    bad = SimpleNamespace(scenes=[SimpleNamespace(text="NASA ने 2003 में कहा (सच) " + "बहुत " * 25)])
+    assert _hindi_voice_problems(ok) == []
+    text = " ".join(_hindi_voice_problems(bad))
+    assert "Latin" in text and "digits" in text and "symbols" in text and "sentence of" in text

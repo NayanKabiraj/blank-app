@@ -305,6 +305,29 @@ def _answer_problems(lang: str, s) -> list[str]:
     return []
 
 
+_LATIN = re.compile(r"[A-Za-z]")
+_SENT = re.compile(r"[।?!.]+")
+
+
+def _hindi_voice_problems(s) -> list[str]:
+    """Hindi narration is WRITTEN for the Hindi ear (owner request, 3 Dec 2026), not translated: these are the things that make the Hindi voice glitch or sound like a
+    translation. Devanagari only (the voice mangles Latin letters and digits), short spoken sentences, no stage symbols."""
+    out = []
+    for i, sc in enumerate(s.scenes, 1):
+        t = sc.text
+        if _LATIN.search(t):
+            out.append(f"hindi scene {i}: Latin letters in the narration ({_LATIN.findall(t)[:4]}...) - write loanwords in Devanagari (नासा, एआई, वाई-फ़ाई); the Hindi voice glitches on Latin script")
+        if re.search(r"\d", t):
+            out.append(f"hindi scene {i}: digits in the narration - write numbers and years as Hindi words (उन्नीस सौ एक, दो हज़ार तीन) so the voice reads them naturally")
+        if re.search(r"[()\[\]{}<>/\\=+*#@_|~^]", t):
+            out.append(f"hindi scene {i}: symbols in the narration (( ) / = + # ...) - spell the idea out in words")
+        for sent in _SENT.split(t):
+            if len(sent.split()) > 22:
+                out.append(f"hindi scene {i}: a sentence of {len(sent.split())} words - split it into short spoken sentences (about 8-16 words, joined by । )")
+                break
+    return out
+
+
 def validate(plan: Plan) -> list[str]:
     """Extra checks beyond the schema. Returns a list of problems."""
     problems = _strategy_problems(plan)
@@ -318,6 +341,8 @@ def validate(plan: Plan) -> list[str]:
             problems.append(f"{lang}: {len(s.scenes)} scenes, expected {'4-7' if cur else '6-9'}")
         problems += _seo_problems(lang, s)
         problems += _thumb_problems(lang, s)
+        if lang == "hindi":
+            problems += _hindi_voice_problems(s)
         first = s.scenes[0].text if s.scenes else ""
         if len(first.split()) > (12 if cur else 18):
             problems.append(f"{lang}: the hook (scene 1) is {len(first.split())} words, aim for {'12' if cur else '14'} or fewer")

@@ -31,7 +31,7 @@ Anything else the engine ships (`engine/src/canvas-core/*`: hatching, stipple, b
 - **A visible change in the first 2 seconds** (rule 25) and the answer drawn by second 22 for curiosity-test Shorts.
 - **Every film its own composition** (rule 26 in spirit): different layout, different mark vocabulary per topic; do not reuse the reference film's skeleton.
 - Use colour as meaning (yellow = the key fact, pink = the thing that acts, blue = labels), at most four colours per scene.
-- Hindi: same scenes, same marks, `k.L` strings; keep Hindi labels short (they are wider).
+- Hindi: same scenes, same marks, but the Hindi strings are WRITTEN for Hindi viewers, not translated (CLAUDE.md rule 28): `k.L("English", "हिन्दी")` with a natural 1-4 word Hindi label; keep them short (Devanagari is wider).
 
 ## Check it before committing
 ```bash

@@ -25,6 +25,8 @@ Replace section 4's pack with a film: `anidoodle/films/<id>/film.ts` (guide + to
 Check with `python3 -m shorts.plan validate plan.json` and `python3 -m shorts.anidoodle.preview plan.json --lang en` (and `--lang hi`): open each `sheet_<lang>.png` once, fix, re-render only if you changed something. Commit ONLY the new `anidoodle/films/<id>/` folder to `main`, then dispatch the day's plans once with `daily-batch.yml`
 with `format` = `anidoodle` (not `shorts`). Everything else in this guide (research, plan fields, SEO, curiosity arm, Videosly pair to ScaryStories, summary) is unchanged. If a film cannot be made for a topic, say why and fall back to a vox pack and format `shorts`.
 
+**HINDI (rule 28, 3 Dec 2026): write the `hindi` block natively, not as a translation** (own hook phrasing, spoken Hindi, Devanagari only, numbers as words, short sentences; see strategy/story-craft.md). Same facts, same scene count, same film.
+
 ## 4. Pack (rule 10, vox look; ONE bilingual pack per topic) - SUPERSEDED by the film above
 `generated_animations/scenes/<id>/`: `shots.json` {"topic","look":"vox","shots":[{"module","scenes":[..]}]}, `scene_NNN.py` modules, `__init__.py`. Start every scene module with
 `from generated_animations.shared.packkit import *` (Beat helpers, figure/phone/plane..., vox, level/show/window). Wrap each beat in its own function (`def beat0(b): ...; beat0(B[0])`), bilingual text via `vox.L(ctx, "EN", "हिन्दी")`, motion tied to `ctx.elapsed()`
