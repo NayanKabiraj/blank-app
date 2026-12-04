@@ -48,3 +48,18 @@ def test_default_music_is_classic_inspiring_and_ignores_library(monkeypatch, tmp
     monkeypatch.setattr(music, "synthesize_classic", lambda mood, d, o: seen.setdefault("m", mood) and o)
     music.synthesize("mysterious", 3, tmp_path / "x.wav")
     assert seen["m"] == "inspiring"
+
+
+def test_new_music_styles_are_generated_in_code(tmp_path):
+    import wave
+
+    import numpy as np
+
+    from shorts import music
+
+    for fn in (music.synthesize_lofi, music.synthesize_curious):
+        out = fn("inspiring", 6, tmp_path / f"{fn.__name__}.wav")
+        with wave.open(str(out)) as w:
+            assert w.getnchannels() == 2 and abs(w.getnframes() / w.getframerate() - 6) < 0.1
+            x = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2")
+        assert not np.isnan(x.astype(float)).any() and np.abs(x).max() > 3000
