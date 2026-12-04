@@ -23,8 +23,21 @@ def test_english_is_strictly_edge_andrew_with_no_fallback(monkeypatch, tmp_path)
         raise AssertionError("a failing English voice must fail the run, not switch voices")
 
 
+def test_default_voice_is_chatterbox_for_both_languages(monkeypatch, tmp_path):
+    monkeypatch.delenv("SHORTS_FAKE_TTS", raising=False)
+    assert config.TTS_ENGINE == "chatterbox" and config.EN_VOICE == "chatterbox"
+    assert (config.CHATTERBOX_EXAGGERATION, config.CHATTERBOX_CFG) == (0.4, 0.5)          # the "calm" setting
+    seen = []
+    monkeypatch.setattr(tts, "_chatterbox", lambda text, out, lang, scale: seen.append(lang) or 3.0)
+    monkeypatch.setattr(tts, "_piper", lambda *a: 99.0)                                    # never reached: no fallback voice
+    assert tts.synthesize("Hello there", tmp_path / "e.wav", "en") == 3.0
+    assert tts.synthesize("नमस्ते", tmp_path / "h.wav", "hi") == 3.0
+    assert seen == ["en", "hi"]
+
+
 def test_hindi_stays_on_piper_pratham(monkeypatch, tmp_path):
     monkeypatch.delenv("SHORTS_FAKE_TTS", raising=False)
+    monkeypatch.setattr(config, "TTS_ENGINE", "piper")                                     # the old voices stay available behind TTS_ENGINE=piper
     monkeypatch.setattr(tts, "_piper", lambda *a: 4.0)
     assert tts.synthesize("नमस्ते", tmp_path / "h.wav", "hi") == 4.0
     assert config.VOICES["hi"] == "hi_IN-pratham-medium" or "PIPER_VOICE_HI" in __import__("os").environ

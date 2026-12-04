@@ -33,15 +33,13 @@ the workflow renders.
    cinematic video (`shorts.outro.with_outro`) and to every `generated_animations` topic (animated outro scene) - plans must NOT write it
    themselves (the word budget already leaves room). Director-manifest videos are the one style not covered yet.
 9. **generated_animations** (`generated_animations/`, README there): per-topic Python scene modules written by Claude, rendered by Mode B
-   (`python -m generated_animations render <topic>`, workflow `generated-animations.yml`). Voices (all videos, daily pipeline and generated_animations): English = edge-tts `en-US-AndrewNeural` (falls back to Piper
-   if unreachable; `EN_VOICE=piper` forces Piper), Hindi = Piper `hi_IN-pratham-medium`. Code is approved by a human before scheduled use.
+   (`python -m generated_animations render <topic>`, workflow `generated-animations.yml`). Voices (all videos, owner choice 4 Dec 2026): Chatterbox "calm" (exaggeration 0.4, cfg_weight 0.5) for BOTH English and Hindi (`shorts/tts.py`, installed on the runner by `daily-shorts.yml`); strict, no fallback voice is ever mixed in; rollback via `TTS_ENGINE=piper` / `EN_VOICE=edge:en-US-AndrewNeural`. Code is approved by a human before scheduled use.
 
 10. **STRICT - Claude authors the animation of every video** (since 3 Dec 2026 as anidoodle films, rules 27 and 29; the pack details below are historical) (`generated_animations/AUTHORING.md`). The picture is not a template: for every Short and
    documentary Claude writes scene-specific motion animation code (orbits, signals travelling, water rising, graphs drawing as things move ...) in
    an animation pack `generated_animations/scenes/<pack>/`, named in `animation_pack` of the plan (each language in the plan). The generic graphic-kind cards
    (`kinds.py`) are only a fallback and the plan validator rejects a plan whose scenes are not all covered by shots. Videos must be dynamic, with a lot of motion.
-   Scheduled daily runs follow this rule too: they write the pack, scan it, preview and inspect frames, commit it (rule 7) and only then start the workflow. Voices are strict: English = edge-tts `en-US-AndrewNeural`, Hindi =
-   Piper `hi_IN-pratham-medium`; if a voice is unavailable the run fails, no other voice is ever mixed in.
+   Scheduled daily runs follow this rule too: they write the pack, scan it, preview and inspect frames, commit it (rule 7) and only then start the workflow. Voices are strict (rule 9: Chatterbox calm for both languages); if the voice is unavailable the run fails, no other voice is ever mixed in.
 
 11. **English + Hindi again** (owner instruction, 24 Nov 2026; replaces "English only"): every Short and documentary is produced in both languages (`config.LANGS` / `VIDEO_LANGS`, default `en,hi`; the workflow's `langs` input
    defaults to `en,hi`). Plans carry a `hindi` block (same scenes, Devanagari narration, same `animation_pack`); the pack is bilingual (`vox.L(ctx, en, hi)` / `T[ctx.lang]`) and in the vox look. `VIDEO_LANGS=en` makes a run English only.

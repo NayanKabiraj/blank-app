@@ -35,7 +35,12 @@ DOC_FPS = 24        # documentaries (1920x1080) are rendered at 24 fps
 # --- Voices ---
 # Default engine: Piper (small, fast, offline). TTS_ENGINE=parler selects Indic Parler-TTS (AI4Bharat, Apache 2.0,
 # expressive but slow on a CPU: about 10-12x real time) with the named speakers below; if it cannot load, Piper is used.
-TTS_ENGINE = os.getenv("TTS_ENGINE", "piper").strip().lower()
+TTS_ENGINE = os.getenv("TTS_ENGINE", "chatterbox").strip().lower()
+# Chatterbox (Resemble AI, MIT) is the voice of every video since 4 Dec 2026 (owner choice: the "calm" setting, English AND Hindi): exaggeration 0.4, cfg_weight 0.5.
+# English uses ChatterboxTTS, Hindi the multilingual model (language_id "hi"). Strict: if it cannot load the run fails, no other voice is mixed in
+# (TTS_ENGINE=piper and EN_VOICE=piper restore the old Piper voices; TTS_ENGINE=parler selects Indic Parler-TTS).
+CHATTERBOX_EXAGGERATION = float(os.getenv("CHATTERBOX_EXAGGERATION", "0.4"))
+CHATTERBOX_CFG = float(os.getenv("CHATTERBOX_CFG", "0.5"))
 PARLER_MODEL = os.getenv("PARLER_MODEL", "ai4bharat/indic-parler-tts")
 PARLER_SPEAKERS = {"en": os.getenv("PARLER_SPEAKER_EN", "Thoma"), "hi": os.getenv("PARLER_SPEAKER_HI", "Rohit")}
 
@@ -55,7 +60,7 @@ LOOK = os.getenv("VIDEO_LOOK", "vox").strip().lower()
 
 # English narration: Microsoft neural voice through edge-tts (free, no key; falls back to the Piper voice above if it is
 # unreachable). Set EN_VOICE=piper to use Piper for English. Hindi stays on Piper.
-EN_VOICE = os.getenv("EN_VOICE", "edge:en-US-AndrewNeural").strip()
+EN_VOICE = os.getenv("EN_VOICE", "chatterbox").strip()   # "chatterbox" (default), "edge:en-US-AndrewNeural" (the earlier voice), or "piper"
 
 # Pace of the narration: > 1 is slower (Piper length_scale). English was judged rushed: 1.15 = about 13 % slower. Override with the
 # SPEECH_PACE_EN / SPEECH_PACE_HI variables. The Shorts length window still adjusts the speed when a script would run too long.

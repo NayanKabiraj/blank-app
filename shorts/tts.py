@@ -1,8 +1,7 @@
 """Text-to-speech.
 
-Default: Indic Parler-TTS (expressive, Hindi speaker Rohit and English speaker Thoma; the voice is steered by
-a short text description, see STYLES). Fallback: Piper (open source, small, runs on any CPU), used for a whole
-run when Parler cannot be loaded. `SHORTS_FAKE_TTS=1` makes placeholder tones for offline testing.
+Default (since 4 Dec 2026, owner choice): Chatterbox "calm" for English and Hindi (strict, no fallback). Others: Indic Parler-TTS (TTS_ENGINE=parler; Hindi speaker Rohit and
+English speaker Thoma, steered by a text description, see STYLES), Piper (TTS_ENGINE=piper, open source, small, runs on any CPU) and edge-tts English (EN_VOICE=edge:en-US-AndrewNeural). `SHORTS_FAKE_TTS=1` makes placeholder tones for offline testing.
 """
 from __future__ import annotations
 
@@ -70,6 +69,8 @@ def synthesize(text: str, out_wav: Path, lang: str, length_scale: float = 1.0, s
         return _edge(text, out_wav, raw_scale)   # Andrew's own pace is natural: SPEECH_PACE is a Piper correction
     if os.getenv("SHORTS_FAKE_TTS"):  # offline testing only: placeholder tone
         return _fake(text, out_wav, length_scale)
+    if config.TTS_ENGINE == "chatterbox" and not (lang == "en" and config.EN_VOICE.strip().lower() == "piper"):
+        return _chatterbox(text, out_wav, lang, raw_scale)   # strict: errors propagate, no other voice is ever mixed in
     if config.TTS_ENGINE == "parler" and _state["parler"] is not False:
         try:
             return _parler(text, out_wav, lang, length_scale, style)
@@ -113,6 +114,58 @@ def _edge(text: str, out_wav: Path, length_scale: float) -> float:
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-af", tempo, "-ar", "22050", "-ac", "1",
                     str(out_wav)], check=True)
     mp3.unlink()
+    return wav_duration(out_wav)
+
+
+_cb: dict = {}
+
+
+def _chatterbox_model(lang: str):
+    os.environ.setdefault("HF_HUB_DISABLE_XET", "1")      # the Xet download host is not reachable from every network
+    import torch
+
+    torch.set_num_threads(os.cpu_count() or 4)
+    key = "hi" if lang == "hi" else "en"
+    if key not in _cb:
+        log.info("Loading Chatterbox (%s)", key)
+        if key == "hi":
+            from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+            _cb[key] = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+        else:
+            from chatterbox.tts import ChatterboxTTS
+            _cb[key] = ChatterboxTTS.from_pretrained(device="cpu")
+    return _cb[key]
+
+
+def _chatterbox(text: str, out_wav: Path, lang: str, length_scale: float) -> float:
+    """Chatterbox narration, the "calm" setting (owner choice 4 Dec 2026). Lines are cached by text + settings so a retried run only synthesizes what is missing."""
+    cache = config.ROOT / ".cache" / "chatterbox"
+    cache.mkdir(parents=True, exist_ok=True)
+    key = hashlib.sha1(f"{lang}|{config.CHATTERBOX_EXAGGERATION}|{config.CHATTERBOX_CFG}|{text}".encode("utf-8")).hexdigest()
+    raw = cache / f"{key}.wav"
+    if not (raw.exists() and raw.stat().st_size > 2000):
+        import torch
+        import torchaudio
+
+        model = _chatterbox_model(lang)
+        expected = max(1.5, len(text.split()) / (2.0 if lang == "hi" else 2.4))
+        seed0 = int(hashlib.sha1(text.encode("utf-8")).hexdigest()[:8], 16)
+        best, best_secs = None, 0.0
+        for attempt in range(3):   # a rare sample cuts off or rambles: retry with another seed
+            torch.manual_seed(seed0 + attempt)
+            kw = {"exaggeration": config.CHATTERBOX_EXAGGERATION, "cfg_weight": config.CHATTERBOX_CFG}
+            wav = model.generate(text, language_id="hi", **kw) if lang == "hi" else model.generate(text, **kw)
+            secs = wav.shape[-1] / model.sr
+            if best is None or abs(secs - expected) < abs(best_secs - expected):
+                best, best_secs = wav, secs
+            if 0.5 * expected <= secs <= 2.2 * expected:
+                break
+            log.warning("Chatterbox gave %.1fs for ~%.1fs of text, retrying (%d)", secs, expected, attempt + 1)
+        torchaudio.save(str(raw), best.cpu(), model.sr)
+    trim = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse," \
+           "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse"
+    tempo = f",atempo={1.0 / length_scale:.4f}" if abs(length_scale - 1.0) > 0.01 else ""
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", trim + tempo, "-ar", "24000", "-ac", "1", str(out_wav)], check=True)
     return wav_duration(out_wav)
 
 
