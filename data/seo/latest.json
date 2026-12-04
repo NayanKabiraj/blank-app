@@ -1,1041 +1,693 @@
 {
- "generated": "2026-12-03T02:55:13+00:00",
+ "generated": "2026-12-04T02:56:34+00:00",
  "queries": {
-  "why is the sunset red": {
+  "what is the green flash at sunset": {
    "suggest": [
     {
-     "phrase": "why is sunset red and sky blue",
-     "score": 4.33
+     "phrase": "green flash sunset explained",
+     "score": 2.67
     },
     {
-     "phrase": "why is the sunset red or orange",
-     "score": 3.5
-    },
-    {
-     "phrase": "why the sun sets red kingdom hearts",
-     "score": 2.25
-    },
-    {
-     "phrase": "why is the sun red during sunrise and sunset",
-     "score": 1.53
-    },
-    {
-     "phrase": "why is the sky blue and the sunset red",
-     "score": 1.33
-    },
-    {
-     "phrase": "why is the sky red at sunset",
-     "score": 1.0
-    },
-    {
-     "phrase": "why sunrise and sunset red-orange in color",
-     "score": 0.5
-    },
-    {
-     "phrase": "why is sunrise and sunset red",
-     "score": 0.45
-    },
-    {
-     "phrase": "why does sunset appear red",
-     "score": 0.33
-    },
-    {
-     "phrase": "why does the setting sun appear red",
-     "score": 0.25
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 157,
-    "share_shorts": 0.0,
-    "share_questions": 0.8,
-    "median_title_chars": 45,
-    "recurring_words": [
-     "sunset",
-     "sunsets",
-     "science",
-     "blue",
-     "sunrise"
-    ],
-    "common_tags": [
-     "science",
-     "why is the sunset red",
-     "canon",
-     "universe",
-     "blue sky",
-     "why are sunsets red",
-     "scattering of light",
-     "why sun appears red during sunrise and sunset"
-    ],
-    "outliers": [
-     {
-      "title": "Why Is The Sunset Red?",
-      "channel": "Astronomic",
-      "views": 200806,
-      "subs": 44900,
-      "ratio": 4.5,
-      "age_days": 4173,
-      "seconds": 262,
-      "tags": [
-       "space",
-       "cosmos",
-       "universe",
-       "nasa",
-       "science",
-       "astrophysics"
-      ]
-     },
-     {
-      "title": "Beautiful Science - Why does the sky change color at sunset?",
-      "channel": "Beautiful Science",
-      "views": 82620,
-      "subs": 34500,
-      "ratio": 2.4,
-      "age_days": 2806,
-      "seconds": 132,
-      "tags": [
-       "Astronomy",
-       "Physics",
-       "Science",
-       "Universe",
-       "astronomy",
-       "crash course"
-      ]
-     },
-     {
-      "title": "Science Lab: Why is the sky blue? Why is the sunset red?  (Canon Official)",
-      "channel": "Canon",
-      "views": 18159,
-      "subs": 8300,
-      "ratio": 2.2,
-      "age_days": 1915,
-      "seconds": 135,
-      "tags": [
-       "canon",
-       "Canon",
-       "CANON",
-       "children",
-       "kids",
-       "summervacation"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Neil deGrasse Tyson Explains “The Sunset Illusion”",
-      "channel": "StarTalk",
-      "views": 742490,
-      "subs": 6060000,
-      "ratio": 0.1,
-      "age_days": 2318,
-      "seconds": 980,
-      "tags": [
-       "startalk",
-       "star talk",
-       "startalk radio",
-       "neil degrasse tyson",
-       "neil tyson",
-       "science"
-      ]
-     },
-     {
-      "title": "Why are sunsets red? | #aumsum #kids #science #education #children",
-      "channel": "It's AumSum Time",
-      "views": 561667,
-      "subs": 4810000,
-      "ratio": 0.1,
-      "age_days": 3079,
-      "seconds": 82,
-      "tags": [
-       "aum",
-       "aumsum",
-       "aum sum",
-       "it's aumsum time",
-       "smart learning for all",
-       "animation"
-      ]
-     },
-     {
-      "title": "Why Sun Appears Red During Sunrise and Sunset",
-      "channel": "Manocha Academy",
-      "views": 284475,
-      "subs": 1580000,
-      "ratio": 0.2,
-      "age_days": 2439,
-      "seconds": 96,
-      "tags": [
-       "why sun appears red during sunrise and sunset",
-       "why sun appears red during sunrise and sunset class 10",
-       "scattering of light class 10",
-       "why sun appears red during sunset",
-       "why is sun red at sunrise and sunset",
-       "why sun looks red during sunrise and sunset"
-      ]
-     },
-     {
-      "title": "Why Is The Sunset Red?",
-      "channel": "Astronomic",
-      "views": 200806,
-      "subs": 44900,
-      "ratio": 4.5,
-      "age_days": 4173,
-      "seconds": 262,
-      "tags": [
-       "space",
-       "cosmos",
-       "universe",
-       "nasa",
-       "science",
-       "astrophysics"
-      ]
-     },
-     {
-      "title": "Beautiful Science - Why does the sky change color at sunset?",
-      "channel": "Beautiful Science",
-      "views": 82620,
-      "subs": 34500,
-      "ratio": 2.4,
-      "age_days": 2806,
-      "seconds": 132,
-      "tags": [
-       "Astronomy",
-       "Physics",
-       "Science",
-       "Universe",
-       "astronomy",
-       "crash course"
-      ]
-     }
-    ]
-   }
-  },
-  "why are sunsets orange and red": {
-   "suggest": [
-    {
-     "phrase": "why is the sunset red or orange",
-     "score": 23.25
-    },
-    {
-     "phrase": "why are sunsets different colors",
-     "score": 5.5
-    },
-    {
-     "phrase": "why are sunsets red",
-     "score": 2.0
-    },
-    {
-     "phrase": "why is sunset red orange or yellow",
+     "phrase": "the green flash at sunset video",
      "score": 1.5
-    },
-    {
-     "phrase": "why sun is orange at sunset",
-     "score": 1.0
-    },
-    {
-     "phrase": "why is sunset red and sky blue",
-     "score": 0.33
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 262,
-    "share_shorts": 0.07,
-    "share_questions": 0.53,
-    "median_title_chars": 58,
+    "median_seconds": 141,
+    "share_shorts": 0.2,
+    "share_questions": 0.07,
+    "median_title_chars": 37,
     "recurring_words": [
-     "sunsets",
-     "orange",
-     "sunset",
-     "science",
-     "turn",
-     "blue"
+     "green",
+     "flash",
+     "sunset"
     ],
     "common_tags": [
-     "universe",
-     "science",
-     "why are sunsets red",
-     "rayleigh scattering",
-     "why is the sky blue",
-     "sunrise",
      "sunset",
-     "astronomy"
+     "green flash",
+     "green",
+     "flash",
+     "science",
+     "ocean",
+     "myth",
+     "pacific"
     ],
     "outliers": [
      {
-      "title": "Sunset Light Screen - 10 Hours of Orange Sunset Mood Light",
-      "channel": "Mac Paverick Tech",
-      "views": 3273821,
-      "subs": 66100,
-      "ratio": 49.5,
-      "age_days": 816,
-      "seconds": 36001,
-      "tags": []
-     },
-     {
-      "title": "Why Is The Sunset Red?",
-      "channel": "Astronomic",
-      "views": 200806,
-      "subs": 44900,
-      "ratio": 4.5,
-      "age_days": 4173,
-      "seconds": 262,
+      "title": "A perfect Green Flash Sunset",
+      "channel": "Juan Guerra",
+      "views": 1613059,
+      "subs": 983,
+      "ratio": 1613.1,
+      "age_days": 5022,
+      "seconds": 115,
       "tags": [
-       "space",
-       "cosmos",
-       "universe",
-       "nasa",
-       "science",
-       "astrophysics"
+       "Green Flash Sunset",
+       "San Diego",
+       "Green Flash"
       ]
      },
      {
-      "title": "Beautiful Science - Why does the sky change color at sunset?",
-      "channel": "Beautiful Science",
-      "views": 82620,
-      "subs": 34500,
-      "ratio": 2.4,
-      "age_days": 2806,
-      "seconds": 132,
+      "title": "Green flash at sunset.",
+      "channel": "Jamie Hooper",
+      "views": 438067,
+      "subs": 496,
+      "ratio": 438.1,
+      "age_days": 3420,
+      "seconds": 40,
       "tags": [
-       "Astronomy",
-       "Physics",
-       "Science",
-       "Universe",
-       "astronomy",
-       "crash course"
+       "Guernsey",
+       "sunset",
+       "green flash"
+      ]
+     },
+     {
+      "title": "A Green Flash at Sunset.",
+      "channel": "Morgan Morrison",
+      "views": 435583,
+      "subs": 155,
+      "ratio": 435.6,
+      "age_days": 6001,
+      "seconds": 41,
+      "tags": [
+       "Sunset",
+       "Green",
+       "Flash",
+       "Fiji",
+       "Turtle",
+       "Island"
+      ]
+     },
+     {
+      "title": "Spendid Green Flash - Sunset 18 fev 2015",
+      "channel": "hoporion",
+      "views": 65775,
+      "subs": 80,
+      "ratio": 65.8,
+      "age_days": 4307,
+      "seconds": 241,
+      "tags": [
+       "coucher",
+       "soleil",
+       "sunset",
+       "green",
+       "flash",
+       "rayon"
+      ]
+     },
+     {
+      "title": "Very detailed sunset and green flash",
+      "channel": "Tele Sunsets",
+      "views": 21863,
+      "subs": 513,
+      "ratio": 21.9,
+      "age_days": 3403,
+      "seconds": 319,
+      "tags": [
+       "sunset",
+       "tele",
+       "4K",
+       "atmospheric optics",
+       "sea",
+       "ocean"
+      ]
+     },
+     {
+      "title": "Green Flash - Best one Captured on Film ITS REAL!!!",
+      "channel": "Shawn White",
+      "views": 85421,
+      "subs": 3970,
+      "ratio": 21.5,
+      "age_days": 3327,
+      "seconds": 111,
+      "tags": [
+       "Green Flash",
+       "sunset",
+       "ocean",
+       "beach",
+       "water",
+       "waves"
+      ]
+     },
+     {
+      "title": "Sunset Green Flash - Timelapse",
+      "channel": "Hawaii Birds",
+      "views": 16921,
+      "subs": 1300,
+      "ratio": 13.0,
+      "age_days": 3154,
+      "seconds": 21,
+      "tags": [
+       "sun",
+       "sunset",
+       "green",
+       "flash",
+       "Pacific",
+       "greenflash"
+      ]
+     },
+     {
+      "title": "The Green Flash at Point Reyes - Psychedelic Rock",
+      "channel": "Electric Afterhours",
+      "views": 3804,
+      "subs": 1170,
+      "ratio": 3.3,
+      "age_days": 156,
+      "seconds": 417,
+      "tags": [
+       "Psychedelic Rock",
+       "Stoner Rock",
+       "Blues",
+       "Outlaw Country",
+       "Desert Rock"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Sunset Light Screen - 10 Hours of Orange Sunset Mood Light",
-      "channel": "Mac Paverick Tech",
-      "views": 3273821,
-      "subs": 66100,
-      "ratio": 49.5,
-      "age_days": 816,
-      "seconds": 36001,
-      "tags": []
-     },
-     {
-      "title": "Why are sunsets red? | #aumsum #kids #science #education #children",
-      "channel": "It's AumSum Time",
-      "views": 561667,
-      "subs": 4810000,
-      "ratio": 0.1,
-      "age_days": 3079,
-      "seconds": 82,
+      "title": "A perfect Green Flash Sunset",
+      "channel": "Juan Guerra",
+      "views": 1613059,
+      "subs": 983,
+      "ratio": 1613.1,
+      "age_days": 5022,
+      "seconds": 115,
       "tags": [
-       "aum",
-       "aumsum",
-       "aum sum",
-       "it's aumsum time",
-       "smart learning for all",
-       "animation"
+       "Green Flash Sunset",
+       "San Diego",
+       "Green Flash"
       ]
      },
      {
-      "title": "Why Is The Sunset Red?",
-      "channel": "Astronomic",
-      "views": 200806,
-      "subs": 44900,
-      "ratio": 4.5,
-      "age_days": 4173,
-      "seconds": 262,
+      "title": "Green flash at sunset.",
+      "channel": "Jamie Hooper",
+      "views": 438067,
+      "subs": 496,
+      "ratio": 438.1,
+      "age_days": 3420,
+      "seconds": 40,
       "tags": [
-       "space",
-       "cosmos",
-       "universe",
-       "nasa",
-       "science",
-       "astrophysics"
-      ]
-     },
-     {
-      "title": "Beautiful Science - Why does the sky change color at sunset?",
-      "channel": "Beautiful Science",
-      "views": 82620,
-      "subs": 34500,
-      "ratio": 2.4,
-      "age_days": 2806,
-      "seconds": 132,
-      "tags": [
-       "Astronomy",
-       "Physics",
-       "Science",
-       "Universe",
-       "astronomy",
-       "crash course"
-      ]
-     },
-     {
-      "title": "Why is a sunset or sunrise never blue or green? | Colourful Weather | ABC Australia",
-      "channel": "ABC Australia",
-      "views": 28851,
-      "subs": 489000,
-      "ratio": 0.1,
-      "age_days": 2793,
-      "seconds": 211,
-      "tags": [
-       "ABC",
-       "Australia",
-       "sunrise",
+       "Guernsey",
        "sunset",
-       "colour spectrum",
-       "sunlight"
+       "green flash"
+      ]
+     },
+     {
+      "title": "A Green Flash at Sunset.",
+      "channel": "Morgan Morrison",
+      "views": 435583,
+      "subs": 155,
+      "ratio": 435.6,
+      "age_days": 6001,
+      "seconds": 41,
+      "tags": [
+       "Sunset",
+       "Green",
+       "Flash",
+       "Fiji",
+       "Turtle",
+       "Island"
+      ]
+     },
+     {
+      "title": "It's True: The Sun Really Does Flash Green",
+      "channel": "SciShow",
+      "views": 355515,
+      "subs": 8430000,
+      "ratio": 0.0,
+      "age_days": 3119,
+      "seconds": 220,
+      "tags": [
+       "SciShow",
+       "science",
+       "Hank",
+       "Green",
+       "education",
+       "learn"
+      ]
+     },
+     {
+      "title": "Green Flash: Not that rare...",
+      "channel": "Posy",
+      "views": 269326,
+      "subs": 471000,
+      "ratio": 0.6,
+      "age_days": 2266,
+      "seconds": 445,
+      "tags": [
+       "Green Flash",
+       "Blue Flash",
+       "explained",
+       "explanation",
+       "myth",
+       "real"
       ]
      }
     ]
    }
   },
-  "why do we get goosebumps": {
+  "why do you get chills from music": {
    "suggest": [
-    {
-     "phrase": "why do we get goosebumps when listening to music",
-     "score": 5.0
-    },
-    {
-     "phrase": "why do we get goosebumps dr binocs show",
-     "score": 3.5
-    },
-    {
-     "phrase": "why do i get goosebumps for no reason",
-     "score": 3.17
-    },
-    {
-     "phrase": "why do we get goosebumps and what were they originally made for @synthmotion001",
-     "score": 3.01
-    },
-    {
-     "phrase": "why do we get goosebumps when we are cold",
-     "score": 2.83
-    },
-    {
-     "phrase": "why we get goosebumps",
-     "score": 2.31
-    },
-    {
-     "phrase": "why do i get chills out of nowhere",
-     "score": 1.6
-    },
     {
      "phrase": "why do i get goosebumps from music",
-     "score": 1.5
+     "score": 4.0
     },
     {
-     "phrase": "why do we get chills when sick",
-     "score": 1.46
-    },
-    {
-     "phrase": "why do i get goosebumps when i pray to god",
-     "score": 1.45
-    },
-    {
-     "phrase": "why do we get goosebumps zack d films",
-     "score": 1.08
-    },
-    {
-     "phrase": "how do we get goosebumps",
+     "phrase": "why do you get goosebumps when you listen to music",
      "score": 1.0
-    },
-    {
-     "phrase": "why do goosebumps occur",
-     "score": 1.0
-    },
-    {
-     "phrase": "why do we have goosebumps",
-     "score": 1.0
-    },
-    {
-     "phrase": "why do you get goosebumps when you're cold",
-     "score": 1.0
-    },
-    {
-     "phrase": "mystery doug why do we get goosebumps",
-     "score": 0.83
-    },
-    {
-     "phrase": "why do i get goosebumps",
-     "score": 0.79
-    },
-    {
-     "phrase": "why do i get chills when i listen to music",
-     "score": 0.62
-    },
-    {
-     "phrase": "why do i get chills when i pray",
-     "score": 0.61
-    },
-    {
-     "phrase": "why do we feel goosebumps",
-     "score": 0.53
-    },
-    {
-     "phrase": "why do you get chills with fever",
-     "score": 0.5
-    },
-    {
-     "phrase": "goosebumps why do we get them",
-     "score": 0.5
-    },
-    {
-     "phrase": "why do people get goosebumps",
-     "score": 0.25
-    },
-    {
-     "phrase": "what happens when you get goosebumps",
-     "score": 0.2
-    },
-    {
-     "phrase": "what does it mean when you get goosebumps",
-     "score": 0.17
-    },
-    {
-     "phrase": "why do we get chills",
-     "score": 0.11
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 266,
+    "median_seconds": 427,
     "share_shorts": 0.0,
-    "share_questions": 0.87,
-    "median_title_chars": 42,
+    "share_questions": 0.6,
+    "median_title_chars": 57,
     "recurring_words": [
-     "goosebumps",
-     "science",
-     "kids"
-    ],
-    "common_tags": [
-     "science",
-     "goosebumps",
-     "why do we get goosebumps",
-     "goosebumps explained",
+     "music",
      "chills",
+     "give",
+     "does",
      "frisson",
-     "arrector pili muscle",
-     "bodyscience"
-    ],
-    "outliers": [],
-    "top_by_views": [
-     {
-      "title": "Why Do We Get Goosebumps? | The Dr. Binocs Show | Best Learning Videos For Kids | Peekaboo Kidz",
-      "channel": "Peekaboo Kidz",
-      "views": 5788300,
-      "subs": 7970000,
-      "ratio": 0.7,
-      "age_days": 2624,
-      "seconds": 363,
-      "tags": [
-       "peekaboo kidz",
-       "learning videos for kids",
-       "kids learning videos",
-       "dr binocs",
-       "dr.binocs show",
-       "the dr. binocs show"
-      ]
-     },
-     {
-      "title": "The Science of Goosebumps and Music Chills",
-      "channel": "AsapSCIENCE",
-      "views": 1977816,
-      "subs": 10800000,
-      "ratio": 0.2,
-      "age_days": 4998,
-      "seconds": 116,
-      "tags": [
-       "Science",
-       "Asap",
-       "AsapSCIENCE",
-       "Goosebumps",
-       "Chills",
-       "Frisson"
-      ]
-     },
-     {
-      "title": "Why do we get goosebumps when we're cold?",
-      "channel": "Mystery Science",
-      "views": 1449870,
-      "subs": 1050000,
-      "ratio": 1.4,
-      "age_days": 3485,
-      "seconds": 295,
-      "tags": [
-       "goosebumps",
-       "science",
-       "kids questions"
-      ]
-     },
-     {
-      "title": "Why do we get Goosebumps? | #aumsum #kids #science #education #children",
-      "channel": "It's AumSum Time",
-      "views": 589356,
-      "subs": 4810000,
-      "ratio": 0.1,
-      "age_days": 3271,
-      "seconds": 76,
-      "tags": [
-       "smart learning for all",
-       "student",
-       "school",
-       "lesson",
-       "education",
-       "science"
-      ]
-     },
-     {
-      "title": "Why Do We Get Goosebumps?",
-      "channel": "Science Channel",
-      "views": 349438,
-      "subs": 5390000,
-      "ratio": 0.1,
-      "age_days": 3882,
-      "seconds": 103,
-      "tags": [
-       "quick and the curious",
-       "science questions",
-       "science videos",
-       "everyday science",
-       "getting goosebumps",
-       "goosebumps"
-      ]
-     }
-    ]
-   }
-  },
-  "what causes goosebumps": {
-   "suggest": [
-    {
-     "phrase": "what causes goosebumps when listening to music",
-     "score": 4.5
-    },
-    {
-     "phrase": "what causes chills without fever",
-     "score": 1.75
-    },
-    {
-     "phrase": "what causes chills when sick",
-     "score": 1.5
-    },
-    {
-     "phrase": "what causes chills in your body",
-     "score": 1.33
-    },
-    {
-     "phrase": "what causes body chills",
-     "score": 1.0
-    },
-    {
-     "phrase": "what causes cold chills",
-     "score": 1.0
-    },
-    {
-     "phrase": "what causes chills",
-     "score": 0.2
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 266,
-    "share_shorts": 0.0,
-    "share_questions": 0.8,
-    "median_title_chars": 41,
-    "recurring_words": [
-     "goosebumps",
-     "science"
-    ],
-    "common_tags": [
-     "goosebumps",
-     "why do we get goosebumps",
-     "science",
-     "what causes goosebumps",
-     "goosebumps explained",
-     "frisson",
-     "bodyscience",
-     "health"
-    ],
-    "outliers": [],
-    "top_by_views": [
-     {
-      "title": "Why Do We Get Goosebumps? | The Dr. Binocs Show | Best Learning Videos For Kids | Peekaboo Kidz",
-      "channel": "Peekaboo Kidz",
-      "views": 5788336,
-      "subs": 7970000,
-      "ratio": 0.7,
-      "age_days": 2624,
-      "seconds": 363,
-      "tags": [
-       "peekaboo kidz",
-       "learning videos for kids",
-       "kids learning videos",
-       "dr binocs",
-       "dr.binocs show",
-       "the dr. binocs show"
-      ]
-     },
-     {
-      "title": "The Science of Goosebumps and Music Chills",
-      "channel": "AsapSCIENCE",
-      "views": 1977816,
-      "subs": 10800000,
-      "ratio": 0.2,
-      "age_days": 4998,
-      "seconds": 116,
-      "tags": [
-       "Science",
-       "Asap",
-       "AsapSCIENCE",
-       "Goosebumps",
-       "Chills",
-       "Frisson"
-      ]
-     },
-     {
-      "title": "Why do we get Goosebumps? | #aumsum #kids #science #education #children",
-      "channel": "It's AumSum Time",
-      "views": 589356,
-      "subs": 4810000,
-      "ratio": 0.1,
-      "age_days": 3271,
-      "seconds": 76,
-      "tags": [
-       "smart learning for all",
-       "student",
-       "school",
-       "lesson",
-       "education",
-       "science"
-      ]
-     },
-     {
-      "title": "What Are Goosebumps??",
-      "channel": "Institute of Human Anatomy",
-      "views": 361514,
-      "subs": 8960000,
-      "ratio": 0.0,
-      "age_days": 2029,
-      "seconds": 617,
-      "tags": [
-       "goosebumps",
-       "what are goosebumps",
-       "why do we get goosebumps",
-       "why do we get goosebumps when listening to music",
-       "why do we get goosebumps from music",
-       "hair follicle"
-      ]
-     },
-     {
-      "title": "Why Do We Get Goosebumps?",
-      "channel": "SciShow Kids",
-      "views": 150506,
-      "subs": 1750000,
-      "ratio": 0.1,
-      "age_days": 3241,
-      "seconds": 187,
-      "tags": [
-       "scishow",
-       "scishowkids",
-       "Jessi Knudsen",
-       "Jessi Knudsen Castaneda",
-       "Squeaks",
-       "science"
-      ]
-     }
-    ]
-   }
-  },
-  "is the great wall of china visible from space": {
-   "suggest": [
-    {
-     "phrase": "can the great wall of china seen from space",
-     "score": 4.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 14,
-    "median_seconds": 226,
-    "share_shorts": 0.07,
-    "share_questions": 0.71,
-    "median_title_chars": 50,
-    "recurring_words": [
-     "wall",
-     "great",
      "from",
-     "space",
-     "china",
-     "visible",
-     "really"
+     "goosebumps",
+     "listening",
+     "brain"
     ],
     "common_tags": [
-     "great wall of china",
-     "great wall",
-     "space",
-     "china",
      "science",
-     "the great wall of china",
-     "history of great wall of china",
-     "great wall of china from space"
+     "frisson",
+     "goosebumps",
+     "chills",
+     "what are goosebumps"
     ],
     "outliers": [
      {
-      "title": "Great wall of China view from space satellite image",
-      "channel": "Namaste World",
-      "views": 219799,
-      "subs": 19600,
-      "ratio": 11.2,
-      "age_days": 2420,
-      "seconds": 154,
+      "title": "Why Does Music Give You Chills? The Neuroscience of Sound",
+      "channel": "Science To Save The World",
+      "views": 24927,
+      "subs": 5870,
+      "ratio": 4.2,
+      "age_days": 1821,
+      "seconds": 265,
       "tags": [
-       "great wall of china",
-       "history of great wall of china",
-       "great wall china",
-       "china great wall",
-       "facts of great wall",
-       "tallest wall in world"
-      ]
-     },
-     {
-      "title": "1MD - Great Wall of China - Visible from space",
-      "channel": "One Minute Debunk",
-      "views": 15263,
-      "subs": 1420,
-      "ratio": 10.7,
-      "age_days": 2626,
-      "seconds": 71,
-      "tags": [
-       "debunk",
-       "science",
-       "one minute",
-       "skeptic",
-       "1md",
-       "great wall"
+       "save the world",
+       "science to save the world",
+       "how to save the world",
+       "science save the planet",
+       "save the planet",
+       "how to save the earth"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Great wall of China view from space satellite image",
-      "channel": "Namaste World",
-      "views": 219799,
-      "subs": 19600,
-      "ratio": 11.2,
-      "age_days": 2420,
-      "seconds": 154,
+      "title": "The Science of Goosebumps and Music Chills",
+      "channel": "AsapSCIENCE",
+      "views": 1977862,
+      "subs": 10800000,
+      "ratio": 0.2,
+      "age_days": 4999,
+      "seconds": 116,
       "tags": [
-       "great wall of china",
-       "history of great wall of china",
-       "great wall china",
-       "china great wall",
-       "facts of great wall",
-       "tallest wall in world"
+       "Science",
+       "Asap",
+       "AsapSCIENCE",
+       "Goosebumps",
+       "Chills",
+       "Frisson"
       ]
      },
      {
-      "title": "Is the Great Wall of China Really Visible From Space?",
-      "channel": "SciManDan",
-      "views": 70292,
-      "subs": 674000,
-      "ratio": 0.1,
-      "age_days": 1657,
-      "seconds": 100,
+      "title": "Why Does Music Give Us Chills?",
+      "channel": "SciShow",
+      "views": 163233,
+      "subs": 8430000,
+      "ratio": 0.0,
+      "age_days": 3074,
+      "seconds": 188,
       "tags": [
-       "what shape is the earth",
-       "globe earth",
-       "sphere earth",
+       "SciShow",
        "science",
-       "physics",
-       "earth science"
+       "Hank",
+       "Green",
+       "education",
+       "learn"
       ]
      },
      {
-      "title": "1MD - Great Wall of China - Visible from space",
-      "channel": "One Minute Debunk",
-      "views": 15263,
-      "subs": 1420,
-      "ratio": 10.7,
-      "age_days": 2626,
-      "seconds": 71,
+      "title": "Frisson: Why music gives you chills – BBC REEL",
+      "channel": "BBC Global",
+      "views": 32249,
+      "subs": 818000,
+      "ratio": 0.0,
+      "age_days": 1414,
+      "seconds": 303,
       "tags": [
-       "debunk",
-       "science",
-       "one minute",
-       "skeptic",
-       "1md",
-       "great wall"
+       "bbc",
+       "bbcreel",
+       "bbcnews",
+       "factual",
+       "features"
       ]
      },
      {
-      "title": "Can Astronauts See The Great Wall of China?",
-      "channel": "Tech Effect",
-      "views": 1915,
-      "subs": 412,
-      "ratio": 1.9,
-      "age_days": 1591,
-      "seconds": 399,
+      "title": "Why Does Music Give You Chills? The Neuroscience of Sound",
+      "channel": "Science To Save The World",
+      "views": 24927,
+      "subs": 5870,
+      "ratio": 4.2,
+      "age_days": 1821,
+      "seconds": 265,
       "tags": [
-       "great wall of china",
-       "the great wall of china",
-       "interesting facts about the great wall of china",
-       "great wall of china facts",
-       "history of great wall of china",
-       "great wall of china from space"
+       "save the world",
+       "science to save the world",
+       "how to save the world",
+       "science save the planet",
+       "save the planet",
+       "how to save the earth"
       ]
      },
      {
-      "title": "Can You See the Great Wall of China from Space?",
-      "channel": "A Place Called Space",
-      "views": 1653,
-      "subs": 2710,
-      "ratio": 0.6,
-      "age_days": 660,
-      "seconds": 297,
-      "tags": [
-       "Space",
-       "Education"
-      ]
+      "title": "Why Music Can Give You Chills & Goosebumps | Neurologist explains Frisson",
+      "channel": "Neurogal MD",
+      "views": 21153,
+      "subs": 138000,
+      "ratio": 0.2,
+      "age_days": 978,
+      "seconds": 621,
+      "tags": []
      }
     ]
    }
   },
-  "can you see the great wall from space": {
+  "do bulls hate the colour red": {
    "suggest": [
     {
-     "phrase": "the great wall from space",
+     "phrase": "do bulls hate the color red",
      "score": 19.5
     },
     {
-     "phrase": "can you see the great wall of china from space",
-     "score": 12.0
+     "phrase": "bulls hate the color red",
+     "score": 9.17
     },
     {
-     "phrase": "can the great wall of china seen from space",
-     "score": 2.58
+     "phrase": "why do bulls hate the colour red",
+     "score": 3.0
     },
     {
-     "phrase": "is the great wall of china visible from space",
+     "phrase": "why do bulls hate the color red",
+     "score": 1.5
+    },
+    {
+     "phrase": "do bulls actually hate the color red",
+     "score": 1.0
+    },
+    {
+     "phrase": "do bulls really hate the color red",
+     "score": 1.0
+    },
+    {
+     "phrase": "why bulls hate the color red",
+     "score": 0.92
+    },
+    {
+     "phrase": "why does bulls hate the color red",
      "score": 0.33
     }
    ],
    "outliers": {
     "available": true,
-    "videos": 12,
-    "median_seconds": 211,
-    "share_shorts": 0.0,
-    "share_questions": 0.83,
+    "videos": 15,
+    "median_seconds": 394,
+    "share_shorts": 0.13,
+    "share_questions": 0.8,
     "median_title_chars": 54,
     "recurring_words": [
-     "space",
-     "great",
-     "wall",
-     "from",
-     "china",
-     "really"
+     "bulls",
+     "hate",
+     "color",
+     "colour",
+     "they",
+     "really",
+     "myth"
     ],
     "common_tags": [
-     "great wall of china",
-     "can you see the great wall from space",
-     "space myths",
-     "astronauts",
-     "space",
-     "history myths"
+     "conspiracy theories",
+     "internet rumours",
+     "mythbusters",
+     "mythbusters episodes",
+     "mythbusters tv show",
+     "why do bulls hate the color red",
+     "bull"
     ],
     "outliers": [
      {
-      "title": "Can You See the Great Wall of China from Space?",
-      "channel": "A Place Called Space",
-      "views": 5475,
-      "subs": 2710,
-      "ratio": 2.0,
-      "age_days": 2023,
-      "seconds": 297,
+      "title": "Why do bulls hate the color red? Do they really see the red flag color?",
+      "channel": "The Animal Planet",
+      "views": 30201,
+      "subs": 628,
+      "ratio": 30.2,
+      "age_days": 2109,
+      "seconds": 150,
       "tags": [
-       "Space",
-       "Education",
-       "Great Wall of China",
-       "ISS",
-       "China"
+       "why do bulls hate the color red",
+       "Bulls",
+       "bull",
+       "toro",
+       "toros",
+       "bull wild"
+      ]
+     },
+     {
+      "title": "Do Bulls Hate Red?",
+      "channel": "Instantly Smarter",
+      "views": 11162,
+      "subs": 630,
+      "ratio": 11.2,
+      "age_days": 3158,
+      "seconds": 11,
+      "tags": [
+       "red\nmyth\nbulls\nSpain\nhate\nmad\nraging bulls\nOWW\nbulls hate red\nConquistador\nbull fighting\ncrazy bull",
+       "#Shorts"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Is the Great Wall of China Really Visible From Space?",
-      "channel": "SciManDan",
-      "views": 70292,
-      "subs": 674000,
-      "ratio": 0.1,
-      "age_days": 1657,
-      "seconds": 100,
+      "title": "Why Do Bulls Hate The Colour Red? | MythBusters | Season 4 Episode 18 | Full Episode",
+      "channel": "MythBusters",
+      "views": 180467,
+      "subs": 840000,
+      "ratio": 0.2,
+      "age_days": 773,
+      "seconds": 2930,
       "tags": [
-       "what shape is the earth",
-       "globe earth",
-       "sphere earth",
+       "conspiracy theories",
+       "fact or fiction",
+       "internet rumours",
+       "mythbusters",
+       "mythbusters episodes",
+       "mythbusters tv show"
+      ]
+     },
+     {
+      "title": "Why Bullfighter Capes Are Red",
+      "channel": "Insider",
+      "views": 83814,
+      "subs": 9640000,
+      "ratio": 0.0,
+      "age_days": 2998,
+      "seconds": 86,
+      "tags": [
+       "INSIDER",
+       "bullfight",
+       "bullfighting",
+       "bullfighter",
+       "matador",
+       "bull"
+      ]
+     },
+     {
+      "title": "Why Do Bulls Hate The Color Red? 🐂🔴 | 🔍 Wolfoo Explore  - Animals | Educational Videos for Kids",
+      "channel": "Wolfoo Explore",
+      "views": 59846,
+      "subs": 67400,
+      "ratio": 0.9,
+      "age_days": 104,
+      "seconds": 685,
+      "tags": []
+     },
+     {
+      "title": "FACT OR MYTH: Bulls Hate Red?",
+      "channel": "Facts.",
+      "views": 43446,
+      "subs": 1860000,
+      "ratio": 0.0,
+      "age_days": 1727,
+      "seconds": 64,
+      "tags": [
+       "facts",
+       "myth",
+       "urban myth",
+       "fact or myth",
+       "bulls hate red",
+       "corrida"
+      ]
+     },
+     {
+      "title": "Why do bulls hate the color red? Do they really see the red flag color?",
+      "channel": "The Animal Planet",
+      "views": 30201,
+      "subs": 628,
+      "ratio": 30.2,
+      "age_days": 2109,
+      "seconds": 150,
+      "tags": [
+       "why do bulls hate the color red",
+       "Bulls",
+       "bull",
+       "toro",
+       "toros",
+       "bull wild"
+      ]
+     }
+    ]
+   }
+  },
+  "why do i get chills listening to music": {
+   "suggest": [
+    {
+     "phrase": "why do i get chills when i listen to music",
+     "score": 25.0
+    },
+    {
+     "phrase": "why do i get goosebumps when i listen to music",
+     "score": 1.5
+    },
+    {
+     "phrase": "why do we get chills when we listen to music",
+     "score": 0.67
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 13,
+    "median_seconds": 427,
+    "share_shorts": 0.0,
+    "share_questions": 0.46,
+    "median_title_chars": 57,
+    "recurring_words": [
+     "chills",
+     "music",
+     "give",
+     "goosebumps",
+     "does",
+     "gives",
+     "some"
+    ],
+    "common_tags": [
+     "frisson",
+     "music goosebumps",
+     "music chills",
+     "goosebumps from music",
+     "science",
+     "goosebumps",
+     "musical chills",
+     "why music gives you chills"
+    ],
+    "outliers": [
+     {
+      "title": "Why Does Music Give You Chills? The Neuroscience of Sound",
+      "channel": "Science To Save The World",
+      "views": 24927,
+      "subs": 5870,
+      "ratio": 4.2,
+      "age_days": 1821,
+      "seconds": 265,
+      "tags": [
+       "save the world",
+       "science to save the world",
+       "how to save the world",
+       "science save the planet",
+       "save the planet",
+       "how to save the earth"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "The Science of Goosebumps and Music Chills",
+      "channel": "AsapSCIENCE",
+      "views": 1977866,
+      "subs": 10800000,
+      "ratio": 0.2,
+      "age_days": 4999,
+      "seconds": 116,
+      "tags": [
+       "Science",
+       "Asap",
+       "AsapSCIENCE",
+       "Goosebumps",
+       "Chills",
+       "Frisson"
+      ]
+     },
+     {
+      "title": "Why Does Music Give Us Chills?",
+      "channel": "SciShow",
+      "views": 163233,
+      "subs": 8430000,
+      "ratio": 0.0,
+      "age_days": 3074,
+      "seconds": 188,
+      "tags": [
+       "SciShow",
        "science",
-       "physics",
-       "earth science"
+       "Hank",
+       "Green",
+       "education",
+       "learn"
       ]
      },
      {
-      "title": "Can You See the Great Wall of China from Space?",
-      "channel": "A Place Called Space",
-      "views": 5475,
-      "subs": 2710,
-      "ratio": 2.0,
-      "age_days": 2023,
-      "seconds": 297,
+      "title": "Why Does Music Give You Chills? The Neuroscience of Sound",
+      "channel": "Science To Save The World",
+      "views": 24927,
+      "subs": 5870,
+      "ratio": 4.2,
+      "age_days": 1821,
+      "seconds": 265,
       "tags": [
-       "Space",
-       "Education",
-       "Great Wall of China",
-       "ISS",
-       "China"
+       "save the world",
+       "science to save the world",
+       "how to save the world",
+       "science save the planet",
+       "save the planet",
+       "how to save the earth"
       ]
      },
      {
-      "title": "You Can’t See The Great Wall Of China From Space, But You Can See Their Giant Solar Farm",
-      "channel": "NewsReadAloud",
-      "views": 1019,
-      "subs": 10,
-      "ratio": 1.0,
-      "age_days": 3565,
-      "seconds": 126,
-      "tags": [
-       "china news",
-       "solar power",
-       "space",
-       "the great wall"
-      ]
+      "title": "Why Music Can Give You Chills & Goosebumps | Neurologist explains Frisson",
+      "channel": "Neurogal MD",
+      "views": 21153,
+      "subs": 138000,
+      "ratio": 0.2,
+      "age_days": 978,
+      "seconds": 621,
+      "tags": []
      },
      {
-      "title": "Can You Really See the Great Wall From Space?",
-      "channel": "The Oddity Test",
-      "views": 137,
-      "subs": 26,
-      "ratio": 0.1,
-      "age_days": 15,
-      "seconds": 520,
-      "tags": [
-       "great wall of china",
-       "great wall from space",
-       "can you see the great wall from space",
-       "great wall moon myth",
-       "iss photo great wall",
-       "space myths"
-      ]
-     },
-     {
-      "title": "The Great Wall of China: What Can You Actually See From Space?",
-      "channel": "Globe Matter",
-      "views": 63,
-      "subs": 126,
-      "ratio": 0.1,
-      "age_days": 110,
-      "seconds": 233,
+      "title": "Why Some Songs Give You Chills (And Others Don't)",
+      "channel": "Growledge",
+      "views": 1699,
+      "subs": 13,
+      "ratio": 1.7,
+      "age_days": 13,
+      "seconds": 268,
       "tags": []
      }
     ]
