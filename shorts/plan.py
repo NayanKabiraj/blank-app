@@ -195,6 +195,8 @@ def _animation_problems(plan) -> list[str]:
         except Exception as exc:  # noqa: BLE001
             out.append(f"{lang}: film {pack!r} cannot be checked ({exc})")
             continue
+        out.append(f"{lang}: animation_pack {pack!r} is not an anidoodle film - the vox look and vox packs are RETIRED (owner decision 4 Dec 2026): write anidoodle/films/<id>/film.ts in a look of its own (CLAUDE.md rules 27 and 29)")
+        continue
         try:
             from generated_animations import packs
             have = packs.covered(pack)
