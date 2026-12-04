@@ -32,7 +32,7 @@ def test_style_switch(monkeypatch, tmp_path):
     assert music.synthesize("calm", 3, tmp_path / "c.wav").exists()
 
 
-def test_default_music_is_classic_inspiring_and_ignores_library(monkeypatch, tmp_path):
+def test_default_music_is_ambient_inspiring_and_ignores_library(monkeypatch, tmp_path):
     monkeypatch.delenv("MUSIC_STYLE", raising=False)
     monkeypatch.delenv("MUSIC_MOOD", raising=False)
     monkeypatch.delenv("MUSIC_LIBRARY", raising=False)
@@ -45,7 +45,7 @@ def test_default_music_is_classic_inspiring_and_ignores_library(monkeypatch, tmp
     assert music.pick_track("calm") is not None
     seen = {}
     monkeypatch.delenv("MUSIC_LIBRARY")
-    monkeypatch.setattr(music, "synthesize_classic", lambda mood, d, o: seen.setdefault("m", mood) and o)
+    monkeypatch.setattr(music, "synthesize_ambient", lambda mood, d, o: seen.setdefault("m", mood) and o)
     music.synthesize("mysterious", 3, tmp_path / "x.wav")
     assert seen["m"] == "inspiring"
 

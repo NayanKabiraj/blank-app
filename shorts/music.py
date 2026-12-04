@@ -139,11 +139,11 @@ def synthesize_ambient(mood: str, duration: float, out_wav: Path) -> Path:
 
 def synthesize(mood: str, duration: float, out_wav: Path) -> Path:
     """The background track, always generated in code. MUSIC_MOOD (default "inspiring") is used for every video; set MUSIC_MOOD=plan to
-    follow each plan's own mood. MUSIC_STYLE=classic (default: the pad + plucked-arpeggio + light drums track), ambient (warm pads only), lofi (electric piano + dusty drums, 74-86 BPM) or curious (marimba + pizzicato, 92-108 BPM)."""
+    follow each plan's own mood. MUSIC_STYLE=ambient (DEFAULT since 4 Dec 2026, owner choice: warm pads only), classic (the pad + plucked-arpeggio + light drums track), lofi (electric piano + dusty drums, 74-86 BPM) or curious (marimba + pizzicato, 92-108 BPM)."""
     chosen = os.getenv("MUSIC_MOOD", "inspiring").strip().lower()
     if chosen != "plan":
         mood = chosen if chosen in MOODS else "inspiring"
-    style = os.getenv("MUSIC_STYLE", "classic").strip().lower()
+    style = os.getenv("MUSIC_STYLE", "ambient").strip().lower()
     if style == "ambient":
         return synthesize_ambient(mood, duration, out_wav)
     if style == "lofi":
