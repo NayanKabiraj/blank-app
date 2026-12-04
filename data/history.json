@@ -1686,5 +1686,34 @@
         "video_id": "HIbLjyEMnWs"
       }
     }
+  },
+  {
+    "date": "2026-12-04",
+    "niche": "Myth Busters",
+    "topic": "Do bulls really hate the colour red?",
+    "mood": "upbeat",
+    "cluster": "Myth busters",
+    "follow_ups": [
+      "Do we only use 10 percent of our brain?",
+      "Is glass a slow liquid?",
+      "Do goldfish have a three second memory?"
+    ],
+    "next_video": "Do we only use 10 percent of our brain?",
+    "gate_score": 78,
+    "engine": "anidoodle",
+    "videos": {
+      "en": {
+        "file": "2026-12-04_en.mp4",
+        "engine": "anidoodle",
+        "saved_to": "videos/2026-12-04/anidoodle_en.mp4",
+        "video_id": "m7LFBdKf_7s"
+      },
+      "hi": {
+        "file": "2026-12-04_hi.mp4",
+        "engine": "anidoodle",
+        "saved_to": "videos/2026-12-04/anidoodle_hi.mp4",
+        "video_id": "VF4Y6-D1CYU"
+      }
+    }
   }
 ]
