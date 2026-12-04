@@ -47,7 +47,7 @@ Local rendering needs Node 22, Chromium (Playwright) and ffmpeg; set `ANIDOODLE_
 Videos must not look the same twice. **Pick a look per video** and declare it on the first line of `film.ts`: `// LOOK: <name>`.
 - `chalkboard` - the default of `chalkFilm(timing, draw, id)` (slate board, chalk toolkit `k.line`, `k.text`, ...).
 - `stickman-ink` - paper + code-drawn stick cast (`chalklib/stick.ts`; reference `films/stick_goosebumps/film.ts`). Use `chalkFilm(timing, draw, id, { look: "custom" })`, call `paperBg(k)` first, then `stickFigure(k, x, y, scale, POSES.hug, {...})`, props and `title(...)`.
-- `pixel` - `pixelKit(k)` from `chalklib/pixel.ts` (grid, 3x5 font, discs, lines; Hindi text via `k.text`). `painted` - `paint(k, layers)` from `chalklib/paint.ts` (Van Gogh-style strokes).
+- `painted` - `paint(k, layers)` from `chalklib/paint.ts` (Van Gogh-style strokes).
 - a NEW look you design for the topic (ink wash, blueprint, cut paper, ...): write it as a module in `chalklib/` and use `look: "custom"`.
 **Rules:** the videos of one day use different looks; do not use yesterday's look for the same family; check `python3 -m shorts.anidoodle.looks`; draw fresh figures, props and composition for the topic (code only, no image generator); with every video **add or extend at least one reusable element in `chalklib/`** (new pose, prop, sprite, brush, camera move or look) and list it in `anidoodle/LIBRARY.md`. `custom` films still get the library's closing-line outro board.
 Custom-look films must keep the art in the art zone (y 110..1540), draw every scene inside `k.scoped(i, ...)`, and put every on-screen string through `k.L`.

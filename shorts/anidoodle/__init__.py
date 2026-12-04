@@ -39,7 +39,7 @@ def film_problems(film_id: str, lang: str, n_scenes: int) -> list[str]:
     if "chalkFilm(" not in src or "./timing.json" not in src:
         out.append(f"film {film_id!r} must `import timing from \"./timing.json\"` and export a Film built with chalkFilm(timing, (k) => ...)")
     if not film_look(film_id):
-        out.append(f"film {film_id!r} must declare its look in a header comment: `// LOOK: <name>` (e.g. chalkboard, stickman-ink, pixel, painted) - no two videos in a batch may share a look (rule 29)")
+        out.append(f"film {film_id!r} must declare its look in a header comment: `// LOOK: <name>` (e.g. chalkboard, stickman-ink, painted) - no two videos in a batch may share a look (rule 29)")
     if lang == "hindi" and "k.L(" not in src:
         out.append(f"hindi: film {film_id!r} has no bilingual text - write every on-screen string with k.L(\"English\", \"हिन्दी\")")
     used = {int(m) for m in __import__("re").findall(r"k\.(?:p|during|scene|on|scoped)\(\s*(\d+)", src)}

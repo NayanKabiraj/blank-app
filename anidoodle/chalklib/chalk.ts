@@ -148,8 +148,8 @@ const outro = (k: K, i: number) => {
 
 /** Build the Film. `draw` is called once per frame with the toolkit `k`; the last timing scene flagged `outro` is drawn by the library. */
 export type FilmOpts = { look?: "chalk" | "custom" };
-/** look "chalk" (default): the slate board is painted for you. look "custom": the board is NOT painted - the film paints its own world (paper, pixel grid, brush strokes ...) with k.g / k.ctx;
- *  the closing-line outro is still the library's board. Library looks to reuse: stick.ts (stickman cast), pixel.ts (pixel grid + font), paint.ts (brush-stroke painting). */
+/** look "chalk" (default): the slate board is painted for you. look "custom": the board is NOT painted - the film paints its own world (paper, brush strokes ...) with k.g / k.ctx;
+ *  the closing-line outro is still the library's board. Library looks to reuse: stick.ts (stickman cast), paint.ts (brush-stroke painting). */
 export const chalkFilm = (timing: Timing, draw: (k: K) => void, title = "chalk", opts: FilmOpts = {}): Film => {
   const N = Math.ceil(timing.total * timing.fps);
   const frameFn = (ctx: Ctx, f: number, env: Env) => {
