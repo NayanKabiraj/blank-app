@@ -28,3 +28,21 @@ export const paint = (k: K, layers: Layer[]) => {
     }
   }
 };
+
+// ---- added 4 Dec 2026 (green flash film): painted text, sun disc, sea, sky glow
+/** Bold outlined caption for painted films. English: Arial Black; Hindi: Noto Sans Devanagari. alpha 0..1 fades it in. */
+export const paintText = (k: K, s: string, x: number, y: number, size: number, color: string, alpha = 1) => {
+  if (alpha <= 0 || !s) return;
+  const c = k.ctx; let px = size; const fam = (n: number) => `900 ${n}px ${k.lang === "hi" ? '"Noto Sans Devanagari"' : '"Arial Black"'}, Impact, sans-serif`;
+  c.font = fam(px); const mw = c.measureText(s).width; if (mw > 960) { px *= 960 / mw; c.font = fam(px); }
+  c.save(); c.globalAlpha = alpha * k.opMul; c.textAlign = "center"; c.textBaseline = "middle"; c.lineJoin = "round"; c.lineWidth = px * 0.16; c.strokeStyle = "#1a1233"; c.strokeText(s, x, y); c.fillStyle = color; c.fillText(s, x, y); c.restore();
+};
+/** A glowing painted sun: halo strokes around a disc of warm strokes. */
+export const sunLayers = (cx: number, cy: number, r: number, t: number, pal = PAL.warm): Layer[] => [
+  { test: (x, y) => Math.hypot(x - cx, y - cy) < r * 1.9 && Math.hypot(x - cx, y - cy) >= r, pal: ["#f6d55c", "#f2b13d", "#fff0a0"], ang: swirl(cx, cy, t * 1.2, 0.4), len: 34, w: 9, sp: 15, seed: 62, box: [cx - r * 2, cy - r * 2, cx + r * 2, cy + r * 2] },
+  { test: (x, y) => Math.hypot(x - cx, y - cy) < r, pal, ang: swirl(cx, cy, t, 0.3), len: 26, w: 10, sp: 11, seed: 63, box: [cx - r, cy - r, cx + r, cy + r] },
+];
+/** The sea below a horizon line y0: horizontal strokes that ripple with time. */
+export const seaLayer = (y0: number, t: number, pal = PAL.blue): Layer => ({ test: (_x, y) => y > y0, pal, ang: (x, y) => Math.sin(x / 80 + y / 40 + t * 2) * 0.12, len: 60, w: 12, sp: 20, seed: 64, box: [-30, y0 - 10, W + 30, H + 30] });
+/** Clip a layer list so strokes above `y` are not painted (a horizon). */
+export const below = (L: Layer, y: number): Layer => ({ ...L, test: (x, yy) => yy > y && L.test(x, yy) });

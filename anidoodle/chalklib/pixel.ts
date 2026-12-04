@@ -23,3 +23,29 @@ export const pixelKit = (k: K) => {
   };
   return { rect, disc, line, text, hash, two: Math.floor(k.f / 4) * 4 / k.timing.fps };   // `two`: time stepped "on twos" for chunky animation
 };
+
+// ---- added 4 Dec 2026 (bull and the red cape film): bilingual pixel label, bull sprite, cape/flag, eye, speech bubble
+type Kit = ReturnType<typeof pixelKit>;
+/** Label centred at grid x `cx`, row `y`: pass k.L("ENGLISH", "हिन्दी"). English is set in the pixel font, Hindi (Devanagari) via k.text. p 0..1 reveals it. */
+export const pixLabel = (k: K, P: Kit, s: string, cx: number, y: number, color: string, sc = 2, p = 1) => {
+  if (p <= 0) return;
+  if (k.lang === "en") { if (p > 0.05) P.text(s.slice(0, Math.max(1, Math.ceil(s.length * p))).padEnd(s.length, " "), cx, y, color, sc); }
+  else k.text(s, cx * S, y * S, { cap: sc * 30, c: color, p, align: "center", seed: 7 });
+};
+/** A pixel bull facing right (dir 1) or left (-1). `charge` 0..1 leans it forward; `steam` puffs from the nose. */
+export const bullSprite = (P: Kit, x: number, y: number, dir: 1 | -1, f: number, charge = 0, steam = false) => {
+  const X = (dx: number, w = 1) => (dir === 1 ? x + dx : x - dx - w + 1), run = charge > 0 ? Math.floor(f / 3) % 2 : 0;
+  P.rect(X(0, 30), y, 30, 14, "#7a4a1e"); P.rect(X(0, 30), y, 30, 2, "#9c6430"); P.rect(X(2, 8), y + 3, 8, 6, "#5e3c1a");                // body, hump, patch
+  P.rect(X(26, 14), y - 3 + (charge > 0.5 ? 2 : 0), 14, 12, "#7a4a1e"); P.rect(X(38, 3), y + 4, 3, 4, "#d9a0a0");                       // head, muzzle
+  P.rect(X(30, 2), y - 7, 2, 4, "#f4f0e6"); P.rect(X(36, 2), y - 7, 2, 4, "#f4f0e6"); P.rect(X(33, 2), y - 1, 2, 2, "#120f1c");             // horns, eye
+  for (const lx of [2, 7, 20, 25]) P.rect(X(lx + (run && lx > 10 ? 2 : 0), 3), y + 14, 3, 8 - (run && lx < 10 ? 2 : 0), "#5e3c1a");           // legs
+  P.rect(X(-3, 3), y + 1, 3, 10, "#5e3c1a");                                                                                            // tail
+  if (steam && Math.floor(f / 6) % 2) { P.rect(X(42, 2), y + 3, 2, 2, "#e8f1ff"); P.rect(X(45, 2), y + 1, 2, 2, "#e8f1ff"); }
+};
+/** A waving cape/flag on a pole: w x h grid cells, colour c, wave amplitude amp (0 = hanging still). */
+export const capeFlag = (P: Kit, x: number, y: number, w: number, h: number, c: string, f: number, amp: number) => {
+  P.rect(x, y - 2, 1, h + 14, "#c9a46a");
+  for (let i = 0; i < w; i++) { const dy = Math.round(Math.sin(f / 5 + i * 0.6) * amp * (i / w)); P.rect(x + 1 + i, y + dy, 1, h, c); if (i % 3 === 0) P.rect(x + 1 + i, y + dy + h - 1, 1, 1, "#00000040"); }
+};
+export const eyeIcon = (P: Kit, x: number, y: number, tint = "#ffffff") => { P.rect(x, y + 2, 14, 6, tint); P.rect(x + 2, y, 10, 10, tint); P.rect(x + 5, y + 2, 4, 6, "#4aa3ff"); P.rect(x + 6, y + 3, 2, 3, "#120f1c"); };
+export const bubble = (P: Kit, x: number, y: number, w: number, h: number) => { P.rect(x, y, w, h, "#f4f0e6"); P.rect(x + 2, y + h, 3, 2, "#f4f0e6"); P.rect(x + 1, y + h + 2, 2, 2, "#f4f0e6"); };

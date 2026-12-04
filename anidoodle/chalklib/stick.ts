@@ -89,3 +89,13 @@ export const stickFigure = (k: K, x: number, y: number, s: number, pose: Pose, o
   else pen(k, Array.from({ length: 9 }, (_, i) => hc(head[0] - 24 * s + i * 6 * s, my + (i % 2 ? -5 : 5) * s)), 5, sd + 48);
   return { hl, hr, head, hip };
 };
+
+// ---- added 4 Dec 2026 (music chills film): listening poses and music/brain props
+POSES.listen = { a: [-100, 154, 100, -154], l: [-4, -1, 4, 1], lean: 0, tilt: 6, eyes: "closed", mouth: "smile", brow: "up" };   // hands to the headphones
+POSES.think = { a: [-14, -8, 100, 150], l: [-5, -2, 5, 2], lean: 2, tilt: -8, eyes: "dots", mouth: "flat", brow: "worried" };    // hand to the chin
+export const headphones = (k: K, cx: number, cy: number, r: number, seed = 300, p = 1) => { pen(k, Array.from({ length: 17 }, (_, i) => { const a = Math.PI + (i / 16) * Math.PI; return [cx + Math.cos(a) * r * 1.22, cy + Math.sin(a) * r * 1.22] as P; }), 12, seed, "#334155", p); circle(k, cx - r * 1.22, cy + 6, 22, 36, 8, seed + 1, "#334155", p); circle(k, cx + r * 1.22, cy + 6, 22, 36, 8, seed + 2, "#334155", p); };
+/** zig-zag shiver lines beside a body part */
+export const shiver = (k: K, x: number, y: number, t: number, color = BLUE, n = 3, seed = 320) => { for (let i = 0; i < n; i++) pen(k, Array.from({ length: 7 }, (_, j) => [x + (j % 2 ? 9 : -9) + Math.sin(t * 30 + i) * 3, y + i * 34 + j * 9] as P), 4, seed + i, color); };
+/** a line chart that draws on: pts in design units, progress 0..1 */
+export const lineChart = (k: K, pts: P[], color: string, p: number, seed = 340) => pen(k, pts, 9, seed, color, p);
+export const questionMark = (k: K, x: number, y: number, s = 1, color = INK, p = 1, seed = 360) => { pen(k, [[x - 50 * s, y - 60 * s], [x - 40 * s, y - 100 * s], [x, y - 115 * s], [x + 45 * s, y - 95 * s], [x + 45 * s, y - 50 * s], [x, y - 15 * s], [x, y + 20 * s]], 9, seed, color, p); pen(k, [[x, y + 55 * s], [x + 1, y + 58 * s]], 12, seed + 1, color, p); };
