@@ -6,6 +6,7 @@ The chalkboard is the only look; other looks (pixel, stickman-ink, painted, vox)
 | Module | What it gives | First used by |
 |---|---|---|
 | `chalk.ts` | `chalkFilm(timing, draw, id)`, the `K` toolkit (`line, ellipse, rect, arrow, scumble, text, dot, heart, sun`, scene timing helpers `p/pa/on/during/scoped`, `k.L` for EN/HI), the closing-line outro board | `films/goosebumps_chalk` |
-| `chalkfig.ts` | `chalkBull(k, x, y, dir, p, lean, steam)` (a chalk bull that can charge), `chalkCape(k, x, y, w, h, colour, p, wave)` (a waving cape or flag on a pole) | `films/bull_red_chalk` |
+| `chalkfig.ts` | `chalkBull(k, x, y, dir, p, lean, steam)` (shaded chalk bull with snout, ear, hooves, running legs and kicked-up dust when charging), `chalkCape(k, x, y, w, h, colour, p, wave)` (waving cape or flag with fold lines) | `films/bull_red_chalk` |
+| `chalkfx.ts` | retention devices: `chalkDust(k)` (drifting specks), `burst(k, x, y, p)` (accent rays on the key word), `stepDots(k, i, n)` (progress dots), `underline`, `popText` (label that pops in), `punch(k, a, b, cx, cy, amount, fn)` (slow zoom on the picture), `wash` (coloured chalk blob behind a picture) | `films/bull_red_chalk` |
 
 Rules for additions: keep modules small and pure (a function of the frame, no `Math.random` / `Date.now`), bilingual text always through `k.L`, import only from `"../core"`, `"../film"`, `"../drafting"` and sibling modules, and add a row to this table with the film that first used it.

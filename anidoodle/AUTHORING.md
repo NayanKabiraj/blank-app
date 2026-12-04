@@ -48,3 +48,12 @@ The chalkboard is the ONLY look. Every film starts with `// LOOK: chalkboard` (t
 composition and layout (centre diagram, split board, timeline, one big object, a sequence of small ones), the characters and props you draw (a chalk bull, a chalk cape, an orbit, a skin cross-section ...), label devices (underline, circle, arrow, tag, counter, boxed card), the order and speed of reveals, and which scenes are one-takes or quick cuts.
 Draw fresh figures and props for the topic in chalk (code only, no image generator); do not copy a reference film's skeleton. With every video **add or extend at least one reusable chalk element in `chalklib/`** (a new file or `chalkfig.ts`: a figure, prop, label device or diagram helper) and list it in `anidoodle/LIBRARY.md`; reuse earlier elements when the topic needs them, but never re-skin a whole earlier film.
 Reference films: `films/goosebumps_chalk/` (the first) and `films/bull_red_chalk/` (uses `chalkfig.ts`). Keep art in the art zone (y 110..1540), draw every scene inside `k.scoped(i, ...)`, put every on-screen string through `k.L`.
+
+## Hold the viewer (retention checklist, 4 Dec 2026)
+Every film must give the eye something new at least every 2 seconds, and look rich, not sparse:
+- **Something moves from frame 0**: `chalkDust(k)` first, a cape/orbit/arrow always in motion, a `burst` on the key word the instant it is spoken (`k.p(scene, from, to)` aligned to the narration).
+- **Re-frame the picture**: a slow `punch` zoom per scene (5-10 %), cutting to a different layout each scene (centre diagram, split board, timeline, one big object).
+- **Depth and colour**: a `wash` of the scene's colour behind the picture; use colour as meaning (RED = the thing in question, blue = labels, yellow = the answer).
+- **Pop, don't list**: `popText` for labels, drawn pictures instead of bullet lists, no more than 4 words per label; `stepDots` shows progress through the story.
+- **Fill the art zone** (y 110..1540): the main picture is big, not a small drawing in a corner; keep captions' bottom 380 px clear.
+- Check the contact sheet for clipped text, art cut off at the edges, empty halves, and the same layout twice in a row.
