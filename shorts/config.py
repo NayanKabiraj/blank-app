@@ -41,8 +41,8 @@ TTS_ENGINE = os.getenv("TTS_ENGINE", "chatterbox").strip().lower()
 # (TTS_ENGINE=piper and EN_VOICE=piper restore the old Piper voices; TTS_ENGINE=parler selects Indic Parler-TTS).
 CHATTERBOX_EXAGGERATION = float(os.getenv("CHATTERBOX_EXAGGERATION", "0.4"))
 CHATTERBOX_CFG = float(os.getenv("CHATTERBOX_CFG", "0.5"))
-# Chatterbox sounded rushed (owner, 4 Dec 2026): speak 15 % slower (> 1 is slower; pitch is kept). CHATTERBOX_PACE=1.0 restores the raw pace.
-CHATTERBOX_PACE = float(os.getenv("CHATTERBOX_PACE", "1.15"))
+# Chatterbox sounded rushed (owner, 4 Dec 2026): speak 20 % slower (> 1 is slower; pitch is kept). CHATTERBOX_PACE=1.0 restores the raw pace.
+CHATTERBOX_PACE = float(os.getenv("CHATTERBOX_PACE", "1.20"))
 PARLER_MODEL = os.getenv("PARLER_MODEL", "ai4bharat/indic-parler-tts")
 PARLER_SPEAKERS = {"en": os.getenv("PARLER_SPEAKER_EN", "Thoma"), "hi": os.getenv("PARLER_SPEAKER_HI", "Rohit")}
 
