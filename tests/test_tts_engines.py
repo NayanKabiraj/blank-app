@@ -30,6 +30,7 @@ def test_default_voice_is_chatterbox_for_both_languages(monkeypatch, tmp_path):
     seen = []
     monkeypatch.setattr(tts, "_chatterbox", lambda text, out, lang, scale: seen.append(lang) or 3.0)
     monkeypatch.setattr(tts, "_piper", lambda *a: 99.0)                                    # never reached: no fallback voice
+    assert config.CHATTERBOX_PACE == 1.15                                                  # a bit slower than the raw voice (owner, 4 Dec 2026)
     assert tts.synthesize("Hello there", tmp_path / "e.wav", "en") == 3.0
     assert tts.synthesize("नमस्ते", tmp_path / "h.wav", "hi") == 3.0
     assert seen == ["en", "hi"]

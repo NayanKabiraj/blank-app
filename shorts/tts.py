@@ -70,7 +70,7 @@ def synthesize(text: str, out_wav: Path, lang: str, length_scale: float = 1.0, s
     if os.getenv("SHORTS_FAKE_TTS"):  # offline testing only: placeholder tone
         return _fake(text, out_wav, length_scale)
     if config.TTS_ENGINE == "chatterbox" and not (lang == "en" and config.EN_VOICE.strip().lower() == "piper"):
-        return _chatterbox(text, out_wav, lang, raw_scale)   # strict: errors propagate, no other voice is ever mixed in
+        return _chatterbox(text, out_wav, lang, raw_scale * config.CHATTERBOX_PACE)   # strict: errors propagate, no other voice is ever mixed in
     if config.TTS_ENGINE == "parler" and _state["parler"] is not False:
         try:
             return _parler(text, out_wav, lang, length_scale, style)
