@@ -43,11 +43,8 @@ The preview estimates timing from word counts (no TTS) and writes `sheet_<lang>.
 boards, marks outside the art zone, overlaps. Then commit ONLY the new `anidoodle/films/<id>/` folder (rule 7) and dispatch `daily-batch.yml` with `format` = `anidoodle`.
 Local rendering needs Node 22, Chromium (Playwright) and ffmpeg; set `ANIDOODLE_ENGINE_DIR` to reuse an existing checkout of the pinned commit.
 
-## Looks and the library (rule 29, owner direction 3 Dec 2026)
-Videos must not look the same twice. **Pick a look per video** and declare it on the first line of `film.ts`: `// LOOK: <name>`.
-- `chalkboard` - the default of `chalkFilm(timing, draw, id)` (slate board, chalk toolkit `k.line`, `k.text`, ...).
-- `stickman-ink` - paper + code-drawn stick cast (`chalklib/stick.ts`; reference `films/stick_goosebumps/film.ts`). Use `chalkFilm(timing, draw, id, { look: "custom" })`, call `paperBg(k)` first, then `stickFigure(k, x, y, scale, POSES.hug, {...})`, props and `title(...)`.
-- `painted` - `paint(k, layers)` from `chalklib/paint.ts` (Van Gogh-style strokes).
-- a NEW look you design for the topic (ink wash, blueprint, cut paper, ...): write it as a module in `chalklib/` and use `look: "custom"`.
-**Rules:** the videos of one day use different looks; do not use yesterday's look for the same family; check `python3 -m shorts.anidoodle.looks`; draw fresh figures, props and composition for the topic (code only, no image generator); with every video **add or extend at least one reusable element in `chalklib/`** (new pose, prop, sprite, brush, camera move or look) and list it in `anidoodle/LIBRARY.md`. `custom` films still get the library's closing-line outro board.
-Custom-look films must keep the art in the art zone (y 110..1540), draw every scene inside `k.scoped(i, ...)`, and put every on-screen string through `k.L`.
+## Variety inside the chalkboard (rules 29 and 31, owner decisions 3-4 Dec 2026)
+The chalkboard is the ONLY look. Every film starts with `// LOOK: chalkboard` (the validator requires it). Videos must still not look the same twice, so vary what is ON the board:
+composition and layout (centre diagram, split board, timeline, one big object, a sequence of small ones), the characters and props you draw (a chalk bull, a chalk cape, an orbit, a skin cross-section ...), label devices (underline, circle, arrow, tag, counter, boxed card), the order and speed of reveals, and which scenes are one-takes or quick cuts.
+Draw fresh figures and props for the topic in chalk (code only, no image generator); do not copy a reference film's skeleton. With every video **add or extend at least one reusable chalk element in `chalklib/`** (a new file or `chalkfig.ts`: a figure, prop, label device or diagram helper) and list it in `anidoodle/LIBRARY.md`; reuse earlier elements when the topic needs them, but never re-skin a whole earlier film.
+Reference films: `films/goosebumps_chalk/` (the first) and `films/bull_red_chalk/` (uses `chalkfig.ts`). Keep art in the art zone (y 110..1540), draw every scene inside `k.scoped(i, ...)`, put every on-screen string through `k.L`.

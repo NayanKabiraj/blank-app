@@ -2,6 +2,7 @@
 // LOOK: chalkboard
 import timing from "./timing.json";
 import { chalkFilm, COL, type K } from "../../chalklib/chalk";
+import { chalkBull, chalkCape } from "../../chalklib/chalkfig";
 
 const T = timing as any;
 type Pt = [number, number];
@@ -9,26 +10,8 @@ const RED = "#ff7a7a", DULL = "#c9c27a";
 
 export const film = chalkFilm(T, (k: K) => {
   const f = (i: number, a: number, b: number) => { const [s, e] = k.scene(i), d = e - s; return k.p(i, a * d, b * d); };
-  const t = k.t;
-  // a chalk bull facing left (dir -1) or right (1) at (x, y); lean 0..1 leans it forward; p draws it on
-  const bull = (x: number, y: number, dir: 1 | -1, p: number, lean = 0, steam = false, c = COL.orange) => {
-    const S = 1.35, X = (dx: number) => x + dir * dx * S, Y = (dy: number) => y + dy * S;
-    k.ellipse(X(0), Y(0), 170 * S, 95 * S, { c, w: 8, p: Math.min(1, p * 1.5), seed: 11 });                                 // body
-    k.line([[X(120), Y(-60)], [X(185 + lean * 15), Y(-70 + lean * 20)], [X(235 + lean * 15), Y(-30 + lean * 25)], [X(190), Y(20)], [X(130), Y(10)]], { c, w: 8, p: p, seed: 12 }); // head
-    k.line([[X(150), Y(-72)], [X(135), Y(-130)], [X(175), Y(-112)]], { c: COL.chalk, w: 7, p: p, seed: 13 });         // horns
-    k.line([[X(205), Y(-80)], [X(220), Y(-135)], [X(245), Y(-100)]], { c: COL.chalk, w: 7, p: p, seed: 14 });
-    k.dot(X(188), Y(-35), { c: COL.chalk, r: 9, p: p, seed: 15 });                                                   // eye
-    for (const lx of [-95, -45, 55, 105]) k.line([[X(lx), Y(80)], [X(lx + (lean > 0 ? 18 * Math.sin(t * 14 + lx) : 0)), Y(190)]], { c, w: 9, p: p, seed: 20 + lx });
-    k.line([[X(-168), Y(-20)], [X(-215), Y(30)], [X(-205), Y(90)]], { c, w: 7, p: p, seed: 16 });                       // tail
-    if (steam && Math.floor(t * 3) % 2) { k.line([[X(255), Y(-10)], [X(285), Y(-30)]], { c: COL.blue, w: 5, p: 1, seed: 17 }); k.line([[X(250), Y(15)], [X(290), Y(10)]], { c: COL.blue, w: 5, p: 1, seed: 18 }); }
-  };
-  // a waving cape on a pole: top-left at (x, y), width w, height h, colour c, wave amplitude amp
-  const cape = (x: number, y: number, w: number, h: number, c: string, p: number, amp: number, seed = 30) => {
-    k.line([[x, y - 30], [x, y + h + 120]], { c: COL.chalk, w: 7, p: p, seed });
-    const top: Pt[] = Array.from({ length: 9 }, (_, i) => [x + (w * i) / 8, y + Math.sin(t * 5 + i * 0.7) * amp * (i / 8)] as Pt), bot: Pt[] = top.map(([px, py]) => [px, py + h] as Pt);
-    k.line(top, { c, w: 7, p: p, seed: seed + 1 }); k.line(bot, { c, w: 7, p: p, seed: seed + 2 }); k.line([top[8], bot[8]], { c, w: 7, p: p, seed: seed + 3 });
-    k.scumble([...top, ...bot.slice().reverse()], { c, alpha: 0.45, gap: 13, p: p, seed: seed + 4 });
-  };
+  const bull = (x: number, y: number, dir: 1 | -1, p: number, lean = 0, steam = false) => chalkBull(k, x, y, dir, p, lean, steam);
+  const cape = (x: number, y: number, w: number, h: number, c: string, p: number, amp: number, seed = 30) => chalkCape(k, x, y, w, h, c, p, amp, seed);
 
   k.scoped(0, () => {                                                    // 1 · the myth: a red cape, an angry bull
     k.text(k.L("red = angry?", "लाल = ग़ुस्सा?"), 540, 190, { cap: 78, c: COL.yellow, p: f(0, 0, 0.25), align: "center", seed: 1 });
@@ -76,4 +59,4 @@ export const film = chalkFilm(T, (k: K) => {
     k.ellipse(700, 640, 250, 150, { c: COL.chalk, w: 8, p: f(6, 0.2, 0.45), seed: 151 }); k.line([[560, 750], [500, 880]], { c: COL.chalk, w: 7, p: f(6, 0.35, 0.5), seed: 152 });
     k.text("?", 700, 680, { cap: 150, c: COL.yellow, p: f(6, 0.4, 0.65), align: "center", seed: 153 });
   });
-}, "bull_red_chalk", {});
+}, "bull_red_chalk");

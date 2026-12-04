@@ -49,7 +49,7 @@ def stage(film_id: str, timing: dict) -> Path:
     e = ensure_engine()
     lib = e / "src" / "canvas-core" / "chalklib"
     lib.mkdir(parents=True, exist_ok=True)
-    for lib_file in sorted((ROOT / "anidoodle" / "chalklib").glob("*.ts")):   # chalk.ts + every look library (stick, paint, ...)
+    for lib_file in sorted((ROOT / "anidoodle" / "chalklib").glob("*.ts")):   # chalk.ts + every look library (chalkfig, ...)
         shutil.copy2(lib_file, lib / lib_file.name)
     src = (film_dir(film_id) / "film.ts").read_text(encoding="utf-8")
     # the engine loads a film as `export { <name> as film } from "./src/canvas-core/<name>"`: stage the module under that name
