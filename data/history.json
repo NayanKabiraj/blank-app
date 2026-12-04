@@ -1657,5 +1657,34 @@
         "video_id": "PP1BmPVOPIc"
       }
     }
+  },
+  {
+    "date": "2026-12-04",
+    "niche": "Brain & Psychology",
+    "topic": "Why does music give you chills?",
+    "mood": "inspiring",
+    "cluster": "Mind & Body",
+    "follow_ups": [
+      "Why can't you remember being a baby?",
+      "Why do you yawn when others yawn?",
+      "Why does a song get stuck in your head?"
+    ],
+    "next_video": "Why can't you remember being a baby?",
+    "gate_score": 82,
+    "engine": "anidoodle",
+    "videos": {
+      "en": {
+        "file": "2026-12-04_en.mp4",
+        "engine": "anidoodle",
+        "saved_to": "videos/2026-12-04/anidoodle_en.mp4",
+        "video_id": "e72LT1D-xgc"
+      },
+      "hi": {
+        "file": "2026-12-04_hi.mp4",
+        "engine": "anidoodle",
+        "saved_to": "videos/2026-12-04/anidoodle_hi.mp4",
+        "video_id": "HIbLjyEMnWs"
+      }
+    }
   }
 ]

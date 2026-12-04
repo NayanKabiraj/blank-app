@@ -1,0 +1,279 @@
+{
+  "niche": "Brain & Psychology",
+  "topic": "Why does music give you chills?",
+  "research_summary": "Candidates: (1) Why does music give you chills - Part 2 of the 3 Dec goosebumps Short, mind+body mechanism the viewer feels 82; (2) Why can't you remember being a baby 66; (3) Why do you yawn when others yawn 55 (mechanism unsettled). Titles: 'Why Music Gives You Chills (Your Brain's Reward)' 43/50; 'The Brain Reward Behind Music Chills' 39; 'Why Songs Make Your Skin Shiver' 38. Thumbnails: a stick figure shivering at a music note, red arrow. Hooks: A) 'A song hits its best moment and your skin shivers. Why does sound do that?' (pick: the viewer's own body) B) 'Your brain pays you a reward for a song.' C) 'Music has no use. So why does it give you chills?' Loops: primary = why sound gives chills; micro = when does the reward come, what does the brain guess; reversal = the reward comes twice, once while waiting; payoff = key changes and surprises, and not everyone feels it. Self-score 12/14. Claims: In a 2011 Nature Neuroscience study (Salimpoor, Benovoy, Larcher, Dagher, Zatorre) PET and fMRI showed dopamine release during anticipation (caudate) and at the peak chills moments (nucleus accumbens) of favourite music VERIFIED (paper abstract; McGill news; AIP Inside Science). Chills are used as the marker of peak emotion in that study; the sample was small (eight listeners chosen for reliable chills) PARTIALLY VERIFIED so the script says 'a famous study'. The brain keeps predicting what comes next and surprise or delay makes the reward feel bigger is the common explanation among music researchers PARTIALLY VERIFIED so the script says 'researchers think'. Gap: seo-research 4 Dec: best autocomplete phrase 'why do i get chills when i listen to music' (25.0) is the first tag; the 3 Dec goosebumps Short already promised this follow-up. Channel check: Channel check: 2026-12-04 (channel_trends, YouTube Analytics 28 d): 48 subscribers, Shorts 3,032 views / 39.4 % viewed, long-form 134 views / 16.9 % viewed, 1.01 subscribers per 1,000 views; top: Hindi GPS Short 912 views. Changes made because of it: followed the recommended slots; this Short is the follow-up promised on the goosebumps Short. Learning applied: hook = the viewer's own body in the first 2 seconds, payoff early, series promise in the first 20 s, question-led title (question/why 1.15x), questions every 2-3 scenes. Hooks: three variants A/B/C, pick A. Loops: primary open loop = why sound gives chills; reversal = the reward starts before the best moment; payoff = surprise and not everyone feels it. Growth: lever = series follow-up (returning viewers) with a comment prompt about the viewer's own song; policy check = mechanism only, no medical advice, small-sample finding labelled, two sources per claim.",
+  "mood": "inspiring",
+  "cluster": "Mind & Body",
+  "follow_ups": [
+    "Why can't you remember being a baby?",
+    "Why do you yawn when others yawn?",
+    "Why does a song get stuck in your head?"
+  ],
+  "gate_score": 82,
+  "format_test": "",
+  "english": {
+    "title": "Why Music Gives You Chills (Your Brain's Reward)",
+    "description": "A song's best moment makes your skin shiver. See how the brain releases dopamine twice, while it waits and at the peak. Part of our Mind & Body series. #Shorts #Music #Brain",
+    "tags": [
+      "why do i get chills when i listen to music",
+      "why does music give you chills",
+      "music chills",
+      "why do i get chills from music",
+      "goosebumps from music",
+      "brain facts",
+      "mind and body"
+    ],
+    "hook_text": "Sound gives you chills",
+    "thumbnail_text": "Music chills",
+    "thumbnail_question": "Why chills?",
+    "next_video": "Why can't you remember being a baby?",
+    "pinned_comment": "Which song always gives you chills?",
+    "scenes": [
+      {
+        "text": "A song hits its best moment and your skin shivers. Why does sound do that?",
+        "keyword": "shivers",
+        "graphic": {
+          "kind": "myth",
+          "headline": "Music chills",
+          "caption": "",
+          "items": [
+            "Best moment",
+            "Skin shivers"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "In this video you'll see the brain reward behind music chills. Follow for more mind secrets.",
+        "keyword": "reward",
+        "graphic": {
+          "kind": "steps",
+          "headline": "The plan",
+          "caption": "",
+          "items": [
+            "The reward",
+            "The guess",
+            "The twist"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Why twice? In a famous 2011 brain study, dopamine rose first while listeners waited, then again at the peak.",
+        "keyword": "twice",
+        "graphic": {
+          "kind": "flow",
+          "headline": "Dopamine twice",
+          "caption": "",
+          "items": [
+            "Waiting",
+            "Peak moment"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Your brain keeps guessing what comes next. Researchers think delays and surprises make the reward feel bigger.",
+        "keyword": "guessing",
+        "graphic": {
+          "kind": "build",
+          "headline": "The guess",
+          "caption": "",
+          "items": [
+            "Guess",
+            "Surprise",
+            "Bigger reward"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "That's why chills often hit at a key change, a swell, or a voice that breaks.",
+        "keyword": "change",
+        "graphic": {
+          "kind": "compare",
+          "headline": "When it hits",
+          "caption": "",
+          "items": [
+            "Key change",
+            "Breaking voice"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Not everyone feels it. Some people get chills often, and some almost never, even with songs they love.",
+        "keyword": "never",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "Not everyone",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Which song gives you chills? Tell us in the comments.",
+        "keyword": "song",
+        "graphic": {
+          "kind": "chat",
+          "headline": "Your song",
+          "caption": "",
+          "items": [
+            "Which song?",
+            "Tell us below"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "answer_scene": 0,
+    "animation_pack": "music_chills_stick"
+  },
+  "hindi": {
+    "title": "संगीत से रोंगटे क्यों खड़े होते हैं? दिमाग़ का इनाम",
+    "description": "गाने के सबसे प्यारे पल में बदन सिहर उठता है। जानिए दिमाग़ में डोपामीन दो बार क्यों बढ़ता है, इंतज़ार में और सबसे ऊँचे पल पर। हमारी मन और शरीर सीरीज़ का हिस्सा। #Shorts #संगीत #दिमाग़",
+    "tags": [
+      "संगीत से रोंगटे क्यों खड़े होते हैं",
+      "गाना सुनकर रोंगटे",
+      "music chills",
+      "संगीत और दिमाग़",
+      "दिमाग़ के तथ्य",
+      "मन और शरीर"
+    ],
+    "hook_text": "आवाज़ से सिहरन",
+    "thumbnail_text": "संगीत की सिहरन",
+    "thumbnail_question": "सिहरन क्यों?",
+    "next_video": "बचपन की यादें क्यों नहीं रहतीं?",
+    "pinned_comment": "कौन सा गाना हर बार रोंगटे खड़े कर देता है?",
+    "scenes": [
+      {
+        "text": "गाने का सबसे प्यारा पल आता है और बदन सिहर उठता है। आवाज़ में ऐसा क्या है?",
+        "keyword": "सिहर",
+        "graphic": {
+          "kind": "myth",
+          "headline": "संगीत की सिहरन",
+          "caption": "",
+          "items": [
+            "सबसे प्यारा पल",
+            "बदन सिहरा"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "इस वीडियो में आप देखेंगे संगीत की सिहरन के पीछे दिमाग़ का इनाम। मन के राज़ के लिए फ़ॉलो करें।",
+        "keyword": "इनाम",
+        "graphic": {
+          "kind": "steps",
+          "headline": "आज की बात",
+          "caption": "",
+          "items": [
+            "इनाम",
+            "अंदाज़ा",
+            "मोड़"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "दो बार क्यों? एक मशहूर अध्ययन में डोपामीन पहले इंतज़ार में बढ़ा, फिर सबसे ऊँचे पल पर।",
+        "keyword": "दो बार",
+        "graphic": {
+          "kind": "flow",
+          "headline": "दो बार डोपामीन",
+          "caption": "",
+          "items": [
+            "इंतज़ार",
+            "ऊँचा पल"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "दिमाग़ अंदाज़ा लगाता रहता है कि आगे क्या आएगा। शोधकर्ता मानते हैं, देरी और चौंकाना इनाम को बड़ा बनाते हैं।",
+        "keyword": "अंदाज़ा",
+        "graphic": {
+          "kind": "build",
+          "headline": "अंदाज़ा",
+          "caption": "",
+          "items": [
+            "अंदाज़ा",
+            "चौंकाना",
+            "बड़ा इनाम"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "इसीलिए सुर बदलने पर, या आवाज़ टूटने पर रोंगटे खड़े होते हैं।",
+        "keyword": "सुर",
+        "graphic": {
+          "kind": "compare",
+          "headline": "कब होता है",
+          "caption": "",
+          "items": [
+            "सुर बदला",
+            "आवाज़ टूटी"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "हर किसी को ऐसा नहीं होता। कुछ लोगों को अक्सर होता है, कुछ को लगभग कभी नहीं।",
+        "keyword": "नहीं",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "सबको नहीं",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "आपके रोंगटे कौन सा गाना खड़े करता है? कमेंट में बताइए।",
+        "keyword": "गाना",
+        "graphic": {
+          "kind": "chat",
+          "headline": "आपका गाना",
+          "caption": "",
+          "items": [
+            "कौन सा गाना?",
+            "नीचे बताइए"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "answer_scene": 0,
+    "animation_pack": "music_chills_stick"
+  }
+}
