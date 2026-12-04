@@ -1,25 +1,31 @@
 {
  "available": true,
- "generated": "2026-12-03T00:21:21+00:00",
+ "generated": "2026-12-04T03:06:51+00:00",
  "charts": {
-  "US/Education": {
-   "error": "<HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet%2Cstatistics%2CcontentDetai"
-  },
-  "US/Science & Technology": [
+  "US/Education": [
    {
-    "id": "12LCG1RtLwI",
-    "title": "I ripped off my IPhone Duo’s nanotexture film…",
-    "channel": "CarterPCs",
-    "views": 11747984,
-    "seconds": 43,
-    "published": "2026-11-30",
-    "tags": []
-   },
+    "id": "LUv9LtUnnFg",
+    "title": "क्या सुप्रीम कोर्ट में गिर जाएगा परिसीमन बिल? | राज्यसभा से पास हुआ परिसीमन बिल | By Ankit Sir",
+    "channel": "Ankit Inspires India",
+    "views": 830474,
+    "seconds": 1766,
+    "published": "2026-12-03",
+    "tags": [
+     "ankit sir",
+     "ankit avasthi sir",
+     "ankit inspires india",
+     "ankit avasthi",
+     "ankit sir current affairs",
+     "current affairs by ankit avasthi"
+    ]
+   }
+  ],
+  "US/Science & Technology": [
    {
     "id": "B8sWGtfkT7o",
     "title": "I tried to buy a PS5 PRO! 🥺❤️",
     "channel": "Keenan Bank",
-    "views": 5678094,
+    "views": 8459246,
     "seconds": 47,
     "published": "2026-11-30",
     "tags": [
@@ -32,10 +38,19 @@
     ]
    },
    {
+    "id": "12LCG1RtLwI",
+    "title": "I ripped off my IPhone Duo’s nanotexture film…",
+    "channel": "CarterPCs",
+    "views": 12181959,
+    "seconds": 43,
+    "published": "2026-11-30",
+    "tags": []
+   },
+   {
     "id": "2NYtC1XmLIo",
     "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
     "channel": "Digital Doctor ",
-    "views": 6407314,
+    "views": 7536942,
     "seconds": 123,
     "published": "2026-11-30",
     "tags": []
@@ -44,25 +59,16 @@
     "id": "IZZfU-kHwE4",
     "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
     "channel": "nux GADGETS",
-    "views": 12442075,
+    "views": 13600141,
     "seconds": 11,
     "published": "2026-11-23",
-    "tags": []
-   },
-   {
-    "id": "1atPuYCw7dw",
-    "title": "Is AI about to break RSA encryption?",
-    "channel": "Alberta Tech",
-    "views": 2996817,
-    "seconds": 36,
-    "published": "2026-11-29",
     "tags": []
    },
    {
     "id": "CFcxbUNMt2Y",
     "title": "The Fridge Magnet That Unlocked Any Nintendo 3DS",
     "channel": "Dart Games",
-    "views": 2151959,
+    "views": 2643990,
     "seconds": 43,
     "published": "2026-11-30",
     "tags": [
@@ -72,10 +78,28 @@
     ]
    },
    {
+    "id": "1atPuYCw7dw",
+    "title": "Is AI about to break RSA encryption?",
+    "channel": "Alberta Tech",
+    "views": 3101676,
+    "seconds": 36,
+    "published": "2026-11-29",
+    "tags": []
+   },
+   {
+    "id": "uqp4MM76KP4",
+    "title": "I turned my keyboard into art!",
+    "channel": "Pygmallionaire",
+    "views": 2097134,
+    "seconds": 11,
+    "published": "2026-12-01",
+    "tags": []
+   },
+   {
     "id": "dG6v9xsOrL0",
     "title": "The Gaming Controller That Switches Between Nintendo and Xbox Layouts",
     "channel": "Greylin",
-    "views": 5860402,
+    "views": 6238330,
     "seconds": 19,
     "published": "2026-11-25",
     "tags": [
@@ -83,30 +107,73 @@
     ]
    },
    {
+    "id": "0CWwDnUgvZU",
+    "title": "They Swapped More Than SIM Trays! 😳",
+    "channel": "GK Daily",
+    "views": 1372223,
+    "seconds": 14,
+    "published": "2026-12-02",
+    "tags": []
+   },
+   {
     "id": "beOrOdAljuA",
     "title": "PS5 survived a house fire? #helpmemakethismakesense #gaming",
     "channel": "DVD Game Exchange",
-    "views": 952386,
+    "views": 1299659,
     "seconds": 173,
     "published": "2026-11-29",
     "tags": []
    },
    {
-    "id": "N6WUYyFTvuw",
-    "title": "no way GPU prices are real 💀",
-    "channel": "ohnepixel raw",
-    "views": 3217297,
-    "seconds": 19,
+    "id": "qCso8UrBqtI",
+    "title": "Gaming Setup",
+    "channel": "KuzeyC",
+    "views": 3278848,
+    "seconds": 12,
+    "published": "2026-12-01",
+    "tags": []
+   },
+   {
+    "id": "ht1QICwijw0",
+    "title": "PC Building Mistakes",
+    "channel": "Gohar Khan",
+    "views": 1084700,
+    "seconds": 34,
+    "published": "2026-12-02",
+    "tags": []
+   },
+   {
+    "id": "CHRwuhgg_mw",
+    "title": "Stop Charging Your Devices Like This!",
+    "channel": "Pierre Dalati",
+    "views": 975874,
+    "seconds": 34,
+    "published": "2026-12-02",
+    "tags": []
+   },
+   {
+    "id": "TUy5HPE2CNY",
+    "title": "How This Device Changes Digital Price Tags",
+    "channel": "ClipVoice",
+    "views": 440515,
+    "seconds": 28,
+    "published": "2026-12-02",
+    "tags": []
+   },
+   {
+    "id": "COpW_WhCVVc",
+    "title": "Don’t throw away your TV box #fyp  #diy",
+    "channel": "Mrs Shay Gifted Hands ",
+    "views": 975066,
+    "seconds": 112,
     "published": "2026-11-29",
-    "tags": [
-     "ohnepixel"
-    ]
+    "tags": []
    },
    {
     "id": "Uj81Qo15wBc",
     "title": "The Hacker Who Hunts Predators: Do These 3 Things Before You Get Hacked! | Ryan \"0day\" Montgomery",
     "channel": "The Diary Of A CEO",
-    "views": 6261869,
+    "views": 6602390,
     "seconds": 6313,
     "published": "2026-11-26",
     "tags": [
@@ -119,28 +186,50 @@
     ]
    },
    {
+    "id": "N6WUYyFTvuw",
+    "title": "no way GPU prices are real 💀",
+    "channel": "ohnepixel raw",
+    "views": 3403485,
+    "seconds": 19,
+    "published": "2026-11-29",
+    "tags": [
+     "ohnepixel"
+    ]
+   },
+   {
     "id": "2Cr_jryTFks",
     "title": "Brilliant Mouse Design 🤯",
     "channel": "Buffy",
-    "views": 7888369,
+    "views": 8194589,
     "seconds": 19,
     "published": "2026-11-21",
     "tags": []
    },
    {
-    "id": "COpW_WhCVVc",
-    "title": "Don’t throw away your TV box #fyp  #diy",
-    "channel": "Mrs Shay Gifted Hands ",
-    "views": 754764,
-    "seconds": 112,
-    "published": "2026-11-29",
+    "id": "_3TjiaCzO40",
+    "title": "iPhone vs Samsung : Ne sous-estimez JAMAIS un Nokia 3310 !#comedy #funny #nokia #apple #samsung",
+    "channel": "NATHAN ",
+    "views": 3390288,
+    "seconds": 37,
+    "published": "2026-11-13",
+    "tags": [
+     "iPhone 18 Pro Max, Samsung vs iPhone, Nokia 3310, Humour tech, Batterie iPhone 0%, Parodie tech, Shorts France, Drôle, Nokia invincible"
+    ]
+   },
+   {
+    "id": "cxvkdh42KLw",
+    "title": "Apple escondió la memoria del iPhone 18 y yo le quise meter 1 TB 😳",
+    "channel": "TecnoSOS",
+    "views": 1730498,
+    "seconds": 134,
+    "published": "2026-12-01",
     "tags": []
    },
    {
     "id": "JcfDh-WGcvY",
     "title": "This 3D Printer Can Print in Midair 🤯 #shorts",
     "channel": "YourEngineeringShorts",
-    "views": 2203804,
+    "views": 2274508,
     "seconds": 20,
     "published": "2026-11-29",
     "tags": [
@@ -153,39 +242,26 @@
     ]
    },
    {
-    "id": "_3TjiaCzO40",
-    "title": "iPhone vs Samsung : Ne sous-estimez JAMAIS un Nokia 3310 !#comedy #funny #nokia #apple #samsung",
-    "channel": "NATHAN ",
-    "views": 3137064,
-    "seconds": 37,
-    "published": "2026-11-13",
+    "id": "WYv9j0scifo",
+    "title": "A Garbage Man Found THIS in the Trash…",
+    "channel": "Gaming Logic",
+    "views": 18062,
+    "seconds": 41,
+    "published": "2026-12-03",
     "tags": [
-     "iPhone 18 Pro Max, Samsung vs iPhone, Nokia 3310, Humour tech, Batterie iPhone 0%, Parodie tech, Shorts France, Drôle, Nokia invincible"
+     "gaming pc",
+     "abandoned gaming pc",
+     "garbage man finds pc",
+     "found pc in trash",
+     "RTX 3090 Ti",
+     "Threadripper Pro 5975WX"
     ]
-   },
-   {
-    "id": "qCso8UrBqtI",
-    "title": "Gaming Setup",
-    "channel": "KuzeyC",
-    "views": 1799894,
-    "seconds": 12,
-    "published": "2026-12-01",
-    "tags": []
-   },
-   {
-    "id": "uqp4MM76KP4",
-    "title": "I turned my keyboard into art!",
-    "channel": "Pygmallionaire",
-    "views": 895639,
-    "seconds": 11,
-    "published": "2026-12-01",
-    "tags": []
    },
    {
     "id": "01fZjoBOPnY",
     "title": "Stop Buying Disposables — Switch to Mupoer AA Rechargeable Batteries #xbox  #rechargeablebatteries",
     "channel": "Mupoer",
-    "views": 8037500,
+    "views": 8410436,
     "seconds": 13,
     "published": "2026-11-07",
     "tags": [
@@ -201,7 +277,7 @@
     "id": "UbhdAqyGtcc",
     "title": "How This Device Copies Keys In Seconds",
     "channel": "Clip Rotter",
-    "views": 19159892,
+    "views": 19569364,
     "seconds": 26,
     "published": "2026-11-17",
     "tags": []
@@ -210,79 +286,36 @@
     "id": "jyDQdn7N3L0",
     "title": "Dad…😭#iphone18promax #iphone17promax #iphoneduo #iphone #iphone5s #life#dad #mom #smartphone#mobosi",
     "channel": "MOBOSI",
-    "views": 18284475,
+    "views": 19351246,
     "seconds": 36,
     "published": "2026-11-28",
     "tags": []
-   },
-   {
-    "id": "OrEHUvI0jm0",
-    "title": "FASTEST GPU in EACH ERA!",
-    "channel": "Makhir",
-    "views": 2155790,
-    "seconds": 79,
-    "published": "2026-11-16",
-    "tags": []
-   },
-   {
-    "id": "CWiJcimMA4Q",
-    "title": "Your Flashlight vs. Voyager 1",
-    "channel": "Past the Blue",
-    "views": 14467422,
-    "seconds": 66,
-    "published": "2026-11-16",
-    "tags": []
-   },
-   {
-    "id": "00knm1Ijalo",
-    "title": "Dealing With a Hacker",
-    "channel": "Gohar Khan",
-    "views": 1094336,
-    "seconds": 31,
-    "published": "2026-12-01",
-    "tags": []
-   },
-   {
-    "id": "sftjwKSOvt4",
-    "title": "Fire in a Bottle: Working 1923 Sodion S-13 Sodium Tube #tech #engineering #antiqueradio",
-    "channel": "Todd Arnold",
-    "views": 2207871,
-    "seconds": 37,
-    "published": "2026-11-10",
-    "tags": []
-   },
-   {
-    "id": "ZvqYNSnsIDY",
-    "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
-    "channel": "Marques Brownlee",
-    "views": 4765602,
-    "seconds": 1822,
-    "published": "2026-11-27",
-    "tags": [
-     "studio tour",
-     "MKBHQ",
-     "MKBHD"
-    ]
-   },
-   {
-    "id": "PeUzx40sS6s",
-    "title": "This Device Should Be Illegal",
-    "channel": "Gaacon",
-    "views": 724643,
-    "seconds": 36,
-    "published": "2026-11-30",
-    "tags": []
    }
   ],
-  "IN/Education": {
-   "error": "<HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet%2Cstatistics%2CcontentDetai"
-  },
+  "IN/Education": [
+   {
+    "id": "LUv9LtUnnFg",
+    "title": "क्या सुप्रीम कोर्ट में गिर जाएगा परिसीमन बिल? | राज्यसभा से पास हुआ परिसीमन बिल | By Ankit Sir",
+    "channel": "Ankit Inspires India",
+    "views": 830474,
+    "seconds": 1766,
+    "published": "2026-12-03",
+    "tags": [
+     "ankit sir",
+     "ankit avasthi sir",
+     "ankit inspires india",
+     "ankit avasthi",
+     "ankit sir current affairs",
+     "current affairs by ankit avasthi"
+    ]
+   }
+  ],
   "IN/Science & Technology": [
    {
     "id": "eDRsAT8tZQc",
     "title": "Small Projector, BIG Screen! #shorts #shortvideo #viral #trending #ytshorts #fyp #projector #yt",
     "channel": "Classy Dash",
-    "views": 46764514,
+    "views": 47137307,
     "seconds": 13,
     "published": "2026-11-25",
     "tags": [
@@ -298,7 +331,7 @@
     "id": "vu8FrU9g0G0",
     "title": "iPhone Duo 100% Charge कब होगा? 🤯🔋 #shorts",
     "channel": "Tech Master",
-    "views": 13295856,
+    "views": 13825290,
     "seconds": 57,
     "published": "2026-11-29",
     "tags": [
@@ -311,56 +344,10 @@
     ]
    },
    {
-    "id": "jyDQdn7N3L0",
-    "title": "Dad…😭#iphone18promax #iphone17promax #iphoneduo #iphone #iphone5s #life#dad #mom #smartphone#mobosi",
-    "channel": "MOBOSI",
-    "views": 18284475,
-    "seconds": 36,
-    "published": "2026-11-28",
-    "tags": []
-   },
-   {
-    "id": "HMZQaBVoT6k",
-    "title": "Samsung S26 Ultra vs iPhone 17 Pro Max vs Nokia 3310 🔋 Qui a la meilleure batterie ? 😂",
-    "channel": "ALCHIMIST-ZIO",
-    "views": 9045487,
-    "seconds": 39,
-    "published": "2026-11-28",
-    "tags": [
-     "Samsung S26 Ultra",
-     "iPhone 17 Pro Max",
-     "Nokia 3310",
-     "Samsung vs iPhone",
-     "iPhone vs Nokia",
-     "Samsung vs Nokia"
-    ]
-   },
-   {
-    "id": "645HdVMU-EE",
-    "title": "Can I Build a ₹2,000 Smartphone? ⭐ Best",
-    "channel": "DELUXE BHAIYA JI",
-    "views": 14757858,
-    "seconds": 59,
-    "published": "2026-11-23",
-    "tags": []
-   },
-   {
-    "id": "kerGCUpx3qE",
-    "title": "Amazing PS5 controller #shorts ￼",
-    "channel": "A Creation shorts",
-    "views": 1567070,
-    "seconds": 38,
-    "published": "2026-12-01",
-    "tags": [
-     "Amazing PS5 controller",
-     "shorts"
-    ]
-   },
-   {
     "id": "UeIs9cKcsS4",
     "title": "Which Phone Has The Best Camera Stabilization?",
     "channel": "Gizmo Rush Shorts",
-    "views": 6393653,
+    "views": 15202635,
     "seconds": 20,
     "published": "2026-12-01",
     "tags": [
@@ -373,11 +360,96 @@
     ]
    },
    {
+    "id": "jyDQdn7N3L0",
+    "title": "Dad…😭#iphone18promax #iphone17promax #iphoneduo #iphone #iphone5s #life#dad #mom #smartphone#mobosi",
+    "channel": "MOBOSI",
+    "views": 19351246,
+    "seconds": 36,
+    "published": "2026-11-28",
+    "tags": []
+   },
+   {
+    "id": "HMZQaBVoT6k",
+    "title": "Samsung S26 Ultra vs iPhone 17 Pro Max vs Nokia 3310 🔋 Qui a la meilleure batterie ? 😂",
+    "channel": "ALCHIMIST-ZIO",
+    "views": 9145299,
+    "seconds": 39,
+    "published": "2026-11-28",
+    "tags": [
+     "Samsung S26 Ultra",
+     "iPhone 17 Pro Max",
+     "Nokia 3310",
+     "Samsung vs iPhone",
+     "iPhone vs Nokia",
+     "Samsung vs Nokia"
+    ]
+   },
+   {
+    "id": "kerGCUpx3qE",
+    "title": "Amazing PS5 controller #shorts ￼",
+    "channel": "A Creation shorts",
+    "views": 1872264,
+    "seconds": 38,
+    "published": "2026-12-01",
+    "tags": [
+     "Amazing PS5 controller",
+     "shorts"
+    ]
+   },
+   {
+    "id": "645HdVMU-EE",
+    "title": "Can I Build a ₹2,000 Smartphone? ⭐ Best",
+    "channel": "DELUXE BHAIYA JI",
+    "views": 15123723,
+    "seconds": 59,
+    "published": "2026-11-23",
+    "tags": []
+   },
+   {
+    "id": "QCS98Ca0T84",
+    "title": "#amazing 12\"subwoofer making  low frequency analysing audio output air hole system",
+    "channel": "#WOODWORKERS TAMIL",
+    "views": 1628372,
+    "seconds": 176,
+    "published": "2026-12-02",
+    "tags": [
+     "#12\"subwoofer",
+     "#difference",
+     "#air hole system",
+     "#Subway air",
+     "#creativity",
+     "#plywood work"
+    ]
+   },
+   {
+    "id": "A0LB62S6Low",
+    "title": "Everyone safely keyless fingerprint lock #shorts #youtubeshorts",
+    "channel": "MR_Ravi_0409",
+    "views": 1109436,
+    "seconds": 24,
+    "published": "2026-12-01",
+    "tags": [
+     "shorts",
+     "youtube shorts",
+     "keyless key",
+     "lock"
+    ]
+   },
+   {
     "id": "wYy8Y82k-Cs",
     "title": "iPhone 17 Pro Max vs Samsung S26 Ultra vs Nokia 3310 Battery Test Nokia Wins With 1 Percent",
     "channel": "Marc Nb..le25",
-    "views": 5079439,
+    "views": 5497072,
     "seconds": 40,
+    "published": "2026-11-29",
+    "tags": []
+   },
+   {
+    "id": "KMNSwJvjbeo",
+    "title": "பெங்களூர் மார்க்கெட்டில் கிடைத்த Lenovo Tab! Worth-ஆ இல்லையா? 🤔🤯 #shorts  #shortvideo",
+    "channel": "Mr Daya Nithi",
+    "views": 1193169,
+    "seconds": 50,
     "published": "2026-11-29",
     "tags": []
    },
@@ -385,7 +457,7 @@
     "id": "N_UgOus8uUM",
     "title": "No Office, No Gym, Only GTA 6 🎮🔥 - PS5 Cooling & Charging Stand",
     "channel": "A2D Channel",
-    "views": 1115382,
+    "views": 1182427,
     "seconds": 74,
     "published": "2026-11-30",
     "tags": [
@@ -398,10 +470,19 @@
     ]
    },
    {
+    "id": "l4lvv6Vp3Pk",
+    "title": "NO! Samsung S27 Ultra Camera Result 🧀🔥#noads #tiktok #usa",
+    "channel": "Wxygamez",
+    "views": 3699229,
+    "seconds": 10,
+    "published": "2026-12-02",
+    "tags": []
+   },
+   {
     "id": "xfUKt2bCUjA",
     "title": "Amma ki Dorikesindi ! 😄| vivo X500 Pro Max (\"Amma caught her!!\").",
     "channel": "SimpleGhar Telugu",
-    "views": 2952864,
+    "views": 2977905,
     "seconds": 78,
     "published": "2026-11-26",
     "tags": [
@@ -414,42 +495,28 @@
     ]
    },
    {
-    "id": "KMNSwJvjbeo",
-    "title": "பெங்களூர் மார்க்கெட்டில் கிடைத்த Lenovo Tab! Worth-ஆ இல்லையா? 🤔🤯 #shorts  #shortvideo",
-    "channel": "Mr Daya Nithi",
-    "views": 1022132,
-    "seconds": 50,
-    "published": "2026-11-29",
-    "tags": []
-   },
-   {
     "id": "TUBfT-Slkmk",
     "title": "Samsung Galaxy S27 Ultra Cobalt Violet📱🔥#noads #tiktok #usa Part 32",
     "channel": "MR Latte Green",
-    "views": 3743200,
+    "views": 3747758,
     "seconds": 10,
     "published": "2026-11-30",
     "tags": []
    },
    {
-    "id": "A0LB62S6Low",
-    "title": "Everyone safely keyless fingerprint lock #shorts #youtubeshorts",
-    "channel": "MR_Ravi_0409",
-    "views": 747726,
-    "seconds": 24,
-    "published": "2026-12-01",
-    "tags": [
-     "shorts",
-     "youtube shorts",
-     "keyless key",
-     "lock"
-    ]
+    "id": "g62wFpXPRM0",
+    "title": "🤨Experience the slim & light new Samsung Galaxy Z Fold7 with Galaxy AI unboxing smartphone 😳",
+    "channel": "Rj Mobile 01",
+    "views": 711881,
+    "seconds": 60,
+    "published": "2026-12-03",
+    "tags": []
    },
    {
     "id": "K1USWolW_f8",
     "title": "VIVO X500 Pro Max VS Moon",
     "channel": "TECHOOB",
-    "views": 4267800,
+    "views": 4360086,
     "seconds": 77,
     "published": "2026-11-25",
     "tags": [
@@ -462,7 +529,7 @@
     "id": "8cTl2mlxOrI",
     "title": "Smartphone VS Moon Shot #Shorts #Viral",
     "channel": "Tech Buffet",
-    "views": 1552314,
+    "views": 1624699,
     "seconds": 67,
     "published": "2026-11-29",
     "tags": [
@@ -478,7 +545,7 @@
     "id": "jMF6mkELfOU",
     "title": "iPhone 18 Pro Max or iPhone Duo? 📱 #iPhone #Apple",
     "channel": "Lucas & Kaho",
-    "views": 3619667,
+    "views": 3808537,
     "seconds": 61,
     "published": "2026-11-28",
     "tags": [
@@ -491,121 +558,91 @@
     ]
    },
    {
+    "id": "EnayZ-2pwCY",
+    "title": "#smartphone",
+    "channel": "Cine Breez2",
+    "views": 1676397,
+    "seconds": 137,
+    "published": "2026-12-01",
+    "tags": []
+   },
+   {
     "id": "12LCG1RtLwI",
     "title": "I ripped off my IPhone Duo’s nanotexture film…",
     "channel": "CarterPCs",
-    "views": 11747984,
+    "views": 12181959,
     "seconds": 43,
     "published": "2026-11-30",
+    "tags": []
+   },
+   {
+    "id": "1jFX8yYNmxU",
+    "title": "My meta rayban glass is dead 🪫 😢 warranty claim",
+    "channel": "tech panda tamil",
+    "views": 495186,
+    "seconds": 180,
+    "published": "2026-12-02",
+    "tags": [
+     "Ray Ban Meta",
+     "Meta AI Glasses",
+     "Ray Ban Meta Gen 1",
+     "Warranty Claim",
+     "Free Replacement",
+     "Ray Ban Meta Not Working"
+    ]
+   },
+   {
+    "id": "N0iqX-eSoxo",
+    "title": "Camera Protection Ring for iPhone 17 Pro Max, anti-yellow Case for iPhone 14 & Airpods 4 Case",
+    "channel": "MobiiCare",
+    "views": 2067684,
+    "seconds": 164,
+    "published": "2026-11-29",
+    "tags": []
+   },
+   {
+    "id": "aUuUUHE132U",
+    "title": "Go4 speaker water drop throw test",
+    "channel": "RESHAMI Chauhan ",
+    "views": 1403556,
+    "seconds": 21,
+    "published": "2026-12-01",
     "tags": []
    },
    {
     "id": "6KUa_vYfoEA",
     "title": "Samsung Galaxy S27 Ultra Cobalt Violet📱🔥#noads #tiktok #usa",
     "channel": "MrLimboGreen",
-    "views": 3709497,
+    "views": 3717199,
     "seconds": 12,
     "published": "2026-11-29",
     "tags": []
-   },
+   }
+  ],
+  "GB/Education": [
    {
-    "id": "N0iqX-eSoxo",
-    "title": "Camera Protection Ring for iPhone 17 Pro Max, anti-yellow Case for iPhone 14 & Airpods 4 Case",
-    "channel": "MobiiCare",
-    "views": 1791788,
-    "seconds": 164,
-    "published": "2026-11-29",
-    "tags": []
-   },
-   {
-    "id": "xbQQoPn0G1k",
-    "title": "#sheru",
-    "channel": "FACToOP",
-    "views": 1090540,
-    "seconds": 48,
-    "published": "2026-11-30",
-    "tags": []
-   },
-   {
-    "id": "EnayZ-2pwCY",
-    "title": "#smartphone",
-    "channel": "Cine Breez2",
-    "views": 1414055,
-    "seconds": 137,
-    "published": "2026-12-01",
-    "tags": []
-   },
-   {
-    "id": "B6KfhQdozEk",
-    "title": "Ps5 Problem ஆயிடுச்சு #diyprojects #reels #shorts #tamil #ps5problem #ps5 #ps5heatissue #ps5onproblm",
-    "channel": "Mad Vise",
-    "views": 1368084,
-    "seconds": 80,
-    "published": "2026-11-27",
-    "tags": []
-   },
-   {
-    "id": "vWnJ3nXE2Lk",
-    "title": "Change Air Purifier Filter Immediately",
-    "channel": "DEV Ke Shorts",
-    "views": 2155640,
-    "seconds": 36,
-    "published": "2026-11-25",
-    "tags": []
-   },
-   {
-    "id": "461Q3FSJ6-0",
-    "title": "Apple iPhone XX-200MP Camera & Quad Curved Display va?🤩 Apple oda Sambavam ithu🔥",
-    "channel": "Tech Satire",
-    "views": 931294,
-    "seconds": 50,
-    "published": "2026-11-28",
-    "tags": []
-   },
-   {
-    "id": "2xaWYWvWhTs",
-    "title": "Pixel 10 Pro Fold EXPLODES During Bend Test 💀😱  #googlepixel10profold #googlepixel",
-    "channel": "Gadgetics Tech",
-    "views": 4564947,
-    "seconds": 29,
-    "published": "2026-11-03",
+    "id": "LUv9LtUnnFg",
+    "title": "क्या सुप्रीम कोर्ट में गिर जाएगा परिसीमन बिल? | राज्यसभा से पास हुआ परिसीमन बिल | By Ankit Sir",
+    "channel": "Ankit Inspires India",
+    "views": 830474,
+    "seconds": 1766,
+    "published": "2026-12-03",
     "tags": [
-     "Pixel 10 Pro Fold EXPLODES During Bend Test",
-     "Pixel 10 Pro Fold EXPLODES During Bend Test 💀😱 #googlepixel10profold #googlepixel",
-     "Pixel 10 Pro Fold EXPLODES",
-     "google pixel 10 pro fold",
-     "google pixel 10 pro fold explodes",
-     "google pixel 10 pro fold explode during bend test"
+     "ankit sir",
+     "ankit avasthi sir",
+     "ankit inspires india",
+     "ankit avasthi",
+     "ankit sir current affairs",
+     "current affairs by ankit avasthi"
     ]
    }
   ],
-  "GB/Education": {
-   "error": "<HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet%2Cstatistics%2CcontentDetai"
-  },
   "GB/Science & Technology": [
-   {
-    "id": "12LCG1RtLwI",
-    "title": "I ripped off my IPhone Duo’s nanotexture film…",
-    "channel": "CarterPCs",
-    "views": 11747984,
-    "seconds": 43,
-    "published": "2026-11-30",
-    "tags": []
-   },
-   {
-    "id": "2NYtC1XmLIo",
-    "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
-    "channel": "Digital Doctor ",
-    "views": 6407314,
-    "seconds": 123,
-    "published": "2026-11-30",
-    "tags": []
-   },
    {
     "id": "B8sWGtfkT7o",
     "title": "I tried to buy a PS5 PRO! 🥺❤️",
     "channel": "Keenan Bank",
-    "views": 5678094,
+    "views": 8459246,
     "seconds": 47,
     "published": "2026-11-30",
     "tags": [
@@ -618,19 +655,64 @@
     ]
    },
    {
-    "id": "KfLqv_aqybY",
-    "title": "How many times I've been asked for a free phone.",
-    "channel": "Mrwhosetheboss",
-    "views": 5392631,
-    "seconds": 60,
-    "published": "2026-11-26",
+    "id": "12LCG1RtLwI",
+    "title": "I ripped off my IPhone Duo’s nanotexture film…",
+    "channel": "CarterPCs",
+    "views": 12181959,
+    "seconds": 43,
+    "published": "2026-11-30",
+    "tags": []
+   },
+   {
+    "id": "2NYtC1XmLIo",
+    "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
+    "channel": "Digital Doctor ",
+    "views": 7536942,
+    "seconds": 123,
+    "published": "2026-11-30",
+    "tags": []
+   },
+   {
+    "id": "ZQUwlAjWKZA",
+    "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
+    "channel": "nux GADGETS",
+    "views": 2483917,
+    "seconds": 12,
+    "published": "2026-12-01",
+    "tags": []
+   },
+   {
+    "id": "uqp4MM76KP4",
+    "title": "I turned my keyboard into art!",
+    "channel": "Pygmallionaire",
+    "views": 2097134,
+    "seconds": 11,
+    "published": "2026-12-01",
+    "tags": []
+   },
+   {
+    "id": "0CWwDnUgvZU",
+    "title": "They Swapped More Than SIM Trays! 😳",
+    "channel": "GK Daily",
+    "views": 1372223,
+    "seconds": 14,
+    "published": "2026-12-02",
+    "tags": []
+   },
+   {
+    "id": "qCso8UrBqtI",
+    "title": "Gaming Setup",
+    "channel": "KuzeyC",
+    "views": 3278848,
+    "seconds": 12,
+    "published": "2026-12-01",
     "tags": []
    },
    {
     "id": "dG6v9xsOrL0",
     "title": "The Gaming Controller That Switches Between Nintendo and Xbox Layouts",
     "channel": "Greylin",
-    "views": 5860402,
+    "views": 6238330,
     "seconds": 19,
     "published": "2026-11-25",
     "tags": [
@@ -638,10 +720,19 @@
     ]
    },
    {
+    "id": "ht1QICwijw0",
+    "title": "PC Building Mistakes",
+    "channel": "Gohar Khan",
+    "views": 1084700,
+    "seconds": 34,
+    "published": "2026-12-02",
+    "tags": []
+   },
+   {
     "id": "Uj81Qo15wBc",
     "title": "The Hacker Who Hunts Predators: Do These 3 Things Before You Get Hacked! | Ryan \"0day\" Montgomery",
     "channel": "The Diary Of A CEO",
-    "views": 6261869,
+    "views": 6602390,
     "seconds": 6313,
     "published": "2026-11-26",
     "tags": [
@@ -654,30 +745,28 @@
     ]
    },
    {
-    "id": "1atPuYCw7dw",
-    "title": "Is AI about to break RSA encryption?",
-    "channel": "Alberta Tech",
-    "views": 2996817,
-    "seconds": 36,
-    "published": "2026-11-29",
+    "id": "KfLqv_aqybY",
+    "title": "How many times I've been asked for a free phone.",
+    "channel": "Mrwhosetheboss",
+    "views": 5567034,
+    "seconds": 60,
+    "published": "2026-11-26",
     "tags": []
    },
    {
-    "id": "N6WUYyFTvuw",
-    "title": "no way GPU prices are real 💀",
-    "channel": "ohnepixel raw",
-    "views": 3217297,
-    "seconds": 19,
-    "published": "2026-11-29",
-    "tags": [
-     "ohnepixel"
-    ]
+    "id": "CHRwuhgg_mw",
+    "title": "Stop Charging Your Devices Like This!",
+    "channel": "Pierre Dalati",
+    "views": 975874,
+    "seconds": 34,
+    "published": "2026-12-02",
+    "tags": []
    },
    {
     "id": "CFcxbUNMt2Y",
     "title": "The Fridge Magnet That Unlocked Any Nintendo 3DS",
     "channel": "Dart Games",
-    "views": 2151959,
+    "views": 2643990,
     "seconds": 43,
     "published": "2026-11-30",
     "tags": [
@@ -687,37 +776,30 @@
     ]
    },
    {
-    "id": "qCso8UrBqtI",
-    "title": "Gaming Setup",
-    "channel": "KuzeyC",
-    "views": 1799894,
-    "seconds": 12,
-    "published": "2026-12-01",
+    "id": "1atPuYCw7dw",
+    "title": "Is AI about to break RSA encryption?",
+    "channel": "Alberta Tech",
+    "views": 3101676,
+    "seconds": 36,
+    "published": "2026-11-29",
     "tags": []
    },
    {
-    "id": "uqp4MM76KP4",
-    "title": "I turned my keyboard into art!",
-    "channel": "Pygmallionaire",
-    "views": 895639,
-    "seconds": 11,
-    "published": "2026-12-01",
-    "tags": []
-   },
-   {
-    "id": "00knm1Ijalo",
-    "title": "Dealing With a Hacker",
-    "channel": "Gohar Khan",
-    "views": 1094336,
-    "seconds": 31,
-    "published": "2026-12-01",
-    "tags": []
+    "id": "N6WUYyFTvuw",
+    "title": "no way GPU prices are real 💀",
+    "channel": "ohnepixel raw",
+    "views": 3403485,
+    "seconds": 19,
+    "published": "2026-11-29",
+    "tags": [
+     "ohnepixel"
+    ]
    },
    {
     "id": "2Cr_jryTFks",
     "title": "Brilliant Mouse Design 🤯",
     "channel": "Buffy",
-    "views": 7888369,
+    "views": 8194589,
     "seconds": 19,
     "published": "2026-11-21",
     "tags": []
@@ -726,25 +808,43 @@
     "id": "jyDQdn7N3L0",
     "title": "Dad…😭#iphone18promax #iphone17promax #iphoneduo #iphone #iphone5s #life#dad #mom #smartphone#mobosi",
     "channel": "MOBOSI",
-    "views": 18284475,
+    "views": 19351246,
     "seconds": 36,
     "published": "2026-11-28",
     "tags": []
    },
    {
-    "id": "IZZfU-kHwE4",
-    "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
-    "channel": "nux GADGETS",
-    "views": 12442075,
-    "seconds": 11,
-    "published": "2026-11-23",
+    "id": "beOrOdAljuA",
+    "title": "PS5 survived a house fire? #helpmemakethismakesense #gaming",
+    "channel": "DVD Game Exchange",
+    "views": 1299659,
+    "seconds": 173,
+    "published": "2026-11-29",
+    "tags": []
+   },
+   {
+    "id": "0Ct55LK0ZdM",
+    "title": "Phone cases i better not see #shortsviral #greenscreen #school #summer #hacks #fypシ゚viral",
+    "channel": "sbu",
+    "views": 697716,
+    "seconds": 25,
+    "published": "2026-11-30",
+    "tags": []
+   },
+   {
+    "id": "pTqDey6Vg_0",
+    "title": "Top 3 dumbest gifts for a gamer this Christmas #christmas #gaming",
+    "channel": "R4 DECK",
+    "views": 3652298,
+    "seconds": 40,
+    "published": "2026-11-25",
     "tags": []
    },
    {
     "id": "JcfDh-WGcvY",
     "title": "This 3D Printer Can Print in Midair 🤯 #shorts",
     "channel": "YourEngineeringShorts",
-    "views": 2203804,
+    "views": 2274508,
     "seconds": 20,
     "published": "2026-11-29",
     "tags": [
@@ -757,28 +857,19 @@
     ]
    },
    {
-    "id": "pTqDey6Vg_0",
-    "title": "Top 3 dumbest gifts for a gamer this Christmas #christmas #gaming",
-    "channel": "R4 DECK",
-    "views": 3420102,
-    "seconds": 40,
-    "published": "2026-11-25",
-    "tags": []
-   },
-   {
-    "id": "CHRwuhgg_mw",
-    "title": "Stop Charging Your Devices Like This!",
-    "channel": "Pierre Dalati",
-    "views": 250181,
-    "seconds": 34,
-    "published": "2026-12-02",
+    "id": "BsOpA0DyiDk",
+    "title": "Is Huawei the New Apple in terms of Innovation? 👀#tech #china #usa",
+    "channel": "Sergi",
+    "views": 2044581,
+    "seconds": 89,
+    "published": "2026-11-27",
     "tags": []
    },
    {
     "id": "qNKBaKVkTIg",
     "title": "share with a friend who always loses his shi #ps5 #tips",
     "channel": "juboo",
-    "views": 2308411,
+    "views": 2346942,
     "seconds": 15,
     "published": "2026-11-25",
     "tags": []
@@ -787,7 +878,7 @@
     "id": "ZvqYNSnsIDY",
     "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
     "channel": "Marques Brownlee",
-    "views": 4765602,
+    "views": 4877719,
     "seconds": 1822,
     "published": "2026-11-27",
     "tags": [
@@ -797,46 +888,19 @@
     ]
    },
    {
-    "id": "beOrOdAljuA",
-    "title": "PS5 survived a house fire? #helpmemakethismakesense #gaming",
-    "channel": "DVD Game Exchange",
-    "views": 952386,
-    "seconds": 173,
-    "published": "2026-11-29",
-    "tags": []
-   },
-   {
-    "id": "0Ct55LK0ZdM",
-    "title": "Phone cases i better not see #shortsviral #greenscreen #school #summer #hacks #fypシ゚viral",
-    "channel": "sbu",
-    "views": 539587,
-    "seconds": 25,
-    "published": "2026-11-30",
-    "tags": []
-   },
-   {
-    "id": "UbhdAqyGtcc",
-    "title": "How This Device Copies Keys In Seconds",
-    "channel": "Clip Rotter",
-    "views": 19159892,
-    "seconds": 26,
-    "published": "2026-11-17",
-    "tags": []
-   },
-   {
-    "id": "d5gt2Ui8rdw",
-    "title": "Hacker WARNS: \"You're Not Prepared For What's Next\"",
-    "channel": "The Diary Of A CEO Clips",
-    "views": 2678240,
-    "seconds": 1319,
-    "published": "2026-11-30",
+    "id": "wBgrR-JcjXk",
+    "title": "The Day Steve Jobs Changed Phones Forever... 📱#stevejobs #shorts",
+    "channel": "VisionX Lab",
+    "views": 1520885,
+    "seconds": 124,
+    "published": "2026-11-27",
     "tags": [
-     "the diary of a ceo",
-     "podcast",
-     "the diary of a ceo podcast",
-     "life lessons",
-     "ceo",
-     "Steven Bartlett"
+     "Steve Jobs",
+     "Steve Jobs speech",
+     "Steve Jobs presentation",
+     "Steve Jobs keynote",
+     "Steve Jobs iPhone",
+     "original iPhone"
     ]
    }
   ]
