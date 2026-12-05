@@ -44,6 +44,8 @@ says something new (never invent numbers; small samples are labelled as such). R
 7. **Niche mix is now decided daily by `shorts.patterns` (recommended slots); the text below is only the starting hypothesis.** Niche mix: lead with Space & Universe and Earth & Nature (best retention) using Brain/Psychology-style personal hooks (best reach); treat Engineering Marvels and India Explained as tests, one per week.
 8. **Every Short gets a one-line retention check after upload**: after 48 h compare average viewed % with the 40 % channel average; note the result under "Evidence".
 
+9. **Viral-Shorts research (5 Dec 2026, `strategy/research/viral-shorts-2026-12-05.md`; about 65 videos, one vidIQ snapshot, topic-biased sample: hints, not proof)**: titles are the viewer's own experience as a question ("Why you ... ?", "Why does X ... ?", at most 55 characters, the object or sensation in the first words; Hindi the same shape, at most one emoji); relatable body, brain, sleep and dream sensations and "hidden reason behind an everyday object" (India-first examples for Hindi) are the strongest families; a named share trigger ("Send this to the friend who ...") in the last content scene or the pinned comment, one per video; the answer lands in the first 22 s. The look (flat cards vs 3D inside views) is NOT shown to matter by this data. External data says 25 to 45 s, our own sample says 40 to 55 s: the curiosity test decides, the control length rule stays until then. Record `Learning applied:` with the specific item used.
+
 ## Tests running (move to Rules after 2 agreeing videos)
 - Short length 38-45 s vs the old 55 s: compare average viewed % and view duration.
 - Series promise in the first 20 s: compare subscribers per 1,000 views (today ~1).
