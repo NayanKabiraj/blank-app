@@ -92,7 +92,7 @@ CHANNEL_HANDLE = os.getenv("CHANNEL_HANDLE", "nayankabiraj").lstrip("@")      # 
 # Which YouTube channel the pipeline-rendered line-art story Shorts go to (owner decision 2 Dec 2026): "scary" = ScaryStories (own sign-in,
 # python -m shorts.ytauth url scary) or "main" = CuriousLoop. Explainers, documentaries and every other format always use "main".
 LINEART_CHANNEL = os.getenv("LINEART_CHANNEL", "scary")
-YT_PRIVACY = os.getenv("YT_PRIVACY", "private")         # private (default) | unlisted | public
+YT_PRIVACY = os.getenv("YT_PRIVACY", "public")          # public (default since 5 Dec 2026) | unlisted | private
 # YouTube's "altered or synthetic content" label. Off by default: the videos are animated explainers with a generic
 # synthetic narrator. Set the repository variable YT_AI_DISCLOSURE=on to flag every upload as containing synthetic media.
 YT_AI_DISCLOSURE = os.getenv("YT_AI_DISCLOSURE", "off").strip().lower() == "on"
