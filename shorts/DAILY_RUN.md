@@ -20,14 +20,14 @@ Fields as `shorts/sample_plan.json`. research_summary has Candidates, Titles, Th
 thumbnail_question, title <= 65, 5-8 tags, 2-3 hashtags, >= 3 question scenes (one in the first two), >= 4 graphic kinds; Short 100-112 words EN (validator 100-142), Hindi 85-125; Hindi headline <= 28 characters; mood one of calm/upbeat/dramatic/inspiring/mysterious.
 `python3 -m shorts.plan validate <file>` must be clean.
 
-## FORMAT CHANGE (owner request, 3 Dec 2026, CLAUDE.md rule 27): every explainer is an anidoodle CHALKBOARD FILM
-Replace section 4's pack with a film: `anidoodle/films/<id>/film.ts` (guide + toolkit: `anidoodle/AUTHORING.md`, reference `anidoodle/films/goosebumps_chalk/film.ts`; `animation_pack` = `<id>` in both language blocks, every string `k.L("EN","हिन्दी")`).
-Check with `python3 -m shorts.plan validate plan.json` and `python3 -m shorts.anidoodle.preview plan.json --lang en` (and `--lang hi`): open each `sheet_<lang>.png` once, fix, re-render only if you changed something. Commit ONLY the new `anidoodle/films/<id>/` folder to `main`, then dispatch the day's plans once with `daily-batch.yml`
-with `format` = `anidoodle` (not `shorts`). Everything else in this guide (research, plan fields, SEO, curiosity arm, Videosly pair to ScaryStories, summary) is unchanged. If a film cannot be made for a topic, say why and ship fewer videos (no vox fallback, rule 30); the old fallback text was: format `shorts`.
-
-**VARIETY + LIBRARY (owner direction, CLAUDE.md rules 29 and 31): the chalkboard is the only look, and no two videos look the same.** Every film starts with `// LOOK: chalkboard`. Vary what is drawn: composition and layout, the characters and props (fresh chalk figures for the topic), label devices, the order and speed of reveals; read `anidoodle/LIBRARY.md` for what exists and `python3 -m shorts.anidoodle.looks` for recent films. **Build the library with every video**: each new film adds or extends at least ONE reusable chalk element in `anidoodle/chalklib/` (a figure, prop, label device or diagram helper, e.g. in `chalkfig.ts`) and lists it in `anidoodle/LIBRARY.md`. Commit the new film folder AND the library additions together (rule 7).
-
-**HINDI (rule 28, 3 Dec 2026): write the `hindi` block natively, not as a translation** (own hook phrasing, spoken Hindi, Devanagari only, numbers as words, short sentences; see strategy/story-craft.md). Same facts, same scene count, same film.
+## FORMAT (owner choice, 5 Dec 2026, CLAUDE.md rule 32): every explainer is a PAPER UI video, Shorts AND documentaries
+Nothing is authored per video any more: set `animation_pack` = `paperui` in both language blocks and give EVERY content scene a `graphic` (the picture is drawn from it by `shorts/paperui/scene.html`): `title`/`keyword` = icon card (prop + caption), `stat` = a counting ring (headline = the number, e.g. "33%"),
+`steps`/`flow`/`build`/`cycle` = numbered rows (2-4 items), `compare`/`race` = two panels (items + 2 values), `bars` = 2-4 bars (items + values), `chat` = message bubbles, `quiz` = question + options (+ `answer`), `myth` = items [myth, truth]. Scene 1 may have no graphic (a crowd-of-voices hook card shows `hook_text`; set the scene `keyword` as the callout).
+Use a different mix of kinds in each video, a new prop per card, and a visible change every 3-4 s (the validator wants >= 4 kinds). Headlines <= 28 characters (they are shown huge); Hindi headlines natively written (rule 28).
+Check: `python3 -m shorts.plan validate plan.json` (clean) and, if you want to see it, `python3 -m shorts.paperui.run --plan-file plan.json --validate-only`. There is NO film to write, no pack to commit and no library to grow: the daily run commits nothing for the picture.
+Dispatch the day's plans ONCE with `daily-batch.yml`, `format` = `paperui` (Shorts) or `paperui-documentary` (documentary plan schema, 1920x1080, chapters shown as chips). Story formats (line-art, Videosly) are unchanged and go to ScaryStories.
+The chalkboard films (anidoodle) and vox packs are RETIRED history (rules 27-31 superseded by rule 32); do not write new ones. If a topic cannot be drawn with these cards, say why and ship fewer videos.
+**HINDI (rule 28): write the `hindi` block natively, not as a translation** (own hook phrasing, spoken Hindi, Devanagari only, numbers as words in the narration, short sentences; see strategy/story-craft.md). Same facts, same scene count, same graphic kinds.
 
 ## 4. (RETIRED 4 Dec 2026, rule 30) Vox packs are gone: write an anidoodle film (see FORMAT CHANGE and VARIETY + LIBRARY above). The text below is historical and must not be followed.
 `generated_animations/scenes/<id>/`: `shots.json` {"topic","look":"vox","shots":[{"module","scenes":[..]}]}, `scene_NNN.py` modules, `__init__.py`. Start every scene module with
@@ -39,8 +39,8 @@ continuous camera move (`Shot(ctx, n).world(make, keys)`), mixed shot lengths (a
 `python3 -m generated_animations.authoring.distinct <id>` must say OK (the plan validator runs it too).
 Then `python3 -m generated_animations scan <id>`; preview EN **and** HI: `python3 -m generated_animations.authoring.preview <plan.json> --lang en` (and `--lang hi`), open each printed sheet PNG ONCE, fix overlaps/clipping/dead moments, re-render only if you changed something.
 
-## 5. Commit and publish (cheap path)
-Commit ONLY the day's new pack folders (one branch + one PR + squash merge, rule 7). Then ONE dispatch: `daily-batch.yml` with `plans_json` = a JSON array of the day's plans (compact) and `langs` "en,hi" (documentary: `format` documentary). It renders and uploads them one after the
+## 5. Publish (cheap path)
+Nothing to commit for the picture (rule 32). ONE dispatch: `daily-batch.yml` with `plans_json` = a JSON array of the day's plans (compact), `langs` "en,hi" and `format` `paperui` (documentary: `paperui-documentary`). It renders and uploads them one after the
 other with no polling by you. Wait with ONE Monitor loop on that run, then read the line starting `BATCH_RESULT` in its job log (uploaded URLs or why queued; quotaExceeded is not an authorization problem).
 
 ## 6. Token discipline (cost = calls x context size)
