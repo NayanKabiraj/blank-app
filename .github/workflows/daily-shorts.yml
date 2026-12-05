@@ -84,7 +84,7 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       YT_REFRESH_TOKEN_HI: ${{ secrets.YT_REFRESH_TOKEN_HI }}
       # Optional repository variables (Settings > Secrets and variables > Actions > Variables)
-      YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+      YT_PRIVACY: public   # fixed (owner, 5 Dec 2026): the repository variable YT_PRIVACY is no longer read
       YT_SCHEDULE: ${{ vars.YT_SCHEDULE || 'waking' }}   # spaced release of public uploads (shorts/schedule.py); private uploads are never scheduled
       # YouTube's "altered or synthetic content" label: off unless the YT_AI_DISCLOSURE variable is "on"
       YT_AI_DISCLOSURE: ${{ vars.YT_AI_DISCLOSURE || 'off' }}
