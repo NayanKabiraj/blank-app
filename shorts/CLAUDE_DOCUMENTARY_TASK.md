@@ -176,3 +176,12 @@ Documentaries run on **Sunday only**, English + Hindi (2 of that day's 6 uploads
 The goal of every video is subscribers and watch time toward the Partner Program, without risking it. Write a `Growth:` line in `research_summary`: which lever this video pulls (hook/retention, subscribe trigger such as a series promise in
 the first 20 s, series follow-up with `next_video` and the pinned comment, reach) and the policy check (its own angle and structure, not a clone of yesterday's video; nothing off-putting; no health/finance/legal advice). Use the
 `monetization` block of the channel check (subscribers to 1,000, watch hours, subscribers per 1,000 views) to decide what to change next.
+
+## Explainer documentary format (owner request, 5 Dec 2026; CLAUDE.md rule 35; pilot `shorts/examples/paperui_monsoon_documentary_plan.json`)
+Long-form in the style of research-led Indian explainers, kept NEUTRAL and non-political: how things work, science, economy, history, nature, technology. Never party politics, elections, religion or community disputes, never a verdict on people.
+- Shape: 5-8 minutes (the only watch time toward the hours requirement), 5-8 chapters, each chapter opens a question and pays it off; build it on a Short topic that already got traction.
+- Pictures (`animation_pack` `paperui`, format `paperui-documentary`, 1920x1080): vary `timeline`, `map`, `stat`, `bars`, `flow`, `steps`, `myth` cards; use a `map` or `timeline` in at least two chapters when the topic has places or dates.
+- Sources: every card with a number, date or place carries `source`; every number in the Claims table has two sources; where sources differ, the narration hedges ("about", "roughly"). Do not state a date or figure that was not checked (the pilot left Mumbai and Delhi onset dates out for exactly that reason).
+- Maps are schematic (Natural Earth land shapes, no border lines). Do not use a map when the topic is about a disputed border or territory.
+- Our own scripts, voice and look: copy the format, never another creator's wording, structure, name or persona.
+

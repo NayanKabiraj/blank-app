@@ -45,3 +45,42 @@ def test_plan_warning_only_when_digest_is_fresh(tmp_path, monkeypatch):
     f.write_text(json.dumps({"generated": dt.datetime.now(dt.timezone.utc).isoformat(), "digest": {"available": True}}), encoding="utf-8")
     assert any("Viral:" in p for p in viral.plan_problems(plan))
     assert viral.plan_problems(SimpleNamespace(research_summary="Viral: question title, 38 s")) == []
+
+
+class _Exec:
+    def __init__(self, v):
+        self.v = v
+
+    def execute(self):
+        return self.v
+
+
+class _FakeYT:
+    """Just enough of the Data API client for channel_leads."""
+    def channels(self):
+        outer = self
+
+        class C:
+            def list(self, part, forHandle):
+                return _Exec({"items": [{"snippet": {}, "statistics": {"subscriberCount": "1000"}, "contentDetails": {"relatedPlaylists": {"uploads": "UU1"}}}]} if forHandle == "@good" else {"items": []})
+        return C()
+
+    def playlistItems(self):
+        class P:
+            def list(self, part, playlistId, maxResults):
+                return _Exec({"items": [{"contentDetails": {"videoId": f"v{i}"}} for i in range(4)]})
+        return P()
+
+    def videos(self):
+        class V:
+            def list(self, part, id):
+                return _Exec({"items": [_v(0, "Why the monsoon matters", 90000, 600, 30), _v(1, "Election results explained", 500000, 600, 30), _v(2, "Old", 1000, 300, 24 * 40), _v(3, "How rain forms", 2000, 400, 50)]})
+        return V()
+
+
+def test_channel_leads_skip_political_titles_and_unknown_handles():
+    watch = {"exclude_title_words": ["election"], "channels": [{"name": "Good", "kind": "study", "handles": ["@bad", "@good"]}, {"name": "Missing", "handles": ["@nope"]}]}
+    out, errors = viral.channel_leads(_FakeYT(), watch, NOW)
+    assert [c["name"] for c in out] == ["Good"] and any("not found" in e for e in errors)
+    titles = [r["title"] for r in out[0]["leaders"]]
+    assert titles[0] == "Why the monsoon matters" and "Election results explained" not in titles and "Old" not in titles

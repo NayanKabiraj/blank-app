@@ -22,6 +22,7 @@ from . import config
 
 ROOT = Path(__file__).resolve().parents[1]
 SEEDS = ROOT / "strategy" / "viral-seeds.json"
+CHANNELS = ROOT / "strategy" / "viral-channels.json"
 OUT = config.DATA_DIR / "viral" / "latest.json"
 SHORT_MAX = 90            # seconds: Shorts are up to 3 minutes now, but the viral ones we model are short
 WINDOW_DAYS = 7
@@ -74,6 +75,48 @@ def digest(rows: list[dict]) -> dict:
     return out
 
 
+def channel_leads(yt, watch: dict, now: dt.datetime) -> tuple[list[dict], list[str]]:
+    """The newest videos of the watched channels (official API: uploads playlist, 3 quota units per channel): which recent ones are taking off, as topic and packaging signals."""
+    from .channel_trends import _seconds
+    skip = [w.lower() for w in watch.get("exclude_title_words", [])]
+    out, errors = [], []
+    for ch in watch.get("channels", []):
+        item = None
+        for h in ch.get("handles", []):
+            try:
+                found = yt.channels().list(part="snippet,statistics,contentDetails", forHandle=h).execute().get("items", [])
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"{ch['name'][:20]} {h}: {str(exc)[:60]}")
+                continue
+            if found:
+                item = found[0]
+                break
+        if not item:
+            errors.append(f"{ch['name'][:30]}: handle not found")
+            continue
+        try:
+            up = item["contentDetails"]["relatedPlaylists"]["uploads"]
+            ids = [i["contentDetails"]["videoId"] for i in yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=30).execute().get("items", [])]
+            vids = yt.videos().list(part="snippet,statistics,contentDetails", id=",".join(ids)).execute().get("items", []) if ids else []
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{ch['name'][:30]}: {str(exc)[:70]}")
+            continue
+        rows = []
+        for v in vids:
+            sn, stt = v["snippet"], v.get("statistics", {})
+            h = _hours(sn["publishedAt"], now)
+            views = int(stt.get("viewCount", 0) or 0)
+            rows.append({"title": sn["title"], "views": views, "hours": round(h, 1), "vph": round(views / h, 1), "seconds": _seconds(v["contentDetails"]["duration"])})
+        if not rows:
+            continue
+        med = max(1, int(st.median(r["views"] for r in rows)))
+        recent = [r for r in rows if 6 <= r["hours"] <= 24 * 21 and not any(w in r["title"].lower() for w in skip)]
+        lead = sorted(recent, key=lambda r: -r["vph"])[:3]
+        out.append({"name": ch["name"], "kind": ch.get("kind", ""), "subs": int(item["statistics"].get("subscriberCount", 0) or 0), "median_views": med,
+                    "leaders": [{**r, "x_median": round(r["views"] / med, 1)} for r in lead]})
+    return out, errors
+
+
 def _seed_lang(lang: str) -> list[str]:
     try:
         return json.loads(SEEDS.read_text(encoding="utf-8")).get(lang, [])
@@ -116,6 +159,11 @@ def fetch() -> dict:
         res["debug"][f"{lang}: ids/videos/short+recent"] = [len(ids), len(vids), len(got_rows)]
         rows += got_rows
     res["digest"] = digest(rows)
+    try:
+        res["channels"], errs = channel_leads(yt, json.loads(CHANNELS.read_text(encoding="utf-8")), now)
+        res["errors"] += errs
+    except Exception as exc:  # noqa: BLE001
+        res["channels"], res["errors"] = [], res["errors"] + [f"channel watch: {str(exc)[:80]}"]
     return res
 
 
@@ -157,6 +205,12 @@ def summary(path: Path = OUT, today: dt.date | None = None) -> str:
             L.append(f"    {r['vph']:>7.0f} views/h  {r['views']:>9,} views  {r['seconds']:>2}s  {r['title']}")
         for r in g["breakouts"][:2]:
             L.append(f"    breakout x{r['ratio']}: {r['title']} ({r['subs'] or '?'} subscribers)")
+    if data.get("channels"):
+        L.append("Watched channels (newest videos taking off; topic and packaging signals only, never copy):")
+        for c in data["channels"]:
+            L.append(f"  {c['name'][:38]} [{c['kind']}, {c['subs']:,} subs, median {c['median_views']:,} views]")
+            for r in c["leaders"][:2]:
+                L.append(f"    x{r['x_median']:<5} {r['views']:>9,} views {r['seconds'] // 60:>2}m  {r['title'][:90]}")
     return "\n".join(L)
 
 

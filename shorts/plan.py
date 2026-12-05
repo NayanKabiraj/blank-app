@@ -31,15 +31,16 @@ PROPS = ["star", "bulb", "coin", "planet", "globe", "phone", "bank", "rocket", "
 
 
 KINDS = ["title", "keyword", "stat", "steps", "flow", "build", "cycle", "race", "compare", "bars",
-         "chat", "quiz", "myth"]
+         "chat", "quiz", "myth", "timeline", "map"]
 CONVO_KINDS = ("chat", "quiz", "myth")
+PAPERUI_ONLY_KINDS = ("timeline", "map")      # drawn only by shorts/paperui (the old renderers fall back to a keyword card)
 
 
 class Graphic(BaseModel):
     """What the explainer animation (shorts/explainer/scene.js) draws for a scene. Text is in
     the video's language; keep it short, it is shown big on a phone screen."""
     kind: Literal["title", "keyword", "stat", "steps", "flow", "build", "cycle", "race", "compare", "bars",
-                  "chat", "quiz", "myth"] = Field(
+                  "chat", "quiz", "myth", "timeline", "map"] = Field(
         description="title: a big headline with an icon. keyword: a key term with an icon and a one-line "
         "explanation. stat: one big number counting up, with a label. steps: 2-4 stages, one lit at a time. "
         "flow: 2-4 stages in a chain with dots flowing along the connectors (something moves from A to B). "
@@ -50,7 +51,10 @@ class Graphic(BaseModel):
         "exchange, 2-4 bubbles, the first is the viewer asking, the next is the answer, and so on. "
         "quiz: the headline is a question put to the viewer, 2-4 answer options, a short countdown, then "
         "the right one (`answer`, 0-based) lights up. myth: items = [the common myth, the truth]; the myth "
-        "is struck out and the truth stamps in.")
+        "is struck out and the truth stamps in. Paper UI only (shorts/paperui): timeline: 3-5 events in time order, "
+        "items = 'When|What' (e.g. '1 Jun|Kerala'), drawn along a line one by one. map: a schematic world map with the "
+        "countries named in `caption` (comma separated, English names) highlighted and, in `items`, up to 5 markers "
+        "'Label|longitude|latitude' joined by a travelling route; `values` = optional view box [west, south, east, north].")
     headline: str = Field(description="Main text: the headline, the number with its unit "
                           "(e.g. '71 km/s', '1966'), the key term, or for quiz the question. Max 28 characters "
                           "(quiz: max 48).")
@@ -61,6 +65,7 @@ class Graphic(BaseModel):
                                 "bars: one number per item.")
     answer: Optional[int] = Field(default=None, description="quiz only: 0-based index of the correct option.")
     prop: Optional[str] = Field(default=None, description="title/keyword scenes: an icon. One of: " + ", ".join(PROPS))
+    source: str = Field(default="", description="Paper UI only: where this scene's numbers or facts come from, shown as a small 'Source: ...' tag, max 40 characters (e.g. 'IMD', 'IMD, CEEW').")
 
 
 class Scene(BaseModel):
@@ -108,6 +113,14 @@ class Plan(BaseModel):
     hindi: Optional[LangScript] = None   # English-only by default (config.LANGS); required when Hindi is produced
 
 
+def _is_lonlat(item: str) -> bool:
+    try:
+        _, lon, lat = item.split("|")
+        return -180 <= float(lon) <= 180 and -90 <= float(lat) <= 90
+    except ValueError:
+        return False
+
+
 def _scene_problems(sc: "Scene", where: str) -> list[str]:
     """Checks on one scene's graphic and keyword (shared by Shorts and documentaries)."""
     problems = []
@@ -131,6 +144,16 @@ def _scene_problems(sc: "Scene", where: str) -> list[str]:
         problems.append(f"{where}: race needs exactly 2 items and 2 positive values")
     elif g.kind == "bars" and (len(g.values) != n or min(g.values or [0]) <= 0):
         problems.append(f"{where}: bars needs one positive value per item")
+    elif g.kind == "timeline" and (not 3 <= n <= 5 or any("|" not in x for x in g.items)):
+        problems.append(f"{where}: timeline needs 3-5 items written 'When|What'")
+    elif g.kind == "map":
+        bad = [x for x in g.items if len(x.split("|")) != 3 or not _is_lonlat(x)]
+        if not g.caption.strip() or n > 5 or bad:
+            problems.append(f"{where}: map needs `caption` = the countries to highlight and up to 5 items 'Label|longitude|latitude'")
+        if g.values and len(g.values) != 4:
+            problems.append(f"{where}: map `values` must be the view box [west, south, east, north]")
+    if len(g.source) > 40:
+        problems.append(f"{where}: source too long ({len(g.source)} characters, max 40)")
     if g.prop and g.prop not in PROPS:
         problems.append(f"{where}: unknown prop {g.prop!r} (choose from {', '.join(PROPS)})")
     if sc.keyword and sc.keyword.lower() not in sc.text.lower():
