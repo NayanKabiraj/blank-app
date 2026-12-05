@@ -1,6 +1,9 @@
 {
- "generated": "2026-12-05T17:29:55+00:00",
- "errors": [],
+ "generated": "2026-12-05T18:38:20+00:00",
+ "errors": [
+  "Khan GS Research Centre (Khan : handle not found",
+  "Gyrus Sulcus: <HttpError 404 when requesting https://youtube.googleapis.com/youtube/"
+ ],
  "debug": {
   "why does your body do this #sh": 25,
   "why do we dream science #short": 25,
@@ -13,9 +16,9 @@
   "en: ids/videos/short+recent": [
    198,
    198,
-   24
+   23
   ],
-  "क्यों होता है विज्ञान #shorts": 2,
+  "क्यों होता है विज्ञान #shorts": 1,
   "दिमाग़ का रहस्य क्यों #shorts": 25,
   "रोज़ की चीज़ों का विज्ञान क्यो": 1,
   "शरीर के बारे में रोचक तथ्य क्य": 25,
@@ -26,18 +29,18 @@
   "hi: ids/videos/short+recent": [
    152,
    152,
-   7
+   6
   ]
  },
  "digest": {
   "available": true,
-  "videos": 31,
+  "videos": 29,
   "langs": {
    "en": {
-    "videos": 24,
-    "median_seconds": 43,
-    "share_questions": 0.92,
-    "median_title_chars": 49,
+    "videos": 23,
+    "median_seconds": 42,
+    "share_questions": 0.91,
+    "median_title_chars": 50,
     "top_openers": [
      "why"
     ],
@@ -47,141 +50,130 @@
      "asleep",
      "jerk",
      "falling",
-     "when",
      "your",
+     "when",
      "body"
     ],
     "leaders": [
      {
       "title": "Why You Jump When You Fall Asleep #shorts #sleep #science #brain #animation #funny #facts ",
-      "views": 13879,
-      "vph": 957.7,
+      "views": 18096,
+      "vph": 1157.6,
       "seconds": 48,
-      "subs": 155,
-      "ratio": 13.9,
-      "hours_old": 14.5
+      "subs": 157,
+      "ratio": 18.1,
+      "hours_old": 15.6
      },
      {
       "title": "Why Does Your Body JUMP When You're Falling Asleep?  #Shorts #3danimation #blender3d #3dar",
-      "views": 5376,
-      "vph": 179.7,
+      "views": 5538,
+      "vph": 178.3,
       "seconds": 26,
       "subs": 28,
-      "ratio": 5.4,
-      "hours_old": 29.9
+      "ratio": 5.5,
+      "hours_old": 31.1
      },
      {
       "title": "Why Your Body JOLTS When You Fall Asleep 😴⚡ #shorts",
       "views": 5048,
-      "vph": 171.2,
+      "vph": 164.8,
       "seconds": 33,
       "subs": 16,
       "ratio": 5.0,
-      "hours_old": 29.5
+      "hours_old": 30.6
      },
      {
       "title": "Why Does Your Body Jerk Awake Before You Fall Asleep?",
       "views": 7720,
-      "vph": 108.2,
+      "vph": 106.5,
       "seconds": 28,
       "subs": 80,
       "ratio": 7.7,
-      "hours_old": 71.4
+      "hours_old": 72.5
      },
      {
       "title": "Why Does Your Body Suddenly Jerk When You're Falling Asleep? 😳 | Hypnic Jerk #shorts #vira",
-      "views": 2725,
-      "vph": 94.0,
+      "views": 2852,
+      "vph": 94.6,
       "seconds": 42,
       "subs": 11,
-      "ratio": 2.7,
-      "hours_old": 29.0
+      "ratio": 2.9,
+      "hours_old": 30.1
      },
      {
       "title": "Why Your Body Jumps as You Fall Asleep",
       "views": 2186,
-      "vph": 87.1,
+      "vph": 83.3,
       "seconds": 36,
       "subs": 16,
       "ratio": 2.2,
-      "hours_old": 25.1
+      "hours_old": 26.2
      },
      {
       "title": "Why Do You Feel Like You're Falling in Bed? 🛏️😱",
-      "views": 1503,
-      "vph": 63.7,
+      "views": 1508,
+      "vph": 61.0,
       "seconds": 62,
-      "subs": 60,
+      "subs": 61,
       "ratio": 1.5,
-      "hours_old": 23.6
+      "hours_old": 24.7
      },
      {
       "title": "Why Do You Jerk Awake Like You're Falling? Your Brain Thinks You're Dying. Casually.",
       "views": 1906,
-      "vph": 48.5,
+      "vph": 47.2,
       "seconds": 42,
       "subs": 21,
       "ratio": 1.9,
-      "hours_old": 39.3
+      "hours_old": 40.4
      }
     ],
     "breakouts": [
      {
       "title": "Why You Jump When You Fall Asleep #shorts #sleep #science #brain #animation #funny #facts ",
-      "views": 13879,
-      "subs": 155,
-      "ratio": 13.9
+      "views": 18096,
+      "subs": 157,
+      "ratio": 18.1
      }
     ]
    },
    "hi": {
-    "videos": 7,
-    "median_seconds": 37,
+    "videos": 6,
+    "median_seconds": 43,
     "share_questions": 1.0,
-    "median_title_chars": 72,
-    "top_openers": [
-     "why"
-    ],
+    "median_title_chars": 78,
+    "top_openers": [],
     "recurring_words": [
      "facts",
      "body"
     ],
     "leaders": [
      {
-      "title": "Why Does a SNAIL Have THOUSANDS of Teeth?! 🐌 #science #facts #shorts",
-      "views": 110538,
-      "vph": 957.1,
-      "seconds": 37,
-      "subs": 13500,
-      "ratio": 8.2,
-      "hours_old": 115.5
-     },
-     {
       "title": "Why Is This Butterfly DRINKING Turtle TEARS?! 🦋🐢 #facts #science #shorts",
-      "views": 21119,
-      "vph": 485.6,
+      "views": 22861,
+      "vph": 512.2,
       "seconds": 34,
-      "subs": 13500,
-      "ratio": 1.6,
-      "hours_old": 43.5
+      "subs": 13600,
+      "ratio": 1.7,
+      "hours_old": 44.6
      },
      {
       "title": "इंसान को भूख क्यों लगती है? 😱 Human Body Facts #GKFacts #ScienceFacts #YouTubeShorts #Shor",
-      "views": 23,
-      "vph": 2.1,
+      "views": 18,
+      "vph": 1.5,
       "seconds": 64,
       "subs": 71,
       "ratio": 0.0,
-      "hours_old": 11.1
+      "hours_old": 12.3
      },
      {
       "title": "What Does Blood Do in Our Body? 🩸 | Amazing Human Body Facts #Shorts",
       "views": 9,
-      "vph": 0.7,
+      "vph": 0.6,
       "seconds": 61,
       "subs": 22,
       "ratio": 0.0,
-      "hours_old": 13.6
+      "hours_old": 14.7
      },
      {
       "title": "दिमाग से लेकर पूरे शरीर तक कैसे पहुंचता है संदेश? 😲",
@@ -190,7 +182,7 @@
       "seconds": 32,
       "subs": 1,
       "ratio": 0.0,
-      "hours_old": 30.2
+      "hours_old": 31.4
      },
      {
       "title": "🧠 इंसान का दिमाग कैसे काम करता है? जानिए Brain के 3 सबसे महत्वपूर्ण हिस्से! 😱 #Shorts",
@@ -199,7 +191,7 @@
       "seconds": 31,
       "subs": 1,
       "ratio": 0.0,
-      "hours_old": 29.2
+      "hours_old": 30.4
      },
      {
       "title": "हमें चीजें कैसे दिखाई देती हैं?आंखों का जादू या विज्ञान? #Shorts #kids #kidsstory #youtube",
@@ -208,11 +200,245 @@
       "seconds": 52,
       "subs": 23,
       "ratio": 0.0,
-      "hours_old": 25.2
+      "hours_old": 26.4
      }
     ],
     "breakouts": []
    }
   }
- }
+ },
+ "channels": [
+  {
+   "name": "StudyIQ IAS",
+   "kind": "study",
+   "subs": 20600000,
+   "median_views": 7327,
+   "leaders": [
+    {
+     "title": "India's first indigenous bird flu vaccine, why it matters? Ankit Agrawal Study IQ",
+     "views": 199015,
+     "hours": 16.1,
+     "vph": 12335.6,
+     "seconds": 876,
+     "x_median": 27.2
+    },
+    {
+     "title": "US F-16 Jet Shot Down By Iran? What is Saronic Corsair? Ankit Agrawal Study IQ",
+     "views": 131865,
+     "hours": 11.6,
+     "vph": 11333.7,
+     "seconds": 753,
+     "x_median": 18.0
+    },
+    {
+     "title": "WhatsApp May Stop Working Without SIM? | Government's New SIM Binding Rule Explained | StudyIQ IAS",
+     "views": 24074,
+     "hours": 6.5,
+     "vph": 3717.0,
+     "seconds": 703,
+     "x_median": 3.3
+    }
+   ]
+  },
+  {
+   "name": "Physics Wallah",
+   "kind": "study",
+   "subs": 14400000,
+   "median_views": 616825,
+   "leaders": [
+    {
+     "title": "How to SPEAK ENGLISH ?? by Alakh Sir | 11 December",
+     "views": 0,
+     "hours": 460.7,
+     "vph": 0.0,
+     "seconds": 0,
+     "x_median": 0.0
+    }
+   ]
+  },
+  {
+   "name": "Drishti IAS",
+   "kind": "study",
+   "subs": 12900000,
+   "median_views": 28174,
+   "leaders": [
+    {
+     "title": "परिसीमन में 50% ज़्यादा सीटों का प्रस्ताव क्यों? | Dr. Vikas Divyakirti #drishtiias #delimitation",
+     "views": 3003426,
+     "hours": 27.1,
+     "vph": 110707.0,
+     "seconds": 165,
+     "x_median": 106.6
+    },
+    {
+     "title": "परिसीमन का कारण और उससे जुड़ी चिंता #vikasdivyakirtisir #delimitationbill #drishtiias",
+     "views": 688466,
+     "hours": 75.1,
+     "vph": 9163.9,
+     "seconds": 98,
+     "x_median": 24.4
+    },
+    {
+     "title": "Why Allahabad HC Cancelled UPPCS 2024 & 2025 Results | Dr. Vikas Divyakirti",
+     "views": 639738,
+     "hours": 76.1,
+     "vph": 8402.9,
+     "seconds": 132,
+     "x_median": 22.7
+    }
+   ]
+  },
+  {
+   "name": "Vigyan Recharge",
+   "kind": "science-hi",
+   "subs": 4760000,
+   "median_views": 2778023,
+   "leaders": [
+    {
+     "title": "Evolution of bikes #science #fun #shorts #entertainment",
+     "views": 4335817,
+     "hours": 83.4,
+     "vph": 51995.3,
+     "seconds": 56,
+     "x_median": 1.6
+    },
+    {
+     "title": "Magic of Pascal's Law #science #fun #shorts #entertainment",
+     "views": 5012979,
+     "hours": 107.4,
+     "vph": 46680.8,
+     "seconds": 45,
+     "x_median": 1.8
+    },
+    {
+     "title": "Tyre evolution #science #fun #shorts #entertainment",
+     "views": 11642919,
+     "hours": 251.1,
+     "vph": 46361.7,
+     "seconds": 42,
+     "x_median": 4.2
+    }
+   ]
+  },
+  {
+   "name": "Dhruv Rathee (non-political videos only)",
+   "kind": "explainer",
+   "subs": 33400000,
+   "median_views": 13598891,
+   "leaders": [
+    {
+     "title": "Jensen Huang SCANDAL | The Spy Who Took Down Nvidia's CEO |  | Dhruv Rathee",
+     "views": 11749187,
+     "hours": 266.8,
+     "vph": 44034.1,
+     "seconds": 1269,
+     "x_median": 0.9
+    },
+    {
+     "title": "World’s Most HAUNTED Doll | Real Story of Annabelle | Dhruv Rathee",
+     "views": 15671327,
+     "hours": 363.3,
+     "vph": 43133.5,
+     "seconds": 1216,
+     "x_median": 1.2
+    }
+   ]
+  },
+  {
+   "name": "Veritasium",
+   "kind": "science-en",
+   "subs": 21500000,
+   "median_views": 1763846,
+   "leaders": [
+    {
+     "title": "Scientists Said This Wave Was Impossible",
+     "views": 12797894,
+     "hours": 244.6,
+     "vph": 52316.5,
+     "seconds": 1684,
+     "x_median": 7.3
+    },
+    {
+     "title": "Randomness is a lie. Let me explain",
+     "views": 5815386,
+     "hours": 406.1,
+     "vph": 14318.6,
+     "seconds": 2328,
+     "x_median": 3.3
+    },
+    {
+     "title": "This Rock is Made of Asbestos…",
+     "views": 265639,
+     "hours": 26.4,
+     "vph": 10048.8,
+     "seconds": 76,
+     "x_median": 0.2
+    }
+   ]
+  },
+  {
+   "name": "Kurzgesagt",
+   "kind": "science-en",
+   "subs": 25900000,
+   "median_views": 1570397,
+   "leaders": [
+    {
+     "title": "This AI Company Is Ripping Us Off",
+     "views": 5634588,
+     "hours": 51.6,
+     "vph": 109115.6,
+     "seconds": 395,
+     "x_median": 3.6
+    },
+    {
+     "title": "Something Is Very Wrong Inside Neptune",
+     "views": 6211301,
+     "hours": 99.4,
+     "vph": 62457.3,
+     "seconds": 840,
+     "x_median": 4.0
+    },
+    {
+     "title": "Something in Your Kitchen Could Save Millions of Lives!",
+     "views": 286461,
+     "hours": 219.6,
+     "vph": 1304.3,
+     "seconds": 70,
+     "x_median": 0.2
+    }
+   ]
+  },
+  {
+   "name": "Zack D. Films",
+   "kind": "shorts-viral",
+   "subs": 29900000,
+   "median_views": 4553463,
+   "leaders": [
+    {
+     "title": "Hornbill Gets A Custom 3D-Printed Casque 😮",
+     "views": 8166457,
+     "hours": 27.1,
+     "vph": 300928.1,
+     "seconds": 30,
+     "x_median": 1.8
+    },
+    {
+     "title": "How Handshakes Transfer Bacteria 😨",
+     "views": 6914357,
+     "hours": 24.1,
+     "vph": 286535.3,
+     "seconds": 26,
+     "x_median": 1.5
+    },
+    {
+     "title": "The Dog That Learned To Walk Upright 😢",
+     "views": 10533062,
+     "hours": 46.1,
+     "vph": 228324.3,
+     "seconds": 33,
+     "x_median": 2.3
+    }
+   ]
+  }
+ ]
 }
