@@ -18,6 +18,7 @@ from pathlib import Path
 
 from .. import config, pending, strategy, upload
 from ..plan import DocPlan, Plan, doc_seconds, validate, validate_doc
+from .. import mythology
 from . import build, thumbnail as thumbs
 
 log = logging.getLogger("shorts.paperui")
@@ -55,7 +56,7 @@ def run_short(plan: Plan, langs: list[str], out: Path, dry_run: bool) -> dict:
             if dry_run:
                 log.info("Dry run: not uploading %s", final)
             else:
-                entry.update(pending.publish(final, script, lang, description=desc, topic=plan.topic, thumbnail=thumb))
+                entry.update(pending.publish(final, script, lang, description=desc, topic=plan.topic, thumbnail=thumb, privacy=mythology.privacy_for(plan)))
             results[lang] = entry
         except Exception:  # noqa: BLE001 - keep going so the other language can still be made
             log.exception("Failed to produce the %s paperui Short", lang)
@@ -101,7 +102,7 @@ def run_documentary(plan: DocPlan, langs: list[str], out: Path, dry_run: bool, k
             if dry_run:
                 log.info("Dry run: not uploading %s", final)
             else:
-                entry.update(pending.publish(final, script, lang, short=False, description=desc, topic=plan.topic, thumbnail=thumb))
+                entry.update(pending.publish(final, script, lang, short=False, description=desc, topic=plan.topic, thumbnail=thumb, privacy=mythology.privacy_for(plan)))
             results[lang] = entry
         except Exception:  # noqa: BLE001 - keep going so the other language can still be made
             log.exception("Failed to produce the %s paperui documentary", lang)

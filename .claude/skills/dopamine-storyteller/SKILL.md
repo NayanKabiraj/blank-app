@@ -92,3 +92,6 @@ Before writing hooks, read the day's viral digest (the Shorts getting views in t
 - Record it in the plan: `Viral:` line in `research_summary` = the pattern used (title shape, hook type, length) and which leader shape you deliberately did NOT copy. Never reuse a leader's title, script or sentence: topics are free, wording and pictures are ours.
 - If the digest says NOT AVAILABLE, write `Viral: NOT AVAILABLE (<reason>)` and use Rule 9 only.
 
+## Craft pointers from the watched channels (owner request, 5 Dec 2026; `strategy/research/channel-storytelling-2026-12-05.md`)
+Read the short summary at the end of that file when you write the hook. In brief: start from the viewer's belief or an everyday object, not the topic name (Veritasium, Zack D. Films, Vigyan Recharge); talk in the viewer's own register with an everyday analogy, one light joke and direct address (Khan Sir, Physics Wallah; our rule 28); one idea, one mechanism, one "so what"; re-hook once in the middle; show maps, timelines and number cards that teach before anything decorative; explain, never preach or judge. Mythology stories follow `strategy/mythology-policy.md` (retell with named sources, "in some tellings", no claims, no deity images, private review gate). These are craft shapes, never wording: copy nothing.
+
