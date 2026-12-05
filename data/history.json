@@ -1744,5 +1744,34 @@
         "video_id": "J53ywa50dB0"
       }
     }
+  },
+  {
+    "date": "2026-12-05",
+    "niche": "Brain & Psychology",
+    "topic": "Why can't you remember being a baby?",
+    "mood": "inspiring",
+    "cluster": "Mind & Body",
+    "follow_ups": [
+      "Why do you yawn when others yawn?",
+      "Why does a song get stuck in your head?",
+      "Why do dreams vanish when you wake up?"
+    ],
+    "next_video": "Why do you yawn when others yawn?",
+    "gate_score": 83,
+    "engine": "anidoodle",
+    "videos": {
+      "en": {
+        "file": "2026-12-05_en.mp4",
+        "engine": "anidoodle",
+        "saved_to": "videos/2026-12-05/anidoodle_en.mp4",
+        "video_id": "8UK5mr33cGk"
+      },
+      "hi": {
+        "file": "2026-12-05_hi.mp4",
+        "engine": "anidoodle",
+        "saved_to": "videos/2026-12-05/anidoodle_hi.mp4",
+        "video_id": "wHrPin0Oaik"
+      }
+    }
   }
 ]
