@@ -198,14 +198,14 @@ jobs:
             shorts/director/package-lock.json
 
       - name: Install the animation renderer (Playwright + headless Chromium)
-        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && !startsWith(inputs.format, 'director') && !startsWith(inputs.format, 'paperui') && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' }}
+        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && !startsWith(inputs.format, 'director') && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' }}
         working-directory: shorts/explainer
         run: |
           npm ci --no-audit --no-fund
           npx playwright install --with-deps chromium
 
       - name: Install the director engine (Three.js + fonts + Playwright + headless Chromium; also draws the thumbnails)
-        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && inputs.format != 'voicelab' && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' }}
+        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && inputs.format != 'voicelab' && !startsWith(inputs.format, 'paperui') && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' }}
         working-directory: shorts/director
         run: |
           npm ci --no-audit --no-fund
