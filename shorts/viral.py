@@ -119,14 +119,23 @@ def fetch() -> dict:
     return res
 
 
+SP_WEEK_VIEWS_SHORT = "CAMSBAgDGAE%3D"      # YouTube search filter: sort by view count, uploaded this week, under 4 minutes
+
+
 def _search_recent(query: str, n: int = 25) -> list[str]:
-    """Newest-first search (yt-dlp `ytsearchdate`, results page only); falls back to the relevance search when that returns nothing."""
+    """The most-viewed videos of the last week (YouTube's own search filter through yt-dlp, results page only: ids). The newest-first search returns brand-new videos with no views,
+    so it is only the last fallback after the plain relevance search."""
+    from urllib.parse import quote_plus
     from yt_dlp import YoutubeDL
-    opts = {"quiet": True, "no_warnings": True, "skip_download": True, "ignoreerrors": True, "socket_timeout": 20, "extract_flat": "in_playlist"}
+    opts = {"quiet": True, "no_warnings": True, "skip_download": True, "ignoreerrors": True, "socket_timeout": 20, "extract_flat": "in_playlist", "playlistend": n}
+    urls = [f"https://www.youtube.com/results?search_query={quote_plus(query)}&sp={SP_WEEK_VIEWS_SHORT}", f"ytsearch{n}:{query}", f"ytsearchdate{n}:{query}"]
     with YoutubeDL(opts) as ydl:
-        for prefix in ("ytsearchdate", "ytsearch"):
-            info = ydl.extract_info(f"{prefix}{n}:{query}", download=False) or {}
-            ids = [e["id"] for e in (info.get("entries") or []) if e and e.get("id")]
+        for u in urls:
+            try:
+                info = ydl.extract_info(u, download=False) or {}
+            except Exception:  # noqa: BLE001
+                continue
+            ids = [e["id"] for e in (info.get("entries") or []) if e and e.get("id") and len(e["id"]) == 11]
             if ids:
                 return ids
     return []
