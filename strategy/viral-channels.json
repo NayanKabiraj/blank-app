@@ -1,16 +1,194 @@
 {
-  "_note": "Channels watched by the daily viral research (shorts/viral.py channel watch): what their newest videos are about and which are taking off, as TOPIC and PACKAGING signals only. Never copy a title, script or picture. Handles are tried in order; an unresolved handle is reported, not hidden. Official Data API only (about 3 quota units per channel).",
-  "exclude_title_words": ["election", "modi", "bjp", "congress", "rahul", "kejriwal", "party", "vote", "hindu", "muslim", "war", "attack", "israel", "palestine", "pakistan", "protest", "caste", "reservation", "scam", "exposed"],
+  "_note": "Channels watched by the daily viral research (shorts/viral.py channel watch): what their newest videos are about and which are taking off, as TOPIC and PACKAGING signals only. Never copy a title, script or picture. Handles are tried in order; an unresolved handle is reported, not hidden. Official Data API only (about 3 quota units per channel). Kinds: study, science-hi, science-en, explainer, shorts-viral, wildlife, podcast, mythology. `mythology` channels are RESEARCH SIGNALS ONLY (owner request 5 Dec 2026): no mythology or religion video is planned from them until the owner approves a policy (CLAUDE.md rules 16 and 17 exclude religion and community beliefs today).",
+  "exclude_title_words": [
+    "election",
+    "modi",
+    "bjp",
+    "congress",
+    "rahul",
+    "kejriwal",
+    "party",
+    "vote",
+    "hindu",
+    "muslim",
+    "war",
+    "attack",
+    "israel",
+    "palestine",
+    "pakistan",
+    "protest",
+    "caste",
+    "reservation",
+    "scam",
+    "exposed"
+  ],
   "channels": [
-    {"name": "StudyIQ IAS", "kind": "study", "handles": ["@StudyIQIAS", "@StudyIQ", "@StudyIQEducationLtd"]},
-    {"name": "Khan GS Research Centre (Khan Sir)", "kind": "study", "handles": ["@KhanGSResearchCentre", "@KhanSirPatna"]},
-    {"name": "Physics Wallah", "kind": "study", "handles": ["@PhysicsWallah"]},
-    {"name": "Drishti IAS", "kind": "study", "handles": ["@DrishtiIASvideos", "@drishtiias"]},
-    {"name": "Vigyan Recharge", "kind": "science-hi", "handles": ["@VigyanRecharge"]},
-    {"name": "Gyrus Sulcus", "kind": "science-hi", "handles": ["@GyrusSulcus"]},
-    {"name": "Dhruv Rathee (non-political videos only)", "kind": "explainer", "handles": ["@dhruvrathee"]},
-    {"name": "Veritasium", "kind": "science-en", "handles": ["@veritasium"]},
-    {"name": "Kurzgesagt", "kind": "science-en", "handles": ["@kurzgesagt"]},
-    {"name": "Zack D. Films", "kind": "shorts-viral", "handles": ["@ZackDFilms"]}
+    {
+      "name": "StudyIQ IAS",
+      "kind": "study",
+      "handles": [
+        "@StudyIQIAS",
+        "@StudyIQ",
+        "@StudyIQEducationLtd"
+      ]
+    },
+    {
+      "name": "Khan GS Research Centre (Khan Sir)",
+      "kind": "study",
+      "handles": [
+        "@KhanGSResearchCentre",
+        "@KhanSirPatna"
+      ]
+    },
+    {
+      "name": "Physics Wallah",
+      "kind": "study",
+      "handles": [
+        "@PhysicsWallah"
+      ]
+    },
+    {
+      "name": "Drishti IAS",
+      "kind": "study",
+      "handles": [
+        "@DrishtiIASvideos",
+        "@drishtiias"
+      ]
+    },
+    {
+      "name": "Vigyan Recharge",
+      "kind": "science-hi",
+      "handles": [
+        "@VigyanRecharge"
+      ]
+    },
+    {
+      "name": "Gyrus Sulcus",
+      "kind": "science-hi",
+      "handles": [
+        "@GyrusSulcus"
+      ]
+    },
+    {
+      "name": "Dhruv Rathee (non-political videos only)",
+      "kind": "explainer",
+      "handles": [
+        "@dhruvrathee"
+      ]
+    },
+    {
+      "name": "Veritasium",
+      "kind": "science-en",
+      "handles": [
+        "@veritasium"
+      ]
+    },
+    {
+      "name": "Kurzgesagt",
+      "kind": "science-en",
+      "handles": [
+        "@kurzgesagt"
+      ]
+    },
+    {
+      "name": "Zack D. Films",
+      "kind": "shorts-viral",
+      "handles": [
+        "@ZackDFilms"
+      ]
+    },
+    {
+      "name": "National Geographic",
+      "kind": "wildlife",
+      "handles": [
+        "@NatGeo",
+        "@NationalGeographic"
+      ]
+    },
+    {
+      "name": "Nat Geo Wild",
+      "kind": "wildlife",
+      "handles": [
+        "@NatGeoWild"
+      ]
+    },
+    {
+      "name": "BBC Earth",
+      "kind": "wildlife",
+      "handles": [
+        "@bbcearth",
+        "@BBCEarth"
+      ]
+    },
+    {
+      "name": "Animal Planet",
+      "kind": "wildlife",
+      "handles": [
+        "@AnimalPlanet"
+      ]
+    },
+    {
+      "name": "Discovery India",
+      "kind": "wildlife",
+      "handles": [
+        "@DiscoveryChannelIndia",
+        "@discoveryindia"
+      ]
+    },
+    {
+      "name": "Smithsonian Channel",
+      "kind": "wildlife",
+      "handles": [
+        "@SmithsonianChannel"
+      ]
+    },
+    {
+      "name": "Raj Shamani (Figuring Out)",
+      "kind": "podcast",
+      "handles": [
+        "@RajShamani",
+        "@RajShamaniClips"
+      ]
+    },
+    {
+      "name": "WTF is with Nikhil Kamath",
+      "kind": "podcast",
+      "handles": [
+        "@NikhilKamathOfficial",
+        "@NikhilKamath"
+      ]
+    },
+    {
+      "name": "The Diary Of A CEO",
+      "kind": "podcast",
+      "handles": [
+        "@TheDiaryOfACEO"
+      ]
+    },
+    {
+      "name": "Lex Fridman",
+      "kind": "podcast",
+      "handles": [
+        "@lexfridman"
+      ]
+    },
+    {
+      "name": "Devdutt Pattanaik",
+      "kind": "mythology",
+      "handles": [
+        "@devduttmyth",
+        "@DevduttPattanaik",
+        "@Devdutt"
+      ]
+    },
+    {
+      "name": "Amish Tripathi",
+      "kind": "mythology",
+      "handles": [
+        "@amishtripathi",
+        "@AmishTripathiOfficial",
+        "@Amish"
+      ]
+    }
   ]
 }

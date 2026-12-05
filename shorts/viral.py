@@ -206,11 +206,18 @@ def summary(path: Path = OUT, today: dt.date | None = None) -> str:
         for r in g["breakouts"][:2]:
             L.append(f"    breakout x{r['ratio']}: {r['title']} ({r['subs'] or '?'} subscribers)")
     if data.get("channels"):
-        L.append("Watched channels (newest videos taking off; topic and packaging signals only, never copy):")
+        L.append("Watched channels (their newest videos taking off, best 3 per kind; topic and packaging signals only, never copy; `mythology` = research signal only, no video planned from it):")
+        kinds = {}
         for c in data["channels"]:
-            L.append(f"  {c['name'][:38]} [{c['kind']}, {c['subs']:,} subs, median {c['median_views']:,} views]")
-            for r in c["leaders"][:2]:
-                L.append(f"    x{r['x_median']:<5} {r['views']:>9,} views {r['seconds'] // 60:>2}m  {r['title'][:90]}")
+            for r in c["leaders"]:
+                kinds.setdefault(c["kind"] or "other", []).append((r["x_median"], c["name"], r))
+        for kind, items in kinds.items():
+            L.append(f"  {kind}:")
+            for xm, name, r in sorted(items, key=lambda t: -t[0])[:3]:
+                L.append(f"    x{xm:<5} {r['views']:>9,} views {r['seconds'] // 60:>2}m  {name[:22]}: {r['title'][:80]}")
+        gone = [c["name"] for c in data["channels"] if not c["leaders"]]
+        if gone:
+            L.append("  no recent video: " + ", ".join(n[:22] for n in gone))
     return "\n".join(L)
 
 
