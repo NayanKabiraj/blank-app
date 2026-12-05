@@ -254,6 +254,8 @@ def _animation_problems(plan) -> list[str]:
 def _strategy_problems(plan) -> list[str]:
     """The standing strategy (skills/video-strategy): researched packaging, a quality gate, a cluster and a next video."""
     out = _animation_problems(plan)
+    from . import mythology
+    out += mythology.plan_problems(plan)
     rs = plan.research_summary.lower()
     for marker, label in (("title", "the title options and why this one"), ("thumbnail", "the thumbnail concepts and the chosen one"),
                           ("hook", "the opening hook options")):
