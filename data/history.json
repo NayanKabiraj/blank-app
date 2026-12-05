@@ -1773,5 +1773,34 @@
         "video_id": "wHrPin0Oaik"
       }
     }
+  },
+  {
+    "date": "2026-12-05",
+    "niche": "Line-art Stories",
+    "topic": "The Clockmaker Who Stopped One Clock",
+    "mood": "calm",
+    "cluster": "Ash Lane stories",
+    "follow_ups": [
+      "The Ferryman's Last Coin",
+      "The Baker Who Left the Light On",
+      "The Lamplighter's Last Drop"
+    ],
+    "next_video": "Next in Ash Lane: The Ferryman's Last Coin",
+    "gate_score": 84,
+    "engine": "lineart",
+    "videos": {
+      "en": {
+        "file": "2026-12-05_en.mp4",
+        "engine": "lineart",
+        "saved_to": "videos/2026-12-05/lineart_en.mp4",
+        "video_id": "shL45wa2HiA"
+      },
+      "hi": {
+        "file": "2026-12-05_hi.mp4",
+        "engine": "lineart",
+        "saved_to": "videos/2026-12-05/lineart_hi.mp4",
+        "video_id": "G9fbg6cAiQs"
+      }
+    }
   }
 ]
