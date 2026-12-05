@@ -1,693 +1,684 @@
 {
- "generated": "2026-12-04T02:56:34+00:00",
+ "generated": "2026-12-05T02:54:54+00:00",
  "queries": {
-  "what is the green flash at sunset": {
+  "why is the sky blue on earth but butterscotch on mars": {
    "suggest": [
     {
-     "phrase": "green flash sunset explained",
-     "score": 2.67
+     "phrase": "why is the sky blue nasa",
+     "score": 11.0
     },
     {
-     "phrase": "the green flash at sunset video",
-     "score": 1.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 141,
-    "share_shorts": 0.2,
-    "share_questions": 0.07,
-    "median_title_chars": 37,
-    "recurring_words": [
-     "green",
-     "flash",
-     "sunset"
-    ],
-    "common_tags": [
-     "sunset",
-     "green flash",
-     "green",
-     "flash",
-     "science",
-     "ocean",
-     "myth",
-     "pacific"
-    ],
-    "outliers": [
-     {
-      "title": "A perfect Green Flash Sunset",
-      "channel": "Juan Guerra",
-      "views": 1613059,
-      "subs": 983,
-      "ratio": 1613.1,
-      "age_days": 5022,
-      "seconds": 115,
-      "tags": [
-       "Green Flash Sunset",
-       "San Diego",
-       "Green Flash"
-      ]
-     },
-     {
-      "title": "Green flash at sunset.",
-      "channel": "Jamie Hooper",
-      "views": 438067,
-      "subs": 496,
-      "ratio": 438.1,
-      "age_days": 3420,
-      "seconds": 40,
-      "tags": [
-       "Guernsey",
-       "sunset",
-       "green flash"
-      ]
-     },
-     {
-      "title": "A Green Flash at Sunset.",
-      "channel": "Morgan Morrison",
-      "views": 435583,
-      "subs": 155,
-      "ratio": 435.6,
-      "age_days": 6001,
-      "seconds": 41,
-      "tags": [
-       "Sunset",
-       "Green",
-       "Flash",
-       "Fiji",
-       "Turtle",
-       "Island"
-      ]
-     },
-     {
-      "title": "Spendid Green Flash - Sunset 18 fev 2015",
-      "channel": "hoporion",
-      "views": 65775,
-      "subs": 80,
-      "ratio": 65.8,
-      "age_days": 4307,
-      "seconds": 241,
-      "tags": [
-       "coucher",
-       "soleil",
-       "sunset",
-       "green",
-       "flash",
-       "rayon"
-      ]
-     },
-     {
-      "title": "Very detailed sunset and green flash",
-      "channel": "Tele Sunsets",
-      "views": 21863,
-      "subs": 513,
-      "ratio": 21.9,
-      "age_days": 3403,
-      "seconds": 319,
-      "tags": [
-       "sunset",
-       "tele",
-       "4K",
-       "atmospheric optics",
-       "sea",
-       "ocean"
-      ]
-     },
-     {
-      "title": "Green Flash - Best one Captured on Film ITS REAL!!!",
-      "channel": "Shawn White",
-      "views": 85421,
-      "subs": 3970,
-      "ratio": 21.5,
-      "age_days": 3327,
-      "seconds": 111,
-      "tags": [
-       "Green Flash",
-       "sunset",
-       "ocean",
-       "beach",
-       "water",
-       "waves"
-      ]
-     },
-     {
-      "title": "Sunset Green Flash - Timelapse",
-      "channel": "Hawaii Birds",
-      "views": 16921,
-      "subs": 1300,
-      "ratio": 13.0,
-      "age_days": 3154,
-      "seconds": 21,
-      "tags": [
-       "sun",
-       "sunset",
-       "green",
-       "flash",
-       "Pacific",
-       "greenflash"
-      ]
-     },
-     {
-      "title": "The Green Flash at Point Reyes - Psychedelic Rock",
-      "channel": "Electric Afterhours",
-      "views": 3804,
-      "subs": 1170,
-      "ratio": 3.3,
-      "age_days": 156,
-      "seconds": 417,
-      "tags": [
-       "Psychedelic Rock",
-       "Stoner Rock",
-       "Blues",
-       "Outlaw Country",
-       "Desert Rock"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "A perfect Green Flash Sunset",
-      "channel": "Juan Guerra",
-      "views": 1613059,
-      "subs": 983,
-      "ratio": 1613.1,
-      "age_days": 5022,
-      "seconds": 115,
-      "tags": [
-       "Green Flash Sunset",
-       "San Diego",
-       "Green Flash"
-      ]
-     },
-     {
-      "title": "Green flash at sunset.",
-      "channel": "Jamie Hooper",
-      "views": 438067,
-      "subs": 496,
-      "ratio": 438.1,
-      "age_days": 3420,
-      "seconds": 40,
-      "tags": [
-       "Guernsey",
-       "sunset",
-       "green flash"
-      ]
-     },
-     {
-      "title": "A Green Flash at Sunset.",
-      "channel": "Morgan Morrison",
-      "views": 435583,
-      "subs": 155,
-      "ratio": 435.6,
-      "age_days": 6001,
-      "seconds": 41,
-      "tags": [
-       "Sunset",
-       "Green",
-       "Flash",
-       "Fiji",
-       "Turtle",
-       "Island"
-      ]
-     },
-     {
-      "title": "It's True: The Sun Really Does Flash Green",
-      "channel": "SciShow",
-      "views": 355515,
-      "subs": 8430000,
-      "ratio": 0.0,
-      "age_days": 3119,
-      "seconds": 220,
-      "tags": [
-       "SciShow",
-       "science",
-       "Hank",
-       "Green",
-       "education",
-       "learn"
-      ]
-     },
-     {
-      "title": "Green Flash: Not that rare...",
-      "channel": "Posy",
-      "views": 269326,
-      "subs": 471000,
-      "ratio": 0.6,
-      "age_days": 2266,
-      "seconds": 445,
-      "tags": [
-       "Green Flash",
-       "Blue Flash",
-       "explained",
-       "explanation",
-       "myth",
-       "real"
-      ]
-     }
-    ]
-   }
-  },
-  "why do you get chills from music": {
-   "suggest": [
-    {
-     "phrase": "why do i get goosebumps from music",
-     "score": 4.0
-    },
-    {
-     "phrase": "why do you get goosebumps when you listen to music",
-     "score": 1.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 427,
-    "share_shorts": 0.0,
-    "share_questions": 0.6,
-    "median_title_chars": 57,
-    "recurring_words": [
-     "music",
-     "chills",
-     "give",
-     "does",
-     "frisson",
-     "from",
-     "goosebumps",
-     "listening",
-     "brain"
-    ],
-    "common_tags": [
-     "science",
-     "frisson",
-     "goosebumps",
-     "chills",
-     "what are goosebumps"
-    ],
-    "outliers": [
-     {
-      "title": "Why Does Music Give You Chills? The Neuroscience of Sound",
-      "channel": "Science To Save The World",
-      "views": 24927,
-      "subs": 5870,
-      "ratio": 4.2,
-      "age_days": 1821,
-      "seconds": 265,
-      "tags": [
-       "save the world",
-       "science to save the world",
-       "how to save the world",
-       "science save the planet",
-       "save the planet",
-       "how to save the earth"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "The Science of Goosebumps and Music Chills",
-      "channel": "AsapSCIENCE",
-      "views": 1977862,
-      "subs": 10800000,
-      "ratio": 0.2,
-      "age_days": 4999,
-      "seconds": 116,
-      "tags": [
-       "Science",
-       "Asap",
-       "AsapSCIENCE",
-       "Goosebumps",
-       "Chills",
-       "Frisson"
-      ]
-     },
-     {
-      "title": "Why Does Music Give Us Chills?",
-      "channel": "SciShow",
-      "views": 163233,
-      "subs": 8430000,
-      "ratio": 0.0,
-      "age_days": 3074,
-      "seconds": 188,
-      "tags": [
-       "SciShow",
-       "science",
-       "Hank",
-       "Green",
-       "education",
-       "learn"
-      ]
-     },
-     {
-      "title": "Frisson: Why music gives you chills – BBC REEL",
-      "channel": "BBC Global",
-      "views": 32249,
-      "subs": 818000,
-      "ratio": 0.0,
-      "age_days": 1414,
-      "seconds": 303,
-      "tags": [
-       "bbc",
-       "bbcreel",
-       "bbcnews",
-       "factual",
-       "features"
-      ]
-     },
-     {
-      "title": "Why Does Music Give You Chills? The Neuroscience of Sound",
-      "channel": "Science To Save The World",
-      "views": 24927,
-      "subs": 5870,
-      "ratio": 4.2,
-      "age_days": 1821,
-      "seconds": 265,
-      "tags": [
-       "save the world",
-       "science to save the world",
-       "how to save the world",
-       "science save the planet",
-       "save the planet",
-       "how to save the earth"
-      ]
-     },
-     {
-      "title": "Why Music Can Give You Chills & Goosebumps | Neurologist explains Frisson",
-      "channel": "Neurogal MD",
-      "views": 21153,
-      "subs": 138000,
-      "ratio": 0.2,
-      "age_days": 978,
-      "seconds": 621,
-      "tags": []
-     }
-    ]
-   }
-  },
-  "do bulls hate the colour red": {
-   "suggest": [
-    {
-     "phrase": "do bulls hate the color red",
-     "score": 19.5
-    },
-    {
-     "phrase": "bulls hate the color red",
-     "score": 9.17
-    },
-    {
-     "phrase": "why do bulls hate the colour red",
-     "score": 3.0
-    },
-    {
-     "phrase": "why do bulls hate the color red",
-     "score": 1.5
-    },
-    {
-     "phrase": "do bulls actually hate the color red",
-     "score": 1.0
-    },
-    {
-     "phrase": "do bulls really hate the color red",
-     "score": 1.0
-    },
-    {
-     "phrase": "why bulls hate the color red",
-     "score": 0.92
-    },
-    {
-     "phrase": "why does bulls hate the color red",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 394,
-    "share_shorts": 0.13,
-    "share_questions": 0.8,
-    "median_title_chars": 54,
-    "recurring_words": [
-     "bulls",
-     "hate",
-     "color",
-     "colour",
-     "they",
-     "really",
-     "myth"
-    ],
-    "common_tags": [
-     "conspiracy theories",
-     "internet rumours",
-     "mythbusters",
-     "mythbusters episodes",
-     "mythbusters tv show",
-     "why do bulls hate the color red",
-     "bull"
-    ],
-    "outliers": [
-     {
-      "title": "Why do bulls hate the color red? Do they really see the red flag color?",
-      "channel": "The Animal Planet",
-      "views": 30201,
-      "subs": 628,
-      "ratio": 30.2,
-      "age_days": 2109,
-      "seconds": 150,
-      "tags": [
-       "why do bulls hate the color red",
-       "Bulls",
-       "bull",
-       "toro",
-       "toros",
-       "bull wild"
-      ]
-     },
-     {
-      "title": "Do Bulls Hate Red?",
-      "channel": "Instantly Smarter",
-      "views": 11162,
-      "subs": 630,
-      "ratio": 11.2,
-      "age_days": 3158,
-      "seconds": 11,
-      "tags": [
-       "red\nmyth\nbulls\nSpain\nhate\nmad\nraging bulls\nOWW\nbulls hate red\nConquistador\nbull fighting\ncrazy bull",
-       "#Shorts"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Why Do Bulls Hate The Colour Red? | MythBusters | Season 4 Episode 18 | Full Episode",
-      "channel": "MythBusters",
-      "views": 180467,
-      "subs": 840000,
-      "ratio": 0.2,
-      "age_days": 773,
-      "seconds": 2930,
-      "tags": [
-       "conspiracy theories",
-       "fact or fiction",
-       "internet rumours",
-       "mythbusters",
-       "mythbusters episodes",
-       "mythbusters tv show"
-      ]
-     },
-     {
-      "title": "Why Bullfighter Capes Are Red",
-      "channel": "Insider",
-      "views": 83814,
-      "subs": 9640000,
-      "ratio": 0.0,
-      "age_days": 2998,
-      "seconds": 86,
-      "tags": [
-       "INSIDER",
-       "bullfight",
-       "bullfighting",
-       "bullfighter",
-       "matador",
-       "bull"
-      ]
-     },
-     {
-      "title": "Why Do Bulls Hate The Color Red? 🐂🔴 | 🔍 Wolfoo Explore  - Animals | Educational Videos for Kids",
-      "channel": "Wolfoo Explore",
-      "views": 59846,
-      "subs": 67400,
-      "ratio": 0.9,
-      "age_days": 104,
-      "seconds": 685,
-      "tags": []
-     },
-     {
-      "title": "FACT OR MYTH: Bulls Hate Red?",
-      "channel": "Facts.",
-      "views": 43446,
-      "subs": 1860000,
-      "ratio": 0.0,
-      "age_days": 1727,
-      "seconds": 64,
-      "tags": [
-       "facts",
-       "myth",
-       "urban myth",
-       "fact or myth",
-       "bulls hate red",
-       "corrida"
-      ]
-     },
-     {
-      "title": "Why do bulls hate the color red? Do they really see the red flag color?",
-      "channel": "The Animal Planet",
-      "views": 30201,
-      "subs": 628,
-      "ratio": 30.2,
-      "age_days": 2109,
-      "seconds": 150,
-      "tags": [
-       "why do bulls hate the color red",
-       "Bulls",
-       "bull",
-       "toro",
-       "toros",
-       "bull wild"
-      ]
-     }
-    ]
-   }
-  },
-  "why do i get chills listening to music": {
-   "suggest": [
-    {
-     "phrase": "why do i get chills when i listen to music",
-     "score": 25.0
-    },
-    {
-     "phrase": "why do i get goosebumps when i listen to music",
-     "score": 1.5
-    },
-    {
-     "phrase": "why do we get chills when we listen to music",
-     "score": 0.67
+     "phrase": "blue sky on mars",
+     "score": 4.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 13,
-    "median_seconds": 427,
+    "median_seconds": 457,
     "share_shorts": 0.0,
-    "share_questions": 0.46,
-    "median_title_chars": 57,
+    "share_questions": 0.85,
+    "median_title_chars": 46,
     "recurring_words": [
-     "chills",
-     "music",
-     "give",
-     "goosebumps",
-     "does",
-     "gives",
-     "some"
+     "blue",
+     "mars",
+     "sunset",
+     "sunsets",
+     "science",
+     "backwards"
     ],
     "common_tags": [
-     "frisson",
-     "music goosebumps",
-     "music chills",
-     "goosebumps from music",
-     "science",
-     "goosebumps",
-     "musical chills",
-     "why music gives you chills"
+     "rayleigh scattering",
+     "why is the sky blue",
+     "why are sunsets red",
+     "science explained",
+     "mars sunset",
+     "curiosity rover sunset",
+     "mie scattering",
+     "mars blue sunset"
+    ],
+    "outliers": [],
+    "top_by_views": [
+     {
+      "title": "Why Is the Sky Blue? ☀️💙 And Why Is Mars Red? | Fun Light Science for Kids #scienceforkids #skyblue",
+      "channel": "Young Scientist",
+      "views": 119,
+      "subs": 435,
+      "ratio": 0.1,
+      "age_days": 102,
+      "seconds": 556,
+      "tags": [
+       "sky",
+       "blue",
+       "sunlight",
+       "scattering",
+       "atmosphere",
+       "mars"
+      ]
+     },
+     {
+      "title": "Why Is the Sunset Blue on Mars? The Science of Mars' Backwards Sky Colors",
+      "channel": "Your Curiosities",
+      "views": 35,
+      "subs": 19,
+      "ratio": 0.0,
+      "age_days": 28,
+      "seconds": 628,
+      "tags": [
+       "Mars sky",
+       "Mars sunset",
+       "Martian dust",
+       "Mie scattering",
+       "NASA",
+       "Rayleigh scattering"
+      ]
+     },
+     {
+      "title": "Why Is the Sky Blue? | The Science Explained",
+      "channel": "Ask olive",
+      "views": 12,
+      "subs": 8,
+      "ratio": 0.0,
+      "age_days": 3,
+      "seconds": 457,
+      "tags": [
+       "why is the sky blue",
+       "rayleigh scattering",
+       "science explained",
+       "why is the sky blue for kids",
+       "blue sky",
+       "sunsets explained"
+      ]
+     },
+     {
+      "title": "Why Is the Sky Blue — and Not Purple?",
+      "channel": "Whyverse",
+      "views": 6,
+      "subs": 1,
+      "ratio": 0.0,
+      "age_days": 5,
+      "seconds": 201,
+      "tags": [
+       "why is the sky blue",
+       "why is the sky not purple",
+       "rayleigh scattering",
+       "light scattering explained",
+       "why are sunsets red",
+       "why are clouds white"
+      ]
+     },
+     {
+      "title": "Explaning the Sunset Theory On Mars are actually Blue",
+      "channel": "SpaceShipGirl",
+      "views": 4,
+      "subs": 11,
+      "ratio": 0.0,
+      "age_days": 24,
+      "seconds": 418,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "why is the sky on mars red": {
+   "suggest": [
+    {
+     "phrase": "mars red sky hovering satellites",
+     "score": 17.25
+    },
+    {
+     "phrase": "mars red sky live",
+     "score": 16.33
+    },
+    {
+     "phrase": "the sky on mars",
+     "score": 4.92
+    },
+    {
+     "phrase": "mars before it was red",
+     "score": 1.25
+    },
+    {
+     "phrase": "is there air on mars",
+     "score": 1.0
+    },
+    {
+     "phrase": "mars red sky collector",
+     "score": 1.0
+    },
+    {
+     "phrase": "what happened to the water on mars",
+     "score": 0.5
+    },
+    {
+     "phrase": "is mars really red",
+     "score": 0.5
+    },
+    {
+     "phrase": "the martian life on mars",
+     "score": 0.33
+    },
+    {
+     "phrase": "is there life in mars planet",
+     "score": 0.33
+    },
+    {
+     "phrase": "mars is the red planet",
+     "score": 0.25
+    },
+    {
+     "phrase": "mars red sky interview",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 14,
+    "median_seconds": 377,
+    "share_shorts": 0.0,
+    "share_questions": 0.79,
+    "median_title_chars": 41,
+    "recurring_words": [
+     "mars",
+     "rusty",
+     "live"
+    ],
+    "common_tags": [
+     "mars",
+     "rust",
+     "iron oxide",
+     "why is mars red",
+     "curiosity rover",
+     "red planet",
+     "mars dust"
     ],
     "outliers": [
      {
-      "title": "Why Does Music Give You Chills? The Neuroscience of Sound",
-      "channel": "Science To Save The World",
-      "views": 24927,
-      "subs": 5870,
-      "ratio": 4.2,
-      "age_days": 1821,
-      "seconds": 265,
+      "title": "MARS RED SKY - Strong Reflection - OFFICIAL",
+      "channel": "MARS RED SKY",
+      "views": 330917,
+      "subs": 14100,
+      "ratio": 23.5,
+      "age_days": 6090,
+      "seconds": 347,
       "tags": [
-       "save the world",
-       "science to save the world",
-       "how to save the world",
-       "science save the planet",
-       "save the planet",
-       "how to save the earth"
+       "bardenas",
+       "strong reflection",
+       "mars red sky",
+       "stoner rock",
+       "fuzz",
+       "psychedelic rock"
+      ]
+     },
+     {
+      "title": "Why is Mars Red?",
+      "channel": "Concerning Facts",
+      "views": 16035,
+      "subs": 1440,
+      "ratio": 11.1,
+      "age_days": 3116,
+      "seconds": 101,
+      "tags": [
+       "MARS",
+       "RUSTY MARS",
+       "RUST",
+       "WHY IS MARS RED",
+       "SCIENCE OF MARS",
+       "RACE TO MARS"
+      ]
+     },
+     {
+      "title": "MARS RED SKY - Live at Rock In Bourlon 2023",
+      "channel": "Rock In Bourlon",
+      "views": 16395,
+      "subs": 6410,
+      "ratio": 2.6,
+      "age_days": 1115,
+      "seconds": 3190,
+      "tags": []
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "MARS RED SKY - Strong Reflection - OFFICIAL",
+      "channel": "MARS RED SKY",
+      "views": 330917,
+      "subs": 14100,
+      "ratio": 23.5,
+      "age_days": 6090,
+      "seconds": 347,
+      "tags": [
+       "bardenas",
+       "strong reflection",
+       "mars red sky",
+       "stoner rock",
+       "fuzz",
+       "psychedelic rock"
+      ]
+     },
+     {
+      "title": "Why Is Mars Red?",
+      "channel": "Fraser Cain",
+      "views": 36459,
+      "subs": 497000,
+      "ratio": 0.1,
+      "age_days": 4793,
+      "seconds": 196,
+      "tags": [
+       "universe today",
+       "fraser cain",
+       "Mars",
+       "God of War",
+       "rust",
+       "iron oxide"
+      ]
+     },
+     {
+      "title": "MARS RED SKY - Live at Rock In Bourlon 2023",
+      "channel": "Rock In Bourlon",
+      "views": 16395,
+      "subs": 6410,
+      "ratio": 2.6,
+      "age_days": 1115,
+      "seconds": 3190,
+      "tags": []
+     },
+     {
+      "title": "Why is Mars Red?",
+      "channel": "Concerning Facts",
+      "views": 16035,
+      "subs": 1440,
+      "ratio": 11.1,
+      "age_days": 3116,
+      "seconds": 101,
+      "tags": [
+       "MARS",
+       "RUSTY MARS",
+       "RUST",
+       "WHY IS MARS RED",
+       "SCIENCE OF MARS",
+       "RACE TO MARS"
+      ]
+     },
+     {
+      "title": "MARS RED SKY LIVE - Live @ HELLFEST 2025",
+      "channel": "Hellfest Open Air Festival",
+      "views": 12809,
+      "subs": 110000,
+      "ratio": 0.1,
+      "age_days": 410,
+      "seconds": 2634,
+      "tags": [
+       "hellfest",
+       "helfest"
+      ]
+     }
+    ]
+   }
+  },
+  "why cant you remember being a baby": {
+   "suggest": [
+    {
+     "phrase": "why can't you remember being a baby",
+     "score": 18.5
+    },
+    {
+     "phrase": "why don't you remember being a baby",
+     "score": 10.0
+    },
+    {
+     "phrase": "why you can't remember being a baby",
+     "score": 5.0
+    },
+    {
+     "phrase": "why can't i remember being a baby",
+     "score": 3.0
+    },
+    {
+     "phrase": "the creepy reason you can't remember being a baby",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 741,
+    "share_shorts": 0.0,
+    "share_questions": 0.6,
+    "median_title_chars": 36,
+    "recurring_words": [
+     "remember",
+     "being",
+     "baby",
+     "can't"
+    ],
+    "common_tags": [
+     "infantile amnesia",
+     "childhood amnesia",
+     "baby memories",
+     "science",
+     "why cant i remember being a baby",
+     "neuroscience",
+     "why cant we remember being babies",
+     "#memory"
+    ],
+    "outliers": [
+     {
+      "title": "Why You Can't Remember Being a Baby",
+      "channel": "Zenn",
+      "views": 1895527,
+      "subs": 201000,
+      "ratio": 9.4,
+      "age_days": 246,
+      "seconds": 414,
+      "tags": [
+       "infantile amnesia",
+       "why cant i remember being a baby",
+       "earliest memories",
+       "psychology of memory",
+       "neuroscience",
+       "how the brain develops"
+      ]
+     },
+     {
+      "title": "Why Can’t You Remember Being a Baby?",
+      "channel": "Mogo",
+      "views": 13425,
+      "subs": 3020,
+      "ratio": 4.4,
+      "age_days": 133,
+      "seconds": 1346,
+      "tags": [
+       "infantile amnesia",
+       "childhood amnesia",
+       "baby memories",
+       "early childhood memory",
+       "why babies forget",
+       "memory development"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "The Science of Goosebumps and Music Chills",
-      "channel": "AsapSCIENCE",
-      "views": 1977866,
-      "subs": 10800000,
-      "ratio": 0.2,
-      "age_days": 4999,
-      "seconds": 116,
+      "title": "Why You Can't Remember Being a Baby",
+      "channel": "Zenn",
+      "views": 1895527,
+      "subs": 201000,
+      "ratio": 9.4,
+      "age_days": 246,
+      "seconds": 414,
       "tags": [
-       "Science",
-       "Asap",
-       "AsapSCIENCE",
-       "Goosebumps",
-       "Chills",
-       "Frisson"
+       "infantile amnesia",
+       "why cant i remember being a baby",
+       "earliest memories",
+       "psychology of memory",
+       "neuroscience",
+       "how the brain develops"
       ]
      },
      {
-      "title": "Why Does Music Give Us Chills?",
-      "channel": "SciShow",
-      "views": 163233,
-      "subs": 8430000,
+      "title": "Why Can't You Remember Being a Baby?",
+      "channel": "Thoughty2",
+      "views": 1259381,
+      "subs": 5700000,
+      "ratio": 0.2,
+      "age_days": 4072,
+      "seconds": 494,
+      "tags": [
+       "Thoughty2",
+       "Facts",
+       "Interesting Facts",
+       "Fun Facts",
+       "Amazing Facts",
+       "list"
+      ]
+     },
+     {
+      "title": "Why Your Brain Purposefully ERASED Your Childhood.",
+      "channel": "The Infographics Show",
+      "views": 704343,
+      "subs": 15500000,
       "ratio": 0.0,
-      "age_days": 3074,
-      "seconds": 188,
+      "age_days": 167,
+      "seconds": 1044,
+      "tags": []
+     },
+     {
+      "title": "Why Can't You Remember Being a Baby?",
+      "channel": "SciShow",
+      "views": 659982,
+      "subs": 8420000,
+      "ratio": 0.1,
+      "age_days": 3917,
+      "seconds": 163,
       "tags": [
        "SciShow",
        "science",
        "Hank",
        "Green",
-       "education",
-       "learn"
+       "Remember",
+       "Babies"
       ]
      },
      {
-      "title": "Why Does Music Give You Chills? The Neuroscience of Sound",
-      "channel": "Science To Save The World",
-      "views": 24927,
-      "subs": 5870,
-      "ratio": 4.2,
-      "age_days": 1821,
-      "seconds": 265,
+      "title": "Why Can’t You Remember Being a Baby?",
+      "channel": "Mogo",
+      "views": 13425,
+      "subs": 3020,
+      "ratio": 4.4,
+      "age_days": 133,
+      "seconds": 1346,
       "tags": [
-       "save the world",
-       "science to save the world",
-       "how to save the world",
-       "science save the planet",
-       "save the planet",
-       "how to save the earth"
+       "infantile amnesia",
+       "childhood amnesia",
+       "baby memories",
+       "early childhood memory",
+       "why babies forget",
+       "memory development"
+      ]
+     }
+    ]
+   }
+  },
+  "why do we forget our early childhood": {
+   "suggest": [
+    {
+     "phrase": "why do we forget our childhood",
+     "score": 18.5
+    },
+    {
+     "phrase": "why do i not remember my childhood",
+     "score": 15.5
+    },
+    {
+     "phrase": "why do we forget memories",
+     "score": 3.67
+    },
+    {
+     "phrase": "why do we forget things",
+     "score": 1.67
+    },
+    {
+     "phrase": "why do we forget dreams",
+     "score": 1.08
+    },
+    {
+     "phrase": "why i don't remember my childhood",
+     "score": 1.0
+    },
+    {
+     "phrase": "is it normal to not remember your childhood",
+     "score": 0.67
+    },
+    {
+     "phrase": "why i can't remember my childhood",
+     "score": 0.67
+    },
+    {
+     "phrase": "why do we cry book",
+     "score": 0.25
+    },
+    {
+     "phrase": "why we forget our childhood memories",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 270,
+    "share_shorts": 0.0,
+    "share_questions": 0.47,
+    "median_title_chars": 45,
+    "recurring_words": [
+     "remember",
+     "childhood",
+     "your",
+     "can't",
+     "early",
+     "memories",
+     "being",
+     "baby"
+    ],
+    "common_tags": [
+     "childhood amnesia",
+     "why can't i remember my childhood",
+     "childhood trauma",
+     "infantile amnesia",
+     "childhood memory",
+     "childhood memories",
+     "why can't i remember being a baby"
+    ],
+    "outliers": [
+     {
+      "title": "Why You Can't Remember Being a Baby",
+      "channel": "Zenn",
+      "views": 1895527,
+      "subs": 201000,
+      "ratio": 9.4,
+      "age_days": 246,
+      "seconds": 414,
+      "tags": [
+       "infantile amnesia",
+       "why cant i remember being a baby",
+       "earliest memories",
+       "psychology of memory",
+       "neuroscience",
+       "how the brain develops"
       ]
      },
      {
-      "title": "Why Music Can Give You Chills & Goosebumps | Neurologist explains Frisson",
-      "channel": "Neurogal MD",
-      "views": 21153,
-      "subs": 138000,
-      "ratio": 0.2,
-      "age_days": 978,
-      "seconds": 621,
-      "tags": []
+      "title": "Why Did Your Baby Memories Disappear?",
+      "channel": "Mack",
+      "views": 370296,
+      "subs": 96500,
+      "ratio": 3.8,
+      "age_days": 173,
+      "seconds": 1279,
+      "tags": [
+       "childhood amnesia",
+       "why we forget baby memories",
+       "infantile amnesia explained",
+       "why can't I remember being a baby",
+       "early childhood memory loss",
+       "science of memory"
+      ]
      },
      {
-      "title": "Why Some Songs Give You Chills (And Others Don't)",
-      "channel": "Growledge",
-      "views": 1699,
-      "subs": 13,
-      "ratio": 1.7,
-      "age_days": 13,
-      "seconds": 268,
+      "title": "Why You Can't Remember Your Childhood (The Psychology Explained)",
+      "channel": "UN FELT",
+      "views": 129775,
+      "subs": 49900,
+      "ratio": 2.6,
+      "age_days": 336,
+      "seconds": 909,
+      "tags": [
+       "can't remember childhood",
+       "childhood memory loss",
+       "dissociative amnesia",
+       "repressed memories",
+       "childhood trauma",
+       "why can't I remember my childhood"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "How memories form and how we lose them - Catharine Young",
+      "channel": "TED-Ed",
+      "views": 3284915,
+      "subs": 23000000,
+      "ratio": 0.1,
+      "age_days": 4090,
+      "seconds": 260,
+      "tags": [
+       "Catharine Young",
+       "Patrick Smith",
+       "TED",
+       "TED-Ed",
+       "TED Education",
+       "TEDx"
+      ]
+     },
+     {
+      "title": "Why You Can't Remember Being a Baby",
+      "channel": "Zenn",
+      "views": 1895527,
+      "subs": 201000,
+      "ratio": 9.4,
+      "age_days": 246,
+      "seconds": 414,
+      "tags": [
+       "infantile amnesia",
+       "why cant i remember being a baby",
+       "earliest memories",
+       "psychology of memory",
+       "neuroscience",
+       "how the brain develops"
+      ]
+     },
+     {
+      "title": "When You Can't Remember Childhood Trauma",
+      "channel": "Patrick Teahan ",
+      "views": 1503382,
+      "subs": 840000,
+      "ratio": 1.8,
+      "age_days": 1840,
+      "seconds": 1419,
+      "tags": [
+       "psychology",
+       "health and wellness",
+       "childhood",
+       "family",
+       "ptsd",
+       "childhood trauma"
+      ]
+     },
+     {
+      "title": "Why Can't We Remember Being Babies?",
+      "channel": "Seeker",
+      "views": 1091640,
+      "subs": 4980000,
+      "ratio": 0.2,
+      "age_days": 4969,
+      "seconds": 163,
+      "tags": [
+       "how early do children remember",
+       "remember being born",
+       "memory",
+       "baby memory",
+       "circumcision",
+       "baby brain"
+      ]
+     },
+     {
+      "title": "Why Your Brain Purposefully ERASED Your Childhood.",
+      "channel": "The Infographics Show",
+      "views": 704343,
+      "subs": 15500000,
+      "ratio": 0.0,
+      "age_days": 167,
+      "seconds": 1044,
       "tags": []
      }
     ]
