@@ -1,0 +1,281 @@
+{
+  "niche": "Space & Universe",
+  "topic": "Why is the sky blue on Earth but butterscotch on Mars?",
+  "research_summary": "Candidates: (1) Why is the sky blue on Earth but butterscotch on Mars - Part 3 of the Sky mysteries series (sunset 3 Dec, green flash 4 Dec), space+nature slot 81; (2) Why are some sunsets purple 62; (3) Why does the Sun look squashed 60. Titles: 'Why Mars Has a Butterscotch Sky (and Blue Sunsets)' 44/50; 'Blue Sky on Earth, Butterscotch on Mars' 40; 'The Colour of the Martian Sky' 34. Thumbnails: two planets, blue and butterscotch, big question mark. Hooks: A) 'On Earth the sky is blue. On Mars it is butterscotch. Why the difference?' (pick: a contrast the viewer can picture) B) 'Mars has blue sunsets.' C) 'The Martian sky is rusty.' Loops: primary = why the two skies differ; micro = what scatters blue, what fills Mars' sky; reversal = Mars' dust turns the day red but the sunset blue; payoff = sunsets flip. Self-score 12/14. Claims: Earth's sky is blue because air molecules scatter short blue wavelengths in all directions (Rayleigh scattering; NASA, Britannica) VERIFIED. Mars has a very thin atmosphere so little molecular scattering; its daytime sky is dusty butterscotch/tan from fine rust-coloured (iron oxide) dust (NASA Mars exploration pages; NASA SVS 'Curiosity sees blue sunset') VERIFIED. Mars' sunsets look blue because the dust scatters blue light forward, close to the Sun's direction (NASA/JPL; Mark Lemmon, Texas A&M) VERIFIED. Sources differ on whether the dust mainly absorbs blue or scatters red, so the script says 'soaks up blue and scatters red' as the common account PARTIALLY VERIFIED. Gap: seo-research 5 Dec: best autocomplete phrase 'blue sky on mars' (4.5) is the first tag; the exact title phrase has no autocomplete data; competing videos show rover panoramas without the why, this explains both skies and the sunset flip. Channel check: 2026-12-05 (channel_trends, YouTube Analytics 28 d): 48 subscribers, Shorts 3,046 views / 39.4 % viewed, long-form 145 views / 17.8 % viewed, 1.01 subscribers per 1,000 views; top: Hindi GPS Short 912 views. Changes made because of it: followed the recommended slots (space+nature, mind+body) and the Saturday line-art explore slot. Learning applied: a contrast hook the viewer can picture, payoff early, series promise in the first 20 s, question-led title (question/why 1.13x), questions every 2-3 scenes. Hooks: three variants A/B/C, pick A. Loops: primary open loop = why the skies differ; reversal = the dust flips the sunset colour; payoff = Mars blue, Earth red. Growth: lever = series continuity (Sky mysteries, returning viewers) with a comment prompt; policy check = settled planetary science, two sources per claim, no advice.",
+  "mood": "mysterious",
+  "cluster": "Sky mysteries",
+  "follow_ups": [
+    "Why are some sunsets purple?",
+    "Why does the Sun look squashed at sunset?",
+    "Why is space black if the Sun is so bright?"
+  ],
+  "gate_score": 81,
+  "format_test": "",
+  "english": {
+    "title": "Why Mars Has a Butterscotch Sky (and Blue Sunsets)",
+    "description": "Earth's sky is blue, Mars' sky is butterscotch, and its sunsets are blue. See how air and dust change the colour. Part of our Sky mysteries series. #Shorts #Mars #Science",
+    "tags": [
+      "blue sky on mars",
+      "why is the sky blue on earth but butterscotch on mars",
+      "why is the sky on mars red",
+      "mars sky color",
+      "blue sunset on mars",
+      "sky mysteries",
+      "space facts"
+    ],
+    "hook_text": "Blue sky, butterscotch sky",
+    "thumbnail_text": "Mars sky?",
+    "thumbnail_question": "Why different?",
+    "next_video": "Why are some sunsets purple?",
+    "pinned_comment": "Would you rather watch an Earth sunset or a Mars sunset?",
+    "scenes": [
+      {
+        "text": "On Earth the sky is blue. On Mars it's butterscotch. Why the difference?",
+        "keyword": "butterscotch",
+        "graphic": {
+          "kind": "myth",
+          "headline": "Two skies",
+          "caption": "",
+          "items": [
+            "Earth blue",
+            "Mars butterscotch"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "In this video you'll see what makes our sky blue and why Mars turns it rusty. Follow for more sky mysteries.",
+        "keyword": "rusty",
+        "graphic": {
+          "kind": "steps",
+          "headline": "The plan",
+          "caption": "",
+          "items": [
+            "Earth's blue",
+            "Mars' dust",
+            "Sunsets flip"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "On Earth, air molecules scatter short blue light in every direction, so the whole sky glows blue.",
+        "keyword": "scatter",
+        "graphic": {
+          "kind": "flow",
+          "headline": "Air scatters blue",
+          "caption": "",
+          "items": [
+            "Sunlight",
+            "Air molecules",
+            "Blue everywhere"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Where did the blue go? Mars has very thin air, so little blue scatters. What fills its sky is dust.",
+        "keyword": "thin",
+        "graphic": {
+          "kind": "compare",
+          "headline": "Thin air",
+          "caption": "",
+          "items": [
+            "Earth: packed air",
+            "Mars: almost empty"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Martian dust is rich in rusty iron oxide. It soaks up blue and scatters red, so the sky looks butterscotch.",
+        "keyword": "rusty",
+        "graphic": {
+          "kind": "build",
+          "headline": "Rusty dust",
+          "caption": "",
+          "items": [
+            "Blue soaked up",
+            "Red scattered",
+            "Butterscotch sky"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "Sunsets flip the colours. Dust bends blue light forward, so the sky around the setting Sun glows blue.",
+        "keyword": "flip",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "Sunsets flip",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "So Mars has blue sunsets and Earth has red ones. Which would you rather watch?",
+        "keyword": "watch",
+        "graphic": {
+          "kind": "chat",
+          "headline": "Your pick",
+          "caption": "",
+          "items": [
+            "Which sunset?",
+            "Tell us below"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "answer_scene": 0,
+    "animation_pack": "mars_sky_chalk"
+  },
+  "hindi": {
+    "title": "मंगल का आसमान बटरस्कॉच और सूर्यास्त नीला क्यों?",
+    "description": "पृथ्वी का आसमान नीला है, मंगल का बटरस्कॉच, और वहाँ का सूर्यास्त नीला। जानिए हवा और धूल रंग कैसे बदलती हैं। हमारी आसमानी राज़ सीरीज़ का हिस्सा। #Shorts #मंगल #विज्ञान",
+    "tags": [
+      "मंगल का आसमान",
+      "why is the sky blue on earth but butterscotch on mars",
+      "मंगल पर नीला सूर्यास्त",
+      "आसमान का रंग",
+      "आसमानी राज़",
+      "अंतरिक्ष तथ्य"
+    ],
+    "hook_text": "दो रंग के आसमान",
+    "thumbnail_text": "मंगल का आसमान?",
+    "thumbnail_question": "फ़र्क़ क्यों?",
+    "next_video": "कुछ सूर्यास्त बैंगनी क्यों होते हैं?",
+    "pinned_comment": "आप पृथ्वी का सूर्यास्त देखेंगे या मंगल का?",
+    "scenes": [
+      {
+        "text": "पृथ्वी का आसमान नीला है, पर मंगल का बटरस्कॉच। ऐसा फ़र्क़ क्यों?",
+        "keyword": "फ़र्क़",
+        "graphic": {
+          "kind": "myth",
+          "headline": "दो आसमान",
+          "caption": "",
+          "items": [
+            "पृथ्वी नीली",
+            "मंगल बटरस्कॉच"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "इस वीडियो में आप देखेंगे आसमान नीला क्यों है और मंगल का जंग जैसा क्यों। आसमानी राज़ के लिए फ़ॉलो करें।",
+        "keyword": "जंग",
+        "graphic": {
+          "kind": "steps",
+          "headline": "आज की बात",
+          "caption": "",
+          "items": [
+            "पृथ्वी का नीला",
+            "मंगल की धूल",
+            "उलटे सूर्यास्त"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "पृथ्वी पर हवा के कण छोटी नीली रोशनी हर तरफ़ बिखेरते हैं, इसलिए पूरा आसमान नीला दिखता है।",
+        "keyword": "बिखेरते",
+        "graphic": {
+          "kind": "flow",
+          "headline": "हवा नीला बिखेरती है",
+          "caption": "",
+          "items": [
+            "धूप",
+            "हवा के कण",
+            "हर तरफ़ नीला"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "नीला कहाँ गया? मंगल की हवा बहुत पतली है, इसलिए नीला कम बिखरता है। आसमान में धूल भरी रहती है।",
+        "keyword": "पतली",
+        "graphic": {
+          "kind": "compare",
+          "headline": "पतली हवा",
+          "caption": "",
+          "items": [
+            "पृथ्वी: भरी हवा",
+            "मंगल: लगभग ख़ाली"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "मंगल की धूल में जंग जैसा लोहा है। वह नीला सोखती, लाल बिखेरती है, इसलिए आसमान बटरस्कॉच दिखता है।",
+        "keyword": "जंग",
+        "graphic": {
+          "kind": "build",
+          "headline": "जंग जैसी धूल",
+          "caption": "",
+          "items": [
+            "नीला सोखा",
+            "लाल बिखरा",
+            "बटरस्कॉच आसमान"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "सूर्यास्त में रंग उलट जाते हैं। धूल नीली रोशनी को आगे मोड़ती है, इसलिए डूबते सूरज के पास आसमान नीला चमकता है।",
+        "keyword": "उलट",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "उलटे सूर्यास्त",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      },
+      {
+        "text": "यानी मंगल का सूर्यास्त नीला, पृथ्वी का लाल। आप कौन सा देखेंगे?",
+        "keyword": "देखेंगे",
+        "graphic": {
+          "kind": "chat",
+          "headline": "आपकी पसंद",
+          "caption": "",
+          "items": [
+            "कौन सा सूर्यास्त?",
+            "नीचे बताइए"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null
+        }
+      }
+    ],
+    "answer_scene": 0,
+    "animation_pack": "mars_sky_chalk"
+  }
+}
