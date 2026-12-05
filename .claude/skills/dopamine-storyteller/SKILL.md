@@ -83,3 +83,12 @@ Hook image / Primary loop / Micro-loop cadence / Reversal fairness / Specificity
 
 ### 9. Safety (always wins)
 Horror: invented, bloodless, no child in danger, no real person/brand/place, labelled fiction. Explainers: two sources per claim, no medical/finance/legal advice. Dopamine craft never justifies a false claim, a misleading title or a fake cliffhanger the video does not pay off (clickbait without payoff is a policy and retention risk).
+
+## Daily viral input (owner request, 5 Dec 2026; `python3 -m shorts.viral summary`, also in `python3 -m shorts.runbrief`)
+Before writing hooks, read the day's viral digest (the Shorts getting views in the last 7 days in our families, English and Hindi) and the standing patterns in `strategy/learnings.md` Rule 9. Use it to shape, never to copy:
+- **Hook type and title shape**: the viewer's own experience as a question ("Why do you ... ?"), the object or sensation in the first words; take the opener words that recur in the digest.
+- **Length and pace**: aim the answer before second 22; the digest's median length is a hint, our own control rule (learnings Rule 1) stays until the curiosity test decides.
+- **Share trigger**: name one person in the last content scene or the pinned comment ("Send this to the friend who ...").
+- Record it in the plan: `Viral:` line in `research_summary` = the pattern used (title shape, hook type, length) and which leader shape you deliberately did NOT copy. Never reuse a leader's title, script or sentence: topics are free, wording and pictures are ours.
+- If the digest says NOT AVAILABLE, write `Viral: NOT AVAILABLE (<reason>)` and use Rule 9 only.
+

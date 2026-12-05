@@ -12,6 +12,7 @@ reason in `Growth:` (a timely hook, a series follow-up). **Part 2 candidates** (
 language, length and title-shape lines: write the hook and title in the shapes that score, and keep Hindi/English parity (both languages are always produced).
 
 ## 2. Research (only what the dossier lacks)
+**Viral Shorts first (rule 34):** the brief's "Viral Shorts (last 7 days)" block lists what is getting views right now in English and Hindi (refreshed daily at 02:25 UTC by `viral-research.yml`, free). Choose and package the day's topics with it (title shape, hook type, length, share trigger; `strategy/learnings.md` Rule 9) and record a `Viral:` line in every `research_summary`. If it says NOT AVAILABLE, write `Viral: NOT AVAILABLE (<reason>)`; never invent numbers. To refresh by hand: dispatch `viral-research.yml`.
 Web-search the facts; Claims table (two sources per number, status VERIFIED / PARTIALLY VERIFIED / FICTIONAL ASSUMPTION / UNVERIFIED), Gap line. SEO: dispatch `seo-research.yml` (queries separated by `|`, phrased as a viewer types; a second run `hl=hi gl=IN`), `git pull`,
 read `data/seo/latest.json` (best autocomplete phrase -> title + first tag; outliers -> copy hooks and length, not wording).
 
