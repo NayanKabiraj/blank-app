@@ -1,0 +1,16 @@
+{
+  "_note": "Channels watched by the daily viral research (shorts/viral.py channel watch): what their newest videos are about and which are taking off, as TOPIC and PACKAGING signals only. Never copy a title, script or picture. Handles are tried in order; an unresolved handle is reported, not hidden. Official Data API only (about 3 quota units per channel).",
+  "exclude_title_words": ["election", "modi", "bjp", "congress", "rahul", "kejriwal", "party", "vote", "hindu", "muslim", "war", "attack", "israel", "palestine", "pakistan", "protest", "caste", "reservation", "scam", "exposed"],
+  "channels": [
+    {"name": "StudyIQ IAS", "kind": "study", "handles": ["@StudyIQIAS", "@StudyIQ", "@StudyIQEducationLtd"]},
+    {"name": "Khan GS Research Centre (Khan Sir)", "kind": "study", "handles": ["@KhanGSResearchCentre", "@KhanSirPatna"]},
+    {"name": "Physics Wallah", "kind": "study", "handles": ["@PhysicsWallah"]},
+    {"name": "Drishti IAS", "kind": "study", "handles": ["@DrishtiIASvideos", "@drishtiias"]},
+    {"name": "Vigyan Recharge", "kind": "science-hi", "handles": ["@VigyanRecharge"]},
+    {"name": "Gyrus Sulcus", "kind": "science-hi", "handles": ["@GyrusSulcus"]},
+    {"name": "Dhruv Rathee (non-political videos only)", "kind": "explainer", "handles": ["@dhruvrathee"]},
+    {"name": "Veritasium", "kind": "science-en", "handles": ["@veritasium"]},
+    {"name": "Kurzgesagt", "kind": "science-en", "handles": ["@kurzgesagt"]},
+    {"name": "Zack D. Films", "kind": "shorts-viral", "handles": ["@ZackDFilms"]}
+  ]
+}
