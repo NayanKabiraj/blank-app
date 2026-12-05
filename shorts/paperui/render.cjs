@@ -14,7 +14,7 @@ const FPS = cfg.fps || 30;
 const VW = cfg.width || 1080, VH = cfg.height || 1920;
 const ROOT = __dirname;
 const LABEL = path.basename(ROOT);
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.txt': 'text/plain', '.woff2': 'font/woff2', '.otf': 'font/otf' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.txt': 'text/plain', '.woff2': 'font/woff2', '.otf': 'font/otf', '.json': 'application/json' };
 
 const server = http.createServer((req, res) => {
   const file = path.join(ROOT, decodeURIComponent(req.url.split('?')[0]));

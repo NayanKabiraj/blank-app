@@ -28,7 +28,7 @@ def make_spec(scenes, timeline, total: float, lang: str, layout: str, fps: int, 
         else:
             kind, head, cap, items, values, prop, ans = g.kind, g.headline, g.caption, list(g.items), list(g.values), g.prop, g.answer
         out.append({"start": round(s, 3), "end": round(e, 3), "text": text, "kind": kind, "headline": head, "caption": cap, "items": items, "values": values,
-                    "prop": prop, "answer": ans, "keyword": "" if last else (sc.keyword or ""), "outro": last, "chapter": (chapter_of or {}).get(i, "")})
+                    "prop": prop, "answer": ans, "source": "" if last or g is None else (g.source or ""), "keyword": "" if last else (sc.keyword or ""), "outro": last, "chapter": (chapter_of or {}).get(i, "")})
     w, h = (1920, 1080) if layout == "landscape" else (1080, 1920)
     return {"width": w, "height": h, "fps": fps, "total": round(total, 3), "lang": lang, "layout": layout, "scenes": out, "workers": 3}
 

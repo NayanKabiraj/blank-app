@@ -20,8 +20,8 @@ def test_layouts():
 def test_every_plan_graphic_kind_has_a_renderer():
     pytest.importorskip("manim")
     from generated_animations import kinds
-    from shorts.plan import KINDS
-    assert set(KINDS) == set(kinds.KINDS)
+    from shorts.plan import KINDS, PAPERUI_ONLY_KINDS
+    assert set(KINDS) - set(PAPERUI_ONLY_KINDS) == set(kinds.KINDS)
 
 
 def test_every_prop_has_an_icon():

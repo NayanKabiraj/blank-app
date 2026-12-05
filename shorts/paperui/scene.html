@@ -167,7 +167,45 @@ function bodyCta(s, L, t) {
   const a = outB((L - .3) / .5); if (a > 0) { g.save(); g.translate(0, -215); g.scale(a, a); shadow(30, .2, 10); g.fillStyle = C.white; rr(-290, -48, 580, 96, 20); g.fill(); noShadow(); g.fillStyle = '#e8dcc8'; g.beginPath(); g.arc(-246, 0, 22, 0, 7); g.fill(); const word = s.keyword || (HI ? 'हाँ' : 'YES'); const typed = word.slice(0, Math.floor(clamp((L - 1) / .8) * word.length)); txt(typed + (Math.floor(t * 2) % 2 ? '|' : ''), -205, 2, 34, C.ink, 800, 'left'); g.fillStyle = C.acc; rr(190, -24, 80, 48, 12); g.fill(); txt(HI ? 'पोस्ट' : 'Post', 230, 1, 20, '#fff', 800); g.restore() }
   [HI ? 'लाइक' : 'Like', HI ? 'शेयर' : 'Share', HI ? 'सब्सक्राइब' : 'Subscribe'].forEach((x, i) => { const p = outB((L - 1.6 - i * .45) / .4); if (p <= 0) return; g.save(); g.globalAlpha = clamp(p); g.translate(0, 10 + i * 68 + (1 - p) * 24); const w = mw(x, 26, 700) + 110; shadow(14, .12, 5); g.fillStyle = C.white; rr(-w / 2, -28, w, 56, 28); g.fill(); noShadow(); tick(-w / 2 + 32, 0, 12); txt(x, 14, 1, 26, C.ink, 700); g.restore() });
 }
-const BODY = { title: bodyIcon, keyword: bodyIcon, stat: bodyRing, steps: bodyRows, flow: bodyRows, build: bodyRows, cycle: bodyRows, race: bodyPanels, compare: bodyPanels, bars: bodyBars, chat: bodyChat, quiz: bodyQuiz, myth: bodyMyth, hook: bodyHook, cta: bodyCta };
+let WORLD = [];
+function bodyTimeline(s, L, t) {
+  const ev = (s.items || []).slice(0, 5).map(x => { const i = x.indexOf('|'); return [x.slice(0, i), x.slice(i + 1)] }), n = ev.length || 1, a = outB((L - .2) / .5); if (a <= 0) return;
+  g.save(); g.scale(a, a); windowCard(-300, -190, 600, 380, s.title || 'timeline');
+  const x0 = -200, x1 = 200, y = 20, step = n > 1 ? (x1 - x0) / (n - 1) : 0, prog = clamp((L - .5) / (n * .6 + .3));
+  g.strokeStyle = '#4a423a'; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.moveTo(x0, y); g.lineTo(x1, y); g.stroke();
+  g.strokeStyle = C.acc; g.beginPath(); g.moveTo(x0, y); g.lineTo(x0 + (x1 - x0) * prog, y); g.stroke();
+  ev.forEach(([when, what], i) => {
+    const x = n > 1 ? x0 + i * step : 0, p = outB((L - .6 - i * .6) / .4); if (p <= 0) return; g.save(); g.globalAlpha = clamp(p); g.translate(x, 0);
+    g.fillStyle = C.acc; g.beginPath(); g.arc(0, y, 13 * Math.min(1, p), 0, 7); g.fill(); g.fillStyle = C.card; g.beginPath(); g.arc(0, y, 5, 0, 7); g.fill();
+    txt(when, 0, y - 46, fitSize(when, 30, Math.max(100, step * .95 || 300), 900), C.white, 900);
+    const w = Math.max(96, Math.min(130, step * .9 || 240)), size = 19, lines = wrap(what, size, w, 700).slice(0, 3);
+    lines.forEach((ln, k) => txt(ln, 0, y + 40 + k * 24, size, C.lt, 700));
+    g.restore();
+  });
+  g.restore();
+}
+function mapView(names, box) {
+  if (box && box.length === 4) return box;
+  const want = names.map(x => x.trim().toLowerCase()).filter(Boolean); let w = 180, so = 90, e = -180, no = -90, hit = false;
+  WORLD.forEach(f => { if (want.includes((f.name || '').toLowerCase()) || want.includes((f.admin || '').toLowerCase()) || want.includes((f.iso || '').toLowerCase())) f.rings.forEach(r => r.forEach(([x, y]) => { w = Math.min(w, x); e = Math.max(e, x); so = Math.min(so, y); no = Math.max(no, y); hit = true })) });
+  if (!hit) return [-180, -60, 180, 80];
+  const pw = (e - w) * .35 + 4, ph = (no - so) * .35 + 4; return [w - pw, so - ph, e + pw, no + ph];
+}
+function bodyMap(s, L, t) {
+  const a = outB((L - .2) / .5); if (a <= 0 || !WORLD.length) return; g.save(); g.scale(a, a); windowCard(-300, -230, 600, 460, s.title || (HI ? 'नक्शा (योजनात्मक)' : 'map (schematic)'));
+  const box = mapView((s.caption || '').split(','), s.values), mx = -270, my = -190, mw_ = 540, mh = 400, bw = box[2] - box[0], bh = box[3] - box[1];
+  const k = Math.min(mw_ / bw, mh / (bh * 1.15)), ox = mx + (mw_ - bw * k) / 2, oy = my + (mh - bh * 1.15 * k) / 2;
+  const X = lon => ox + (lon - box[0]) * k, Y = lat => oy + (box[3] - lat) * 1.15 * k, want = (s.caption || '').split(',').map(x => x.trim().toLowerCase());
+  g.save(); g.beginPath(); g.rect(mx, my, mw_, mh); g.clip();
+  WORLD.forEach(f => { const on = want.includes((f.name || '').toLowerCase()) || want.includes((f.admin || '').toLowerCase()) || want.includes((f.iso || '').toLowerCase()); g.fillStyle = on ? `rgba(217,105,74,${.55 + .35 * clamp((L - .4) / .6)})` : '#2f2a26'; f.rings.forEach(r => { g.beginPath(); r.forEach(([x, y], i) => i ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y))); g.closePath(); g.fill() }) });
+  const pts = (s.items || []).slice(0, 5).map(it => { const q = it.split('|'); return { label: q[0], x: X(parseFloat(q[1])), y: Y(parseFloat(q[2])) } }), n = pts.length;
+  const seg = clamp((L - 1.0) / (n * .8 + .2)) * Math.max(0, n - 1); g.strokeStyle = '#fff'; g.lineWidth = 4; g.setLineDash([10, 8]); g.lineDashOffset = -t * 20; g.beginPath();
+  pts.forEach((q, i) => { if (i === 0) g.moveTo(q.x, q.y); else if (i - 1 < seg) { const f = Math.min(1, seg - (i - 1)), p0 = pts[i - 1]; g.lineTo(p0.x + (q.x - p0.x) * f, p0.y + (q.y - p0.y) * f) } }); g.stroke(); g.setLineDash([]);
+  pts.forEach((q, i) => { const p = outB((L - 1.0 - i * .8) / .4); if (p <= 0) return; g.save(); g.translate(q.x, q.y); g.scale(p, p); g.fillStyle = '#fff'; g.beginPath(); g.arc(0, 0, 9, 0, 7); g.fill(); g.fillStyle = C.acc; g.beginPath(); g.arc(0, 0, 5, 0, 7); g.fill();
+    g.font = `800 20px ${F}`; const lw = g.measureText(q.label).width + 20, right = q.x + lw + 20 < mx + mw_, lx = right ? 14 : -14 - lw; g.fillStyle = 'rgba(15,12,10,.82)'; rr(lx, -34, lw, 30, 8); g.fill(); txt(q.label, lx + lw / 2, -19, 20, '#fff', 800); g.restore() });
+  g.restore(); g.restore();
+}
+const BODY = { timeline: bodyTimeline, map: bodyMap, title: bodyIcon, keyword: bodyIcon, stat: bodyRing, steps: bodyRows, flow: bodyRows, build: bodyRows, cycle: bodyRows, race: bodyPanels, compare: bodyPanels, bars: bodyBars, chat: bodyChat, quiz: bodyQuiz, myth: bodyMyth, hook: bodyHook, cta: bodyCta };
 
 // ---------- caption pill: the words spoken so far in this scene, two lines, key word highlighted
 function wordsOf(sc) { if (sc._w) return sc._w; const ws = (sc.text || '').split(/\s+/).filter(Boolean), lens = ws.map(x => x.length + 1.5), sum = lens.reduce((a, b) => a + b, 0) || 1; let a = sc.start + .1; const dur = Math.max(.5, sc.end - sc.start - .5); return sc._w = ws.map((w, i) => { const d = dur * lens[i] / sum, o = { w, s: a, e: a + d }; a += d; return o }) }
@@ -203,8 +241,10 @@ window.renderFrame = function (t) {
     headline(head, s.keyword, LW / 2, 260, 620, 70, t, s.start + .05);
     g.save(); g.translate(LW / 2, 690 + Math.sin(t * .8) * 6); BODY[kind](s, L, t); g.restore();
   }
-  g.restore(); if (THUMB) return; caption(s, t);
+  g.restore(); if (THUMB) return;
+  if (s.source) { const src = (HI ? 'स्रोत: ' : 'Source: ') + s.source; g.save(); g.setTransform(cv.width / LW, 0, 0, cv.height / LH, 0, 0); g.globalAlpha = clamp((L - .4) / .4); g.font = `700 ${LAND ? 15 : 17}px ${F}`; const w = g.measureText(src).width + 26; g.fillStyle = 'rgba(38,33,28,.78)'; rr(LW - 40 - w, 62, w, 30, 15); g.fill(); txt(src, LW - 40 - w / 2, 77, LAND ? 15 : 17, '#f3d9c4', 700); g.restore() }
+  caption(s, t);
   g.setTransform(cv.width / LW, 0, 0, cv.height / LH, 0, 0); g.fillStyle = 'rgba(128,128,128,.25)'; rr(60, 36, LW - 120, 6, 3); g.fill(); g.fillStyle = C.acc; rr(60, 36, (LW - 120) * clamp(t / CFG.total), 6, 3); g.fill();
 };
-document.fonts.load('900 40px PaperInter').then(() => document.fonts.load('800 40px PaperInter')).then(() => document.fonts.load('700 40px PaperInter')).then(() => { window.sceneReady = true });
+fetch('world.json').then(x => x.json()).then(j => { WORLD = j }).catch(() => { WORLD = [] }); document.fonts.load('900 40px PaperInter').then(() => document.fonts.load('800 40px PaperInter')).then(() => document.fonts.load('700 40px PaperInter')).then(() => { window.sceneReady = true });
 </script>
