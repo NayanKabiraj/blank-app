@@ -109,6 +109,9 @@ the workflow renders.
    `shorts/paperui/scene.html` in headless Chromium (patterned on the reference reels the owner shared from Google Drive; the licensed Blizmatt system itself is NOT in this repo and none of its code or styles is copied). It replaces the chalkboard films (rules 27, 29, 31 are history, as are vox packs, rules 10, 13, 26, 30): from 6 Dec 2026 NOTHING is authored per video - plans set `animation_pack` = `paperui` and give every content scene a `graphic` (kinds in `shorts/DAILY_RUN.md`), the plan validator checks it, the daily run commits nothing for the picture
    (rule 7's film commit no longer applies) and dispatches `daily-batch.yml` with `format` = `paperui` (Short) or `paperui-documentary` (documentary plan schema, 1920x1080, chapter chips). Voices stay strict (rule 9), Hindi is written natively (rule 28), the closing line is added automatically (rule 8). Story formats (rules 22, 24) are unchanged. Variety comes from the mix of graphic kinds, props and headlines, not from new code per video; improving the look means editing `shorts/paperui/scene.html` in an interactive branch + PR.
 
+33. **Spaced releases, not a burst** (owner request, 5 Dec 2026; `shorts/schedule.py`): the day's six uploads must not go public in one minute (bulk posting looks like spam and the videos compete in the feed). When `YT_PRIVACY` is `public`, `shorts.upload` uploads each video as private with YouTube's `publishAt` set to the next free slot (`YT_SCHEDULE`: `waking` 08:00 11:00 14:00 17:00 20:00 22:30 IST by default, `even` every 4 hours, `off`),
+   tracked in `data/upload_slots.json`. Private and unlisted uploads are NEVER scheduled (rule 6 stays: a private video stays private). Videosly story posts to ScaryStories use `scheduledAt` from `python3 -m shorts.schedule next scary` when their privacy is public.
+
 ## Quick commands
 
 ```bash

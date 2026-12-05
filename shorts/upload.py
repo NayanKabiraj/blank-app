@@ -8,7 +8,7 @@ from pathlib import Path
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-from . import config, ytauth
+from . import config, schedule, ytauth
 
 log = logging.getLogger(__name__)
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
@@ -83,6 +83,10 @@ def upload(video: Path, script, lang: str, short: bool = True, description: str 
             "containsSyntheticMedia": config.YT_AI_DISCLOSURE if synthetic is None else synthetic,
         },
     }
+    slot = schedule.publish_at(body["status"]["privacyStatus"], channel)      # a public upload is released at its slot (owner request 5 Dec 2026); private ones are never scheduled
+    if slot:
+        body["status"]["privacyStatus"] = "private"
+        body["status"]["publishAt"] = schedule.rfc3339(slot)
     media = MediaFileUpload(str(video), mimetype="video/mp4", chunksize=-1, resumable=True)
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
     response = None
@@ -91,6 +95,9 @@ def upload(video: Path, script, lang: str, short: bool = True, description: str 
         if status:
             log.info("Upload %d%%", int(status.progress() * 100))
     vid = response["id"]
+    if slot:
+        schedule.reserve(channel, slot)
+        log.info("Scheduled %s to go public at %s", vid, slot.isoformat())
     if thumbnail and Path(thumbnail).exists():
         set_thumbnail(yt, vid, Path(thumbnail))
     log.info("Uploaded %s: https://youtube.com/%s%s", lang, "shorts/" if short else "watch?v=", vid)
