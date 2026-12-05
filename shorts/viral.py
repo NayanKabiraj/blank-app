@@ -84,7 +84,8 @@ def channel_leads(yt, watch: dict, now: dt.datetime) -> tuple[list[dict], list[s
         item = None
         for h in ch.get("handles", []):
             try:
-                found = yt.channels().list(part="snippet,statistics,contentDetails", forHandle=h).execute().get("items", [])
+                q = {"id": h} if h.startswith("UC") else {"forHandle": h}
+                found = yt.channels().list(part="snippet,statistics,contentDetails", **q).execute().get("items", [])
             except Exception as exc:  # noqa: BLE001
                 errors.append(f"{ch['name'][:20]} {h}: {str(exc)[:60]}")
                 continue

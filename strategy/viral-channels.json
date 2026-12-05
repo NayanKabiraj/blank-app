@@ -1,5 +1,5 @@
 {
-  "_note": "Channels watched by the daily viral research (shorts/viral.py channel watch): what their newest videos are about and which are taking off, as TOPIC and PACKAGING signals only. Never copy a title, script or picture. Handles are tried in order; an unresolved handle is reported, not hidden. Official Data API only (about 3 quota units per channel). Kinds: study, science-hi, science-en, explainer, shorts-viral, wildlife, podcast, mythology. `mythology` channels are RESEARCH SIGNALS ONLY (owner request 5 Dec 2026): no mythology or religion video is planned from them until the owner approves a policy (CLAUDE.md rules 16 and 17 exclude religion and community beliefs today).",
+  "_note": "Channels watched by the daily viral research (shorts/viral.py channel watch): what their newest videos are about and which are taking off, as TOPIC and PACKAGING signals only. Never copy a title, script or picture. Handles are tried in order; an unresolved handle is reported, not hidden. Official Data API only (about 3 quota units per channel). Kinds: study, science-hi, science-en, explainer, shorts-viral, wildlife, podcast, mythology. `mythology` channels are RESEARCH SIGNALS ONLY (owner request 5 Dec 2026): no mythology or religion video is planned from them until the owner approves a policy (CLAUDE.md rules 16 and 17 exclude religion and community beliefs today). A handle may also be a channel id (starts with UC).",
   "exclude_title_words": [
     "election",
     "modi",
@@ -20,7 +20,20 @@
     "caste",
     "reservation",
     "scam",
-    "exposed"
+    "exposed",
+    "परिसीमन",
+    "delimitation",
+    "scandal",
+    "चुनाव",
+    "सरकार",
+    "मोदी",
+    "संसद",
+    "parliament",
+    "bill",
+    "budget",
+    "supreme court",
+    "क्यों नहीं",
+    "spy"
   ],
   "channels": [
     {
@@ -37,7 +50,11 @@
       "kind": "study",
       "handles": [
         "@KhanGSResearchCentre",
-        "@KhanSirPatna"
+        "@KhanGlobalStudies",
+        "@KhanSirOfficial",
+        "@KhanSir",
+        "@khansirpatna",
+        "@KhanGSRC"
       ]
     },
     {
@@ -66,6 +83,7 @@
       "name": "Gyrus Sulcus",
       "kind": "science-hi",
       "handles": [
+        "UCpBRZ6j0oAkjyd3FLr4yPtA",
         "@GyrusSulcus"
       ]
     },

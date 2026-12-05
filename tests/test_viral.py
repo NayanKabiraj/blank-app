@@ -61,8 +61,9 @@ class _FakeYT:
         outer = self
 
         class C:
-            def list(self, part, forHandle):
-                return _Exec({"items": [{"snippet": {}, "statistics": {"subscriberCount": "1000"}, "contentDetails": {"relatedPlaylists": {"uploads": "UU1"}}}]} if forHandle == "@good" else {"items": []})
+            def list(self, part, forHandle=None, id=None):
+                ok = forHandle == "@good" or id == "UCgood"
+                return _Exec({"items": [{"snippet": {}, "statistics": {"subscriberCount": "1000"}, "contentDetails": {"relatedPlaylists": {"uploads": "UU1"}}}]} if ok else {"items": []})
         return C()
 
     def playlistItems(self):
@@ -79,9 +80,9 @@ class _FakeYT:
 
 
 def test_channel_leads_skip_political_titles_and_unknown_handles():
-    watch = {"exclude_title_words": ["election"], "channels": [{"name": "Good", "kind": "study", "handles": ["@bad", "@good"]}, {"name": "Missing", "handles": ["@nope"]}]}
+    watch = {"exclude_title_words": ["election"], "channels": [{"name": "Good", "kind": "study", "handles": ["@bad", "@good"]}, {"name": "ById", "kind": "study", "handles": ["UCgood"]}, {"name": "Missing", "handles": ["@nope"]}]}
     out, errors = viral.channel_leads(_FakeYT(), watch, NOW)
-    assert [c["name"] for c in out] == ["Good"] and any("not found" in e for e in errors)
+    assert [c["name"] for c in out] == ["Good", "ById"] and any("not found" in e for e in errors)
     titles = [r["title"] for r in out[0]["leaders"]]
     assert titles[0] == "Why the monsoon matters" and "Election results explained" not in titles and "Old" not in titles
 
