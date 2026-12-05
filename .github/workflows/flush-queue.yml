@@ -26,7 +26,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       YT_REFRESH_TOKEN_HI: ${{ secrets.YT_REFRESH_TOKEN_HI }}
-      YT_PRIVACY: ${{ vars.YT_PRIVACY || 'private' }}
+      YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
       YT_SCHEDULE: ${{ vars.YT_SCHEDULE || 'waking' }}   # spaced release of public uploads (shorts/schedule.py); private uploads are never scheduled
       YT_AI_DISCLOSURE: ${{ vars.YT_AI_DISCLOSURE || 'off' }}
       KEEP_DAYS: ${{ vars.KEEP_DAYS || '1' }}
