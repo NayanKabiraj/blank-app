@@ -86,7 +86,7 @@ def fetch() -> dict:
     from . import channel_trends as ct
     from .seo import search_ids
     now = dt.datetime.now(dt.timezone.utc)
-    res = {"generated": now.isoformat(timespec="seconds"), "errors": []}
+    res = {"generated": now.isoformat(timespec="seconds"), "errors": [], "debug": {}}
     try:
         yt = ct._service("youtube", "v3")
     except Exception as exc:  # noqa: BLE001
@@ -96,7 +96,9 @@ def fetch() -> dict:
         ids = []
         for q in _seed_lang(lang):
             try:
-                ids += [i for i in _search_recent(q) if i not in seen]
+                got = _search_recent(q)
+                res["debug"][q[:30]] = len(got)
+                ids += [i for i in got if i not in seen]
             except Exception as exc:  # noqa: BLE001
                 res["errors"].append(f"{q[:30]}: {str(exc)[:80]}")
         ids = list(dict.fromkeys(ids))
@@ -110,18 +112,24 @@ def fetch() -> dict:
             for c in yt.channels().list(part="statistics", id=",".join(chan_ids[i:i + 50])).execute().get("items", []):
                 if not c["statistics"].get("hiddenSubscriberCount"):
                     chans[c["id"]] = int(c["statistics"].get("subscriberCount", 0))
-        rows += build_rows(vids, chans, now, lang)
+        got_rows = build_rows(vids, chans, now, lang)
+        res["debug"][f"{lang}: ids/videos/short+recent"] = [len(ids), len(vids), len(got_rows)]
+        rows += got_rows
     res["digest"] = digest(rows)
     return res
 
 
 def _search_recent(query: str, n: int = 25) -> list[str]:
-    """Newest-first search (yt-dlp `ytsearchdate`, results page only)."""
+    """Newest-first search (yt-dlp `ytsearchdate`, results page only); falls back to the relevance search when that returns nothing."""
     from yt_dlp import YoutubeDL
     opts = {"quiet": True, "no_warnings": True, "skip_download": True, "ignoreerrors": True, "socket_timeout": 20, "extract_flat": "in_playlist"}
     with YoutubeDL(opts) as ydl:
-        info = ydl.extract_info(f"ytsearchdate{n}:{query}", download=False) or {}
-    return [e["id"] for e in (info.get("entries") or []) if e and e.get("id")]
+        for prefix in ("ytsearchdate", "ytsearch"):
+            info = ydl.extract_info(f"{prefix}{n}:{query}", download=False) or {}
+            ids = [e["id"] for e in (info.get("entries") or []) if e and e.get("id")]
+            if ids:
+                return ids
+    return []
 
 
 def summary(path: Path = OUT, today: dt.date | None = None) -> str:
