@@ -269,3 +269,7 @@ Every RESEARCH / BUILD serves subscribers and Partner Program eligibility (`stra
 ## Story craft
 
 Narration follows `strategy/story-craft.md` (free rules; lint with `python3 -m shorts.storycheck plan.json`).
+
+## Daily viral research (owner request, 5 Dec 2026)
+Every morning `viral-research.yml` (02:25 UTC) refreshes `data/viral/latest.json`; `python3 -m shorts.runbrief` prints it ("Viral Shorts (last 7 days)"). RESEARCH and BUILD both start from it: pick topics whose family and question shape are being rewarded this week, package the title and hook in the shape that works, check the length, add the share trigger, and record a `Viral:` line in the plan. It informs packaging and storytelling only: the facts still come from our own research (Claims table), the gap still comes from the `Gap:` line. vidIQ credits (150 a month) are a rare extra for a one-off deep check, not the daily source.
+

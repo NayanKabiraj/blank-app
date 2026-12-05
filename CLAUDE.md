@@ -112,10 +112,13 @@ the workflow renders.
 33. **Spaced releases, not a burst** (owner request, 5 Dec 2026; `shorts/schedule.py`): the day's six uploads must not go public in one minute (bulk posting looks like spam and the videos compete in the feed). When `YT_PRIVACY` is `public`, `shorts.upload` uploads each video as private with YouTube's `publishAt` set to the next free slot (`YT_SCHEDULE`: `waking` 08:00 11:00 14:00 17:00 20:00 22:30 IST by default, `even` every 4 hours, `off`),
    tracked in `data/upload_slots.json`. Private and unlisted uploads are NEVER scheduled (rule 6 stays: a private video stays private). Videosly story posts to ScaryStories use `scheduledAt` from `python3 -m shorts.schedule next scary` when their privacy is public.
 
+34. **Daily viral research feeds the storytelling and the plans** (owner request, 5 Dec 2026; `shorts/viral.py`, workflow `viral-research.yml` daily 02:25 UTC, seeds in `strategy/viral-seeds.json`, data in `data/viral/latest.json`, first report `strategy/research/viral-shorts-2026-12-05.md`): every morning the run reads the viral-Shorts block of `python3 -m shorts.runbrief` (last 7 days, English + Hindi: title shapes, lengths, leaders, breakouts), shapes titles, hooks, length and a named share trigger with it (skills `dopamine-storyteller` and `video-strategy`, `strategy/learnings.md` Rule 9) and records a `Viral:` line in every plan's `research_summary` (the plan check warns when it is missing). It informs packaging and storytelling only: copy the shape, never a title, script or sentence (rule 4, original content). Free sources only (yt-dlp results page + Data API, about 20 quota units); vidIQ credits are a rare extra. Unavailable data is `NOT AVAILABLE`, never invented.
+
 ## Quick commands
 
 ```bash
 python -m shorts.niches recent                       # researched queue, follow-ups, recent topics
+python -m shorts.viral summary                       # the daily viral-Shorts digest (workflow viral-research.yml refreshes it)
 python -m shorts.strategy queue                      # what is open today
 python -m shorts.plan validate plan.json             # whiteboard Short plan (also checks the strategy fields)
 python -m shorts.plan validate-doc plan.json         # documentary plan

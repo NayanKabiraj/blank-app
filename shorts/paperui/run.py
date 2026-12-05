@@ -135,6 +135,8 @@ def main() -> int:
     else:
         plan = Plan.model_validate_json(raw)
         problems = validate(plan)
+    from .. import viral
+    problems = [*problems, *viral.plan_problems(plan)]       # a `Viral:` line is expected once the daily viral digest exists (owner request 5 Dec 2026; warnings only)
     for p in problems:
         log.warning("Plan check: %s", p)
     if args.validate_only:
