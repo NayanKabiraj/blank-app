@@ -43,6 +43,8 @@ Then `python3 -m generated_animations scan <id>`; preview EN **and** HI: `python
 Nothing to commit for the picture (rule 32). ONE dispatch: `daily-batch.yml` with `plans_json` = a JSON array of the day's plans (compact), `langs` "en,hi" and `format` `paperui` (documentary: `paperui-documentary`). It renders and uploads them one after the
 other with no polling by you. Wait with ONE Monitor loop on that run, then read the line starting `BATCH_RESULT` in its job log (uploaded URLs or why queued; quotaExceeded is not an authorization problem).
 
+**Spaced releases (rule 33):** nothing to do in the run: with `YT_PRIVACY=public` the uploader schedules each video at the next slot (`python3 -m shorts.schedule slots` lists them); private uploads stay private. If you post a public Videosly story, pass `scheduledAt` from `python3 -m shorts.schedule next scary`.
+
 ## 6. Token discipline (cost = calls x context size)
 Batch independent steps into one Bash call; filter every output (`head`, `jq`, `grep`); poll with Monitor, never repeated checks; one image read per contact sheet; do not re-read files already in context; do not paste large JSON back into the chat.
 Quality never drops: research depth, claim checks, frame inspection and bespoke animation are not optional.

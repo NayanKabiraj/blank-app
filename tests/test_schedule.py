@@ -1,0 +1,48 @@
+"""Upload spacing (5 Dec 2026): slots only for public uploads, the next free slot, nothing scheduled when private or off."""
+import datetime as dt
+from zoneinfo import ZoneInfo
+
+from shorts import schedule
+
+IST = ZoneInfo("Asia/Kolkata")
+
+
+def _at(h, m=0):
+    return dt.datetime(2026, 12, 6, h, m, tzinfo=IST).astimezone(dt.timezone.utc)
+
+
+def test_private_and_unlisted_are_never_scheduled(monkeypatch):
+    monkeypatch.setenv("YT_SCHEDULE", "waking")
+    assert schedule.publish_at("private") is None and schedule.publish_at("unlisted") is None
+
+
+def test_off_means_no_slot(monkeypatch):
+    monkeypatch.setenv("YT_SCHEDULE", "off")
+    assert schedule.next_slot("main", _at(7)) is None
+
+
+def test_waking_slots_are_taken_in_order(monkeypatch):
+    monkeypatch.setenv("YT_SCHEDULE", "waking")
+    st, got = {}, []
+    for _ in range(7):
+        s = schedule.next_slot("main", _at(7), st)
+        got.append(s.astimezone(IST).strftime("%d %H:%M"))
+        st.setdefault("main", []).append(s.astimezone(dt.timezone.utc).isoformat())
+    assert got == ["06 08:00", "06 11:00", "06 14:00", "06 17:00", "06 20:00", "06 22:30", "07 08:00"]
+
+
+def test_even_plan_and_lead_time(monkeypatch):
+    monkeypatch.setenv("YT_SCHEDULE", "even")
+    s = schedule.next_slot("main", _at(7, 50), {})       # 08:00 is only 10 minutes away: too close, take 12:00
+    assert s.astimezone(IST).strftime("%H:%M") == "12:00"
+
+
+def test_channels_are_independent_and_reserve_persists(monkeypatch, tmp_path):
+    monkeypatch.setenv("YT_SCHEDULE", "waking")
+    f = tmp_path / "slots.json"
+    slot = schedule.next_slot("main", _at(7), {})
+    schedule.reserve("main", slot, f, now=_at(7))
+    st = schedule._load(f)
+    assert schedule.next_slot("main", _at(7), st).astimezone(IST).strftime("%H:%M") == "11:00"
+    assert schedule.next_slot("scary", _at(7), st).astimezone(IST).strftime("%H:%M") == "08:00"
+    assert schedule.rfc3339(slot).endswith("Z")
