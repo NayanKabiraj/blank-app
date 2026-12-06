@@ -81,6 +81,7 @@ def compose_final(clip: Path, narration: Path, out: Path, duration: float = DURA
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--narration", required=True)
+    ap.add_argument("--no-avatar", action="store_true", help="render without the cartoon presenter")
     ap.add_argument("--text", default=None)
     ap.add_argument("--timeline", default=None, help="arch topic: the Paper UI work file work_en/paperui.json whose scene starts drive the animation")
     ap.add_argument("--topic", default="seasons", choices=sorted(TOPICS))
@@ -93,6 +94,8 @@ def main(argv: list[str] | None = None) -> int:
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     spec = build_spec(Path(a.narration), a.text, a.samples, topic=a.topic, fast=a.fast, timeline=Path(a.timeline) if a.timeline else None)
+    if a.no_avatar:
+        spec["avatar"] = False
     sp = out / "spec.json"
     sp.write_text(json.dumps(spec), encoding="utf-8")
     t0 = time.time()
