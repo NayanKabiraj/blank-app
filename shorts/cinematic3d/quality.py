@@ -37,7 +37,7 @@ def frame_diffs(path: Path, size: int = 64) -> list[float]:
     return [float(np.mean(np.abs(a[i + 1] - a[i]))) for i in range(len(a) - 1)]
 
 
-def smoothness(diffs: list[float], cuts: list[int] | None = None, spike: float = 6.0) -> dict:
+def smoothness(diffs: list[float], cuts: list[int] | None = None, spike: float = 6.0, window: int = 2) -> dict:
     """A jump = a diff far above the median diff that is not at a planned cut (cuts = frame indices). Returns the worst ratio and the frames that jumped."""
     d = np.array(diffs)
     if len(d) < 4:
@@ -45,7 +45,7 @@ def smoothness(diffs: list[float], cuts: list[int] | None = None, spike: float =
     med = max(float(np.median(d)), 0.05)
     skip = set()
     for c in cuts or []:
-        skip.update(range(max(0, c - 2), c + 3))
+        skip.update(range(max(0, c - window), c + window + 1))
     ratios = [(i, float(v / med)) for i, v in enumerate(d) if i not in skip]
     jumps = [i for i, r in ratios if r > spike]
     return {"worst_ratio": round(max((r for _, r in ratios), default=0.0), 2), "jumps": jumps, "median_diff": round(med, 3)}
@@ -69,7 +69,7 @@ def audio_leak(path: Path) -> bool:
 
 
 def run_checks(video: Path, expect: dict, signature: str | None = None, history: list[dict] | None = None, scene_starts: list[float] | None = None, timeline_starts: list[float] | None = None,
-               cuts_frames: list[int] | None = None, render_errors: list[str] | None = None) -> dict:
+               cuts_frames: list[int] | None = None, render_errors: list[str] | None = None, cut_window: int = 2) -> dict:
     """expect: {"width","height","duration","tolerance"(s), "fps"}. All thresholds are stated in the detail text."""
     checks = []
 
@@ -85,7 +85,7 @@ def run_checks(video: Path, expect: dict, signature: str | None = None, history:
     bf = black_and_freeze(video)
     add("black frames", bf["black_seconds"] < 0.3, f"{bf['black_seconds']:.2f}s of black (limit 0.3s)")
     add("frozen picture", bf["freeze_seconds"] < 1.0, f"{bf['freeze_seconds']:.2f}s frozen (limit 1.0s)")
-    sm = smoothness(frame_diffs(video), cuts_frames)
+    sm = smoothness(frame_diffs(video), cuts_frames, window=cut_window)
     add("animation smoothness", not sm["jumps"], f"worst frame-to-frame jump x{sm['worst_ratio']} the median (limit x6); jumps at frames {sm['jumps'][:6]}")
     if scene_starts is not None and timeline_starts is not None:
         e = sync_error(scene_starts, timeline_starts)

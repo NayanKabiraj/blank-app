@@ -122,5 +122,5 @@ def test_fast_mode_interpolates_12_fps_frames_back_to_24(tmp_path: Path):
 
 def test_sample_spec_has_fast_flag_and_both_topics():
     from shorts.cinematic3d import sample
-    assert set(sample.TOPICS) == {"seasons", "pythagoras"}
+    assert set(sample.TOPICS) == {"seasons", "pythagoras", "arch"}
     assert "fast" in sample.build_spec.__code__.co_varnames

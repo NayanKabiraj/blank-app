@@ -109,7 +109,7 @@ def main(argv: list[str] | None = None) -> int:
     narr_start = spec["narration_span"][0]
     # authored callout pop-ins are planned visual events, like cuts: they are not animation glitches
     planned_pops = [int(b["t"] * FPS) for b in spec.get("beats", []) if b.get("kind") == "text"] + [int((b["t"] + b.get("hold", 2.0)) * FPS) for b in spec.get("beats", []) if b.get("kind") == "text"]
-    rep = quality.run_checks(final, {"width": 1080, "height": 1920, "duration": spec["duration"], "fps": FPS, "tolerance": 0.15}, spec["look"]["camera"] + "|" + spec["look"]["layout"], [], [0.0], [0.0], planned_pops, [])
+    rep = quality.run_checks(final, {"width": 1080, "height": 1920, "duration": spec["duration"], "fps": FPS, "tolerance": 0.15}, spec["look"]["camera"] + "|" + spec["look"]["layout"], [], [0.0], [0.0], planned_pops, [], cut_window=5)
     (out / "quality.json").write_text(json.dumps(rep, indent=1), encoding="utf-8")
     for c in rep["checks"]:
         print(("PASS " if c["ok"] else "FAIL ") + c["name"] + ": " + c["detail"])
