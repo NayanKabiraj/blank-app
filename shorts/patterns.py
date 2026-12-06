@@ -26,10 +26,10 @@ from . import channel_trends as ct
 from . import config
 
 FILE = config.DATA_DIR / "patterns.json"
-RETIRED = {"story"}       # owner decision 26 Nov 2026: the horror/story niche was dropped; old story videos are still analysed but never recommended
+RETIRED = {"story", "mythology"}       # owner decision 26 Nov 2026: the horror/story niche was dropped; old story videos are still analysed but never recommended
 PRIOR = 2.0            # shrinkage strength: a group needs about 2 videos to count as much as the channel average
 FAMILY = {"How Tech Works": "tech", "AI Explained": "tech", "Technology": "tech", "Space & Universe": "space+nature", "Earth & Nature": "space+nature", "Science Explained": "space+nature",
-          "Brain & Psychology": "mind+body", "Human Body": "mind+body", "Horror & Suspense": "story", "Myth Busters": "myth"}
+          "Brain & Psychology": "mind+body", "Human Body": "mind+body", "Horror & Suspense": "story", "Myth Busters": "myth", "Mythology & Stories": "mythology"}
 ALWAYS = ("myth",)        # owner decision 26 Nov 2026: Myth Busters is a standing family; with no data yet it is the explore slot until it has 3 videos
 STORY = re.compile(r"horror|haunted|mystery|suspense|fictional story|hawel|हवेली|हॉरर|सस्पेंस|काल्पनिक", re.I)
 DEV = re.compile("[ऀ-ॿ]")

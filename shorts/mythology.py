@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 
 REVIEW_FIRST = True        # until the owner lifts it (strategy/mythology-policy.md): mythology videos upload PRIVATE for review
-ATTRIBUTION = re.compile(r"(according to|in the (ramayana|mahabharata|puran|veda|upanishad|gita)|in some tellings|in the story|tradition|the story goes|legend|"
+ATTRIBUTION = re.compile(r"(according to|in (the )?[\w' -]{0,30}(ramayana|mahabharata|purana|veda|upanishad|gita)|in some tellings|in the story|tradition|the story goes|legend|"
                          r"के अनुसार|कथा|रामायण|महाभारत|पुराण|वेद|गीता|परंपरा|माना जाता|कहा जाता|कहानी)", re.I)
 BANNED = re.compile(r"(science (proves|proved)|scientifically proven|proved by science|literally true|actually happened|never happened|fake story|\blie\b|\bhoax\b|you must (worship|pray|chant)|"
                     r"worship (this|him|her) to|remedy|guaranteed|better than (islam|christianity|hinduism|buddhism|sikhism|jainism)|"
