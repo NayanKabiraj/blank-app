@@ -1831,5 +1831,34 @@
         "video_id": "AH-Fcwz060E"
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "niche": "Myth Busters",
+    "topic": "Do goldfish really forget in 3 seconds? (the goldfish memory myth)",
+    "mood": "upbeat",
+    "cluster": "Animal myths",
+    "follow_ups": [
+      "Do bulls really hate the colour red?",
+      "Do we really swallow spiders in our sleep?",
+      "Do ostriches really bury their heads in the sand?"
+    ],
+    "next_video": "Does lightning really never strike twice?",
+    "gate_score": 80,
+    "engine": "paperui",
+    "videos": {
+      "en": {
+        "file": "2026-12-06_en.mp4",
+        "engine": "paperui",
+        "saved_to": "videos/2026-12-06/paperui_en.mp4",
+        "video_id": "44z39dohFn4"
+      },
+      "hi": {
+        "file": "2026-12-06_hi.mp4",
+        "engine": "paperui",
+        "saved_to": "videos/2026-12-06/paperui_hi.mp4",
+        "video_id": "smSEQrTg7iM"
+      }
+    }
   }
 ]
