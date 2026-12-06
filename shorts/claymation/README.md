@@ -12,9 +12,12 @@ Real clay stop-motion made in headless Blender (the `bpy` module, CPU) with the 
 | format | frames | single runner | sharded |
 |---|---|---|---|
 | Short, 50 s | 600 | about 2 h | 4 shards: about 30 min |
-| Documentary, 7 min at 960x540 | about 5,000 | about 17 h | 8 shards: about 2.2 h each (over the 6 h limit unsharded) |
+| Documentary, 7 min at 960x540, 8 fps ("on threes") | about 3,400 | about 11 h | 6 shards: about 1.9 h each (over the 6 h limit unsharded) |
 | Story Short for ScaryStories, 45 s | 540 | about 1.8 h | 4 shards: about 28 min |
 English and Hindi can share one picture: build the scene on a merged timeline (each scene lasts as long as the longer language) and pad the shorter narration, halving the daily render cost.
+
+## Documentary cadence and size (owner, 6 Dec 2026)
+One documentary every two weeks (fortnightly Sunday), not Sunday + Wednesday. Frames are dropped to 8 fps (on threes; 6 fps "on fours" would be 2,500 frames but looks choppy) and rendered at 960x540, which also keeps the file small (the encode upscales to 1920x1080).
 
 ## Status
 Sample: `scenes/goldfish_memory/` (first four scenes of the 6 Dec goldfish Short). `scene.py` and `build.py` at this folder's top level are the earlier generic text-card attempt, kept for reference and NOT the format.
