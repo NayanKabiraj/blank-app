@@ -69,6 +69,9 @@ DOMAINS: dict[str, dict] = {
     d[0]: {"id": d[0], "name": d[1], "family": d[2], "sensitivity": d[3], "visual": d[4], "seeds": d[5], "trend_queries": d[6]} for d in _D
 }
 SENSITIVE = {k for k, v in DOMAINS.items() if v["sensitivity"] == "sensitive"}
+# domains that carry WISDOM (how to think, what the past teaches, how to live and work well); the daily mix always has at least one (rule 38, 6 Dec 2026)
+WISDOM = {"philosophy", "history", "literature", "psychology", "careers", "art_culture", "business", "economics", "civics", "religion_culture"}
+WISDOM_FORMATS = ("lessons_history", "simple_complex", "why_happens", "then_now", "problem_solution")
 
 # format id -> (name, how it is shaped, suggested seconds for a Short, domains it suits or "any")
 FORMATS: dict[str, dict] = {f[0]: {"id": f[0], "name": f[1], "shape": f[2], "seconds": f[3], "suits": f[4]} for f in [

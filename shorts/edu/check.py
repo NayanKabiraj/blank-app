@@ -2,6 +2,7 @@
 
     "edu": {"domain": "maths", "format": "simple_complex", "level": "beginner", "learning_objective": "After this the viewer can explain why 3-4-5 is a right triangle ...",
             "research_date": "2026-12-06",
+            "wisdom": "One sentence the viewer can carry into life: what this teaches about thinking, people or the world.",
             "story": {"hook": 1, "question": 2, "concept": 3, "demonstration": 4, "insight": 5, "takeaway": 6},        # scene numbers (1-based) or short text per stage
             "claims": [{"text": "...", "kind": "fact", "status": "VERIFIED", "sources": [{"url": "https://...", "title": "...", "publisher": "...", "type": "primary", "accessed": "2026-12-06", "opened": true}]}],
             "visual": {"treatment": "...", "demonstration": "what moves/changes on screen to teach the concept"},
@@ -50,6 +51,9 @@ def check(plan: dict, today: str | None = None) -> tuple[list[str], list[str]]:
     missing = [s for s in catalog.STAGES if not story.get(s)]
     if missing:
         err.append(f"edu.story is missing stage(s): {', '.join(missing)} (hook, question, concept, demonstration, insight, takeaway)")
+    wis = (edu.get("wisdom") or "").strip()
+    if len(_words(wis)) < 6:
+        warn.append("edu.wisdom: add the one-sentence lesson the viewer should remember and can use (rule 38: videos bring knowledge AND wisdom)")
     # --- difficulty language (spec E)
     if level in catalog.LEVELS:
         limit = catalog.LEVELS[level]["max_words_per_sentence"]

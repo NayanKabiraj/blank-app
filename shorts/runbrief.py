@@ -114,6 +114,13 @@ def brief(now: dt.datetime | None = None) -> str:
         L += ["", lineart.brief_line(today)]
     except Exception:                                                                      # the line-art line must never break the morning brief
         pass
+    try:
+        from .edu import planner as edu_planner
+        slots = edu_planner.plan_day(today.isoformat(), 3, history=hist)
+        L += ["", "EDUCATION FIRST (rule 38, from 7 Dec 2026): every Short topic comes from this mix of 30 knowledge domains; one slot is always WISDOM (the takeaway is a lesson to remember). The patterns above decide WHICH angle gets views, not whether it teaches. "
+              "Check each plan with `python3 -m shorts.edu check plan.json`.", edu_planner.render(slots, today.isoformat())]
+    except Exception as exc:  # noqa: BLE001 - the education mix must never break the morning brief
+        L.append(f"Education mix: n/a ({str(exc)[:60]})")
     L += ["", "Recent topics (never repeat): " + " | ".join(dict.fromkeys(f"{e['date'][5:]} {e['topic'][:46]}" for e in (hist[-14:] + doc[-4:])))]
     q = [e for e in _load(ROOT / "strategy" / "research-queue.json", []) if e.get("status") in ("researched", "ready")]
     L.append("Researched queue (prefer these; read the dossier, re-verify only items marked recheck): " + (" | ".join(f"{e['topic'][:44]} [{e.get('niche', '')}, {e.get('kind', '')}, gate {e.get('gate_score', '?')}, {e.get('dossier', '')}]" for e in q[:12]) if q else "empty (use fresh research)"))
