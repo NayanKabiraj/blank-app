@@ -59,7 +59,7 @@ def choose_engine(preferred: str | None = None) -> str:
     return "BLENDER_EEVEE" if gpu_available() else "CYCLES"
 
 
-def setup_render(scene, width: int, height: int, fps: int, frames: int, engine: str = "CYCLES", samples: int = 24, motion_blur: bool = True, threads: int = 0) -> None:
+def setup_render(scene, width: int, height: int, fps: int, frames: int, engine: str = "CYCLES", samples: int = 24, motion_blur: bool = True, threads: int = 0, fast: bool = False) -> None:
     r = scene.render
     r.resolution_x, r.resolution_y, r.resolution_percentage = width, height, 100
     r.fps = fps
@@ -88,7 +88,15 @@ def setup_render(scene, width: int, height: int, fps: int, frames: int, engine: 
             c.denoiser = "OPENIMAGEDENOISE"
         except Exception:  # noqa: BLE001
             pass
-        c.max_bounces, c.diffuse_bounces, c.glossy_bounces, c.transmission_bounces, c.volume_bounces = 4, 2, 2, 2, 0
+        c.max_bounces, c.diffuse_bounces, c.glossy_bounces, c.transmission_bounces, c.volume_bounces = (3 if fast else 4), (1 if fast else 2), 2, 2, 0
+        if fast:
+            try:
+                c.transparent_max_bounces = 4        # god-ray cones and halos are transparent: 8 -> 4
+                c.adaptive_threshold = 0.08
+                c.adaptive_min_samples = 0
+                c.samples = min(samples, 8)
+            except Exception:  # noqa: BLE001
+                pass
         c.caustics_reflective = c.caustics_refractive = False
         c.use_fast_gi = False
         try:

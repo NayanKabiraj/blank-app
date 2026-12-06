@@ -50,6 +50,26 @@ FAMILIES: dict[str, dict] = {
         "transitions": ["wipeleft", "slideup", "pixelize", "zoomin", "circleopen"],
         "fx": ["grid", "particles", "glow"],
     },
+    "math": {
+        "label": "animated geometry, equations and proofs you can see",
+        "keywords": r"math|geometry|theorem|triangle|algebra|equation|fraction|prime|number|angle|pythagoras|calculus|probability|statistic|percent|average|graph|infinity|pi\b|square|circle|proof",
+        "niches": ["Maths Explained", "Mathematics", "Mathematics and Statistics"],
+        "palettes": [("#06161c", "#4dd0e1", "#ffd54f"), ("#0a1a14", "#69f0ae", "#ffab40"), ("#120b1f", "#b388ff", "#ffe082")],
+        "lighting": "studio_three_point",
+        "cameras": ["orbit_dolly", "push_in_rack", "parallax_slide", "crane_down"],
+        "transitions": ["dissolve", "slideup", "wipeleft", "circleopen"],
+        "fx": ["dust", "glow"],
+    },
+    "society": {
+        "label": "maps, markets, institutions and everyday systems",
+        "keywords": r"econom|money|inflation|market|bank|tax|trade|business|startup|law|right|constitution|government|civic|vote|city|country|geograph|map|border|language|word|culture|music|art|book|career|skill|architecture|building|bridge|plane|aviation|transport|religion|philosoph",
+        "niches": ["Economics", "Civics", "Geography", "Culture", "Careers", "Language", "Architecture", "Aviation"],
+        "palettes": [("#0e1118", "#7aa2ff", "#ffcf5c"), ("#14110d", "#e8b66b", "#6bb3a0"), ("#0b1214", "#5fd0c0", "#ff8f6b")],
+        "lighting": "soft_daylight",
+        "cameras": ["parallax_slide", "crane_down", "orbit_dolly", "push_in_rack"],
+        "transitions": ["dissolve", "wipeleft", "slideup", "fadewhite"],
+        "fx": ["dust", "glow"],
+    },
     "myth": {
         "label": "visual comparisons, demonstrations and transformations",
         "keywords": r"myth|really|truth|wrong|false|true or|misconception|busted|actually|do we|does the|is it true|fact or",
@@ -74,8 +94,20 @@ FAMILIES: dict[str, dict] = {
 LAYOUTS = ["subject_center", "subject_left", "subject_right", "low_hero", "high_wide"]
 
 
+def family_for_domain(domain: str) -> str | None:
+    """The cinematic family of an educational domain id (shorts/edu/catalog.py), or None when unknown."""
+    try:
+        from shorts.edu import catalog
+        return catalog.DOMAINS[domain]["family"]
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def pick_style(topic: str, niche: str = "", texts: list[str] | None = None) -> str:
     """The family for a video: the channel niche decides first, then the keywords of the topic and the narration (most hits wins; ties go to the order of FAMILIES)."""
+    fam = family_for_domain(niche)            # a domain id (maths, civics ...) may be passed as the niche
+    if fam in FAMILIES:
+        return fam
     for name, f in FAMILIES.items():
         if niche in f["niches"]:
             return name

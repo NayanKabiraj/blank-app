@@ -121,7 +121,81 @@ def _generic_set(spec: dict, pal: dict) -> Vector:
     return Vector((0, 0, 0))
 
 
-DEMOS = {"seasons": demo_seasons}
+def demo_pythagoras(spec: dict, pal: dict) -> Vector:
+    """3-4-5 right triangle: unit tiles of the 3x3 and 4x4 squares fly onto the 5x5 square on the hypotenuse and exactly fill it (9 + 16 = 25). The picture is the proof."""
+    fps = spec["fps"]
+    rnd = seeded(spec["look"]["seed"])
+    A, B, C = Vector((0, 0, 0)), Vector((-4, 0, 0)), Vector((0, 0, 3))
+    # triangle slab
+    me = bpy.data.meshes.new("Tri")
+    y0, y1 = -0.18, 0.18
+    vs = [(A.x, y0, A.z), (B.x, y0, B.z), (C.x, y0, C.z), (A.x, y1, A.z), (B.x, y1, B.z), (C.x, y1, C.z)]
+    me.from_pydata(vs, [], [(0, 1, 2), (3, 5, 4), (0, 3, 4, 1), (1, 4, 5, 2), (2, 5, 3, 0)])
+    me.update()
+    tri = bpy.data.objects.new("Triangle", me)
+    bpy.context.scene.collection.objects.link(tri)
+    M.assign(tri, M.glossy("TriM", "#e9eef7", 0.3, 0.0, "#e9eef7", 0.25))
+    tri.scale = (0.001, 0.001, 0.001)
+    tri.keyframe_insert("scale", frame=1)
+    tri.scale = (1, 1, 1)
+    tri.keyframe_insert("scale", frame=_frame(0.8, fps))
+    ang = math.radians(-36.87)
+    u, n = Vector((0.8, 0, 0.6)), Vector((-0.6, 0, 0.8))
+    mat_a = M.glossy("TileA", pal["accent"], 0.35, 0.0, pal["accent"], 0.5)      # the 3x3 square
+    mat_b = M.glossy("TileB", pal["primary"], 0.35, 0.0, pal["primary"], 0.5)    # the 4x4 square
+    starts = [(Vector((i + 0.5, 0, j + 0.5)), mat_a) for i in range(3) for j in range(3)] + [(Vector((-(i + 0.5), 0, -(j + 0.5))), mat_b) for i in range(4) for j in range(4)]
+    block = [(i, j) for i in range(2, 5) for j in range(2, 5)]                       # far 3x3 corner of the big square takes the 9 tiles
+    rest = [(i, j) for i in range(5) for j in range(5) if (i, j) not in block]       # the L-shaped rest takes the 16
+    slots = block + rest
+    t_fly0, t_fly1 = 3.4, 7.2
+    for k, ((p0, mat), (si, sj)) in enumerate(zip(starts, slots)):
+        target = B + u * (si + 0.5) + n * (sj + 0.5)
+        bpy.ops.mesh.primitive_cube_add(size=1.0, location=p0)
+        t = bpy.context.object
+        t.name = f"Tile{k}"
+        M.assign(t, mat)
+        base = (0.9, 0.36, 0.9)
+        pop = 0.3 + rnd.uniform(0, 1.1)
+        f_pop0, f_pop1 = _frame(pop, fps), _frame(pop + 0.45, fps)
+        t.scale = (0.001, 0.001, 0.001)
+        t.keyframe_insert("scale", frame=max(1, f_pop0 - 1))
+        for i in range(1, 7):
+            e = FX_out_back(i / 6)
+            t.scale = (base[0] * e, base[1] * e, base[2] * e)
+            t.keyframe_insert("scale", frame=f_pop0 + int((f_pop1 - f_pop0) * i / 6))
+        fa = _frame(t_fly0 + (k / len(starts)) * (t_fly1 - t_fly0 - 1.4) + rnd.uniform(0, 0.25), fps)
+        fb = fa + int(1.3 * fps)
+        for f in range(fa, fb + 1, 2):
+            s_ = smooth((f - fa) / max(1, fb - fa))
+            pos = p0.lerp(target, s_) + Vector((0, -2.6 * math.sin(math.pi * s_), 0))
+            t.location = pos
+            t.rotation_euler = (0, ang * s_, 0)
+            t.keyframe_insert("location", frame=f)
+            t.keyframe_insert("rotation_euler", frame=f)
+        t.location, t.rotation_euler = target, (0, ang, 0)
+        t.keyframe_insert("location", frame=fb + 1)
+        t.keyframe_insert("rotation_euler", frame=fb + 1)
+    # outlines drawn in: the two leg squares first, the hypotenuse square when the tiles start to travel
+    sq3 = [Vector(v) for v in ((0, 0, 0), (3, 0, 0), (3, 0, 3), (0, 0, 3), (0, 0, 0))]
+    sq4 = [Vector(v) for v in ((0, 0, 0), (-4, 0, 0), (-4, 0, -4), (0, 0, -4), (0, 0, 0))]
+    sq5 = [B, B + u * 5, B + u * 5 + n * 5, B + n * 5, B]
+    FX.draw_curve(sq3, _frame(0.6, fps), _frame(1.4, fps), pal["accent"], 0.05, 3.0, "Sq3")
+    FX.draw_curve(sq4, _frame(0.8, fps), _frame(1.6, fps), pal["primary"], 0.05, 3.0, "Sq4")
+    FX.draw_curve(sq5, _frame(2.6, fps), _frame(3.5, fps), "#ffffff", 0.06, 4.0, "Sq5")
+    spec["span"] = 19.0
+    spec["_subject"] = (-1.5, 0.0, 1.5)
+    spec["_light_scale"] = 3.2
+    spec["_text_offset"] = (1.0, -1.2, 6.9)
+    spec["_text_scale"] = 1.8
+    return Vector((-1.5, 0.0, 1.5))
+
+
+def FX_out_back(t: float) -> float:
+    from .core import out_back
+    return out_back(t)
+
+
+DEMOS = {"seasons": demo_seasons, "pythagoras": demo_pythagoras}
 
 
 # ------------------------------------------------------------------ scene
@@ -140,7 +214,7 @@ def build_scene(spec: dict) -> dict:
     if "dust" in look["fx"]:
         FX.dust(f_end, sub + Vector((0, -3.5, 0.3)), 4.5, 36, look["seed"] + 3, "#ffe9c8", 2.4)
     # lights
-    lights = LT.preset(look["lighting"], sub, pal, 1.0)
+    lights = LT.preset(look["lighting"], sub, pal, spec.get("_light_scale", 1.0))
     if spec.get("demo") == "seasons":
         sun_pos = Vector(spec["_sun"])
         s = bpy.data.lights.new("SunPoint", "POINT")
@@ -166,8 +240,9 @@ def build_scene(spec: dict) -> dict:
         if b["kind"] == "text":
             f_in = _frame(b["t"], fps)
             f_out = _frame(b["t"] + b.get("hold", 2.0), fps)
-            pos = Vector(b.get("pos", (sub.x + 0.2, sub.y - 0.2, sub.z + 2.4)))
-            FX.reveal_text(b["text"], pos, f_in, f_out, b.get("size", min(0.85, 7.5 / max(len(l) for l in b["text"].split("\n")))), b.get("color", pal["primary"]), 0.04, 3.5, font)
+            off = spec.get("_text_offset", (0.2, -0.2, 2.4))
+            pos = Vector(b.get("pos", (sub.x + off[0], sub.y + off[1], sub.z + off[2])))
+            FX.reveal_text(b["text"], pos, f_in, f_out, b.get("size", min(0.85, 7.5 / max(len(l) for l in b["text"].split("\n"))) * spec.get("_text_scale", 1.0)), b.get("color", pal["primary"]), 0.04, 3.5, font)
             FX.sparkle_burst(pos + Vector((0, 0, -0.5)), f_in, pal["accent"], 14, 1.2, look["seed"] + f_in, 12)
     # avatar
     av = None

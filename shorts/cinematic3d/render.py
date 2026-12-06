@@ -44,17 +44,19 @@ def render_frames(spec_path: Path, frames_dir: Path, preview: bool = False, engi
     return json.loads((frames_dir / "render_info.json").read_text(encoding="utf-8"))
 
 
-def frames_to_clip(frames_dir: Path, out: Path, fps: int, out_size: tuple[int, int] | None = None, step: int = 1, glow: float = 0.0, source_fps: int | None = None) -> Path:
+def frames_to_clip(frames_dir: Path, out: Path, fps: int, out_size: tuple[int, int] | None = None, step: int = 1, glow: float = 0.0, source_fps: int | None = None, interpolate: bool = False) -> Path:
     """PNG frames -> H.264 clip. `step` > 1 (previews) lowers the input rate; `out_size` scales with Lanczos (finals render small and are scaled up, 720x1280 -> 1080x1920); `glow` adds a cheap bloom
     (blurred copy blended with `screen` in RGB: blending in YUV tints the chroma planes) because Blender's compositor is not used."""
     vf = []
+    if interpolate and step > 1:
+        vf.append(f"framerate=fps={fps}")      # blends neighbouring frames: 12 fps render -> 24 fps
     if glow > 0:
         vf.append(f"format=gbrp,split[a][b];[a]gblur=sigma=10,eq=brightness=0.02[g];[b][g]blend=all_mode=screen:all_opacity={glow}")
     if out_size:
         vf.append(f"scale={out_size[0]}:{out_size[1]}:flags=lanczos")
     vf.append("format=yuv420p")
     # a filter graph with a split needs -filter_complex; join with commas after the first segment
-    graph = ",".join(vf) if glow <= 0 else vf[0] + "," + ",".join(vf[1:])
+    graph = ",".join(vf)
     inp_fps = (fps / step) if step > 1 else fps
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", f"{inp_fps}", "-pattern_type", "glob", "-i", str(frames_dir / "f_*.png"), "-vf", graph, "-r", str(fps), "-c:v", "libx264", "-crf", "17", "-preset", "medium",
            "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out)]
@@ -73,8 +75,9 @@ def main(argv: list[str] | None = None) -> int:
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     info = render_frames(Path(a.spec), out / "frames", a.preview, a.engine)
-    step = 6 if a.preview else 1
-    clip = frames_to_clip(out / "frames", out / ("preview.mp4" if a.preview else "clip.mp4"), spec["fps"], tuple(spec.get("out_size") or []) or None, step, spec.get("glow", 0.0))
+    fast = bool(spec.get("fast")) and not a.preview
+    step = 6 if a.preview else (2 if fast else 1)
+    clip = frames_to_clip(out / "frames", out / ("preview.mp4" if a.preview else "clip.mp4"), spec["fps"], tuple(spec.get("out_size") or []) or None, step, spec.get("glow", 0.0), interpolate=fast)
     print(json.dumps({**info, "clip": str(clip)}))
     return 0
 

@@ -14,7 +14,7 @@ FFmpeg (with `xfade`) is required. The channel's own Python (TTS venv) does not 
 ```bash
 python -m shorts.cinematic3d.run --plan-file plan.json --lang en --preview --out /tmp/c3d   # contact sheet + preview.mp4
 python -m shorts.cinematic3d.run --plan-file plan.json --lang en --out /tmp/c3d --remember   # final, adds the look to data/cinematic3d/history.json
-python -m shorts.cinematic3d.sample --narration voice.wav --out /tmp/sample [--preview]      # the 10 s reference scene (seasons)
+python -m shorts.cinematic3d.sample --topic pythagoras --narration voice.wav --out /tmp/sample [--preview] [--fast]   # 10 s reference scenes: seasons, pythagoras
 python3 .claude/skills/cinematic-director/scripts/plan_video.py "Why do we have seasons?" "Space & Universe"   # look only, no Blender
 ```
 Plans are the normal `shorts.plan` plans: the narration scenes and timings come from the existing voice track (`compose._voice_track`), so animation is synchronised to narration that already exists.
@@ -26,17 +26,20 @@ Plans are the normal `shorts.plan` plans: the narration scenes and timings come 
 - **FFmpeg** (`transitions.py`, `render.py`): xfade chains, glow, Lanczos 2x upscale, loudnorm, mux.
 - **Quality control** (`quality.py`): dimensions, duration, fps, black frames, frozen frames, frame-to-frame smoothness (jump ratio), narration sync, repetition against the ledger, render errors. A failed check exits non-zero.
 
-## Hardware (measured, 4 vCPU, no GPU)
-| step | cost |
-|---|---|
-| preview (270x480, 8 samples, every 6th frame) | about 1 s per rendered frame, a 10 s scene in under a minute |
-| final (540x960, 16 samples, denoised, motion blur) | about 5 s per frame: a 10 s scene at 24 fps is about 20 min; a 45-60 s Short about 1.5-2 h |
-| memory | under 2 GB; procedural materials only, no textures |
-Rendering at 540x960 and upscaling to 1080x1920 keeps a 45-60 s Short feasible on a CPU runner; a GPU runner or Eevee on real GL cuts that by 5-10x (`CINEMATIC3D_ENGINE=EEVEE`).
+## Hardware (measured on 4 vCPU, no GPU, 540x960 render, 1 s of video = 24 frames)
+| mode | cost per second of video | 10 s scene | notes |
+|---|---|---|---|
+| normal (16 samples, 24 fps) | 95 s | about 16 min | reference |
+| `--fast` (render every 2nd frame, 8 samples, 3 bounces, transparent bounces 4, FFmpeg blends back to 24 fps) | 39 s | about 6.5 min (measured: 387 s) | 2.5x faster; one frame compared with the normal render: PSNR 42 dB, no visible difference |
+| preview (270x480, 8 samples, every 6th frame) | 1 s per rendered frame | under a minute | for the contact sheet |
+Memory stays under 2 GB (procedural materials only). A 45-60 s Short is about 30-40 min in `--fast` mode on this CPU; split the frame range across 4 runners for another 4x (not implemented yet). Eevee needs a GPU to be faster than Cycles here (`CINEMATIC3D_ENGINE=EEVEE`).
+
+## Educational domains
+`shorts/edu` (rule 38, skill `edu-studio`) maps each of the 30 domains to a family here (`styles.family_for_domain`; maths -> `math`, civics/economics/geography/language/culture -> `society`). Pass a domain id as the niche and the look follows.
 
 ## Settings and honest limits
 - The brief asked for 5 English videos a day with manual publishing. The repository's current production settings are 6 uploads a day, English + Hindi, public with spaced release (CLAUDE.md rules 6, 11, 16, 33). This engine does not change them: it produces files only. Wiring it into a daily schedule is an owner decision (CPU time alone makes a full daily batch of 45-60 s finals impractical on a hosted runner).
 - Hindi on-screen text needs a Devanagari font path in the spec (`font`); the callouts fall back to Latin glyphs without it.
 - The avatar is a simple primitive cartoon; character animation is poses plus lip flap, not a rigged performance.
-- Only the `seasons` demo set is bespoke; other topics use the family's generic set (planet / molecule / etc.) and need a new function in `blender/scenes.py` for a tailored demonstration.
+- Only the `seasons` and `pythagoras` demo sets are bespoke; other topics use the family's generic set (planet / molecule / etc.) and need a new function in `blender/scenes.py` for a tailored demonstration.
 - Workflow: `.github/workflows/cinematic3d.yml` (manual dispatch) renders a preview or the sample and uploads it as an artifact only.

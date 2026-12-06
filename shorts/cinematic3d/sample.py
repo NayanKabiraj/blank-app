@@ -18,18 +18,35 @@ from . import audio, director, quality, render, styles
 
 FPS = 24
 DURATION = 10.0
-TEXT = ("Earth's seasons aren't about distance from the Sun. It's the tilt. When your half of the planet leans towards the Sun, its light hits more directly, and summer begins.")
-CALLOUTS = [{"phrase": "distance", "text": "NOT\nDISTANCE", "pose": "present", "hold": 1.6},
-            {"phrase": "tilt", "text": "23.4° TILT", "pose": "point", "hold": 2.0},
-            {"phrase": "summer", "text": "DIRECT LIGHT\n= SUMMER", "pose": "present", "hold": 2.0}]
+TOPICS = {
+    "seasons": {
+        "title": "Why do we have seasons?", "niche": "Space & Universe", "demo": "seasons", "camera": "orbit_dolly", "layout": None,
+        "text": "Earth's seasons aren't about distance from the Sun. It's the tilt. When your half of the planet leans towards the Sun, its light hits more directly, and summer begins.",
+        "callouts": [{"phrase": "distance", "text": "NOT\nDISTANCE", "pose": "present", "hold": 1.6},
+                     {"phrase": "tilt", "text": "23.4° TILT", "pose": "point", "hold": 2.0},
+                     {"phrase": "summer", "text": "DIRECT LIGHT\n= SUMMER", "pose": "present", "hold": 2.0}]},
+    "pythagoras": {
+        "title": "Why does the Pythagorean theorem work?", "niche": "Maths Explained", "demo": "pythagoras", "camera": "orbit_dolly", "layout": "subject_center",
+        "text": "Three squared plus four squared equals five squared. That's Pythagoras. In any right triangle, the two small squares exactly fill the big one.",
+        "callouts": [{"phrase": "equals", "text": "3² + 4² = 5²", "pose": "point", "hold": 1.8},
+                     {"phrase": "Pythagoras", "text": "a² + b² = c²", "pose": "present", "hold": 1.8},
+                     {"phrase": "fill", "text": "9 + 16 = 25", "pose": "present", "hold": 2.2}]},
+}
+TEXT = TOPICS["seasons"]["text"]
+CALLOUTS = TOPICS["seasons"]["callouts"]
 
 
-def build_spec(narration: Path, text: str = TEXT, samples: int = 16, size=(540, 960), seed: int = 20261206, history_path: Path | None = None) -> dict:
+def build_spec(narration: Path, text: str | None = None, samples: int = 16, size=(540, 960), seed: int = 20261206, history_path: Path | None = None, topic: str = "seasons", fast: bool = False) -> dict:
+    t = TOPICS[topic]
+    text = text or t["text"]
     span = audio.speech_span(narration)
-    plan = director.plan_video("Why do we have seasons?", "Space & Universe", [(0.0, DURATION, text)], history_path or Path("/nonexistent"), seed)
-    spec = director.scene_spec(0, text, 0.0, DURATION, plan["look"], plan["family"], "Why do we have seasons?", demo="seasons", narration_wav=narration, size=size, samples=samples, callouts=CALLOUTS)
-    spec["look"]["camera"] = "orbit_dolly"
+    plan = director.plan_video(t["title"], t["niche"], [(0.0, DURATION, text)], history_path or Path("/nonexistent"), seed)
+    spec = director.scene_spec(0, text, 0.0, DURATION, plan["look"], plan["family"], t["title"], demo=t["demo"], narration_wav=narration, size=size, samples=samples, callouts=t["callouts"])
+    spec["look"]["camera"] = t["camera"]
+    if t["layout"]:
+        spec["look"]["layout"] = t["layout"]
     spec["narration_span"] = span
+    spec["fast"] = fast
     return spec
 
 
@@ -42,7 +59,9 @@ def compose_final(clip: Path, narration: Path, out: Path) -> None:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--narration", required=True)
-    ap.add_argument("--text", default=TEXT)
+    ap.add_argument("--text", default=None)
+    ap.add_argument("--topic", default="seasons", choices=sorted(TOPICS))
+    ap.add_argument("--fast", action="store_true", help="render every 2nd frame at 8 samples with lighter light paths; FFmpeg interpolates back to 24 fps")
     ap.add_argument("--out", required=True)
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--reuse-frames", action="store_true", help="skip Blender, re-encode and re-check the frames already in OUT/frames")
@@ -50,12 +69,12 @@ def main(argv: list[str] | None = None) -> int:
     a = ap.parse_args(argv)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    spec = build_spec(Path(a.narration), a.text, a.samples)
+    spec = build_spec(Path(a.narration), a.text, a.samples, topic=a.topic, fast=a.fast)
     sp = out / "spec.json"
     sp.write_text(json.dumps(spec), encoding="utf-8")
     t0 = time.time()
     info = {"reused": True} if a.reuse_frames else render.render_frames(sp, out / "frames", preview=a.preview)
-    clip = render.frames_to_clip(out / "frames", out / ("preview.mp4" if a.preview else "clip.mp4"), spec["fps"], tuple(spec["out_size"]), 6 if a.preview else 1, spec["glow"])
+    clip = render.frames_to_clip(out / "frames", out / ("preview.mp4" if a.preview else "clip.mp4"), spec["fps"], tuple(spec["out_size"]), 6 if a.preview else (2 if a.fast else 1), spec["glow"], interpolate=a.fast and not a.preview)
     print(json.dumps({"render": info, "seconds": round(time.time() - t0, 1)}))
     if a.preview:
         return 0

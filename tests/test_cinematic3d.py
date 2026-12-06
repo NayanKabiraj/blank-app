@@ -100,3 +100,27 @@ def test_bpy_renders_one_frame(tmp_path: Path):
     sc.render.filepath = str(tmp_path / "f.png")
     bpy.ops.render.render(write_still=True)
     assert (tmp_path / "f.png").stat().st_size > 500
+
+
+def test_education_domains_map_to_families():
+    assert styles.pick_style("Why the Pythagorean theorem works", "maths", []) == "math"
+    assert styles.pick_style("How a bill becomes law", "civics", []) == "society"
+    assert styles.pick_style("anything", "Maths Explained", []) == "math"
+    assert set(styles.FAMILIES) >= {"math", "society"}
+
+
+@pytest.mark.skipif(not FFMPEG, reason="ffmpeg missing")
+def test_fast_mode_interpolates_12_fps_frames_back_to_24(tmp_path: Path):
+    from shorts.cinematic3d import render
+    frames = tmp_path / "frames"
+    frames.mkdir()
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=size=128x224:rate=12:duration=2", str(frames / "f_%04d.png")], check=True)
+    clip = render.frames_to_clip(frames, tmp_path / "c.mp4", 24, (128, 224), step=2, glow=0.2, interpolate=True)
+    info = quality.probe(clip)
+    assert info["fps"] == 24.0 and abs(info["duration"] - 2.0) < 0.2 and info["frames"] >= 46
+
+
+def test_sample_spec_has_fast_flag_and_both_topics():
+    from shorts.cinematic3d import sample
+    assert set(sample.TOPICS) == {"seasons", "pythagoras"}
+    assert "fast" in sample.build_spec.__code__.co_varnames

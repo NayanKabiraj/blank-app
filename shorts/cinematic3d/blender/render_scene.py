@@ -25,12 +25,15 @@ def main(spec_path: str, out_dir: str, preview: bool = False, engine: str | None
     fps, dur = spec["fps"], spec["duration"]
     frames = int(round(dur * fps)) + 1
     samples = spec.get("samples", 24)
-    step = 1
+    fast = bool(spec.get("fast")) and not preview
+    step = 2 if fast else 1          # fast: render every 2nd frame (12 fps), FFmpeg interpolates back to 24
+    if fast:
+        samples = min(samples, 8)
     if preview:
         w, h, samples, step = max(2, w // 2) // 2 * 2, max(2, h // 2) // 2 * 2, 8, 6
     t0 = time.time()
     built = scenes.build_scene(spec)
-    core.setup_render(scene, w, h, fps, frames, eng, samples, motion_blur=spec.get("motion_blur", True) and not preview, threads=spec.get("threads", 0))
+    core.setup_render(scene, w, h, fps, frames, eng, samples, motion_blur=spec.get("motion_blur", True) and not preview, threads=spec.get("threads", 0), fast=fast)
     scene.frame_step = step
     scene.render.filepath = str(out / "f_")
     build_s = time.time() - t0
