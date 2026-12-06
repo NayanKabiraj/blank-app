@@ -283,9 +283,11 @@ def demo_arch(spec: dict, pal: dict) -> Vector:
             st.keyframe_insert("scale", frame=max(1, _frame(t0, fps) - 1))
             st.location = (0, 0, 3.0)                       # drops in from above
             st.keyframe_insert("location", frame=max(1, _frame(t0, fps) - 1))
-            st.scale, st.location = (1, 1, 1), (0, 0, 0)
-            st.keyframe_insert("scale", frame=_frame(t0 + 0.5, fps))
-            st.keyframe_insert("location", frame=_frame(t0 + 0.5, fps))
+            dd = max(0.5, (t_span / len(order)) * 1.25)      # drops overlap, so something is always moving
+            st.scale = (1, 1, 1)
+            st.keyframe_insert("scale", frame=_frame(t0 + 0.3, fps))
+            st.location = (0, 0, 0)
+            st.keyframe_insert("location", frame=_frame(t0 + dd, fps))
             stones[i] = st
         piers = []
         for sx in (-1, 1):
@@ -298,7 +300,7 @@ def demo_arch(spec: dict, pal: dict) -> Vector:
         return grp, sz, stones, piers
 
     t_b, t_sq, t_th, t_ask, t_fl, t_ar, t_key = ph["blocks"], ph["squeeze"], ph["thrust"], ph["ask"], ph["flat"], ph["arcade"], ph["key"]
-    c_grp, c_sz, c_stones, c_piers = build_arch(0.0, "C", 1.0, max(2.0, t_sq - 1.0 - 1.0 - 1.0))
+    c_grp, c_sz, c_stones, c_piers = build_arch(0.0, "C", 0.3, max(2.0, t_sq - 0.3 - 1.8))
     # wooden centring: drawn in with the first stones, removed when the keystone has locked the arch
     cen = FX.draw_curve(FX.ring_points(Vector((0, 0, 0)), R_IN - 0.12, 60, tilt=math.pi / 2, a0=0.0, a1=math.pi), 2, _frame(1.6, fps), "#8b5a2b", 0.09, 1.2, "Centring")
     cen.parent = c_grp
@@ -357,6 +359,10 @@ def demo_arch(spec: dict, pal: dict) -> Vector:
         _ks(bt, t_ar + 4.3, t_ar + 5.0, (0.001,) * 3, (3.0, DEPTH + 0.4, 2.8), fps)
         r2 = _arrow(f"EndResist{sx}", Vector((sx * (R_OUT + 3.9), 0, -0.4)), math.pi if sx > 0 else 0.0, 2.2, "#4dff88", grp)
         _ks(r2, t_ar + 4.9, t_ar + 5.5, (0.001,) * 3, (1.2, 1.2, 1.2), fps)
+    # a slow sway of the whole set (about 4 degrees) keeps the picture alive in every hold and shows the arch is 3D
+    for f in range(1, _frame(dur, fps) + 1, 12):
+        world.rotation_euler = (0, 0, 0.07 * math.sin(2 * math.pi * (f / fps) / 15.0))
+        world.keyframe_insert("rotation_euler", frame=f)
     # the quiz: the keystone pulses
     ks = c_stones[N // 2]
     _ks(ks, t_key + 0.4, t_key + 0.9, (1, 1, 1), (1.18, 1.18, 1.18), fps)

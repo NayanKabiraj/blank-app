@@ -37,7 +37,7 @@ TEXT = TOPICS["seasons"]["text"]
 CALLOUTS = TOPICS["seasons"]["callouts"]
 
 
-ARCH_CALLOUTS = {2: ("VOUSSOIRS", "present"), 3: ("WEIGHT\nBECOMES SQUEEZE", "point"), 4: ("THRUST", "point"), 5: ("WHERE DOES\nIT GO?", "think"), 6: ("SUPPORTS\nRESIST IT", "present"), 7: ("NEIGHBOURS\nCANCEL", "present"), 8: ("KEYSTONE?", "think")}
+ARCH_CALLOUTS = {2: ("VOUSSOIRS", "present"), 3: ("WEIGHT\nBECOMES SQUEEZE", "point"), 4: ("THRUST", "point"), 5: ("WHERE DOES\nIT GO?", "think"), 6: ("SUPPORTS\nRESIST IT", "present"), 7: ("NEIGHBOURS\nCANCEL", "present"), 8: ("KEYSTONE?", "think"), 9: ("THANKS FOR\nWATCHING", "wave")}
 
 
 def arch_from_timeline(timeline: Path) -> tuple[str, list[dict], dict, float]:
@@ -108,7 +108,7 @@ def main(argv: list[str] | None = None) -> int:
     compose_final(clip, Path(a.narration), final, spec["duration"])
     narr_start = spec["narration_span"][0]
     # authored callout pop-ins are planned visual events, like cuts: they are not animation glitches
-    planned_pops = [int(b["t"] * FPS) for b in spec.get("beats", []) if b.get("kind") == "text"]
+    planned_pops = [int(b["t"] * FPS) for b in spec.get("beats", []) if b.get("kind") == "text"] + [int((b["t"] + b.get("hold", 2.0)) * FPS) for b in spec.get("beats", []) if b.get("kind") == "text"]
     rep = quality.run_checks(final, {"width": 1080, "height": 1920, "duration": spec["duration"], "fps": FPS, "tolerance": 0.15}, spec["look"]["camera"] + "|" + spec["look"]["layout"], [], [0.0], [0.0], planned_pops, [])
     (out / "quality.json").write_text(json.dumps(rep, indent=1), encoding="utf-8")
     for c in rep["checks"]:
