@@ -10,7 +10,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import datetime as dt
 import logging
+import os
 import shutil
 import sys
 from pathlib import Path
@@ -23,7 +25,24 @@ from . import build, thumbnail
 log = logging.getLogger("shorts.claymation")
 
 
+def history_from(folder: str) -> int:
+    """`run history <dir>`: merge the result.json files the per-language jobs produced into one history entry (same idea as shorts.director.run)."""
+    base = Path(folder)
+    results, plan_file = {}, None
+    for rj in sorted(base.rglob("result.json")):
+        results.update(json.loads(rj.read_text(encoding="utf-8")))
+        plan_file = plan_file or next(iter(rj.parent.glob("plan.json")), None)
+    if not results or not plan_file:
+        log.warning("history: no results found in %s", folder)
+        return 0
+    paper_run.write_short_history(Plan.model_validate_json(plan_file.read_text(encoding="utf-8")), results, dt.date.today().isoformat(), "claymation")
+    log.info("history written for %s", sorted(results))
+    return 0
+
+
 def main() -> int:
+    if len(sys.argv) > 2 and sys.argv[1] == "history":
+        return history_from(sys.argv[2])
     ap = argparse.ArgumentParser()
     ap.add_argument("--plan-file", required=True)
     ap.add_argument("--langs", default=config.LANGS)
@@ -54,7 +73,8 @@ def main() -> int:
         shutil.rmtree(out)
     out.mkdir(parents=True)
     (out / "plan.json").write_text(raw, encoding="utf-8")
-    r = paper_run.run_short(plan, langs, out, args.dry_run, build_mod=build, thumbs_mod=thumbnail, engine="claymation")
+    # per-language runners (daily-shorts.yml) set CLAY_DEFER_HISTORY: one `history` job writes the topic memory after both finish
+    r = paper_run.run_short(plan, langs, out, args.dry_run, build_mod=build, thumbs_mod=thumbnail, engine="claymation", write_history=not os.environ.get("CLAY_DEFER_HISTORY"))
     (out / "result.json").write_text(json.dumps(r["results"], ensure_ascii=False, indent=1), encoding="utf-8")
     log.info("Done: %s", json.dumps(r["results"], ensure_ascii=False))
     return 1 if r["failures"] else 0

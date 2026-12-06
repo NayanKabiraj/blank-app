@@ -29,7 +29,7 @@ def _stamp(sec: float) -> str:
     return f"{sec // 60}:{sec % 60:02d}" if sec < 3600 else f"{sec // 3600}:{sec % 3600 // 60:02d}:{sec % 60:02d}"
 
 
-def run_short(plan: Plan, langs: list[str], out: Path, dry_run: bool, build_mod=None, thumbs_mod=None, engine: str = "paperui") -> dict:
+def run_short(plan: Plan, langs: list[str], out: Path, dry_run: bool, build_mod=None, thumbs_mod=None, engine: str = "paperui", write_history: bool = True) -> dict:
     build_mod, thumbs_mod = build_mod or build, thumbs_mod or thumbs
     scripts = {"en": plan.english, "hi": plan.hindi}
     today = dt.date.today().isoformat()
@@ -62,17 +62,22 @@ def run_short(plan: Plan, langs: list[str], out: Path, dry_run: bool, build_mod=
         except Exception:  # noqa: BLE001 - keep going so the other language can still be made
             log.exception("Failed to produce the %s paperui Short", lang)
             failures.append(lang)
-    if not dry_run and results:
-        config.DATA_DIR.mkdir(exist_ok=True)
-        hist = json.loads(config.HISTORY_FILE.read_text()) if config.HISTORY_FILE.exists() else []
-        hist.append({"date": today, "niche": plan.niche, "topic": plan.topic, "mood": plan.mood, "cluster": plan.cluster,
-                     "follow_ups": plan.follow_ups, "next_video": plan.english.next_video, "gate_score": plan.gate_score,
-                     "engine": engine, "videos": results})
-        plans_dir = config.DATA_DIR / "plans"
-        plans_dir.mkdir(exist_ok=True)
-        (plans_dir / f"{today}.json").write_text(plan.model_dump_json(indent=2), encoding="utf-8")
-        config.HISTORY_FILE.write_text(json.dumps(hist[-365:], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if not dry_run and results and write_history:
+        write_short_history(plan, results, today, engine)
     return {"results": results, "failures": failures}
+
+
+def write_short_history(plan: Plan, results: dict, today: str, engine: str) -> None:
+    """Topic memory for the daily run (data/history.json) and the day's plan (data/plans/<date>.json)."""
+    config.DATA_DIR.mkdir(exist_ok=True)
+    hist = json.loads(config.HISTORY_FILE.read_text()) if config.HISTORY_FILE.exists() else []
+    hist.append({"date": today, "niche": plan.niche, "topic": plan.topic, "mood": plan.mood, "cluster": plan.cluster,
+                 "follow_ups": plan.follow_ups, "next_video": plan.english.next_video, "gate_score": plan.gate_score,
+                 "engine": engine, "videos": results})
+    plans_dir = config.DATA_DIR / "plans"
+    plans_dir.mkdir(exist_ok=True)
+    (plans_dir / f"{today}.json").write_text(plan.model_dump_json(indent=2), encoding="utf-8")
+    config.HISTORY_FILE.write_text(json.dumps(hist[-365:], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def run_documentary(plan: DocPlan, langs: list[str], out: Path, dry_run: bool, keep_in_repo: bool) -> dict:

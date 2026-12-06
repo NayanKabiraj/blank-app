@@ -4,18 +4,17 @@ from __future__ import annotations
 
 import json
 import logging
-import math
 import os
-import re
 import subprocess
 from pathlib import Path
 
 from .. import compose, config, outro
 from ..cinematic3d.render import bpy_python
-from ..paperui import build as paper
 
 log = logging.getLogger(__name__)
 HERE = Path(__file__).resolve().parent
+SCENES = HERE / "scenes"
+MOODS = {"calm", "upbeat", "dramatic", "inspiring", "mysterious"}
 FPS = 12                                     # stop motion "on twos": the whole point of the format and why it is cheap to render
 SIZES = {"portrait": (540, 960), "landscape": (960, 540)}
 OUT_SIZE = {"portrait": (1080, 1920), "landscape": (1920, 1080)}
@@ -24,31 +23,33 @@ FONT_FOR = {"en": "Noto Sans", "hi": "Noto Sans Devanagari"}
 
 
 def render_size(layout: str) -> tuple[int, int, int]:
-    """(width, height, samples). CLAY_PREVIEW=1 renders at a quarter of the pixels and 4 samples for pipeline tests."""
+    """(width, height, samples). CLAY_SAMPLES overrides the 10 samples (denoised); CLAY_PREVIEW=1 renders at half size and 4 samples for pipeline tests."""
     w, h = SIZES[layout]
-    s = int(os.environ.get("CLAY_SAMPLES", "16"))
+    s = int(os.environ.get("CLAY_SAMPLES", "10"))
     if os.environ.get("CLAY_PREVIEW"):
         return w // 2, h // 2, 4
     return w, h, s
 
 
-def make_cfg(scenes, timeline, total: float, lang: str, hook_text: str = "", layout: str = "portrait") -> dict:
-    spec = paper.make_spec(scenes, timeline, total, lang, layout, FPS, None, hook_text)
-    spec["layout"] = layout
-    return spec
+def write_timeline(timeline, total: float, lang: str, work: Path) -> Path:
+    """The narration timeline the authored scene reads (env CLAY_TIMELINE): [[start, end, text], ...] per plan scene (the last is the closing line)."""
+    p = work / "timeline.json"
+    p.write_text(json.dumps({"timeline": [[round(s, 3), round(e, 3), t] for s, e, t in timeline], "total": round(total, 3), "lang": lang}, ensure_ascii=False), encoding="utf-8")
+    return p
 
 
-def render_frames(cfg: dict, frames: Path, work: Path) -> None:
+def render_frames(pack: str, timeline_json: Path, frames: Path, layout: str = "portrait") -> None:
     py = bpy_python()
     if not py:
         raise RuntimeError("Blender (bpy) is not installed: pip install bpy==5.2.5 on Python 3.13 or set CINEMATIC3D_PYTHON (see shorts/claymation/__init__.py)")
-    cfg_path = work / "clay_cfg.json"
-    cfg_path.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
-    w, h, samples = render_size(cfg["layout"])
+    scene = SCENES / pack / "scene.py"
+    if not scene.exists():
+        raise RuntimeError(f"claymation scene not found: {scene} (the plan's animation_pack must name a folder in shorts/claymation/scenes/)")
+    w, h, samples = render_size(layout)
     frames.mkdir(parents=True, exist_ok=True)
-    cmd = [py, str(HERE / "scene.py"), "--", "--res", str(w), str(h), "--samples", str(samples), "--out", str(frames)]
-    log.info("Rendering clay frames: %s", " ".join(cmd[-8:]))
-    r = subprocess.run(cmd, env={**os.environ, "CLAY_CFG": str(cfg_path)}, capture_output=True, text=True)
+    cmd = [py, str(scene), "--", "--res", str(w), str(h), "--samples", str(samples), "--out", str(frames)]
+    log.info("Rendering clay frames: %s", " ".join(cmd[1:]))
+    r = subprocess.run(cmd, env={**os.environ, "CLAY_TIMELINE": str(timeline_json)}, capture_output=True, text=True)
     n = len(list(frames.glob("*.png")))
     if r.returncode != 0 or n == 0:
         raise RuntimeError(f"claymation render failed ({r.returncode}, {n} frames):\n{(r.stdout + r.stderr)[-1800:]}")
@@ -95,36 +96,37 @@ def caption_ass(spec: dict, lang: str, out: Path, layout: str = "portrait") -> P
 
 
 def encode(frames: Path, ass: Path, total: float, layout: str, out: Path) -> Path:
-    """12 fps frames -> 24 fps (every frame held twice, like a real stop-motion edit), upscaled, with film grain, vignette and captions. No audio yet."""
+    """12 fps frames -> 24 fps (every frame held twice, like a stop-motion edit), upscaled, with film grain, vignette and captions. The last frame is held if the scene ends early. No audio yet."""
     W, H = OUT_SIZE[layout]
-    vf = f"scale={W}:{H}:flags=lanczos,noise=alls=3:allf=t,vignette=angle=PI/6,fps=24,subtitles={ass}:fontsdir=/usr/share/fonts,format=yuv420p"
+    vf = f"tpad=stop_mode=clone:stop_duration=3,scale={W}:{H}:flags=lanczos,noise=alls=3:allf=t,vignette=angle=PI/6,fps=24,subtitles={ass}:fontsdir=/usr/share/fonts,format=yuv420p"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "%04d.png"), "-vf", vf, "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "19", str(out)]
     subprocess.run(cmd, check=True)
     return out
 
 
-def _thumb_frame(frames: Path, spec: dict, work: Path, layout: str) -> Path:
-    """A clean clay frame (no captions) for the thumbnail: the stat card if there is one, else an early content card, late in its scene so everything has popped in."""
-    k = next((i for i, sc in enumerate(spec["scenes"]) if sc["kind"] == "stat"), min(3, len(spec["scenes"]) - 2))
-    sc = spec["scenes"][max(0, k)]
-    f = min(len(list(frames.glob("*.png"))), int(round((sc["end"] - 0.4) * FPS)) + 1)
-    src = frames / f"{f:04d}.png"
-    return src
+def thumb_frame(frames: Path, timeline, k: int | None = None) -> Path:
+    """A clean clay frame (no captions) for the thumbnail: late in scene k (default 4th) so everything has popped in."""
+    n = len(timeline)
+    k = min(3, max(0, n - 2)) if k is None else k
+    f = min(len(list(frames.glob("*.png"))), int(round((timeline[k][1] - 0.4) * FPS)) + 1)
+    return frames / f"{f:04d}.png"
 
 
 def build_short(script, lang: str, mood: str, work: Path) -> tuple[Path, Path]:
-    """Returns (video path, a frame picked for the thumbnail)."""
+    """Returns (video path, a clay frame for the thumbnail). The plan's animation_pack names the authored scene."""
     work = work.resolve()
     work.mkdir(parents=True, exist_ok=True)
+    pack = (script.animation_pack or "").strip()
     script = outro.with_outro(script, lang)
     voice, timeline, voice_end = compose._voice_track(script.scenes, lang, work, window=(config.MIN_DURATION, config.MAX_DURATION))
     total = min(config.MAX_DURATION, max(config.MIN_DURATION, voice_end + config.TAIL))
-    spec = make_cfg(script.scenes, timeline, total, lang, script.hook_text, "portrait")
+    tl = write_timeline(timeline, total, lang, work)
     frames = work / "frames"
-    render_frames(spec, frames, work)
+    render_frames(pack, tl, frames)
+    spec = {"scenes": [{"start": s, "end": e, "text": t, "keyword": sc.keyword or "", "outro": False} for sc, (s, e, t) in zip(script.scenes, timeline)]}
     ass = caption_ass(spec, lang, work / "captions.ass")
     encode(frames, ass, total, "portrait", work / "video.mp4")
-    thumb = _thumb_frame(frames, spec, work, "portrait")
+    thumb = thumb_frame(frames, timeline)
     out = work / f"claymation_{lang}.mp4"
-    compose._mix(work, voice, total, mood if mood in paper.MOODS else "inspiring", out)
+    compose._mix(work, voice, total, mood if mood in MOODS else "inspiring", out)
     return out, thumb

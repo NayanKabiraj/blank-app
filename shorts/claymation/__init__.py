@@ -1,9 +1,15 @@
-"""Claymation format (owner decision, 6 Dec 2026: "push the claymation style for all videos and shorts", CLAUDE.md rule 39).
+"""Claymation format (owner decision 6 Dec 2026, CLAUDE.md rule 39): real clay stop-motion made with headless Blender (the `bpy` module, CPU) and the vendored skill `.claude/skills/blender-claymation` (claylib, MIT).
 
-The SAME plan schema as every style (`shorts.plan.Plan`; each scene's `graphic` is built as a clay diorama, `animation_pack` = "claymation") with the same voice, closing line, thumbnail, upload queue and history.
-Blender (the `bpy` module, CPU) renders a stop-motion set "on twos" at 12 fps with the vendored skill `.claude/skills/blender-claymation` (claylib, MIT); FFmpeg adds grain, captions and the voice/music mix.
+Claude AUTHORS a Blender scene per video, `shorts/claymation/scenes/<id>/scene.py` (reference: `goldfish_memory`), driven by the narration timeline; the plan's `animation_pack` is that folder name.
+Reusable clay props live in `props.py` (index `LIBRARY.md`) and grow with every video.
 
-    scene.py   runs inside a Python that has bpy: reads the cfg JSON (env CLAY_CFG) and renders frames
-    build.py   narration -> timing -> cfg -> frames -> clip -> captions -> mix (build_short)
-    run.py     entry point, same CLI as shorts.paperui.run
+    build.py   narration -> timeline -> scene.py frames (12 fps on twos) -> grain, vignette, ASS captions -> voice and music mix
+    run.py     entry point, same CLI as shorts.paperui.run (same plan schema, thumbnail, upload queue and history)
 """
+from pathlib import Path
+
+SCENES = Path(__file__).resolve().parent / "scenes"
+
+
+def pack_exists(pack: str) -> bool:
+    return bool(pack) and (SCENES / pack / "scene.py").exists()
