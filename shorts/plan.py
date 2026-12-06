@@ -207,14 +207,14 @@ def _animation_problems(plan) -> list[str]:
         return out
     for lang, s in _present(plan):
         pack = (s.animation_pack or "").strip()
-        if pack == "paperui":          # Paper UI (owner choice 5 Dec 2026): the picture is drawn from each scene's `graphic` by shorts/paperui/scene.html, nothing to author per video
+        if pack in ("paperui", "claymation"):          # Paper UI / claymation (owner choice 5 Dec 2026): the picture is drawn from each scene's `graphic` by shorts/paperui/scene.html, nothing to author per video
             scenes = list(s.scenes)
             bare = [i + 1 for i, sc in enumerate(scenes[1:], 1) if sc.graphic is None]
             if len(bare) > len(scenes) // 3:
                 out.append(f"{lang}: paperui scenes {bare} have no `graphic`: give every content scene a graphic (title, keyword, stat, steps, flow, build, cycle, race, compare, bars, chat, quiz or myth) so each one shows something new")
             continue
         if not pack:
-            out.append(f"{lang}: animation_pack is empty - set animation_pack to \"paperui\" (the channel look since 5 Dec 2026; each scene's `graphic` is drawn as a paper-UI card)")
+            out.append(f"{lang}: animation_pack is empty - set animation_pack to \"claymation\" (the channel look since 6 Dec 2026; each scene's `graphic` is built as a clay diorama; \"paperui\" is the fallback look)")
             continue
         try:
             from . import anidoodle

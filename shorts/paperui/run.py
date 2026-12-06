@@ -29,7 +29,8 @@ def _stamp(sec: float) -> str:
     return f"{sec // 60}:{sec % 60:02d}" if sec < 3600 else f"{sec // 3600}:{sec % 3600 // 60:02d}:{sec % 60:02d}"
 
 
-def run_short(plan: Plan, langs: list[str], out: Path, dry_run: bool) -> dict:
+def run_short(plan: Plan, langs: list[str], out: Path, dry_run: bool, build_mod=None, thumbs_mod=None, engine: str = "paperui") -> dict:
+    build_mod, thumbs_mod = build_mod or build, thumbs_mod or thumbs
     scripts = {"en": plan.english, "hi": plan.hindi}
     today = dt.date.today().isoformat()
     results, failures = {}, []
@@ -38,21 +39,21 @@ def run_short(plan: Plan, langs: list[str], out: Path, dry_run: bool) -> dict:
     for lang in langs:
         try:
             script = scripts[lang]
-            video, frame = build.build_short(script, lang, plan.mood, out / f"work_{lang}")
+            video, frame = build_mod.build_short(script, lang, plan.mood, out / f"work_{lang}")
             final = out / f"{today}_{lang}.mp4"
             shutil.move(video, final)
-            thumb = thumbs.for_script(script, frame, out / f"{today}_{lang}.jpg", short=True)
+            thumb = thumbs_mod.for_script(script, frame, out / f"{today}_{lang}.jpg", short=True)
             desc = strategy.up_next(script.description, script.next_video, lang)
             (out / f"{today}_{lang}_youtube.txt").write_text(
                 f"TITLE:\n{script.title} #Shorts\n\nDESCRIPTION:\n{desc}\n\nTAGS:\n{', '.join(script.tags)}\n\nPINNED COMMENT:\n{script.pinned_comment}\n", encoding="utf-8")
-            entry = {"file": final.name, "engine": "paperui"}
+            entry = {"file": final.name, "engine": engine}
             day = config.VIDEOS_DIR / today
             day.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(final, day / f"paperui_{lang}.mp4")
-            shutil.copy2(out / f"{today}_{lang}_youtube.txt", day / f"paperui_{lang}_youtube.txt")
+            shutil.copy2(final, day / f"{engine}_{lang}.mp4")
+            shutil.copy2(out / f"{today}_{lang}_youtube.txt", day / f"{engine}_{lang}_youtube.txt")
             if thumb and Path(thumb).exists():
-                shutil.copy2(thumb, day / f"paperui_{lang}_thumbnail.jpg")
-            entry["saved_to"] = f"videos/{today}/paperui_{lang}.mp4"
+                shutil.copy2(thumb, day / f"{engine}_{lang}_thumbnail.jpg")
+            entry["saved_to"] = f"videos/{today}/{engine}_{lang}.mp4"
             if dry_run:
                 log.info("Dry run: not uploading %s", final)
             else:
@@ -66,7 +67,7 @@ def run_short(plan: Plan, langs: list[str], out: Path, dry_run: bool) -> dict:
         hist = json.loads(config.HISTORY_FILE.read_text()) if config.HISTORY_FILE.exists() else []
         hist.append({"date": today, "niche": plan.niche, "topic": plan.topic, "mood": plan.mood, "cluster": plan.cluster,
                      "follow_ups": plan.follow_ups, "next_video": plan.english.next_video, "gate_score": plan.gate_score,
-                     "engine": "paperui", "videos": results})
+                     "engine": engine, "videos": results})
         plans_dir = config.DATA_DIR / "plans"
         plans_dir.mkdir(exist_ok=True)
         (plans_dir / f"{today}.json").write_text(plan.model_dump_json(indent=2), encoding="utf-8")
