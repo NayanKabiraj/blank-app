@@ -33,10 +33,13 @@ def scene_spec(i: int, scene_text: str, start: float, end: float, look: dict, fa
         phrase = keyword or ""
         callouts = [{"phrase": phrase, "text": (headline or keyword).upper()}] if phrase and (headline or keyword) else []
     for c in callouts:
-        try:
-            t = audio.find_phrase_time(scene_text, c["phrase"], 0.0, dur)
-        except ValueError:
-            continue
+        if "t" in c:                       # an explicit time (seconds into the scene), e.g. a plan scene start
+            t = float(c["t"])
+        else:
+            try:
+                t = audio.find_phrase_time(scene_text, c["phrase"], 0.0, dur)
+            except ValueError:
+                continue
         beats.append({"t": round(t, 2), "kind": "text", "text": c["text"], "hold": c.get("hold", 2.0)})
         beats.append({"t": round(max(0.0, t - 0.1), 2), "kind": "pose", "pose": c.get("pose") or _pose_for(scene_text)})
     beats.sort(key=lambda b: b["t"])

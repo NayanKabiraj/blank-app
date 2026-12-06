@@ -190,12 +190,191 @@ def demo_pythagoras(spec: dict, pal: dict) -> Vector:
     return Vector((-1.5, 0.0, 1.5))
 
 
+def _wedge(name: str, i: int, n: int, r_in: float, r_out: float, depth: float, mat, gap: float = 0.012):
+    """Voussoir i of n: a wedge of the half ring between angles pi (left) and 0 (right), in the XZ plane."""
+    a0 = math.pi - (i / n) * math.pi - gap
+    a1 = math.pi - ((i + 1) / n) * math.pi + gap
+    P = lambda r, a, y: (r * math.cos(a), y, r * math.sin(a))
+    vs = [P(r_in, a0, -depth / 2), P(r_out, a0, -depth / 2), P(r_out, a1, -depth / 2), P(r_in, a1, -depth / 2),
+          P(r_in, a0, depth / 2), P(r_out, a0, depth / 2), P(r_out, a1, depth / 2), P(r_in, a1, depth / 2)]
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(vs, [], [(0, 1, 2, 3), (7, 6, 5, 4), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3), (3, 7, 4, 0)])
+    me.update()
+    for pl in me.polygons:
+        pl.use_smooth = False
+    ob = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(ob)
+    M.assign(ob, mat)
+    return ob
+
+
+def _arrow(name: str, origin: Vector, phi: float, length: float, color: str, parent=None):
+    """A flat arrow in the XZ plane pointing along local +X rotated by phi about Y (phi=0 right, pi left, pi/2 down, -pi/2 up). Returns the pivot empty (scale it to animate)."""
+    piv = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(piv)
+    piv.location = origin
+    piv.rotation_euler = (0, phi, 0)
+    mat = M.emissive(name + "M", color, 5.0)
+    bpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=0.13, depth=length * 0.72, location=(0, 0, 0))
+    sh = bpy.context.object
+    sh.rotation_euler = (0, math.pi / 2, 0)
+    sh.location = (length * 0.36, 0, 0)
+    M.assign(sh, mat)
+    sh.parent = piv
+    bpy.ops.mesh.primitive_cone_add(vertices=16, radius1=0.38, depth=length * 0.3, location=(0, 0, 0))
+    hd = bpy.context.object
+    hd.rotation_euler = (0, math.pi / 2, 0)
+    hd.location = (length * 0.85, 0, 0)
+    M.assign(hd, mat)
+    hd.parent = piv
+    if parent is not None:
+        piv.parent = parent
+    piv.scale = (0.001, 0.001, 0.001)
+    return piv
+
+
+def _ks(ob, t0: float, t1: float, a, b, fps: int, prop: str = "scale", overshoot: bool = True, hold_before: bool = True) -> None:
+    """Key `prop` from a to b between seconds t0 and t1 (smooth, optional overshoot)."""
+    f0, f1 = _frame(t0, fps), _frame(t1, fps)
+    if hold_before and f0 > 1:
+        setattr(ob, prop, a)
+        ob.keyframe_insert(prop, frame=f0 - 1)
+    n = max(2, f1 - f0)
+    for i in range(n + 1):
+        e = FX_out_back(i / n) if overshoot else smooth(i / n)
+        setattr(ob, prop, tuple(x + (y - x) * e for x, y in zip(a, b)))
+        ob.keyframe_insert(prop, frame=f0 + i)
+
+
+def demo_arch(spec: dict, pal: dict) -> Vector:
+    """How an arch holds itself up, timed to the narration (spec['phases'] = seconds): voussoirs are set on a wooden centring and the keystone locks it, the load squeezes the stones along a thrust line, the arch pushes
+    sideways, the supports resist, a flatter arch pushes harder, and in a row of arches the neighbours cancel each other's push so only the end supports are braced."""
+    fps, dur = spec["fps"], spec["duration"]
+    ph = spec["phases"]
+    N, R_IN, R_OUT, DEPTH = 11, 3.0, 3.8, 1.3
+    stone_a, stone_b = M.cartoon("StoneA", "#cdbb9d", 0.85), M.cartoon("StoneB", "#b8a587", 0.85)
+    key_mat = M.glossy("Keystone", pal["accent"], 0.4, 0.0, pal["accent"], 0.6)
+    ground_mat = M.cartoon("GroundM", "#4a4338", 0.95)
+    pier_mat = M.cartoon("PierM", "#8f826c", 0.9)
+    world = bpy.data.objects.new("World", None)
+    bpy.context.scene.collection.objects.link(world)
+    bpy.ops.mesh.primitive_cube_add(size=1.0, location=(0, 0, -2.6))
+    gr = bpy.context.object
+    gr.scale = (60, 5, 2.0)
+    M.assign(gr, ground_mat)
+    gr.parent = world
+
+    def build_arch(x0: float, tag: str, t_build: float, t_span: float, flat: bool = False):
+        grp = bpy.data.objects.new(f"Arch{tag}", None)
+        bpy.context.scene.collection.objects.link(grp)
+        grp.location = (x0, 0, 0)
+        grp.parent = world
+        sz = bpy.data.objects.new(f"Stones{tag}", None)
+        bpy.context.scene.collection.objects.link(sz)
+        sz.parent = grp
+        sz.scale = (1, 1, 0.6 if flat else 1.0)
+        order = [0, 10, 1, 9, 2, 8, 3, 7, 4, 6, 5]        # springers first, keystone last
+        stones = {}
+        for k, i in enumerate(order):
+            st = _wedge(f"V{tag}{i}", i, N, R_IN, R_OUT, DEPTH, key_mat if i == N // 2 else (stone_a if i % 2 else stone_b))
+            st.parent = sz
+            t0 = t_build + (k / len(order)) * t_span
+            st.scale = (0.001, 0.001, 0.001)
+            st.keyframe_insert("scale", frame=max(1, _frame(t0, fps) - 1))
+            st.location = (0, 0, 3.0)                       # drops in from above
+            st.keyframe_insert("location", frame=max(1, _frame(t0, fps) - 1))
+            st.scale, st.location = (1, 1, 1), (0, 0, 0)
+            st.keyframe_insert("scale", frame=_frame(t0 + 0.5, fps))
+            st.keyframe_insert("location", frame=_frame(t0 + 0.5, fps))
+            stones[i] = st
+        piers = []
+        for sx in (-1, 1):
+            bpy.ops.mesh.primitive_cube_add(size=1.0, location=(sx * (R_IN + R_OUT) / 2, 0, -0.95))
+            pr = bpy.context.object
+            pr.scale = ((R_OUT - R_IN) + 0.5, DEPTH + 0.1, 1.9)
+            M.assign(pr, pier_mat)
+            pr.parent = grp
+            piers.append(pr)
+        return grp, sz, stones, piers
+
+    t_b, t_sq, t_th, t_ask, t_fl, t_ar, t_key = ph["blocks"], ph["squeeze"], ph["thrust"], ph["ask"], ph["flat"], ph["arcade"], ph["key"]
+    c_grp, c_sz, c_stones, c_piers = build_arch(0.0, "C", 1.0, max(2.0, t_sq - 1.0 - 1.0 - 1.0))
+    # wooden centring: drawn in with the first stones, removed when the keystone has locked the arch
+    cen = FX.draw_curve(FX.ring_points(Vector((0, 0, 0)), R_IN - 0.12, 60, tilt=math.pi / 2, a0=0.0, a1=math.pi), 2, _frame(1.6, fps), "#8b5a2b", 0.09, 1.2, "Centring")
+    cen.parent = c_grp
+    _ks(cen, t_sq - 0.8, t_sq - 0.2, (1, 1, 1), (0.001, 0.001, 0.001), fps, overshoot=False)
+    # load arrows on the top, the thrust line through the stones
+    loads = [_arrow(f"Load{k}", Vector((x, 0, R_OUT + 2.8)), math.pi / 2, 2.2, pal["primary"], c_grp) for k, x in enumerate((-1.4, 0.0, 1.4))]
+    for k, a in enumerate(loads):
+        _ks(a, t_sq + 0.2 + 0.15 * k, t_sq + 0.9 + 0.15 * k, (0.001,) * 3, (1, 1, 1), fps)
+    line = FX.draw_curve(FX.ring_points(Vector((0, 0, 0)), (R_IN + R_OUT) / 2, 80, tilt=math.pi / 2, a0=0.0, a1=math.pi), _frame(t_sq + 1.2, fps), _frame(t_sq + 3.0, fps), "#ffffff", 0.07, 5.0, "ThrustLine")
+    line.parent = c_sz
+    for a in loads:
+        _ks(a, t_th - 0.6, t_th - 0.1, (1, 1, 1), (0.001,) * 3, fps, overshoot=False)
+    # thrust: sideways arrows at the springing, the piers give a little, then resist (green) while the arch stays up
+    th = [_arrow(f"Thrust{k}", Vector((sx * (R_OUT + 0.15), 0, 0.5)), 0.0 if sx > 0 else math.pi, 2.4, "#ff9f43", c_grp) for k, sx in enumerate((1, -1))]
+    res = [_arrow(f"Resist{k}", Vector((sx * (R_OUT + 3.0), 0, -0.4)), math.pi if sx > 0 else 0.0, 2.2, "#4dff88", c_grp) for k, sx in enumerate((1, -1))]
+    for a in th:
+        _ks(a, t_th + 0.2, t_th + 0.9, (0.001,) * 3, (1, 1, 1), fps)
+    for sx, pr in zip((-1, 1), c_piers):
+        x0 = pr.location.x
+        _ks(pr, t_th + 0.9, t_th + 1.8, (x0, 0, -0.95), (x0 + sx * 0.35, 0, -0.95), fps, "location", False)
+        _ks(pr, t_ask + 0.8, t_ask + 1.6, (x0 + sx * 0.35, 0, -0.95), (x0, 0, -0.95), fps, "location", False)
+    for a in res:
+        _ks(a, t_ask + 0.8, t_ask + 1.5, (0.001,) * 3, (1, 1, 1), fps)
+    # flatter arch: the stones squash, the push grows
+    _ks(c_sz, t_fl + 0.2, t_fl + 2.0, (1, 1, 1), (1, 1, 0.6), fps, overshoot=False)
+    for a in th:
+        _ks(a, t_fl + 0.4, t_fl + 2.0, (1, 1, 1), (1.7, 1.2, 1.2), fps, overshoot=False)
+    for a in res:
+        _ks(a, t_fl + 0.4, t_fl + 2.0, (1, 1, 1), (1.4, 1.2, 1.2), fps, overshoot=False)
+    # a row of arches: the whole set shrinks to fit, two neighbours appear, the push between arches cancels, only the end supports stay braced
+    L_gap = R_IN + R_OUT + 0.4
+    _ks(world, t_ar - 0.2, t_ar + 1.6, (1, 1, 1), (0.42, 0.42, 0.42), fps, overshoot=False)
+    nb = []
+    for sx, tag in ((-1, "L"), (1, "R")):
+        grp, sz, stones, piers = build_arch(sx * L_gap, tag, t_ar + 0.8, 2.0, flat=True)
+        nb.append((sx, grp, piers))
+    ends = []
+    for sx, grp, piers in nb:
+        outer = _arrow(f"EndThrust{sx}", Vector((sx * (R_OUT + 0.15), 0, 0.5)), 0.0 if sx > 0 else math.pi, 2.4, "#ff9f43", grp)
+        _ks(outer, t_ar + 2.6, t_ar + 3.2, (0.001,) * 3, (1.5, 1.2, 1.2), fps)
+        ends.append(outer)
+        # inner push toward the centre arch: it meets the centre arch's own push and the two cancel
+        inner = _arrow(f"InnerThrust{sx}", Vector((-sx * (R_OUT + 0.15), 0, 0.5)), math.pi if sx > 0 else 0.0, 2.4, "#ff9f43", grp)
+        _ks(inner, t_ar + 2.6, t_ar + 3.2, (0.001,) * 3, (1.5, 1.2, 1.2), fps)
+        _ks(inner, t_ar + 4.0, t_ar + 4.6, (1.5, 1.2, 1.2), (0.001,) * 3, fps, overshoot=False)
+    for a, sx in zip(th, (1, -1)):
+        _ks(a, t_ar + 4.0, t_ar + 4.6, (1.7, 1.2, 1.2), (0.001,) * 3, fps, overshoot=False)
+    for a in res:
+        _ks(a, t_ar + 4.0, t_ar + 4.6, (1.4, 1.2, 1.2), (0.001,) * 3, fps, overshoot=False)
+    for sx, grp, piers in nb:
+        bpy.ops.mesh.primitive_cube_add(size=1.0, location=(sx * (R_OUT + 1.8), 0, -0.6))
+        bt = bpy.context.object
+        bt.scale = (0.001, 0.001, 0.001)
+        M.assign(bt, pier_mat)
+        bt.parent = grp
+        _ks(bt, t_ar + 4.3, t_ar + 5.0, (0.001,) * 3, (3.0, DEPTH + 0.4, 2.8), fps)
+        r2 = _arrow(f"EndResist{sx}", Vector((sx * (R_OUT + 3.9), 0, -0.4)), math.pi if sx > 0 else 0.0, 2.2, "#4dff88", grp)
+        _ks(r2, t_ar + 4.9, t_ar + 5.5, (0.001,) * 3, (1.2, 1.2, 1.2), fps)
+    # the quiz: the keystone pulses
+    ks = c_stones[N // 2]
+    _ks(ks, t_key + 0.4, t_key + 0.9, (1, 1, 1), (1.18, 1.18, 1.18), fps)
+    _ks(ks, t_key + 1.6, t_key + 2.0, (1.18, 1.18, 1.18), (1, 1, 1), fps, overshoot=False)
+    spec["span"] = 16.0
+    spec["_subject"] = (0.0, 0.0, 1.2)
+    spec["_light_scale"] = 2.6
+    spec["_text_offset"] = (0.0, -1.2, 7.4)
+    spec["_text_scale"] = 1.7
+    return Vector((0.0, 0.0, 1.2))
+
+
 def FX_out_back(t: float) -> float:
     from .core import out_back
     return out_back(t)
 
 
-DEMOS = {"seasons": demo_seasons, "pythagoras": demo_pythagoras}
+DEMOS = {"seasons": demo_seasons, "pythagoras": demo_pythagoras, "arch": demo_arch}
 
 
 # ------------------------------------------------------------------ scene
