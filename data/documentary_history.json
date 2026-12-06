@@ -937,5 +937,99 @@
         "video_id": "-ELPQkjhADw"
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "niche": "India Explained",
+    "topic": "How the Indian monsoon works",
+    "cluster": "The Indian monsoon",
+    "follow_ups": [
+      "Why does Mawsynram get so much rain?",
+      "How does El Nino change the Indian monsoon?",
+      "Why do cities flood after one heavy rain?"
+    ],
+    "next_video": "Why does Mawsynram get so much rain?",
+    "gate_score": 80,
+    "engine": "paperui",
+    "videos": {
+      "en": {
+        "file": "2026-12-06_documentary_en.mp4",
+        "engine": "paperui",
+        "chapters": [
+          {
+            "title": "A season that rules a nation",
+            "start": 0.0
+          },
+          {
+            "title": "Land versus ocean",
+            "start": 41.4
+          },
+          {
+            "title": "The journey of the rain",
+            "start": 81.9
+          },
+          {
+            "title": "One of the wettest places",
+            "start": 131.8
+          },
+          {
+            "title": "When the rain misses",
+            "start": 165.9
+          },
+          {
+            "title": "Rain in a warming world",
+            "start": 208.1
+          },
+          {
+            "title": "Trade on the wind",
+            "start": 242.8
+          },
+          {
+            "title": "Why it matters",
+            "start": 265.2
+          }
+        ],
+        "video_id": "dKrc3KxV5YU"
+      },
+      "hi": {
+        "file": "2026-12-06_documentary_hi.mp4",
+        "engine": "paperui",
+        "chapters": [
+          {
+            "title": "एक मौसम जो देश चलाता है",
+            "start": 0.0
+          },
+          {
+            "title": "ज़मीन बनाम समंदर",
+            "start": 38.8
+          },
+          {
+            "title": "बारिश का सफ़र",
+            "start": 82.8
+          },
+          {
+            "title": "सबसे गीली जगहों में से एक",
+            "start": 147.2
+          },
+          {
+            "title": "जब बारिश चूक जाए",
+            "start": 183.2
+          },
+          {
+            "title": "गरम दुनिया में बारिश",
+            "start": 230.0
+          },
+          {
+            "title": "हवा पर चलता व्यापार",
+            "start": 268.7
+          },
+          {
+            "title": "यह क्यों मायने रखता है",
+            "start": 291.4
+          }
+        ],
+        "video_id": "OYzIsXgcsgI"
+      }
+    }
   }
 ]
