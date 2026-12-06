@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       format:
-        description: "cinematic (premium motion-graphics Short - deep navy/black, glow, particles, camera drift, FFmpeg crossfades; same plan schema as shorts; renders only, never uploads), shorts (the daily 45-55 second whiteboard Shorts), documentary (5-15 minute whiteboard videos; plan schema: python -m shorts.plan doc-schema), director (Claude-directed dynamic Three.js Short from a manifest in manifest_json), director-documentary (the same, 5-10 minute landscape), paperui (the channel format since 5 Dec 2026: PAPER UI Short - warm paper, dark app-window cards, word-by-word caption pill, drawn in code from each scene's graphic; plan animation_pack = paperui; same plan schema as shorts), paperui-documentary (the same, 1920x1080 long-form from the documentary plan schema), anidoodle (an anidoodle CHALKBOARD Short, the channel format since 3 Dec 2026: a chalkboard film written as code in anidoodle/films/<animation_pack>/film.ts, rendered by the pinned anidoodle engine; same plan schema as shorts), lineart (a line-art story Short: ink-on-paper SVG scene lineart/scenes/<animation_pack>/ rendered in headless Chromium; same plan schema as shorts, animation_pack = the scene id), stockreel (real Wikimedia Commons stock-footage Short, Ken Burns pan/zoom, from the same plan schema as shorts; no API key needed), stockreel-documentary (the same, long-form), voicelab (voice samples, no video), ytauth (one-time YouTube sign-in) or upload (upload an already saved day to YouTube, or just check the credentials with dry_run)"
+        description: "claymation (the channel format from 6 Dec 2026: a real clay stop-motion Short rendered with headless Blender from a scene Claude authored in shorts/claymation/scenes/<animation_pack>/; same plan schema as shorts; one language per runner, about an hour of rendering), cinematic (premium motion-graphics Short - deep navy/black, glow, particles, camera drift, FFmpeg crossfades; same plan schema as shorts; renders only, never uploads), shorts (the daily 45-55 second whiteboard Shorts), documentary (5-15 minute whiteboard videos; plan schema: python -m shorts.plan doc-schema), director (Claude-directed dynamic Three.js Short from a manifest in manifest_json), director-documentary (the same, 5-10 minute landscape), paperui (the channel format since 5 Dec 2026: PAPER UI Short - warm paper, dark app-window cards, word-by-word caption pill, drawn in code from each scene's graphic; plan animation_pack = paperui; same plan schema as shorts), paperui-documentary (the same, 1920x1080 long-form from the documentary plan schema), anidoodle (an anidoodle CHALKBOARD Short, the channel format since 3 Dec 2026: a chalkboard film written as code in anidoodle/films/<animation_pack>/film.ts, rendered by the pinned anidoodle engine; same plan schema as shorts), lineart (a line-art story Short: ink-on-paper SVG scene lineart/scenes/<animation_pack>/ rendered in headless Chromium; same plan schema as shorts, animation_pack = the scene id), stockreel (real Wikimedia Commons stock-footage Short, Ken Burns pan/zoom, from the same plan schema as shorts; no API key needed), stockreel-documentary (the same, long-form), voicelab (voice samples, no video), ytauth (one-time YouTube sign-in) or upload (upload an already saved day to YouTube, or just check the credentials with dry_run)"
         type: string
         default: "shorts"
       auth_code:
@@ -66,7 +66,7 @@ jobs:
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os
           langs = [x.strip() for x in os.environ["IN_LANGS"].split(",") if x.strip()]
-          split = os.environ["IN_FORMAT"].startswith("director")
+          split = os.environ["IN_FORMAT"].startswith("director") or os.environ["IN_FORMAT"] == "claymation"
           print("langs=" + json.dumps(langs if split else [",".join(langs)]))
           PY
 
@@ -109,6 +109,7 @@ jobs:
       # voice engine: piper (default, fast) or parler (Indic Parler-TTS, Rohit / Thoma, slow); set the TTS_ENGINE variable
       TTS_ENGINE: ${{ vars.TTS_ENGINE || 'chatterbox' }}
       HF_HUB_DISABLE_XET: '1'
+      CLAY_DEFER_HISTORY: ${{ inputs.format == 'claymation' && '1' || '' }}   # claymation: one runner per language, the history job below writes the topic memory once
     steps:
       - uses: actions/checkout@v4
 
@@ -123,6 +124,16 @@ jobs:
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg fonts-noto-core fonts-noto-ui-core libcairo2-dev libpango1.0-dev pkg-config python3-dev
           fc-list | grep -i -E "NotoSans(Devanagari)?-" | head -5
+
+      - name: Install Blender (bpy on Python 3.13, CPU) for the claymation format
+        if: ${{ inputs.format == 'claymation' }}
+        run: |
+          sudo apt-get install -y -q libegl1 libgl1 libxi6 libxrender1 libxkbcommon0 libsm6 libfribidi0
+          python -m pip install -q uv
+          uv venv --python 3.13 "$HOME/bpyenv"
+          uv pip install -q --python "$HOME/bpyenv/bin/python" "bpy==5.2.5" numpy pillow
+          "$HOME/bpyenv/bin/python" -c "import bpy; print('Blender', bpy.app.version_string)"
+          echo "CINEMATIC3D_PYTHON=$HOME/bpyenv/bin/python" >> "$GITHUB_ENV"
 
       - name: Cache synthesized English lines (a retried run reuses them)
         uses: actions/cache@v4
@@ -199,14 +210,14 @@ jobs:
             shorts/director/package-lock.json
 
       - name: Install the animation renderer (Playwright + headless Chromium)
-        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && !startsWith(inputs.format, 'director') && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' }}
+        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && !startsWith(inputs.format, 'director') && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' && inputs.format != 'claymation' }}
         working-directory: shorts/explainer
         run: |
           npm ci --no-audit --no-fund
           npx playwright install --with-deps chromium
 
       - name: Install the director engine (Three.js + fonts + Playwright + headless Chromium; also draws the thumbnails)
-        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && inputs.format != 'voicelab' && !startsWith(inputs.format, 'paperui') && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' }}
+        if: ${{ inputs.format != 'upload' && inputs.format != 'ytauth' && inputs.format != 'voicelab' && !startsWith(inputs.format, 'paperui') && !startsWith(inputs.format, 'stockreel') && inputs.format != 'cinematic' && inputs.format != 'lineart' && inputs.format != 'anidoodle' && inputs.format != 'claymation' }}
         working-directory: shorts/director
         run: |
           npm ci --no-audit --no-fund
@@ -293,6 +304,7 @@ jobs:
             cp "$SAMPLE" "$RUNNER_TEMP/plan.json"
           fi
           if [ "$IN_FORMAT" = "lineart" ]; then python -m shorts.lineart.run --plan-file "$RUNNER_TEMP/plan.json" --langs "${{ matrix.langs }}" --validate-only || echo "::warning::Line-art plan has warnings (see above)"
+          elif [ "$IN_FORMAT" = "claymation" ]; then python -m shorts.claymation.run --plan-file "$RUNNER_TEMP/plan.json" --langs "${{ matrix.langs }}" --validate-only || echo "::warning::Claymation plan has warnings (see above)"
           elif [ "$IN_FORMAT" = "paperui" ]; then python -m shorts.paperui.run --plan-file "$RUNNER_TEMP/plan.json" --langs "${{ matrix.langs }}" --validate-only || echo "::warning::Paper UI plan has warnings (see above)"
           elif [ "$IN_FORMAT" = "paperui-documentary" ]; then python -m shorts.paperui.run --plan-file "$RUNNER_TEMP/plan.json" --langs "${{ matrix.langs }}" --documentary --validate-only || echo "::warning::Paper UI documentary plan has warnings (see above)"
           elif [ "$IN_FORMAT" = "anidoodle" ]; then python -m shorts.anidoodle.run --plan-file "$RUNNER_TEMP/plan.json" --langs "${{ matrix.langs }}" --validate-only || echo "::warning::Anidoodle plan has warnings (see above)"
@@ -331,6 +343,8 @@ jobs:
             python -m shorts.stockreel.run "${ARGS[@]}" --documentary
           elif [ "$IN_FORMAT" = "lineart" ]; then
             python -m shorts.lineart.run "${ARGS[@]}"
+          elif [ "$IN_FORMAT" = "claymation" ]; then
+            python -m shorts.claymation.run "${ARGS[@]}"
           elif [ "$IN_FORMAT" = "paperui" ]; then
             python -m shorts.paperui.run "${ARGS[@]}"
           elif [ "$IN_FORMAT" = "paperui-documentary" ]; then
@@ -381,6 +395,11 @@ jobs:
             output_lineart/*_youtube.txt
             output_lineart/plan.json
             output_lineart/result.json
+            output_claymation/*.mp4
+            output_claymation/*.jpg
+            output_claymation/*_youtube.txt
+            output_claymation/plan.json
+            output_claymation/result.json
             output_paperui/*.mp4
             output_paperui/*.jpg
             output_paperui/*_youtube.txt
@@ -411,10 +430,10 @@ jobs:
             git status -sb | head -1
           fi
 
-  # director videos: one history entry for all languages, written after the per-language jobs finish
+  # director and claymation videos: one history entry for all languages, written after the per-language jobs finish
   history:
     needs: make-shorts
-    if: ${{ always() && startsWith(inputs.format, 'director') && !inputs.dry_run && needs.make-shorts.result != 'cancelled' }}
+    if: ${{ always() && (startsWith(inputs.format, 'director') || inputs.format == 'claymation') && !inputs.dry_run && needs.make-shorts.result != 'cancelled' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -430,7 +449,7 @@ jobs:
           path: results
       - name: Write the topic history
         run: |
-          python -m shorts.director.run history results
+          python -m shorts.${{ inputs.format == 'claymation' && 'claymation' || 'director' }}.run history results
           if [ -n "$(git status --porcelain data/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -4,7 +4,7 @@ name: Channel trends
 # Data + Analytics APIs shortly before the daily task runs. If the sign-in lacks the read-only scopes it records why instead of failing.
 on:
   schedule:
-    - cron: "15 2 * * *"
+    - cron: "30 23 * * *"
   workflow_dispatch:
 
 permissions:

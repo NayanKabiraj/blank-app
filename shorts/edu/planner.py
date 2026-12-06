@@ -74,8 +74,10 @@ def plan_day(date: str, slots: int = 5, ledger: list[dict] | None = None, histor
             out.append(d)
         return out
 
-    def pick_format(d: str, unusual: bool) -> str:
+    def pick_format(d: str, unusual: bool, wise_slot: bool = False) -> str:
         suited = [f for f in catalog.FORMATS.values() if f["suits"] == "any" or d in f["suits"]]
+        if d in catalog.WISDOM and wise_slot:
+            suited = [f for f in suited if f["id"] in catalog.WISDOM_FORMATS] or suited
         fresh = [f for f in suited if f["id"] not in used_formats and f["id"] not in recent_formats] or [f for f in suited if f["id"] not in used_formats] or suited
         fresh.sort(key=lambda f: (f["suits"] == "any" if unusual else f["suits"] != "any", _h(f"{date}|{d}|{f['id']}")))
         return fresh[0]["id"]
@@ -91,13 +93,19 @@ def plan_day(date: str, slots: int = 5, ledger: list[dict] | None = None, histor
             domain = hot[0] if hot else min(calm, key=lambda d: (counts.get(d, 0), _h(f"{date}|T|{d}")))
             why = "named by the research (trend)" if hot else "NO trend data given: least-covered domain stands in until research names one"
         elif kind == "evergreen":
-            domain = min(pool, key=lambda d: (counts.get(d, 0) + (1 if d == "myths" else 0), _h(f"{date}|E|{d}")))
-            why = "evergreen: least recently covered always-useful subject"
+            if slots >= 3 and not any(x["wisdom"] for x in picked):
+                wise = [d for d in pool if d in catalog.WISDOM and d not in catalog.SENSITIVE] or [d for d in pool if d in catalog.WISDOM] or pool
+                domain = min(wise, key=lambda d: (counts.get(d, 0), _h(f"{date}|W|{d}")))
+                why = "WISDOM slot: how to think, what the past teaches, how to live and work well (the takeaway is a lesson to remember)"
+            else:
+                domain = min(pool, key=lambda d: (counts.get(d, 0) + (1 if d == "myths" else 0), _h(f"{date}|E|{d}")))
+                why = "evergreen: least recently covered always-useful subject"
         else:
             rare = sorted(pool, key=lambda d: (counts.get(d, 0), _h(f"{date}|X|{d}")))
             domain = rare[0]
             why = "experimental: the least-used domain, unusual format"
-        fmt = pick_format(domain, unusual=(kind == "experimental"))
+        is_wise = why.startswith("WISDOM")
+        fmt = pick_format(domain, unusual=(kind == "experimental"), wise_slot=is_wise)
         used_domains.add(domain)
         used_formats.add(fmt)
         if domain in catalog.SENSITIVE:
@@ -105,14 +113,14 @@ def plan_day(date: str, slots: int = 5, ledger: list[dict] | None = None, histor
         level = LEVEL_CYCLE[(_h(date) + i) % len(LEVEL_CYCLE)] if kind != "experimental" else ("intermediate" if _h(date) % 2 else "advanced")
         dom = catalog.DOMAINS[domain]
         picked.append({"slot": i + 1, "type": kind, "domain": domain, "domain_name": dom["name"], "format": fmt, "format_name": catalog.FORMATS[fmt]["name"], "level": level,
-                       "sensitive": domain in catalog.SENSITIVE, "visual": dom["visual"], "cinematic_family": dom["family"], "seed_topics": dom["seeds"], "trend_queries": dom["trend_queries"], "why": why})
+                       "sensitive": domain in catalog.SENSITIVE, "wisdom": is_wise, "visual": dom["visual"], "cinematic_family": dom["family"], "seed_topics": dom["seeds"], "trend_queries": dom["trend_queries"], "why": why})
     return picked
 
 
 def render(slots: list[dict], date: str) -> str:
     lines = [f"EDUCATIONAL MIX for {date} ({len(slots)} videos)"]
     for s in slots:
-        lines.append(f"  {s['slot']}. [{s['type']:<12}] {s['domain_name']}  |  {s['format_name']}  |  {s['level']}" + ("  | REVIEW-GATED (sensitive: extra verification)" if s["sensitive"] else ""))
+        lines.append(f"  {s['slot']}. [{s['type']:<12}] {s['domain_name']}  |  {s['format_name']}  |  {s['level']}" + ("  | REVIEW-GATED (sensitive: extra verification)" if s["sensitive"] else "") + ("  | WISDOM" if s.get("wisdom") else ""))
         lines.append(f"       why: {s['why']}")
         lines.append(f"       visual: {s['visual']}")
         lines.append(f"       seeds (verify first, not final): {'; '.join(s['seed_topics'])}")

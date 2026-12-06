@@ -4,7 +4,7 @@ name: Viral Shorts research
 # writes data/viral/latest.json, which `python3 -m shorts.runbrief` prints and the plans use (`Viral:` line). Public metadata only, about 20 API quota units, nothing downloaded.
 on:
   schedule:
-    - cron: "25 2 * * *"
+    - cron: "45 23 * * *"
   workflow_dispatch:
 
 permissions:

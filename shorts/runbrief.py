@@ -60,7 +60,7 @@ def brief(now: dt.datetime | None = None) -> str:
     hist, doc = _load(config.HISTORY_FILE, []), _load(config.DATA_DIR / "documentary_history.json", [])
     dig = ct.digest(data, hist, doc)
     sunday = today.weekday() == 6
-    doc_day = sunday or (today.weekday() == 2 and today >= dt.date(2026, 12, 9))          # long-form test (owner request 26 Nov): Sunday, plus Wednesday from 9 Dec
+    doc_day = sunday and (today - dt.date(2026, 12, 6)).days % 14 == 0 and today >= dt.date(2026, 12, 20)     # long-form: ONE every two weeks, a fortnightly Sunday (owner instruction 6 Dec 2026; the last one was 6 Dec, rule 39)
     L = [f"# Run brief {today.isoformat()} ({today.strftime('%A')} IST)",
          f"Plan today: {'DOCUMENTARY DAY (' + today.strftime('%A') + '): 2 Short topics + 1 search-led long-form of 6-8 min built on a winning Short topic (a Part 2 candidate or a top family topic), each EN+HI' if doc_day else '3 Short topics, each EN+HI'}; target: {target(ROOT / 'strategy' / 'learnings.md')}.",
          "Auth: " + (ytauth.banner() or "OK (no authorization pending)"),
@@ -114,6 +114,13 @@ def brief(now: dt.datetime | None = None) -> str:
         L += ["", lineart.brief_line(today)]
     except Exception:                                                                      # the line-art line must never break the morning brief
         pass
+    try:
+        from .edu import planner as edu_planner
+        slots = edu_planner.plan_day(today.isoformat(), 3, history=hist)
+        L += ["", "EDUCATION FIRST (rule 38, from 7 Dec 2026): every Short topic comes from this mix of 30 knowledge domains; one slot is always WISDOM (the takeaway is a lesson to remember). The patterns above decide WHICH angle gets views, not whether it teaches. "
+              "Check each plan with `python3 -m shorts.edu check plan.json`.", edu_planner.render(slots, today.isoformat())]
+    except Exception as exc:  # noqa: BLE001 - the education mix must never break the morning brief
+        L.append(f"Education mix: n/a ({str(exc)[:60]})")
     L += ["", "Recent topics (never repeat): " + " | ".join(dict.fromkeys(f"{e['date'][5:]} {e['topic'][:46]}" for e in (hist[-14:] + doc[-4:])))]
     q = [e for e in _load(ROOT / "strategy" / "research-queue.json", []) if e.get("status") in ("researched", "ready")]
     L.append("Researched queue (prefer these; read the dossier, re-verify only items marked recheck): " + (" | ".join(f"{e['topic'][:44]} [{e.get('niche', '')}, {e.get('kind', '')}, gate {e.get('gate_score', '?')}, {e.get('dossier', '')}]" for e in q[:12]) if q else "empty (use fresh research)"))

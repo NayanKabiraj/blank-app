@@ -110,3 +110,20 @@ def test_verified_needs_opened_sources_and_publish_ready_requires_it():
     assert check.check(p, "2026-12-06")[0] == []
     ready, why = check.publish_ready(p)
     assert not ready and any("PARTIALLY VERIFIED" in w for w in why)
+
+
+def test_every_day_has_a_wisdom_slot_and_the_runbrief_shows_the_mix():
+    for d in ("2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"):
+        slots = planner.plan_day(d, 3, ledger=[], history=[])
+        wise = [x for x in slots if x["wisdom"]]
+        assert len(wise) == 1 and wise[0]["domain"] in catalog.WISDOM and wise[0]["format"] in catalog.WISDOM_FORMATS
+    from shorts import runbrief
+    import datetime as dt
+    assert "EDUCATION FIRST" in runbrief.brief(dt.datetime(2026, 12, 8, 9, 0, tzinfo=runbrief.IST))
+
+
+def test_missing_wisdom_line_is_a_warning():
+    p = _plan()
+    assert any("edu.wisdom" in w for w in check.check(p, "2026-12-06")[1])
+    p["edu"]["wisdom"] = "Look for the mechanism before you accept the story, then test it yourself."
+    assert not any("edu.wisdom" in w for w in check.check(p, "2026-12-06")[1])
