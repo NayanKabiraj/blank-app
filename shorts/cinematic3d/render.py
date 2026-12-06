@@ -46,10 +46,10 @@ def render_frames(spec_path: Path, frames_dir: Path, preview: bool = False, engi
 
 def frames_to_clip(frames_dir: Path, out: Path, fps: int, out_size: tuple[int, int] | None = None, step: int = 1, glow: float = 0.0, source_fps: int | None = None) -> Path:
     """PNG frames -> H.264 clip. `step` > 1 (previews) lowers the input rate; `out_size` scales with Lanczos (finals render small and are scaled up, 720x1280 -> 1080x1920); `glow` adds a cheap bloom
-    (blurred copy blended with `screen`) because Blender's compositor is not used."""
+    (blurred copy blended with `screen` in RGB: blending in YUV tints the chroma planes) because Blender's compositor is not used."""
     vf = []
     if glow > 0:
-        vf.append(f"split[a][b];[a]gblur=sigma=10,eq=brightness=0.02[g];[b][g]blend=all_mode=screen:all_opacity={glow}")
+        vf.append(f"format=gbrp,split[a][b];[a]gblur=sigma=10,eq=brightness=0.02[g];[b][g]blend=all_mode=screen:all_opacity={glow}")
     if out_size:
         vf.append(f"scale={out_size[0]}:{out_size[1]}:flags=lanczos")
     vf.append("format=yuv420p")

@@ -45,6 +45,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--text", default=TEXT)
     ap.add_argument("--out", required=True)
     ap.add_argument("--preview", action="store_true")
+    ap.add_argument("--reuse-frames", action="store_true", help="skip Blender, re-encode and re-check the frames already in OUT/frames")
     ap.add_argument("--samples", type=int, default=16)
     a = ap.parse_args(argv)
     out = Path(a.out)
@@ -53,7 +54,7 @@ def main(argv: list[str] | None = None) -> int:
     sp = out / "spec.json"
     sp.write_text(json.dumps(spec), encoding="utf-8")
     t0 = time.time()
-    info = render.render_frames(sp, out / "frames", preview=a.preview)
+    info = {"reused": True} if a.reuse_frames else render.render_frames(sp, out / "frames", preview=a.preview)
     clip = render.frames_to_clip(out / "frames", out / ("preview.mp4" if a.preview else "clip.mp4"), spec["fps"], tuple(spec["out_size"]), 6 if a.preview else 1, spec["glow"])
     print(json.dumps({"render": info, "seconds": round(time.time() - t0, 1)}))
     if a.preview:
@@ -61,7 +62,9 @@ def main(argv: list[str] | None = None) -> int:
     final = out / "cinematic_sample.mp4"
     compose_final(clip, Path(a.narration), final)
     narr_start = spec["narration_span"][0]
-    rep = quality.run_checks(final, {"width": 1080, "height": 1920, "duration": DURATION, "fps": FPS, "tolerance": 0.15}, spec["look"]["camera"] + "|" + spec["look"]["layout"], [], [0.0], [0.0], None, [])
+    # authored callout pop-ins are planned visual events, like cuts: they are not animation glitches
+    planned_pops = [int(b["t"] * FPS) for b in spec.get("beats", []) if b.get("kind") == "text"]
+    rep = quality.run_checks(final, {"width": 1080, "height": 1920, "duration": DURATION, "fps": FPS, "tolerance": 0.15}, spec["look"]["camera"] + "|" + spec["look"]["layout"], [], [0.0], [0.0], planned_pops, [])
     (out / "quality.json").write_text(json.dumps(rep, indent=1), encoding="utf-8")
     for c in rep["checks"]:
         print(("PASS " if c["ok"] else "FAIL ") + c["name"] + ": " + c["detail"])
