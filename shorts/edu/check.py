@@ -3,7 +3,7 @@
     "edu": {"domain": "maths", "format": "simple_complex", "level": "beginner", "learning_objective": "After this the viewer can explain why 3-4-5 is a right triangle ...",
             "research_date": "2026-12-06",
             "story": {"hook": 1, "question": 2, "concept": 3, "demonstration": 4, "insight": 5, "takeaway": 6},        # scene numbers (1-based) or short text per stage
-            "claims": [{"text": "...", "kind": "fact", "status": "VERIFIED", "sources": [{"url": "https://...", "title": "...", "publisher": "...", "type": "primary", "accessed": "2026-12-06"}]}],
+            "claims": [{"text": "...", "kind": "fact", "status": "VERIFIED", "sources": [{"url": "https://...", "title": "...", "publisher": "...", "type": "primary", "accessed": "2026-12-06", "opened": true}]}],
             "visual": {"treatment": "...", "demonstration": "what moves/changes on screen to teach the concept"},
             "extra_verification": {"reviewed_by": "...", "notes": "...", "jurisdiction": "India"}}        # required for sensitive domains
 """
@@ -86,6 +86,8 @@ def check(plan: dict, today: str | None = None) -> tuple[list[str], list[str]]:
                 dt.date.fromisoformat(s.get("accessed", ""))
             except Exception:  # noqa: BLE001
                 err.append(f"{where}: source needs an `accessed` date (YYYY-MM-DD)")
+        if c.get("status") == "VERIFIED" and sum(1 for s in srcs if s.get("opened") is True) < min(2, max(1, len(srcs))):
+            err.append(f"{where}: VERIFIED needs sources you actually opened (`opened: true`); a search-result excerpt is only PARTIALLY VERIFIED")
         if c.get("status") in ("VERIFIED", "PARTIALLY VERIFIED"):
             if c.get("kind") == "fact" and len(srcs) < 2:
                 err.append(f"{where}: a fact needs at least two independent sources (has {len(srcs)})")
@@ -120,6 +122,16 @@ def check(plan: dict, today: str | None = None) -> tuple[list[str], list[str]]:
     if not (vis.get("demonstration") or "").strip():
         err.append("edu.visual.demonstration: say what moves or changes on screen to teach the concept (a concept with no visual treatment is not allowed)")
     return err, warn
+
+
+def publish_ready(plan: dict) -> tuple[bool, list[str]]:
+    """A video may be published only when every fact claim is VERIFIED from opened sources (and `check` has no errors)."""
+    err, _ = check(plan)
+    why = list(err)
+    for i, c in enumerate((plan.get("edu") or {}).get("claims", []), 1):
+        if c.get("kind") == "fact" and c.get("status") != "VERIFIED":
+            why.append(f"claim {i} is {c.get('status')}: open the sources and verify it, or cut it")
+    return (not why), why
 
 
 def review_gated(plan: dict) -> bool:

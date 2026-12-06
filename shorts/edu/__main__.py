@@ -42,7 +42,9 @@ def main(argv=None) -> int:
             print("ERROR:", e)
         for w in warn:
             print("warn:", w)
+        ready, why = chk.publish_ready(plan)
         print("EDU CHECK:", "FAILED" if err else "OK", f"({len(err)} errors, {len(warn)} warnings)" + ("; REVIEW-GATED" if chk.review_gated(plan) else ""))
+        print("PUBLISH-READY:", "yes" if ready else "NO - " + "; ".join(why))
         return 1 if err else 0
     elif a.cmd == "record":
         plan = json.loads(Path(a.plan).read_text(encoding="utf-8"))

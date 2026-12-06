@@ -410,8 +410,9 @@ def validate(plan: Plan) -> list[str]:
     if "candidate" not in plan.research_summary.lower():
         problems.append("research_summary should start with 'Candidates:' (top 3 with scores) and say why the winner won")
     from .niches import NAMES
-    if plan.niche not in NAMES:
-        problems.append(f"niche {plan.niche!r} is not one of the channel's niches: {', '.join(NAMES)}")
+    from .edu.catalog import DOMAINS as _EDU
+    if plan.niche not in NAMES and plan.niche not in {d["name"] for d in _EDU.values()}:
+        problems.append(f"niche {plan.niche!r} is not one of the channel's niches or education domains: {', '.join(NAMES)}; python -m shorts.edu domains")
     problems += _lang_and_fiction_problems(plan)
     if plan.hindi is not None and not any("\u0900" <= ch <= "\u097f" for sc in plan.hindi.scenes for ch in sc.text):
         problems.append("hindi: narration is not in Devanagari script")
@@ -511,8 +512,9 @@ def validate_doc(plan: DocPlan) -> list[str]:
     if "candidate" not in plan.research_summary.lower():
         problems.append("research_summary should list the candidates and say why the winner won")
     from .niches import NAMES
-    if plan.niche not in NAMES:
-        problems.append(f"niche {plan.niche!r} is not one of the channel's niches: {', '.join(NAMES)}")
+    from .edu.catalog import DOMAINS as _EDU
+    if plan.niche not in NAMES and plan.niche not in {d["name"] for d in _EDU.values()}:
+        problems.append(f"niche {plan.niche!r} is not one of the channel's niches or education domains: {', '.join(NAMES)}; python -m shorts.edu domains")
     problems += _lang_and_fiction_problems(plan)
     if plan.hindi is not None and not any("\u0900" <= ch <= "\u097f" for sc in plan.hindi.scenes for ch in sc.text):
         problems.append("hindi: narration is not in Devanagari script")

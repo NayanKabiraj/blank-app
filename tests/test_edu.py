@@ -37,7 +37,7 @@ def test_other_slot_counts_follow_the_same_order():
 
 
 def _plan():
-    src = lambda url, pub, typ: {"url": url, "title": "t", "publisher": pub, "type": typ, "accessed": "2026-12-06"}
+    src = lambda url, pub, typ: {"url": url, "title": "t", "publisher": pub, "type": typ, "accessed": "2026-12-06", "opened": True}
     return {"topic": "Fixture topic", "english": {"scenes": [{"narration": "A short sentence. Another short one."}]},
             "edu": {"domain": "maths", "format": "simple_complex", "level": "beginner", "learning_objective": "After this the viewer can explain why the squares on the short sides fill the big one.",
                     "research_date": "2026-12-06", "story": {s: i + 1 for i, s in enumerate(catalog.STAGES)},
@@ -98,3 +98,15 @@ def test_ledger_roundtrip_and_comment_heuristic(tmp_path):
     c = ledger.classify_comments(["Now I understand!", "I'm confused, explain again", "Actually, that is wrong?"])
     assert (c["understood"], c["confused"], c["factual_challenges"]) == (1, 1, 1)
     assert "empty" in ledger.report(tmp_path / "none.json")
+
+
+def test_verified_needs_opened_sources_and_publish_ready_requires_it():
+    p = _plan()
+    assert check.publish_ready(p)[0]
+    for s in p["edu"]["claims"][0]["sources"]:
+        s["opened"] = False
+    assert any("actually opened" in e for e in check.check(p, "2026-12-06")[0])
+    p["edu"]["claims"][0]["status"] = "PARTIALLY VERIFIED"
+    assert check.check(p, "2026-12-06")[0] == []
+    ready, why = check.publish_ready(p)
+    assert not ready and any("PARTIALLY VERIFIED" in w for w in why)
