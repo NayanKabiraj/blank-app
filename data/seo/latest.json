@@ -1,685 +1,489 @@
 {
- "generated": "2026-12-05T02:54:54+00:00",
+ "generated": "2026-12-06T02:54:36+00:00",
  "queries": {
-  "why is the sky blue on earth but butterscotch on mars": {
+  "what if earth stopped spinning": {
    "suggest": [
     {
-     "phrase": "why is the sky blue nasa",
-     "score": 11.0
+     "phrase": "what if earth stopped rotating",
+     "score": 5.56
     },
     {
-     "phrase": "blue sky on mars",
-     "score": 4.5
+     "phrase": "what if earth stopped spinning for 5 seconds",
+     "score": 3.58
+    },
+    {
+     "phrase": "what happen if earth stopped spinning",
+     "score": 2.77
+    },
+    {
+     "phrase": "what if earth stopped spinning hindi",
+     "score": 2.67
+    },
+    {
+     "phrase": "what if earth stopped spinning tamil",
+     "score": 2.36
+    },
+    {
+     "phrase": "what if earth stopped spinning shorts",
+     "score": 2.25
+    },
+    {
+     "phrase": "what will happen if earth stopped spinning",
+     "score": 2.0
+    },
+    {
+     "phrase": "what if earth stopped spinning for just one second",
+     "score": 1.8
+    },
+    {
+     "phrase": "what if earth stopped spinning for 1 second",
+     "score": 1.5
+    },
+    {
+     "phrase": "what if earth stopped spinning for one second",
+     "score": 1.5
+    },
+    {
+     "phrase": "dr binocs what if the earth stopped spinning",
+     "score": 1.5
+    },
+    {
+     "phrase": "peekaboo kidz what if the earth stopped spinning",
+     "score": 1.5
+    },
+    {
+     "phrase": "what if the earth stopped spinning documentary",
+     "score": 1.29
+    },
+    {
+     "phrase": "what if earth stopped spinning aumsum",
+     "score": 1.26
+    },
+    {
+     "phrase": "what would happen if the earth stopped spinning kurzgesagt",
+     "score": 1.17
+    },
+    {
+     "phrase": "what would happen if earth stopped spinning",
+     "score": 1.14
+    },
+    {
+     "phrase": "what of the earth stopped spinning",
+     "score": 1.12
+    },
+    {
+     "phrase": "what if earth stopped revolving around the sun",
+     "score": 1.03
+    },
+    {
+     "phrase": "what if earth stopped spinning for just 1 second",
+     "score": 1.01
+    },
+    {
+     "phrase": "what if earth stopped spinning animation",
+     "score": 1.0
+    },
+    {
+     "phrase": "what if earth's core stopped spinning",
+     "score": 1.0
+    },
+    {
+     "phrase": "what if earth stopped spinning in hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "what would it look like if the earth stopped spinning",
+     "score": 1.0
+    },
+    {
+     "phrase": "what if the earth stopped spinning movie",
+     "score": 1.0
+    },
+    {
+     "phrase": "what if earth stopped spinning slowly",
+     "score": 0.93
+    },
+    {
+     "phrase": "what would happen if earth stopped spinning for 5 seconds",
+     "score": 0.83
+    },
+    {
+     "phrase": "what if the earth stopped spinning for 1 millisecond",
+     "score": 0.8
+    },
+    {
+     "phrase": "what if earth stopped spinning factoholic",
+     "score": 0.77
+    },
+    {
+     "phrase": "what happens if earth stops rotating in telugu",
+     "score": 0.63
+    },
+    {
+     "phrase": "what happens if earth stops revolving around the sun",
+     "score": 0.56
     }
    ],
    "outliers": {
     "available": true,
-    "videos": 13,
-    "median_seconds": 457,
+    "videos": 15,
+    "median_seconds": 568,
     "share_shorts": 0.0,
-    "share_questions": 0.85,
-    "median_title_chars": 46,
+    "share_questions": 0.67,
+    "median_title_chars": 56,
     "recurring_words": [
-     "blue",
-     "mars",
-     "sunset",
-     "sunsets",
-     "science",
-     "backwards"
+     "earth",
+     "spinning",
+     "what",
+     "stopped",
+     "stops"
     ],
     "common_tags": [
-     "rayleigh scattering",
-     "why is the sky blue",
-     "why are sunsets red",
-     "science explained",
-     "mars sunset",
-     "curiosity rover sunset",
-     "mie scattering",
-     "mars blue sunset"
+     "documentary (tv genre)",
+     "what if",
+     "what if earth stopped spinning",
+     "what if the earth stopped spinning",
+     "earth stops spinning",
+     "aum",
+     "aumsum",
+     "aum sum"
     ],
-    "outliers": [],
+    "outliers": [
+     {
+      "title": "Aftermath When The Earth Stops Spinning(full documentary)HD",
+      "channel": "Science & Nature Documentaries HD",
+      "views": 1011045,
+      "subs": 36500,
+      "ratio": 27.7,
+      "age_days": 4295,
+      "seconds": 2700,
+      "tags": [
+       "Documentary (TV Genre)",
+       "new documentary 2015",
+       "Television Documentary (TV Genre)",
+       "Earth (Planet)",
+       "Earth Science (Field Of Study)",
+       "Planet (Celestial Object Category)"
+      ]
+     },
+     {
+      "title": "What If Earth Stopped Spinning for One Year? (Day 1 to Day 365)",
+      "channel": "Hardy Humans",
+      "views": 132714,
+      "subs": 5770,
+      "ratio": 23.0,
+      "age_days": 21,
+      "seconds": 781,
+      "tags": [
+       "what if earth stopped spinning",
+       "what if the earth stopped spinning",
+       "earth stopped spinning",
+       "earth stops spinning",
+       "what if earth stopped spinning for one year",
+       "day 1 to day 365"
+      ]
+     },
+     {
+      "title": "Neil deGrasse Tyson: If Earth Stopped Rotating For a Second",
+      "channel": "Larry King",
+      "views": 6774664,
+      "subs": 591000,
+      "ratio": 11.5,
+      "age_days": 4804,
+      "seconds": 261,
+      "tags": [
+       "neil degrasse tyson",
+       "nasa",
+       "astrophysics",
+       "pbs",
+       "hayden planetarium",
+       "science communicator"
+      ]
+     },
+     {
+      "title": "What if the Earth STOPS Spinning- Full Documentary",
+      "channel": "Earth Worldwide",
+      "views": 11303,
+      "subs": 174,
+      "ratio": 11.3,
+      "age_days": 4358,
+      "seconds": 2702,
+      "tags": [
+       "Earth (Planets)",
+       "Spinning",
+       "Planets Of The Universe (Composition)",
+       "Documentary (TV Genre)",
+       "Spacecraft (Industry)",
+       "Unidentified Flying Object (Field Of Study)"
+      ]
+     },
+     {
+      "title": "What If Earth Stopped Spinning? (Everything You Need to Know)",
+      "channel": "GlobeRot",
+      "views": 17291,
+      "subs": 1660,
+      "ratio": 10.4,
+      "age_days": 5,
+      "seconds": 423,
+      "tags": [
+       "what if earth stopped spinning",
+       "educational videos",
+       "geography youtube",
+       "what if the earth stopped spinning",
+       "earth stops spinning",
+       "what if earth stopped rotating"
+      ]
+     },
+     {
+      "title": "What if Earth suddenly stopped spinning?",
+      "channel": "xkcd's What If?",
+      "views": 3510527,
+      "subs": 1380000,
+      "ratio": 2.5,
+      "age_days": 1062,
+      "seconds": 275,
+      "tags": []
+     }
+    ],
     "top_by_views": [
      {
-      "title": "Why Is the Sky Blue? ☀️💙 And Why Is Mars Red? | Fun Light Science for Kids #scienceforkids #skyblue",
-      "channel": "Young Scientist",
-      "views": 119,
-      "subs": 435,
-      "ratio": 0.1,
-      "age_days": 102,
-      "seconds": 556,
+      "title": "What If The Earth Stopped Spinning?",
+      "channel": "Vsauce",
+      "views": 21527282,
+      "subs": 25400000,
+      "ratio": 0.8,
+      "age_days": 4556,
+      "seconds": 584,
       "tags": [
-       "sky",
-       "blue",
-       "sunlight",
-       "scattering",
-       "atmosphere",
-       "mars"
+       "earth",
+       "spin",
+       "rotation",
+       "space",
+       "vsauce",
+       "michael stevens"
       ]
      },
      {
-      "title": "Why Is the Sunset Blue on Mars? The Science of Mars' Backwards Sky Colors",
-      "channel": "Your Curiosities",
-      "views": 35,
-      "subs": 19,
-      "ratio": 0.0,
-      "age_days": 28,
-      "seconds": 628,
+      "title": "Neil deGrasse Tyson: If Earth Stopped Rotating For a Second",
+      "channel": "Larry King",
+      "views": 6774664,
+      "subs": 591000,
+      "ratio": 11.5,
+      "age_days": 4804,
+      "seconds": 261,
       "tags": [
-       "Mars sky",
-       "Mars sunset",
-       "Martian dust",
-       "Mie scattering",
-       "NASA",
-       "Rayleigh scattering"
+       "neil degrasse tyson",
+       "nasa",
+       "astrophysics",
+       "pbs",
+       "hayden planetarium",
+       "science communicator"
       ]
      },
      {
-      "title": "Why Is the Sky Blue? | The Science Explained",
-      "channel": "Ask olive",
-      "views": 12,
-      "subs": 8,
-      "ratio": 0.0,
-      "age_days": 3,
-      "seconds": 457,
+      "title": "What If the Earth Stopped Spinning for 5 Seconds and Winds RIPPED the Crust?",
+      "channel": "What If",
+      "views": 6728235,
+      "subs": 9000000,
+      "ratio": 0.7,
+      "age_days": 1827,
+      "seconds": 328,
       "tags": [
-       "why is the sky blue",
-       "rayleigh scattering",
-       "science explained",
-       "why is the sky blue for kids",
-       "blue sky",
-       "sunsets explained"
+       "what if",
+       "what happens if",
+       "scifi",
+       "science documentary",
+       "what if scenario",
+       "mysteries"
       ]
      },
      {
-      "title": "Why Is the Sky Blue — and Not Purple?",
-      "channel": "Whyverse",
-      "views": 6,
-      "subs": 1,
-      "ratio": 0.0,
-      "age_days": 5,
-      "seconds": 201,
+      "title": "What if Earth Stopped Spinning? + more videos | #aumsum #kids #science #education #children",
+      "channel": "It's AumSum Time",
+      "views": 6326632,
+      "subs": 4810000,
+      "ratio": 1.3,
+      "age_days": 2705,
+      "seconds": 288,
       "tags": [
-       "why is the sky blue",
-       "why is the sky not purple",
-       "rayleigh scattering",
-       "light scattering explained",
-       "why are sunsets red",
-       "why are clouds white"
+       "aum",
+       "aumsum",
+       "aum sum",
+       "it's aumsum time",
+       "smart learning for all",
+       "animation"
       ]
      },
      {
-      "title": "Explaning the Sunset Theory On Mars are actually Blue",
-      "channel": "SpaceShipGirl",
-      "views": 4,
-      "subs": 11,
-      "ratio": 0.0,
-      "age_days": 24,
-      "seconds": 418,
+      "title": "What If The Earth Stopped Spinning - Minute By Minute",
+      "channel": "The Infographics Show",
+      "views": 4866495,
+      "subs": 15500000,
+      "ratio": 0.3,
+      "age_days": 1704,
+      "seconds": 1026,
       "tags": []
      }
     ]
    }
   },
-  "why is the sky on mars red": {
+  "do goldfish have a 3 second memory": {
    "suggest": [
     {
-     "phrase": "mars red sky hovering satellites",
-     "score": 17.25
+     "phrase": "3 second memory goldfish",
+     "score": 22.33
     },
     {
-     "phrase": "mars red sky live",
-     "score": 16.33
+     "phrase": "do goldfish have good memory",
+     "score": 13.17
     },
     {
-     "phrase": "the sky on mars",
-     "score": 4.92
+     "phrase": "goldfish three second memory",
+     "score": 2.17
     },
     {
-     "phrase": "mars before it was red",
-     "score": 1.25
-    },
-    {
-     "phrase": "is there air on mars",
-     "score": 1.0
-    },
-    {
-     "phrase": "mars red sky collector",
-     "score": 1.0
-    },
-    {
-     "phrase": "what happened to the water on mars",
+     "phrase": "how often do goldfish breed",
      "score": 0.5
-    },
-    {
-     "phrase": "is mars really red",
-     "score": 0.5
-    },
-    {
-     "phrase": "the martian life on mars",
-     "score": 0.33
-    },
-    {
-     "phrase": "is there life in mars planet",
-     "score": 0.33
-    },
-    {
-     "phrase": "mars is the red planet",
-     "score": 0.25
-    },
-    {
-     "phrase": "mars red sky interview",
-     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 14,
-    "median_seconds": 377,
+    "median_seconds": 257,
     "share_shorts": 0.0,
-    "share_questions": 0.79,
-    "median_title_chars": 41,
+    "share_questions": 0.71,
+    "median_title_chars": 44,
     "recurring_words": [
-     "mars",
-     "rusty",
-     "live"
+     "goldfish",
+     "memory",
+     "second",
+     "have",
+     "really",
+     "three"
     ],
     "common_tags": [
-     "mars",
-     "rust",
-     "iron oxide",
-     "why is mars red",
-     "curiosity rover",
-     "red planet",
-     "mars dust"
+     "goldfish",
+     "goldfish memory",
+     "do goldfish have a 3 second memory",
+     "three",
+     "second",
+     "memory",
+     "emi",
+     "dance"
     ],
     "outliers": [
      {
-      "title": "MARS RED SKY - Strong Reflection - OFFICIAL",
-      "channel": "MARS RED SKY",
-      "views": 330917,
-      "subs": 14100,
-      "ratio": 23.5,
-      "age_days": 6090,
-      "seconds": 347,
+      "title": "Goldfish - Three Second Memory (Official Video)",
+      "channel": "GoldfishLiveVEVO",
+      "views": 7378295,
+      "subs": 26000,
+      "ratio": 283.8,
+      "age_days": 4815,
+      "seconds": 210,
       "tags": [
-       "bardenas",
-       "strong reflection",
-       "mars red sky",
-       "stoner rock",
-       "fuzz",
-       "psychedelic rock"
+       "Goldfish",
+       "Three",
+       "Second",
+       "Memory",
+       "EMI",
+       "Dance"
       ]
      },
      {
-      "title": "Why is Mars Red?",
-      "channel": "Concerning Facts",
-      "views": 16035,
-      "subs": 1440,
-      "ratio": 11.1,
-      "age_days": 3116,
-      "seconds": 101,
+      "title": "Google science fair 2012- do goldfish have a memory of just 3 seconds?",
+      "channel": "Rosie Horan",
+      "views": 22567,
+      "subs": 15,
+      "ratio": 22.6,
+      "age_days": 5372,
+      "seconds": 123,
       "tags": [
-       "MARS",
-       "RUSTY MARS",
-       "RUST",
-       "WHY IS MARS RED",
-       "SCIENCE OF MARS",
-       "RACE TO MARS"
-      ]
-     },
-     {
-      "title": "MARS RED SKY - Live at Rock In Bourlon 2023",
-      "channel": "Rock In Bourlon",
-      "views": 16395,
-      "subs": 6410,
-      "ratio": 2.6,
-      "age_days": 1115,
-      "seconds": 3190,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "MARS RED SKY - Strong Reflection - OFFICIAL",
-      "channel": "MARS RED SKY",
-      "views": 330917,
-      "subs": 14100,
-      "ratio": 23.5,
-      "age_days": 6090,
-      "seconds": 347,
-      "tags": [
-       "bardenas",
-       "strong reflection",
-       "mars red sky",
-       "stoner rock",
-       "fuzz",
-       "psychedelic rock"
-      ]
-     },
-     {
-      "title": "Why Is Mars Red?",
-      "channel": "Fraser Cain",
-      "views": 36459,
-      "subs": 497000,
-      "ratio": 0.1,
-      "age_days": 4793,
-      "seconds": 196,
-      "tags": [
-       "universe today",
-       "fraser cain",
-       "Mars",
-       "God of War",
-       "rust",
-       "iron oxide"
-      ]
-     },
-     {
-      "title": "MARS RED SKY - Live at Rock In Bourlon 2023",
-      "channel": "Rock In Bourlon",
-      "views": 16395,
-      "subs": 6410,
-      "ratio": 2.6,
-      "age_days": 1115,
-      "seconds": 3190,
-      "tags": []
-     },
-     {
-      "title": "Why is Mars Red?",
-      "channel": "Concerning Facts",
-      "views": 16035,
-      "subs": 1440,
-      "ratio": 11.1,
-      "age_days": 3116,
-      "seconds": 101,
-      "tags": [
-       "MARS",
-       "RUSTY MARS",
-       "RUST",
-       "WHY IS MARS RED",
-       "SCIENCE OF MARS",
-       "RACE TO MARS"
-      ]
-     },
-     {
-      "title": "MARS RED SKY LIVE - Live @ HELLFEST 2025",
-      "channel": "Hellfest Open Air Festival",
-      "views": 12809,
-      "subs": 110000,
-      "ratio": 0.1,
-      "age_days": 410,
-      "seconds": 2634,
-      "tags": [
-       "hellfest",
-       "helfest"
-      ]
-     }
-    ]
-   }
-  },
-  "why cant you remember being a baby": {
-   "suggest": [
-    {
-     "phrase": "why can't you remember being a baby",
-     "score": 18.5
-    },
-    {
-     "phrase": "why don't you remember being a baby",
-     "score": 10.0
-    },
-    {
-     "phrase": "why you can't remember being a baby",
-     "score": 5.0
-    },
-    {
-     "phrase": "why can't i remember being a baby",
-     "score": 3.0
-    },
-    {
-     "phrase": "the creepy reason you can't remember being a baby",
-     "score": 0.25
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 741,
-    "share_shorts": 0.0,
-    "share_questions": 0.6,
-    "median_title_chars": 36,
-    "recurring_words": [
-     "remember",
-     "being",
-     "baby",
-     "can't"
-    ],
-    "common_tags": [
-     "infantile amnesia",
-     "childhood amnesia",
-     "baby memories",
-     "science",
-     "why cant i remember being a baby",
-     "neuroscience",
-     "why cant we remember being babies",
-     "#memory"
-    ],
-    "outliers": [
-     {
-      "title": "Why You Can't Remember Being a Baby",
-      "channel": "Zenn",
-      "views": 1895527,
-      "subs": 201000,
-      "ratio": 9.4,
-      "age_days": 246,
-      "seconds": 414,
-      "tags": [
-       "infantile amnesia",
-       "why cant i remember being a baby",
-       "earliest memories",
-       "psychology of memory",
-       "neuroscience",
-       "how the brain develops"
-      ]
-     },
-     {
-      "title": "Why Can’t You Remember Being a Baby?",
-      "channel": "Mogo",
-      "views": 13425,
-      "subs": 3020,
-      "ratio": 4.4,
-      "age_days": 133,
-      "seconds": 1346,
-      "tags": [
-       "infantile amnesia",
-       "childhood amnesia",
-       "baby memories",
-       "early childhood memory",
-       "why babies forget",
-       "memory development"
+       "Fish",
+       "Google"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Why You Can't Remember Being a Baby",
-      "channel": "Zenn",
-      "views": 1895527,
-      "subs": 201000,
-      "ratio": 9.4,
-      "age_days": 246,
-      "seconds": 414,
+      "title": "Goldfish - Three Second Memory (Official Video)",
+      "channel": "GoldfishLiveVEVO",
+      "views": 7378295,
+      "subs": 26000,
+      "ratio": 283.8,
+      "age_days": 4815,
+      "seconds": 210,
       "tags": [
-       "infantile amnesia",
-       "why cant i remember being a baby",
-       "earliest memories",
-       "psychology of memory",
-       "neuroscience",
-       "how the brain develops"
+       "Goldfish",
+       "Three",
+       "Second",
+       "Memory",
+       "EMI",
+       "Dance"
       ]
      },
      {
-      "title": "Why Can't You Remember Being a Baby?",
-      "channel": "Thoughty2",
-      "views": 1259381,
-      "subs": 5700000,
-      "ratio": 0.2,
-      "age_days": 4072,
-      "seconds": 494,
+      "title": "Do Goldfish Really Have a 3 Second Memory?",
+      "channel": "Animalist",
+      "views": 92563,
+      "subs": 326000,
+      "ratio": 0.3,
+      "age_days": 4664,
+      "seconds": 98,
       "tags": [
-       "Thoughty2",
-       "Facts",
-       "Interesting Facts",
-       "Fun Facts",
-       "Amazing Facts",
-       "list"
+       "goldfish",
+       "fish",
+       "goldfish memory",
+       "goldfish 3 second memory",
+       "are goldfish stupid",
+       "are fish stupid"
       ]
      },
      {
-      "title": "Why Your Brain Purposefully ERASED Your Childhood.",
-      "channel": "The Infographics Show",
-      "views": 704343,
-      "subs": 15500000,
+      "title": "Goldfish - Three Second Memory",
+      "channel": "GoldfishLiveVEVO",
+      "views": 39094,
+      "subs": 26000,
+      "ratio": 1.5,
+      "age_days": 4805,
+      "seconds": 215,
+      "tags": [
+       "Goldfish",
+       "Three",
+       "Second",
+       "Memory",
+       "EMI",
+       "Dance"
+      ]
+     },
+     {
+      "title": "Google science fair 2012- do goldfish have a memory of just 3 seconds?",
+      "channel": "Rosie Horan",
+      "views": 22567,
+      "subs": 15,
+      "ratio": 22.6,
+      "age_days": 5372,
+      "seconds": 123,
+      "tags": [
+       "Fish",
+       "Google"
+      ]
+     },
+     {
+      "title": "Do Goldfish Really Have a 3 Second Memory?",
+      "channel": "SciManDan",
+      "views": 19704,
+      "subs": 674000,
       "ratio": 0.0,
-      "age_days": 167,
-      "seconds": 1044,
-      "tags": []
-     },
-     {
-      "title": "Why Can't You Remember Being a Baby?",
-      "channel": "SciShow",
-      "views": 659982,
-      "subs": 8420000,
-      "ratio": 0.1,
-      "age_days": 3917,
-      "seconds": 163,
+      "age_days": 1593,
+      "seconds": 101,
       "tags": [
-       "SciShow",
+       "what shape is the earth",
+       "globe earth",
+       "sphere earth",
        "science",
-       "Hank",
-       "Green",
-       "Remember",
-       "Babies"
+       "physics",
+       "earth science"
       ]
-     },
-     {
-      "title": "Why Can’t You Remember Being a Baby?",
-      "channel": "Mogo",
-      "views": 13425,
-      "subs": 3020,
-      "ratio": 4.4,
-      "age_days": 133,
-      "seconds": 1346,
-      "tags": [
-       "infantile amnesia",
-       "childhood amnesia",
-       "baby memories",
-       "early childhood memory",
-       "why babies forget",
-       "memory development"
-      ]
-     }
-    ]
-   }
-  },
-  "why do we forget our early childhood": {
-   "suggest": [
-    {
-     "phrase": "why do we forget our childhood",
-     "score": 18.5
-    },
-    {
-     "phrase": "why do i not remember my childhood",
-     "score": 15.5
-    },
-    {
-     "phrase": "why do we forget memories",
-     "score": 3.67
-    },
-    {
-     "phrase": "why do we forget things",
-     "score": 1.67
-    },
-    {
-     "phrase": "why do we forget dreams",
-     "score": 1.08
-    },
-    {
-     "phrase": "why i don't remember my childhood",
-     "score": 1.0
-    },
-    {
-     "phrase": "is it normal to not remember your childhood",
-     "score": 0.67
-    },
-    {
-     "phrase": "why i can't remember my childhood",
-     "score": 0.67
-    },
-    {
-     "phrase": "why do we cry book",
-     "score": 0.25
-    },
-    {
-     "phrase": "why we forget our childhood memories",
-     "score": 0.25
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 270,
-    "share_shorts": 0.0,
-    "share_questions": 0.47,
-    "median_title_chars": 45,
-    "recurring_words": [
-     "remember",
-     "childhood",
-     "your",
-     "can't",
-     "early",
-     "memories",
-     "being",
-     "baby"
-    ],
-    "common_tags": [
-     "childhood amnesia",
-     "why can't i remember my childhood",
-     "childhood trauma",
-     "infantile amnesia",
-     "childhood memory",
-     "childhood memories",
-     "why can't i remember being a baby"
-    ],
-    "outliers": [
-     {
-      "title": "Why You Can't Remember Being a Baby",
-      "channel": "Zenn",
-      "views": 1895527,
-      "subs": 201000,
-      "ratio": 9.4,
-      "age_days": 246,
-      "seconds": 414,
-      "tags": [
-       "infantile amnesia",
-       "why cant i remember being a baby",
-       "earliest memories",
-       "psychology of memory",
-       "neuroscience",
-       "how the brain develops"
-      ]
-     },
-     {
-      "title": "Why Did Your Baby Memories Disappear?",
-      "channel": "Mack",
-      "views": 370296,
-      "subs": 96500,
-      "ratio": 3.8,
-      "age_days": 173,
-      "seconds": 1279,
-      "tags": [
-       "childhood amnesia",
-       "why we forget baby memories",
-       "infantile amnesia explained",
-       "why can't I remember being a baby",
-       "early childhood memory loss",
-       "science of memory"
-      ]
-     },
-     {
-      "title": "Why You Can't Remember Your Childhood (The Psychology Explained)",
-      "channel": "UN FELT",
-      "views": 129775,
-      "subs": 49900,
-      "ratio": 2.6,
-      "age_days": 336,
-      "seconds": 909,
-      "tags": [
-       "can't remember childhood",
-       "childhood memory loss",
-       "dissociative amnesia",
-       "repressed memories",
-       "childhood trauma",
-       "why can't I remember my childhood"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "How memories form and how we lose them - Catharine Young",
-      "channel": "TED-Ed",
-      "views": 3284915,
-      "subs": 23000000,
-      "ratio": 0.1,
-      "age_days": 4090,
-      "seconds": 260,
-      "tags": [
-       "Catharine Young",
-       "Patrick Smith",
-       "TED",
-       "TED-Ed",
-       "TED Education",
-       "TEDx"
-      ]
-     },
-     {
-      "title": "Why You Can't Remember Being a Baby",
-      "channel": "Zenn",
-      "views": 1895527,
-      "subs": 201000,
-      "ratio": 9.4,
-      "age_days": 246,
-      "seconds": 414,
-      "tags": [
-       "infantile amnesia",
-       "why cant i remember being a baby",
-       "earliest memories",
-       "psychology of memory",
-       "neuroscience",
-       "how the brain develops"
-      ]
-     },
-     {
-      "title": "When You Can't Remember Childhood Trauma",
-      "channel": "Patrick Teahan ",
-      "views": 1503382,
-      "subs": 840000,
-      "ratio": 1.8,
-      "age_days": 1840,
-      "seconds": 1419,
-      "tags": [
-       "psychology",
-       "health and wellness",
-       "childhood",
-       "family",
-       "ptsd",
-       "childhood trauma"
-      ]
-     },
-     {
-      "title": "Why Can't We Remember Being Babies?",
-      "channel": "Seeker",
-      "views": 1091640,
-      "subs": 4980000,
-      "ratio": 0.2,
-      "age_days": 4969,
-      "seconds": 163,
-      "tags": [
-       "how early do children remember",
-       "remember being born",
-       "memory",
-       "baby memory",
-       "circumcision",
-       "baby brain"
-      ]
-     },
-     {
-      "title": "Why Your Brain Purposefully ERASED Your Childhood.",
-      "channel": "The Infographics Show",
-      "views": 704343,
-      "subs": 15500000,
-      "ratio": 0.0,
-      "age_days": 167,
-      "seconds": 1044,
-      "tags": []
      }
     ]
    }
