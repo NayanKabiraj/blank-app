@@ -1,0 +1,48 @@
+name: cinematic3d
+# Manual only. Renders the cinematic 3D reference scene (or a preview of a plan) with headless Blender on the CPU and uploads the result as a workflow ARTIFACT. It never uploads to YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview (fast, half size) or final"
+        default: preview
+        type: choice
+        options: [preview, final]
+      narration_url:
+        description: "Optional URL of a narration WAV; empty = a silent 10 s test tone-free bed"
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install Blender (bpy) and FFmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q -r shorts/requirements-cinematic3d.txt pytest
+          python -c "import bpy; print(bpy.app.version_string)"
+      - name: Tests
+        run: python -m pytest tests/test_cinematic3d.py -q
+      - name: Narration
+        run: |
+          mkdir -p out
+          if [ -n "${{ inputs.narration_url }}" ]; then curl -fsSL "${{ inputs.narration_url }}" -o out/narration.wav
+          else ffmpeg -y -loglevel error -f lavfi -i "anullsrc=r=24000:cl=mono" -t 10 out/narration.wav; fi
+      - name: Render
+        run: |
+          FLAG=""; [ "${{ inputs.mode }}" = "preview" ] && FLAG="--preview"
+          python -m shorts.cinematic3d.sample --narration out/narration.wav --out out/render $FLAG
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cinematic3d-${{ inputs.mode }}
+          path: out/render/*.mp4
+          retention-days: 7
