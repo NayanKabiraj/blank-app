@@ -68,7 +68,7 @@ def caption_ass(spec: dict, lang: str, out: Path, layout: str = "portrait") -> P
     lines = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0", "",
              "[V4+ Styles]", "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
              f"Style: Cap,{FONT_FOR.get(lang, 'Noto Sans')},{size},&H00FFFFFF,&H00FFFFFF,&H5A101010,&HB4101010,-1,0,0,0,100,100,0,0,3,10,0,2,60,60,{margin_v},1", "",
-             "[Events]", "Format: Layer, Start, End, Style, Name, Effect, Text"]
+             "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     for sc in spec["scenes"]:
         if sc.get("outro"):
             words = sc["text"].split()
