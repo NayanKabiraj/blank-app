@@ -1,0 +1,320 @@
+{
+  "niche": "Business and Entrepreneurship",
+  "topic": "Why did one chip stop millions of cars? (slack is not waste)",
+  "research_summary": "Candidates: (1) the 2021 chip shortage and slack as insurance 32 (business WISDOM slot, lesson-to-remember), (2) how a startup's runway works 26, (3) how subscriptions earn 24. Winner: chip shortage. Titles: 'Why Did One Chip Stop Millions of Cars?' (chosen), 'The Hidden Cost of Having No Spare Stock', 'Slack Is Not Waste'. Thumbnails: A an empty chip slot in a frozen clay car line (chosen), B a stock shelf, C a big '$210B'. Hooks: (1) Why did one tiny computer chip stop millions of cars being built? (chosen), (2) A part you can hold in one hand froze a factory. (3) Your spare time is not waste. Loops: primary loop = the question in scene 1; micro-loop = 'but why' in scene 5; reversal = scene 5 (it is not only the numbers / the real cost was the missing slack / they are not the same); payoff = scene 7. Viral: question 'Why ...' titles lead the digest; 40-50 s; share trigger = the lesson line. Claims: AlixPartners forecast figures confirmed by search results (press release and CNBC reported the same numbers), pages not opened: PARTIALLY VERIFIED, worded as a forecast. The just-in-time framing is explanatory and is stated without numbers. Gap: no SEO autocomplete data today; phrase 'chip shortage explained' in title tag. Channel check: 2026-12-07 (YouTube Analytics 28 d): 48 subscribers, Shorts 2708 views / 40.6 % viewed, long-form 163 views / 19.4 % viewed, 1.15 subscribers per 1,000 views; changes made because of it: all three topics are chosen from the EDUCATION FIRST mix (rule 38); hooks are the viewer's own life question in the first sentence (Rule 2). Learning applied: Rule 2 (own-life hook), WISDOM slot (rule 38) with the lesson in edu.wisdom. Growth: lever = wisdom/careers-style lesson that viewers carry and share; policy check passed (no investing advice, no real person judged).",
+  "mood": "calm",
+  "cluster": "Business lessons",
+  "follow_ups": [
+    "How does a supply chain reach your phone?",
+    "What does a startup's runway mean?",
+    "How does a subscription model earn money?"
+  ],
+  "gate_score": 78,
+  "format_test": "",
+  "english": {
+    "title": "Why Did One Chip Stop Millions of Cars?",
+    "description": "Just-in-time factories keep almost no spare stock, so one missing chip stopped whole lines in 2021. The lesson about slack. #Shorts #Business #Lessons",
+    "tags": [
+      "chip shortage explained",
+      "why did the chip shortage happen",
+      "just in time supply chain",
+      "supply chain lessons",
+      "slack is not waste",
+      "business lessons"
+    ],
+    "hook_text": "One chip, millions of cars",
+    "thumbnail_text": "ONE MISSING CHIP",
+    "thumbnail_question": "Why did one chip stop cars?",
+    "next_video": "How does a supply chain reach your phone?",
+    "pinned_comment": "Where in your life could you keep a little slack? Tell us below.",
+    "scenes": [
+      {
+        "text": "Why did one tiny computer chip stop millions of cars from being built?",
+        "keyword": "chip",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "One tiny chip",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "chip",
+          "source": ""
+        }
+      },
+      {
+        "text": "In this video: what just in time means, what broke in 2021, and the lesson hiding inside it.",
+        "keyword": "lesson",
+        "graphic": {
+          "kind": "steps",
+          "headline": "In this video",
+          "caption": "",
+          "items": [
+            "Just in time",
+            "What broke",
+            "The lesson"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "Just in time means parts arrive exactly when needed, so factories keep almost no spare stock.",
+        "keyword": "needed",
+        "graphic": {
+          "kind": "flow",
+          "headline": "Just in time",
+          "caption": "",
+          "items": [
+            "Order",
+            "Arrives today",
+            "Built today"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "In September 2021, AlixPartners forecast the chip shortage would cost carmakers 210 billion dollars in sales, and 7.7 million vehicles.",
+        "keyword": "210 billion",
+        "graphic": {
+          "kind": "stat",
+          "headline": "$210B",
+          "caption": "forecast lost sales, 2021",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": "AlixPartners, Sep 2021"
+        }
+      },
+      {
+        "text": "Why so costly? Because one missing part can stop a whole line, and nobody kept spare stock.",
+        "keyword": "stop",
+        "graphic": {
+          "kind": "chat",
+          "headline": "Why so costly?",
+          "caption": "",
+          "items": [
+            "Why so costly?",
+            "One part is missing, the line stops"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "On a spreadsheet, spare stock looks like waste. When a shock hits, it is insurance.",
+        "keyword": "insurance",
+        "graphic": {
+          "kind": "compare",
+          "headline": "Lean vs buffer",
+          "caption": "",
+          "items": [
+            "Lean: cheap, fragile",
+            "Buffer: costly, safe"
+          ],
+          "values": [
+            1.0,
+            2.0
+          ],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "The lesson: slack is not waste. Leave some spare time, money and parts, so surprises cannot break you.",
+        "keyword": "slack",
+        "graphic": {
+          "kind": "title",
+          "headline": "Slack is insurance",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "gear",
+          "source": ""
+        }
+      },
+      {
+        "text": "Where could you keep a little slack? Tell us in the comments.",
+        "keyword": "slack",
+        "graphic": {
+          "kind": "quiz",
+          "headline": "Your slack?",
+          "caption": "",
+          "items": [
+            "Time",
+            "Money"
+          ],
+          "values": [],
+          "answer": 0,
+          "prop": null,
+          "source": ""
+        }
+      }
+    ],
+    "answer_scene": 4,
+    "animation_pack": "slack_chip_shortage"
+  },
+  "hindi": {
+    "title": "एक चिप ने लाखों गाड़ियाँ क्यों रोक दीं?",
+    "description": "ठीक समय पर माल मँगाने वाले कारख़ानों में फ़ालतू स्टॉक नहीं होता, इसलिए दो हज़ार इक्कीस में एक चिप ने पूरी लाइन रोक दी। इसका सबक़। #Shorts #कारोबार #सबक़",
+    "tags": [
+      "चिप की कमी क्या थी",
+      "गाड़ियाँ महँगी क्यों हुईं",
+      "सप्लाई चेन समझाइए",
+      "कारोबार का सबक़",
+      "गुंजाइश बर्बादी नहीं",
+      "बिज़नेस की सीख"
+    ],
+    "hook_text": "एक चिप, लाखों गाड़ियाँ",
+    "thumbnail_text": "एक चिप कम पड़ी",
+    "thumbnail_question": "एक चिप से गाड़ियाँ क्यों रुकीं?",
+    "next_video": "फ़ोन आप तक कैसे पहुँचता है?",
+    "pinned_comment": "आप अपनी ज़िंदगी में कहाँ थोड़ी गुंजाइश रख सकते हैं? कमेंट में बताइए।",
+    "scenes": [
+      {
+        "text": "एक छोटी सी चिप ने लाखों गाड़ियों का बनना क्यों रोक दिया?",
+        "keyword": "चिप",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "एक छोटी सी चिप",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "chip",
+          "source": ""
+        }
+      },
+      {
+        "text": "इस वीडियो में: ठीक समय पर माल का मतलब, क्या टूटा, और उसका सबक़।",
+        "keyword": "सबक़",
+        "graphic": {
+          "kind": "steps",
+          "headline": "इस वीडियो में",
+          "caption": "",
+          "items": [
+            "ठीक समय पर माल",
+            "क्या टूटा",
+            "सबक़"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "ठीक समय पर माल यानी पुर्ज़े तभी आएँ जब ज़रूरत हो। इसलिए फ़ालतू स्टॉक लगभग नहीं रहता।",
+        "keyword": "पुर्ज़े",
+        "graphic": {
+          "kind": "flow",
+          "headline": "ठीक समय पर माल",
+          "caption": "",
+          "items": [
+            "ऑर्डर",
+            "आज पहुँचा",
+            "आज बना"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "अलिक्स पार्टनर्स ने दो हज़ार इक्कीस में अनुमान लगाया: दो सौ दस अरब डॉलर की बिक्री जाएगी, सतहत्तर लाख गाड़ियाँ कम बनेंगी।",
+        "keyword": "अनुमान",
+        "graphic": {
+          "kind": "stat",
+          "headline": "दो सौ दस अरब डॉलर",
+          "caption": "अनुमानित नुक़सान, 2021",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": "अलिक्स पार्टनर्स, सितंबर 2021"
+        }
+      },
+      {
+        "text": "इतना नुक़सान क्यों? एक पुर्ज़ा कम पड़ा तो पूरी लाइन रुकी, और फ़ालतू स्टॉक नहीं था।",
+        "keyword": "लाइन",
+        "graphic": {
+          "kind": "chat",
+          "headline": "इतना नुक़सान क्यों?",
+          "caption": "",
+          "items": [
+            "इतना नुक़सान क्यों?",
+            "एक पुर्ज़ा कम, लाइन बंद"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "काग़ज़ पर फ़ालतू स्टॉक बर्बादी लगता है। झटका लगे तो वही बीमा बन जाता है।",
+        "keyword": "बीमा",
+        "graphic": {
+          "kind": "compare",
+          "headline": "कसा हुआ या बफ़र",
+          "caption": "",
+          "items": [
+            "कसा: सस्ता, कमज़ोर",
+            "बफ़र: महँगा, सुरक्षित"
+          ],
+          "values": [
+            1.0,
+            2.0
+          ],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "सबक़: गुंजाइश बर्बादी नहीं। थोड़ा समय, पैसा, पुर्ज़े बचाइए, ताकि झटके तोड़ न सकें।",
+        "keyword": "गुंजाइश",
+        "graphic": {
+          "kind": "title",
+          "headline": "गुंजाइश ही बीमा है",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "gear",
+          "source": ""
+        }
+      },
+      {
+        "text": "आप कहाँ थोड़ी गुंजाइश रख सकते हैं? कमेंट में बताइए।",
+        "keyword": "गुंजाइश",
+        "graphic": {
+          "kind": "quiz",
+          "headline": "आपकी गुंजाइश?",
+          "caption": "",
+          "items": [
+            "समय",
+            "पैसा"
+          ],
+          "values": [],
+          "answer": 0,
+          "prop": null,
+          "source": ""
+        }
+      }
+    ],
+    "answer_scene": 4,
+    "animation_pack": "slack_chip_shortage"
+  }
+}

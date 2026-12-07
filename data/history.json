@@ -1860,5 +1860,34 @@
         "video_id": "smSEQrTg7iM"
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "niche": "Business and Entrepreneurship",
+    "topic": "Why did one chip stop millions of cars? (slack is not waste)",
+    "mood": "calm",
+    "cluster": "Business lessons",
+    "follow_ups": [
+      "How does a supply chain reach your phone?",
+      "What does a startup's runway mean?",
+      "How does a subscription model earn money?"
+    ],
+    "next_video": "How does a supply chain reach your phone?",
+    "gate_score": 78,
+    "engine": "claymation",
+    "videos": {
+      "en": {
+        "file": "2026-12-07_en.mp4",
+        "engine": "claymation",
+        "saved_to": "videos/2026-12-07/claymation_en.mp4",
+        "video_id": "5Kug488eUKU"
+      },
+      "hi": {
+        "file": "2026-12-07_hi.mp4",
+        "engine": "claymation",
+        "saved_to": "videos/2026-12-07/claymation_hi.mp4",
+        "video_id": "ndTYnF-YPVU"
+      }
+    }
   }
 ]
