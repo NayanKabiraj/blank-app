@@ -378,7 +378,8 @@ def test_story_family_is_retired_and_doc_days(monkeypatch):
     from shorts import patterns as pt, runbrief
     assert "story" in pt.RETIRED
     assert "DOCUMENTARY DAY (Sunday)" in runbrief.brief(dt.datetime(2026, 12, 20, 9, 0, tzinfo=runbrief.IST))
-    assert "DOCUMENTARY DAY (Wednesday)" in runbrief.brief(dt.datetime(2026, 12, 9, 9, 0, tzinfo=runbrief.IST))
+    assert "DOCUMENTARY DAY" not in runbrief.brief(dt.datetime(2026, 12, 9, 9, 0, tzinfo=runbrief.IST))            # no Wednesday documentary any more (rule 39)
+    assert "DOCUMENTARY DAY" not in runbrief.brief(dt.datetime(2026, 12, 13, 9, 0, tzinfo=runbrief.IST))           # the Sunday between two fortnightly ones
     assert "3 Short topics" in runbrief.brief(dt.datetime(2026, 12, 2, 9, 0, tzinfo=runbrief.IST))            # Wednesday before 9 Dec
 
 
