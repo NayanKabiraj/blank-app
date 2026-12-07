@@ -60,6 +60,9 @@ other with no polling by you. Wait with ONE Monitor loop on that run, then read 
 Batch independent steps into one Bash call; filter every output (`head`, `jq`, `grep`); poll with Monitor, never repeated checks; one image read per contact sheet; do not re-read files already in context; do not paste large JSON back into the chat.
 Quality never drops: research depth, claim checks, frame inspection and bespoke animation are not optional.
 
+## 6b. Clean up (rule 41)
+As the LAST step after every video generation run `python3 -m shorts.cleanup --outputs` (add `--dry-run` to list first): it removes untracked render leftovers (`output_*`, `work`, `__pycache__`, dry-run copies in `videos/<date>/`) and never touches tracked files. Then `git status --short` must be empty.
+
 ## 7. Final summary
 Channel check + scoreboard + milestones and what you changed because of them; per topic: niche, score, runner-up, title, pack id, Growth lever, EN/HI uploaded or queued; Sunday: the documentary; how many of the day's uploads happened and why any are missing; any authorization banner.
 
