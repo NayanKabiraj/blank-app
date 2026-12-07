@@ -190,3 +190,82 @@ def bounce(ob, t0, height=0.01, n=3, period=0.5):
             sq = 1 + 0.12 * (1 - abs(2 * u - 1)) - 0.12 * (1 if i in (0, per) else 0)
             key(ob, f0 + k * per + i, loc=(base.x, base.y, z), scale=(1 / sq ** 0.5, 1 / sq ** 0.5, sq))
     key(ob, f0 + n * per + 1, loc=base, scale=(1, 1, 1))
+
+
+# ------------------------------------------------------------------ added 7 Dec 2026 (chord_mood, slack_chip_shortage, ozone_vs_greenhouse)
+def music_note(name, loc, s=1.0, m="purple"):
+    """A clay eighth note: head (flat sphere), stem and flag. Returns the parts."""
+    head = sphere(name + "_h", 0.008 * s, (loc[0], loc[1], loc[2]), (1.25, 0.8, 0.9), mat(m), lumpy=0.0003)
+    stem = rounded_box(name + "_s", (0.0032 * s, 0.0032 * s, 0.03 * s), (loc[0] + 0.0092 * s, loc[1], loc[2] + 0.015 * s), 0.001, mat(m))
+    flag = sphere(name + "_f", 0.006 * s, (loc[0] + 0.015 * s, loc[1], loc[2] + 0.027 * s), (1.0, 0.5, 1.4), mat(m), lumpy=0.0002)
+    return [head, stem, flag]
+
+
+def piano_keys(name, loc, n=8, key_w=0.011):
+    """A row of white clay piano keys with black keys between (the black pattern of a real octave). Returns (keys, centres_x)."""
+    out, xs = [], []
+    x0 = loc[0] - key_w * n / 2
+    for i in range(n):
+        out.append(rounded_box(f"{name}_k{i}", (key_w * 0.92, 0.05, 0.008), (x0 + key_w * (i + 0.5), loc[1], loc[2] + 0.004), 0.0015, mat("white")))
+        xs.append(x0 + key_w * (i + 0.5))
+    for i in (0, 1, 3, 4, 5):
+        if i + 1 < n:
+            out.append(rounded_box(f"{name}_b{i}", (key_w * 0.55, 0.03, 0.007), (x0 + key_w * (i + 1), loc[1] + 0.01, loc[2] + 0.011), 0.001, mat("black")))
+    return out, xs
+
+
+def conveyor(name, loc, length=0.18):
+    """A flat clay conveyor belt with two end rollers. Returns the parts; stripes are separate small boxes the scene slides."""
+    belt = rounded_box(name + "_belt", (length, 0.04, 0.008), (loc[0], loc[1], loc[2] + 0.004), 0.002, mat("grey"))
+    r1 = cylinder(name + "_r1", 0.006, 0.042, (loc[0] - length / 2, loc[1], loc[2] + 0.006), 24, mat("black"), rot=(math.pi / 2, 0, 0))
+    r2 = cylinder(name + "_r2", 0.006, 0.042, (loc[0] + length / 2, loc[1], loc[2] + 0.006), 24, mat("black"), rot=(math.pi / 2, 0, 0))
+    return [belt, r1, r2]
+
+
+def chip(name, loc, s=1.0, m="green"):
+    """An upright clay microchip facing the camera: a square body with small legs on the left and right edges. Returns the parts."""
+    out = [rounded_box(name + "_b", (0.016 * s, 0.004 * s, 0.016 * s), loc, 0.001, mat("black"), lumpy=0.0001),
+           rounded_box(name + "_d", (0.01 * s, 0.0045 * s, 0.01 * s), (loc[0], loc[1] - 0.0006 * s, loc[2]), 0.001, mat(m))]
+    for k in range(4):
+        for side in (-1, 1):
+            out.append(rounded_box(f"{name}_l{k}{side}", (0.0036 * s, 0.0016 * s, 0.0016 * s), (loc[0] + side * 0.0098 * s, loc[1], loc[2] + (k - 1.5) * 0.0038 * s), 0.0004, mat("grey")))
+    return out
+
+
+def coin(name, loc, r=0.011, m="yellow"):
+    return cylinder(name, r, 0.0035, loc, 32, mat(m), rot=(0, 0, 0))
+
+
+def shield(name, loc, s=1.0, m="blue"):
+    """A rounded clay shield (box plus a lower point) with a white bar, the 'insurance' icon."""
+    a = rounded_box(name + "_a", (0.03 * s, 0.006 * s, 0.026 * s), (loc[0], loc[1], loc[2] + 0.006 * s), 0.004, mat(m), lumpy=0.0003)
+    b = sphere(name + "_b", 0.015 * s, (loc[0], loc[1], loc[2] - 0.006 * s), (1, 0.2, 1.0), mat(m), lumpy=0.0003)
+    bar = rounded_box(name + "_c", (0.004 * s, 0.002 * s, 0.02 * s), (loc[0], loc[1] - 0.0045 * s, loc[2] + 0.002 * s), 0.001, mat("white"))
+    return [a, b, bar]
+
+
+def planet(name, loc, r=0.035):
+    """A clay Earth: blue ball with green continent lumps. Returns (root, parts); spin the root."""
+    root = empty(name, loc)
+    parts = [sphere(name + "_o", r, loc, mat=mat("blue"), lumpy=0.0008, seed=2)]
+    for k, (a, b, s) in enumerate(((0.5, 0.3, 0.38), (-0.9, -0.2, 0.3), (2.2, 0.4, 0.28), (3.6, -0.3, 0.34))):
+        parts.append(sphere(f"{name}_c{k}", r * s, (loc[0] + r * 0.93 * math.cos(b) * math.sin(a), loc[1] - r * 0.93 * math.cos(b) * math.cos(a), loc[2] + r * 0.93 * math.sin(b)), (1, 1, 0.55), mat("green"), lumpy=0.0004))
+    for o in parts:
+        parent(o, root)
+    return root, parts
+
+
+def ring_segments(name, loc, radius, n=18, tube=0.0042, m="purple", plane="front"):
+    """A ring made of n clay beads (so a gap can be opened and closed bead by bead). Returns the beads in order; ring faces the camera (XZ plane)."""
+    beads = []
+    for k in range(n):
+        a = 2 * math.pi * k / n
+        beads.append(sphere(f"{name}_{k}", tube, (loc[0] + radius * math.cos(a), loc[1], loc[2] + radius * math.sin(a)), (1.25, 1, 1), mat(m), segs=16, rings=8))
+    return beads
+
+
+def stamp(name, loc, m="red"):
+    """A clay rubber stamp: a handle on a flat base. Returns the parts."""
+    base = rounded_box(name + "_b", (0.022, 0.022, 0.006), (loc[0], loc[1], loc[2]), 0.002, mat(m))
+    handle = sphere(name + "_h", 0.008, (loc[0], loc[1], loc[2] + 0.012), (1, 1, 1.2), mat(m), lumpy=0.0003)
+    return [base, handle]
