@@ -92,7 +92,18 @@ def build_short(script, lang: str, mood: str, work: Path) -> tuple[Path, Path]:
     work.mkdir(parents=True, exist_ok=True)
     pack = (script.animation_pack or "").strip()
     script = outro.with_outro(script, lang)
-    voice, timeline, voice_end = compose._voice_track(script.scenes, lang, work, window=(config.MIN_DURATION, config.MAX_DURATION))
+    if os.environ.get("STORYBOOK_NO_VOICE"):
+        # silent preview (no narration is synthesized; used only when the voice model cannot be loaded): scene times estimated at 2.6 words a second, music only
+        t, timeline = 0.4, []
+        for sc in script.scenes:
+            d = len(sc.text.split()) / 2.6 + 0.3
+            timeline.append((t, t + d, sc.text))
+            t += d + 0.25
+        voice_end = timeline[-1][1]
+        voice = work / "voice.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{voice_end + 3:.2f}", str(voice)], check=True)
+    else:
+        voice, timeline, voice_end = compose._voice_track(script.scenes, lang, work, window=(config.MIN_DURATION, config.MAX_DURATION))
     total = min(config.MAX_DURATION, max(config.MIN_DURATION, voice_end + config.TAIL))
     tl = CB.write_timeline(timeline, total, lang, work)
     frames = work / "frames"
