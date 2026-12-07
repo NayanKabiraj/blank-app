@@ -1,0 +1,146 @@
+{
+ "niche": "Literature and Storytelling",
+ "topic": "The Lion and the Clever Rabbit (a Panchatantra-style fable)",
+ "research_summary": "Candidates: (1) the lion and the clever rabbit 33 (the owner's pilot, public-domain fable), (2) the crows and the snake 28, (3) the monkey and the crocodile 27. Winner: the pilot. Titles: 'The Lion and the Clever Rabbit' (chosen), 'How a Rabbit Beat a Lion', 'The Rabbit Who Fooled the Lion'. Thumbnails: A rabbit and a lion's reflection in a well (chosen), B a lion roaring, C a sun over the forest. Hooks: (1) A lion ruled the forest and every animal trembled in fear. (chosen), (2) One rabbit was brave enough to fool a lion. (3) The mightiest lion lost to the smallest rabbit. Loops: primary loop = how can a tiny rabbit beat a lion (scene 2); reversal = the rabbit is late on purpose (scene 4); payoff = the reflection in the well (scene 6). Viral: question and story titles; 45-60 s; share trigger = the moral line. Claims: the fable is a traditional Panchatantra tale retold in original words (public domain tradition), nothing here is a factual claim. Gap: SEO not run for this sample. Channel check: sample for the owner, not a daily upload. Learning applied: Rule 2 (hook in two seconds), Rule 1 (45-60 s). Growth: lever = a new storybook format for returning viewers; policy check passed (original retelling, no copied art or text, no violence shown).",
+ "mood": "calm",
+ "cluster": "Panchatantra fables",
+ "follow_ups": [
+  "The Crows and the Snake",
+  "The Monkey and the Crocodile",
+  "The Blue Jackal"
+ ],
+ "gate_score": 75,
+ "format_test": "",
+ "english": {
+  "title": "The Lion and the Clever Rabbit",
+  "description": "A Panchatantra-style fable, retold in our own words: how a tiny rabbit outsmarted the mightiest lion in the forest. #Shorts #Panchatantra #Storytime",
+  "tags": [
+   "panchatantra stories",
+   "lion and rabbit story",
+   "moral stories for kids",
+   "short moral story",
+   "clever rabbit story",
+   "bedtime story"
+  ],
+  "hook_text": "The lion and the rabbit",
+  "thumbnail_text": "CLEVER RABBIT",
+  "thumbnail_question": "Can a rabbit beat a lion?",
+  "next_video": "The Crows and the Snake",
+  "pinned_comment": "Which fable should we tell next? Tell us below.",
+  "scenes": [
+   {
+    "text": "A lion ruled the forest, and every animal trembled in fear.",
+    "keyword": "lion",
+    "graphic": {
+     "kind": "title",
+     "headline": "The lion",
+     "caption": "",
+     "items": [],
+     "values": [],
+     "answer": null,
+     "prop": "star",
+     "source": ""
+    }
+   },
+   {
+    "text": "In this story, a tiny rabbit outsmarts him. Here is how.",
+    "keyword": "rabbit",
+    "graphic": {
+     "kind": "steps",
+     "headline": "In this story",
+     "caption": "",
+     "items": [
+      "The deal",
+      "The excuse",
+      "The well"
+     ],
+     "values": [],
+     "answer": null,
+     "prop": null,
+     "source": ""
+    }
+   },
+   {
+    "text": "The animals made a deal: one animal each day would go to the lion. Today, it was the rabbit's turn.",
+    "keyword": "deal",
+    "graphic": {
+     "kind": "chat",
+     "headline": "The deal",
+     "caption": "",
+     "items": [
+      "Who goes today?",
+      "The rabbit"
+     ],
+     "values": [],
+     "answer": null,
+     "prop": null,
+     "source": ""
+    }
+   },
+   {
+    "text": "The rabbit walked slowly and arrived very late. The hungry lion roared, \"Where have you been?\"",
+    "keyword": "late",
+    "graphic": {
+     "kind": "keyword",
+     "headline": "Very late",
+     "caption": "",
+     "items": [],
+     "values": [],
+     "answer": null,
+     "prop": "clock",
+     "source": ""
+    }
+   },
+   {
+    "text": "\"Great king,\" said the rabbit, \"another lion stopped me. He says this forest is his!\" Furious, the lion followed her to a deep well.",
+    "keyword": "another",
+    "graphic": {
+     "kind": "myth",
+     "headline": "The excuse",
+     "caption": "",
+     "items": [
+      "Another lion",
+      "Only a reflection"
+     ],
+     "values": [],
+     "answer": null,
+     "prop": null,
+     "source": ""
+    }
+   },
+   {
+    "text": "The lion looked down. A lion glared back from the water! He roared, it roared back, and in his rage he leapt in. Splash!",
+    "keyword": "splash",
+    "graphic": {
+     "kind": "quiz",
+     "headline": "What did he see?",
+     "caption": "",
+     "items": [
+      "A rival",
+      "His reflection"
+     ],
+     "values": [],
+     "answer": 1,
+     "prop": null,
+     "source": ""
+    }
+   },
+   {
+    "text": "The forest was free again. A clever mind can beat great strength.",
+    "keyword": "clever",
+    "graphic": {
+     "kind": "title",
+     "headline": "The moral",
+     "caption": "",
+     "items": [],
+     "values": [],
+     "answer": null,
+     "prop": "bulb",
+     "source": ""
+    }
+   }
+  ],
+  "animation_pack": "lion_and_clever_rabbit",
+  "answer_scene": "6"
+ }
+}
