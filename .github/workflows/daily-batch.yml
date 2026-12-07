@@ -13,7 +13,7 @@ on:
       langs:
         description: "Languages"
         type: string
-        default: "en,hi"
+        default: "en"
       format:
         description: "daily-shorts.yml format (shorts or documentary)"
         type: string

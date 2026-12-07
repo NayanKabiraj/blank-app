@@ -1,5 +1,7 @@
 # Daily run guide (token-lean; the scheduled task points here)
 
+**ENGLISH ONLY (rule 40, 7 Dec 2026): write the `english` block only, no `hindi` block, no Hindi SEO or hooks; dispatch with `langs` = `en` (the default). Every mention of EN+HI twins below is history unless the owner restores Hindi.**
+
 Goal of everything: subscribers and watch time toward monetization, safely (CLAUDE.md rules 17-19, `strategy/monetization.md`). Details live in the files named below: open one only when you need it, by line range (`sed -n`), never whole.
 
 ## 0. One command first

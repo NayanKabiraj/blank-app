@@ -55,7 +55,7 @@ VOICES = {
 # Node/Playwright whiteboard explainer. Voices are strict: English = edge Andrew, Hindi = Piper pratham, no fallback.
 # Languages produced by default: English + Hindi (Hindi re-enabled 24 Nov 2026; plans need a `hindi` block, the same vox pack serves both languages).
 # VIDEO_LANGS=en makes a run English only.
-LANGS = os.getenv("VIDEO_LANGS", "en,hi").strip()
+LANGS = os.getenv("VIDEO_LANGS", "en").strip()
 ENGINE = os.getenv("VIDEO_ENGINE", "generated").strip().lower()
 # Look of the generated_animations videos: "vox" (paper cut-out explainer style, the default from 23 Nov 2026) or "classic" (dark space theme; VIDEO_LOOK=classic).
 LOOK = os.getenv("VIDEO_LOOK", "vox").strip().lower()

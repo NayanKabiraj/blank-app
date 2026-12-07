@@ -215,6 +215,7 @@ def test_hindi_is_back_and_stories_are_labelled_fiction(monkeypatch):
     import json
     from pathlib import Path
     from shorts import config as cfg, niches, plan as P
+    monkeypatch.setattr(cfg, "LANGS", "en,hi")            # the default is English only since 7 Dec 2026 (rule 40); Hindi comes back with VIDEO_LANGS=en,hi
     assert "hi" in cfg.LANGS.split(",")
     assert "Horror & Suspense" not in niches.NAMES
     p = P.Plan.model_validate(json.loads((Path(P.__file__).parent / "sample_plan.json").read_text(encoding="utf-8")))
