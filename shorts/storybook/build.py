@@ -77,6 +77,49 @@ def caption_ass(spec: dict, lang: str, out: Path) -> Path:
     return out
 
 
+def caption_ass_v2(spec: dict, lang: str, out: Path, moral: str = "") -> Path:
+    """Cinematic Storybook v2 captions: large sans-serif (62 px at 1080x1920), white on a dark translucent box, 5-6 words per beat, keyword in warm yellow, in the bottom safe zone;
+    plus a concise moral card for the last 2.4 s of the last story scene."""
+    W, H = OUT_SIZE["portrait"]
+    font = {"en": "Noto Sans", "hi": "Noto Sans Devanagari"}.get(lang, "Noto Sans")
+    lines = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0", "",
+             "[V4+ Styles]", "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+             f"Style: Cap,{font},62,&H00FFFFFF,&H00FFFFFF,&H8C140E0A,&H00000000,-1,0,0,0,100,100,0,0,3,14,0,2,60,60,200,1",
+             f"Style: Moral,{font},84,&H0060D8FF,&H0060D8FF,&HB4140E0A,&H00000000,-1,0,0,0,100,100,0,0,3,26,0,5,80,80,0,1", "",
+             "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    for si, sc in enumerate(spec["scenes"]):
+        words = sc["text"].split()
+        if not words:
+            continue
+        s, e = sc["start"], max(sc["end"], sc["start"] + 0.5)
+        weights = [max(2, len(w)) for w in words]
+        tot = sum(weights)
+        t, times = s, []
+        for w, wt in zip(words, weights):
+            times.append(t)
+            t += (e - s) * wt / tot
+        kw = (sc.get("keyword") or "").lower().strip(" .,!?\"")
+        chunk = 6
+        for a in range(0, len(words), chunk):
+            seg = words[a:a + chunk]
+            end = times[a + chunk] if a + chunk < len(words) else e
+            txt = " ".join(f"{{\\c&H5AD3FF&}}{w}{{\\c&HFFFFFF&}}" if kw and w.lower().strip(" .,!?\"") in kw.split() else w for w in seg)
+            lines.append(f"Dialogue: 0,{CB._ass_time(times[a])},{CB._ass_time(end)},Cap,,0,0,0,,{txt}")
+        if moral and si == len(spec["scenes"]) - 2:
+            lines.append(f"Dialogue: 1,{CB._ass_time(max(s, e - 2.4))},{CB._ass_time(e)},Moral,,0,0,0,,{{\\an5}}MORAL\\N{moral}")
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return out
+
+
+def encode_v2(frames: Path, ass: Path, total: float, out: Path) -> Path:
+    """12 fps painted frames -> 30 fps with frame blending (smooth motion), upscaled, a touch of grain, captions burned in."""
+    W, H = OUT_SIZE["portrait"]
+    vf = f"tpad=stop_mode=clone:stop_duration=3,scale={W}:{H}:flags=lanczos,framerate=fps=30,noise=alls=2:allf=t,subtitles={ass}:fontsdir=/usr/share/fonts,format=yuv420p"
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "%04d.png"), "-vf", vf, "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "23", str(out)]
+    subprocess.run(cmd, check=True)
+    return out
+
+
 def encode(frames: Path, ass: Path, total: float, out: Path) -> Path:
     """12 fps frames -> 24 fps (held twice, like page-turn animation), upscaled with a little paper grain and a warm grade, then captions."""
     W, H = OUT_SIZE["portrait"]
@@ -109,8 +152,13 @@ def build_short(script, lang: str, mood: str, work: Path) -> tuple[Path, Path]:
     frames = work / "frames"
     render_frames(pack, tl, frames)
     spec = {"scenes": [{"start": s, "end": e, "text": t, "keyword": sc.keyword or ""} for sc, (s, e, t) in zip(script.scenes, timeline)]}
-    ass = caption_ass(spec, lang, work / "captions.ass")
-    encode(frames, ass, total, work / "video.mp4")
+    moral_f = SCENES / pack / "moral.txt"
+    if pack.endswith("_v2"):                          # Cinematic Storybook v2: full-bleed scenes, big sans captions, moral card
+        ass = caption_ass_v2(spec, lang, work / "captions.ass", moral_f.read_text(encoding="utf-8").strip() if moral_f.exists() else "")
+        encode_v2(frames, ass, total, work / "video.mp4")
+    else:
+        ass = caption_ass(spec, lang, work / "captions.ass")
+        encode(frames, ass, total, work / "video.mp4")
     thumb = CB.thumb_frame(frames, timeline, 5)
     out = work / f"storybook_{lang}.mp4"
     compose._mix(work, voice, total, mood if mood in CB.MOODS else "calm", out)
