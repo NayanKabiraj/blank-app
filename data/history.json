@@ -1889,5 +1889,28 @@
         "video_id": "ndTYnF-YPVU"
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "niche": "Environment and Climate",
+    "topic": "Is the ozone hole the same as global warming?",
+    "mood": "upbeat",
+    "cluster": "Climate explained",
+    "follow_ups": [
+      "How does the carbon cycle balance?",
+      "Why do oceans store heat?",
+      "Why does the greenhouse effect keep Earth warm?"
+    ],
+    "next_video": "How does the carbon cycle balance?",
+    "gate_score": 78,
+    "engine": "claymation",
+    "videos": {
+      "en": {
+        "file": "2026-12-07_en.mp4",
+        "engine": "claymation",
+        "saved_to": "videos/2026-12-07/claymation_en.mp4",
+        "video_id": "IJiTm6g85As"
+      }
+    }
   }
 ]
