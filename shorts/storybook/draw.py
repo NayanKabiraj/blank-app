@@ -342,3 +342,132 @@ def sun(parent, x, y, r=1.1, z=-3.0, rays=16, color=None):
     shape("disc", scallop(r, 14, 0.07), color or PAL["terracotta"], (0, 0, 0), 0.02, 0.07, parent=root)
     shape("disc2", ellipse(r * 0.62, r * 0.62, 32), color and PAL["turmeric"] or PAL["turmeric"], (0, 0, 0), 0.03, parent=root)
     return root
+
+
+# ------------------------------------------------------------------ added 7 Dec 2026 for the Monkey and the Crocodile
+def monkey(parent, scale=1.0, z=0.0):
+    """A cut-out monkey facing the camera, with a gold-edged maroon vest. Returns root, head, eye_l, eye_r, mouth (scale y opens it), arm_l, arm_r (pivots at the shoulder), tail (pivot), ear_l, ear_r."""
+    root = empty("monkey", (0, 0, z), parent)
+    root.scale = (scale, scale, 1)
+    P = {"root": root}
+    brown, dk, face = "#8A5A33", "#6B4426", "#EBC7A0"
+    tailp = empty("tailp", (0.9, -1.2, 0), root)
+    shape("tail", D_curl(), brown, (0, 0, 0), 0.1, 0.07, parent=tailp)
+    P["tail"] = tailp
+    shape("body", ellipse(0.95, 1.2), brown, (0, -1.3, 0), 0.2, 0.08, parent=root, smooth=True)
+    shape("belly", ellipse(0.55, 0.75), face, (0, -1.35, 0), 0.21, parent=root)
+    shape("vest", cr([(-0.9, -0.55), (-0.3, -0.35), (0, -0.7), (0.3, -0.35), (0.9, -0.55), (0.8, -1.5), (0, -1.75), (-0.8, -1.5)], True, 4), PAL["maroon"], (0, 0, 0), 0.22, 0.05, parent=root)
+    shape("vtrim", [(-0.04, -0.7), (0.04, -0.7), (0.04, -1.7), (-0.04, -1.7)], PAL["turmeric"], (0, 0, 0.23), 0.0, parent=root)
+    for sx in (-0.45, 0.45):
+        shape("leg", [(-0.28, 0.5), (0.28, 0.5), (0.3, -0.3), (-0.3, -0.3)], brown, (sx, -2.45, 0), 0.19, 0.07, parent=root, smooth=True)
+        shape("foot", ellipse(0.42, 0.2), face, (sx, -2.85, 0), 0.23, 0.06, parent=root)
+    for key, sx in (("arm_l", -1), ("arm_r", 1)):
+        ap = empty(key, (sx * 0.85, -0.7, 0.3), root)
+        shape("arm", [(-0.2, 0.0), (0.2, 0.0), (0.24, -1.0), (-0.24, -1.0)], brown, (0, 0, 0), 0.0, 0.06, parent=ap, smooth=True)
+        shape("hand", ellipse(0.26, 0.24), face, (0, -1.05, 0.01), 0.0, 0.05, parent=ap)
+        P[key] = ap
+    head = empty("head", (0, 0.15, 0), root)
+    P["head"] = head
+    ears = []
+    for sx in (-1, 1):
+        e = empty("earp", (sx * 1.0, 0.1, 0.4), head)
+        shape("ear", ellipse(0.38, 0.38), brown, (0, 0, 0), 0.0, 0.06, parent=e)
+        shape("earin", ellipse(0.24, 0.24), PAL["pink"], (0, 0, 0.01), 0.0, parent=e)
+        ears.append(e)
+    P["ear_l"], P["ear_r"] = ears
+    shape("face", ellipse(0.95, 0.9), brown, (0, 0, 0.5), 0.0, 0.08, parent=head, smooth=True)
+    shape("mask", cr([(-0.7, 0.35), (-0.25, 0.55), (0, 0.4), (0.25, 0.55), (0.7, 0.35), (0.75, -0.2), (0.35, -0.7), (-0.35, -0.7), (-0.75, -0.2)], True, 4), face, (0, 0, 0.52), 0.0, 0.0, parent=head)
+    shape("nose", ellipse(0.1, 0.07, 10), dk, (0, -0.12, 0.54), 0.0, parent=head)
+    for sx in (-1, 1):
+        shape("nostril", ellipse(0.025, 0.025, 6), PAL["ink"], (sx * 0.05, -0.12, 0.55), 0.0, parent=head)
+    mouth = shape("mouth", ellipse(0.3, 0.26), "#5A1F1F", (0, -0.42, 0.53), 0.0, 0.03, parent=head)
+    mouth.scale = (1, 0.15, 1)
+    P["mouth"] = mouth
+    eyes = []
+    for sx in (-1, 1):
+        ep = empty("eyep", (sx * 0.34, 0.2, 0.55), head)
+        shape("eye", ellipse(0.2, 0.22, 20), PAL["white"], (0, 0, 0), 0.0, 0.04, parent=ep)
+        shape("iris", ellipse(0.1, 0.12, 14), PAL["ink"], (0, -0.01, 0.01), 0.0, parent=ep)
+        shape("glint", ellipse(0.03, 0.03, 8), PAL["cream"], (0.03, 0.04, 0.02), 0.0, parent=ep)
+        eyes.append(ep)
+    P["eye_l"], P["eye_r"] = eyes
+    return P
+
+
+def D_curl():
+    """A curly monkey tail as a thick polygon."""
+    pts = []
+    for k in range(14):
+        t = k / 13
+        pts.append((0.1 + 1.1 * t + 0.35 * math.sin(t * 5), 0.15 * t + 1.7 * t ** 1.3 * (1 - 0.3 * t)))
+    back = [(x - 0.22, y - 0.05) for x, y in reversed(pts)]
+    return pts + back
+
+
+def crocodile(parent, scale=1.0, z=0.0):
+    """A side-view crocodile facing +X (mirror the root for the other way). Returns root, jaw (pivot: rotate z negative to open), tail (pivot), eye."""
+    root = empty("croc", (0, 0, z), parent)
+    root.scale = (scale, scale, 1)
+    P = {"root": root}
+    g, gd, bel = "#4F7F4A", "#3A5E3A", "#BFCB7B"
+    tailp = empty("tailp", (-2.2, 0.05, 0), root)
+    shape("tail", cr([(0, 0.5), (-1.4, 0.35), (-2.6, 0.0), (-1.4, -0.05), (0, -0.55)], True, 5), g, (0, 0, 0), 0.1, 0.07, parent=tailp)
+    P["tail"] = tailp
+    shape("body", ellipse(2.5, 0.85), g, (0, 0, 0), 0.2, 0.08, parent=root, smooth=True)
+    shape("belly", ellipse(2.2, 0.35), bel, (0.1, -0.45, 0), 0.21, parent=root)
+    for k in range(8):
+        shape("scute", [(-0.18, 0), (0.18, 0), (0, 0.3)], gd, (-1.9 + k * 0.55, 0.74 - 0.04 * abs(k - 3.5) * 0.5, 0), 0.22, parent=root)
+    for sx in (-1.3, 1.1):
+        shape("leg", [(-0.25, 0.3), (0.25, 0.3), (0.3, -0.5), (-0.3, -0.5)], gd, (sx, -0.7, 0), 0.19, 0.06, parent=root, smooth=True)
+    head = empty("head", (2.0, 0.1, 0), root)
+    shape("snout", cr([(-0.4, 0.55), (1.2, 0.45), (2.1, 0.35), (2.25, 0.1), (1.8, 0.0), (-0.4, 0.0)], True, 4), g, (0, 0, 0.3), 0.0, 0.07, parent=head)
+    for k in range(6):
+        shape("tooth", [(-0.07, 0), (0.07, 0), (0, -0.2)], PAL["white"], (0.5 + k * 0.28, 0.02, 0.32), 0.0, parent=head)
+    jaw = empty("jaw", (0.0, 0.0, 0.25), head)
+    shape("jaw", cr([(-0.3, 0.0), (1.9, 0.0), (2.0, -0.28), (1.0, -0.42), (-0.3, -0.45)], True, 4), "#6F9A5F", (0, 0, 0), 0.0, 0.07, parent=jaw)
+    shape("jawin", ellipse(0.9, 0.12), "#7A2E2E", (0.9, -0.06, 0.01), 0.0, parent=jaw)
+    for k in range(5):
+        shape("tooth", [(-0.07, 0), (0.07, 0), (0, 0.2)], PAL["white"], (0.6 + k * 0.28, -0.02, 0.02), 0.0, parent=jaw)
+    P["jaw"] = jaw
+    ep = empty("eyep", (0.2, 0.62, 0.35), head)
+    shape("bump", ellipse(0.38, 0.34), g, (0, 0, 0), 0.0, 0.07, parent=ep)
+    eye = empty("eye", (0.05, 0.03, 0.02), ep)
+    shape("e", ellipse(0.2, 0.2, 16), PAL["turmeric"], (0, 0, 0), 0.0, 0.03, parent=eye)
+    shape("p", ellipse(0.06, 0.15, 10), PAL["ink"], (0, 0, 0.01), 0.0, parent=eye)
+    P["eye"] = eye
+    shape("nostril", ellipse(0.06, 0.04, 8), PAL["ink"], (2.0, 0.28, 0.33), 0.0, parent=head)
+    P["head"] = head
+    return P
+
+
+def river(parent, y=-3.6, depth=3.0, z=0.0, cols=("#5E9EA0", "#4E8F8C", "#3C7C80"), width=11.0):
+    """Layered wavy water bands; returns the list of band objects (slide them sideways for a flowing river)."""
+    objs = []
+    for i, c in enumerate(cols):
+        yy = y - i * depth / len(cols)
+        pts = [(-width / 2, yy - depth)]
+        n = 20
+        for k in range(n + 1):
+            x = -width / 2 + width * k / n
+            pts.append((x, yy + 0.18 * math.sin(k * 1.7 + i)))
+        pts.append((width / 2, yy - depth))
+        objs.append(shape("water", pts, c, (0, 0, 0), z + 0.01 * i, parent=parent, grain=0.18))
+    return objs
+
+
+def jamun(parent, x, y, h=6.0, z=0.0):
+    """A jamun tree: dark leafy crown with purple fruit; returns (root, crown, fruits)."""
+    root, crown = tree(parent, x, y, h, 0.5, 2.2, z, color=("#335C45", "#497F52", "#6F9A5F"))
+    fruits = []
+    for k, (dx, dy) in enumerate(((-1.4, -0.9), (0.2, -1.5), (1.3, -0.6), (-0.4, 0.1), (0.8, 0.5), (-1.9, 0.1))):
+        fruits.append(shape("jam", ellipse(0.2, 0.26, 14), "#5B2D6B", (dx, dy, 0.2), 0.0, 0.03, parent=crown))
+    return root, crown, fruits
+
+
+def heart_icon(parent, scale=1.0, color=None, z=0.0):
+    """A flat painted heart (an icon for speech bubbles)."""
+    pts = []
+    for k in range(40):
+        t = 2 * math.pi * k / 40
+        pts.append((scale * 0.16 * 16 * math.sin(t) ** 3 / 16 * 1.0, scale * (13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)) / 16 * 0.6))
+    return shape("heart", pts, color or PAL["terracotta"], (0, 0, z), 0.0, 0.04 * scale, parent=parent)

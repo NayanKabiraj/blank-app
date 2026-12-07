@@ -1,0 +1,146 @@
+{
+ "niche": "Literature and Storytelling",
+ "topic": "The Monkey and the Crocodile (a Panchatantra-style fable)",
+ "research_summary": "Candidates: (1) the monkey and the crocodile 33 (traditional Panchatantra fable, public domain), (2) the crows and the snake 28, (3) the blue jackal 27. Winner: the monkey and the crocodile (a new cast and a river set for the storybook look). Titles: 'The Monkey and the Crocodile' (chosen), 'How a Monkey Fooled a Crocodile', 'The Heart Left in the Tree'. Thumbnails: A monkey on a branch laughing over a crocodile (chosen), B the two on the river, C a jamun tree. Hooks: (1) A crocodile wanted to eat his friend the monkey. The monkey had a plan. (chosen), (2) A monkey's heart was in a tree. Or was it? (3) Never trick a friend. Loops: primary loop = what is the monkey's plan (scene 1); reversal = the heart left in the tree (scene 5); payoff = the leap to the branch (scene 6). Viral: story titles and a question thumbnail; 50-60 s; share trigger = the moral line. Claims: the fable is a traditional Panchatantra tale retold in original words (public-domain tradition), nothing here is a factual claim. Gap: SEO not run for this sample. Channel check: sample for the owner, not a daily upload. Learning applied: Rule 2 (hook in two seconds). Growth: lever = a storybook series of fables for returning viewers; policy check passed (original retelling, no copied art or text, nothing violent shown).",
+ "mood": "calm",
+ "cluster": "Panchatantra fables",
+ "follow_ups": [
+  "The Blue Jackal",
+  "The Crows and the Snake",
+  "The Tortoise and the Geese"
+ ],
+ "gate_score": 75,
+ "format_test": "",
+ "english": {
+  "title": "The Monkey and the Crocodile",
+  "description": "A Panchatantra-style fable, retold in our own words: how a quick-thinking monkey escaped a crocodile's trick. #Shorts #Panchatantra #Storytime",
+  "tags": [
+   "panchatantra stories",
+   "monkey and crocodile story",
+   "moral stories for kids",
+   "short moral story",
+   "clever monkey story",
+   "bedtime story"
+  ],
+  "hook_text": "The monkey and the crocodile",
+  "thumbnail_text": "WHAT A TRICK!",
+  "thumbnail_question": "Can a monkey trick a crocodile?",
+  "next_video": "The Blue Jackal",
+  "pinned_comment": "Which fable should we tell next? Tell us below.",
+  "scenes": [
+   {
+    "text": "A crocodile wanted to eat his friend the monkey. The monkey had a plan.",
+    "keyword": "plan",
+    "graphic": {
+     "kind": "title",
+     "headline": "The monkey",
+     "caption": "",
+     "items": [],
+     "values": [],
+     "answer": null,
+     "prop": "star",
+     "source": ""
+    }
+   },
+   {
+    "text": "In this story, a quick-thinking monkey outwits a crocodile. Here is how.",
+    "keyword": "monkey",
+    "graphic": {
+     "kind": "steps",
+     "headline": "In this story",
+     "caption": "",
+     "items": [
+      "The friends",
+      "The trick",
+      "The escape"
+     ],
+     "values": [],
+     "answer": null,
+     "prop": null,
+     "source": ""
+    }
+   },
+   {
+    "text": "Every day, the monkey shared sweet jamun fruit with the crocodile. But the crocodile's greedy wife wanted to eat the monkey.",
+    "keyword": "jamun",
+    "graphic": {
+     "kind": "chat",
+     "headline": "The friends",
+     "caption": "",
+     "items": [
+      "Sweet fruit?",
+      "Yes, please"
+     ],
+     "values": [],
+     "answer": null,
+     "prop": null,
+     "source": ""
+    }
+   },
+   {
+    "text": "So the crocodile said, \"Come home with me, friend!\" The monkey hopped on his back, and they swam to the middle of the river.",
+    "keyword": "river",
+    "graphic": {
+     "kind": "keyword",
+     "headline": "The river",
+     "caption": "",
+     "items": [],
+     "values": [],
+     "answer": null,
+     "prop": "globe",
+     "source": ""
+    }
+   },
+   {
+    "text": "There, the crocodile whispered his plan. The monkey stayed calm. \"Oh no!\" he said. \"I left my heart on the tree! Take me back to get it.\"",
+    "keyword": "heart",
+    "graphic": {
+     "kind": "myth",
+     "headline": "The trick",
+     "caption": "",
+     "items": [
+      "Heart in the tree",
+      "A clever excuse"
+     ],
+     "values": [],
+     "answer": null,
+     "prop": null,
+     "source": ""
+    }
+   },
+   {
+    "text": "The foolish crocodile swam back. The monkey leapt onto a branch and laughed, \"A heart is not kept in a tree! Never trick a friend!\"",
+    "keyword": "leapt",
+    "graphic": {
+     "kind": "quiz",
+     "headline": "Where was the heart?",
+     "caption": "",
+     "items": [
+      "In the tree",
+      "In his chest"
+     ],
+     "values": [],
+     "answer": 1,
+     "prop": null,
+     "source": ""
+    }
+   },
+   {
+    "text": "From then on, the monkey was careful. Stay calm and think fast, and danger loses its power.",
+    "keyword": "calm",
+    "graphic": {
+     "kind": "title",
+     "headline": "The moral",
+     "caption": "",
+     "items": [],
+     "values": [],
+     "answer": null,
+     "prop": "bulb",
+     "source": ""
+    }
+   }
+  ],
+  "animation_pack": "monkey_and_crocodile",
+  "answer_scene": "6"
+ }
+}
