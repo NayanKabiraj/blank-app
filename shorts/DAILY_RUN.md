@@ -63,6 +63,9 @@ Quality never drops: research depth, claim checks, frame inspection and bespoke 
 ## 6b. Clean up (rule 41)
 As the LAST step after every video generation run `python3 -m shorts.cleanup --outputs` (add `--dry-run` to list first): it removes untracked render leftovers (`output_*`, `work`, `__pycache__`, dry-run copies in `videos/<date>/`) and never touches tracked files. Then `git status --short` must be empty.
 
+## 6c. StorySutra story video (owner request, 8 Dec 2026, CLAUDE.md rule 42): one a day, made in VideoExpress
+After the explainers are dispatched, research ONE story for the StorySutra channel and follow `shorts/videoexpress/STORYBOARD.md` ("The daily research -> StorySutra video"): new story, new characters (generated from the prompts), 6 scenes x 10 s with narration, `upload` block, validate (`python3 -m shorts.videoexpress validate job.json`), dispatch `videoexpress.yml` (`job_json`, `dry_run` false, `publish` true, `channel` storybook) once, check the result's frames. It runs about 10-20 minutes and does not use the clay runners. If VideoExpress is blocked (sign-in, credits), skip it and say so in the summary; never fake a result.
+
 ## 7. Final summary
 Channel check + scoreboard + milestones and what you changed because of them; per topic: niche, score, runner-up, title, pack id, Growth lever, EN/HI uploaded or queued; Sunday: the documentary; how many of the day's uploads happened and why any are missing; any authorization banner.
 

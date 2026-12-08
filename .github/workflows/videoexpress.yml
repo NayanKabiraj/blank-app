@@ -19,6 +19,14 @@ on:
         description: "true = validate the job only (no browser, no account use)"
         type: boolean
         default: true
+      publish:
+        description: "true = upload the finished video to the story channel (needs the job's upload block); false = only make it"
+        type: boolean
+        default: false
+      channel:
+        description: "YouTube channel key for publishing (storybook = StorySutra)"
+        type: string
+        default: "storybook"
 
 permissions:
   contents: write      # only to push the finished videos to the side branch videoexpress-out
@@ -38,6 +46,11 @@ jobs:
       USERVE: ${{ secrets.USERVE }}          # the VideoExpress account e-mail (repository secret)
       PASSVE: ${{ secrets.PASSVE }}          # its password (repository secret); GitHub masks both in the logs
       VIDEOEXPRESS_OUT: output_videoexpress
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_PRIVACY: public      # fixed like the other workflows (rule 6); spaced release by shorts/schedule.py
+      YT_SCHEDULE: ${{ vars.YT_SCHEDULE || 'waking' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -89,6 +102,27 @@ jobs:
           git -c user.name=videoexpress -c user.email=videoexpress@users.noreply.github.com commit -q -m "VideoExpress output of run ${{ github.run_id }}"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" videoexpress-out
           echo "published ${#files[@]} video(s) to branch videoexpress-out"
+      - name: Publish to the story channel
+        if: ${{ !inputs.dry_run && inputs.publish }}
+        run: |
+          shopt -s nullglob
+          files=(output_videoexpress/*_final.mp4)
+          [ ${#files[@]} -gt 0 ] || { echo "no final video to publish"; exit 1; }
+          pip install -q -r shorts/requirements.txt
+          python -m shorts.videoexpress.publish --video "${files[0]}" --job output_videoexpress/job.json --channel "${{ inputs.channel }}"
+      - name: Save the upload record
+        if: ${{ always() && !inputs.dry_run && inputs.publish }}
+        run: |
+          if [ -n "$(git status --porcelain data/ videos/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ videos/
+            git commit -m "chore: VideoExpress story upload record [skip ci]"
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase -q && git push && break
+              echo "push attempt $i failed, retrying"; git rebase --abort 2>/dev/null || true; sleep $((i * 7))
+            done
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
