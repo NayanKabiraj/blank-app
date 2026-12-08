@@ -220,7 +220,7 @@ class Runner:
         """Log the open dialog completely (text, selects with options, buttons, inputs) so the form can be filled by name."""
         try:
             info = self.page.evaluate("""() => {
-              const m = document.querySelector('.bbm-modal, .modal.show, [role=dialog]') || document.body;
+              const m = (document.querySelector('h3.bbm-modal__title') || {}).closest ? document.querySelector('h3.bbm-modal__title').closest('[class*=bbm]') || document.body : document.body;
               return {text: m.innerText.replace(/\\s+/g, ' ').slice(0, 2500),
                 selects: [...m.querySelectorAll('select')].map(e => ({name: e.name, opts: [...e.options].map(o => o.value + ':' + o.text.trim().slice(0, 30))})),
                 buttons: [...m.querySelectorAll('button')].map(e => (e.innerText || '').trim().slice(0, 40) + '|' + (e.className || '').toString().slice(0, 40)),
