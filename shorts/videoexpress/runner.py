@@ -208,10 +208,19 @@ class Runner:
         # the card that lists Image to Video + Consistent Character (owner: use the image-to-video option); only a click on its lower body opens it, not the title strip
         card = self.page.locator("xpath=//h3[normalize-space()='Create Video From Prompt']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col')][1]").first
         card.wait_for(state="visible", timeout=8000)
-        b = card.bounding_box()
-        self.page.mouse.move(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
-        self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
-        self.page.wait_for_timeout(3000)
+        for attempt in range(3):                                 # the 2FA-reminder popup can swallow a click: dismiss it and click again until the form's prompt box shows
+            try:
+                self.page.locator("button[class*='two-factor-reminder__dis']").first.click(timeout=2500)
+            except Exception:  # noqa: BLE001
+                pass
+            b = card.bounding_box()
+            self.page.mouse.move(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
+            self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
+            try:
+                self.page.locator("#opt_prompt").wait_for(state="visible", timeout=4000)
+                break
+            except Exception:  # noqa: BLE001
+                log.error("prompt form not open after click %d", attempt + 1)
         self.dump("after_create_video_from_prompt")
         self.probe("after_create_video_from_prompt")
         self.set_ratio(ratio)
