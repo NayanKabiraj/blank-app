@@ -40,6 +40,23 @@ class Runner:
             pass
         return str(p)
 
+    def dump(self, why: str):
+        """Log what the page shows (URL, title, inputs, buttons, links, frames, a text excerpt) so a failed locator can be fixed from the job log. Never prints input values."""
+        try:
+            info = self.page.evaluate("""() => {
+              const t = (e) => (e.innerText || e.value || '').trim().slice(0, 40);
+              const attrs = (e) => ({tag: e.tagName.toLowerCase(), type: e.type || '', name: e.name || '', id: e.id || '', ph: e.placeholder || '', ac: e.autocomplete || '', cls: (e.className || '').toString().slice(0, 40)});
+              return {url: location.href, title: document.title,
+                inputs: [...document.querySelectorAll('input,textarea,select')].slice(0, 30).map(attrs),
+                buttons: [...document.querySelectorAll('button,[role=button]')].slice(0, 40).map(e => t(e)),
+                links: [...document.querySelectorAll('a')].slice(0, 40).map(e => t(e) + ' -> ' + (e.getAttribute('href') || '').slice(0, 60)),
+                frames: [...document.querySelectorAll('iframe')].map(e => (e.src || '').slice(0, 80)),
+                text: document.body ? document.body.innerText.replace(/\s+/g, ' ').slice(0, 700) : ''};
+            }""")
+            log.error("PAGE DUMP (%s): %s", why, json.dumps(info, ensure_ascii=False)[:6000])
+        except Exception as e:  # noqa: BLE001
+            log.error("PAGE DUMP failed: %s", e)
+
     def present(self, key: str, timeout: int = 1500) -> bool:
         for loc in self.sel.get(key, []):
             try:
@@ -59,6 +76,7 @@ class Runner:
                 return el
             except Exception:  # noqa: BLE001
                 continue
+        self.dump(key)
         raise StepError(f"step {key!r}: no visible element for {tried}; screenshot {self.shot('fail_' + key)}")
 
     def click(self, key: str, **kw):
