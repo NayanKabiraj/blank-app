@@ -411,18 +411,20 @@ class Runner:
         self.shot(f"image{i}_ready")
         self.find("video_prompt_box").fill(full_video_prompt(scene))
         self.set_length(10)
-        LAST_I2V.clear()
-        self.click("create_video_button")
-        self.page.wait_for_timeout(8000)
-        if not LAST_I2V.get("success"):                          # nothing submitted (or refused): report it, untick Narration Video and click once more
-            log.error("image2video not accepted (%s); retrying with the Narration Video box off", json.dumps(LAST_I2V))
-            self.set_toggle("narration_video_toggle", False)
+        self.page.wait_for_timeout(12000)                         # the new picture needs a moment before the site accepts a video request for it
+        for attempt in range(1, 5):                               # the site silently ignores an early click: click again after a pause until the request is accepted
             LAST_I2V.clear()
             self.click("create_video_button")
             self.page.wait_for_timeout(10000)
-            if not LAST_I2V.get("success"):
-                self.modal_dump(f"video{i}_not_submitted")
-                raise StepError(f"scene {i}: the site did not accept the video request ({json.dumps(LAST_I2V)}). {self.shot('video_refused')}")
+            if LAST_I2V.get("success"):
+                break
+            log.error("image2video not accepted on try %d (%s)", attempt, json.dumps(LAST_I2V))
+            if attempt == 2:
+                self.set_toggle("narration_video_toggle", False)
+            self.page.wait_for_timeout(8000 * attempt)
+        else:
+            self.modal_dump(f"video{i}_not_submitted")
+            raise StepError(f"scene {i}: the site did not accept the video request after 4 tries ({json.dumps(LAST_I2V)}). {self.shot('video_refused')}")
         self.shot(f"video{i}_submitted")
         self.modal_dump(f"after_create_video_{i}")
 
