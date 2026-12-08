@@ -257,6 +257,11 @@ class Runner:
         self.click("import_media_nav")
         self.page.wait_for_timeout(2500)
         self.dump("import_media_panel")
+        try:
+            html = self.page.evaluate("""() => { const s = [...document.querySelectorAll('span')].find(e => e.innerText.trim() === 'Import media'); if (!s) return 'no span'; let n = s; for (let i = 0; i < 3 && n.parentElement; i++) n = n.parentElement; return n.outerHTML.replace(/\\s+/g, ' ').slice(0, 3500); }""")
+            log.error("IMPORT HTML: %s", html)
+        except Exception as e:  # noqa: BLE001
+            log.error("import html probe failed: %s", e)
         with self.page.expect_file_chooser(timeout=15000) as fc:
             self.click("import_media_item")
         fc.value.set_files([str(p) for p in paths])
