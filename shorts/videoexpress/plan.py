@@ -52,11 +52,13 @@ def validate(job: dict) -> list[str]:
     if n is None:
         out.append(f"length must be one of {', '.join(map(str, LENGTHS))} (seconds, 10 s per scene), got {job.get('length')!r}")
     chars = job.get("characters") or []
-    if len(chars) != 2:
-        out.append("exactly two characters are required (image 1 = Character A, image 2 = Character B)")
+    if not 1 <= len(chars) <= 3:
+        out.append("one to three characters are required (they differ from story to story; each is generated from its identity tag, no reference photo needed)")
     for i, c in enumerate(chars, 1):
-        if not (c.get("name") and c.get("tag") and c.get("image")):
-            out.append(f"character {i} needs name, tag (the fixed identity tag) and image (path or URL)")
+        if not (c.get("name") and c.get("tag")):
+            out.append(f"character {i} needs a name and a tag (the fixed identity tag repeated word for word in every prompt)")
+        elif len(c["tag"].split()) < 8:
+            out.append(f"character {i}: the identity tag is too thin; give species, colours, clothes or marks (at least 8 words)")
     scenes = job.get("scenes") or []
     if n is not None and len(scenes) != n:
         out.append(f"a {job.get('length')} s video needs {n} scene(s), the job has {len(scenes)}")
@@ -93,6 +95,14 @@ def validate(job: dict) -> list[str]:
             out.append(f"{w}: video_prompt must have quoted dialogue or say 'No one speaks; only ...'")
         if i < len(scenes) and sc.get("transition") not in TRANSITIONS:
             out.append(f"{w}: transition into the next scene must be one of {', '.join(TRANSITIONS)}")
+    up = job.get("upload")
+    if up is not None:
+        if not (up.get("title") or "").strip() or len(up["title"]) > 65:
+            out.append("upload.title is required and at most 65 characters")
+        if not 5 <= len(up.get("tags") or []) <= 8:
+            out.append("upload.tags needs 5-8 tags")
+        if not (up.get("description") or "").strip():
+            out.append("upload.description is required (the lesson, and that it is a fictional story made with AI)")
     if job.get("music") not in (None, False, ""):
         out.append("music is off by default (separately generated music jumps at the cuts); remove `music` or write a note in `notes` instead")
     return out

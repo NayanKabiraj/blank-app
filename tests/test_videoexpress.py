@@ -76,3 +76,23 @@ def test_narration_is_added_to_the_video_prompt_and_counted():
     assert any("spoken words" in p for p in plan.validate(j))
     j = job(); j["scenes"][0]["narration"] = "too short"
     assert any("narration is too short" in p for p in plan.validate(j))
+
+
+def test_characters_differ_per_story_and_need_no_reference_image():
+    j = job(); j["characters"] = [{"name": "Kaavi", "tag": "Kaavi, the glossy black crow with a white-tipped tail and a bright amber eye"}]
+    assert not any("character" in p and "required" in p for p in plan.validate(j))
+    j["characters"] = []
+    assert any("one to three characters" in p for p in plan.validate(j))
+    j["characters"] = [{"name": "A", "tag": "short tag"}]
+    assert any("too thin" in p for p in plan.validate(j))
+
+
+def test_upload_block_is_checked():
+    j = job(); j["upload"] = {"title": "x" * 70, "tags": ["a"], "description": ""}
+    probs = plan.validate(j)
+    assert any("upload.title" in p for p in probs) and any("upload.tags" in p for p in probs) and any("upload.description" in p for p in probs)
+
+
+def test_story_examples_validate():
+    for name in ("story_60s_job.json", "thirsty_crow_60s_job.json"):
+        assert plan.validate(plan.load(f"shorts/videoexpress/examples/{name}")) == []
