@@ -143,6 +143,18 @@ class Runner:
         self.dump("login_failed")
         raise Blocked(f"sign-in did not reach the home page (wrong e-mail or password?). {self.shot('login_failed')}")
 
+    def probe(self, why: str):
+        """Log what a click changed: open pages/tabs and modal-like containers with their visibility and text."""
+        try:
+            pages = [p.url for p in self.page.context.pages]
+            info = self.page.evaluate("""() => [...document.querySelectorAll('.modal,[role=dialog],.offcanvas,[class*=modal],[class*=dialog],[class*=panel],[class*=popup],[class*=drawer]')].slice(0, 40).map(e => {
+              const cs = getComputedStyle(e), r = e.getBoundingClientRect();
+              return {id: e.id, cls: (e.className || '').toString().slice(0, 60), display: cs.display, vis: cs.visibility, w: Math.round(r.width), h: Math.round(r.height), txt: (e.innerText || '').replace(/\s+/g, ' ').slice(0, 120)};
+            })""")
+            log.error("PROBE (%s): pages=%s containers=%s", why, pages, json.dumps(info, ensure_ascii=False)[:8000])
+        except Exception as e:  # noqa: BLE001
+            log.error("PROBE failed: %s", e)
+
     def dismiss_popups(self):
         """Close the notification / promo popup the home page shows ('Not today' declines it; 'Turn on' is never clicked)."""
         for text in ("Not today", "Close"):
@@ -164,6 +176,7 @@ class Runner:
         self.click("create_with_ai")
         self.page.wait_for_timeout(3000)
         self.dump("after_create_with_ai")
+        self.probe("after_create_with_ai")
         self.click("create_video_from_prompt")
         self.set_ratio(ratio)
 
