@@ -14,6 +14,7 @@
     "text=Verify you are human"
   ],
   "create_with_ai": [
+    "a:has(span:text-is('Create with AI'))",
     "text=Create with AI"
   ],
   "create_video_from_prompt": [
