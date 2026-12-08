@@ -6,6 +6,7 @@ so the first run is a calibration run (dry_run=false, one 10 s job)."""
 from __future__ import annotations
 
 import json
+import re
 import logging
 import os
 import time
@@ -177,6 +178,9 @@ class Runner:
         self.page.wait_for_timeout(3000)
         self.dump("after_create_with_ai")
         self.probe("after_create_with_ai")
+        if self.present("image_to_video_option", 3000):      # owner choice: use the image-to-video option (reference photos animated), not text-to-video
+            self.click("image_to_video_option")
+            self.dump("after_image_to_video")
         self.click("create_video_from_prompt")
         self.set_ratio(ratio)
 
@@ -237,6 +241,51 @@ class Runner:
         return dest
 
 
+SENSITIVE = re.compile(r"pass|token|auth|secret|cookie|csrf|session|key|otp|card", re.I)
+STATIC = re.compile(r"\.(png|jpe?g|gif|svg|webp|ico|css|woff2?|ttf|map|mp4|webm|mp3|js)(\?|$)|google|facebook|doubleclick|analytics|hotjar|sentry|clarity|onesignal|gtag", re.I)
+
+
+def _redact(obj, depth=0):
+    """Shape of a JSON body for the job log: keys kept, long or sensitive values cut. Never prints credentials."""
+    if depth > 4:
+        return "..."
+    if isinstance(obj, dict):
+        return {k: ("<redacted>" if SENSITIVE.search(str(k)) else _redact(v, depth + 1)) for k, v in list(obj.items())[:40]}
+    if isinstance(obj, list):
+        return [_redact(v, depth + 1) for v in obj[:3]] + (["...%d more" % (len(obj) - 3)] if len(obj) > 3 else [])
+    if isinstance(obj, str):
+        return obj[:80]
+    return obj
+
+
+def attach_network_log(page, store: list):
+    """Record the site's own API calls (fetch/XHR, no static files) so the flow can later be replayed as direct API requests instead of clicking."""
+    def on_response(resp):
+        try:
+            req = resp.request
+            if req.resource_type not in ("fetch", "xhr", "document") or STATIC.search(req.url) or len(store) > 400:
+                return
+            entry = {"m": req.method, "url": re.sub(r"([?&][^=&]+)=[^&]{20,}", r"\1=<long>", req.url)[:200], "status": resp.status}
+            body = req.post_data
+            if body:
+                try:
+                    entry["req"] = _redact(json.loads(body))
+                except Exception:  # noqa: BLE001
+                    entry["req_form_keys"] = [p.split("=")[0] for p in body.split("&")][:30] if "=" in body and len(body) < 4000 else f"<{len(body)} bytes>"
+            ct = resp.headers.get("content-type", "")
+            entry["ct"] = ct[:40]
+            if "json" in ct:
+                try:
+                    entry["resp"] = _redact(resp.json())
+                except Exception:  # noqa: BLE001
+                    pass
+            store.append(entry)
+            log.error("NET %s", json.dumps(entry, ensure_ascii=False)[:1500])
+        except Exception:  # noqa: BLE001
+            pass
+    page.on("response", on_response)
+
+
 def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
     from playwright.sync_api import sync_playwright          # imported here so validation works without Playwright
     sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
@@ -246,6 +295,8 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
         kw = {"storage_state": storage_state} if storage_state and os.path.exists(storage_state) else {}
         ctx = browser.new_context(viewport={"width": 1440, "height": 900}, accept_downloads=True, **kw)
         page = ctx.new_page()
+        net: list = []
+        attach_network_log(page, net)
         r = Runner(page, sel)
         try:
             r.open_creator(job["ratio"])
@@ -261,6 +312,10 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
             return r.assemble_and_export(job)
         finally:
             r.shot("final")
+            try:
+                (OUT / "network.json").write_text(json.dumps(net, ensure_ascii=False, indent=1))
+            except Exception:  # noqa: BLE001
+                pass
             if storage_state:
                 try:
                     ctx.storage_state(path=storage_state)
