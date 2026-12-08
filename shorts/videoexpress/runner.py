@@ -419,14 +419,21 @@ class Runner:
             self.click("create_video_button")
             self.page.wait_for_timeout(10000)
             if LAST_I2V.get("success"):
+                log.error("ENHANCE VIDEO PROMPT for scene %d: %s", i, "on" if attempt <= 2 else "off")
                 break
             log.error("image2video not accepted on try %d (%s)", attempt, json.dumps(LAST_I2V))
-            if attempt == 2:
+            if attempt == 2:                                     # the site ignored Create Video twice with 'enhance my video prompt' on: turn that box off for this clip and say so
+                log.error("ENHANCE VIDEO PROMPT: switching it off for scene %d because the site does not accept Create Video with it on", i)
+                self.set_toggle("enhance_video_prompt_toggle", False)
                 self.set_toggle("narration_video_toggle", False)
             self.page.wait_for_timeout(8000 * attempt)
         else:
             self.modal_dump(f"video{i}_not_submitted")
             raise StepError(f"scene {i}: the site did not accept the video request after 4 tries ({json.dumps(LAST_I2V)}). {self.shot('video_refused')}")
+        try:
+            self.set_toggle("enhance_video_prompt_toggle", True)   # owner: the enhance options stay on; the next scene tries again
+        except Exception:  # noqa: BLE001
+            pass
         self.shot(f"video{i}_submitted")
         self.modal_dump(f"after_create_video_{i}")
 
