@@ -304,7 +304,7 @@ class Runner:
         ("creative_mode_toggle", False),
         ("enhance_image_prompt_toggle", True),
         ("lipsync_toggle", False),
-        ("narration_video_toggle", True),
+        ("narration_video_toggle", False),    # means "use MY audio file" (needs one chosen): with it ON Create Video submitted nothing; the narrator is spoken from the video prompt instead
         ("public_gallery_toggle", True),
         ("advanced_mode_toggle", True),             # reveals the video options below
         ("enhance_video_prompt_toggle", False),
@@ -414,12 +414,15 @@ class Runner:
         LAST_I2V.clear()
         self.click("create_video_button")
         self.page.wait_for_timeout(8000)
-        if LAST_I2V and not LAST_I2V.get("success"):             # e.g. Narration Video needs a chosen audio: report it, retry without it once
-            log.error("image2video refused: %s; retrying without the Narration Video box", json.dumps(LAST_I2V))
+        if not LAST_I2V.get("success"):                          # nothing submitted (or refused): report it, untick Narration Video and click once more
+            log.error("image2video not accepted (%s); retrying with the Narration Video box off", json.dumps(LAST_I2V))
             self.set_toggle("narration_video_toggle", False)
             LAST_I2V.clear()
             self.click("create_video_button")
-            self.page.wait_for_timeout(8000)
+            self.page.wait_for_timeout(10000)
+            if not LAST_I2V.get("success"):
+                self.modal_dump(f"video{i}_not_submitted")
+                raise StepError(f"scene {i}: the site did not accept the video request ({json.dumps(LAST_I2V)}). {self.shot('video_refused')}")
         self.shot(f"video{i}_submitted")
         self.modal_dump(f"after_create_video_{i}")
 
