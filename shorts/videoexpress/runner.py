@@ -313,89 +313,74 @@ class Runner:
             time.sleep(15)
         raise StepError(f"{label}: not finished after {minutes} min. {self.shot('timeout_' + label)}")
 
-    def wait_image(self, label: str, minutes: int = 6):
-        """Wait until a generated image appears in the form's slide strip; logs the strip state every minute."""
+    def slide_count(self) -> int:
+        try:
+            return int(self.page.evaluate("() => [...document.querySelectorAll('.swiper-slide')].filter(e => e.querySelector('img,canvas,video')).length"))
+        except Exception:  # noqa: BLE001
+            return 0
+
+    def wait_image(self, label: str, before: int = 0, minutes: int = 6):
+        """Wait until a NEW generated image appears in the form's slide strip (more slides than `before`)."""
         end = time.time() + minutes * 60
         n = 0
         while time.time() < end:
             self.guard()
-            try:
-                st = self.page.evaluate("""() => { const sl = [...document.querySelectorAll('.swiper-slide')]; return {slides: sl.length, imgs: sl.filter(e => e.querySelector('img,canvas,video')).length, del_hidden: !!document.querySelector('.button-delete-slide.hidden'), srcs: sl.map(e => ((e.querySelector('img') || {}).src || '').slice(-60)).slice(0, 4)}; }""")
-            except Exception:  # noqa: BLE001
-                st = {}
+            cnt = self.slide_count()
             if n % 6 == 0:
-                log.error("IMAGE WAIT %ds: %s", n * 10, json.dumps(st))
-            if st.get("imgs"):
+                log.error("IMAGE WAIT %ds: %d slides (before %d)", n * 10, cnt, before)
+            if cnt > before:
                 return
             n += 1
             time.sleep(10)
         self.modal_dump("image_timeout")
-        raise StepError(f"{label}: no image after {minutes} min. {self.shot('timeout_' + label)}")
+        raise StepError(f"{label}: no new image after {minutes} min. {self.shot('timeout_' + label)}")
 
-    def clip_from_library(self, i: int) -> str:
-        """The finished clip is saved in the library's My AI Videos folder: open it and read the item's URL (the library calls show up as NET lines)."""
+    def library_clips(self, count: int) -> list[Path]:
+        """Download the `count` newest clips of the library's My AI Videos folder (oldest first = scene order) from /library/download/<id>."""
         try:
             self.click("form_close")
         except Exception:  # noqa: BLE001
             pass
-        self.click("media_library_nav")
-        self.page.wait_for_timeout(3000)
-        self.dump("library_panel")
-        self.click("library_my_ai_videos")
-        self.page.wait_for_timeout(4000)
-        self.shot("library_videos")
         cats = self.page.evaluate("""async () => (await (await fetch('/library/get_categories/4', {credentials: 'same-origin'})).json())""")
-        cat = next((c for c in cats.get("data", []) if "video" in str(c.get("title", "")).lower() and "ai" in str(c.get("title", "")).lower()), None)
-        log.error("LIBRARY categories: %s", json.dumps([(c.get("id"), c.get("name"), c.get("title")) for c in cats.get("data", [])]))
+        cat = next((c for c in cats.get("data", []) if c.get("name") == "my_ai_videos"), None)
         if not cat:
             raise StepError("the My AI Videos category was not found in the library")
-        res = self.page.evaluate("""async (id) => (await (await fetch('/api/library/get_media/4?categoryId=' + id + '&page=1&start=0&limit=5&query=&orderBy=id&orderDir=desc&filter=', {credentials: 'same-origin'})).json())""", cat["id"])
-        item = (res.get("results") or [None])[0]
-        if not item:
-            raise StepError("My AI Videos is empty")
-        slim = {k: (str(v)[:120] if not isinstance(v, (dict, list)) else "<%s>" % type(v).__name__) for k, v in item.items() if k != "mediaInfo"}
-        log.error("LIBRARY item: %s", json.dumps(slim))
-        base = "https://app.videoexpress.ai"
-        fid, fname, ext = item.get("id"), item.get("fileName"), item.get("extension", "mp4")
-        cands = [f"/api/library/download/{fid}", f"/library/download/{fid}", f"/api/library/get_file/{fid}", f"/library/get_file/{fid}", f"/library/media/{fid}", f"/media/{fname}.{ext}", f"/uploads/{fname}.{ext}", f"/files/{fname}.{ext}", f"/library/file/{fname}.{ext}", f"/api/library/media/{fid}/download"]
-        for c in cands:
-            try:
-                resp = self.page.context.request.get(base + c, max_redirects=3)
-                log.error("CAND %s -> %s %s %s", c, resp.status, resp.headers.get("content-type", ""), resp.headers.get("content-length", ""))
-                if resp.status == 200 and ("video" in resp.headers.get("content-type", "") or int(resp.headers.get("content-length", "0") or 0) > 100000):
-                    dest = OUT / "library_clip.mp4"
-                    dest.write_bytes(resp.body())
-                    return str(dest)
-            except Exception as e:  # noqa: BLE001
-                log.error("CAND %s failed: %s", c, str(e)[:100])
-        raise StepError(f"library calibration stop: no download URL pattern matched yet; see LIBRARY item and CAND lines. {self.shot('library_stop')}")
+        res = self.page.evaluate("""async (a) => (await (await fetch('/api/library/get_media/4?categoryId=' + a[0] + '&page=1&start=0&limit=' + a[1] + '&query=&orderBy=id&orderDir=desc&filter=', {credentials: 'same-origin'})).json())""", [cat["id"], count])
+        items = (res.get("results") or [])[:count][::-1]
+        log.error("LIBRARY clips: %s", json.dumps([(it.get("id"), it.get("status"), it.get("duration"), it.get("frameSize")) for it in items]))
+        out = []
+        for k, it in enumerate(items, 1):
+            resp = self.page.context.request.get(f"https://app.videoexpress.ai/library/download/{it['id']}", max_redirects=3)
+            if resp.status != 200:
+                raise StepError(f"download of clip {it['id']} failed: HTTP {resp.status}")
+            dest = OUT / f"clip{k}.mp4"
+            dest.write_bytes(resp.body())
+            log.error("CLIP %d: id %s, %d bytes", k, it["id"], dest.stat().st_size)
+            out.append(dest)
+        return out
 
-    def wait_video(self, i: int, start: int, minutes: int = 12) -> str:
-        """The socket announces a finished clip with a bare 'image2video' frame; the clip itself is then a <video> in the form. Returns its URL."""
+    def wait_clips(self, count: int, minutes: int = 25):
+        """Each finished clip is announced on the notification socket by a bare 'image2video' frame; wait for `count` of them."""
         end = time.time() + minutes * 60
         n = 0
-        seen = False
         while time.time() < end:
             self.guard()
-            if not seen and any(fr.strip() == "image2video" or ".mp4" in fr for fr in WS_FRAMES[start:]):
-                seen = True
-                log.error("VIDEO announced by the socket after about %d s", n * 10)
-                self.page.wait_for_timeout(4000)
-            if seen:
-                return self.clip_from_library(i)
-            elif n % 6 == 0:
-                log.error("VIDEO WAIT %ds: %d new frames", n * 10, len(WS_FRAMES) - start)
+            done = sum(1 for fr in WS_FRAMES if fr.strip() == "image2video")
+            if n % 6 == 0:
+                log.error("CLIP WAIT %ds: %d of %d announced", n * 10, done, count)
+            if done >= count:
+                self.page.wait_for_timeout(5000)
+                return
             n += 1
             time.sleep(10)
-            if seen and n > 30:
-                break
-        raise StepError(f"video{i}: no clip URL found in the page after the socket announced it ({'announced' if seen else 'never announced'}). {self.shot('timeout_video' + str(i))}")
+        raise StepError(f"only {sum(1 for fr in WS_FRAMES if fr.strip() == 'image2video')} of {count} clips finished after {minutes} min. {self.shot('timeout_clips')}")
 
     def make_scene(self, i: int, scene: dict, ratio: str):
         self.set_ratio(ratio)
         self.find("image_prompt_box").fill(scene["image_prompt"])
+        before = self.slide_count()
         self.click("create_image_button")                         # image-to-video route: first the still image, then the video animates it
-        self.wait_image(f"image{i}")
+        self.wait_image(f"image{i}", before)
         self.shot(f"image{i}_ready")
         self.find("video_prompt_box").fill(scene["video_prompt"])
         if i == 1:
@@ -406,27 +391,28 @@ class Runner:
                 self.modal_dump("length_missing")
         self.click("create_video_button")
         self.shot(f"video{i}_submitted")
-        setattr(self, f"clip_start_{i}", len(WS_FRAMES))
         self.page.wait_for_timeout(8000)
         self.modal_dump(f"after_create_video_{i}")
         self.dump(f"after_create_video_{i}")
 
     def collect_clips(self, job: dict) -> Path:
-        """Wait for each scene's clip, download it from its result URL and return the first file (a one-scene job is a finished video)."""
-        out = []
-        start = 0
-        for i in range(1, len(job["scenes"]) + 1):
-            url = self.wait_video(i, getattr(self, "clip_start_" + str(i), 0) or 0, 15)
-            log.error("CLIP %d: %s", i, re.sub(r"[?].*", "", url))
-            if url.startswith(("/", "output")) or not url.startswith("http"):
-                out.append(Path(url))                          # already saved by clip_from_library
-                continue
-            dest = OUT / f"clip{i}.mp4"
-            urllib.request.urlretrieve(url, str(dest))
-            out.append(dest)
-        if not out or out[0].stat().st_size < 10000:
-            raise StepError("the clip file is missing or empty")
-        return out[0]
+        """Wait for every scene's clip, download them from the library, join them (ffmpeg) into one video and return it."""
+        n = len(job["scenes"])
+        self.wait_clips(n)
+        clips = self.library_clips(n)
+        if len(clips) < n or any(c.stat().st_size < 10000 for c in clips):
+            raise StepError("a clip file is missing or empty")
+        final = OUT / f"{job['title'].replace(' ', '_')}_final.mp4"
+        if n == 1:
+            final.write_bytes(clips[0].read_bytes())
+            return final
+        lst = OUT / "clips.txt"
+        lst.write_text("".join(f"file '{c.name}'\n" for c in clips))
+        import subprocess
+        p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "aac", "-b:a", "160k", str(final)], capture_output=True, text=True)
+        if p.returncode != 0 or not final.exists():
+            raise StepError("joining the clips failed: " + p.stderr[-300:])
+        return final
 
     def assemble_and_export(self, job: dict) -> Path:
         self.click("my_ai_videos")
