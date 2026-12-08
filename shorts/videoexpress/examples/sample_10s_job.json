@@ -1,0 +1,25 @@
+{
+ "title": "The Monkey and the Crocodile 10s",
+ "ratio": "9:16",
+ "length": 10,
+ "music": false,
+ "notes": "Sample job. Reference images: assets/videoexpress/mo.png and kru.png (original storybook art rendered for this workflow).",
+ "characters": [
+  {
+   "name": "Mo",
+   "tag": "Mo, the small brown monkey with a tan face, pink ears and a maroon vest with a gold stripe",
+   "image": "assets/videoexpress/mo.png"
+  },
+  {
+   "name": "Kru",
+   "tag": "Kru, the long green crocodile with a pale-green belly, a yellow eye and white teeth",
+   "image": "assets/videoexpress/kru.png"
+  }
+ ],
+ "scenes": [
+  {
+   "image_prompt": "A 3D animated feature-film still, a wide two-shot at eye level on a sunny riverbank in the morning. the jamun tree with its thick branch stands at the left of the frame, the calm turquoise river fills the right and middle, and a small waterfall tumbles over mossy rocks in the far right distance. At the left, Mo, the small brown monkey with a tan face, pink ears and a maroon vest with a gold stripe, sits on the thick branch facing right with his body turned three-quarters toward the river, one hand holding a single purple jamun fruit raised at shoulder height, his eyebrows lifted and his mouth in a small friendly smile, his gaze fixed on Kru. At the right, in the river about four metres from the bank, Kru, the long green crocodile with a pale-green belly, a yellow eye and white teeth, floats with only his head, back and tail above the water, his head turned left toward Mo, his jaws slightly open in a hopeful grin, his eyes fixed on the fruit. Warm morning sunlight comes from the upper left through the leaves and casts soft dappled shadows on the water. The composition keeps both faces and the fruit inside the central safe area, with open space between the branch and the river for the fruit to travel and clear room below the branch for Mo to hop down.",
+   "video_prompt": "The wide two-shot holds at eye level on the sunny riverbank. Initially Mo, the small brown monkey with a tan face, pink ears and a maroon vest with a gold stripe, sitting on the branch at the left, swings his arm back and tosses the purple fruit in a gentle arc toward the river, and Kru, the long green crocodile with a pale-green belly, a yellow eye and white teeth, floating at the right, lifts his head and catches it in his open jaws with a happy snap. A moment later Kru chews and thumps his tail on the water while Mo claps his hands. Then Mo shuffles to the edge of the branch, looks down at Kru's broad green back and hops down onto it, landing in a seated pose with a soft bounce. The camera stays static the whole time and ends on the same wide framing, with Mo seated on Kru's back facing right. Mo says cheerfully in English, \"Same time tomorrow, friend?\" Birdsong, a soft splash and a gentle river hum fill the air."
+  }
+ ]
+}
