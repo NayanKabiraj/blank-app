@@ -300,31 +300,46 @@ class Runner:
         self.apply_form_state()
         self.shot("configured")
 
-    # The form exactly as the owner showed it (8 Dec 2026 screenshot): every box is set explicitly, never trusted to a default.
-    FORM_STATE = (
-        ("consistent_character_toggle", False),     # identity stays consistent through repeated tags in every prompt instead
-        ("creative_mode_toggle", False),
-        ("enhance_image_prompt_toggle", True),
-        ("lipsync_toggle", False),
-        ("narration_video_toggle", False),    # means "use MY audio file" (needs one chosen): with it ON Create Video submitted nothing; the narrator is spoken from the video prompt instead
-        ("public_gallery_toggle", True),
-        ("advanced_mode_toggle", True),             # reveals the video options below
-        ("enhance_video_prompt_toggle", True),      # owner 8 Dec 2026: use the enhance-prompt options (image prompt and video prompt)
-        ("manual_length_toggle", True),
+    # The form exactly as the owner showed it (8 Dec 2026 screenshot, plus the owner's later request to use both enhance options): every box is set by its field name and verified.
+    CHECKBOXES = (
+        ("use_consistent_character", False),        # identity stays consistent through repeated tags in every prompt instead
+        ("image_creative_mode", False),
+        ("auto_enhance_prompt", True),               # Automatically enhance my image prompt
+        ("talking_video", False),                    # Lipsync HD Video
+        ("narration_video", False),                  # "use MY audio file" (needs one chosen and a voice API key): ON blocks Create Video; the narrator is spoken from the video prompt
+        ("shared", True),                            # Share this in the public gallery (as in the screenshot)
+        ("advanced_mode", True),                     # reveals the video options below
+        ("enhance_video_prompt", True),              # Automatically enhance my video prompt (owner request 8 Dec 2026)
+        ("manual_video_length", True),
     )
 
-    def apply_form_state(self, narration: bool = True):
-        for key, want in self.FORM_STATE:
-            if key == "narration_video_toggle":
-                want = narration
-            if key == "consistent_character_toggle" and not want:
-                try:
-                    self.set_toggle(key, False)
-                except Exception:  # noqa: BLE001
-                    pass
-                continue
-            self.set_toggle(key, want)
+    def checkbox_states(self) -> dict:
+        return self.page.evaluate("() => Object.fromEntries([...document.querySelectorAll('input[type=checkbox]')].filter(e => e.name).map(e => [e.name, e.checked]))")
+
+    def set_named(self, name: str, want: bool) -> bool:
+        box = self.page.locator(f"input[type=checkbox][name='{name}']").first
+        try:
+            box.set_checked(want, force=True, timeout=4000)
+        except Exception:  # noqa: BLE001
+            try:                                                 # custom checkbox: click its label
+                if box.is_checked() != want:
+                    self.page.locator(f"label:has(input[name='{name}'])").first.click(timeout=3000)
+            except Exception:  # noqa: BLE001
+                pass
+        try:
+            return box.is_checked() == want
+        except Exception:  # noqa: BLE001
+            return False
+
+    def apply_form_state(self, narration: bool = False):
+        for name, want in self.CHECKBOXES:                       # advanced mode first matters: it reveals the video options
+            if name == "advanced_mode":
+                self.set_named(name, want)
+        for name, want in self.CHECKBOXES:
+            if name != "advanced_mode":
+                self.set_named(name, want)
         self.set_length(10)                          # the slider's maximum (3-10 s)
+        log.error("FORM CHECKBOXES: %s", json.dumps(self.checkbox_states()))
 
     def set_length(self, seconds: int):
         """Drag the manual-length slider to `seconds` (3-10)."""
@@ -413,13 +428,15 @@ class Runner:
         self.shot(f"image{i}_ready")
         self.find("video_prompt_box").fill(full_video_prompt(scene))
         self.set_length(10)
+        for blocker in ("narration_video", "talking_video"):
+            self.set_named(blocker, False)
         self.page.wait_for_timeout(12000)                         # the new picture needs a moment before the site accepts a video request for it
         for attempt in range(1, 5):                               # the site silently ignores an early click: click again after a pause until the request is accepted
             LAST_I2V.clear()
             self.click("create_video_button")
             self.page.wait_for_timeout(10000)
             if LAST_I2V.get("success"):
-                log.error("ENHANCE VIDEO PROMPT for scene %d: %s", i, "on" if attempt <= 2 else "off")
+                log.error("ENHANCE VIDEO PROMPT for scene %d: %s", i, "on" if attempt <= 3 else "off")
                 break
             log.error("image2video not accepted on try %d (%s)", attempt, json.dumps(LAST_I2V))
             try:
@@ -427,10 +444,12 @@ class Runner:
                 log.error("TOASTS: %s", json.dumps(toasts))
             except Exception:  # noqa: BLE001
                 pass
-            if attempt == 2:                                     # the site ignored Create Video twice with 'enhance my video prompt' on: turn that box off for this clip and say so
+            log.error("FORM CHECKBOXES at try %d: %s", attempt, json.dumps(self.checkbox_states()))
+            for blocker in ("narration_video", "talking_video"):  # these two need an own audio file / a voice key: never leave them on
+                self.set_named(blocker, False)
+            if attempt == 3:                                     # still ignored: last resort, enhance video prompt off for this clip, logged
                 log.error("ENHANCE VIDEO PROMPT: switching it off for scene %d because the site does not accept Create Video with it on", i)
-                self.set_toggle("enhance_video_prompt_toggle", False)
-                self.set_toggle("narration_video_toggle", False)
+                self.set_named("enhance_video_prompt", False)
             self.page.wait_for_timeout(8000 * attempt)
         else:
             self.modal_dump(f"video{i}_not_submitted")
@@ -444,10 +463,7 @@ class Runner:
             except Exception as e:  # noqa: BLE001
                 log.error("diag failed: %s", e)
             raise StepError(f"scene {i}: the site did not accept the video request after 4 tries ({json.dumps(LAST_I2V)}). {self.shot('video_refused')}")
-        try:
-            self.set_toggle("enhance_video_prompt_toggle", True)   # owner: the enhance options stay on; the next scene tries again
-        except Exception:  # noqa: BLE001
-            pass
+        self.set_named("enhance_video_prompt", True)             # owner: the enhance options stay on; the next scene tries again
         self.shot(f"video{i}_submitted")
         self.modal_dump(f"after_create_video_{i}")
 
