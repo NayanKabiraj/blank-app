@@ -1,5 +1,5 @@
 {
-  "_note": "UNTESTED placeholders written from the UI wording in the system prompt. Each key lists Playwright locators tried in order. Calibrate them from the screenshots of the first real run (output_videoexpress/shots/).",
+  "_note": "Login locators calibrated 8 Dec 2026 from a real page dump (app.videoexpress.ai/login); the rest are still placeholders.",
   "home_ready": [
     "text=Create with AI"
   ],
@@ -97,15 +97,20 @@
     "text=Subscribe"
   ],
   "login_user": [
+    "#login-username",
+    "input[name=_username]",
     "input[type=email]",
     "input[name=email]",
     "input[name=username]",
     "input[placeholder*='mail' i]"
   ],
   "login_password": [
+    "#login-password",
+    "input[name=_password]",
     "input[type=password]"
   ],
   "login_submit": [
+    "button:has-text('Log In')",
     "button[type=submit]",
     "button:has-text('Sign in')",
     "button:has-text('Log in')",
