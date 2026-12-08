@@ -293,24 +293,28 @@ class Runner:
             self.page.wait_for_timeout(1500)
             for key, c in (("reference_photo_1_button", a), ("reference_photo_2_button", b)):
                 self.upload_reference(key, self.download(c["image"], workdir / f"{c['name']}.png"))
-        try:
-            self.page.locator("select.select-type").first.select_option("human")      # Image Type: Human (owner's screenshot of 8 Dec 2026, evening; the prompts themselves ask for the 3D animated look)
-        except Exception as e:  # noqa: BLE001
-            log.error("image type select failed: %s", e)
+        self.image_type = job.get("image_type")
+        if self.image_type:                                      # set separately by the job: Creative mode greys the image type out, so it goes OFF first (owner, 8 Dec 2026)
+            self.set_named("image_creative_mode", False)
+            try:
+                self.page.locator("select.select-type").first.select_option(self.image_type)
+            except Exception as e:  # noqa: BLE001
+                log.error("image type select failed: %s", e)
+        # otherwise Creative mode stays ON and the (greyed out) image type is NOT touched
         self.apply_form_state()
         self.shot("configured")
 
     # The form exactly as the owner showed it (8 Dec 2026 screenshot, plus the owner's later request to use both enhance options): every box is set by its field name and verified.
     CHECKBOXES = (                                   # the owner's screenshot of 8 Dec 2026 (evening), exactly
         ("use_consistent_character", False),         # identity stays consistent through repeated tags in every prompt instead
-        ("image_creative_mode", True),               # Use Creative mode
+        ("image_creative_mode", True),               # Use Creative mode (OFF only when the job sets image_type separately)
         ("auto_enhance_prompt", True),               # Automatically enhance my image prompt
         ("talking_video", False),                    # Lipsync HD Video
-        ("narration_video", True),                   # Narration Video (Choose my Audio): tried first; the site needs a voice API key for it, then it is switched off and logged
+        ("narration_video", False),                  # the site's Narration Video needs the account\'s own audio and a voice API key; the narrator is the repository\'s own voice mixed in afterwards (owner 8 Dec 2026: the site narration was slow, odd and short of the clip)
         ("shared", True),                            # Share this in the public gallery
         ("advanced_mode", True),
         ("enhance_video_prompt", True),              # Automatically enhance my video prompt
-        ("manual_video_length", False),              # OFF in the screenshot: the site picks the clip length (about 4-5 s)
+        ("manual_video_length", True),               # ON: every clip is set to the length of its narration (3-10 s) so the voice fills the clip
     )
 
     def checkbox_states(self) -> dict:
@@ -332,10 +336,13 @@ class Runner:
             return False
 
     def apply_form_state(self, narration: bool = False):
+        creative = not getattr(self, "image_type", None)
         for name, want in self.CHECKBOXES:                       # advanced mode first matters: it reveals the video options
             if name == "advanced_mode":
                 self.set_named(name, want)
         for name, want in self.CHECKBOXES:
+            if name == "image_creative_mode":
+                want = creative
             if name != "advanced_mode":
                 self.set_named(name, want)
         log.error("FORM CHECKBOXES: %s", json.dumps(self.checkbox_states()))
@@ -425,9 +432,11 @@ class Runner:
         self.click("create_image_button")                         # image-to-video route: first the still image, then the video animates it
         self.wait_image(f"image{i}", before)
         self.shot(f"image{i}_ready")
-        self.find("video_prompt_box").fill(full_video_prompt(scene))
-        self.set_named("narration_video", getattr(self, "want_narration", True))
+        self.find("video_prompt_box").fill(full_video_prompt(scene, getattr(self, "voice", "own")))
+        self.set_named("narration_video", False)                  # own voice: see CHECKBOXES
         self.set_named("talking_video", False)
+        self.set_named("manual_video_length", True)
+        self.set_length(int(scene.get("seconds") or 10))          # the clip is as long as its narration (3-10 s)
         self.set_named("enhance_video_prompt", True)               # owner: use the enhance options; set right before the click and verified in the log
         self.set_named("auto_enhance_prompt", True)
         st = self.checkbox_states()
@@ -448,10 +457,7 @@ class Runner:
                 pass
             log.error("FORM CHECKBOXES at try %d: %s", attempt, json.dumps(self.checkbox_states()))
             self.set_named("talking_video", False)
-            if attempt == 2 and getattr(self, "want_narration", True):
-                log.error("NARRATION VIDEO: the site ignores Create Video with it on (it needs your own audio and a voice API key in the profile); switching it off, the narrator is spoken from the video prompt")
-                self.want_narration = False
-                self.set_named("narration_video", False)
+            self.set_named("narration_video", False)
             if attempt == 3:                                     # still ignored: last resort, enhance video prompt off for this clip, logged
                 log.error("ENHANCE VIDEO PROMPT: switching it off for scene %d because the site does not accept Create Video with it on", i)
                 self.set_named("enhance_video_prompt", False)
@@ -483,38 +489,84 @@ class Runner:
         raw = OUT / "joined_nomusic.mp4"
         if n == 1:
             raw.write_bytes(clips[0].read_bytes())
-            return self.add_music(raw, final, job)
+            return self.finish_audio(raw, final, job, clips)
         lst = OUT / "clips.txt"
         lst.write_text("".join(f"file '{c.name}'\n" for c in clips))
         import subprocess
         p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "aac", "-b:a", "160k", str(raw)], capture_output=True, text=True)
         if p.returncode != 0 or not raw.exists():
             raise StepError("joining the clips failed: " + p.stderr[-300:])
-        return self.add_music(raw, final, job)
+        return self.finish_audio(raw, final, job, clips)
 
-    def add_music(self, raw: Path, final: Path, job: dict) -> Path:
-        """Background music under the narration (owner request 8 Dec 2026): an original code-made track (shorts/music.py, no recordings), ducked while the narrator speaks. `"music": false` turns it off, a mood name picks the style."""
+    def finish_audio(self, raw: Path, final: Path, job: dict, clips: list[Path]) -> Path:
+        """The sound of the finished video: the clips' own ambient sound (quiet), the narration (the repository's own Chatterbox voice, one line per clip, starting just after the clip starts)
+        and an original background track (shorts/music.py) ducked under the voice. `"music": false` turns the music off, a mood name picks the style."""
         import subprocess
+        def dur(p: Path) -> float:
+            o = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout.strip()
+            return float(o or 0)
+        total = dur(raw)
+        starts, t = [], 0.0
+        for c in clips:
+            starts.append(t)
+            t += dur(c)
+        inputs = ["-i", str(raw)]
+        parts = []
+        narr = getattr(self, "narr", [])
+        if narr:
+            for k, (wav, d) in enumerate(narr):
+                inputs += ["-i", str(wav)]
+                delay = int((starts[k] + 0.35) * 1000) if k < len(starts) else int(total * 1000)
+                parts.append(f"[{k + 1}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={delay}|{delay}[n{k}]")
+            parts.append("".join(f"[n{k}]" for k in range(len(narr))) + f"amix=inputs={len(narr)}:duration=longest:normalize=0,apad[nv]")
         mood = job.get("music")
-        if mood is False:
-            raw.replace(final)
-            return final
-        mood = mood if isinstance(mood, str) and mood else ("inspiring" if job.get("kind") == "explainer" else "calm")
-        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(raw)], capture_output=True, text=True)
-        total = float(probe.stdout.strip() or 0)
-        from .. import music
-        wav = music.synthesize(mood, total + 1, OUT / "music.wav")
-        filt = ("[1:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.22,afade=t=in:d=1.5,afade=t=out:st=%.2f:d=1.5[mu];"
-                "[0:a]aresample=44100,aformat=channel_layouts=stereo,asplit=2[vo][sc];"
-                "[mu][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[duck];"
-                "[vo][duck]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]") % max(total - 1.5, 0)
-        p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-i", str(wav), "-filter_complex", filt, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", "-movflags", "+faststart", str(final)], capture_output=True, text=True)
+        want_music = mood is not False
+        if want_music:
+            mood = mood if isinstance(mood, str) and mood else ("inspiring" if job.get("kind") == "explainer" else "calm")
+            from .. import music
+            wav = music.synthesize(mood, total + 1, OUT / "music.wav")
+            inputs += ["-i", str(wav)]
+            mi = len(narr) + 1
+            parts.append(f"[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.20,afade=t=in:d=1.5,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[mu]")
+        parts.append("[0:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.30[amb]")
+        mix = ["[amb]"]
+        if narr:
+            parts.append("[nv]asplit=2[vo][sc]")
+            mix.append("[vo]")
+        if want_music:
+            if narr:
+                parts.append("[mu][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[duck]")
+                mix.append("[duck]")
+            else:
+                mix.append("[mu]")
+        parts.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(parts), "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", "-movflags", "+faststart", str(final)], capture_output=True, text=True)
         if p.returncode != 0 or not final.exists():
-            log.error("music mix failed (%s); keeping the video without music", p.stderr[-200:])
-            raw.replace(final)
-        else:
-            log.error("MUSIC: %s track mixed under the narration (%.1f s)", mood, total)
+            raise StepError("mixing the narration and music failed: " + p.stderr[-400:])
+        log.error("AUDIO: %d narration lines, music %s, %.1f s", len(narr), mood if want_music else "off", total)
         return final
+
+    def prepare_narration(self, job: dict, scenes: list[dict]) -> None:
+        """Speak every scene's narration with the repository's own voice (shorts/tts.py, Chatterbox 'calm', CLAUDE.md rule 9; strict, no other voice) BEFORE the browser work, so each
+        clip can be made exactly as long as its line (3-10 s). A line longer than 9.4 s is sped up by at most 18 %, else the job is refused (shorten the narration)."""
+        import subprocess
+        from .. import tts
+        d = OUT / "narration"
+        d.mkdir(parents=True, exist_ok=True)
+        self.narr = []
+        for k, sc in enumerate(scenes, 1):
+            wav = d / f"scene{k}.wav"
+            secs = tts.synthesize(sc["narration"], wav, "en")
+            if secs > 9.4:
+                tempo = secs / 9.4
+                if tempo > 1.18:
+                    raise StepError(f"scene {k}: the narration takes {secs:.1f} s, too long for a 10 s clip; shorten it")
+                fast = d / f"scene{k}_fit.wav"
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", f"atempo={tempo:.3f}", str(fast)], check=True)
+                wav, secs = fast, tts.wav_duration(fast)
+            sc["seconds"] = max(3, min(10, int(secs + 0.9 + 0.999)))
+            self.narr.append((wav, secs))
+            log.error("NARRATION %d: %.1f s -> clip length %d s", k, secs, sc["seconds"])
 
     def assemble_and_export(self, job: dict) -> Path:
         self.click("my_ai_videos")
@@ -624,6 +676,14 @@ def attach_network_log(page, store: list):
 
 def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
     from playwright.sync_api import sync_playwright          # imported here so validation works without Playwright
+    OUT.mkdir(parents=True, exist_ok=True)
+    scenes = list(job["scenes"]) + ([outro_scene(job)] if job.get("outro", True) else [])
+    scenes = [dict(sc) for sc in scenes]
+    voice = job.get("voice", "own")
+    narrator = Runner.__new__(Runner)
+    narrator.narr = []
+    if voice == "own":
+        narrator.prepare_narration(job, scenes)               # speaks every line first, sets each clip's length
     sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
     OUT.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
@@ -634,6 +694,7 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
         net: list = []
         attach_network_log(page, net)
         r = Runner(page, sel)
+        r.narr, r.voice = narrator.narr, voice
         try:
             r.open_creator(job["ratio"], job, OUT / "refs")
             if storage_state:                    # keep the signed-in session so the next run does not log in again (the site rate-limits sign-ins)
@@ -642,7 +703,6 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
                 except Exception:  # noqa: BLE001
                     pass
             r.configure(job, OUT / "refs")
-            scenes = list(job["scenes"]) + ([outro_scene(job)] if job.get("outro", True) else [])
             job = dict(job, scenes=scenes)
             for i, sc in enumerate(scenes, 1):
                 r.make_scene(i, sc, job["ratio"])
