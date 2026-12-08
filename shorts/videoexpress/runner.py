@@ -130,19 +130,31 @@ class Runner:
         while time.time() < deadline:
             if self.present("captcha", 300):
                 raise Blocked(f"CAPTCHA after sign-in: only the owner can complete it. {self.shot('captcha')}")
+            if self.present("home_ready", 500):
+                self.dismiss_popups()
+                return
             if self.present("two_factor", 300):
                 self.dump("two_factor_detected")
                 raise Blocked(f"a 2FA code is requested: this account needs the stored-session route instead (VIDEOEXPRESS_STORAGE_STATE). {self.shot('twofactor')}")
-            if self.present("home_ready", 500):
-                return
             time.sleep(1)
         self.dump("login_failed")
         raise Blocked(f"sign-in did not reach the home page (wrong e-mail or password?). {self.shot('login_failed')}")
+
+    def dismiss_popups(self):
+        """Close the notification / promo popup the home page shows ('Not today' declines it; 'Turn on' is never clicked)."""
+        for text in ("Not today", "Close"):
+            try:
+                b = self.page.locator(f"button:has-text('{text}'):visible").first
+                if b.count():
+                    b.click(timeout=1500)
+            except Exception:  # noqa: BLE001
+                pass
 
     def open_creator(self, ratio: str):
         self.page.goto(START_URL, wait_until="domcontentloaded")
         if self.present("login_page", 4000):
             self.login()
+        self.dismiss_popups()
         self.guard()
         if not self.present("home_ready", 15000):
             raise Blocked(f"the VideoExpress home page did not load as signed in. {self.shot('home')}")
