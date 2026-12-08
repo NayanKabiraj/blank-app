@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 RATIOS = ("9:16", "16:9")                          # never 1:1 or other ratios (section 0)
-LENGTHS = {10: 1, 30: 3}                           # seconds -> number of 10 s scenes
+LENGTHS = {10: 1, 20: 2, 30: 3, 40: 4, 50: 5, 60: 6}      # seconds -> number of 10 s scenes (10 s is the longest clip the site makes)
 TRANSITIONS = ("match_on_action", "camera_move_bridge", "exit_and_entry", "time_or_place_jump")
 IMAGE_WORDS = (100, 240)                           # the prompt asks for about 120-220 words
 VIDEO_WORDS = (70, 190)                            # about 90-170 words
@@ -28,6 +28,15 @@ def load(path: str | Path) -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
+def full_video_prompt(sc: dict) -> str:
+    """The video prompt as submitted: the scene's video_prompt plus its narration line (the narrator is heard over the clip)."""
+    vp = (sc.get("video_prompt") or "").strip()
+    nar = (sc.get("narration") or "").strip()
+    if nar:
+        vp = f'{vp} A calm storyteller narrates in English, "{nar}"'
+    return vp
+
+
 def dialogue_words(prompt: str) -> int:
     return sum(words(q) for q in re.findall(r"[\"“]([^\"”]+)[\"”]", prompt))
 
@@ -41,7 +50,7 @@ def validate(job: dict) -> list[str]:
         out.append(f"ratio must be one of {', '.join(RATIOS)} (got {job.get('ratio')!r})")
     n = LENGTHS.get(job.get("length"))
     if n is None:
-        out.append(f"length must be 10 or 30 (seconds), got {job.get('length')!r}")
+        out.append(f"length must be one of {', '.join(map(str, LENGTHS))} (seconds, 10 s per scene), got {job.get('length')!r}")
     chars = job.get("characters") or []
     if len(chars) != 2:
         out.append("exactly two characters are required (image 1 = Character A, image 2 = Character B)")
@@ -75,9 +84,12 @@ def validate(job: dict) -> list[str]:
                     out.append(f"{w}: {name} contains {why}")
         if NEGATIVE.search(vp):
             out.append(f"{w}: video_prompt uses a negative list; describe the wanted end state instead")
-        if dialogue_words(vp) > MAX_DIALOGUE_WORDS:
-            out.append(f"{w}: video_prompt has {dialogue_words(vp)} dialogue words, at most {MAX_DIALOGUE_WORDS} per 10 s clip")
-        if '"' not in vp and "“" not in vp and not re.search(r"no one speaks", vp, re.I):
+        fvp = full_video_prompt(sc)
+        if dialogue_words(fvp) > MAX_DIALOGUE_WORDS:
+            out.append(f"{w}: video_prompt plus narration has {dialogue_words(fvp)} spoken words, at most {MAX_DIALOGUE_WORDS} per 10 s clip")
+        if sc.get("narration") is not None and words(sc.get("narration", "")) < 8:
+            out.append(f"{w}: narration is too short to fill a 10 s clip (8-20 words)")
+        if '"' not in fvp and "“" not in fvp and not re.search(r"no one speaks", fvp, re.I):
             out.append(f"{w}: video_prompt must have quoted dialogue or say 'No one speaks; only ...'")
         if i < len(scenes) and sc.get("transition") not in TRANSITIONS:
             out.append(f"{w}: transition into the next scene must be one of {', '.join(TRANSITIONS)}")

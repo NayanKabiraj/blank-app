@@ -19,7 +19,9 @@ def test_example_job_is_valid():
 def test_ratio_and_length_are_restricted():
     j = job(); j["ratio"] = "1:1"
     assert any("ratio" in p for p in plan.validate(j))
-    j = job(); j["length"] = 20
+    j = job(); j["length"] = 25
+    assert any("length" in p for p in plan.validate(j))
+    j = job(); j["length"] = 70
     assert any("length" in p for p in plan.validate(j))
 
 
@@ -42,7 +44,7 @@ def test_prompt_lint_catches_banned_habits():
 
 def test_dialogue_limit_and_transition_are_checked():
     j = job(); j["scenes"][0]["video_prompt"] += ' Mo says, "' + " ".join(["word"] * 25) + '"'
-    assert any("dialogue words" in p for p in plan.validate(j))
+    assert any("spoken words" in p for p in plan.validate(j))
     j = job(); j["scenes"][0]["transition"] = "fade"
     assert any("transition" in p for p in plan.validate(j))
 
@@ -60,3 +62,17 @@ def test_run_refuses_without_any_way_to_sign_in(monkeypatch, capsys):
     monkeypatch.setattr(sys, "argv", ["x", "run", str(EXAMPLE)])
     assert cli.main() == 3
     assert "USERVE" in capsys.readouterr().out
+
+
+def test_one_minute_needs_six_scenes():
+    j = job(); j["length"] = 60
+    assert any("6 scene" in p for p in plan.validate(j))
+
+
+def test_narration_is_added_to_the_video_prompt_and_counted():
+    sc = {"video_prompt": "Mo waves.", "narration": "One sunny morning a little monkey waved at the river."}
+    assert plan.full_video_prompt(sc).endswith('"One sunny morning a little monkey waved at the river."')
+    j = job(); j["scenes"][0]["narration"] = " ".join(["word"] * 30)
+    assert any("spoken words" in p for p in plan.validate(j))
+    j = job(); j["scenes"][0]["narration"] = "too short"
+    assert any("narration is too short" in p for p in plan.validate(j))

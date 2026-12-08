@@ -135,8 +135,7 @@
     "xpath=//button[contains(@class,'button-refere')][starts-with(normalize-space(),'Reference Photo 2')]"
   ],
   "manual_length_toggle": [
-    "xpath=//span[contains(normalize-space(),'Manual Video Length')]",
-    "text=Manual Video Length"
+    "xpath=//span[contains(normalize-space(),'Manual Video Length')]"
   ],
   "import_media_nav": [
     "li.button-open-panel-import",
@@ -160,5 +159,14 @@
   ],
   "form_close": [
     "button:visible:text-is('Close')"
+  ],
+  "lipsync_toggle": [
+    "xpath=//span[contains(normalize-space(),'Lipsync HD Video')]"
+  ],
+  "narration_video_toggle": [
+    "xpath=//span[starts-with(normalize-space(),'Narration Video')]"
+  ],
+  "enhance_video_prompt_toggle": [
+    "span:text-is('Automatically enhance my video prompt')"
   ]
 }

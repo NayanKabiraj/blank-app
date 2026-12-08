@@ -49,6 +49,9 @@ jobs:
           if [ -n "$JOB_JSON" ]; then printf '%s' "$JOB_JSON" > output_videoexpress/job.json; else cp "$JOB_FILE" output_videoexpress/job.json; fi
       - name: Validate the job
         run: python -m shorts.videoexpress validate output_videoexpress/job.json
+      - name: Install ffmpeg (joins the scene clips)
+        if: ${{ !inputs.dry_run }}
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Install Playwright and Chromium
         if: ${{ !inputs.dry_run }}
         run: |
