@@ -1,0 +1,173 @@
+{
+  "niche": "Philosophy and Critical Thinking",
+  "topic": "Is it still the same ship? (the Ship of Theseus)",
+  "research_summary": "Candidates: (1) the Ship of Theseus 31 (philosophy slot, beginner, a clean visual swap), (2) what a logical fallacy is 27, (3) how to spot a false dilemma 25. Winner: the Ship of Theseus. Titles: 'Is It Still the Same Ship? (Theseus)' (chosen, question shape), 'The Puzzle of the Ship of Theseus', 'Replace Every Plank: Same Ship?'. Thumbnails: A two clay ships and a big question mark (chosen), B a plank, C a ship with a heart. Hooks: (1) If you replace every plank of a ship, is it still the same ship? (chosen), (2) A ship rebuilt plank by plank: whose is it? (3) You are not made of the same parts you were. Loops: primary loop = the question in scene 1; reversal = scene 5; payoff = scene 7. Viral: question titles lead the digest; 45-55 s; share trigger = 'which ship is real?' poll question. Claims: the story and Hobbes's twist are attested in standard references; confirmed in search results only (pages unreachable): PARTIALLY VERIFIED; the philosophers' views are attributed opinion. Gap: SEO not run. Channel check: 2026-12-08 (YouTube Analytics 28 d): 48 subscribers, Shorts 2141 views / 43.3 % viewed, 0.98 subscribers per 1,000 views; changes made because of it: topics from the EDUCATION FIRST mix, hooks are a question about the viewer's own idea in the first sentence (Rule 2), 40-55 s. Learning applied: Rule 2, Rule 1. Growth: lever = a wisdom slot a viewer can reflect on and share; policy check passed (neutral philosophy, no advice, no real person judged).",
+  "mood": "calm",
+  "cluster": "Thinking tools",
+  "follow_ups": [
+    "What is a logical fallacy?",
+    "How to spot a false dilemma",
+    "Why do we trust stories?"
+  ],
+  "gate_score": 78,
+  "format_test": "",
+  "english": {
+    "title": "Is It Still the Same Ship? (Theseus)",
+    "description": "If you replace every plank of a ship, is it still the same ship? An old Greek puzzle, a twist, and what it asks about you. #Shorts #Philosophy #Thinking",
+    "tags": [
+      "ship of theseus explained",
+      "ship of theseus paradox",
+      "philosophy for beginners",
+      "thought experiment",
+      "what makes you you",
+      "critical thinking"
+    ],
+    "hook_text": "Same ship, new planks?",
+    "thumbnail_text": "SAME SHIP?",
+    "thumbnail_question": "Is it still the same ship?",
+    "next_video": "What is a logical fallacy?",
+    "pinned_comment": "Which ship would you call the real one? Tell us below.",
+    "scenes": [
+      {
+        "text": "If you replace every plank of a ship, is it still the same ship?",
+        "keyword": "ship",
+        "graphic": {
+          "kind": "keyword",
+          "headline": "Same ship?",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "star",
+          "source": ""
+        }
+      },
+      {
+        "text": "In this video: an old Greek puzzle, a twist, and what it asks about you.",
+        "keyword": "puzzle",
+        "graphic": {
+          "kind": "steps",
+          "headline": "In this video",
+          "caption": "",
+          "items": [
+            "The puzzle",
+            "The twist",
+            "The lesson"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "Plutarch told of a ship the Athenians kept for generations. When a plank rotted, they swapped in a new one.",
+        "keyword": "Plutarch",
+        "graphic": {
+          "kind": "timeline",
+          "headline": "The ship",
+          "caption": "",
+          "items": [
+            "Long ago|Athenians keep the ship",
+            "Each year|A rotten plank is replaced",
+            "Later|Every plank is new"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": "Plutarch, Life of Theseus"
+        }
+      },
+      {
+        "text": "Plank by plank, every piece was replaced. Is it still the same ship?",
+        "keyword": "same",
+        "graphic": {
+          "kind": "chat",
+          "headline": "Same ship?",
+          "caption": "",
+          "items": [
+            "Every plank is new",
+            "Still the same ship?"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "Then Thomas Hobbes asked: what if someone rebuilds a ship from the old planks? Now there are two. Which is the real one?",
+        "keyword": "Hobbes",
+        "graphic": {
+          "kind": "myth",
+          "headline": "The twist",
+          "caption": "",
+          "items": [
+            "Old planks, rebuilt",
+            "New planks, kept sailing"
+          ],
+          "values": [],
+          "answer": null,
+          "prop": null,
+          "source": "Hobbes, De Corpore"
+        }
+      },
+      {
+        "text": "There is no single answer. Some say identity is the pattern, others the parts, and some say it depends on our words.",
+        "keyword": "pattern",
+        "graphic": {
+          "kind": "bars",
+          "headline": "Three views",
+          "caption": "",
+          "items": [
+            "The pattern",
+            "The parts",
+            "The words"
+          ],
+          "values": [
+            3.0,
+            2.0,
+            1.0
+          ],
+          "answer": null,
+          "prop": null,
+          "source": ""
+        }
+      },
+      {
+        "text": "People change too. Maybe who you are is the pattern you keep, not the parts you started with.",
+        "keyword": "pattern",
+        "graphic": {
+          "kind": "title",
+          "headline": "The pattern",
+          "caption": "",
+          "items": [],
+          "values": [],
+          "answer": null,
+          "prop": "heart",
+          "source": ""
+        }
+      },
+      {
+        "text": "Which ship would you call the real one? Tell us in the comments.",
+        "keyword": "real",
+        "graphic": {
+          "kind": "quiz",
+          "headline": "The real ship?",
+          "caption": "",
+          "items": [
+            "Kept sailing",
+            "Rebuilt"
+          ],
+          "values": [],
+          "answer": 0,
+          "prop": null,
+          "source": ""
+        }
+      }
+    ],
+    "answer_scene": 4,
+    "animation_pack": "ship_of_theseus"
+  },
+  "hindi": null
+}
