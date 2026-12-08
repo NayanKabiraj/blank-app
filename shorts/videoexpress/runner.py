@@ -332,6 +332,25 @@ class Runner:
         self.modal_dump("image_timeout")
         raise StepError(f"{label}: no image after {minutes} min. {self.shot('timeout_' + label)}")
 
+    def clip_from_library(self, i: int) -> str:
+        """The finished clip is saved in the library's My AI Videos folder: open it and read the item's URL (the library calls show up as NET lines)."""
+        try:
+            self.click("form_close")
+        except Exception:  # noqa: BLE001
+            pass
+        self.click("media_library_nav")
+        self.page.wait_for_timeout(3000)
+        self.dump("library_panel")
+        self.click("library_my_ai_videos")
+        self.page.wait_for_timeout(4000)
+        self.shot("library_videos")
+        info = self.page.evaluate("""() => { const out = []; document.querySelectorAll('video, video source, source, img, a[href], [data-url], [data-src], [data-video], [data-path]').forEach(e => { if (e.offsetParent === null && e.tagName !== 'SOURCE') return; const at = [...e.attributes].filter(a => /src|href|url|path|video|id|name|title/i.test(a.name)).map(a => a.name + '=' + a.value.slice(0, 110)); out.push(e.tagName.toLowerCase() + ' ' + (e.className || '').toString().slice(0, 30) + ' ' + at.join(' ')); }); return out.slice(0, 80); }""")
+        log.error("LIBRARY items: %s", json.dumps(info))
+        urls = self.page.evaluate("""() => [...document.querySelectorAll('video, video source, source')].map(e => e.currentSrc || e.src || '').filter(Boolean)""")
+        if not urls:
+            raise StepError(f"library calibration stop: no video URL read yet; see LIBRARY items. {self.shot('library_stop')}")
+        return urls[0]
+
     def wait_video(self, i: int, start: int, minutes: int = 12) -> str:
         """The socket announces a finished clip with a bare 'image2video' frame; the clip itself is then a <video> in the form. Returns its URL."""
         end = time.time() + minutes * 60
@@ -344,17 +363,7 @@ class Runner:
                 log.error("VIDEO announced by the socket after about %d s", n * 10)
                 self.page.wait_for_timeout(4000)
             if seen:
-                try:
-                    urls = self.page.evaluate("""() => { const out = []; document.querySelectorAll('video, video source, a[href*=".mp4"], [data-video-url], [data-src*=".mp4"]').forEach(e => { const u = e.currentSrc || e.src || e.href || e.getAttribute('data-video-url') || e.getAttribute('data-src') || ''; if (u) out.push(u); }); return [...new Set(out)]; }""")
-                except Exception:  # noqa: BLE001
-                    urls = []
-                log.error("VIDEO urls in page: %s", json.dumps([re.sub(r"[?].*", "", u)[:160] for u in urls]))
-                mp4 = [u for u in urls if ".mp4" in u or u.startswith("blob:") is False and "video" in u]
-                if mp4:
-                    return mp4[-1]
-                if n % 3 == 0:
-                    self.modal_dump(f"video_ready_{i}")
-                    self.dump(f"video_ready_{i}")
+                return self.clip_from_library(i)
             elif n % 6 == 0:
                 log.error("VIDEO WAIT %ds: %d new frames", n * 10, len(WS_FRAMES) - start)
             n += 1
