@@ -256,13 +256,11 @@ class Runner:
         paths = [self.download(c["image"], workdir / f"{c['name']}.png") for c in job["characters"]]
         self.click("import_media_nav")
         self.page.wait_for_timeout(2500)
-        files = self.page.locator("input[type=file]")
-        log.error("IMPORT file inputs: %d", files.count())
         self.dump("import_media_panel")
-        if not files.count():
-            raise StepError(f"Import Media panel has no file input; see the dump. {self.shot('import_panel')}")
-        files.first.set_input_files([str(p) for p in paths])
-        self.page.wait_for_timeout(10000)
+        with self.page.expect_file_chooser(timeout=15000) as fc:
+            self.click("import_media_item")
+        fc.value.set_files([str(p) for p in paths])
+        self.page.wait_for_timeout(12000)
         self.shot("imported")
         self.dump("after_import")
         self.page.keyboard.press("Escape")
