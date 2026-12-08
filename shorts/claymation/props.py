@@ -247,6 +247,7 @@ def shield(name, loc, s=1.0, m="blue"):
 def planet(name, loc, r=0.035):
     """A clay Earth: blue ball with green continent lumps. Returns (root, parts); spin the root."""
     root = empty(name, loc)
+    bpy.context.view_layer.update()              # a current parent matrix keeps the children where they were built
     parts = [sphere(name + "_o", r, loc, mat=mat("blue"), lumpy=0.0008, seed=2)]
     for k, (a, b, s) in enumerate(((0.5, 0.3, 0.38), (-0.9, -0.2, 0.3), (2.2, 0.4, 0.28), (3.6, -0.3, 0.34))):
         parts.append(sphere(f"{name}_c{k}", r * s, (loc[0] + r * 0.93 * math.cos(b) * math.sin(a), loc[1] - r * 0.93 * math.cos(b) * math.cos(a), loc[2] + r * 0.93 * math.sin(b)), (1, 1, 0.55), mat("green"), lumpy=0.0004))
@@ -269,3 +270,54 @@ def stamp(name, loc, m="red"):
     base = rounded_box(name + "_b", (0.022, 0.022, 0.006), (loc[0], loc[1], loc[2]), 0.002, mat(m))
     handle = sphere(name + "_h", 0.008, (loc[0], loc[1], loc[2] + 0.012), (1, 1, 1.2), mat(m), lumpy=0.0003)
     return [base, handle]
+
+
+# ------------------------------------------------------------------ added 8 Dec 2026 (ship_of_theseus, spaced_practice, moon_illusion)
+def plank(name, loc, w=0.05, h=0.012, m="wood", rot=0.0):
+    """One clay plank (a long rounded box); `m` is a colour name from COLORS."""
+    return rounded_box(name, (w, 0.02, h), loc, 0.002, mat(m), rot=(0, 0, rot), lumpy=0.0004)
+
+
+def ship(name, loc, s=1.0, planks_m="wood", sail_m="white"):
+    """A clay sailing ship seen from the side: a hull built of 5 separate stacked planks (so a plank can be swapped), a mast, a sail and a flag.
+    Returns (planks, rest): `planks` are the hull planks bottom to top, `rest` the other parts."""
+    planks = []
+    for k, (w, dx) in enumerate(((0.07, 0.0), (0.085, 0.0), (0.10, 0.0), (0.11, 0.0), (0.12, 0.0))):
+        planks.append(plank(f"{name}_pl{k}", (loc[0] + dx * s, loc[1], loc[2] + (0.006 + k * 0.0125) * s), w * s, 0.012 * s, planks_m))
+    mast = cylinder(name + "_mast", 0.0025 * s, 0.10 * s, (loc[0], loc[1], loc[2] + 0.11 * s), 16, mat("wood"))
+    sail = rounded_box(name + "_sail", (0.045 * s, 0.004 * s, 0.05 * s), (loc[0] + 0.004 * s, loc[1] - 0.006 * s, loc[2] + 0.115 * s), 0.002, mat(sail_m), lumpy=0.0004)
+    flag = rounded_box(name + "_flag", (0.02 * s, 0.003 * s, 0.012 * s), (loc[0] + 0.012 * s, loc[1], loc[2] + 0.16 * s), 0.001, mat("red"))
+    return planks, [mast, sail, flag]
+
+
+def tree(name, loc, h=0.07, m="green"):
+    """A clay tree: a trunk and a lumpy canopy. Returns the parts."""
+    trunk = cylinder(name + "_t", 0.006, h, (loc[0], loc[1], loc[2] + h / 2), 20, mat("wood")); smooth(trunk)
+    can = sphere(name + "_c", h * 0.5, (loc[0], loc[1], loc[2] + h * 1.05), (1, 0.9, 1), mat(m), lumpy=0.0012, seed=5)
+    return [trunk, can]
+
+
+def moon(name, loc, r=0.03):
+    """A clay Moon: a pale grey lumpy ball with darker crater dimples."""
+    parts = [sphere(name + "_b", r, loc, mat=cm("moon", (0.86, 0.84, 0.78), scale=0.2), lumpy=0.0009, seed=7)]
+    for k, (a, b, s) in enumerate(((0.5, 0.3, 0.22), (-0.6, -0.2, 0.17), (0.1, -0.55, 0.14), (-0.3, 0.5, 0.12))):
+        parts.append(sphere(f"{name}_cr{k}", r * s, (loc[0] + r * 0.95 * math.sin(a) * math.cos(b), loc[1] - r * 0.9, loc[2] + r * 0.9 * math.sin(b)), (1, 0.35, 1), cm("crater", (0.62, 0.60, 0.56)), segs=14, rings=7))
+    return parts
+
+
+def ruler(name, loc, w=0.16):
+    """A flat clay ruler with tick marks. Returns the parts."""
+    out = [rounded_box(name + "_b", (w, 0.004, 0.012), loc, 0.001, mat("yellow"))]
+    for k in range(9):
+        out.append(rounded_box(f"{name}_t{k}", (0.002, 0.003, 0.006 if k % 2 else 0.009), (loc[0] - w / 2 + (k + 0.5) * w / 9, loc[1] - 0.003, loc[2] - 0.0005), 0.0005, mat("black")))
+    return out
+
+
+def brain(name, loc, s=1.0):
+    """A clay brain: pink lumpy lobes in two hemispheres with a groove and a small stem. Returns the parts."""
+    parts = []
+    for k, (dx, dz, r, c) in enumerate(((-0.011, 0.007, 0.013, "pink"), (0.011, 0.007, 0.013, "pink"), (-0.016, -0.004, 0.011, "orange2"), (0.016, -0.004, 0.011, "orange2"), (-0.006, -0.009, 0.01, "pink"), (0.006, -0.009, 0.01, "pink"))):
+        parts.append(sphere(f"{name}_l{k}", r * s, (loc[0] + dx * s, loc[1], loc[2] + dz * s), (1, 0.8, 0.9), mat(c), lumpy=0.0015 * s, seed=2 + k))
+    parts.append(rounded_box(name + "_g", (0.0015 * s, 0.026 * s, 0.022 * s), (loc[0], loc[1] - 0.004 * s, loc[2] + 0.004 * s), 0.0005, cm("groove", (0.55, 0.25, 0.3))))
+    parts.append(sphere(name + "_st", 0.006 * s, (loc[0] + 0.012 * s, loc[1], loc[2] - 0.017 * s), (0.8, 0.8, 1.2), mat("pink"), lumpy=0.0006 * s))
+    return parts

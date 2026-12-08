@@ -14,3 +14,5 @@ Reusable plasticine props for authored claymation scenes. Add at least one new r
 | `conveyor`, `chip`, `coin`, `shield` | flat belt with rollers, microchip with legs, coin, insurance shield | slack_chip_shortage |
 | `planet`, `ring_segments`, `stamp` | clay Earth with continents, a ring of beads that can open and close a gap, a rubber stamp | ozone_vs_greenhouse |
 | `shots.py` helpers: `begin`, `stations`, `rig`, `outro`, `comments` | per-video boilerplate: timeline, one station per narration scene, keyed camera and lights, the shared comments and outro shots | chord_mood, slack_chip_shortage, ozone_vs_greenhouse |
+| `plank`, `ship`, `tree` | a clay plank, a sailing ship with 5 swappable hull planks, a tree | ship_of_theseus, moon_illusion |
+| `moon`, `ruler`, `brain` | a cratered clay Moon, a ruler with tick marks, a two-hemisphere brain | moon_illusion, spaced_practice |
