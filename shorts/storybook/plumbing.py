@@ -1,5 +1,4 @@
-"""Render one claymation Short: narration (the same strict TTS as every style) -> timing -> clay frames (Blender, 12 fps on twos) -> grain + vignette + word captions -> ducked music mix.
-Mirrors `shorts/paperui/build.py`; here the captions are burned in afterwards (ASS through libass, full Indic shaping), because Blender draws no captions."""
+"""Shared plumbing of the Blender storybook engine (timeline file, ASS captions, encode, thumbnail frame, music mix). Moved here from the retired claymation package (8 Dec 2026)."""
 from __future__ import annotations
 
 import json

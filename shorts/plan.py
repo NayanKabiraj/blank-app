@@ -207,12 +207,6 @@ def _animation_problems(plan) -> list[str]:
         return out
     for lang, s in _present(plan):
         pack = (s.animation_pack or "").strip()
-        try:
-            from .claymation import pack_exists
-            if pack_exists(pack):                      # an authored claymation scene (CLAUDE.md rule 39): shorts/claymation/scenes/<pack>/scene.py exists
-                continue
-        except Exception:  # noqa: BLE001
-            pass
         if pack == "paperui":          # Paper UI (owner choice 5 Dec 2026): the picture is drawn from each scene's `graphic` by shorts/paperui/scene.html, nothing to author per video
             scenes = list(s.scenes)
             bare = [i + 1 for i, sc in enumerate(scenes[1:], 1) if sc.graphic is None]
@@ -220,7 +214,7 @@ def _animation_problems(plan) -> list[str]:
                 out.append(f"{lang}: paperui scenes {bare} have no `graphic`: give every content scene a graphic (title, keyword, stat, steps, flow, build, cycle, race, compare, bars, chat, quiz or myth) so each one shows something new")
             continue
         if not pack:
-            out.append(f"{lang}: animation_pack is empty - set animation_pack to the id of your clay scene in shorts/claymation/scenes/ (the channel look since 6 Dec 2026, CLAUDE.md rule 39); \"paperui\" is the fallback look")
+            out.append(f"{lang}: animation_pack is empty - set animation_pack to \"paperui\" (videos are made in VideoExpress since 8 Dec 2026, CLAUDE.md rule 43; shorts/videoexpress/STORYBOARD.md)")
             continue
         try:
             from . import anidoodle

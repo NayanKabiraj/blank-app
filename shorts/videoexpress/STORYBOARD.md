@@ -1,7 +1,24 @@
-# VideoExpress storyboard pipeline: one-time instructions
+# VideoExpress storyboard pipeline: how EVERY video is made (owner decision, 8 Dec 2026: clay is removed, all videos go through VideoExpress)
 
 Owner instruction, 8 Dec 2026: this is the standing set of instructions for making videos in the owner's VideoExpress account.
 Claude writes the topic and the complete storyboard (prompts + narration); the workflow `videoexpress.yml` executes it. Nothing else is decided at run time.
+
+## Educational explainers for CuriousLoop (kind "explainer", channel "main")
+The day's 3 educational topics (`python3 -m shorts.edu plan --slots 3`, domains, formats, levels and the WISDOM slot as before, CLAUDE.md rule 38) are made in VideoExpress too. Same job file, plus:
+- `"kind": "explainer"`, `"channel": "main"`, `"domain"`, `"topic"`, and for a review-gated domain (civics, religion and culture, mythology) `"privacy": "private"`.
+- `research`: `lesson` (the one idea; for the WISDOM slot the lesson to carry into life) and `claims` [{text, status, sources}] with VERIFIED only for pages you opened (CLAUDE.md rule 4; two independent sources per fact; search-only = PARTIALLY VERIFIED). The validator requires both.
+- The six scenes ARE the six teaching stages: 1 hook, 2 the question, 3 the concept, 4 the demonstration (something the characters DO that shows it), 5 the insight, 6 the takeaway. One guide character plus one learner character (or one character alone) per topic, new each time and chosen to suit the topic (an owl librarian for binary search, a farmer for monsoon...), kept consistent by the repeated identity tag.
+- The picture is made by AI from the prompts: it cannot spell. Keep numbers, formulas and words OUT of the pictures and say them in the narration; show the idea with objects, motion and metaphor.
+- Still the research and strategy steps of `shorts/DAILY_RUN.md` (channel check, learnings, SEO, viral digest, never repeat: read `data/videoexpress/history.json` and `python3 -m shorts.niches recent`); the title uses the best search phrase and stays within 65 characters.
+
+## Prompt enhancement
+Both site options are ON: "Automatically enhance my image prompt" and "Automatically enhance my video prompt" (owner request, 8 Dec 2026). The site rewrites the prompts a little; the identity tags and the narration line must still be in the final video, so check the frames and listen to the narration before publishing.
+
+## The closing line (CLAUDE.md rule 8)
+The runner appends one more 10 s clip to every job: the last scene's picture again, the characters wave goodbye and the narrator says "Thanks for watching the video! Please like, share and subscribe to watch more interesting videos like this." Do not write it in your own narration; a 6-scene job therefore makes a 70 s video.
+
+## Several videos in one run
+`videoexpress.yml` takes `jobs_json` (ONE compact JSON array of job objects; or `job_files`, one repository path per line): the jobs run one after another in ONE run with one sign-in (about 10-20 minutes each), each is published to its own channel (`channel` in the job) and recorded in `data/videoexpress/history.json`. The workflow keeps one running and one pending run per group, so send all the day's jobs in ONE dispatch (`jobs_json`).
 
 ## The daily research -> StorySutra video (owner request, 8 Dec 2026)
 StorySutra = the YouTube channel key `storybook` (own sign-in, `docs/oauth-mobile.md`). Each story is a NEW story with its OWN characters; nothing is reused from an earlier video.

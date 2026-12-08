@@ -307,7 +307,7 @@ class Runner:
         ("narration_video_toggle", False),    # means "use MY audio file" (needs one chosen): with it ON Create Video submitted nothing; the narrator is spoken from the video prompt instead
         ("public_gallery_toggle", True),
         ("advanced_mode_toggle", True),             # reveals the video options below
-        ("enhance_video_prompt_toggle", False),
+        ("enhance_video_prompt_toggle", True),      # owner 8 Dec 2026: use the enhance-prompt options (image prompt and video prompt)
         ("manual_length_toggle", True),
     )
 
@@ -557,7 +557,9 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
                 except Exception:  # noqa: BLE001
                     pass
             r.configure(job, OUT / "refs")
-            for i, sc in enumerate(job["scenes"], 1):
+            scenes = list(job["scenes"]) + ([outro_scene(job)] if job.get("outro", True) else [])
+            job = dict(job, scenes=scenes)
+            for i, sc in enumerate(scenes, 1):
                 r.make_scene(i, sc, job["ratio"])
             if not job.get("assemble"):                          # direct route: take each finished clip from the socket's result URL
                 return r.collect_clips(job)

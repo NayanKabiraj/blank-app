@@ -96,3 +96,13 @@ def test_upload_block_is_checked():
 def test_story_examples_validate():
     for name in ("story_60s_job.json", "thirsty_crow_60s_job.json"):
         assert plan.validate(plan.load(f"shorts/videoexpress/examples/{name}")) == []
+
+
+def test_explainer_needs_research_and_main_channel():
+    j = job(); j["kind"] = "explainer"
+    assert any("research.lesson" in p for p in plan.validate(j)) and any("research.claims" in p for p in plan.validate(j))
+    j["research"] = {"lesson": "Halving beats counting.", "claims": [{"text": "2^20 is 1,048,576", "status": "VERIFIED", "sources": ["https://en.wikipedia.org/wiki/Binary_search"]}]}
+    j["channel"] = "storybook"
+    assert any("main channel" in p for p in plan.validate(j))
+    j["channel"] = "main"
+    assert not any("research" in p or "main channel" in p for p in plan.validate(j))

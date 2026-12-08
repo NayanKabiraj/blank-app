@@ -35,11 +35,25 @@ def thumbnail_from(video: Path, out: Path, at: float = 3.0) -> Path | None:
     return out if p.returncode == 0 and out.exists() else None
 
 
+def _remember(job: dict, channel: str, res: dict, today: str) -> None:
+    """Topic memory for the research: data/videoexpress/history.json (read it before choosing a story or topic; never repeat)."""
+    path = Path("data/videoexpress/history.json")
+    try:
+        hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    except Exception:  # noqa: BLE001
+        hist = []
+    hist.append({"date": today, "title": (job.get("upload") or {}).get("title") or job["title"], "topic": job.get("topic") or job["title"], "kind": job.get("kind", "story"),
+                 "domain": job.get("domain", ""), "channel": channel, "characters": [c.get("name") for c in job.get("characters", [])],
+                 "video_id": res.get("video_id"), "queued": res.get("queued")})
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--video", required=True)
     ap.add_argument("--job", required=True)
-    ap.add_argument("--channel", default="storybook")
+    ap.add_argument("--channel", default="", help="YouTube channel key; default: the job's own `channel` (main = CuriousLoop, storybook = StorySutra), else storybook")
     ap.add_argument("--queue", action="store_true", help="only queue the video (videos/unpublished/), do not upload now")
     a = ap.parse_args(argv)
     from . import plan
@@ -51,6 +65,8 @@ def main(argv: list[str] | None = None) -> int:
     if not job.get("upload"):
         print("The job has no `upload` block (title, description, tags): Claude writes it with the storyboard.")
         return 2
+    channel = a.channel or job.get("channel") or "storybook"
+    privacy = job.get("privacy") or None            # "private" keeps a review-gated topic private (CLAUDE.md rules 36 and 38)
     video = Path(a.video)
     if not video.exists() or video.stat().st_size < 100000:
         print("The video file is missing or too small:", video)
@@ -60,11 +76,12 @@ def main(argv: list[str] | None = None) -> int:
     thumb = thumbnail_from(video, video.with_suffix(".thumb.jpg"))
     today = dt.date.today().isoformat()
     if a.queue:
-        folder = pending.enqueue(video, script, "en", True, script.description, None, job["title"], today, "", thumb, True, a.channel)
+        folder = pending.enqueue(video, script, "en", True, script.description, privacy, job["title"], today, "", thumb, True, channel)
         print("QUEUED:", folder)
         return 0 if folder else 1
-    res = pending.publish(video, script, "en", True, script.description, None, job["title"], today, thumb, True, a.channel)
+    res = pending.publish(video, script, "en", True, script.description, privacy, job["title"], today, thumb, True, channel)
     print("PUBLISH RESULT:", json.dumps(res))
+    _remember(job, channel, res, today)
     return 0 if res.get("video_id") or res.get("queued") else 1
 
 

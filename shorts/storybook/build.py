@@ -1,5 +1,5 @@
 """Render one storybook Short: narration (the same strict TTS as every style) -> timing -> painted frames (Blender, 12 fps) -> paper grade + storybook captions -> ducked music mix.
-Plumbing is shared with the claymation build (compose, outro, timeline file); the look (scene code, captions, grade) is the storybook's own."""
+Plumbing lives in plumbing.py (compose, outro, timeline file); the look (scene code, captions, grade) is the storybook's own."""
 from __future__ import annotations
 
 import logging
@@ -8,7 +8,7 @@ import subprocess
 from pathlib import Path
 
 from .. import compose, config, outro
-from ..claymation import build as CB
+from . import plumbing as CB
 from ..cinematic3d.render import bpy_python
 
 log = logging.getLogger(__name__)
@@ -33,7 +33,7 @@ def render_size() -> tuple[int, int, int]:
 def render_frames(pack: str, timeline_json: Path, frames: Path) -> None:
     py = bpy_python()
     if not py:
-        raise RuntimeError("Blender (bpy) is not installed: see shorts/claymation/__init__.py")
+        raise RuntimeError("Blender (bpy) is not installed: see shorts/cinematic3d/README.md")
     scene = SCENES / pack / "scene.py"
     if not scene.exists():
         raise RuntimeError(f"storybook scene not found: {scene}")

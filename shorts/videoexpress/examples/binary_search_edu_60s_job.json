@@ -1,0 +1,90 @@
+{
+ "title": "How Computers Find Anything Fast 60s",
+ "ratio": "9:16",
+ "length": 60,
+ "music": false,
+ "notes": "Educational sample for the 9 Dec mix (Computer Science, complex concepts explained simply, beginner): binary search. Fact check: halving a sorted list of one million items needs at most 20 steps because 2 to the power 20 is 1,048,576 (textbook; PARTIALLY VERIFIED, source pages not opened).",
+ "upload": {
+  "title": "How Computers Find Anything Fast | Binary Search",
+  "description": "How can you find one book among a million in about twenty steps? Binary search: when things are in order, halving beats counting. Lesson: sorted data plus halving finds anything fast.",
+  "tags": [
+   "binary search",
+   "computer science",
+   "how computers work",
+   "learn coding",
+   "explained simply",
+   "algorithms"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Bina",
+   "tag": "Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears"
+  },
+  {
+   "name": "Rafi",
+   "tag": "Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack"
+  }
+ ],
+ "scenes": [
+  {
+   "image_prompt": "A 3D animated feature-film still, a wide shot at eye level inside an enormous, warm library with towering wooden shelves that stretch far into the distance under tall arched windows. At the lower left, Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, stands on the polished floor looking up with his mouth open and his backpack straps held in both paws, tiny against the endless rows of books. At the right on a rolling wooden ladder halfway up a shelf, Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, perches with a book in one wing and a gentle smile. Golden afternoon light streams through the windows from the upper left and dust sparkles in the beams. Both characters stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds at eye level inside the enormous library. Initially Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, at the lower left, turns slowly in a full circle with his head tilted back, staring up at the endless shelves, and his backpack swings behind him. A moment later Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, on the rolling ladder at the right, glides down a little and spreads one wing toward the shelves as if showing off a treasure. Then Rafi's amber eyes widen and he lets out a delighted gasp. The camera rises slowly and ends on a wider view of the endless library with the two small figures in it. Soft echoes, a creaking ladder and gentle page rustles fill the room.",
+   "narration": "Imagine a library with one million books. Could you find one single book in only twenty steps?",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A 3D animated feature-film still, a medium shot at eye level in front of a long wooden bookshelf in the same library, shot from the same side as before, with warm golden light from the upper left. At the left, Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, hunches over with a tired expression, pulling a book from the shelf with both paws while a stack of already checked books piles up at his feet. At the right, Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, stands on the floor beside the shelf with her wing raised and an amused, patient smile. Rows of colourful book spines fill the background. Both characters and the book stack stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds at eye level in front of the long shelf. Initially Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, at the left, pulls out one book after another, glances at each cover, shakes his head and drops it onto a growing pile at his feet. A moment later he wipes his forehead with a paw and slumps, his ears drooping, while Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, at the right, watches kindly. Then Rafi looks up at the endless shelves and groans. The camera drifts closer and ends on his tired face beside the tall pile of books. Soft thuds, tired sighs and quiet page flips fill the scene.",
+   "narration": "Looking at every book would take forever. Rafi was already tired after checking only a few shelves.",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A 3D animated feature-film still, a close two-shot at eye level beside a tall bookshelf whose books stand neatly in order, shot from the same side as before, in warm golden light from the upper left. At the left, Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, holds one thick book from the exact middle of the shelf up in both wings, her round glasses glinting and a clever smile on her face. At the right, Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, watches with wide curious eyes and his head tilted, his backpack on his shoulders. A neat, evenly spaced row of colourful books stretches to both sides of the gap she left. Both characters and the book stay inside the central area of the frame.",
+   "video_prompt": "The close two-shot holds at eye level and slowly pushes in. Initially Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, at the left, slides one thick book out from the very middle of the long shelf and holds it up to read its cover, while Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, at the right, leans in with curious eyes. A moment later Bina nods, points her wing toward the books on the left half of the shelf and then sweeps it away as if setting them aside. Then Rafi's mouth falls open in amazement. The camera ends on the two faces side by side looking at the gap in the shelf. Soft page rustles, a gentle hum and a small gasp surround them.",
+   "narration": "Bina the owl had a trick. The books were in order, so she opened the one in the middle.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A 3D animated feature-film still, a medium two-shot at eye level in the same library, shot from the same side as before, in warm golden light from the upper left. At the left, Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, stands on tiptoe pushing a large half of the bookshelf's books aside with both paws so that only the other half remains in the middle of the frame. At the right, Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, hovers beside the shelf with her wings spread wide, nodding approvingly. The remaining books are a clearly shorter row than the long shelf behind them, and the pushed-aside books lie in a neat pile on the floor. Both characters and the shorter row stay inside the central area of the frame.",
+   "video_prompt": "The medium two-shot holds at eye level in the library. Initially Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, at the left, pushes the left half of the books along the shelf and slides them off into a neat pile, and the row of books shortens to half its length. A moment later Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, at the right, flutters to the middle of the shorter row and pulls out the book in its centre, and Rafi cheers. Then they repeat it: the shorter row is cut in half again and a smaller row remains. The camera stays steady and ends on a short row of only a few books between them. Quick thuds, a happy cheer and rustling pages fill the air.",
+   "narration": "Too early in the alphabet? Throw away the first half. Too late? Throw away the other half.",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A 3D animated feature-film still, a close shot at eye level at the last two books on the shelf in the same library, shot from the same side as before, in soft golden light from the upper left. At the left, Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, reaches out with one paw to touch a single glowing book that stands alone in the gap, his amber eyes shining with joy. At the right, Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, claps her wings together with a proud, delighted smile, her round glasses sparkling. The single book glows warmly against the empty shelf. Both characters and the book stay inside the central area of the frame.",
+   "video_prompt": "The close shot holds at eye level and slowly pulls back. Initially Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, at the left, slides the last remaining book out of its place and lifts it high with a triumphant grin, and soft golden sparkles drift around it. A moment later Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, at the right, spins once in the air with her wings spread and claps in celebration. Then Rafi hugs the book to his chest, jumping up and down with joy. The camera ends on the two friends celebrating beside the nearly empty shelf. A joyful cheer, bright chimes and a flutter of wings fill the scene.",
+   "narration": "Half, then half again. Twenty halvings later, only one book was left, and it was exactly the right one.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A 3D animated feature-film still, a wide two-shot at eye level in the same library in soft golden evening light, shot from the same side as before. At the left, Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, sits on a stack of books with his backpack off and a happy contented smile, holding the book he found. At the right on the rolling ladder, Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, perches with her wings folded and her glasses gleaming. Long warm shadows stretch across the polished floor between the towering shelves, and the arched windows glow orange. Both characters stay inside the central area of the frame.",
+   "video_prompt": "The wide two-shot holds at eye level in the library at evening. Initially Rafi, the young red fox cub with a white chest, big amber eyes and a blue backpack, sitting on the stack of books at the left, opens the book he found and smiles, while Bina, the small round brown owl with big round glasses, a green bow tie and tufted ears, on the ladder at the right, nods slowly with a proud smile. A moment later Rafi looks up at the endless shelves, no longer worried, and gives a confident little salute. Then Bina laughs softly and swings her ladder gently along the shelf. The camera rises slowly and ends on the wide library glowing in the evening light. Soft echoes, a quiet laugh and a peaceful hush fill the room.",
+   "narration": "Remember: when things are in order, halving beats counting. That is why computers can search millions in a blink."
+  }
+ ],
+ "kind": "explainer",
+ "channel": "main",
+ "domain": "Computer Science and Programming",
+ "topic": "How binary search finds anything fast",
+ "research": {
+  "lesson": "When things are in order, halving the search space each time beats checking one by one.",
+  "claims": [
+   {
+    "text": "Binary search on a sorted list of n items needs at most about log2(n)+1 comparisons; for one million items that is at most 20.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Binary_search_algorithm",
+     "https://www.khanacademy.org/computing/computer-science/algorithms/binary-search/a/binary-search"
+    ]
+   },
+   {
+    "text": "2 to the power 20 is 1,048,576.",
+    "status": "VERIFIED",
+    "sources": [
+     "arithmetic"
+    ]
+   }
+  ]
+ }
+}

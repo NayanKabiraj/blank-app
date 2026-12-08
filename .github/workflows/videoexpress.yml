@@ -1,4 +1,4 @@
-name: VideoExpress two-character video
+name: VideoExpress videos (stories and explainers)
 
 # The workflow of the "VideoExpress Two-Character Video Agent" system prompt as a job (owner request, 8 Dec 2026; shorts/videoexpress/README.md).
 # It validates a job file (two characters, 1 or 3 scenes, image and video prompts) and, with dry_run=false, drives the owner's SIGNED-IN VideoExpress account in a browser and exports the MP4.
@@ -11,8 +11,16 @@ on:
         description: "Path of the job file in the repository (default: the example job)"
         type: string
         default: "shorts/videoexpress/examples/two_character_job.json"
+      jobs_json:
+        description: "A JSON ARRAY of job objects (the day's whole batch, compact): made one after another in ONE run with one sign-in; overrides job_files and job_json"
+        type: string
+        default: ""
+      job_files:
+        description: "Several job files (one per line or space-separated): made one after another in ONE run, one sign-in (overrides job_file)"
+        type: string
+        default: ""
       job_json:
-        description: "Or the whole job JSON (overrides job_file when not empty)"
+        description: "Or the whole job JSON of one job (used when job_files is empty)"
         type: string
         default: ""
       dry_run:
@@ -24,9 +32,9 @@ on:
         type: boolean
         default: false
       channel:
-        description: "YouTube channel key for publishing (storybook = StorySutra)"
+        description: "YouTube channel key for publishing; empty = each job's own `channel` (main = CuriousLoop explainers, storybook = StorySutra stories)"
         type: string
-        default: "storybook"
+        default: ""
 
 permissions:
   contents: write      # only to push the finished videos to the side branch videoexpress-out
@@ -38,9 +46,12 @@ concurrency:
 jobs:
   videoexpress:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300
     env:
       JOB_FILE: ${{ inputs.job_file }}
+      JOB_FILES: ${{ inputs.job_files }}
+      JOBS_JSON: ${{ inputs.jobs_json }}
+      IN_CHANNEL: ${{ inputs.channel }}
       JOB_JSON: ${{ inputs.job_json }}
       VIDEOEXPRESS_STORAGE_STATE_JSON: ${{ secrets.VIDEOEXPRESS_STORAGE_STATE }}
       USERVE: ${{ secrets.USERVE }}          # the VideoExpress account e-mail (repository secret)
@@ -56,12 +67,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Resolve the job
+      - name: Resolve the jobs
         run: |
-          mkdir -p output_videoexpress
-          if [ -n "$JOB_JSON" ]; then printf '%s' "$JOB_JSON" > output_videoexpress/job.json; else cp "$JOB_FILE" output_videoexpress/job.json; fi
-      - name: Validate the job
-        run: python -m shorts.videoexpress validate output_videoexpress/job.json
+          mkdir -p output_videoexpress/jobs
+          n=0
+          if [ -n "$JOBS_JSON" ]; then
+            printf '%s' "$JOBS_JSON" > output_videoexpress/jobs.json
+            n=$(python3 -c "import json;a=json.load(open('output_videoexpress/jobs.json'));[open('output_videoexpress/jobs/%02d.json'%(i+1),'w').write(json.dumps(j)) for i,j in enumerate(a)];print(len(a))")
+          elif [ -n "$JOB_FILES" ]; then
+            for f in $JOB_FILES; do n=$((n+1)); cp "$f" "output_videoexpress/jobs/$(printf %02d $n).json"; done
+          elif [ -n "$JOB_JSON" ]; then
+            n=1; printf '%s' "$JOB_JSON" > output_videoexpress/jobs/01.json
+          else
+            n=1; cp "$JOB_FILE" output_videoexpress/jobs/01.json
+          fi
+          echo "$n job(s)"
+      - name: Validate the jobs
+        run: |
+          for f in output_videoexpress/jobs/*.json; do python -m shorts.videoexpress validate "$f" | tail -1; python -m shorts.videoexpress validate "$f" >/dev/null || exit 1; done
       - name: Install ffmpeg (joins the scene clips)
         if: ${{ !inputs.dry_run }}
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
@@ -77,12 +100,26 @@ jobs:
           path: .ve_session
           key: videoexpress-session-none
           restore-keys: videoexpress-session-
-      - name: Run the production in the signed-in account
+      - name: Make every job (and publish it when asked)
         if: ${{ !inputs.dry_run }}
         run: |
           mkdir -p .ve_session
           if [ ! -s .ve_session/state.json ] && [ -n "$VIDEOEXPRESS_STORAGE_STATE_JSON" ]; then printf '%s' "$VIDEOEXPRESS_STORAGE_STATE_JSON" > .ve_session/state.json; fi
-          python -m shorts.videoexpress run output_videoexpress/job.json --storage-state .ve_session/state.json
+          if [ "${{ inputs.publish }}" = "true" ]; then pip install -q -r shorts/requirements.txt; fi
+          failed=0
+          for f in output_videoexpress/jobs/*.json; do
+            echo "::group::job $f"
+            rm -f output_videoexpress/clip*.mp4 output_videoexpress/library_clip.mp4 output_videoexpress/clips.txt
+            if python -m shorts.videoexpress run "$f" --storage-state .ve_session/state.json 2>&1 | tee output_videoexpress/last.log; then :; fi
+            video=$(grep -o 'EXPORTED: .*' output_videoexpress/last.log | tail -1 | sed 's/^EXPORTED: //')
+            if [ -z "$video" ] || [ ! -s "$video" ]; then echo "::error::job $f produced no video"; failed=1; echo "::endgroup::"; continue; fi
+            if [ "${{ inputs.publish }}" = "true" ]; then
+              ch=""; if [ -n "$IN_CHANNEL" ]; then ch="--channel $IN_CHANNEL"; fi
+              python -m shorts.videoexpress.publish --video "$video" --job "$f" $ch || failed=1
+            fi
+            echo "::endgroup::"
+          done
+          exit $failed
       - name: Save the session cookies for the next run
         if: ${{ always() && !inputs.dry_run && hashFiles('.ve_session/state.json') != '' }}
         uses: actions/cache/save@v4
@@ -95,21 +132,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           shopt -s nullglob
-          files=(output_videoexpress/*.mp4)
+          files=(output_videoexpress/*_final.mp4)
           [ ${#files[@]} -gt 0 ] || { echo "no videos to publish"; exit 0; }
           d=$(mktemp -d); cp "${files[@]}" "$d/"
           cd "$d"; git init -q; git checkout -q -b videoexpress-out; git add .
           git -c user.name=videoexpress -c user.email=videoexpress@users.noreply.github.com commit -q -m "VideoExpress output of run ${{ github.run_id }}"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" videoexpress-out
           echo "published ${#files[@]} video(s) to branch videoexpress-out"
-      - name: Publish to the story channel
-        if: ${{ !inputs.dry_run && inputs.publish }}
-        run: |
-          shopt -s nullglob
-          files=(output_videoexpress/*_final.mp4)
-          [ ${#files[@]} -gt 0 ] || { echo "no final video to publish"; exit 1; }
-          pip install -q -r shorts/requirements.txt
-          python -m shorts.videoexpress.publish --video "${files[0]}" --job output_videoexpress/job.json --channel "${{ inputs.channel }}"
       - name: Save the upload record
         if: ${{ always() && !inputs.dry_run && inputs.publish }}
         run: |
@@ -130,5 +159,5 @@ jobs:
           path: |
             output_videoexpress/**/*.png
             output_videoexpress/*.mp4
-            output_videoexpress/job.json
+            output_videoexpress/jobs/*.json
           if-no-files-found: ignore

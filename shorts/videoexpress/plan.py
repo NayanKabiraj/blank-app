@@ -28,6 +28,20 @@ def load(path: str | Path) -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
+CLOSING_LINE = "Thanks for watching the video! Please like, share and subscribe to watch more interesting videos like this."   # CLAUDE.md rule 8
+
+
+def outro_scene(job: dict) -> dict:
+    """The automatic last clip (rule 8): the last scene's picture again, the characters wave goodbye and the narrator says the closing line. Disable with "outro": false."""
+    last = job["scenes"][-1]
+    tags = [c["tag"] for c in job.get("characters", []) if c.get("name") != last.get("solo")]
+    who = " and ".join(tags) if tags else "the characters"
+    vid = (f"The shot holds in the same place and light as the previous scene. Initially {who}, turn toward the camera and wave goodbye with big warm smiles. "
+           "A moment later they nod happily and the light glows a little warmer around them. Then everything settles into a calm, friendly final pose. "
+           "The camera stays almost still and ends on the same framing with a soft golden glow. Gentle music-box chimes, a soft breeze and a warm hush fill the air.")
+    return {"image_prompt": last["image_prompt"], "video_prompt": vid, "narration": CLOSING_LINE}
+
+
 def full_video_prompt(sc: dict) -> str:
     """The video prompt as submitted: the scene's video_prompt plus its narration line (the narrator is heard over the clip)."""
     vp = (sc.get("video_prompt") or "").strip()
@@ -95,6 +109,24 @@ def validate(job: dict) -> list[str]:
             out.append(f"{w}: video_prompt must have quoted dialogue or say 'No one speaks; only ...'")
         if i < len(scenes) and sc.get("transition") not in TRANSITIONS:
             out.append(f"{w}: transition into the next scene must be one of {', '.join(TRANSITIONS)}")
+    if job.get("channel") not in (None, "main", "storybook"):
+        out.append("channel must be main (CuriousLoop explainers) or storybook (StorySutra stories)")
+    if job.get("privacy") not in (None, "private", "public"):
+        out.append("privacy must be private or public")
+    if job.get("kind") not in (None, "story", "explainer"):
+        out.append("kind must be story (StorySutra) or explainer (CuriousLoop educational video)")
+    if job.get("kind") == "explainer":
+        rs = job.get("research") or {}
+        if not (rs.get("lesson") or "").strip():
+            out.append("an explainer needs research.lesson (the one thing the viewer learns; for a wisdom slot the lesson to carry into life)")
+        claims = rs.get("claims") or []
+        if not claims:
+            out.append("an explainer needs research.claims: each {text, status VERIFIED|PARTIALLY VERIFIED|UNVERIFIED, sources [urls]} (CLAUDE.md rule 4)")
+        for c in claims:
+            if c.get("status") not in ("VERIFIED", "PARTIALLY VERIFIED", "UNVERIFIED", "FICTIONAL ASSUMPTION"):
+                out.append(f"research claim {c.get('text', '')[:40]!r} needs a status (VERIFIED, PARTIALLY VERIFIED, UNVERIFIED or FICTIONAL ASSUMPTION)")
+        if job.get("channel") not in (None, "main"):
+            out.append("explainers go to the main channel (CuriousLoop): set channel to main")
     up = job.get("upload")
     if up is not None:
         if not (up.get("title") or "").strip() or len(up["title"]) > 65:
