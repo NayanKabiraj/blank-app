@@ -250,11 +250,18 @@ class Runner:
         self.click("ratio_916" if ratio == "9:16" else "ratio_169")      # re-checked before every submission: the dialog can reset to 9:16
 
     def upload_reference(self, key: str, path: Path):
-        """The reference-photo buttons open a file chooser (there is no file input in the page)."""
-        with self.page.expect_file_chooser(timeout=15000) as fc:
-            self.click(key)
-        fc.value.set_files(str(path))
+        """The reference-photo button opens the site's media-library picker; the file goes in through its upload control."""
+        self.click(key)
         self.page.wait_for_timeout(3000)
+        files = self.page.locator("input[type=file]")
+        log.error("PICKER file inputs: %d", files.count())
+        self.modal_dump("reference_picker")
+        self.dump("reference_picker")
+        if files.count():
+            files.last.set_input_files(str(path))
+            self.page.wait_for_timeout(4000)
+        else:
+            raise StepError(f"reference picker has no file input yet; see the PICKER dump. {self.shot('picker')}")
 
     def configure(self, job: dict, workdir: Path):
         a, b = job["characters"]
