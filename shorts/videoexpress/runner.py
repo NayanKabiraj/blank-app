@@ -203,7 +203,20 @@ class Runner:
         if self.present("image_to_video_option", 3000):      # owner choice: use the image-to-video option (reference photos animated), not text-to-video
             self.click("image_to_video_option")
             self.dump("after_image_to_video")
+        try:
+            info = self.page.evaluate("""() => { const h = [...document.querySelectorAll('h3')].find(e => e.innerText.trim() === 'Create Video From Prompt'); if (!h) return 'no h3'; const out = []; let n = h; for (let i = 0; i < 4 && n; i++, n = n.parentElement) { const r = n.getBoundingClientRect(); out.push({tag: n.tagName, cls: (n.className || '').toString().slice(0, 80), id: n.id, onclick: n.getAttribute('onclick'), data: [...n.attributes].filter(a => a.name.startsWith('data-')).map(a => a.name + '=' + a.value.slice(0, 40)), box: [Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)]}); } return out; }""")
+            log.error("CARD CHAIN: %s", json.dumps(info)[:3000])
+        except Exception as e:  # noqa: BLE001
+            log.error("card probe failed: %s", e)
         self.click("create_video_from_prompt")        # the card that lists Image to Video + Consistent Character (owner: use the image-to-video option)
+        try:
+            card = self.page.locator("xpath=//h3[normalize-space()='Create Video From Prompt']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col')][1]").first
+            b = card.bounding_box()
+            if b:
+                self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
+                self.page.wait_for_timeout(2500)
+        except Exception:  # noqa: BLE001
+            pass
         self.dump("after_create_video_from_prompt")
         self.probe("after_create_video_from_prompt")
         self.set_ratio(ratio)
