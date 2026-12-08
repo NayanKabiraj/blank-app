@@ -49,9 +49,11 @@ def test_dialogue_limit_and_transition_are_checked():
     assert any("transition" in p for p in plan.validate(j))
 
 
-def test_music_is_off_by_default():
+def test_music_is_a_mood_or_false():
     j = job(); j["music"] = True
     assert any("music" in p for p in plan.validate(j))
+    j["music"] = "calm"
+    assert not any("music" in p for p in plan.validate(j))
 
 
 def test_run_refuses_without_any_way_to_sign_in(monkeypatch, capsys):

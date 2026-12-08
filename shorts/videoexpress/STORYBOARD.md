@@ -11,6 +11,9 @@ The day's 3 educational topics (`python3 -m shorts.edu plan --slots 3`, domains,
 - The picture is made by AI from the prompts: it cannot spell. Keep numbers, formulas and words OUT of the pictures and say them in the narration; show the idea with objects, motion and metaphor.
 - Still the research and strategy steps of `shorts/DAILY_RUN.md` (channel check, learnings, SEO, viral digest, never repeat: read `data/videoexpress/history.json` and `python3 -m shorts.niches recent`); the title uses the best search phrase and stays within 65 characters.
 
+## Background music
+Every video gets an original background track (the repository's code-made music, `shorts/music.py`, no recordings) mixed under the narration and ducked while the narrator speaks (`ffmpeg` sidechain). Default mood: calm for stories, inspiring for explainers; the job's `music` field can be one of calm, upbeat, dramatic, inspiring, mysterious, or `false` for none.
+
 ## Prompt enhancement
 Both site options are ON: "Automatically enhance my image prompt" and "Automatically enhance my video prompt" (owner request, 8 Dec 2026). The site rewrites the prompts a little; the identity tags and the narration line must still be in the final video, so check the frames and listen to the narration before publishing.
 
@@ -30,15 +33,14 @@ StorySutra = the YouTube channel key `storybook` (own sign-in, `docs/oauth-mobil
 
 ## What the pipeline does (per scene, in order)
 1. Opens **Create with AI -> Create Video From Prompt** (the image-to-video route) in the signed-in account (secrets `USERVE`, `PASSVE`; the session is cached between runs).
-2. Sets the form exactly as the owner's screenshot shows it: ratio **Vertical 9:16**, **Image Type: 3D**, Use Creative mode OFF, Automatically enhance my image prompt ON,
-   Use Consistent Character OFF, Lipsync HD Video OFF, Narration Video OFF (it means "use my own audio file"; with it ON the site submitted nothing - the narrator is spoken from the video prompt instead), Share this in the public gallery ON, **Advanced Mode ON**, Automatically enhance my video prompt OFF,
-   **Manual Video Length ON at the maximum (10 s)**. (If a clip is not accepted, the runner logs the reason and retries once.)
+2. Sets the form exactly as the owner's screenshot of 8 Dec 2026 (evening) shows it: ratio **Vertical 9:16**, **Image Type: Human** (the prompts themselves ask for the 3D animated look), Use Creative mode ON, Automatically enhance my image prompt ON, Use Consistent Character OFF, Lipsync HD Video OFF, **Narration Video ON**, Share this in the public gallery ON, Advanced Mode ON, Automatically enhance my video prompt ON, **Manual Video Length OFF** (the site picks the clip length, about 4-5 s). Every box is set by its field name and verified (the log line `FORM CHECKBOXES`).
+   Narration Video needs the account's own audio and a voice API key (profile setting): with it ON the site shows a voice-language list and silently ignores Create Video. The runner therefore tries it ON first and, if the site ignores Create Video twice, switches it OFF, logs `NARRATION VIDEO: ...` and carries on; the narrator is then spoken from the video prompt. Add the voice API key in the VideoExpress profile (and an audio choice) if the owner wants the box to work.
 3. Pastes the scene's `image_prompt`, clicks **Create Image**, waits for the picture, pastes the `video_prompt` (+ the scene's narration line) and clicks **Create Video**.
 4. Waits for all clips (the site announces each finished clip on its notification socket), downloads them (`GET /library/download/<id>`), joins them in scene order with ffmpeg into one MP4,
    and publishes it to the branch `videoexpress-out` (and the workflow artifact).
 
 ## Length
-One scene = one 10 s clip (the longest the site makes). **1 minute = 6 scenes** (`"length": 60`); 10-60 s in steps of 10 are accepted.
+One scene = one 10 s clip (the longest the site makes). **1 minute = 6 scenes** (`"length": 60`); 10-60 s in steps of 10 are accepted. With Manual Video Length OFF each clip is the site's default (about 4-5 s), so a 6-scene job really makes about 30 s plus the closing clip; tick Manual Video Length (set the `manual_video_length` entry of `CHECKBOXES` in `runner.py` to True) for 10 s clips.
 
 ## The storyboard (the job file Claude writes)
 `shorts/videoexpress/examples/story_60s_job.json` is the reference. Fields: `title`, `ratio` (9:16 or 16:9), `length`, `characters` (one to three: `name`, `tag`; `image` is optional and not used),  `upload` (`title`, `description`, `tags`),

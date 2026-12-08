@@ -135,8 +135,8 @@ def validate(job: dict) -> list[str]:
             out.append("upload.tags needs 5-8 tags")
         if not (up.get("description") or "").strip():
             out.append("upload.description is required (the lesson, and that it is a fictional story made with AI)")
-    if job.get("music") not in (None, False, ""):
-        out.append("music is off by default (separately generated music jumps at the cuts); remove `music` or write a note in `notes` instead")
+    if job.get("music") not in (None, False, "") and job.get("music") not in ("calm", "upbeat", "dramatic", "inspiring", "mysterious"):
+        out.append("music must be false (no background music) or a mood: calm, upbeat, dramatic, inspiring or mysterious (default: calm for stories, inspiring for explainers)")
     return out
 
 

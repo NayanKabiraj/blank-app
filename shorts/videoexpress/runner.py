@@ -294,23 +294,23 @@ class Runner:
             for key, c in (("reference_photo_1_button", a), ("reference_photo_2_button", b)):
                 self.upload_reference(key, self.download(c["image"], workdir / f"{c['name']}.png"))
         try:
-            self.page.locator("select.select-type").first.select_option("3d")      # Image Type: 3D (owner's screenshot)
+            self.page.locator("select.select-type").first.select_option("human")      # Image Type: Human (owner's screenshot of 8 Dec 2026, evening; the prompts themselves ask for the 3D animated look)
         except Exception as e:  # noqa: BLE001
             log.error("image type select failed: %s", e)
         self.apply_form_state()
         self.shot("configured")
 
     # The form exactly as the owner showed it (8 Dec 2026 screenshot, plus the owner's later request to use both enhance options): every box is set by its field name and verified.
-    CHECKBOXES = (
-        ("use_consistent_character", False),        # identity stays consistent through repeated tags in every prompt instead
-        ("image_creative_mode", False),
+    CHECKBOXES = (                                   # the owner's screenshot of 8 Dec 2026 (evening), exactly
+        ("use_consistent_character", False),         # identity stays consistent through repeated tags in every prompt instead
+        ("image_creative_mode", True),               # Use Creative mode
         ("auto_enhance_prompt", True),               # Automatically enhance my image prompt
         ("talking_video", False),                    # Lipsync HD Video
-        ("narration_video", False),                  # "use MY audio file" (needs one chosen and a voice API key): ON blocks Create Video; the narrator is spoken from the video prompt
-        ("shared", True),                            # Share this in the public gallery (as in the screenshot)
-        ("advanced_mode", True),                     # reveals the video options below
-        ("enhance_video_prompt", True),              # Automatically enhance my video prompt (owner request 8 Dec 2026)
-        ("manual_video_length", True),
+        ("narration_video", True),                   # Narration Video (Choose my Audio): tried first; the site needs a voice API key for it, then it is switched off and logged
+        ("shared", True),                            # Share this in the public gallery
+        ("advanced_mode", True),
+        ("enhance_video_prompt", True),              # Automatically enhance my video prompt
+        ("manual_video_length", False),              # OFF in the screenshot: the site picks the clip length (about 4-5 s)
     )
 
     def checkbox_states(self) -> dict:
@@ -338,7 +338,6 @@ class Runner:
         for name, want in self.CHECKBOXES:
             if name != "advanced_mode":
                 self.set_named(name, want)
-        self.set_length(10)                          # the slider's maximum (3-10 s)
         log.error("FORM CHECKBOXES: %s", json.dumps(self.checkbox_states()))
 
     def set_length(self, seconds: int):
@@ -427,9 +426,8 @@ class Runner:
         self.wait_image(f"image{i}", before)
         self.shot(f"image{i}_ready")
         self.find("video_prompt_box").fill(full_video_prompt(scene))
-        self.set_length(10)
-        for blocker in ("narration_video", "talking_video"):
-            self.set_named(blocker, False)
+        self.set_named("narration_video", getattr(self, "want_narration", True))
+        self.set_named("talking_video", False)
         self.set_named("enhance_video_prompt", True)               # owner: use the enhance options; set right before the click and verified in the log
         self.set_named("auto_enhance_prompt", True)
         st = self.checkbox_states()
@@ -449,8 +447,11 @@ class Runner:
             except Exception:  # noqa: BLE001
                 pass
             log.error("FORM CHECKBOXES at try %d: %s", attempt, json.dumps(self.checkbox_states()))
-            for blocker in ("narration_video", "talking_video"):  # these two need an own audio file / a voice key: never leave them on
-                self.set_named(blocker, False)
+            self.set_named("talking_video", False)
+            if attempt == 2 and getattr(self, "want_narration", True):
+                log.error("NARRATION VIDEO: the site ignores Create Video with it on (it needs your own audio and a voice API key in the profile); switching it off, the narrator is spoken from the video prompt")
+                self.want_narration = False
+                self.set_named("narration_video", False)
             if attempt == 3:                                     # still ignored: last resort, enhance video prompt off for this clip, logged
                 log.error("ENHANCE VIDEO PROMPT: switching it off for scene %d because the site does not accept Create Video with it on", i)
                 self.set_named("enhance_video_prompt", False)
@@ -479,15 +480,40 @@ class Runner:
         if len(clips) < n or any(c.stat().st_size < 10000 for c in clips):
             raise StepError("a clip file is missing or empty")
         final = OUT / f"{job['title'].replace(' ', '_')}_final.mp4"
+        raw = OUT / "joined_nomusic.mp4"
         if n == 1:
-            final.write_bytes(clips[0].read_bytes())
-            return final
+            raw.write_bytes(clips[0].read_bytes())
+            return self.add_music(raw, final, job)
         lst = OUT / "clips.txt"
         lst.write_text("".join(f"file '{c.name}'\n" for c in clips))
         import subprocess
-        p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "aac", "-b:a", "160k", str(final)], capture_output=True, text=True)
-        if p.returncode != 0 or not final.exists():
+        p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "aac", "-b:a", "160k", str(raw)], capture_output=True, text=True)
+        if p.returncode != 0 or not raw.exists():
             raise StepError("joining the clips failed: " + p.stderr[-300:])
+        return self.add_music(raw, final, job)
+
+    def add_music(self, raw: Path, final: Path, job: dict) -> Path:
+        """Background music under the narration (owner request 8 Dec 2026): an original code-made track (shorts/music.py, no recordings), ducked while the narrator speaks. `"music": false` turns it off, a mood name picks the style."""
+        import subprocess
+        mood = job.get("music")
+        if mood is False:
+            raw.replace(final)
+            return final
+        mood = mood if isinstance(mood, str) and mood else ("inspiring" if job.get("kind") == "explainer" else "calm")
+        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(raw)], capture_output=True, text=True)
+        total = float(probe.stdout.strip() or 0)
+        from .. import music
+        wav = music.synthesize(mood, total + 1, OUT / "music.wav")
+        filt = ("[1:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.22,afade=t=in:d=1.5,afade=t=out:st=%.2f:d=1.5[mu];"
+                "[0:a]aresample=44100,aformat=channel_layouts=stereo,asplit=2[vo][sc];"
+                "[mu][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[duck];"
+                "[vo][duck]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]") % max(total - 1.5, 0)
+        p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-i", str(wav), "-filter_complex", filt, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", "-movflags", "+faststart", str(final)], capture_output=True, text=True)
+        if p.returncode != 0 or not final.exists():
+            log.error("music mix failed (%s); keeping the video without music", p.stderr[-200:])
+            raw.replace(final)
+        else:
+            log.error("MUSIC: %s track mixed under the narration (%.1f s)", mood, total)
         return final
 
     def assemble_and_export(self, job: dict) -> Path:
