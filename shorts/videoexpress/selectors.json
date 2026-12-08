@@ -136,5 +136,13 @@
   ],
   "manual_length_toggle": [
     "span:text-is('Manual Video Length, sec')"
+  ],
+  "import_media_nav": [
+    "li.button-open-panel-import",
+    "xpath=//li[contains(@class,'button-open-panel-import')]",
+    "span:text-is('Import Media')"
+  ],
+  "picker_images_folder": [
+    "div:text-is('Images')"
   ]
 }
