@@ -54,12 +54,25 @@ jobs:
         run: |
           pip install -q playwright
           python -m playwright install --with-deps chromium
+      - name: Restore the saved VideoExpress session (avoids a new sign-in every run: the site rate-limits sign-ins)
+        if: ${{ !inputs.dry_run }}
+        uses: actions/cache/restore@v4
+        with:
+          path: .ve_session
+          key: videoexpress-session-none
+          restore-keys: videoexpress-session-
       - name: Run the production in the signed-in account
         if: ${{ !inputs.dry_run }}
         run: |
-          trap 'rm -f output_videoexpress/state.json' EXIT
-          if [ -n "$VIDEOEXPRESS_STORAGE_STATE_JSON" ]; then printf '%s' "$VIDEOEXPRESS_STORAGE_STATE_JSON" > output_videoexpress/state.json; fi
-          python -m shorts.videoexpress run output_videoexpress/job.json --storage-state output_videoexpress/state.json
+          mkdir -p .ve_session
+          if [ ! -s .ve_session/state.json ] && [ -n "$VIDEOEXPRESS_STORAGE_STATE_JSON" ]; then printf '%s' "$VIDEOEXPRESS_STORAGE_STATE_JSON" > .ve_session/state.json; fi
+          python -m shorts.videoexpress run output_videoexpress/job.json --storage-state .ve_session/state.json
+      - name: Save the session cookies for the next run
+        if: ${{ always() && !inputs.dry_run && hashFiles('.ve_session/state.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .ve_session
+          key: videoexpress-session-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
