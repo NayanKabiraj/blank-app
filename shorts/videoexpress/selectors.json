@@ -127,6 +127,7 @@
     "text=Image to video"
   ],
   "reference_photo_button": [
+    "text=Reference Photo",
     "button:has-text('Reference Photo')"
   ]
 }
