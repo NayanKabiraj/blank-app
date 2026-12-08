@@ -167,7 +167,7 @@ class Runner:
 
     def dismiss_popups(self):
         """Close the notification / promo popup the home page shows ('Not today' declines it; 'Turn on' is never clicked)."""
-        for text in ("Not today", "Close"):
+        for text in ("Not today",):
             try:
                 b = self.page.locator(f"button:has-text('{text}'):visible").first
                 if b.count():
