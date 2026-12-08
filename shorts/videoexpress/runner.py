@@ -430,13 +430,17 @@ class Runner:
         self.set_length(10)
         for blocker in ("narration_video", "talking_video"):
             self.set_named(blocker, False)
+        self.set_named("enhance_video_prompt", True)               # owner: use the enhance options; set right before the click and verified in the log
+        self.set_named("auto_enhance_prompt", True)
+        st = self.checkbox_states()
+        log.error("ENHANCE STATE before Create Video (scene %d): image=%s video=%s narration=%s lipsync=%s", i, st.get("auto_enhance_prompt"), st.get("enhance_video_prompt"), st.get("narration_video"), st.get("talking_video"))
         self.page.wait_for_timeout(12000)                         # the new picture needs a moment before the site accepts a video request for it
         for attempt in range(1, 5):                               # the site silently ignores an early click: click again after a pause until the request is accepted
             LAST_I2V.clear()
             self.click("create_video_button")
             self.page.wait_for_timeout(10000)
             if LAST_I2V.get("success"):
-                log.error("ENHANCE VIDEO PROMPT for scene %d: %s", i, "on" if attempt <= 3 else "off")
+                log.error("ENHANCE VIDEO PROMPT for scene %d accepted with the box %s", i, "ON" if self.checkbox_states().get("enhance_video_prompt") else "OFF")
                 break
             log.error("image2video not accepted on try %d (%s)", attempt, json.dumps(LAST_I2V))
             try:
