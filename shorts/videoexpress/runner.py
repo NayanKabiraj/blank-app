@@ -332,21 +332,36 @@ class Runner:
         self.modal_dump("image_timeout")
         raise StepError(f"{label}: no image after {minutes} min. {self.shot('timeout_' + label)}")
 
-    def wait_video(self, i: int, start: int, minutes: int = 15) -> str:
-        """Wait for the socket to announce the finished clip of scene i (a .mp4 URL in a frame after `start`); returns the URL."""
+    def wait_video(self, i: int, start: int, minutes: int = 12) -> str:
+        """The socket announces a finished clip with a bare 'image2video' frame; the clip itself is then a <video> in the form. Returns its URL."""
         end = time.time() + minutes * 60
         n = 0
+        seen = False
         while time.time() < end:
             self.guard()
-            for fr in WS_FRAMES[start:]:
-                m = re.search(r"https?://[^\s\"']+\.mp4[^\s\"']*", fr)
-                if m:
-                    return m.group(0)
-            if n % 6 == 0:
+            if not seen and any(fr.strip() == "image2video" or ".mp4" in fr for fr in WS_FRAMES[start:]):
+                seen = True
+                log.error("VIDEO announced by the socket after about %d s", n * 10)
+                self.page.wait_for_timeout(4000)
+            if seen:
+                try:
+                    urls = self.page.evaluate("""() => { const out = []; document.querySelectorAll('video, video source, a[href*=".mp4"], [data-video-url], [data-src*=".mp4"]').forEach(e => { const u = e.currentSrc || e.src || e.href || e.getAttribute('data-video-url') || e.getAttribute('data-src') || ''; if (u) out.push(u); }); return [...new Set(out)]; }""")
+                except Exception:  # noqa: BLE001
+                    urls = []
+                log.error("VIDEO urls in page: %s", json.dumps([re.sub(r"[?].*", "", u)[:160] for u in urls]))
+                mp4 = [u for u in urls if ".mp4" in u or u.startswith("blob:") is False and "video" in u]
+                if mp4:
+                    return mp4[-1]
+                if n % 3 == 0:
+                    self.modal_dump(f"video_ready_{i}")
+                    self.dump(f"video_ready_{i}")
+            elif n % 6 == 0:
                 log.error("VIDEO WAIT %ds: %d new frames", n * 10, len(WS_FRAMES) - start)
             n += 1
             time.sleep(10)
-        raise StepError(f"video{i}: no finished clip after {minutes} min. {self.shot('timeout_video' + str(i))}")
+            if seen and n > 30:
+                break
+        raise StepError(f"video{i}: no clip URL found in the page after the socket announced it ({'announced' if seen else 'never announced'}). {self.shot('timeout_video' + str(i))}")
 
     def make_scene(self, i: int, scene: dict, ratio: str):
         self.set_ratio(ratio)
