@@ -18,16 +18,16 @@
     "text=Create with AI"
   ],
   "create_video_from_prompt": [
-    "text=Create Video From Prompt"
+    "xpath=//h3[normalize-space()='Create Video From Prompt']/ancestor::div[contains(@class,'panel-body')][1]"
   ],
   "ratio_916": [
-    "text=9:16"
+    "button:has-text('Vertical 9:16')"
   ],
   "ratio_169": [
-    "text=16:9"
+    "button:has-text('Landscape 16:9')"
   ],
   "consistent_character_toggle": [
-    "text=Use Consistent Character"
+    "span:text-is('Use Consistent Character')"
   ],
   "reference_photo_1_input": [
     "xpath=(//*[contains(text(),'Reference Photo 1')]/following::input[@type='file'])[1]"
@@ -125,5 +125,8 @@
     "text=Image to Video",
     "text=Image To Video",
     "text=Image to video"
+  ],
+  "reference_photo_button": [
+    "button:has-text('Reference Photo')"
   ]
 }

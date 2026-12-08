@@ -200,26 +200,36 @@ class Runner:
         self.page.wait_for_timeout(3000)
         self.dump("after_create_with_ai")
         self.probe("after_create_with_ai")
-        if self.present("image_to_video_option", 3000):      # owner choice: use the image-to-video option (reference photos animated), not text-to-video
-            self.click("image_to_video_option")
-            self.dump("after_image_to_video")
         try:
             info = self.page.evaluate("""() => { const h = [...document.querySelectorAll('h3')].find(e => e.innerText.trim() === 'Create Video From Prompt'); if (!h) return 'no h3'; const out = []; let n = h; for (let i = 0; i < 4 && n; i++, n = n.parentElement) { const r = n.getBoundingClientRect(); out.push({tag: n.tagName, cls: (n.className || '').toString().slice(0, 80), id: n.id, onclick: n.getAttribute('onclick'), data: [...n.attributes].filter(a => a.name.startsWith('data-')).map(a => a.name + '=' + a.value.slice(0, 40)), box: [Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)]}); } return out; }""")
             log.error("CARD CHAIN: %s", json.dumps(info)[:3000])
         except Exception as e:  # noqa: BLE001
             log.error("card probe failed: %s", e)
         self.click("create_video_from_prompt")        # the card that lists Image to Video + Consistent Character (owner: use the image-to-video option)
-        try:
-            card = self.page.locator("xpath=//h3[normalize-space()='Create Video From Prompt']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col')][1]").first
-            b = card.bounding_box()
-            if b:
-                self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
-                self.page.wait_for_timeout(2500)
-        except Exception:  # noqa: BLE001
-            pass
         self.dump("after_create_video_from_prompt")
         self.probe("after_create_video_from_prompt")
         self.set_ratio(ratio)
+        self.modal_dump("form_open")
+        try:                                                    # reveal the reference-photo area (image-to-video route) and log it
+            self.click("reference_photo_button")
+            self.modal_dump("after_reference_photo")
+        except Exception as e:  # noqa: BLE001
+            log.error("reference photo probe failed: %s", e)
+
+    def modal_dump(self, why: str):
+        """Log the open dialog completely (text, selects with options, buttons, inputs) so the form can be filled by name."""
+        try:
+            info = self.page.evaluate("""() => {
+              const m = document.querySelector('.bbm-modal, .modal.show, [role=dialog]') || document.body;
+              return {text: m.innerText.replace(/\\s+/g, ' ').slice(0, 2500),
+                selects: [...m.querySelectorAll('select')].map(e => ({name: e.name, opts: [...e.options].map(o => o.value + ':' + o.text.trim().slice(0, 30))})),
+                buttons: [...m.querySelectorAll('button')].map(e => (e.innerText || '').trim().slice(0, 40) + '|' + (e.className || '').toString().slice(0, 40)),
+                files: [...m.querySelectorAll('input[type=file]')].map(e => ({name: e.name, id: e.id, accept: e.accept})),
+                inputs: [...m.querySelectorAll('input,textarea')].map(e => e.type + ':' + e.name + ':' + (e.value || '').slice(0, 20))};
+            }""")
+            log.error("MODAL (%s): %s", why, json.dumps(info, ensure_ascii=False)[:9000])
+        except Exception as e:  # noqa: BLE001
+            log.error("MODAL dump failed: %s", e)
 
     def set_ratio(self, ratio: str):
         self.click("ratio_916" if ratio == "9:16" else "ratio_169")      # re-checked before every submission: the dialog can reset to 9:16
