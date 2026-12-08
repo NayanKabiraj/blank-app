@@ -39,6 +39,9 @@ def render_frames(pack: str, timeline_json: Path, frames: Path) -> None:
         raise RuntimeError(f"storybook scene not found: {scene}")
     w, h, samples = render_size()
     frames.mkdir(parents=True, exist_ok=True)
+    if os.environ.get("STORYBOOK_REUSE_FRAMES") and any(frames.glob("*.png")):
+        log.info("Reusing %d existing storybook frames in %s", len(list(frames.glob("*.png"))), frames)
+        return
     cmd = [py, str(scene), "--", "--res", str(w), str(h), "--samples", str(samples), "--out", str(frames)]
     log.info("Rendering storybook frames: %s", " ".join(cmd[1:]))
     r = subprocess.run(cmd, env={**os.environ, "STORYBOOK_TIMELINE": str(timeline_json)}, capture_output=True, text=True)
