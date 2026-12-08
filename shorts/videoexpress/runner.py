@@ -340,7 +340,11 @@ class Runner:
         self.shot(f"image{i}_ready")
         self.find("video_prompt_box").fill(scene["video_prompt"])
         if i == 1:
-            self.set_length(int(scene.get("seconds", 10)))
+            try:
+                self.set_length(int(scene.get("seconds", 10)))
+            except Exception as e:  # noqa: BLE001
+                log.error("manual video length not set (calibration pending): %s", str(e)[:200])
+                self.modal_dump("length_missing")
         self.click("create_video_button")
         self.shot(f"video{i}_submitted")
         self.page.wait_for_timeout(8000)
