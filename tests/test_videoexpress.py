@@ -43,7 +43,7 @@ def test_prompt_lint_catches_banned_habits():
 
 
 def test_dialogue_limit_and_transition_are_checked():
-    j = job(); j["scenes"][0]["video_prompt"] += ' Mo says, "' + " ".join(["word"] * 25) + '"'
+    j = job(); j["voice"] = "site"; j["scenes"][0]["video_prompt"] += ' Mo says, "' + " ".join(["word"] * 25) + '"'
     assert any("spoken words" in p for p in plan.validate(j))
     j = job(); j["scenes"][0]["transition"] = "fade"
     assert any("transition" in p for p in plan.validate(j))
@@ -71,13 +71,31 @@ def test_one_minute_needs_six_scenes():
     assert any("6 scene" in p for p in plan.validate(j))
 
 
-def test_narration_is_added_to_the_video_prompt_and_counted():
+def test_own_voice_narration_is_not_put_in_the_prompt_and_must_fill_the_clip():
     sc = {"video_prompt": "Mo waves.", "narration": "One sunny morning a little monkey waved at the river."}
-    assert plan.full_video_prompt(sc).endswith('"One sunny morning a little monkey waved at the river."')
+    assert plan.full_video_prompt(sc).endswith(plan.AMBIENT) and "narrates" not in plan.full_video_prompt(sc)
+    assert plan.full_video_prompt(sc, "site").endswith('"One sunny morning a little monkey waved at the river."')
     j = job(); j["scenes"][0]["narration"] = " ".join(["word"] * 30)
-    assert any("spoken words" in p for p in plan.validate(j))
+    assert any("12-19 words" in p for p in plan.validate(j))
     j = job(); j["scenes"][0]["narration"] = "too short"
-    assert any("narration is too short" in p for p in plan.validate(j))
+    assert any("12-19 words" in p for p in plan.validate(j))
+
+
+def test_scenes_must_not_look_alike():
+    j = job()
+    for sc in j["scenes"]:
+        sc["image_prompt"] = sc["image_prompt"].replace("a wide shot", "a medium shot", 1)
+    types = [plan.shot_type(sc["image_prompt"]) for sc in j["scenes"]]
+    j["scenes"] = j["scenes"] * 2 if len(j["scenes"]) < 4 else j["scenes"]
+    if len(j["scenes"]) >= 4 and len(set(types)) < 4:
+        assert any("look alike" in p for p in plan.validate(j))
+
+
+def test_image_type_is_optional_and_checked():
+    j = job(); j["image_type"] = "claymation"
+    assert any("image_type" in p for p in plan.validate(j))
+    j["image_type"] = "human"
+    assert not any("image_type" in p for p in plan.validate(j))
 
 
 def test_characters_differ_per_story_and_need_no_reference_image():
@@ -114,4 +132,4 @@ def test_runner_module_has_what_run_needs():
     from shorts.videoexpress import runner
     j = plan.load("shorts/videoexpress/examples/story_60s_job.json")
     assert runner.outro_scene(j)["narration"] == plan.CLOSING_LINE
-    assert plan.dialogue_words(plan.full_video_prompt(runner.outro_scene(j))) <= plan.MAX_DIALOGUE_WORDS
+    assert 12 <= plan.words(runner.outro_scene(j)["narration"]) <= 19

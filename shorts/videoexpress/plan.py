@@ -31,7 +31,7 @@ def load(path: str | Path) -> dict:
 CLOSING_LINE = "Thanks for watching the video! Please like, share and subscribe to watch more interesting videos like this."   # CLAUDE.md rule 8
 
 
-def outro_scene(job: dict) -> dict:
+def outro_scene(job: dict) -> dict:  # noqa: D103
     """The automatic last clip (rule 8): the last scene's picture again, the characters wave goodbye and the narrator says the closing line. Disable with "outro": false."""
     last = job["scenes"][-1]
     tags = [c["tag"] for c in job.get("characters", []) if c.get("name") != last.get("solo")]
@@ -42,12 +42,25 @@ def outro_scene(job: dict) -> dict:
     return {"image_prompt": last["image_prompt"], "video_prompt": vid, "narration": CLOSING_LINE}
 
 
-def full_video_prompt(sc: dict) -> str:
-    """The video prompt as submitted: the scene's video_prompt plus its narration line (the narrator is heard over the clip)."""
+AMBIENT = "No one speaks; only the soft ambient sounds of the scene."
+SHOT_TYPES = ("extreme close-up", "close-up", "close shot", "close two-shot", "medium close", "medium shot", "medium two-shot", "wide shot", "wide two-shot", "high-angle", "low-angle", "over-the-shoulder", "aerial", "top-down", "profile", "silhouette", "point-of-view")
+
+
+def shot_type(image_prompt: str) -> str:
+    head = " ".join(image_prompt.split()[:40]).lower()
+    found = [(head.index(t), -len(t), t) for t in SHOT_TYPES if t in head]
+    return min(found)[2] if found else "?"
+
+
+def full_video_prompt(sc: dict, voice: str = "own") -> str:
+    """The video prompt as submitted. voice "own" (default): the narration is spoken by the repository's own voice (Chatterbox) and mixed in afterwards, so the clip is asked for ambient sound only;
+    voice "site": the narrator line is added to the prompt and the site speaks it (slow and short of the clip: not used since 8 Dec 2026)."""
     vp = (sc.get("video_prompt") or "").strip()
     nar = (sc.get("narration") or "").strip()
-    if nar:
-        vp = f'{vp} A calm storyteller narrates in English, "{nar}"'
+    if voice == "site" and nar:
+        return f'{vp} A calm storyteller narrates in English, "{nar}"'
+    if '"' not in vp and "no one speaks" not in vp.lower():
+        vp = f"{vp} {AMBIENT}"
     return vp
 
 
@@ -73,6 +86,11 @@ def validate(job: dict) -> list[str]:
             out.append(f"character {i} needs a name and a tag (the fixed identity tag repeated word for word in every prompt)")
         elif len(c["tag"].split()) < 8:
             out.append(f"character {i}: the identity tag is too thin; give species, colours, clothes or marks (at least 8 words)")
+    voice = job.get("voice", "own")
+    if voice not in ("own", "site"):
+        out.append("voice must be own (default: the repository's own narrator voice mixed in) or site")
+    if job.get("image_type") not in (None, "human", "2d", "3d", "photorealistic", "other"):
+        out.append("image_type must be human, 2d, 3d, photorealistic or other (setting it turns Creative mode off, because Creative mode greys the image type out)")
     scenes = job.get("scenes") or []
     if n is not None and len(scenes) != n:
         out.append(f"a {job.get('length')} s video needs {n} scene(s), the job has {len(scenes)}")
@@ -100,15 +118,22 @@ def validate(job: dict) -> list[str]:
                     out.append(f"{w}: {name} contains {why}")
         if NEGATIVE.search(vp):
             out.append(f"{w}: video_prompt uses a negative list; describe the wanted end state instead")
-        fvp = full_video_prompt(sc)
-        if dialogue_words(fvp) > MAX_DIALOGUE_WORDS:
+        fvp = full_video_prompt(sc, voice)
+        if voice == "site" and dialogue_words(fvp) > MAX_DIALOGUE_WORDS:
             out.append(f"{w}: video_prompt plus narration has {dialogue_words(fvp)} spoken words, at most {MAX_DIALOGUE_WORDS} per 10 s clip")
-        if sc.get("narration") is not None and words(sc.get("narration", "")) < 8:
+        nw = words(sc.get("narration") or "")
+        if voice == "own" and sc.get("narration") is not None and not 12 <= nw <= 19:
+            out.append(f"{w}: narration has {nw} words; the narrator speaks about 2 words a second and the clip is at most 10 s: write 12-19 words so it fills the clip")
+        if voice == "site" and sc.get("narration") is not None and nw < 8:
             out.append(f"{w}: narration is too short to fill a 10 s clip (8-20 words)")
         if '"' not in fvp and "“" not in fvp and not re.search(r"no one speaks", fvp, re.I):
             out.append(f"{w}: video_prompt must have quoted dialogue or say 'No one speaks; only ...'")
         if i < len(scenes) and sc.get("transition") not in TRANSITIONS:
             out.append(f"{w}: transition into the next scene must be one of {', '.join(TRANSITIONS)}")
+    if len(scenes) >= 4:
+        types = [shot_type((sc.get("image_prompt") or "")) for sc in scenes]
+        if len(set(types)) < min(4, len(scenes)) or max(types.count(t) for t in set(types)) > max(2, len(scenes) // 3):
+            out.append(f"the scenes look alike: shot types {types}; use at least 4 different ones (wide, medium, close-up, high-angle, low-angle, over-the-shoulder, aerial, silhouette ...) and no type on more than a third of the scenes, and change the place or the light between scenes (characters stay the same, the picture must not)")
     if job.get("channel") not in (None, "main", "storybook"):
         out.append("channel must be main (CuriousLoop explainers) or storybook (StorySutra stories)")
     if job.get("privacy") not in (None, "private", "public"):

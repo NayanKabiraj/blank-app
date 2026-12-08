@@ -57,6 +57,9 @@ jobs:
       USERVE: ${{ secrets.USERVE }}          # the VideoExpress account e-mail (repository secret)
       PASSVE: ${{ secrets.PASSVE }}          # its password (repository secret); GitHub masks both in the logs
       VIDEOEXPRESS_OUT: output_videoexpress
+      HF_HOME: ${{ github.workspace }}/.cache/hf
+      HF_HUB_DISABLE_XET: '1'
+      TTS_ENGINE: chatterbox      # the narrator of every video (CLAUDE.md rule 9): strict, no other voice is ever mixed in
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -88,6 +91,23 @@ jobs:
       - name: Install ffmpeg (joins the scene clips)
         if: ${{ !inputs.dry_run }}
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Cache the Chatterbox voice model and the synthesized lines
+        if: ${{ !inputs.dry_run }}
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache/hf
+            .cache/chatterbox
+          key: chatterbox-v1-${{ github.run_id }}
+          restore-keys: chatterbox-v1-
+          save-always: true
+      - name: Install the repository packages and Chatterbox (the narrator)
+        if: ${{ !inputs.dry_run }}
+        run: |
+          pip install -q -r shorts/requirements.txt
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts==0.1.7 "setuptools<81"
+          python -c "from chatterbox.tts import ChatterboxTTS; import perth; assert perth.PerthImplicitWatermarker; print('chatterbox ok')"
       - name: Install Playwright and Chromium
         if: ${{ !inputs.dry_run }}
         run: |
@@ -105,7 +125,6 @@ jobs:
         run: |
           mkdir -p .ve_session
           if [ ! -s .ve_session/state.json ] && [ -n "$VIDEOEXPRESS_STORAGE_STATE_JSON" ]; then printf '%s' "$VIDEOEXPRESS_STORAGE_STATE_JSON" > .ve_session/state.json; fi
-          if [ "${{ inputs.publish }}" = "true" ]; then pip install -q -r shorts/requirements.txt; fi
           failed=0
           for f in output_videoexpress/jobs/*.json; do
             echo "::group::job $f"
