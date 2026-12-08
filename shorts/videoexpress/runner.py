@@ -434,6 +434,15 @@ class Runner:
             self.page.wait_for_timeout(8000 * attempt)
         else:
             self.modal_dump(f"video{i}_not_submitted")
+            self.dump(f"video{i}_not_submitted")
+            try:
+                txt = self.page.evaluate("() => document.body.innerText.replace(/\\s+/g, ' ')")
+                kw = [m for m in re.findall(r"[^.!?]{0,80}(?:limit|credit|quota|queue|wait|too many|upgrade|plan|wallet|balance|pending|try again|error|failed)[^.!?]{0,80}", txt, re.I)][:12]
+                log.error("SITE MESSAGES: %s", json.dumps(kw))
+                pend = self.page.evaluate("""async () => { try { const c = await (await fetch('/library/get_categories/4', {credentials: 'same-origin'})).json(); const v = c.data.find(x => x.name === 'my_ai_videos'); const r = await (await fetch('/api/library/get_media/4?categoryId=' + v.id + '&page=1&start=0&limit=8&query=&orderBy=id&orderDir=desc&filter=', {credentials: 'same-origin'})).json(); return (r.results || []).map(x => [x.id, x.status, x.isPending, x.datetime]); } catch (e) { return String(e); } }""")
+                log.error("LIBRARY newest: %s", json.dumps(pend))
+            except Exception as e:  # noqa: BLE001
+                log.error("diag failed: %s", e)
             raise StepError(f"scene {i}: the site did not accept the video request after 4 tries ({json.dumps(LAST_I2V)}). {self.shot('video_refused')}")
         try:
             self.set_toggle("enhance_video_prompt_toggle", True)   # owner: the enhance options stay on; the next scene tries again
