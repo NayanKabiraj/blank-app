@@ -183,7 +183,7 @@ class Runner:
         self.guard()
         if not self.present("home_ready", 15000):
             raise Blocked(f"the VideoExpress home page did not load as signed in. {self.shot('home')}")
-        if job:
+        if job and job.get("use_references"):
             self.import_media(job, workdir or OUT / "refs")
         try:
             html = self.page.evaluate("""() => { const s = [...document.querySelectorAll('span')].find(e => e.innerText.trim() === 'Create with AI'); if (!s) return 'no span'; let n = s; for (let i = 0; i < 3 && n.parentElement; i++) n = n.parentElement; return n.outerHTML.slice(0, 1200); }""")
@@ -285,19 +285,19 @@ class Runner:
         raise StepError(f"picker calibration stop (nothing chosen yet). {self.shot('picker')}")
 
     def configure(self, job: dict, workdir: Path):
-        a, b = job["characters"]
-        self.set_toggle("consistent_character_toggle", True)
-        self.page.wait_for_timeout(1500)
-        for key, c in (("reference_photo_1_button", a), ("reference_photo_2_button", b)):
-            self.upload_reference(key, self.download(c["image"], workdir / f"{c['name']}.png"))
-        self.shot("references")
-        self.modal_dump("after_references")
+        if job.get("use_references"):                            # reference photos need the media library (calibration pending); default route describes the characters in the prompts
+            a, b = job["characters"]
+            self.set_toggle("consistent_character_toggle", True)
+            self.page.wait_for_timeout(1500)
+            for key, c in (("reference_photo_1_button", a), ("reference_photo_2_button", b)):
+                self.upload_reference(key, self.download(c["image"], workdir / f"{c['name']}.png"))
         try:
-            self.page.locator("select.select-type").first.select_option("3d")      # the style the reference art matches (storybook 3D)
+            self.page.locator("select.select-type").first.select_option("3d")      # image style: 3D (storybook)
         except Exception as e:  # noqa: BLE001
             log.error("image type select failed: %s", e)
         for key, want in (("enhance_image_prompt_toggle", False), ("creative_mode_toggle", False), ("advanced_mode_toggle", False), ("public_gallery_toggle", False)):
             self.set_toggle(key, want)
+        self.shot("configured")
 
     def set_length(self, seconds: int):
         self.set_toggle("manual_length_toggle", True)
