@@ -51,9 +51,10 @@ class Runner:
                 buttons: [...document.querySelectorAll('button,[role=button]')].slice(0, 40).map(e => t(e)),
                 links: [...document.querySelectorAll('a')].slice(0, 40).map(e => t(e) + ' -> ' + (e.getAttribute('href') || '').slice(0, 60)),
                 frames: [...document.querySelectorAll('iframe')].map(e => (e.src || '').slice(0, 80)),
-                text: document.body ? document.body.innerText.replace(/\s+/g, ' ').slice(0, 700) : ''};
+                visible: [...document.querySelectorAll('body *')].filter(e => e.children.length === 0 && (e.innerText || '').trim() && e.offsetParent !== null && e.getBoundingClientRect().width > 0).slice(0, 150).map(e => e.tagName.toLowerCase() + '.' + (e.className || '').toString().slice(0, 25) + ':' + t(e)),
+                text: document.body ? document.body.innerText.replace(/\s+/g, ' ').slice(0, 1500) : ''};
             }""")
-            log.error("PAGE DUMP (%s): %s", why, json.dumps(info, ensure_ascii=False)[:6000])
+            log.error("PAGE DUMP (%s): %s", why, json.dumps(info, ensure_ascii=False)[:12000])
         except Exception as e:  # noqa: BLE001
             log.error("PAGE DUMP failed: %s", e)
 
@@ -81,6 +82,8 @@ class Runner:
 
     def click(self, key: str, **kw):
         self.find(key, **kw).click()
+        self.page.wait_for_timeout(2500)
+        self.dismiss_popups()
         self.guard()
         self.shot(key)
 
