@@ -292,16 +292,42 @@ class Runner:
             for key, c in (("reference_photo_1_button", a), ("reference_photo_2_button", b)):
                 self.upload_reference(key, self.download(c["image"], workdir / f"{c['name']}.png"))
         try:
-            self.page.locator("select.select-type").first.select_option("3d")      # image style: 3D (storybook)
+            self.page.locator("select.select-type").first.select_option("3d")      # Image Type: 3D (owner's screenshot)
         except Exception as e:  # noqa: BLE001
             log.error("image type select failed: %s", e)
-        for key, want in (("enhance_image_prompt_toggle", False), ("creative_mode_toggle", False), ("advanced_mode_toggle", False), ("public_gallery_toggle", False)):
-            self.set_toggle(key, want)
+        self.apply_form_state()
         self.shot("configured")
 
+    # The form exactly as the owner showed it (8 Dec 2026 screenshot): every box is set explicitly, never trusted to a default.
+    FORM_STATE = (
+        ("consistent_character_toggle", False),     # identity stays consistent through repeated tags in every prompt instead
+        ("creative_mode_toggle", False),
+        ("enhance_image_prompt_toggle", True),
+        ("lipsync_toggle", False),
+        ("narration_video_toggle", True),
+        ("public_gallery_toggle", True),
+        ("advanced_mode_toggle", True),             # reveals the video options below
+        ("enhance_video_prompt_toggle", False),
+        ("manual_length_toggle", True),
+    )
+
+    def apply_form_state(self, narration: bool = True):
+        for key, want in self.FORM_STATE:
+            if key == "narration_video_toggle":
+                want = narration
+            if key == "consistent_character_toggle" and not want:
+                try:
+                    self.set_toggle(key, False)
+                except Exception:  # noqa: BLE001
+                    pass
+                continue
+            self.set_toggle(key, want)
+        self.set_length(10)                          # the slider's maximum (3-10 s)
+
     def set_length(self, seconds: int):
-        self.set_toggle("manual_length_toggle", True)
-        self.page.evaluate("""(v) => { const r = document.querySelector('#opt_video_duration'); r.value = v; r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); }""", seconds)
+        """Drag the manual-length slider to `seconds` (3-10)."""
+        self.page.evaluate("""(v) => { const r = document.querySelector('#opt_video_duration'); if (!r) return; r.value = Math.min(v, r.max || v); r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); }""", seconds)
+        log.error("LENGTH slider now %s", self.page.evaluate("() => (document.querySelector('#opt_video_duration') || {}).value"))
 
     def wait_done(self, label: str, minutes: int = 25):
         """Poll for the finished state; an unknown status is checked again, never resubmitted."""
@@ -376,24 +402,26 @@ class Runner:
         raise StepError(f"only {sum(1 for fr in WS_FRAMES if fr.strip() == 'image2video')} of {count} clips finished after {minutes} min. {self.shot('timeout_clips')}")
 
     def make_scene(self, i: int, scene: dict, ratio: str):
+        from .plan import full_video_prompt
         self.set_ratio(ratio)
         self.find("image_prompt_box").fill(scene["image_prompt"])
         before = self.slide_count()
         self.click("create_image_button")                         # image-to-video route: first the still image, then the video animates it
         self.wait_image(f"image{i}", before)
         self.shot(f"image{i}_ready")
-        self.find("video_prompt_box").fill(scene["video_prompt"])
-        if i == 1:
-            try:
-                self.set_length(int(scene.get("seconds", 10)))
-            except Exception as e:  # noqa: BLE001
-                log.error("manual video length not set (calibration pending): %s", str(e)[:200])
-                self.modal_dump("length_missing")
+        self.find("video_prompt_box").fill(full_video_prompt(scene))
+        self.set_length(10)
+        LAST_I2V.clear()
         self.click("create_video_button")
-        self.shot(f"video{i}_submitted")
         self.page.wait_for_timeout(8000)
+        if LAST_I2V and not LAST_I2V.get("success"):             # e.g. Narration Video needs a chosen audio: report it, retry without it once
+            log.error("image2video refused: %s; retrying without the Narration Video box", json.dumps(LAST_I2V))
+            self.set_toggle("narration_video_toggle", False)
+            LAST_I2V.clear()
+            self.click("create_video_button")
+            self.page.wait_for_timeout(8000)
+        self.shot(f"video{i}_submitted")
         self.modal_dump(f"after_create_video_{i}")
-        self.dump(f"after_create_video_{i}")
 
     def collect_clips(self, job: dict) -> Path:
         """Wait for every scene's clip, download them from the library, join them (ffmpeg) into one video and return it."""
@@ -437,6 +465,7 @@ class Runner:
         return dest
 
 
+LAST_I2V: dict = {}           # the latest answer of /ai/api/image2video (success flag and message)
 WS_FRAMES: list = []          # text frames the site's notification socket delivered (image previews, video progress and results)
 SENSITIVE = re.compile(r"pass|token|auth|secret|cookie|csrf|session|key|otp|card", re.I)
 STATIC = re.compile(r"\.(png|jpe?g|gif|svg|webp|ico|css|woff2?|ttf|map|mp4|webm|mp3|js)(\?|$)|google|facebook|doubleclick|analytics|hotjar|sentry|clarity|onesignal|gtag", re.I)
@@ -473,7 +502,11 @@ def attach_network_log(page, store: list):
             entry["ct"] = ct[:40]
             if "json" in ct:
                 try:
-                    entry["resp"] = _redact(resp.json())
+                    body_json = resp.json()
+                    if req.url.endswith("/ai/api/image2video") and isinstance(body_json, dict):
+                        LAST_I2V.clear()
+                        LAST_I2V.update({k: body_json.get(k) for k in ("success", "message", "error")})
+                    entry["resp"] = _redact(body_json)
                 except Exception:  # noqa: BLE001
                     pass
             store.append(entry)
