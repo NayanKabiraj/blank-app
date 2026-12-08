@@ -82,7 +82,16 @@ class Runner:
         raise StepError(f"step {key!r}: no visible element for {tried}; screenshot {self.shot('fail_' + key)}")
 
     def click(self, key: str, **kw):
-        self.find(key, **kw).click()
+        el = self.find(key, **kw)
+        try:                                                    # this site reacts to real mouse events (a plain element click did nothing): hover, then click the centre
+            el.scroll_into_view_if_needed(timeout=2000)
+            b = el.bounding_box()
+            if not b:
+                raise RuntimeError("no box")
+            self.page.mouse.move(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
+            self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
+        except Exception:  # noqa: BLE001
+            el.click()
         self.page.wait_for_timeout(2500)
         self.dismiss_popups()
         self.guard()
@@ -194,7 +203,9 @@ class Runner:
         if self.present("image_to_video_option", 3000):      # owner choice: use the image-to-video option (reference photos animated), not text-to-video
             self.click("image_to_video_option")
             self.dump("after_image_to_video")
-        self.click("create_video_from_prompt")
+        self.click("create_video_from_prompt")        # the card that lists Image to Video + Consistent Character (owner: use the image-to-video option)
+        self.dump("after_create_video_from_prompt")
+        self.probe("after_create_video_from_prompt")
         self.set_ratio(ratio)
 
     def set_ratio(self, ratio: str):
