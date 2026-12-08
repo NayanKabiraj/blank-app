@@ -106,3 +106,10 @@ def test_explainer_needs_research_and_main_channel():
     assert any("main channel" in p for p in plan.validate(j))
     j["channel"] = "main"
     assert not any("research" in p or "main channel" in p for p in plan.validate(j))
+
+
+def test_runner_module_has_what_run_needs():
+    from shorts.videoexpress import runner
+    j = plan.load("shorts/videoexpress/examples/story_60s_job.json")
+    assert runner.outro_scene(j)["narration"] == plan.CLOSING_LINE
+    assert plan.dialogue_words(plan.full_video_prompt(runner.outro_scene(j))) <= plan.MAX_DIALOGUE_WORDS
