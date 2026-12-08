@@ -174,7 +174,20 @@ class Runner:
         self.guard()
         if not self.present("home_ready", 15000):
             raise Blocked(f"the VideoExpress home page did not load as signed in. {self.shot('home')}")
+        try:
+            html = self.page.evaluate("""() => { const s = [...document.querySelectorAll('span')].find(e => e.innerText.trim() === 'Create with AI'); if (!s) return 'no span'; let n = s; for (let i = 0; i < 3 && n.parentElement; i++) n = n.parentElement; return n.outerHTML.slice(0, 1200); }""")
+            log.error("CREATE_WITH_AI HTML: %s", html)
+            box = self.page.locator("span:text-is('Create with AI')").first.bounding_box()
+            log.error("CREATE_WITH_AI box: %s", box)
+        except Exception as e:  # noqa: BLE001
+            log.error("html probe failed: %s", e)
         self.click("create_with_ai")
+        try:                                                    # a real mouse click at the item's centre, in case the page listens on a parent
+            b = self.page.locator("span:text-is('Create with AI')").first.bounding_box()
+            if b:
+                self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
+        except Exception:  # noqa: BLE001
+            pass
         self.page.wait_for_timeout(3000)
         self.dump("after_create_with_ai")
         self.probe("after_create_with_ai")
