@@ -544,7 +544,50 @@ class Runner:
         if p.returncode != 0 or not final.exists():
             raise StepError("mixing the narration and music failed: " + p.stderr[-400:])
         log.error("AUDIO: %d narration lines, music %s, %.1f s", len(narr), mood if want_music else "off", total)
-        return final
+        return self.burn_text(final, job, starts, [dur(c) for c in clips])
+
+    def burn_text(self, video: Path, job: dict, starts: list[float], durs: list[float]) -> Path:
+        """Subtitles (the narration, a few words at a time, timed inside each clip) and the scene labels (quantities, heat, time) burned into the picture with ffmpeg/libass,
+        in a large high-contrast font placed for a phone screen. The AI pictures cannot spell, so everything written on the video comes from here."""
+        import subprocess
+        scenes = job.get("scenes", [])
+        narr = getattr(self, "narr", [])
+        def t(x: float) -> str:
+            h, m, sec = int(x // 3600), int(x % 3600 // 60), x % 60
+            return f"{h}:{m:02d}:{sec:05.2f}"
+        ev = []
+        for k, sc in enumerate(scenes):
+            if k >= len(starts):
+                break
+            a, b = starts[k], starts[k] + durs[k]
+            if sc.get("label"):
+                lab = sc["label"].replace("\n", "\\N")
+                ev.append(f"Dialogue: 1,{t(a + 0.2)},{t(b - 0.2)},Label,,0,0,0,,{lab}")
+            words = (sc.get("narration") or "").split()
+            if words and k < len(narr):
+                nd = narr[k][1]
+                chunks = [words[i:i + 4] for i in range(0, len(words), 4)]
+                total_chars = sum(len(" ".join(c)) for c in chunks) or 1
+                cur = a + 0.35
+                for c in chunks:
+                    d = nd * len(" ".join(c)) / total_chars
+                    ev.append(f"Dialogue: 0,{t(cur)},{t(cur + d)},Sub,,0,0,0,,{' '.join(c)}")
+                    cur += d
+        if not ev:
+            return video
+        ass = OUT / "text.ass"
+        ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
+                       "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
+                       "Style: Sub,DejaVu Sans,64,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,300,1\n"
+                       "Style: Label,DejaVu Sans,72,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,230,1\n\n"
+                       "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n" + "\n".join(ev) + "\n", encoding="utf-8")
+        out = video.with_name(video.stem + "_text.mp4")
+        p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vf", f"ass={ass}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "copy", "-movflags", "+faststart", str(out)], capture_output=True, text=True)
+        if p.returncode != 0 or not out.exists():
+            raise StepError("burning the subtitles failed: " + p.stderr[-300:])
+        out.replace(video)
+        log.error("TEXT: %d subtitle/label events burned in", len(ev))
+        return video
 
     def prepare_narration(self, job: dict, scenes: list[dict]) -> None:
         """Speak every scene's narration with the repository's own voice (shorts/tts.py, Chatterbox 'calm', CLAUDE.md rule 9; strict, no other voice) BEFORE the browser work, so each
@@ -707,6 +750,9 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
             for i, sc in enumerate(scenes, 1):
                 r.make_scene(i, sc, job["ratio"])
             if not job.get("assemble"):                          # direct route: take each finished clip from the socket's result URL
+                if job.get("recipe"):
+                    from . import recipe as R
+                    (OUT / f"{job['title'].replace(' ', '_')}_recipe.md").write_text(R.card_markdown(job["recipe"]), encoding="utf-8")
                 return r.collect_clips(job)
             r.wait_done("videos", 20)
             return r.assemble_and_export(job)

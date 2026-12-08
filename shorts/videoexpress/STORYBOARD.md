@@ -14,6 +14,14 @@ The day's 3 educational topics (`python3 -m shorts.edu plan --slots 3`, domains,
 ## Background music
 Every video gets an original background track (the repository's code-made music, `shorts/music.py`, no recordings) mixed under the narration and ducked while the narrator speaks (`ffmpeg` sidechain). Default mood: calm for stories, inspiring for explainers; the job's `music` field can be one of calm, upbeat, dramatic, inspiring, mysterious, or `false` for none.
 
+## Recipe videos (kind "recipe", channel "main"; owner request 8 Dec 2026)
+A cooking video is a job with `kind` recipe and a `recipe` block (`shorts/videoexpress/recipe.py`, example `examples/masala_omelette_recipe_job.json`): title, cuisine, servings, `prep_min`, `cook_min`, `ingredients` (name, exact `qty`, `unit`, optional `optional` / `substitute`), `steps` (text, `heat`, `minutes`, `ingredients` used) and for meat, poultry or seafood a `safety` block (`internal_temp_c` + a reliable `source`). `python3 -m shorts.videoexpress validate` checks quantities, units, that every step uses listed ingredients and every ingredient is used, that steps on heat have minutes, egg doneness, food safety and that nutrition is labelled an estimate; a recipe that cannot be validated is rejected, never published.
+- Every scene has a `label`: the quantities, heat and time written ON the picture in a large high-contrast font (the AI pictures cannot spell, so the runner burns the labels and the subtitles in with ffmpeg). Every ingredient must appear in a label, a narration line or a picture prompt.
+- The two "characters" of a recipe job are the fixed look of the place and the hero tool (for example the kitchen counter and the pan), repeated word for word in every prompt so the scene stays coherent; the same dish and stage of cooking must match across scenes. Six scenes: hook (finished dish), ingredients (top-down), preparation, mixing, cooking, plating; vary the shot types as for every job.
+- `recipe.scale_recipe(recipe, servings)` rescales quantities; `recipe.missing_ingredients(recipe, have)` is Mode B ("cook with my ingredients"): available, missing essential, missing optional and the substitutions; essentials are never added silently.
+- The recipe card (`<title>_recipe.md`) is saved next to the video (branch `videoexpress-out`) and appended to the upload description.
+- Not built yet: the Recipe Studio UI, the recipe-trend scheduler, analytics feedback, cost tracking and approval-gated multi-platform publishing (only the YouTube channel path exists).
+
 ## Prompt enhancement
 Both site options are ON: "Automatically enhance my image prompt" and "Automatically enhance my video prompt" (owner request, 8 Dec 2026). The site rewrites the prompts a little; the identity tags and the narration line must still be in the final video, so check the frames and listen to the narration before publishing.
 

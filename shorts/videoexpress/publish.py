@@ -23,9 +23,13 @@ def script_from(job: dict) -> SimpleNamespace:
     desc = (up.get("description") or "").strip()
     if DISCLOSURE.lower() not in desc.lower():
         desc = (desc + "\n\n" if desc else "") + DISCLOSURE
-    story = " ".join((sc.get("narration") or "").strip() for sc in job.get("scenes", [])).strip()
-    if story:
-        desc += "\n\nThe story: " + story
+    if job.get("recipe"):
+        from . import recipe as R
+        desc += "\n\n" + R.card_markdown(job["recipe"]).replace("# ", "", 1)
+    else:
+        story = " ".join((sc.get("narration") or "").strip() for sc in job.get("scenes", [])).strip()
+        if story:
+            desc += "\n\nThe story: " + story
     tags = list(up.get("tags") or [])
     return SimpleNamespace(title=title, description=desc, tags=tags)
 
