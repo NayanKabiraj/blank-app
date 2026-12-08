@@ -1,0 +1,70 @@
+name: VideoExpress two-character video
+
+# The workflow of the "VideoExpress Two-Character Video Agent" system prompt as a job (owner request, 8 Dec 2026; shorts/videoexpress/README.md).
+# It validates a job file (two characters, 1 or 3 scenes, image and video prompts) and, with dry_run=false, drives the owner's SIGNED-IN VideoExpress account in a browser and exports the MP4.
+# It needs the repository secret VIDEOEXPRESS_STORAGE_STATE (a Playwright session export); it never types a password and stops at login, 2FA, CAPTCHA, upgrade or purchase prompts.
+# The browser steps are UNTESTED against the live site: the first real run is a calibration run (watch the uploaded screenshots).
+on:
+  workflow_dispatch:
+    inputs:
+      job_file:
+        description: "Path of the job file in the repository (default: the example job)"
+        type: string
+        default: "shorts/videoexpress/examples/two_character_job.json"
+      job_json:
+        description: "Or the whole job JSON (overrides job_file when not empty)"
+        type: string
+        default: ""
+      dry_run:
+        description: "true = validate the job only (no browser, no account use)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: videoexpress
+  cancel-in-progress: false
+
+jobs:
+  videoexpress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      JOB_FILE: ${{ inputs.job_file }}
+      JOB_JSON: ${{ inputs.job_json }}
+      VIDEOEXPRESS_STORAGE_STATE_JSON: ${{ secrets.VIDEOEXPRESS_STORAGE_STATE }}
+      VIDEOEXPRESS_OUT: output_videoexpress
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Resolve the job
+        run: |
+          mkdir -p output_videoexpress
+          if [ -n "$JOB_JSON" ]; then printf '%s' "$JOB_JSON" > output_videoexpress/job.json; else cp "$JOB_FILE" output_videoexpress/job.json; fi
+      - name: Validate the job
+        run: python -m shorts.videoexpress validate output_videoexpress/job.json
+      - name: Install Playwright and Chromium
+        if: ${{ !inputs.dry_run }}
+        run: |
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+      - name: Run the production in the signed-in account
+        if: ${{ !inputs.dry_run }}
+        run: |
+          if [ -z "$VIDEOEXPRESS_STORAGE_STATE_JSON" ]; then echo "The secret VIDEOEXPRESS_STORAGE_STATE is not set: see shorts/videoexpress/README.md"; exit 3; fi
+          printf '%s' "$VIDEOEXPRESS_STORAGE_STATE_JSON" > output_videoexpress/state.json
+          trap 'rm -f output_videoexpress/state.json' EXIT
+          python -m shorts.videoexpress run output_videoexpress/job.json --storage-state output_videoexpress/state.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: videoexpress-output
+          path: |
+            output_videoexpress/**/*.png
+            output_videoexpress/*.mp4
+            output_videoexpress/job.json
+          if-no-files-found: ignore

@@ -1,0 +1,183 @@
+"""Playwright driver for the VideoExpress workflow (system prompt sections 1-3, 6-8). It reuses the owner's signed-in session (a Playwright storage-state file), never types a password,
+stops at login, 2FA, CAPTCHA, an upgrade or purchase prompt, and writes a screenshot after every step to output_videoexpress/shots/.
+
+UNTESTED against the live site: the locators in selectors.json are placeholders from the prompt's wording. A failing step raises StepError with the step name, what was tried and a screenshot,
+so the first run is a calibration run (dry_run=false, one 10 s job)."""
+from __future__ import annotations
+
+import json
+import logging
+import os
+import time
+import urllib.request
+from pathlib import Path
+
+log = logging.getLogger("videoexpress")
+HERE = Path(__file__).resolve().parent
+START_URL = os.environ.get("VIDEOEXPRESS_URL", "https://app.videoexpress.ai/")
+OUT = Path(os.environ.get("VIDEOEXPRESS_OUT", "output_videoexpress"))
+
+
+class StepError(RuntimeError):
+    pass
+
+
+class Blocked(RuntimeError):
+    """Needs the owner: login, 2FA, CAPTCHA, an upgrade or purchase prompt."""
+
+
+class Runner:
+    def __init__(self, page, selectors: dict):
+        self.page, self.sel, self.n = page, selectors, 0
+        (OUT / "shots").mkdir(parents=True, exist_ok=True)
+
+    def shot(self, name: str) -> str:
+        self.n += 1
+        p = OUT / "shots" / f"{self.n:02d}_{name}.png"
+        try:
+            self.page.screenshot(path=str(p), full_page=False)
+        except Exception:  # noqa: BLE001
+            pass
+        return str(p)
+
+    def present(self, key: str, timeout: int = 1500) -> bool:
+        for loc in self.sel.get(key, []):
+            try:
+                self.page.locator(loc).first.wait_for(state="visible", timeout=timeout)
+                return True
+            except Exception:  # noqa: BLE001
+                continue
+        return False
+
+    def find(self, key: str, timeout: int = 8000):
+        tried = []
+        for loc in self.sel.get(key, []):
+            tried.append(loc)
+            try:
+                el = self.page.locator(loc).first
+                el.wait_for(state="visible", timeout=timeout)
+                return el
+            except Exception:  # noqa: BLE001
+                continue
+        raise StepError(f"step {key!r}: no visible element for {tried}; screenshot {self.shot('fail_' + key)}")
+
+    def click(self, key: str, **kw):
+        self.find(key, **kw).click()
+        self.guard()
+        self.shot(key)
+
+    def guard(self):
+        """Stop the run (never work around) when the account needs the owner."""
+        if self.present("captcha", 300):
+            raise Blocked(f"CAPTCHA shown: complete it in a signed-in browser, refresh the stored session. {self.shot('captcha')}")
+        if self.present("login_page", 300):
+            raise Blocked(f"login or 2FA page shown: the stored session expired, export a fresh one. {self.shot('login')}")
+        if self.present("upgrade_prompt", 300):
+            raise Blocked(f"an upgrade or purchase prompt is showing; this workflow never buys anything. {self.shot('upgrade')}")
+
+    def set_toggle(self, key: str, want_on: bool):
+        el = self.find(key)
+        try:
+            box = el.locator("xpath=ancestor-or-self::*[self::label or self::div][.//input[@type='checkbox']][1]//input[@type='checkbox']").first
+            if box.count():
+                if box.is_checked() != want_on:
+                    box.click(force=True)
+                return
+        except Exception:  # noqa: BLE001
+            pass
+        log.warning("toggle %s: could not read its state, left unchanged (check the screenshot)", key)
+
+    def download(self, url_or_path: str, dest: Path) -> Path:
+        if os.path.exists(url_or_path):
+            return Path(url_or_path)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(url_or_path, dest)          # a public image URL given in the job
+        return dest
+
+    # ---- the production flow
+    def open_creator(self, ratio: str):
+        self.page.goto(START_URL, wait_until="domcontentloaded")
+        self.guard()
+        if not self.present("home_ready", 15000):
+            raise Blocked(f"the VideoExpress home page did not load as signed in. {self.shot('home')}")
+        self.click("create_with_ai")
+        self.click("create_video_from_prompt")
+        self.set_ratio(ratio)
+
+    def set_ratio(self, ratio: str):
+        self.click("ratio_916" if ratio == "9:16" else "ratio_169")      # re-checked before every submission: the dialog can reset to 9:16
+
+    def configure(self, job: dict, workdir: Path):
+        a, b = job["characters"]
+        self.set_toggle("consistent_character_toggle", True)
+        for key, c in (("reference_photo_1_input", a), ("reference_photo_2_input", b)):
+            path = self.download(c["image"], workdir / f"{c['name']}.png")
+            self.page.locator(self.sel[key][0]).first.set_input_files(str(path))
+        self.shot("references")
+        for key, want in (("enhance_image_prompt_toggle", False), ("creative_mode_toggle", False), ("advanced_mode_toggle", False), ("public_gallery_toggle", False)):
+            self.set_toggle(key, want)
+        self.click("length_10s")
+
+    def wait_done(self, label: str, minutes: int = 25):
+        """Poll for the finished state; an unknown status is checked again, never resubmitted."""
+        end = time.time() + minutes * 60
+        while time.time() < end:
+            self.guard()
+            if self.present("my_ai_videos", 500) or self.present("download_button", 500):
+                return
+            time.sleep(15)
+        raise StepError(f"{label}: not finished after {minutes} min. {self.shot('timeout_' + label)}")
+
+    def make_scene(self, i: int, scene: dict, ratio: str):
+        self.set_ratio(ratio)
+        self.find("image_prompt_box").fill(scene["image_prompt"])
+        self.click("create_image_button")
+        self.wait_done(f"image{i}")
+        self.set_ratio(ratio)
+        self.find("video_prompt_box").fill(scene["video_prompt"])
+        self.click("create_video_button")
+        self.shot(f"video{i}_submitted")
+
+    def assemble_and_export(self, job: dict) -> Path:
+        self.click("my_ai_videos")
+        for i in range(len(job["scenes"])):
+            cards = self.page.locator(f"text={job['title']} — S{i + 1}")
+            if cards.count() == 0:
+                raise StepError(f"scene {i + 1} clip not found by title in My AI Videos. {self.shot('missing_clip')}")
+            cards.first.click(button="right")
+            self.click("add_to_timeline")
+        self.click("auto_align")
+        self.click("save_project")
+        self.click("export_video")
+        self.click("export_mp4")
+        self.click("export_confirm")
+        self.wait_done("export", 30)
+        with self.page.expect_download(timeout=120000) as dl:
+            self.click("download_button")
+        dest = OUT / f"{job['title'].replace(' ', '_')}_{job['length']}s.mp4"
+        dl.value.save_as(str(dest))
+        if not dest.exists() or dest.stat().st_size < 10000:
+            raise StepError("the exported file is missing or empty")
+        return dest
+
+
+def run(job: dict, storage_state: str, headless: bool = True) -> Path:
+    from playwright.sync_api import sync_playwright          # imported here so validation works without Playwright
+    sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
+    OUT.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=headless)
+        ctx = browser.new_context(storage_state=storage_state, viewport={"width": 1440, "height": 900}, accept_downloads=True)
+        page = ctx.new_page()
+        r = Runner(page, sel)
+        try:
+            r.open_creator(job["ratio"])
+            r.configure(job, OUT / "refs")
+            for i, sc in enumerate(job["scenes"], 1):
+                r.make_scene(i, sc, job["ratio"])
+            r.wait_done("videos", 60)
+            return r.assemble_and_export(job)
+        finally:
+            r.shot("final")
+            ctx.close()
+            browser.close()
