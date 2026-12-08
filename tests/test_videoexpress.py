@@ -133,3 +133,56 @@ def test_runner_module_has_what_run_needs():
     j = plan.load("shorts/videoexpress/examples/story_60s_job.json")
     assert runner.outro_scene(j)["narration"] == plan.CLOSING_LINE
     assert 12 <= plan.words(runner.outro_scene(j)["narration"]) <= 19
+
+
+def _recipe():
+    return plan.load("shorts/videoexpress/examples/masala_omelette_recipe_job.json")["recipe"]
+
+
+def test_recipe_example_job_and_recipe_validate():
+    from shorts.videoexpress import recipe as R
+    assert R.validate_recipe(_recipe()) == []
+    assert plan.validate(plan.load("shorts/videoexpress/examples/masala_omelette_recipe_job.json")) == []
+
+
+def test_recipe_validation_catches_accuracy_problems():
+    from shorts.videoexpress import recipe as R
+    r = _recipe()
+    r["steps"][0]["ingredients"] = ["saffron"]
+    assert any("not in the ingredient list" in p for p in R.validate_recipe(r))
+    r = _recipe(); r["steps"][2].pop("minutes")
+    assert any("needs `minutes`" in p for p in R.validate_recipe(r))
+    r = _recipe(); r["ingredients"].append({"name": "chicken", "qty": 200, "unit": "g"})
+    probs = R.validate_recipe(r)
+    assert any("safety" in p for p in probs) and any("no step uses it" in p for p in probs)
+    r = _recipe(); r["ingredients"][0]["unit"] = "bucket"
+    assert any("unit" in p for p in R.validate_recipe(r))
+    r = _recipe(); r["nutrition"] = {"calories": 250}
+    assert any("estimate" in p for p in R.validate_recipe(r))
+
+
+def test_ingredient_scaling_rounds_sensibly():
+    from shorts.videoexpress import recipe as R
+    two = R.scale_recipe(_recipe(), 2)
+    q = {g["name"]: g["qty"] for g in two["ingredients"]}
+    assert q["eggs"] == 4 and q["turmeric"] == 0.5 and q["oil"] == 2 and two["servings"] == 2
+    three = R.scale_recipe(_recipe(), 3)
+    assert {g["name"]: g["qty"] for g in three["ingredients"]}["turmeric"] == 0.75
+
+
+def test_cook_with_my_ingredients_never_adds_essentials_silently():
+    from shorts.videoexpress import recipe as R
+    res = R.missing_ingredients(_recipe(), ["eggs", "onion", "salt", "oil"])
+    assert "tomato" in res["missing_essential"] and "green chilli" in res["missing_optional"]
+    assert res["substitutions"]["green chilli"] == "a pinch of chilli flakes"
+    assert "eggs" in res["available"]
+
+
+def test_recipe_card_and_label_requirement():
+    from shorts.videoexpress import recipe as R
+    card = R.card_markdown(_recipe())
+    assert "2 eggs" in card and "0.25 tsp turmeric" in card and "medium heat, 2 min" in card
+    j = plan.load("shorts/videoexpress/examples/masala_omelette_recipe_job.json")
+    for sc in j["scenes"]:
+        sc.pop("label", None)
+    assert any("on-screen labels" in p for p in plan.validate(j))

@@ -151,7 +151,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           shopt -s nullglob
-          files=(output_videoexpress/*_final.mp4)
+          files=(output_videoexpress/*_final.mp4 output_videoexpress/*_recipe.md)
           [ ${#files[@]} -gt 0 ] || { echo "no videos to publish"; exit 0; }
           d=$(mktemp -d); cp "${files[@]}" "$d/"
           cd "$d"; git init -q; git checkout -q -b videoexpress-out; git add .
@@ -177,6 +177,7 @@ jobs:
           name: videoexpress-output
           path: |
             output_videoexpress/**/*.png
-            output_videoexpress/*.mp4
+            output_videoexpress/*_final.mp4
+            output_videoexpress/*_recipe.md
             output_videoexpress/jobs/*.json
           if-no-files-found: ignore

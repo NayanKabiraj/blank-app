@@ -1,0 +1,174 @@
+{
+ "title": "Masala Omelette Recipe",
+ "kind": "recipe",
+ "channel": "main",
+ "domain": "Food",
+ "topic": "masala omelette (5-minute breakfast)",
+ "ratio": "9:16",
+ "length": 60,
+ "music": "upbeat",
+ "notes": "Sample recipe job for the recipe-video spec of 8 Dec 2026. Trend research was NOT run for this sample (recipe chosen by hand); the recipe is a standard home recipe, cook times are plausible, egg doneness is stated; nutrition is not claimed.",
+ "upload": {
+  "title": "Masala Omelette in 5 Minutes | Easy Breakfast Recipe",
+  "description": "A fluffy masala omelette with onion, tomato, green chilli and coriander, ready in about five minutes. Full ingredients and steps below.",
+  "tags": [
+   "masala omelette",
+   "easy breakfast",
+   "egg recipe",
+   "quick recipe",
+   "indian breakfast",
+   "omelette recipe"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Counter",
+   "tag": "a bright modern kitchen counter of white marble with a wooden chopping board and warm window light"
+  },
+  {
+   "name": "Pan",
+   "tag": "the round black non-stick frying pan with a steel handle"
+  }
+ ],
+ "recipe": {
+  "title": "Masala Omelette",
+  "description": "A fluffy, spicy two-egg omelette with onion, tomato, green chilli and coriander.",
+  "cuisine": "Indian",
+  "servings": 1,
+  "prep_min": 7,
+  "cook_min": 4,
+  "ingredients": [
+   {
+    "name": "eggs",
+    "qty": 2,
+    "unit": "pieces"
+   },
+   {
+    "name": "onion",
+    "qty": 1,
+    "unit": "piece",
+    "note": "small, finely chopped"
+   },
+   {
+    "name": "tomato",
+    "qty": 1,
+    "unit": "piece",
+    "note": "small, finely chopped"
+   },
+   {
+    "name": "green chilli",
+    "qty": 1,
+    "unit": "piece",
+    "note": "finely chopped",
+    "optional": true,
+    "substitute": "a pinch of chilli flakes"
+   },
+   {
+    "name": "coriander",
+    "qty": 1,
+    "unit": "tbsp",
+    "note": "fresh, chopped"
+   },
+   {
+    "name": "turmeric",
+    "qty": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "name": "salt",
+    "qty": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "name": "oil",
+    "qty": 1,
+    "unit": "tbsp"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Chop the onion, tomato and green chilli finely, and chop the coriander.",
+    "ingredients": [
+     "onion",
+     "tomato",
+     "green chilli",
+     "coriander"
+    ]
+   },
+   {
+    "text": "Whisk the eggs with the salt and turmeric, then stir in the chopped vegetables.",
+    "ingredients": [
+     "eggs",
+     "salt",
+     "turmeric"
+    ]
+   },
+   {
+    "text": "Heat the oil in a non-stick pan on medium heat.",
+    "heat": "medium",
+    "minutes": 1,
+    "ingredients": [
+     "oil"
+    ]
+   },
+   {
+    "text": "Pour in the egg mixture and cook until the bottom is set and golden.",
+    "heat": "medium",
+    "minutes": 2
+   },
+   {
+    "text": "Fold the omelette in half and cook until cooked through and no longer runny.",
+    "heat": "medium",
+    "minutes": 0.5
+   },
+   {
+    "text": "Slide onto a plate and serve hot with toast."
+   }
+  ],
+  "serving": "Serve hot with buttered toast and a cup of tea.",
+  "storage": "Best eaten fresh; keep any leftover in the fridge and eat within a day."
+ },
+ "scenes": [
+  {
+   "image_prompt": "A cinematic food-photography still, an extreme close-up of a golden folded masala omelette studded with red tomato, green coriander and chopped onion, resting on a white plate with steam rising, on a bright modern kitchen counter of white marble with a wooden chopping board and warm window light. Beside it, the round black non-stick frying pan with a steel handle sits softly out of focus behind the plate. Warm natural window light from the left makes the glossy surface of the omelette glow and highlights every fleck of green and red. The shallow depth of field blurs the background into creamy golden tones. The omelette fills the central area of the frame and looks fluffy, moist and appetising, with a few crisp golden edges. Rich, realistic food textures, professional food styling, no people.",
+   "video_prompt": "The extreme close-up holds on the folded omelette. Initially thin curls of steam rise slowly from the golden surface while the warm window light shifts gently across the glossy folds. A moment later a fork presses lightly into the edge and the soft inside of the omelette opens with a little steam, showing fluffy layers with bits of red tomato and green coriander. Then the camera slides slowly sideways past the plate on a bright modern kitchen counter of white marble with a wooden chopping board and warm window light and ends with the round black non-stick frying pan with a steel handle softly in the background. Gentle kitchen ambience, a faint sizzle fading away and a soft clink of the fork fill the scene.",
+   "narration": "Fluffy, spicy and ready in five minutes. This masala omelette is the easiest breakfast you will ever make.",
+   "label": "Masala Omelette\n5-minute breakfast",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A cinematic food-photography still, a top-down overhead shot of a bright modern kitchen counter of white marble with a wooden chopping board and warm window light with the ingredients for a masala omelette laid out neatly in small groups: two brown eggs, one red onion, one ripe red tomato, one green chilli, a small pile of fresh green coriander, a small bowl of yellow turmeric powder, a small bowl of salt and a small glass bottle of oil. Beside it, the round black non-stick frying pan with a steel handle rests at the top edge of the frame. Soft natural window light from the left casts gentle shadows, and every ingredient is clearly separated and easy to see, with plenty of empty marble between the groups. Rich colours, realistic textures, professional food styling.",
+   "video_prompt": "The overhead camera holds directly above a bright modern kitchen counter of white marble with a wooden chopping board and warm window light. Initially the ingredients are laid out in neat groups, and a pair of hands slides in from the bottom edge to place the two eggs down gently in the centre. A moment later the hands set the onion, tomato and green chilli beside the eggs one after another, then add the coriander, the turmeric and salt bowls, and the bottle of oil. Then the hands withdraw and the whole spread rests perfectly still. Beside it, the round black non-stick frying pan with a steel handle stays at the top edge of the frame. Quiet kitchen ambience, small soft taps of the ingredients being placed.",
+   "narration": "You need two eggs, one onion, one tomato, one green chilli, a spoon of coriander, turmeric, salt and oil.",
+   "label": "2 eggs · 1 onion · 1 tomato\n1 green chilli · 1 tbsp coriander\n¼ tsp turmeric · ¼ tsp salt · 1 tbsp oil",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A cinematic food-photography still, a high-angle medium shot looking down at a wooden chopping board on a bright modern kitchen counter of white marble with a wooden chopping board and warm window light, where a hand holding a sharp chef's knife is finely chopping a red onion into tiny even cubes. Small neat piles of diced tomato, thin rings of green chilli and chopped green coriander sit beside the onion. Beside it, the round black non-stick frying pan with a steel handle waits at the edge of the counter in the background. Warm natural window light from the left, glistening fresh vegetables, crisp knife edges and realistic wet textures, professional food styling. The knife, the onion and the neat piles stay inside the central area of the frame.",
+   "video_prompt": "The high-angle medium shot holds above the chopping board on a bright modern kitchen counter of white marble with a wooden chopping board and warm window light. Initially the knife makes quick, even, rhythmic cuts through the red onion, and tiny cubes fall away onto the wooden board. A moment later the hand pushes the onion aside with the flat of the blade and slices the ripe tomato into small neat pieces, then thin rings of green chilli. Then it scrapes the chopped coriander into a tidy green pile beside the others. Beside it, the round black non-stick frying pan with a steel handle stays out of focus at the edge of the counter. Quick knife taps on wood and a soft crunch fill the scene.",
+   "narration": "First, chop the onion, tomato and green chilli finely, and chop a tablespoon of fresh coriander.",
+   "label": "Chop finely:\nonion · tomato · green chilli · coriander",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A cinematic food-photography still, a close shot at counter height of a clear glass bowl on a bright modern kitchen counter of white marble with a wooden chopping board and warm window light holding two cracked eggs with bright orange yolks, a sprinkle of yellow turmeric and a pinch of salt on top, with a metal whisk resting in the bowl. Small bowls of diced onion, tomato, green chilli and chopped coriander wait beside it. Beside it, the round black non-stick frying pan with a steel handle sits softly out of focus behind. Warm natural window light from the left makes the yolks and the glass glow, with realistic textures and professional food styling. The bowl and the whisk stay inside the central area of the frame.",
+   "video_prompt": "The close shot holds at counter height on the glass bowl on a bright modern kitchen counter of white marble with a wooden chopping board and warm window light. Initially the whisk starts to beat the eggs and the turmeric and salt swirl in, turning the mixture a smooth sunny yellow. A moment later a hand tips in the diced onion, tomato, green chilli and coriander from the small bowls one after another, and the whisk stirs them evenly through the eggs. Then the mixture settles into a bright, speckled, glossy batter. Beside it, the round black non-stick frying pan with a steel handle remains out of focus behind the bowl. Fast soft whisking sounds and a gentle clink of glass fill the scene.",
+   "narration": "Whisk two eggs with a quarter teaspoon of salt and turmeric, then stir in all the chopped vegetables.",
+   "label": "Whisk: 2 eggs + ¼ tsp salt\n+ ¼ tsp turmeric + the chopped veg",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A cinematic food-photography still, a low-angle medium shot looking up slightly at the round black non-stick frying pan with a steel handle on a gas burner at the edge of a bright modern kitchen counter of white marble with a wooden chopping board and warm window light, with a shiny layer of hot oil and the speckled yellow egg mixture just beginning to pour in from a glass bowl held above. A blue and orange flame glows beneath the pan, and the first bubbles and wisps of steam rise at the edges. Warm natural window light from the left shines through the steam, with realistic sizzling textures and professional food styling. The pan, the pouring batter and the flame stay inside the central area of the frame.",
+   "video_prompt": "The low-angle medium shot holds beside the round black non-stick frying pan with a steel handle on the burner. Initially the speckled egg mixture pours into the hot oil in a slow glossy stream, and it spreads out into a round golden disc with a loud happy sizzle. A moment later a spatula nudges the edges toward the centre so the runny mixture flows to the pan, and tiny bubbles pop across the surface while the edges turn golden. Then the omelette sets into a firm, slightly puffed disc with flecks of red and green. Behind it, a bright modern kitchen counter of white marble with a wooden chopping board and warm window light stays softly blurred behind. Loud sizzling, bubbling and a soft spatula scrape fill the scene.",
+   "narration": "Heat one tablespoon of oil on medium flame. Pour in the eggs and cook for two minutes until set.",
+   "label": "1 tbsp oil · medium flame\ncook 2 minutes until set",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A cinematic food-photography still, a wide shot of a bright modern kitchen counter of white marble with a wooden chopping board and warm window light in soft golden morning light, where a finished folded masala omelette rests on a white plate beside two slices of golden toast, with the round black non-stick frying pan with a steel handle sitting next to the plate with a few crumbs of egg in it. Steam curls up from the omelette, a small bowl of green coriander sits at the edge and a cup of tea stands in the background. The window light is warm and gentle, the colours are rich and appetising, and the plate sits in the centre of the frame with space around it. Realistic textures, professional food styling.",
+   "video_prompt": "The wide shot holds over a bright modern kitchen counter of white marble with a wooden chopping board and warm window light in warm morning light. Initially a spatula lifts the cooked omelette in the round black non-stick frying pan with a steel handle and folds it neatly in half, and it holds its shape, golden and fluffy. A moment later the spatula slides the folded omelette onto the white plate beside the toast, and a thin curl of steam rises. Then a pinch of fresh green coriander falls onto the top and the camera pushes in slowly, ending on the plated omelette with toast. Soft kitchen ambience, a gentle scrape and a quiet plate clink fill the scene.",
+   "narration": "Fold it in half, cook thirty seconds more until cooked through, then serve hot with toast.",
+   "label": "Fold · 30 sec more · serve hot with toast"
+  }
+ ]
+}

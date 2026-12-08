@@ -138,8 +138,22 @@ def validate(job: dict) -> list[str]:
         out.append("channel must be main (CuriousLoop explainers) or storybook (StorySutra stories)")
     if job.get("privacy") not in (None, "private", "public"):
         out.append("privacy must be private or public")
-    if job.get("kind") not in (None, "story", "explainer"):
-        out.append("kind must be story (StorySutra) or explainer (CuriousLoop educational video)")
+    if job.get("kind") not in (None, "story", "explainer", "recipe"):
+        out.append("kind must be story (StorySutra), explainer (CuriousLoop educational video) or recipe (cooking video)")
+    for i, sc in enumerate(scenes, 1):
+        if sc.get("label") is not None and not 1 <= len(sc["label"]) <= 140:
+            out.append(f"scene {i}: label (the text shown on the picture) must be 1-140 characters")
+    if job.get("kind") == "recipe":
+        from . import recipe as R
+        if not job.get("recipe"):
+            out.append("a recipe video needs a `recipe` block (title, servings, prep_min, cook_min, ingredients with qty and unit, steps with heat and minutes)")
+        else:
+            out += [f"recipe: {p}" for p in R.validate_recipe(job["recipe"])]
+            out += R.coverage_problems(job)
+        if job.get("channel") not in (None, "main"):
+            out.append("recipe videos go to the main channel (CuriousLoop): set channel to main")
+        if not any(sc.get("label") for sc in scenes):
+            out.append("a recipe video needs on-screen labels (scene `label`: quantities, heat, time) because the AI pictures cannot spell")
     if job.get("kind") == "explainer":
         rs = job.get("research") or {}
         if not (rs.get("lesson") or "").strip():
