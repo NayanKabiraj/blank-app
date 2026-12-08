@@ -54,7 +54,7 @@ jobs:
         run: |
           pip install -q playwright
           python -m playwright install --with-deps chromium
-      - name: Restore the saved VideoExpress session (avoids a new sign-in every run: the site rate-limits sign-ins)
+      - name: Restore the saved VideoExpress session - avoids a new sign-in every run
         if: ${{ !inputs.dry_run }}
         uses: actions/cache/restore@v4
         with:
