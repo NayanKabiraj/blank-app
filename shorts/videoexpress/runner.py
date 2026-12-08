@@ -13,6 +13,8 @@ import time
 import urllib.request
 from pathlib import Path
 
+from .plan import full_video_prompt, outro_scene
+
 log = logging.getLogger("videoexpress")
 HERE = Path(__file__).resolve().parent
 START_URL = os.environ.get("VIDEOEXPRESS_URL", "https://app.videoexpress.ai/")
