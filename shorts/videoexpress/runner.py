@@ -175,7 +175,7 @@ class Runner:
             except Exception:  # noqa: BLE001
                 pass
 
-    def open_creator(self, ratio: str):
+    def open_creator(self, ratio: str, job: dict | None = None, workdir: Path | None = None):
         self.page.goto(START_URL, wait_until="domcontentloaded")
         if self.present("login_page", 4000):
             self.login()
@@ -183,6 +183,8 @@ class Runner:
         self.guard()
         if not self.present("home_ready", 15000):
             raise Blocked(f"the VideoExpress home page did not load as signed in. {self.shot('home')}")
+        if job:
+            self.import_media(job, workdir or OUT / "refs")
         try:
             html = self.page.evaluate("""() => { const s = [...document.querySelectorAll('span')].find(e => e.innerText.trim() === 'Create with AI'); if (!s) return 'no span'; let n = s; for (let i = 0; i < 3 && n.parentElement; i++) n = n.parentElement; return n.outerHTML.slice(0, 1200); }""")
             log.error("CREATE_WITH_AI HTML: %s", html)
@@ -249,19 +251,35 @@ class Runner:
     def set_ratio(self, ratio: str):
         self.click("ratio_916" if ratio == "9:16" else "ratio_169")      # re-checked before every submission: the dialog can reset to 9:16
 
+    def import_media(self, job: dict, workdir: Path):
+        """Put the character reference images into the account's media library (Import Media panel); the reference-photo picker only lists library files."""
+        paths = [self.download(c["image"], workdir / f"{c['name']}.png") for c in job["characters"]]
+        self.click("import_media_nav")
+        self.page.wait_for_timeout(2500)
+        files = self.page.locator("input[type=file]")
+        log.error("IMPORT file inputs: %d", files.count())
+        self.dump("import_media_panel")
+        if not files.count():
+            raise StepError(f"Import Media panel has no file input; see the dump. {self.shot('import_panel')}")
+        files.first.set_input_files([str(p) for p in paths])
+        self.page.wait_for_timeout(10000)
+        self.shot("imported")
+        self.dump("after_import")
+        self.page.keyboard.press("Escape")
+
     def upload_reference(self, key: str, path: Path):
         """The reference-photo button opens the site's media-library picker; the file goes in through its upload control."""
         self.click(key)
         self.page.wait_for_timeout(3000)
-        files = self.page.locator("input[type=file]")
-        log.error("PICKER file inputs: %d", files.count())
-        self.modal_dump("reference_picker")
+        self.click("picker_images_folder")
+        self.page.wait_for_timeout(2500)
+        try:
+            thumbs = self.page.evaluate("""() => [...document.querySelectorAll('img')].filter(e => e.offsetParent !== null).slice(0, 40).map(e => (e.alt || '') + '|' + (e.title || '') + '|' + (e.src || '').split('/').pop().slice(0, 60) + '|' + (e.parentElement.className || '').toString().slice(0, 40))""")
+            log.error("PICKER thumbs: %s", json.dumps(thumbs))
+        except Exception as e:  # noqa: BLE001
+            log.error("thumb probe failed: %s", e)
         self.dump("reference_picker")
-        if files.count():
-            files.last.set_input_files(str(path))
-            self.page.wait_for_timeout(4000)
-        else:
-            raise StepError(f"reference picker has no file input yet; see the PICKER dump. {self.shot('picker')}")
+        raise StepError(f"picker calibration stop (nothing chosen yet). {self.shot('picker')}")
 
     def configure(self, job: dict, workdir: Path):
         a, b = job["characters"]
@@ -402,7 +420,7 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
         attach_network_log(page, net)
         r = Runner(page, sel)
         try:
-            r.open_creator(job["ratio"])
+            r.open_creator(job["ratio"], job, OUT / "refs")
             if storage_state:                    # keep the signed-in session so the next run does not log in again (the site rate-limits sign-ins)
                 try:
                     ctx.storage_state(path=storage_state)
