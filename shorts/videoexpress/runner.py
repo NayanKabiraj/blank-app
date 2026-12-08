@@ -313,16 +313,21 @@ class Runner:
             time.sleep(15)
         raise StepError(f"{label}: not finished after {minutes} min. {self.shot('timeout_' + label)}")
 
-    def wait_image(self, label: str, minutes: int = 8):
-        """Wait until an image has been generated into the form's slide strip (the delete-slide button stops being hidden)."""
+    def wait_image(self, label: str, minutes: int = 6):
+        """Wait until a generated image appears in the form's slide strip; logs the strip state every minute."""
         end = time.time() + minutes * 60
+        n = 0
         while time.time() < end:
             self.guard()
             try:
-                if self.page.locator(".button-delete-slide:not(.hidden)").first.is_visible():
-                    return
+                st = self.page.evaluate("""() => { const sl = [...document.querySelectorAll('.swiper-slide')]; return {slides: sl.length, imgs: sl.filter(e => e.querySelector('img,canvas,video')).length, del_hidden: !!document.querySelector('.button-delete-slide.hidden'), srcs: sl.map(e => ((e.querySelector('img') || {}).src || '').slice(-60)).slice(0, 4)}; }""")
             except Exception:  # noqa: BLE001
-                pass
+                st = {}
+            if n % 6 == 0:
+                log.error("IMAGE WAIT %ds: %s", n * 10, json.dumps(st))
+            if st.get("imgs"):
+                return
+            n += 1
             time.sleep(10)
         self.modal_dump("image_timeout")
         raise StepError(f"{label}: no image after {minutes} min. {self.shot('timeout_' + label)}")
@@ -408,6 +413,20 @@ def attach_network_log(page, store: list):
         except Exception:  # noqa: BLE001
             pass
     page.on("response", on_response)
+
+    def on_ws(ws):
+        log.error("WS open %s", re.sub(r"[?].*", "", ws.url)[:150])
+        def frame(direction):
+            def h(payload):
+                try:
+                    txt = payload if isinstance(payload, str) else "<%d bytes>" % len(payload)
+                    log.error("WS %s %s", direction, re.sub(r"(?i)(token|pass|auth|csrf|cookie)[\"':= ]+[^\"',& ]+", r"\1=<redacted>", txt)[:400])
+                except Exception:  # noqa: BLE001
+                    pass
+            return h
+        ws.on("framereceived", frame("<-"))
+        ws.on("framesent", frame("->"))
+    page.on("websocket", on_ws)
 
 
 def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
