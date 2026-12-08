@@ -1938,5 +1938,28 @@
         "queued": false
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "niche": "Space & Universe",
+    "topic": "The giant moon is not bigger (supermoon and the moon illusion)",
+    "mood": "calm",
+    "cluster": "Moon explained",
+    "follow_ups": [
+      "Why does the Moon show one face?",
+      "How does the Moon move the tides?",
+      "What if the Moon disappeared?"
+    ],
+    "next_video": "Why does the Moon show one face?",
+    "gate_score": 78,
+    "engine": "claymation",
+    "videos": {
+      "en": {
+        "file": "2026-12-08_en.mp4",
+        "engine": "claymation",
+        "saved_to": "videos/2026-12-08/claymation_en.mp4",
+        "video_id": "FhjY-TkbCpE"
+      }
+    }
   }
 ]
