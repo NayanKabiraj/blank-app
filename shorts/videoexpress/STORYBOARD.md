@@ -6,8 +6,8 @@ Claude writes the topic and the complete storyboard (prompts + narration); the w
 ## What the pipeline does (per scene, in order)
 1. Opens **Create with AI -> Create Video From Prompt** (the image-to-video route) in the signed-in account (secrets `USERVE`, `PASSVE`; the session is cached between runs).
 2. Sets the form exactly as the owner's screenshot shows it: ratio **Vertical 9:16**, **Image Type: 3D**, Use Creative mode OFF, Automatically enhance my image prompt ON,
-   Use Consistent Character OFF, Lipsync HD Video OFF, **Narration Video ON**, Share this in the public gallery ON, **Advanced Mode ON**, Automatically enhance my video prompt OFF,
-   **Manual Video Length ON at the maximum (10 s)**. (If the site refuses a clip with the Narration Video box on, the runner logs the reason and retries that clip with the box off.)
+   Use Consistent Character OFF, Lipsync HD Video OFF, Narration Video OFF (it means "use my own audio file"; with it ON the site submitted nothing - the narrator is spoken from the video prompt instead), Share this in the public gallery ON, **Advanced Mode ON**, Automatically enhance my video prompt OFF,
+   **Manual Video Length ON at the maximum (10 s)**. (If a clip is not accepted, the runner logs the reason and retries once.)
 3. Pastes the scene's `image_prompt`, clicks **Create Image**, waits for the picture, pastes the `video_prompt` (+ the scene's narration line) and clicks **Create Video**.
 4. Waits for all clips (the site announces each finished clip on its notification socket), downloads them (`GET /library/download/<id>`), joins them in scene order with ffmpeg into one MP4,
    and publishes it to the branch `videoexpress-out` (and the workflow artifact).
