@@ -1,5 +1,5 @@
-"""Playwright driver for the VideoExpress workflow (system prompt sections 1-3, 6-8). It reuses the owner's signed-in session (a Playwright storage-state file), never types a password,
-stops at login, 2FA, CAPTCHA, an upgrade or purchase prompt, and writes a screenshot after every step to output_videoexpress/shots/.
+"""Playwright driver for the VideoExpress workflow (system prompt sections 1-3, 6-8). It signs in with the owner's e-mail and password from the repository secrets USERVE and PASSVE (or reuses a
+stored Playwright session), and stops at 2FA, CAPTCHA, an upgrade or purchase prompt, and writes a screenshot after every step to output_videoexpress/shots/.
 
 UNTESTED against the live site: the locators in selectors.json are placeholders from the prompt's wording. A failing step raises StepError with the step name, what was tried and a screenshot,
 so the first run is a calibration run (dry_run=false, one 10 s job)."""
@@ -95,8 +95,34 @@ class Runner:
         return dest
 
     # ---- the production flow
+    def login(self):
+        """Sign in with the account's e-mail and password from the environment (repository secrets USERVE and PASSVE). They are typed into the page and never logged or screenshotted
+        unmasked; 2FA or a CAPTCHA after the click stops the run (Blocked) because only the owner can complete them."""
+        user, pwd = os.environ.get("USERVE", ""), os.environ.get("PASSVE", "")
+        if not user or not pwd:
+            raise Blocked("the login page is showing and the secrets USERVE and PASSVE are not both set")
+        self.find("login_user").fill(user)
+        self.find("login_password").fill(pwd)
+        try:
+            self.page.screenshot(path=str(OUT / "shots" / "login_filled.png"), mask=[self.page.locator("input")])
+        except Exception:  # noqa: BLE001
+            pass
+        self.find("login_submit").click()
+        deadline = time.time() + 40
+        while time.time() < deadline:
+            if self.present("captcha", 300):
+                raise Blocked(f"CAPTCHA after sign-in: only the owner can complete it. {self.shot('captcha')}")
+            if self.present("two_factor", 300):
+                raise Blocked(f"a 2FA code is requested: this account needs the stored-session route instead (VIDEOEXPRESS_STORAGE_STATE). {self.shot('twofactor')}")
+            if self.present("home_ready", 500):
+                return
+            time.sleep(1)
+        raise Blocked(f"sign-in did not reach the home page (wrong e-mail or password?). {self.shot('login_failed')}")
+
     def open_creator(self, ratio: str):
         self.page.goto(START_URL, wait_until="domcontentloaded")
+        if self.present("login_page", 4000):
+            self.login()
         self.guard()
         if not self.present("home_ready", 15000):
             raise Blocked(f"the VideoExpress home page did not load as signed in. {self.shot('home')}")
@@ -161,13 +187,14 @@ class Runner:
         return dest
 
 
-def run(job: dict, storage_state: str, headless: bool = True) -> Path:
+def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
     from playwright.sync_api import sync_playwright          # imported here so validation works without Playwright
     sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
     OUT.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=headless)
-        ctx = browser.new_context(storage_state=storage_state, viewport={"width": 1440, "height": 900}, accept_downloads=True)
+        kw = {"storage_state": storage_state} if storage_state and os.path.exists(storage_state) else {}
+        ctx = browser.new_context(viewport={"width": 1440, "height": 900}, accept_downloads=True, **kw)
         page = ctx.new_page()
         r = Runner(page, sel)
         try:

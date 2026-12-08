@@ -27,8 +27,10 @@ def main() -> int:
     if a.cmd == "validate":
         print("JOB OK")
         return 0
-    if not a.storage_state or not os.path.exists(a.storage_state):
-        print("No signed-in session: set VIDEOEXPRESS_STORAGE_STATE (see shorts/videoexpress/README.md). Nothing was run.")
+    have_state = bool(a.storage_state) and os.path.exists(a.storage_state)
+    have_login = bool(os.environ.get("USERVE")) and bool(os.environ.get("PASSVE"))
+    if not have_state and not have_login:
+        print("No way to sign in: set the repository secrets USERVE and PASSVE (or VIDEOEXPRESS_STORAGE_STATE), see shorts/videoexpress/README.md. Nothing was run.")
         return 3
     from . import runner
     try:

@@ -50,3 +50,13 @@ def test_dialogue_limit_and_transition_are_checked():
 def test_music_is_off_by_default():
     j = job(); j["music"] = True
     assert any("music" in p for p in plan.validate(j))
+
+
+def test_run_refuses_without_any_way_to_sign_in(monkeypatch, capsys):
+    import sys
+    from shorts.videoexpress import __main__ as cli
+    for k in ("USERVE", "PASSVE", "VIDEOEXPRESS_STORAGE_STATE"):
+        monkeypatch.delenv(k, raising=False)
+    monkeypatch.setattr(sys, "argv", ["x", "run", str(EXAMPLE)])
+    assert cli.main() == 3
+    assert "USERVE" in capsys.readouterr().out
