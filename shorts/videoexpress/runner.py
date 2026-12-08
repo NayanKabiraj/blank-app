@@ -561,7 +561,7 @@ class Runner:
                 break
             a, b = starts[k], starts[k] + durs[k]
             if sc.get("label"):
-                lab = sc["label"].replace("\n", "\\N")
+                lab = wrap_label(sc["label"])
                 ev.append(f"Dialogue: 1,{t(a + 0.2)},{t(b - 0.2)},Label,,0,0,0,,{lab}")
             words = (sc.get("narration") or "").split()
             if words and k < len(narr):
@@ -576,10 +576,10 @@ class Runner:
         if not ev:
             return video
         ass = OUT / "text.ass"
-        ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
+        ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\n"
                        "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
                        "Style: Sub,DejaVu Sans,64,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,300,1\n"
-                       "Style: Label,DejaVu Sans,72,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,230,1\n\n"
+                       "Style: Label,DejaVu Sans,54,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,230,1\n\n"
                        "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n" + "\n".join(ev) + "\n", encoding="utf-8")
         out = video.with_name(video.stem + "_text.mp4")
         p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vf", f"ass={ass}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "copy", "-movflags", "+faststart", str(out)], capture_output=True, text=True)
@@ -636,6 +636,23 @@ class Runner:
 
 LAST_I2V: dict = {}           # the latest answer of /ai/api/image2video (success flag and message)
 WS_FRAMES: list = []          # text frames the site's notification socket delivered (image previews, video progress and results)
+def wrap_label(label: str, width: int = 26) -> str:
+    """Break an on-screen label into short lines (ASS \\N) at its ' · ' separators so a quantity is never split across lines and every line fits a phone screen."""
+    import textwrap
+    out = []
+    for line in label.split("\n"):
+        cur = ""
+        for tok in line.split(" · "):
+            cand = tok if not cur else f"{cur} · {tok}"
+            if cur and len(cand) > width:
+                out.append(cur)
+                cur = tok
+            else:
+                cur = cand
+        out += textwrap.wrap(cur, width) or [cur]
+    return "\\N".join(out)
+
+
 SENSITIVE = re.compile(r"pass|token|auth|secret|cookie|csrf|session|key|otp|card", re.I)
 STATIC = re.compile(r"\.(png|jpe?g|gif|svg|webp|ico|css|woff2?|ttf|map|mp4|webm|mp3|js)(\?|$)|google|facebook|doubleclick|analytics|hotjar|sentry|clarity|onesignal|gtag", re.I)
 
