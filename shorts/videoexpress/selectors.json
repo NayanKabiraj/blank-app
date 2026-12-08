@@ -36,34 +36,32 @@
     "xpath=(//*[contains(text(),'Reference Photo 2')]/following::input[@type='file'])[1]"
   ],
   "enhance_image_prompt_toggle": [
-    "text=Automatically enhance my image prompt"
+    "span:text-is('Automatically enhance my image prompt')"
   ],
   "creative_mode_toggle": [
-    "text=Creative mode"
+    "span:text-is('Use Creative mode')"
   ],
   "advanced_mode_toggle": [
-    "text=Advanced Mode"
+    "span:text-is('Advanced Mode')"
   ],
   "public_gallery_toggle": [
-    "text=public gallery"
+    "span:text-is('Share this in the public gallery')"
   ],
   "image_prompt_box": [
-    "textarea[placeholder*=mage]",
-    "textarea >> nth=0"
+    "#opt_prompt"
   ],
   "create_image_button": [
-    "button:has-text('Create Image')"
+    "button:visible:text-is('Create Image')"
   ],
   "video_prompt_box": [
-    "textarea[placeholder*=ideo]",
-    "textarea >> nth=-1"
+    "#opt_video_prompt"
   ],
   "length_10s": [
     "text=10s",
     "text=10 seconds"
   ],
   "create_video_button": [
-    "button:has-text('Create Video')"
+    "button:visible:text-is('Create Video')"
   ],
   "my_ai_videos": [
     "text=My AI Videos"
@@ -129,5 +127,14 @@
   "reference_photo_button": [
     "text=Reference Photo",
     "button:has-text('Reference Photo')"
+  ],
+  "reference_photo_1_button": [
+    "xpath=//button[contains(@class,'button-refere')][starts-with(normalize-space(),'Reference Photo')][not(contains(normalize-space(),'Photo 2'))]"
+  ],
+  "reference_photo_2_button": [
+    "xpath=//button[contains(@class,'button-refere')][starts-with(normalize-space(),'Reference Photo 2')]"
+  ],
+  "manual_length_toggle": [
+    "span:text-is('Manual Video Length, sec')"
   ]
 }

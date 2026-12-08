@@ -249,19 +249,31 @@ class Runner:
     def set_ratio(self, ratio: str):
         self.click("ratio_916" if ratio == "9:16" else "ratio_169")      # re-checked before every submission: the dialog can reset to 9:16
 
+    def upload_reference(self, key: str, path: Path):
+        """The reference-photo buttons open a file chooser (there is no file input in the page)."""
+        with self.page.expect_file_chooser(timeout=15000) as fc:
+            self.click(key)
+        fc.value.set_files(str(path))
+        self.page.wait_for_timeout(3000)
+
     def configure(self, job: dict, workdir: Path):
         a, b = job["characters"]
         self.set_toggle("consistent_character_toggle", True)
         self.page.wait_for_timeout(1500)
-        self.modal_dump("after_consistent_toggle")
-        self.dump("after_consistent_toggle")
-        for key, c in (("reference_photo_1_input", a), ("reference_photo_2_input", b)):
-            path = self.download(c["image"], workdir / f"{c['name']}.png")
-            self.page.locator(self.sel[key][0]).first.set_input_files(str(path))
+        for key, c in (("reference_photo_1_button", a), ("reference_photo_2_button", b)):
+            self.upload_reference(key, self.download(c["image"], workdir / f"{c['name']}.png"))
         self.shot("references")
+        self.modal_dump("after_references")
+        try:
+            self.page.locator("select.select-type").first.select_option("3d")      # the style the reference art matches (storybook 3D)
+        except Exception as e:  # noqa: BLE001
+            log.error("image type select failed: %s", e)
         for key, want in (("enhance_image_prompt_toggle", False), ("creative_mode_toggle", False), ("advanced_mode_toggle", False), ("public_gallery_toggle", False)):
             self.set_toggle(key, want)
-        self.click("length_10s")
+
+    def set_length(self, seconds: int):
+        self.set_toggle("manual_length_toggle", True)
+        self.page.evaluate("""(v) => { const r = document.querySelector('#opt_video_duration'); r.value = v; r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); }""", seconds)
 
     def wait_done(self, label: str, minutes: int = 25):
         """Poll for the finished state; an unknown status is checked again, never resubmitted."""
@@ -273,15 +285,34 @@ class Runner:
             time.sleep(15)
         raise StepError(f"{label}: not finished after {minutes} min. {self.shot('timeout_' + label)}")
 
+    def wait_image(self, label: str, minutes: int = 8):
+        """Wait until an image has been generated into the form's slide strip (the delete-slide button stops being hidden)."""
+        end = time.time() + minutes * 60
+        while time.time() < end:
+            self.guard()
+            try:
+                if self.page.locator(".button-delete-slide:not(.hidden)").first.is_visible():
+                    return
+            except Exception:  # noqa: BLE001
+                pass
+            time.sleep(10)
+        self.modal_dump("image_timeout")
+        raise StepError(f"{label}: no image after {minutes} min. {self.shot('timeout_' + label)}")
+
     def make_scene(self, i: int, scene: dict, ratio: str):
         self.set_ratio(ratio)
         self.find("image_prompt_box").fill(scene["image_prompt"])
-        self.click("create_image_button")
-        self.wait_done(f"image{i}")
-        self.set_ratio(ratio)
+        self.click("create_image_button")                         # image-to-video route: first the still image, then the video animates it
+        self.wait_image(f"image{i}")
+        self.shot(f"image{i}_ready")
         self.find("video_prompt_box").fill(scene["video_prompt"])
+        if i == 1:
+            self.set_length(int(scene.get("seconds", 10)))
         self.click("create_video_button")
         self.shot(f"video{i}_submitted")
+        self.page.wait_for_timeout(8000)
+        self.modal_dump(f"after_create_video_{i}")
+        self.dump(f"after_create_video_{i}")
 
     def assemble_and_export(self, job: dict) -> Path:
         self.click("my_ai_videos")
@@ -373,7 +404,7 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
             r.configure(job, OUT / "refs")
             for i, sc in enumerate(job["scenes"], 1):
                 r.make_scene(i, sc, job["ratio"])
-            r.wait_done("videos", 60)
+            r.wait_done("videos", 20)
             return r.assemble_and_export(job)
         finally:
             r.shot("final")
