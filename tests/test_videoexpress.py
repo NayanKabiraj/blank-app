@@ -186,3 +186,9 @@ def test_recipe_card_and_label_requirement():
     for sc in j["scenes"]:
         sc.pop("label", None)
     assert any("on-screen labels" in p for p in plan.validate(j))
+
+
+def test_label_wrapping_keeps_quantities_whole():
+    from shorts.videoexpress.runner import wrap_label
+    out = wrap_label("2 eggs · 1 onion · 1 tomato\n1 green chilli · 1 tbsp coriander").split("\\N")
+    assert all(len(line) <= 26 for line in out) and "1 tomato" in " ".join(out) and not any(line.endswith("· 1") for line in out)
