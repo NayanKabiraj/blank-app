@@ -422,6 +422,11 @@ class Runner:
                 log.error("ENHANCE VIDEO PROMPT for scene %d: %s", i, "on" if attempt <= 2 else "off")
                 break
             log.error("image2video not accepted on try %d (%s)", attempt, json.dumps(LAST_I2V))
+            try:
+                toasts = self.page.evaluate("""() => [...document.querySelectorAll('[class*=toast],[class*=alert],[class*=notif],[class*=swal],[class*=noty],[role=alert],[class*=snack],[class*=error],[class*=warning]')].filter(e => e.offsetParent !== null && (e.innerText || '').trim()).slice(0, 8).map(e => (e.className || '').toString().slice(0, 30) + ': ' + (e.innerText || '').replace(/\\s+/g, ' ').slice(0, 200))""")
+                log.error("TOASTS: %s", json.dumps(toasts))
+            except Exception:  # noqa: BLE001
+                pass
             if attempt == 2:                                     # the site ignored Create Video twice with 'enhance my video prompt' on: turn that box off for this clip and say so
                 log.error("ENHANCE VIDEO PROMPT: switching it off for scene %d because the site does not accept Create Video with it on", i)
                 self.set_toggle("enhance_video_prompt_toggle", False)
@@ -544,6 +549,16 @@ def attach_network_log(page, store: list):
         ws.on("framereceived", frame("<-"))
         ws.on("framesent", frame("->"))
     page.on("websocket", on_ws)
+
+    def on_dialog(d):
+        log.error("DIALOG (%s): %s", d.type, d.message[:400])
+        try:
+            d.accept()
+        except Exception:  # noqa: BLE001
+            pass
+    page.on("dialog", on_dialog)
+    page.on("console", lambda m: log.error("CONSOLE %s: %s", m.type, m.text[:300]) if m.type in ("error", "warning") else None)
+    page.on("pageerror", lambda e: log.error("PAGEERROR: %s", str(e)[:300]))
 
 
 def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
