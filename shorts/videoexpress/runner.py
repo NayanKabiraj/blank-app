@@ -235,10 +235,10 @@ class Runner:
         """Log the open dialog completely (text, selects with options, buttons, inputs) so the form can be filled by name."""
         try:
             info = self.page.evaluate("""() => {
-              const m = (document.querySelector('h3.bbm-modal__title') || {}).closest ? document.querySelector('h3.bbm-modal__title').closest('[class*=bbm]') || document.body : document.body;
+              const m = (() => { let n = document.querySelector('#opt_prompt'); for (let k = 0; n && k < 8 && !n.querySelector('button, [role=button]'); k++) n = n.parentElement; for (let k = 0; n && k < 3 && n.parentElement && n.parentElement !== document.body; k++) n = n.parentElement; return n || document.body; })();
               return {text: m.innerText.replace(/\\s+/g, ' ').slice(0, 2500),
                 selects: [...m.querySelectorAll('select')].map(e => ({name: e.name, opts: [...e.options].map(o => o.value + ':' + o.text.trim().slice(0, 30))})),
-                buttons: [...m.querySelectorAll('button')].map(e => (e.innerText || '').trim().slice(0, 40) + '|' + (e.className || '').toString().slice(0, 40)),
+                buttons: [...m.querySelectorAll('button,[role=button],label,.btn')].map(e => (e.innerText || '').trim().slice(0, 40) + '|' + (e.className || '').toString().slice(0, 40)),
                 files: [...m.querySelectorAll('input[type=file]')].map(e => ({name: e.name, id: e.id, accept: e.accept})),
                 inputs: [...m.querySelectorAll('input,textarea')].map(e => e.type + ':' + e.name + ':' + (e.value || '').slice(0, 20))};
             }""")
@@ -252,6 +252,9 @@ class Runner:
     def configure(self, job: dict, workdir: Path):
         a, b = job["characters"]
         self.set_toggle("consistent_character_toggle", True)
+        self.page.wait_for_timeout(1500)
+        self.modal_dump("after_consistent_toggle")
+        self.dump("after_consistent_toggle")
         for key, c in (("reference_photo_1_input", a), ("reference_photo_2_input", b)):
             path = self.download(c["image"], workdir / f"{c['name']}.png")
             self.page.locator(self.sel[key][0]).first.set_input_files(str(path))
