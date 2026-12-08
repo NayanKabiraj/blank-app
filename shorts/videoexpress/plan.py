@@ -1,0 +1,93 @@
+"""Job schema, validation and prompt lint for the VideoExpress workflow (system prompt sections 0, 4, 5, 6 and 7)."""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+RATIOS = ("9:16", "16:9")                          # never 1:1 or other ratios (section 0)
+LENGTHS = {10: 1, 30: 3}                           # seconds -> number of 10 s scenes
+TRANSITIONS = ("match_on_action", "camera_move_bridge", "exit_and_entry", "time_or_place_jump")
+IMAGE_WORDS = (100, 240)                           # the prompt asks for about 120-220 words
+VIDEO_WORDS = (70, 190)                            # about 90-170 words
+MAX_DIALOGUE_WORDS = 20                            # per 10 s clip (about 2.5 words a second)
+BOOSTERS = re.compile(r"\b(8k|4k|masterpiece|ultra[- ]?hd|highly detailed|best quality|trending on)\b", re.I)
+TIMESTAMP = re.compile(r"\b\d{1,2}:\d{2}\b|\bat \d+(\.\d+)?\s?s\b", re.I)
+LABEL = re.compile(r"^\s*(camera|audio|sound|action|shot|scene|beat)\s*[:\-]", re.I | re.M)
+BULLET = re.compile(r"^\s*([-*•]|\d+[.)])\s+", re.M)
+NEGATIVE = re.compile(r"\b(no|without|avoid|don't|do not)\b[^.]{0,40}\b(blur|extra (fingers|limbs)|distortion|artifacts|watermark|text)\b", re.I)
+DURATION = re.compile(r"\b\d+\s*(seconds?|secs?)\b|\b(720|1080|2160)p\b|\b9:16\b|\b16:9\b", re.I)
+TOOLS = re.compile(r"\b(sora|veo|kling|runway|pika|midjourney|dall-?e)\b", re.I)
+
+
+def words(text: str) -> int:
+    return len(re.findall(r"[\w'-]+", text))
+
+
+def load(path: str | Path) -> dict:
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def dialogue_words(prompt: str) -> int:
+    return sum(words(q) for q in re.findall(r"[\"“]([^\"”]+)[\"”]", prompt))
+
+
+def validate(job: dict) -> list[str]:
+    """Every problem found, as readable sentences. Empty = the job may be run."""
+    out: list[str] = []
+    if not (job.get("title") or "").strip():
+        out.append("title is required (used for the project and file names)")
+    if job.get("ratio") not in RATIOS:
+        out.append(f"ratio must be one of {', '.join(RATIOS)} (got {job.get('ratio')!r})")
+    n = LENGTHS.get(job.get("length"))
+    if n is None:
+        out.append(f"length must be 10 or 30 (seconds), got {job.get('length')!r}")
+    chars = job.get("characters") or []
+    if len(chars) != 2:
+        out.append("exactly two characters are required (image 1 = Character A, image 2 = Character B)")
+    for i, c in enumerate(chars, 1):
+        if not (c.get("name") and c.get("tag") and c.get("image")):
+            out.append(f"character {i} needs name, tag (the fixed identity tag) and image (path or URL)")
+    scenes = job.get("scenes") or []
+    if n is not None and len(scenes) != n:
+        out.append(f"a {job.get('length')} s video needs {n} scene(s), the job has {len(scenes)}")
+    for i, sc in enumerate(scenes, 1):
+        w = f"scene {i}"
+        ip, vp = (sc.get("image_prompt") or "").strip(), (sc.get("video_prompt") or "").strip()
+        if not ip or not vp:
+            out.append(f"{w}: image_prompt and video_prompt are both required")
+            continue
+        if not IMAGE_WORDS[0] <= words(ip) <= IMAGE_WORDS[1]:
+            out.append(f"{w}: image_prompt has {words(ip)} words, expected about 120-220")
+        if not VIDEO_WORDS[0] <= words(vp) <= VIDEO_WORDS[1]:
+            out.append(f"{w}: video_prompt has {words(vp)} words, expected about 90-170")
+        solo = sc.get("solo")                      # a solo beat may leave the other character out
+        for c in chars:
+            tag = c.get("tag", "")
+            if tag and c.get("name") != solo:
+                if tag not in ip:
+                    out.append(f"{w}: image_prompt must repeat {c.get('name')}'s identity tag word for word")
+                if tag not in vp:
+                    out.append(f"{w}: video_prompt must repeat {c.get('name')}'s identity tag word for word")
+        for name, p in (("image_prompt", ip), ("video_prompt", vp)):
+            for rx, why in ((BOOSTERS, "quality boosters"), (TOOLS, "other tool or model names"), (DURATION, "ratio, resolution or duration text"), (TIMESTAMP, "timestamps"), (LABEL, "labelled fields"), (BULLET, "bullet or numbered lists")):
+                if rx.search(p):
+                    out.append(f"{w}: {name} contains {why}")
+        if NEGATIVE.search(vp):
+            out.append(f"{w}: video_prompt uses a negative list; describe the wanted end state instead")
+        if dialogue_words(vp) > MAX_DIALOGUE_WORDS:
+            out.append(f"{w}: video_prompt has {dialogue_words(vp)} dialogue words, at most {MAX_DIALOGUE_WORDS} per 10 s clip")
+        if '"' not in vp and "“" not in vp and not re.search(r"no one speaks", vp, re.I):
+            out.append(f"{w}: video_prompt must have quoted dialogue or say 'No one speaks; only ...'")
+        if i < len(scenes) and sc.get("transition") not in TRANSITIONS:
+            out.append(f"{w}: transition into the next scene must be one of {', '.join(TRANSITIONS)}")
+    if job.get("music") not in (None, False, ""):
+        out.append("music is off by default (separately generated music jumps at the cuts); remove `music` or write a note in `notes` instead")
+    return out
+
+
+def summary(job: dict) -> str:
+    rows = [f"{job.get('title')} | {job.get('ratio')} | {job.get('length')} s | {len(job.get('scenes') or [])} scene(s)"]
+    for i, sc in enumerate(job.get("scenes") or [], 1):
+        rows.append(f"  scene {i}: image {words(sc.get('image_prompt', ''))} w, video {words(sc.get('video_prompt', ''))} w, transition {sc.get('transition', '-')}")
+    return "\n".join(rows)
