@@ -117,9 +117,7 @@
     "button:has-text('Login')"
   ],
   "two_factor": [
-    "text=verification code",
-    "text=two-factor",
-    "text=2FA",
-    "input[autocomplete=one-time-code]"
+    "input[autocomplete=one-time-code]",
+    "input[name*=otp i]"
   ]
 }
