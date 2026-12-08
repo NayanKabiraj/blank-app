@@ -149,5 +149,16 @@
   "import_media_item": [
     "span:text-is('Import media')",
     "text=Import media"
+  ],
+  "media_library_nav": [
+    "li.button-open-panel-medialibrary",
+    "span:text-is('Media Library')"
+  ],
+  "library_my_ai_videos": [
+    "div:text-is('My AI Videos')",
+    "text=My AI Videos"
+  ],
+  "form_close": [
+    "button:visible:text-is('Close')"
   ]
 }
