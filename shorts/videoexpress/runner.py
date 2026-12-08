@@ -249,6 +249,11 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
         r = Runner(page, sel)
         try:
             r.open_creator(job["ratio"])
+            if storage_state:                    # keep the signed-in session so the next run does not log in again (the site rate-limits sign-ins)
+                try:
+                    ctx.storage_state(path=storage_state)
+                except Exception:  # noqa: BLE001
+                    pass
             r.configure(job, OUT / "refs")
             for i, sc in enumerate(job["scenes"], 1):
                 r.make_scene(i, sc, job["ratio"])
@@ -256,5 +261,10 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
             return r.assemble_and_export(job)
         finally:
             r.shot("final")
+            if storage_state:
+                try:
+                    ctx.storage_state(path=storage_state)
+                except Exception:  # noqa: BLE001
+                    pass
             ctx.close()
             browser.close()
