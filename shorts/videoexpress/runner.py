@@ -507,6 +507,12 @@ def attach_network_log(page, store: list):
     """Record the site's own API calls (fetch/XHR, no static files) so the flow can later be replayed as direct API requests instead of clicking."""
     def on_response(resp):
         try:
+            if resp.status >= 400:                                # any failing request (images included): path only, plus the start of the answer
+                try:
+                    body = resp.text()[:200].replace("\n", " ")
+                except Exception:  # noqa: BLE001
+                    body = ""
+                log.error("HTTP %s %s %s -> %s", resp.status, resp.request.method, re.sub(r"[?].*", "", resp.url)[:200], body)
             req = resp.request
             if req.resource_type not in ("fetch", "xhr", "document") or STATIC.search(req.url) or len(store) > 400:
                 return
