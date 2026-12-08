@@ -471,3 +471,47 @@ def heart_icon(parent, scale=1.0, color=None, z=0.0):
         t = 2 * math.pi * k / 40
         pts.append((scale * 0.16 * 16 * math.sin(t) ** 3 / 16 * 1.0, scale * (13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)) / 16 * 0.6))
     return shape("heart", pts, color or PAL["terracotta"], (0, 0, z), 0.0, 0.04 * scale, parent=parent)
+
+
+def elephant(parent, scale=1.0, z=0.0):
+    """A cut-out elephant facing the camera: big ears that flap, a swinging trunk, tusks, thick legs. Returns root, head, trunk (pivot), ear_l, ear_r (pivots), eye_l, eye_r, brow_l, brow_r (pivots), body."""
+    root = empty("elephant", (0, 0, z), parent)
+    root.scale = (scale, scale, 1)
+    P = {"root": root}
+    G1, G2, PK = "#8F98B0", "#A9B1C6", "#D98B9A"
+    for sx in (-0.95, 0.95):
+        shape("leg", [(-0.5, 0.7), (0.5, 0.7), (0.55, -0.8), (-0.55, -0.8)], G1, (sx, -2.6, 0), 0.2, 0.08, parent=root, smooth=True)
+        for k in (-0.25, 0.25):
+            shape("nail", ellipse(0.16, 0.12), PAL["cream"], (sx + k, -3.35, 0), 0.23, 0.03, parent=root)
+    body = shape("body", ellipse(2.0, 1.6), G1, (0, -1.1, 0), 0.25, 0.1, parent=root, smooth=True)
+    shape("belly", ellipse(1.2, 0.9), G2, (0, -1.4, 0), 0.26, parent=root)
+    P["body"] = body
+    head = empty("head", (0, 0.35, 0), root)
+    P["head"] = head
+    ears = []
+    for sx in (-1, 1):
+        e = empty("earp", (sx * 1.05, 0.5, 0.3), head)
+        shape("ear", ellipse(1.1, 1.25), "#7B849D", (sx * 0.9, 0, 0), 0.0, 0.09, parent=e, smooth=True)
+        shape("earin", ellipse(0.75, 0.9), PK, (sx * 0.95, 0, 0.01), 0.0, parent=e)
+        ears.append(e)
+    P["ear_l"], P["ear_r"] = ears
+    shape("face", ellipse(1.25, 1.35), G1, (0, 0, 0.5), 0.0, 0.1, parent=head, smooth=True)
+    for sx in (-1, 1):
+        shape("tusk", [(-0.12, 0), (0.12, 0), (0.05, -0.9), (-0.02, -1.0)], PAL["cream"], (sx * 0.52, -0.55, 0.55), 0.0, 0.04, parent=head, rot=sx * 0.2)
+    tp = empty("trunkp", (0, -0.2, 0.6), head)
+    shape("trunk", cr([(-0.34, 0.2), (0.34, 0.2), (0.4, -1.0), (0.3, -1.9), (0.05, -2.5), (-0.2, -2.1), (-0.1, -1.4), (-0.3, -0.9)], True, 5), G1, (0, 0, 0), 0.0, 0.08, parent=tp, smooth=False)
+    for k in range(4):
+        shape("wr", [(-0.3, 0), (0.3, 0), (0.3, 0.05), (-0.3, 0.05)], G2, (0.05, -0.4 - k * 0.45, 0.01), 0.0, parent=tp)
+    P["trunk"] = tp
+    eyes, brows = [], []
+    for sx in (-1, 1):
+        ep = empty("eyep", (sx * 0.5, 0.4, 0.6), head)
+        shape("eye", ellipse(0.2, 0.17, 18), PAL["cream"], (0, 0, 0), 0.0, 0.04, parent=ep)
+        shape("iris", ellipse(0.09, 0.09, 12), PAL["ink"], (0, 0, 0.01), 0.0, parent=ep)
+        eyes.append(ep)
+        bp = empty("browp", (sx * 0.52, 0.72, 0.62), head)
+        shape("brow", [(-0.3, -0.05), (0.3, -0.05), (0.3, 0.07), (-0.3, 0.07)], "#5C657C", (0, 0, 0), 0.0, parent=bp, smooth=True)
+        brows.append(bp)
+    P["eye_l"], P["eye_r"] = eyes
+    P["brow_l"], P["brow_r"] = brows
+    return P
