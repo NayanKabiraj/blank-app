@@ -91,7 +91,7 @@ jobs:
       - name: Install Playwright and Chromium
         if: ${{ !inputs.dry_run }}
         run: |
-          pip install -q playwright
+          pip install -q playwright numpy
           python -m playwright install --with-deps chromium
       - name: Restore the saved VideoExpress session - avoids a new sign-in every run
         if: ${{ !inputs.dry_run }}
