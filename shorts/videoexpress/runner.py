@@ -205,7 +205,13 @@ class Runner:
             log.error("CARD CHAIN: %s", json.dumps(info)[:3000])
         except Exception as e:  # noqa: BLE001
             log.error("card probe failed: %s", e)
-        self.click("create_video_from_prompt")        # the card that lists Image to Video + Consistent Character (owner: use the image-to-video option)
+        # the card that lists Image to Video + Consistent Character (owner: use the image-to-video option); only a click on its lower body opens it, not the title strip
+        card = self.page.locator("xpath=//h3[normalize-space()='Create Video From Prompt']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col')][1]").first
+        card.wait_for(state="visible", timeout=8000)
+        b = card.bounding_box()
+        self.page.mouse.move(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
+        self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
+        self.page.wait_for_timeout(3000)
         self.dump("after_create_video_from_prompt")
         self.probe("after_create_video_from_prompt")
         self.set_ratio(ratio)
