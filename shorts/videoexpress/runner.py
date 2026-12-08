@@ -131,10 +131,12 @@ class Runner:
             if self.present("captcha", 300):
                 raise Blocked(f"CAPTCHA after sign-in: only the owner can complete it. {self.shot('captcha')}")
             if self.present("two_factor", 300):
+                self.dump("two_factor_detected")
                 raise Blocked(f"a 2FA code is requested: this account needs the stored-session route instead (VIDEOEXPRESS_STORAGE_STATE). {self.shot('twofactor')}")
             if self.present("home_ready", 500):
                 return
             time.sleep(1)
+        self.dump("login_failed")
         raise Blocked(f"sign-in did not reach the home page (wrong e-mail or password?). {self.shot('login_failed')}")
 
     def open_creator(self, ratio: str):
