@@ -135,7 +135,8 @@
     "xpath=//button[contains(@class,'button-refere')][starts-with(normalize-space(),'Reference Photo 2')]"
   ],
   "manual_length_toggle": [
-    "span:text-is('Manual Video Length, sec')"
+    "xpath=//span[contains(normalize-space(),'Manual Video Length')]",
+    "text=Manual Video Length"
   ],
   "import_media_nav": [
     "li.button-open-panel-import",
