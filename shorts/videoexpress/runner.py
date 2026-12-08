@@ -162,6 +162,8 @@ class Runner:
         if not self.present("home_ready", 15000):
             raise Blocked(f"the VideoExpress home page did not load as signed in. {self.shot('home')}")
         self.click("create_with_ai")
+        self.page.wait_for_timeout(3000)
+        self.dump("after_create_with_ai")
         self.click("create_video_from_prompt")
         self.set_ratio(ratio)
 
