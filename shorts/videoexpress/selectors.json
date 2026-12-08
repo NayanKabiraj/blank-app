@@ -144,5 +144,9 @@
   ],
   "picker_images_folder": [
     "div:text-is('Images')"
+  ],
+  "import_media_item": [
+    "span:text-is('Import media')",
+    "text=Import media"
   ]
 }
