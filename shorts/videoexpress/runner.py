@@ -344,12 +344,31 @@ class Runner:
         self.click("library_my_ai_videos")
         self.page.wait_for_timeout(4000)
         self.shot("library_videos")
-        info = self.page.evaluate("""() => { const out = []; document.querySelectorAll('video, video source, source, img, a[href], [data-url], [data-src], [data-video], [data-path]').forEach(e => { if (e.offsetParent === null && e.tagName !== 'SOURCE') return; const at = [...e.attributes].filter(a => /src|href|url|path|video|id|name|title/i.test(a.name)).map(a => a.name + '=' + a.value.slice(0, 110)); out.push(e.tagName.toLowerCase() + ' ' + (e.className || '').toString().slice(0, 30) + ' ' + at.join(' ')); }); return out.slice(0, 80); }""")
-        log.error("LIBRARY items: %s", json.dumps(info))
-        urls = self.page.evaluate("""() => [...document.querySelectorAll('video, video source, source')].map(e => e.currentSrc || e.src || '').filter(Boolean)""")
-        if not urls:
-            raise StepError(f"library calibration stop: no video URL read yet; see LIBRARY items. {self.shot('library_stop')}")
-        return urls[0]
+        cats = self.page.evaluate("""async () => (await (await fetch('/library/get_categories/4', {credentials: 'same-origin'})).json())""")
+        cat = next((c for c in cats.get("data", []) if "video" in str(c.get("title", "")).lower() and "ai" in str(c.get("title", "")).lower()), None)
+        log.error("LIBRARY categories: %s", json.dumps([(c.get("id"), c.get("name"), c.get("title")) for c in cats.get("data", [])]))
+        if not cat:
+            raise StepError("the My AI Videos category was not found in the library")
+        res = self.page.evaluate("""async (id) => (await (await fetch('/api/library/get_media/4?categoryId=' + id + '&page=1&start=0&limit=5&query=&orderBy=id&orderDir=desc&filter=', {credentials: 'same-origin'})).json())""", cat["id"])
+        item = (res.get("results") or [None])[0]
+        if not item:
+            raise StepError("My AI Videos is empty")
+        slim = {k: (str(v)[:120] if not isinstance(v, (dict, list)) else "<%s>" % type(v).__name__) for k, v in item.items() if k != "mediaInfo"}
+        log.error("LIBRARY item: %s", json.dumps(slim))
+        base = "https://app.videoexpress.ai"
+        fid, fname, ext = item.get("id"), item.get("fileName"), item.get("extension", "mp4")
+        cands = [f"/api/library/download/{fid}", f"/library/download/{fid}", f"/api/library/get_file/{fid}", f"/library/get_file/{fid}", f"/library/media/{fid}", f"/media/{fname}.{ext}", f"/uploads/{fname}.{ext}", f"/files/{fname}.{ext}", f"/library/file/{fname}.{ext}", f"/api/library/media/{fid}/download"]
+        for c in cands:
+            try:
+                resp = self.page.context.request.get(base + c, max_redirects=3)
+                log.error("CAND %s -> %s %s %s", c, resp.status, resp.headers.get("content-type", ""), resp.headers.get("content-length", ""))
+                if resp.status == 200 and ("video" in resp.headers.get("content-type", "") or int(resp.headers.get("content-length", "0") or 0) > 100000):
+                    dest = OUT / "library_clip.mp4"
+                    dest.write_bytes(resp.body())
+                    return str(dest)
+            except Exception as e:  # noqa: BLE001
+                log.error("CAND %s failed: %s", c, str(e)[:100])
+        raise StepError(f"library calibration stop: no download URL pattern matched yet; see LIBRARY item and CAND lines. {self.shot('library_stop')}")
 
     def wait_video(self, i: int, start: int, minutes: int = 12) -> str:
         """The socket announces a finished clip with a bare 'image2video' frame; the clip itself is then a <video> in the form. Returns its URL."""
@@ -399,6 +418,9 @@ class Runner:
         for i in range(1, len(job["scenes"]) + 1):
             url = self.wait_video(i, getattr(self, "clip_start_" + str(i), 0) or 0, 15)
             log.error("CLIP %d: %s", i, re.sub(r"[?].*", "", url))
+            if url.startswith(("/", "output")) or not url.startswith("http"):
+                out.append(Path(url))                          # already saved by clip_from_library
+                continue
             dest = OUT / f"clip{i}.mp4"
             urllib.request.urlretrieve(url, str(dest))
             out.append(dest)
