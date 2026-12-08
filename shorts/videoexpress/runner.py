@@ -332,6 +332,22 @@ class Runner:
         self.modal_dump("image_timeout")
         raise StepError(f"{label}: no image after {minutes} min. {self.shot('timeout_' + label)}")
 
+    def wait_video(self, i: int, start: int, minutes: int = 15) -> str:
+        """Wait for the socket to announce the finished clip of scene i (a .mp4 URL in a frame after `start`); returns the URL."""
+        end = time.time() + minutes * 60
+        n = 0
+        while time.time() < end:
+            self.guard()
+            for fr in WS_FRAMES[start:]:
+                m = re.search(r"https?://[^\s\"']+\.mp4[^\s\"']*", fr)
+                if m:
+                    return m.group(0)
+            if n % 6 == 0:
+                log.error("VIDEO WAIT %ds: %d new frames", n * 10, len(WS_FRAMES) - start)
+            n += 1
+            time.sleep(10)
+        raise StepError(f"video{i}: no finished clip after {minutes} min. {self.shot('timeout_video' + str(i))}")
+
     def make_scene(self, i: int, scene: dict, ratio: str):
         self.set_ratio(ratio)
         self.find("image_prompt_box").fill(scene["image_prompt"])
@@ -347,9 +363,24 @@ class Runner:
                 self.modal_dump("length_missing")
         self.click("create_video_button")
         self.shot(f"video{i}_submitted")
+        setattr(self, f"clip_start_{i}", len(WS_FRAMES))
         self.page.wait_for_timeout(8000)
         self.modal_dump(f"after_create_video_{i}")
         self.dump(f"after_create_video_{i}")
+
+    def collect_clips(self, job: dict) -> Path:
+        """Wait for each scene's clip, download it from its result URL and return the first file (a one-scene job is a finished video)."""
+        out = []
+        start = 0
+        for i in range(1, len(job["scenes"]) + 1):
+            url = self.wait_video(i, getattr(self, "clip_start_" + str(i), 0) or 0, 15)
+            log.error("CLIP %d: %s", i, re.sub(r"[?].*", "", url))
+            dest = OUT / f"clip{i}.mp4"
+            urllib.request.urlretrieve(url, str(dest))
+            out.append(dest)
+        if not out or out[0].stat().st_size < 10000:
+            raise StepError("the clip file is missing or empty")
+        return out[0]
 
     def assemble_and_export(self, job: dict) -> Path:
         self.click("my_ai_videos")
@@ -374,6 +405,7 @@ class Runner:
         return dest
 
 
+WS_FRAMES: list = []          # text frames the site's notification socket delivered (image previews, video progress and results)
 SENSITIVE = re.compile(r"pass|token|auth|secret|cookie|csrf|session|key|otp|card", re.I)
 STATIC = re.compile(r"\.(png|jpe?g|gif|svg|webp|ico|css|woff2?|ttf|map|mp4|webm|mp3|js)(\?|$)|google|facebook|doubleclick|analytics|hotjar|sentry|clarity|onesignal|gtag", re.I)
 
@@ -424,6 +456,8 @@ def attach_network_log(page, store: list):
             def h(payload):
                 try:
                     txt = payload if isinstance(payload, str) else "<%d bytes>" % len(payload)
+                    if direction == "<-" and isinstance(payload, str):
+                        WS_FRAMES.append(payload)
                     log.error("WS %s %s", direction, re.sub(r"(?i)(token|pass|auth|csrf|cookie)[\"':= ]+[^\"',& ]+", r"\1=<redacted>", txt)[:400])
                 except Exception:  # noqa: BLE001
                     pass
@@ -455,6 +489,8 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
             r.configure(job, OUT / "refs")
             for i, sc in enumerate(job["scenes"], 1):
                 r.make_scene(i, sc, job["ratio"])
+            if not job.get("assemble"):                          # direct route: take each finished clip from the socket's result URL
+                return r.collect_clips(job)
             r.wait_done("videos", 20)
             return r.assemble_and_export(job)
         finally:
