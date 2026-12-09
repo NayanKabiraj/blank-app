@@ -729,6 +729,9 @@ def attach_network_log(page, store: list):
                     entry["req"] = _redact(json.loads(body))
                 except Exception:  # noqa: BLE001
                     entry["req_form_keys"] = [p.split("=")[0] for p in body.split("&")][:30] if "=" in body and len(body) < 4000 else f"<{len(body)} bytes>"
+                    if "/ai/api/" in req.url and "=" in body:           # calibration for the direct route: the form values of the generation calls (the CSRF token cut, long text shortened)
+                        from urllib.parse import parse_qsl
+                        entry["req_form"] = {k: ("<csrf>" if "csrf" in k else v[:300]) for k, v in parse_qsl(body, keep_blank_values=True)}
             ct = resp.headers.get("content-type", "")
             entry["ct"] = ct[:40]
             if "json" in ct:
@@ -743,7 +746,7 @@ def attach_network_log(page, store: list):
                 except Exception:  # noqa: BLE001
                     pass
             store.append(entry)
-            log.error("NET %s", json.dumps(entry, ensure_ascii=False)[:1500])
+            log.error("NET %s", json.dumps(entry, ensure_ascii=False)[:4500])
         except Exception:  # noqa: BLE001
             pass
     page.on("response", on_response)
