@@ -13,7 +13,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-from .plan import full_video_prompt, outro_scene
+from .plan import full_video_prompt, outro_scene, CLOSING_LINE
 
 log = logging.getLogger("videoexpress")
 HERE = Path(__file__).resolve().parent
@@ -345,9 +345,12 @@ class Runner:
         for name, want in self.CHECKBOXES:                       # advanced mode first matters: it reveals the video options
             if name == "advanced_mode":
                 self.set_named(name, want)
+        drama = (getattr(self, "job", None) or {}).get("kind") == "drama"
         for name, want in self.CHECKBOXES:
             if name == "image_creative_mode":
                 want = creative
+            if drama and name in ("shared", "auto_enhance_prompt", "enhance_video_prompt"):
+                want = False                             # the Mini Drama playbook: the gallery box off, both enhance options off (the character lines are never rewritten)
             if name != "advanced_mode":
                 self.set_named(name, want)
         log.error("FORM CHECKBOXES: %s", json.dumps(self.checkbox_states()))
@@ -469,7 +472,10 @@ class Runner:
             raise StepError("no CSRF token on the page yet")
         itype = getattr(self, "image_type", None)
         base = {"_csrf_token": tok}
+        drama = (getattr(self, "job", None) or {}).get("kind") == "drama"
         try:
+            if drama:
+                raise StepError("drama: the image prompt is used exactly as written (enhance off)")
             enh = self.post("/ai/api/extend_prompt/image", {**base, "prompt": scene["image_prompt"], "imageType": itype or "human"}).get("prompt") or scene["image_prompt"]
         except StepError as e:
             log.error("DIRECT enhance failed (%s): the original image prompt is used", e)
@@ -481,8 +487,8 @@ class Runner:
         log.error("DIRECT image %d ready", i)
         self.page.wait_for_timeout(1500)
         vid = {**base, "type": itype or "human", "imagePrompt": enh, "prompt": full_video_prompt(scene, getattr(self, "voice", "own")), "uuid": img, "mediaId": "0", "audioMediaId": "0",
-               "isShared": "1", "aspect": ratio, "videoLength": str(int(scene.get("seconds") or 10)), "enhanceHumanFace": "0", "isTalkingVideoFromText": "0", "isNarrationVideo": "0",
-               "enhanceVideoPrompt": "1", "videoOnly": "0", "speed": "", "generatorName": "create_from_prompt", "faceImageMediaId": "0", "faceSwap": "0", "mode": ""}
+               "isShared": "0" if drama else "1", "aspect": ratio, "videoLength": str(int(scene.get("seconds") or 10)), "enhanceHumanFace": "0", "isTalkingVideoFromText": "0", "isNarrationVideo": "0",
+               "enhanceVideoPrompt": "0" if drama else "1", "videoOnly": "0", "speed": "", "generatorName": "create_from_prompt", "faceImageMediaId": "0", "faceSwap": "0", "mode": ""}
         v = self.post("/ai/api/image2video", vid)
         self.page.evaluate(self.WS_JS, [v["uuid"], 5000, "video"])   # keep a socket open for this clip: its 'image2video' frame arrives in WS_FRAMES
         log.error("DIRECT video %d submitted (length %s s)", i, vid["videoLength"])
@@ -571,6 +577,8 @@ class Runner:
         clips = self.library_clips(n)
         if len(clips) < n or any(c.stat().st_size < 10000 for c in clips):
             raise StepError("a clip file is missing or empty")
+        if job.get("kind") == "drama":
+            clips = self.trim_drama(job, clips)
         final = OUT / f"{job['title'].replace(' ', '_')}_final.mp4"
         raw = OUT / "joined_nomusic.mp4"
         if n == 1:
@@ -583,6 +591,27 @@ class Runner:
         if p.returncode != 0 or not raw.exists():
             raise StepError("joining the clips failed: " + p.stderr[-300:])
         return self.finish_audio(raw, final, job, clips)
+
+    def trim_drama(self, job: dict, clips: list[Path]) -> list[Path]:
+        """The playbook's default dead-air trim (it cannot judge motion from here): a silent 4 s clip loses its first 0.5 s and last 1.0 s (keeps 2.5 s), a 5 s clip with a line loses 0.3 s and 0.6 s
+        (keeps 4.1 s); the closing clip is kept whole. Audio and picture are cut together and re-encoded so the joins stay clean."""
+        import subprocess
+        out = []
+        for k, c in enumerate(clips):
+            sc = job["scenes"][k] if k < len(job["scenes"]) else None
+            if not sc or not sc.get("seconds") or sc.get("narration") == CLOSING_LINE:      # the closing clip is kept whole
+                out.append(c)
+                continue
+            head, tail = (0.3, 0.6) if sc.get("line") else (0.5, 1.0)
+            o = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(c)], capture_output=True, text=True).stdout.strip()
+            keep = max(1.5, float(o or 0) - head - tail)
+            dest = c.with_name(c.stem + "_trim.mp4")
+            p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{head}", "-i", str(c), "-t", f"{keep:.2f}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "aac", "-b:a", "160k", str(dest)], capture_output=True, text=True)
+            if p.returncode != 0 or not dest.exists():
+                raise StepError(f"trimming clip {k + 1} failed: " + p.stderr[-200:])
+            log.error("TRIM clip %d: %.1f s -> %.1f s", k + 1, float(o or 0), keep)
+            out.append(dest)
+        return out
 
     def finish_audio(self, raw: Path, final: Path, job: dict, clips: list[Path]) -> Path:
         """The sound of the finished video: the clips' own ambient sound (quiet), the narration (the repository's own Chatterbox voice, one line per clip, starting just after the clip starts)
@@ -599,12 +628,14 @@ class Runner:
         inputs = ["-i", str(raw)]
         parts = []
         narr = getattr(self, "narr", [])
-        if narr:
-            for k, (wav, d) in enumerate(narr):
+        narr_in = [(k, e) for k, e in enumerate(narr) if e is not None]      # a drama has a narrator line only on the closing clip
+        if narr_in:
+            for j, (k, (wav, d)) in enumerate(narr_in):
                 inputs += ["-i", str(wav)]
                 delay = int((starts[k] + 0.35) * 1000) if k < len(starts) else int(total * 1000)
-                parts.append(f"[{k + 1}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={delay}|{delay}[n{k}]")
-            parts.append("".join(f"[n{k}]" for k in range(len(narr))) + f"amix=inputs={len(narr)}:duration=longest:normalize=0,apad[nv]")
+                parts.append(f"[{j + 1}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={delay}|{delay}[n{j}]")
+            parts.append("".join(f"[n{j}]" for j in range(len(narr_in))) + f"amix=inputs={len(narr_in)}:duration=longest:normalize=0,apad[nv]")
+        narr = narr_in
         mood = job.get("music")
         want_music = mood is not False
         if want_music:
@@ -614,7 +645,7 @@ class Runner:
             inputs += ["-i", str(wav)]
             mi = len(narr) + 1
             parts.append(f"[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.20,afade=t=in:d=1.5,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[mu]")
-        parts.append("[0:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.30[amb]")
+        parts.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={1.0 if job.get('kind') == 'drama' else 0.30}[amb]")     # a drama keeps the site's own dialogue and sound at full level
         mix = ["[amb]"]
         if narr:
             parts.append("[nv]asplit=2[vo][sc]")
@@ -660,8 +691,10 @@ class Runner:
                 ev.append(f"Dialogue: 2,{t(a + 0.3)},{t(min(b - 0.2, a + 4.3))},Chapter,,0,0,0,,{sc['chapter']}")
             if sc.get("source"):
                 ev.append(f"Dialogue: 1,{t(a + 0.2)},{t(b - 0.2)},Source,,0,0,0,,{sc['source']}")
+            if sc.get("line"):                                   # a drama: the spoken line as a subtitle
+                ev.append(f"Dialogue: 0,{t(a + 0.1)},{t(b - 0.05)},Sub,,0,0,0,,{sc['line']}")
             words = (sc.get("narration") or "").split()
-            if words and k < len(narr):
+            if words and k < len(narr) and narr[k] is not None:
                 nd = narr[k][1]
                 chunks = [words[i:i + 4] for i in range(0, len(words), 4)]
                 total_chars = sum(len(" ".join(c)) for c in chunks) or 1
@@ -853,7 +886,12 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
     voice = job.get("voice", "own")
     narrator = Runner.__new__(Runner)
     narrator.narr = []
-    if voice == "own":
+    if job.get("kind") == "drama":
+        voice = "native"                                       # dialogue and sound come from the site; only the closing line is the repository's own voice
+        if job.get("outro", True):
+            narrator.prepare_narration(job, [scenes[-1]])
+            narrator.narr = [None] * (len(scenes) - 1) + narrator.narr
+    elif voice == "own":
         narrator.prepare_narration(job, scenes)               # speaks every line first, sets each clip's length
     sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
     OUT.mkdir(parents=True, exist_ok=True)

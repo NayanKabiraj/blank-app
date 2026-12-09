@@ -34,7 +34,7 @@ CLOSING_LINE = "Thanks for watching the video! Please like, share and subscribe 
 def outro_scene(job: dict) -> dict:  # noqa: D103
     """The automatic last clip (rule 8): the last scene's picture again, the characters wave goodbye and the narrator says the closing line. Disable with "outro": false."""
     last = job["scenes"][-1]
-    tags = [c["tag"] for c in job.get("characters", []) if c.get("name") != last.get("solo")]
+    tags = [c["tag"] for c in job.get("characters", []) if c.get("name") != last.get("solo")] if job.get("kind") != "drama" else []
     if not tags:                                                         # a documentary: no characters, a slow push-in on the last picture
         st = (job.get("style") or "").strip()
         vid = ("The shot holds in the same place and light as the previous scene. Initially everything is calm and the light glows a little warmer. A moment later the camera begins a slow, gentle push-in toward the horizon. "
@@ -73,8 +73,98 @@ def dialogue_words(prompt: str) -> int:
     return sum(words(q) for q in re.findall(r"[\"“]([^\"”]+)[\"”]", prompt))
 
 
+PACE_WORDS = re.compile(r"\b(slowly|gradually|lingers?|pauses?|takes a moment|contemplates?|a long beat)\b", re.I)
+DRAMA_PROMPT_WORDS = {"image": (80, 240), "video": (60, 190)}
+
+
+def validate_drama(job: dict) -> list[str]:
+    """Mini drama (kind drama): 8-30 short shots of 4 s (no dialogue) or 5 s (one short line), 9:16, native sound from the site, no narrator and no music (the closing line aside).
+    Rules follow the owner's Mini Drama playbook: hook first, one action per shot, at most one speaker and 8 words a line, a third of the shots silent, fixed character lines."""
+    out: list[str] = []
+    if not (job.get("title") or "").strip():
+        out.append("title is required")
+    if job.get("ratio") != "9:16":
+        out.append("a mini drama is vertical: ratio must be 9:16")
+    st = (job.get("style") or "").strip()
+    if len(st.split()) < 8:
+        out.append("a drama needs `style`: the style tag (8+ words) put at the start of every image and video prompt")
+    chars = job.get("characters") or []
+    if not 1 <= len(chars) <= 3:
+        out.append("a drama needs one to three characters (name + fixed identity line, pasted word for word into every image prompt where they appear)")
+    for i, c in enumerate(chars, 1):
+        if not (c.get("name") and c.get("tag")) or len(c["tag"].split()) < 8:
+            out.append(f"character {i} needs a name and an identity line of at least 8 words")
+    scenes = job.get("scenes") or []
+    if not 8 <= len(scenes) <= 30:
+        out.append(f"a drama has 8-30 shots (length / 3), the job has {len(scenes)}")
+    names = {c.get("name") for c in chars}
+    silent = 0
+    for i, sc in enumerate(scenes, 1):
+        w = f"shot {i}"
+        ip, vp = (sc.get("image_prompt") or "").strip(), (sc.get("video_prompt") or "").strip()
+        line = (sc.get("line") or "").strip()
+        if not ip or not vp:
+            out.append(f"{w}: image_prompt and video_prompt are both required")
+            continue
+        if not DRAMA_PROMPT_WORDS["image"][0] <= words(ip) <= DRAMA_PROMPT_WORDS["image"][1]:
+            out.append(f"{w}: image_prompt has {words(ip)} words, expected 80-240")
+        if not DRAMA_PROMPT_WORDS["video"][0] <= words(vp) <= DRAMA_PROMPT_WORDS["video"][1]:
+            out.append(f"{w}: video_prompt has {words(vp)} words, expected 60-190")
+        if sc.get("seconds") != (5 if line else 4):
+            out.append(f"{w}: seconds must be 5 with a line of dialogue and 4 without")
+        if st and (st not in ip or st not in vp):
+            out.append(f"{w}: the style tag must appear word for word in the image prompt and the video prompt")
+        if not vp.startswith(f"S{i:02d} —"):
+            out.append(f"{w}: the video prompt must begin with the shot tag 'S{i:02d} —'")
+        for nm in sc.get("cast") or []:
+            c = next((c for c in chars if c.get("name") == nm), None)
+            if not c:
+                out.append(f"{w}: cast member {nm!r} is not in the characters")
+            elif c["tag"] not in ip:
+                out.append(f"{w}: the image prompt must repeat {nm}'s identity line word for word")
+        if line:
+            if words(line) > 8:
+                out.append(f"{w}: the line has {words(line)} words, at most 8")
+            if f'"{line}"' not in vp:
+                out.append(f"{w}: the video prompt must contain the line in quotes: \"{line}\"")
+            if sc.get("speaker") not in names or f"Only {sc.get('speaker')} speaks" not in vp:
+                out.append(f"{w}: name one speaker from the characters and write 'Only <Name> speaks' in the video prompt")
+        else:
+            silent += 1
+            if '"' in vp:
+                out.append(f"{w}: a silent shot has no quoted dialogue")
+        for name, pr in (("image_prompt", ip), ("video_prompt", vp)):
+            for rx, why in ((BOOSTERS, "quality boosters"), (TOOLS, "other tool or model names"), (TIMESTAMP, "timestamps"), (BULLET, "bullet or numbered lists")):
+                if rx.search(pr.replace("9:16", "")):         # the style tag itself says "vertical 9:16"
+                    out.append(f"{w}: {name} contains {why}")
+        if PACE_WORDS.search(vp):
+            out.append(f"{w}: the video prompt uses a slow word (slowly, gradually, lingers, pauses ...): drama shots are fast")
+    if scenes and silent < len(scenes) * 0.2:
+        out.append("about a third of the shots should be silent (action and sound effects): fewer than 20% are")
+    types = [shot_type(sc.get("image_prompt") or "") for sc in scenes]
+    if len(scenes) >= 4 and (len(set(types)) < 4 or max(types.count(t) for t in set(types)) > max(3, len(scenes) // 3)):
+        out.append(f"the shots look alike: framings {types}; alternate at least 4 (close-up, medium shot, wide shot, extreme close-up, over-the-shoulder ...)")
+    rs = job.get("research") or {}
+    if not rs.get("claims") and job.get("facts", False):
+        out.append("a drama with real-world facts needs research.claims with statuses (rule 4)")
+    for c in rs.get("claims") or []:
+        if c.get("status") not in ("VERIFIED", "PARTIALLY VERIFIED", "UNVERIFIED", "FICTIONAL ASSUMPTION"):
+            out.append(f"research claim {c.get('text', '')[:40]!r} needs a status")
+    up = job.get("upload")
+    if up is not None:
+        if not (up.get("title") or "").strip() or len(up["title"]) > 65:
+            out.append("upload.title is required and at most 65 characters")
+        if not 5 <= len(up.get("tags") or []) <= 8:
+            out.append("upload.tags needs 5-8 tags")
+        if not (up.get("description") or "").strip():
+            out.append("upload.description is required (the story is fiction made with AI)")
+    return out
+
+
 def validate(job: dict) -> list[str]:
     """Every problem found, as readable sentences. Empty = the job may be run."""
+    if job.get("kind") == "drama":
+        return validate_drama(job)
     out: list[str] = []
     if not (job.get("title") or "").strip():
         out.append("title is required (used for the project and file names)")
@@ -146,7 +236,7 @@ def validate(job: dict) -> list[str]:
         out.append("channel must be main (CuriousLoop explainers) or storybook (StorySutra stories)")
     if job.get("privacy") not in (None, "private", "public"):
         out.append("privacy must be private or public")
-    if job.get("kind") not in (None, "story", "explainer", "recipe", "documentary"):
+    if job.get("kind") not in (None, "story", "explainer", "recipe", "documentary", "drama"):
         out.append("kind must be story (StorySutra), explainer (CuriousLoop educational video), recipe (cooking video) or documentary (long-form, landscape)")
     for i, sc in enumerate(scenes, 1):
         if sc.get("label") is not None and not 1 <= len(sc["label"]) <= 140:

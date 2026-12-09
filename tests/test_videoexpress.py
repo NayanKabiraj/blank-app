@@ -235,3 +235,22 @@ def test_documentary_outro_is_a_calm_push_in_without_waving():
     from shorts.videoexpress import runner
     o = runner.outro_scene(_doc())
     assert "wave" not in o["video_prompt"].lower() and _doc()["style"] in o["video_prompt"] and o["narration"] == plan.CLOSING_LINE
+
+
+def test_drama_example_validates_and_rules():
+    import copy, json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/supermoon_mini_drama_job.json").read_text())
+    assert plan.validate(j) == []
+    a = copy.deepcopy(j); a["scenes"][0]["line"] = "one two three four five six seven eight nine"
+    assert any("at most 8" in p for p in plan.validate(a))
+    b = copy.deepcopy(j); b["scenes"][2]["seconds"] = 4
+    assert any("seconds must be 5" in p for p in plan.validate(b))
+    c = copy.deepcopy(j); c["scenes"][1]["video_prompt"] = c["scenes"][1]["video_prompt"].replace("S02 —", "S09 —")
+    assert any("shot tag" in p for p in plan.validate(c))
+    d = copy.deepcopy(j); d["scenes"][3]["video_prompt"] += " The camera moves slowly."
+    assert any("slow word" in p for p in plan.validate(d))
+    e = copy.deepcopy(j)
+    for sc in e["scenes"]:
+        sc.pop("line", None); sc.pop("speaker", None)
+    assert any("silent" in p or "seconds must be 4" in p or "quoted" in p for p in plan.validate(e))

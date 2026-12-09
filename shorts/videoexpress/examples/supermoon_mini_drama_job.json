@@ -1,0 +1,213 @@
+{
+ "title": "The Moon Is Lying To Maya",
+ "kind": "drama",
+ "channel": "main",
+ "domain": "Astronomy and Space",
+ "topic": "Why the supermoon looks huge (it is only about 7% bigger)",
+ "ratio": "9:16",
+ "length": 45,
+ "music": false,
+ "style": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Maya",
+   "tag": "MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited"
+  },
+  {
+   "name": "Ravi",
+   "tag": "RAVI — 10, spiky black hair, big brown eyes, gap-toothed grin, green striped hoodie, orange sneakers, red kite keychain on a small grey backpack; voice: high, quick, sceptical"
+  }
+ ],
+ "notes": "Mini drama sample (9 Dec 2026), built from the researched queue item 'Why does the supermoon look huge?' (strategy/supermoon-illusion/research.md), style 3D, 15 shots, made with the owner's Mini Drama playbook (hook first, one action per shot, lines of 8 words or fewer, a third of the shots silent). Characters, dialogue and the rooftop are FICTION; the facts are the three claims below. Pea-at-arm's-length and other UNVERIFIED claims from the dossier are not used.",
+ "research": {
+  "lesson": "A supermoon is only about 7% bigger than an average full moon; the huge look near the horizon is mostly an illusion of the brain.",
+  "claims": [
+   {
+    "text": "A supermoon is up to about 7% larger than an average full moon.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://www.almanac.com/content/supermoon-moon-dates",
+     "https://science.nasa.gov/moon/full-moon/"
+    ]
+   },
+   {
+    "text": "The Moon looks bigger near the horizon because of an illusion in our perception; researchers have no single settled explanation.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://www.universetoday.com/",
+     "https://www.nationalgeographic.com/"
+    ]
+   },
+   {
+    "text": "A phone photo of the Moon shows it as a small dot against the sky compared with how large it feels.",
+    "status": "UNVERIFIED",
+    "sources": [
+     "everyday observation"
+    ]
+   },
+   {
+    "text": "Maya, Ravi, the rooftop and every line of dialogue are invented.",
+    "status": "FICTIONAL ASSUMPTION",
+    "sources": [
+     "original script"
+    ]
+   }
+  ]
+ },
+ "upload": {
+  "title": "The Moon Is Lying to Maya | Supermoon Mini Drama",
+  "description": "A fictional mini drama: Maya swears the supermoon is attacking, her little brother Ravi has the facts. The supermoon is only about 7% bigger than an average full moon; the huge look is mostly your brain. Lesson: trust measurements, not first impressions. The characters and dialogue are fiction, and the visuals and voices are AI-generated.",
+  "tags": [
+   "supermoon",
+   "moon illusion",
+   "mini drama",
+   "space explained",
+   "science for kids",
+   "3d animation"
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Close-up, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited, mouth wide open and one arm flung toward the sky, mid-gasp, eyes huge behind her glasses, centre frame, eyeline up at the Moon. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, warm orange light from the right. One pointing hand. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S01 — Maya sees the Moon. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Fast push-in. Maya whips her arm up and points at the sky, mouth wide. Immediately, within the first half-second, Maya says, shrill and thrilled: \"It's huge! The Moon is attacking!\". Only Maya speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a sharp gasp, a distant city hum. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Maya"
+   ],
+   "line": "It's huge! The Moon is attacking!",
+   "speaker": "Maya"
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Wide shot, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited RAVI — 10, spiky black hair, big brown eyes, gap-toothed grin, green striped hoodie, orange sneakers, red kite keychain on a small grey backpack; voice: high, quick, sceptical, Maya on the left pointing up and Ravi on the right with his arms crossed, both tiny against the sky, backs half turned, eyelines up at the Moon. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, a huge glowing orange full Moon rising over the skyline filling the upper half of the sky, deep orange and violet light. Two small figures, one huge Moon. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S02 — The Moon rises. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Handheld whip pan up from the rooftop to the sky. the huge Moon heaves up over the skyline while Maya jumps and Ravi stays still. No one speaks. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a rising low hum, a passing siren. No music. No subtitles. No on-screen text.",
+   "seconds": 4,
+   "cast": [
+    "Maya",
+    "Ravi"
+   ]
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Medium shot, vertical 9:16 composition. RAVI — 10, spiky black hair, big brown eyes, gap-toothed grin, green striped hoodie, orange sneakers, red kite keychain on a small grey backpack; voice: high, quick, sceptical, arms crossed, eyes squinting at the sky, one eyebrow raised, centre frame, eyeline up and left. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, orange rim light from the left. One small backpack. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S03 — Ravi doesn't buy it. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Locked camera, quick snap zoom. Ravi rolls his eyes and shakes his head. Immediately, within the first half-second, Ravi says, flat and dry: \"It's the same Moon, Maya.\". Only Ravi speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a short scoff, a breeze. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Ravi"
+   ],
+   "line": "It's the same Moon, Maya.",
+   "speaker": "Ravi"
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Extreme close-up, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited, eyes wide, her round glasses reflecting the huge orange Moon, centre frame, eyeline straight up. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, warm orange glow on her face. One pair of glasses, one reflected Moon. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S04 — Maya's glasses glow. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Snap zoom into her glasses. the reflected Moon in her glasses swells and her eyes flick wide. No one speaks. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a gasp, a low hum. No music. No subtitles. No on-screen text.",
+   "seconds": 4,
+   "cast": [
+    "Maya"
+   ]
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Over-the-shoulder, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited RAVI — 10, spiky black hair, big brown eyes, gap-toothed grin, green striped hoodie, orange sneakers, red kite keychain on a small grey backpack; voice: high, quick, sceptical, Maya's shoulder in the foreground left, Ravi facing the camera on the right holding up a glowing phone, eyeline to Maya. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, cool blue phone light mixing with orange moonlight. One phone showing a glowing screen. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S05 — Ravi checks facts. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Handheld push past Maya's shoulder. Ravi jabs the phone toward Maya's face. Immediately, within the first half-second, Ravi says, blunt and fast: \"My phone says seven percent bigger.\". Only Ravi speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a phone beep, a breeze. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Maya",
+    "Ravi"
+   ],
+   "line": "My phone says seven percent bigger.",
+   "speaker": "Ravi"
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Close-up, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited, eyebrows shot up, hands pressed to her cheeks, centre frame, eyeline to the right at Ravi. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, orange rim light from the right. Two hands on her cheeks. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S06 — Maya refuses. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Fast push-in. Maya slaps her cheeks and leans toward the camera. Immediately, within the first half-second, Maya says, outraged: \"Seven? It looks seventy!\". Only Maya speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a slap, a gasp. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Maya"
+   ],
+   "line": "Seven? It looks seventy!",
+   "speaker": "Maya"
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Medium shot, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited RAVI — 10, spiky black hair, big brown eyes, gap-toothed grin, green striped hoodie, orange sneakers, red kite keychain on a small grey backpack; voice: high, quick, sceptical, Ravi snatching the phone from Maya's hand and swinging it up toward the sky, Maya lunging after him, both mid-motion, centre frame. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, orange light from behind. One phone, caught mid-air. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S07 — Ravi grabs the phone. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Handheld follow. Ravi yanks the phone away, aims it at the Moon and taps the screen. No one speaks. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a shutter click, running footsteps. No music. No subtitles. No on-screen text.",
+   "seconds": 4,
+   "cast": [
+    "Maya",
+    "Ravi"
+   ]
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Extreme close-up, vertical 9:16 composition. , a phone screen filling the frame showing a wide night photo where the Moon is only a tiny white dot above a dark skyline. Held up in a hand against the dusk sky on a rooftop, cool blue glow from the screen. One phone, one tiny dot of Moon. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S08 — The photo shows the truth. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Snap zoom onto the phone screen. the tiny white dot of the Moon blinks on the screen as a small hand taps it. No one speaks. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a camera click, a soft ping. No music. No subtitles. No on-screen text.",
+   "seconds": 4,
+   "cast": []
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Close-up, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited, mouth open in shock, eyes darting between the phone and the sky, one hand on her silver necklace, centre frame. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, orange and blue light on her face. One necklace, one hand. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S09 — Maya realises. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Fast push-in. Maya claps a hand to her necklace and her glasses slide down her nose. Immediately, within the first half-second, Maya says, stunned and loud: \"My eyes lied to me?!\". Only Maya speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a gasp, a breeze. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Maya"
+   ],
+   "line": "My eyes lied to me?!",
+   "speaker": "Maya"
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Wide shot, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited RAVI — 10, spiky black hair, big brown eyes, gap-toothed grin, green striped hoodie, orange sneakers, red kite keychain on a small grey backpack; voice: high, quick, sceptical, Ravi on the right pointing to the horizon then high above, Maya on the left following his finger with her whole head, both small in the frame. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, the huge Moon low over the skyline, violet sky overhead. One pointing finger, one Moon. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S10 — Ravi explains. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Whip pan between the horizon and the sky. Ravi swings his pointing arm from the horizon up to the sky and shrugs. Immediately, within the first half-second, Ravi says, matter-of-fact: \"Nobody knows exactly why.\". Only Ravi speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a whoosh, a breeze. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Maya",
+    "Ravi"
+   ],
+   "line": "Nobody knows exactly why.",
+   "speaker": "Ravi"
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Medium shot, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited, clutching her silver necklace with both hands, eyes narrowed in thought, centre frame, eyeline up at the Moon. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, orange rim light from the right. One necklace, two hands. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S11 — Maya cracks it. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Snap zoom in. Maya whirls toward the camera and jabs a finger at her own forehead. Immediately, within the first half-second, Maya says, triumphant: \"Your brain zooms in. For free.\". Only Maya speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a quick breath, a distant city hum. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Maya"
+   ],
+   "line": "Your brain zooms in. For free.",
+   "speaker": "Maya"
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Low-angle shot, vertical 9:16 composition. RAVI — 10, spiky black hair, big brown eyes, gap-toothed grin, green striped hoodie, orange sneakers, red kite keychain on a small grey backpack; voice: high, quick, sceptical, fists on his hips in a hero stance, gap-toothed grin, the huge Moon glowing behind his head, centre frame, eyeline to camera. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, strong orange backlight and rim light. One backpack, one Moon. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S12 — Ravi owns it. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Fast tilt up from his sneakers to his grin. Ravi thrusts his chest out and grins at the camera. Immediately, within the first half-second, Ravi says, smug and proud: \"Supermoons are real. Just small.\". Only Ravi speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a heroic whoosh, a breeze. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Ravi"
+   ],
+   "line": "Supermoons are real. Just small.",
+   "speaker": "Ravi"
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Over-the-shoulder, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited, Maya's shoulder in the foreground right, her face half turned toward the huge glowing Moon in the distance, squinting hard. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, orange moonlight on the skyline. One shoulder, one huge Moon. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S13 — The Moon fights back. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Handheld creep over her shoulder. the Moon swells in the sky and Maya's mouth drops open. No one speaks. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a rising low hum, a heartbeat thump. No music. No subtitles. No on-screen text.",
+   "seconds": 4,
+   "cast": [
+    "Maya"
+   ]
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Close-up, vertical 9:16 composition. MAYA — 26, round face, warm brown skin, dark curly hair in a high bun, round gold glasses, mustard yellow raincoat over a navy tee, small silver crescent-moon necklace; voice: bright, fast, excited, eyes wide, brow furrowed, glasses glinting with the Moon, centre frame, eyeline up. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, orange glow on her face. One pair of glasses. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S14 — Maya can't help it. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Fast snap push-in. Maya's eyes widen as she stares at the sky. Immediately, within the first half-second, Maya says, whispered and awed: \"It still looks huge.\". Only Maya speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a quick gasp, a low hum. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Maya"
+   ],
+   "line": "It still looks huge.",
+   "speaker": "Maya"
+  },
+  {
+   "image_prompt": "Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Extreme close-up, vertical 9:16 composition. RAVI — 10, spiky black hair, big brown eyes, gap-toothed grin, green striped hoodie, orange sneakers, red kite keychain on a small grey backpack; voice: high, quick, sceptical, gap-toothed grin filling the frame, the huge Moon reflected in both eyes, centre frame, eyeline to camera. A city rooftop at dusk with string lights, a water tank and a low brick wall, the skyline glowing below, warm orange light. One grin. Dynamic composition, subject fills the frame.",
+   "video_prompt": "S15 — Ravi wins. Stylized 3D animated feature-film look, soft rounded character design, big expressive eyes, smooth subsurface skin, rich cinematic lighting with rim light, vertical 9:16. Motion starts on the very first frame: no static opening, no fade-in. Snap zoom to his eyes. Ravi winks at the camera and the Moon sparkles in his eye. Immediately, within the first half-second, Ravi says, cheeky: \"Told you. Brains are weird.\". Only Ravi speaks; everyone else keeps their mouth closed. The action completes by second 3 and the clip ends on it, with no lingering hold, no slow motion and no settling camera. Keep faces, hair, outfits and props identical to the start image. Sound: a bright ding, a breeze. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Ravi"
+   ],
+   "line": "Told you. Brains are weird.",
+   "speaker": "Ravi"
+  }
+ ]
+}
