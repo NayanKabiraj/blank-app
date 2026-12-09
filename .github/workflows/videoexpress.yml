@@ -132,9 +132,15 @@ jobs:
             if python -m shorts.videoexpress run "$f" --storage-state .ve_session/state.json 2>&1 | tee output_videoexpress/last.log; then :; fi
             video=$(grep -o 'EXPORTED: .*' output_videoexpress/last.log | tail -1 | sed 's/^EXPORTED: //')
             if [ -z "$video" ] || [ ! -s "$video" ]; then echo "::error::job $f produced no video"; failed=1; echo "::endgroup::"; continue; fi
+            python -m shorts.videoexpress.qa "$video" output_videoexpress/qa || echo "::warning::no QA sheet for $video"
             if [ "${{ inputs.publish }}" = "true" ]; then
               ch=""; if [ -n "$IN_CHANNEL" ]; then ch="--channel $IN_CHANNEL"; fi
-              python -m shorts.videoexpress.publish --video "$video" --job "$f" $ch || failed=1
+              if python -m shorts.videoexpress.publish --video "$video" --job "$f" $ch; then
+                rm -f "$video" "${video%.mp4}.thumb.jpg"        # published (or queued for upload): the video is not kept anywhere in the repository
+                echo "deleted $video after publishing"
+              else
+                failed=1
+              fi
             fi
             echo "::endgroup::"
           done
@@ -145,19 +151,19 @@ jobs:
         with:
           path: .ve_session
           key: videoexpress-session-${{ github.run_id }}
-      - name: Publish the finished videos to the side branch videoexpress-out
+      - name: Keep the QA sheets (and unpublished samples) on the side branch videoexpress-out
         if: ${{ always() && !inputs.dry_run }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           shopt -s nullglob
-          files=(output_videoexpress/*_final.mp4 output_videoexpress/*_recipe.md)
-          [ ${#files[@]} -gt 0 ] || { echo "no videos to publish"; exit 0; }
+          files=(output_videoexpress/qa/* output_videoexpress/*_recipe.md output_videoexpress/*_final.mp4)   # published videos were deleted above: only QA sheets, recipe cards and videos NOT published (samples) remain
+          [ ${#files[@]} -gt 0 ] || { echo "nothing to keep"; exit 0; }
           d=$(mktemp -d); cp "${files[@]}" "$d/"
           cd "$d"; git init -q; git checkout -q -b videoexpress-out; git add .
           git -c user.name=videoexpress -c user.email=videoexpress@users.noreply.github.com commit -q -m "VideoExpress output of run ${{ github.run_id }}"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" videoexpress-out
-          echo "published ${#files[@]} video(s) to branch videoexpress-out"
+          echo "kept ${#files[@]} file(s) on branch videoexpress-out"
       - name: Save the upload record
         if: ${{ always() && !inputs.dry_run && inputs.publish }}
         run: |
@@ -175,9 +181,11 @@ jobs:
         if: always()
         with:
           name: videoexpress-output
+          retention-days: 1
           path: |
             output_videoexpress/**/*.png
             output_videoexpress/*_final.mp4
+            output_videoexpress/qa/*
             output_videoexpress/*_recipe.md
             output_videoexpress/jobs/*.json
           if-no-files-found: ignore
