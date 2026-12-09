@@ -187,44 +187,48 @@ class Runner:
             raise Blocked(f"the VideoExpress home page did not load as signed in. {self.shot('home')}")
         if job and job.get("use_references"):
             self.import_media(job, workdir or OUT / "refs")
-        try:
-            html = self.page.evaluate("""() => { const s = [...document.querySelectorAll('span')].find(e => e.innerText.trim() === 'Create with AI'); if (!s) return 'no span'; let n = s; for (let i = 0; i < 3 && n.parentElement; i++) n = n.parentElement; return n.outerHTML.slice(0, 1200); }""")
-            log.error("CREATE_WITH_AI HTML: %s", html)
-            box = self.page.locator("span:text-is('Create with AI')").first.bounding_box()
-            log.error("CREATE_WITH_AI box: %s", box)
-        except Exception as e:  # noqa: BLE001
-            log.error("html probe failed: %s", e)
-        self.click("create_with_ai")
-        try:                                                    # a real mouse click at the item's centre, in case the page listens on a parent
-            b = self.page.locator("span:text-is('Create with AI')").first.bounding_box()
-            if b:
-                self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
-        except Exception:  # noqa: BLE001
-            pass
-        self.page.wait_for_timeout(3000)
-        self.dump("after_create_with_ai")
-        self.probe("after_create_with_ai")
-        try:
-            info = self.page.evaluate("""() => { const h = [...document.querySelectorAll('h3')].find(e => e.innerText.trim() === 'Create Video From Prompt'); if (!h) return 'no h3'; const out = []; let n = h; for (let i = 0; i < 4 && n; i++, n = n.parentElement) { const r = n.getBoundingClientRect(); out.push({tag: n.tagName, cls: (n.className || '').toString().slice(0, 80), id: n.id, onclick: n.getAttribute('onclick'), data: [...n.attributes].filter(a => a.name.startsWith('data-')).map(a => a.name + '=' + a.value.slice(0, 40)), box: [Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)]}); } return out; }""")
-            log.error("CARD CHAIN: %s", json.dumps(info)[:3000])
-        except Exception as e:  # noqa: BLE001
-            log.error("card probe failed: %s", e)
-        # the card that lists Image to Video + Consistent Character (owner: use the image-to-video option); only a click on its lower body opens it, not the title strip
-        card = self.page.locator("xpath=//h3[normalize-space()='Create Video From Prompt']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col')][1]").first
-        card.wait_for(state="visible", timeout=8000)
-        for attempt in range(3):                                 # the 2FA-reminder popup can swallow a click: dismiss it and click again until the form's prompt box shows
-            try:
-                self.page.locator("button[class*='two-factor-reminder__dis']").first.click(timeout=2500)
+        opened = False
+        for rnd in range(1, 4):                                  # the form sometimes does not open on the first job after a fresh sign-in: reload the page and try again (up to 3 rounds)
+            if rnd > 1:
+                log.error("prompt form still closed: reloading the page (round %d)", rnd)
+                self.page.goto(START_URL, wait_until="domcontentloaded")
+                self.present("home_ready", 15000)
+                self.page.wait_for_timeout(3000)
+            self.dismiss_popups()
+            self.click("create_with_ai")
+            try:                                                # a real mouse click at the item's centre, in case the page listens on a parent
+                bb = self.page.locator("span:text-is('Create with AI')").first.bounding_box()
+                if bb:
+                    self.page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] / 2)
             except Exception:  # noqa: BLE001
                 pass
-            b = card.bounding_box()
-            self.page.mouse.move(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
-            self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] * 0.7)
+            self.page.wait_for_timeout(3000)
+            # the card that lists Image to Video + Consistent Character (owner: use the image-to-video option); only a click on its lower body opens it, not the title strip
+            card = self.page.locator("xpath=//h3[normalize-space()='Create Video From Prompt']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col')][1]").first
             try:
-                self.page.locator("#opt_prompt").wait_for(state="visible", timeout=4000)
-                break
+                card.wait_for(state="visible", timeout=8000)
             except Exception:  # noqa: BLE001
-                log.error("prompt form not open after click %d", attempt + 1)
+                log.error("the Create with AI cards did not show (round %d)", rnd)
+                continue
+            for attempt, frac in enumerate((0.7, 0.55, 0.85), 1):   # the 2FA-reminder popup can swallow a click: dismiss it and click again until the form's prompt box shows
+                try:
+                    self.page.locator("button[class*='two-factor-reminder__dis']").first.click(timeout=2500)
+                except Exception:  # noqa: BLE001
+                    pass
+                b = card.bounding_box()
+                self.page.mouse.move(b["x"] + b["width"] / 2, b["y"] + b["height"] * frac)
+                self.page.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] * frac)
+                try:
+                    self.page.locator("#opt_prompt").wait_for(state="visible", timeout=5000)
+                    opened = True
+                    break
+                except Exception:  # noqa: BLE001
+                    log.error("prompt form not open after click %d (round %d)", attempt, rnd)
+            if opened:
+                break
+        if not opened:
+            self.dump("form_never_opened")
+            raise StepError(f"the Create Video From Prompt form did not open after 3 rounds. {self.shot('form_not_open')}")
         self.dump("after_create_video_from_prompt")
         self.probe("after_create_video_from_prompt")
         self.set_ratio(ratio)
