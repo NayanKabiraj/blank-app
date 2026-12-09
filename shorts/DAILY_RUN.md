@@ -22,7 +22,7 @@ recipes: `kind` recipe). Put `Channel check`, `Learning applied`, `Gap`, `Growth
 
 ## 4. Dispatch once and check
 `videoexpress.yml` ONCE with `jobs_json` = one compact JSON array of the day's jobs, `dry_run` false, `publish` true, `channel` empty (each job's channel decides). It makes the jobs one after another (about 15-20 minutes each) and publishes each.
-Wait with ONE Monitor loop, read the `PUBLISH RESULT` lines, then look at contact frames of every video (character drift, duplicated animals, garbled shapes, labels) and say honestly what is wrong. If VideoExpress is blocked (sign-in, credits, site change) skip the video and say so; never fake a result.
+Wait with ONE Monitor loop, read the `PUBLISH RESULT` lines, then fetch the branch `videoexpress-out` and look at the contact sheet of every video (`*_sheet.jpg`; the videos themselves are deleted after publishing) for character drift, duplicated animals, garbled shapes and labels, read `*_report.txt` (length, volume) and say honestly what is wrong. If VideoExpress is blocked (sign-in, credits, site change) skip the video and say so; never fake a result.
 Spaced releases (rule 33) are automatic (`python3 -m shorts.schedule slots` lists them); quotaExceeded is not an authorization problem.
 
 ## 5. Videosly horror and mystery (rule 22)

@@ -192,3 +192,14 @@ def test_label_wrapping_keeps_quantities_whole():
     from shorts.videoexpress.runner import wrap_label
     out = wrap_label("2 eggs · 1 onion · 1 tomato\n1 green chilli · 1 tbsp coriander").split("\\N")
     assert all(len(line) <= 26 for line in out) and "1 tomato" in " ".join(out) and not any(line.endswith("· 1") for line in out)
+
+
+def test_qa_sheet_is_small_and_the_video_is_not_needed_afterwards(tmp_path):
+    import shutil, subprocess
+    if not shutil.which("ffmpeg"):
+        return
+    v = tmp_path / "Demo_final.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=size=270x480:rate=12", "-f", "lavfi", "-i", "sine=frequency=300", "-t", "6", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", str(v)], check=True)
+    from shorts.videoexpress import qa
+    sheet, report = qa.make(v, tmp_path / "qa")
+    assert sheet.exists() and sheet.stat().st_size < 400_000 and "Demo" in report.read_text()
