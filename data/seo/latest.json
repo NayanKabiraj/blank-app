@@ -1,244 +1,1567 @@
 {
- "generated": "2026-12-06T02:57:08+00:00",
+ "generated": "2026-12-09T00:09:08+00:00",
  "queries": {
-  "अगर पृथ्वी घूमना बंद कर दे तो क्या होगा": {
+  "what is a hash table": {
    "suggest": [
     {
-     "phrase": "पृथ्वी घूमना बंद कर दे तो क्या होगा",
-     "score": 10.28
+     "phrase": "what is hash table in data structure",
+     "score": 4.0
     },
     {
-     "phrase": "अगर पृथ्वी अचानक घूमना बंद कर दे तो क्या होगा",
-     "score": 2.5
+     "phrase": "what is hash table in python",
+     "score": 2.17
     },
     {
-     "phrase": "अगर पृथ्वी 5 सेकंड के लिए घूमना बंद कर दे तो क्या होगा",
+     "phrase": "how does a hash table work",
      "score": 2.0
     },
     {
-     "phrase": "अगर पृथ्वी सिर्फ 5 सेकंड के लिए घूमना बंद कर दे तो क्या होगा",
-     "score": 0.42
+     "phrase": "what is hash table and hash function",
+     "score": 2.0
+    },
+    {
+     "phrase": "what is hash table in c++",
+     "score": 1.83
+    },
+    {
+     "phrase": "how hash table works",
+     "score": 1.0
+    },
+    {
+     "phrase": "what is hash table and hashing",
+     "score": 0.5
+    },
+    {
+     "phrase": "how to make a hash table in c",
+     "score": 0.33
+    },
+    {
+     "phrase": "how to create a hash table in python",
+     "score": 0.25
+    },
+    {
+     "phrase": "how to make a hash table",
+     "score": 0.2
+    },
+    {
+     "phrase": "how to build a hash table",
+     "score": 0.17
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 360,
+    "median_seconds": 806,
     "share_shorts": 0.0,
-    "share_questions": 1.0,
-    "median_title_chars": 83,
+    "share_questions": 0.07,
+    "median_title_chars": 35,
     "recurring_words": [
-     "earth",
-     "what",
-     "stopped",
-     "spinning"
+     "hash",
+     "tables",
+     "data",
+     "table",
+     "introduction",
+     "structures"
     ],
     "common_tags": [
-     "earth stops spinning",
-     "agar prithvi ghoomna band kar de",
-     "earth rotation facts",
-     "space facts in hindi",
-     "what happens if earth stops rotating"
+     "hash table",
+     "hash",
+     "hash tables",
+     "data structures",
+     "hashtable",
+     "hash function",
+     "table",
+     "hashing"
     ],
     "outliers": [
      {
-      "title": "अगर पृथ्वी अचानक घूमना बंद कर दे तो पहले 24 घंटे में क्या होगा?",
-      "channel": "TimeVerse",
-      "views": 39786,
-      "subs": 1410,
-      "ratio": 28.2,
-      "age_days": 63,
-      "seconds": 1686,
+      "title": "What is a HashTable Data Structure - Introduction to Hash Tables , Part 0",
+      "channel": "Paul Programming",
+      "views": 1183592,
+      "subs": 83900,
+      "ratio": 14.1,
+      "age_days": 4950,
+      "seconds": 457,
       "tags": [
-       "अगर पृथ्वी घूमना बंद कर दे",
-       "agar prithvi ghoomna band kar de",
-       "what happens if earth stops rotating",
-       "earth rotation in hindi",
-       "what if hindi",
-       "science documentary hindi"
+       "what",
+       "is",
+       "hash",
+       "table",
+       "introduction",
+       "to"
+      ]
+     },
+     {
+      "title": "Hash Tables and Hash Functions",
+      "channel": "Computer Science Lessons",
+      "views": 1795971,
+      "subs": 254000,
+      "ratio": 7.1,
+      "age_days": 3566,
+      "seconds": 836,
+      "tags": [
+       "Hash table",
+       "Hash map",
+       "Hash algorithm",
+       "Hash function",
+       "Collision",
+       "Linear probing"
+      ]
+     },
+     {
+      "title": "Data Structures: Hash Tables",
+      "channel": "HackerRank",
+      "views": 1553533,
+      "subs": 279000,
+      "ratio": 5.6,
+      "age_days": 3725,
+      "seconds": 385,
+      "tags": []
+     },
+     {
+      "title": "Hash Tables: Everything You Need to Know",
+      "channel": "deep dive dev",
+      "views": 13830,
+      "subs": 4030,
+      "ratio": 3.4,
+      "age_days": 804,
+      "seconds": 456,
+      "tags": []
+     },
+     {
+      "title": "HashMaps & Dictionaries, Explained Simply",
+      "channel": "Nic Barker",
+      "views": 192269,
+      "subs": 67300,
+      "ratio": 2.9,
+      "age_days": 700,
+      "seconds": 1364,
+      "tags": []
+     },
+     {
+      "title": "Understanding and implementing a Hash Table (in C)",
+      "channel": "Jacob Sorber",
+      "views": 451096,
+      "subs": 196000,
+      "ratio": 2.3,
+      "age_days": 2515,
+      "seconds": 1494,
+      "tags": [
+       "hash table in c",
+       "c programming",
+       "learn to program",
+       "data structures",
+       "hashing",
+       "hash function"
+      ]
+     },
+     {
+      "title": "Hash tables in 4 minutes",
+      "channel": "Michael Sambol",
+      "views": 406733,
+      "subs": 198000,
+      "ratio": 2.1,
+      "age_days": 1633,
+      "seconds": 232,
+      "tags": [
+       "hash tables",
+       "hash table",
+       "data structures",
+       "algorithms",
+       "computer science",
+       "graph theory"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "अगर पृथ्वी घूमना बंद कर दे तो क्या होगा? | What If The Earth Stopped Spinning In Hindi | Space Video",
-      "channel": "Binocs Ki Duniya",
-      "views": 758603,
-      "subs": 699000,
-      "ratio": 1.1,
-      "age_days": 1166,
-      "seconds": 298,
+      "title": "Hash Tables and Hash Functions",
+      "channel": "Computer Science Lessons",
+      "views": 1795971,
+      "subs": 254000,
+      "ratio": 7.1,
+      "age_days": 3566,
+      "seconds": 836,
       "tags": [
-       "binocs hindi",
-       "binocs ki duniya",
-       "binocs videos in hindi",
-       "what if the earth stops spinning",
-       "binocs hindi videos",
-       "What If The Earth Stopped Spinning In Hindi"
+       "Hash table",
+       "Hash map",
+       "Hash algorithm",
+       "Hash function",
+       "Collision",
+       "Linear probing"
       ]
      },
      {
-      "title": "क्या होगा अगर पृथ्वी घूमना बंद कर दें तो? What if Earth Stopped Spinning?",
-      "channel": "अंतरिक्ष TV by Kaushik Bhattacharjee",
-      "views": 350723,
-      "subs": 5380000,
-      "ratio": 0.1,
-      "age_days": 1868,
-      "seconds": 636,
+      "title": "Data Structures: Hash Tables",
+      "channel": "HackerRank",
+      "views": 1553533,
+      "subs": 279000,
+      "ratio": 5.6,
+      "age_days": 3725,
+      "seconds": 385,
+      "tags": []
+     },
+     {
+      "title": "What is a HashTable Data Structure - Introduction to Hash Tables , Part 0",
+      "channel": "Paul Programming",
+      "views": 1183592,
+      "subs": 83900,
+      "ratio": 14.1,
+      "age_days": 4950,
+      "seconds": 457,
       "tags": [
-       "antariksh tv",
-       "antariksh",
-       "science",
-       "wigyan",
-       "space videos",
-       "knowledge"
+       "what",
+       "is",
+       "hash",
+       "table",
+       "introduction",
+       "to"
       ]
      },
      {
-      "title": "क्या होगा अगर पृथ्वी घूमना बंद कर दे ? // What if The Earth stopped spinning ?",
-      "channel": "अंतरिक्ष TV by Kaushik Bhattacharjee",
-      "views": 173713,
-      "subs": 5380000,
-      "ratio": 0.0,
-      "age_days": 3354,
-      "seconds": 311,
+      "title": "Learn Hash Tables in 13 minutes #️⃣",
+      "channel": "Bro Code",
+      "views": 635075,
+      "subs": 3470000,
+      "ratio": 0.2,
+      "age_days": 1876,
+      "seconds": 806,
       "tags": [
-       "what if earth stopped spping in hindi",
-       "what if earth stopped rotating",
-       "if earth stop spinning",
-       "kya hoga agar prithvi ghumna band kar de",
-       "क्या होगा अगर पृथ्वी घूमना बंद कर दे",
-       "what if the earth suddenly stopped spinning"
+       "Hash Table",
+       "Hashtable",
+       "Data structure",
+       "algorithm"
       ]
      },
      {
-      "title": "अगर पृथ्वी अचानक घूमना बंद कर दे तो क्या होगा?",
-      "channel": "Digital Discoveries",
-      "views": 90811,
-      "subs": 696000,
-      "ratio": 0.1,
-      "age_days": 272,
-      "seconds": 694,
+      "title": "Understanding and implementing a Hash Table (in C)",
+      "channel": "Jacob Sorber",
+      "views": 451096,
+      "subs": 196000,
+      "ratio": 2.3,
+      "age_days": 2515,
+      "seconds": 1494,
       "tags": [
-       "earth stops spinning",
-       "agar prithvi ghoomna band kar de",
-       "what if earth stops spinning",
-       "earth rotation facts",
-       "prithvi ki ghoornan gati earth science facts",
-       "space facts in hindi"
-      ]
-     },
-     {
-      "title": "अगर पृथ्वी अचानक घूमना बंद कर दे तो पहले 24 घंटे में क्या होगा?",
-      "channel": "TimeVerse",
-      "views": 39786,
-      "subs": 1410,
-      "ratio": 28.2,
-      "age_days": 63,
-      "seconds": 1686,
-      "tags": [
-       "अगर पृथ्वी घूमना बंद कर दे",
-       "agar prithvi ghoomna band kar de",
-       "what happens if earth stops rotating",
-       "earth rotation in hindi",
-       "what if hindi",
-       "science documentary hindi"
+       "hash table in c",
+       "c programming",
+       "learn to program",
+       "data structures",
+       "hashing",
+       "hash function"
       ]
      }
     ]
    }
   },
-  "गोल्डफिश की याददाश्त 3 सेकंड मिथक": {
-   "suggest": [],
+  "hash table explained": {
+   "suggest": [
+    {
+     "phrase": "hash tables and hashing",
+     "score": 8.5
+    },
+    {
+     "phrase": "hash tables hash functions",
+     "score": 4.83
+    },
+    {
+     "phrase": "how does hash table work",
+     "score": 2.0
+    },
+    {
+     "phrase": "hash table in analysis of algorithm",
+     "score": 2.0
+    },
+    {
+     "phrase": "how does a hash table work",
+     "score": 1.33
+    },
+    {
+     "phrase": "hash table python explained",
+     "score": 1.25
+    },
+    {
+     "phrase": "how hash table works",
+     "score": 1.25
+    },
+    {
+     "phrase": "distributed hash table explained",
+     "score": 1.2
+    },
+    {
+     "phrase": "hash tables and dictionaries",
+     "score": 1.03
+    },
+    {
+     "phrase": "what is hash table",
+     "score": 1.0
+    },
+    {
+     "phrase": "what are hash tables",
+     "score": 1.0
+    },
+    {
+     "phrase": "hashing and hash table",
+     "score": 0.83
+    },
+    {
+     "phrase": "hash table probing",
+     "score": 0.83
+    },
+    {
+     "phrase": "hashmap explained",
+     "score": 0.5
+    },
+    {
+     "phrase": "hash table explanation",
+     "score": 0.33
+    },
+    {
+     "phrase": "hash tables and hash functions",
+     "score": 0.33
+    },
+    {
+     "phrase": "hash tables chaining",
+     "score": 0.33
+    },
+    {
+     "phrase": "hash tables",
+     "score": 0.14
+    }
+   ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 194,
-    "share_shorts": 0.07,
-    "share_questions": 0.67,
-    "median_title_chars": 57,
+    "median_seconds": 836,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 40,
     "recurring_words": [
-     "goldfish",
-     "memory",
-     "myth",
-     "second",
-     "truth",
-     "really",
-     "have"
+     "hash",
+     "tables",
+     "hashing",
+     "data",
+     "introduction"
     ],
     "common_tags": [
-     "goldfish 3 second memory myth",
-     "goldfish memory"
+     "hash table",
+     "data structures",
+     "hash tables",
+     "hash function",
+     "collision",
+     "linear probing",
+     "hash",
+     "hashing"
     ],
-    "outliers": [],
+    "outliers": [
+     {
+      "title": "What is a HashTable Data Structure - Introduction to Hash Tables , Part 0",
+      "channel": "Paul Programming",
+      "views": 1183592,
+      "subs": 83900,
+      "ratio": 14.1,
+      "age_days": 4950,
+      "seconds": 457,
+      "tags": [
+       "what",
+       "is",
+       "hash",
+       "table",
+       "introduction",
+       "to"
+      ]
+     },
+     {
+      "title": "Hash Tables and Hash Functions",
+      "channel": "Computer Science Lessons",
+      "views": 1795971,
+      "subs": 254000,
+      "ratio": 7.1,
+      "age_days": 3566,
+      "seconds": 836,
+      "tags": [
+       "Hash table",
+       "Hash map",
+       "Hash algorithm",
+       "Hash function",
+       "Collision",
+       "Linear probing"
+      ]
+     },
+     {
+      "title": "Data Structures: Hash Tables",
+      "channel": "HackerRank",
+      "views": 1553533,
+      "subs": 279000,
+      "ratio": 5.6,
+      "age_days": 3725,
+      "seconds": 385,
+      "tags": []
+     },
+     {
+      "title": "Hash Tables: Everything You Need to Know",
+      "channel": "deep dive dev",
+      "views": 13830,
+      "subs": 4030,
+      "ratio": 3.4,
+      "age_days": 804,
+      "seconds": 456,
+      "tags": []
+     },
+     {
+      "title": "HashMaps & Dictionaries, Explained Simply",
+      "channel": "Nic Barker",
+      "views": 192269,
+      "subs": 67300,
+      "ratio": 2.9,
+      "age_days": 700,
+      "seconds": 1364,
+      "tags": []
+     },
+     {
+      "title": "Understanding and implementing a Hash Table (in C)",
+      "channel": "Jacob Sorber",
+      "views": 451096,
+      "subs": 196000,
+      "ratio": 2.3,
+      "age_days": 2515,
+      "seconds": 1494,
+      "tags": [
+       "hash table in c",
+       "c programming",
+       "learn to program",
+       "data structures",
+       "hashing",
+       "hash function"
+      ]
+     },
+     {
+      "title": "Hash tables in 4 minutes",
+      "channel": "Michael Sambol",
+      "views": 406733,
+      "subs": 198000,
+      "ratio": 2.1,
+      "age_days": 1633,
+      "seconds": 232,
+      "tags": [
+       "hash tables",
+       "hash table",
+       "data structures",
+       "algorithms",
+       "computer science",
+       "graph theory"
+      ]
+     }
+    ],
     "top_by_views": [
      {
-      "title": "Goldfish Intelligence: Busting the Three-Second Memory Myth",
-      "channel": "The Story of Animals",
-      "views": 648,
-      "subs": 10300,
-      "ratio": 0.1,
-      "age_days": 661,
-      "seconds": 561,
-      "tags": []
-     },
-     {
-      "title": "GOLDFISH MYTH: The Truth About Their 3-Second Memory🐠🧠",
-      "channel": "Fun Kids Science",
-      "views": 172,
-      "subs": 1560,
-      "ratio": 0.1,
-      "age_days": 260,
-      "seconds": 1936,
+      "title": "L-6.1: What is hashing with example | Hashing in data structure",
+      "channel": "Gate Smashers",
+      "views": 2791970,
+      "subs": 2940000,
+      "ratio": 0.9,
+      "age_days": 2153,
+      "seconds": 353,
       "tags": [
-       "fun kids",
-       "fun kids radio",
-       "dan simpson",
-       "fun kids dan"
+       "hashing in data structure",
+       "hashing in dbms",
+       "hashing algorithm",
+       "hashing in java",
+       "hashing and indexing in dbms",
+       "hashing and collision"
       ]
      },
      {
-      "title": "Do Goldfish Really Have a 3-Second Memory? 🐠 True or Grandpa’d? Ep 04",
-      "channel": "The Muffinbottoms",
-      "views": 33,
-      "subs": 11,
-      "ratio": 0.0,
-      "age_days": 16,
-      "seconds": 104,
+      "title": "Hashing | Maps | Time Complexity | Collisions | Division Rule of Hashing | Strivers A2Z DSA Course",
+      "channel": "take U forward",
+      "views": 2097331,
+      "subs": 1140000,
+      "ratio": 1.8,
+      "age_days": 1419,
+      "seconds": 3606,
       "tags": [
-       "true or grandpa'd",
-       "the muffinbottoms",
-       "goldfish memory",
-       "do goldfish have a 3 second memory",
-       "goldfish 3 second memory myth",
-       "goldfish facts for kids"
+       "data structures",
+       "dsa in cpp",
+       "c++ in one video",
+       "c++ full course",
+       "c++ tutorial for beginners",
+       "beginners"
       ]
      },
      {
-      "title": "    The 3-Second Goldfish Memory Is a MYTH! 😱",
-      "channel": "Terrawilde",
-      "views": 26,
-      "subs": 13,
-      "ratio": 0.0,
-      "age_days": 74,
-      "seconds": 60,
+      "title": "Hash Tables and Hash Functions",
+      "channel": "Computer Science Lessons",
+      "views": 1795971,
+      "subs": 254000,
+      "ratio": 7.1,
+      "age_days": 3566,
+      "seconds": 836,
+      "tags": [
+       "Hash table",
+       "Hash map",
+       "Hash algorithm",
+       "Hash function",
+       "Collision",
+       "Linear probing"
+      ]
+     },
+     {
+      "title": "Data Structures: Hash Tables",
+      "channel": "HackerRank",
+      "views": 1553533,
+      "subs": 279000,
+      "ratio": 5.6,
+      "age_days": 3725,
+      "seconds": 385,
       "tags": []
      },
      {
-      "title": "क्या आप जानते हैं कि गोल्डफिश की याददाश्त सिर्फ 3 सेकंड की नहीं होती? 🐠",
-      "channel": "THE GAURAVV SHOW",
-      "views": 23,
-      "subs": 1780,
-      "ratio": 0.0,
-      "age_days": 418,
-      "seconds": 82,
+      "title": "What is a HashTable Data Structure - Introduction to Hash Tables , Part 0",
+      "channel": "Paul Programming",
+      "views": 1183592,
+      "subs": 83900,
+      "ratio": 14.1,
+      "age_days": 4950,
+      "seconds": 457,
       "tags": [
-       "गोल्डफिश की याददाश्त कितनी होती है",
-       "Goldfish memory facts",
-       "Goldfish 3 second memory myth",
-       "Amazing animal facts in Hindi",
-       "Science facts about fish",
-       "गोल्डफिश के बारे में रोचक तथ्य"
+       "what",
+       "is",
+       "hash",
+       "table",
+       "introduction",
+       "to"
+      ]
+     }
+    ]
+   }
+  },
+  "how did the silk road work": {
+   "suggest": [
+    {
+     "phrase": "how the silk road works",
+     "score": 10.33
+    },
+    {
+     "phrase": "how did the silk road actually work",
+     "score": 1.0
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 966,
+    "share_shorts": 0.0,
+    "share_questions": 0.13,
+    "median_title_chars": 52,
+    "recurring_words": [
+     "silk",
+     "road",
+     "world",
+     "ancient",
+     "history",
+     "trade",
+     "documentary",
+     "that"
+    ],
+    "common_tags": [
+     "silk road",
+     "history",
+     "documentary",
+     "china",
+     "full documentary",
+     "education",
+     "documentary series",
+     "ross ulbricht"
+    ],
+    "outliers": [
+     {
+      "title": "The Horrors of The Silk Road",
+      "channel": "Urban Atlas",
+      "views": 2505676,
+      "subs": 219000,
+      "ratio": 11.4,
+      "age_days": 98,
+      "seconds": 966,
+      "tags": [
+       "geography",
+       "history",
+       "silkroad",
+       "education",
+       "trade",
+       "china"
+      ]
+     },
+     {
+      "title": "The Dark Side Of The Silk Road",
+      "channel": "Barely Sociable",
+      "views": 13687124,
+      "subs": 1380000,
+      "ratio": 9.9,
+      "age_days": 2576,
+      "seconds": 4485,
+      "tags": [
+       "silk road",
+       "documentary",
+       "silk road documentary",
+       "deep web",
+       "the silk road"
+      ]
+     },
+     {
+      "title": "One Mistake Took Down a 29-Yr-Old Dark Web Drug Lord",
+      "channel": "Newsthink",
+      "views": 8829362,
+      "subs": 1240000,
+      "ratio": 7.1,
+      "age_days": 1742,
+      "seconds": 1368,
+      "tags": [
+       "silk road",
+       "ross ulbricht",
+       "ross ulbricht documentary",
+       "silk road documentary",
+       "silk road dark web explained",
+       "silk road dpr"
+      ]
+     },
+     {
+      "title": "What Was the Silk Road? | Fun History for Kids",
+      "channel": "Whimsy Wonders",
+      "views": 14208,
+      "subs": 2050,
+      "ratio": 6.9,
+      "age_days": 377,
+      "seconds": 239,
+      "tags": [
+       "Silk Road for kids",
+       "Silk Road explained",
+       "history for kids",
+       "ancient history for children",
+       "trade routes for kids",
+       "what is the Silk Road"
+      ]
+     },
+     {
+      "title": "The Most Illegal Business In The World: Silk Road",
+      "channel": "MagnatesMedia",
+      "views": 6068037,
+      "subs": 1860000,
+      "ratio": 3.3,
+      "age_days": 1566,
+      "seconds": 2672,
+      "tags": [
+       "Silk Road website",
+       "Silk road dark web",
+       "Ross Ulbricht",
+       "Silk road kingpin",
+       "how did they catch ross Ulbricht",
+       "how did they find silk road"
+      ]
+     },
+     {
+      "title": "The Real Impact of the Silk Road | Extra Long Historical Documentary",
+      "channel": "Get.factual",
+      "views": 2154916,
+      "subs": 867000,
+      "ratio": 2.5,
+      "age_days": 752,
+      "seconds": 9107,
+      "tags": [
+       "Documentary",
+       "Documentary series",
+       "Full Documentary",
+       "Nature",
+       "science",
+       "history"
+      ]
+     },
+     {
+      "title": "The Silk Road Explained: The Route That Built Civilizations | Extra Long Documentary",
+      "channel": "Get.history",
+      "views": 415389,
+      "subs": 185000,
+      "ratio": 2.2,
+      "age_days": 129,
+      "seconds": 9114,
+      "tags": [
+       "Get.history",
+       "documentary",
+       "full documentary",
+       "history",
+       "history documentary",
+       "historical documentary"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "The Dark Side Of The Silk Road",
+      "channel": "Barely Sociable",
+      "views": 13687124,
+      "subs": 1380000,
+      "ratio": 9.9,
+      "age_days": 2576,
+      "seconds": 4485,
+      "tags": [
+       "silk road",
+       "documentary",
+       "silk road documentary",
+       "deep web",
+       "the silk road"
+      ]
+     },
+     {
+      "title": "One Mistake Took Down a 29-Yr-Old Dark Web Drug Lord",
+      "channel": "Newsthink",
+      "views": 8829362,
+      "subs": 1240000,
+      "ratio": 7.1,
+      "age_days": 1742,
+      "seconds": 1368,
+      "tags": [
+       "silk road",
+       "ross ulbricht",
+       "ross ulbricht documentary",
+       "silk road documentary",
+       "silk road dark web explained",
+       "silk road dpr"
+      ]
+     },
+     {
+      "title": "The Silk Road and Ancient Trade: Crash Course World History #9",
+      "channel": "CrashCourse",
+      "views": 6245256,
+      "subs": 17300000,
+      "ratio": 0.4,
+      "age_days": 5375,
+      "seconds": 631,
+      "tags": [
+       "history",
+       "education",
+       "homework",
+       "homework help",
+       "world history",
+       "china"
+      ]
+     },
+     {
+      "title": "The Most Illegal Business In The World: Silk Road",
+      "channel": "MagnatesMedia",
+      "views": 6068037,
+      "subs": 1860000,
+      "ratio": 3.3,
+      "age_days": 1566,
+      "seconds": 2672,
+      "tags": [
+       "Silk Road website",
+       "Silk road dark web",
+       "Ross Ulbricht",
+       "Silk road kingpin",
+       "how did they catch ross Ulbricht",
+       "how did they find silk road"
+      ]
+     },
+     {
+      "title": "The Silk Road: Connecting the ancient world through trade - Shannon Harris Castelo",
+      "channel": "TED-Ed",
+      "views": 4438220,
+      "subs": 23000000,
+      "ratio": 0.2,
+      "age_days": 4572,
+      "seconds": 320,
+      "tags": [
+       "Steff Lee",
+       "Shannon Castelo",
+       "Silk Road",
+       "Globalization",
+       "silk",
+       "silk trade"
+      ]
+     }
+    ]
+   }
+  },
+  "silk road explained": {
+   "suggest": [
+    {
+     "phrase": "the silk road explained",
+     "score": 4.0
+    },
+    {
+     "phrase": "explanation of silk road",
+     "score": 2.83
+    },
+    {
+     "phrase": "the silk road explained the route that built civilizations",
+     "score": 2.75
+    },
+    {
+     "phrase": "silk road explain",
+     "score": 2.5
+    },
+    {
+     "phrase": "silk road explained dark web",
+     "score": 2.0
+    },
+    {
+     "phrase": "silk road easy explanation",
+     "score": 2.0
+    },
+    {
+     "phrase": "silk road movie explained in hindi",
+     "score": 1.77
+    },
+    {
+     "phrase": "silk road explanation in tamil",
+     "score": 1.5
+    },
+    {
+     "phrase": "silk road doc",
+     "score": 1.37
+    },
+    {
+     "phrase": "silk road explain in hindi",
+     "score": 1.33
+    },
+    {
+     "phrase": "how silk road was caught",
+     "score": 1.0
+    },
+    {
+     "phrase": "what was the silk road",
+     "score": 1.0
+    },
+    {
+     "phrase": "silk road book summary",
+     "score": 1.0
+    },
+    {
+     "phrase": "silk road summary class 11",
+     "score": 1.0
+    },
+    {
+     "phrase": "silk road full explanation",
+     "score": 1.0
+    },
+    {
+     "phrase": "silk road hindi explanation",
+     "score": 1.0
+    },
+    {
+     "phrase": "silk road ki summary",
+     "score": 1.0
+    },
+    {
+     "phrase": "silk road lesson explanation",
+     "score": 1.0
+    },
+    {
+     "phrase": "silk road short summary",
+     "score": 1.0
+    },
+    {
+     "phrase": "silk road word meaning",
+     "score": 1.0
+    },
+    {
+     "phrase": "the silk road explained in 9 minutes",
+     "score": 0.98
+    },
+    {
+     "phrase": "story of silk road",
+     "score": 0.83
+    },
+    {
+     "phrase": "silk road summary in english",
+     "score": 0.71
+    },
+    {
+     "phrase": "silk road explanation in english",
+     "score": 0.7
+    },
+    {
+     "phrase": "silk road summary class 11th",
+     "score": 0.5
+    },
+    {
+     "phrase": "silk road english explanation",
+     "score": 0.5
+    },
+    {
+     "phrase": "silk road malayalam explanation",
+     "score": 0.5
+    },
+    {
+     "phrase": "silk road full story",
+     "score": 0.44
+    },
+    {
+     "phrase": "history of silk road",
+     "score": 0.33
+    },
+    {
+     "phrase": "what is silk road",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 661,
+    "share_shorts": 0.0,
+    "share_questions": 0.13,
+    "median_title_chars": 49,
+    "recurring_words": [
+     "silk",
+     "road",
+     "ancient",
+     "world",
+     "trade",
+     "history",
+     "documentary",
+     "explained"
+    ],
+    "common_tags": [
+     "silk road",
+     "history",
+     "documentary",
+     "full documentary",
+     "education",
+     "china",
+     "documentary series",
+     "get.history"
+    ],
+    "outliers": [
+     {
+      "title": "The Horrors of The Silk Road",
+      "channel": "Urban Atlas",
+      "views": 2505676,
+      "subs": 219000,
+      "ratio": 11.4,
+      "age_days": 98,
+      "seconds": 966,
+      "tags": [
+       "geography",
+       "history",
+       "silkroad",
+       "education",
+       "trade",
+       "china"
+      ]
+     },
+     {
+      "title": "The Dark Side Of The Silk Road",
+      "channel": "Barely Sociable",
+      "views": 13687124,
+      "subs": 1380000,
+      "ratio": 9.9,
+      "age_days": 2576,
+      "seconds": 4485,
+      "tags": [
+       "silk road",
+       "documentary",
+       "silk road documentary",
+       "deep web",
+       "the silk road"
+      ]
+     },
+     {
+      "title": "What Was the Silk Road? | Fun History for Kids",
+      "channel": "Whimsy Wonders",
+      "views": 14197,
+      "subs": 2050,
+      "ratio": 6.9,
+      "age_days": 377,
+      "seconds": 239,
+      "tags": [
+       "Silk Road for kids",
+       "Silk Road explained",
+       "history for kids",
+       "ancient history for children",
+       "trade routes for kids",
+       "what is the Silk Road"
+      ]
+     },
+     {
+      "title": "The Most Illegal Business In The World: Silk Road",
+      "channel": "MagnatesMedia",
+      "views": 6068037,
+      "subs": 1860000,
+      "ratio": 3.3,
+      "age_days": 1566,
+      "seconds": 2672,
+      "tags": [
+       "Silk Road website",
+       "Silk road dark web",
+       "Ross Ulbricht",
+       "Silk road kingpin",
+       "how did they catch ross Ulbricht",
+       "how did they find silk road"
+      ]
+     },
+     {
+      "title": "The Real Impact of the Silk Road | Extra Long Historical Documentary",
+      "channel": "Get.factual",
+      "views": 2154916,
+      "subs": 867000,
+      "ratio": 2.5,
+      "age_days": 752,
+      "seconds": 9107,
+      "tags": [
+       "Documentary",
+       "Documentary series",
+       "Full Documentary",
+       "Nature",
+       "science",
+       "history"
+      ]
+     },
+     {
+      "title": "The ENTIRE Story of the Silk Road | Ancient Trade Routes Across Asia | Ancient History",
+      "channel": "Bedtime & Historian ",
+      "views": 307630,
+      "subs": 128000,
+      "ratio": 2.4,
+      "age_days": 218,
+      "seconds": 9421,
+      "tags": [
+       "history",
+       "ancient history",
+       "ancient history documentary",
+       "history for sleep",
+       "history to fall asleep to",
+       "history for sleep asmr"
+      ]
+     },
+     {
+      "title": "The Silk Road Explained: The Route That Built Civilizations | Extra Long Documentary",
+      "channel": "Get.history",
+      "views": 415396,
+      "subs": 185000,
+      "ratio": 2.2,
+      "age_days": 129,
+      "seconds": 9114,
+      "tags": [
+       "Get.history",
+       "documentary",
+       "full documentary",
+       "history",
+       "history documentary",
+       "historical documentary"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "The Dark Side Of The Silk Road",
+      "channel": "Barely Sociable",
+      "views": 13687124,
+      "subs": 1380000,
+      "ratio": 9.9,
+      "age_days": 2576,
+      "seconds": 4485,
+      "tags": [
+       "silk road",
+       "documentary",
+       "silk road documentary",
+       "deep web",
+       "the silk road"
+      ]
+     },
+     {
+      "title": "The Silk Road and Ancient Trade: Crash Course World History #9",
+      "channel": "CrashCourse",
+      "views": 6245256,
+      "subs": 17300000,
+      "ratio": 0.4,
+      "age_days": 5375,
+      "seconds": 631,
+      "tags": [
+       "history",
+       "education",
+       "homework",
+       "homework help",
+       "world history",
+       "china"
+      ]
+     },
+     {
+      "title": "The Most Illegal Business In The World: Silk Road",
+      "channel": "MagnatesMedia",
+      "views": 6068037,
+      "subs": 1860000,
+      "ratio": 3.3,
+      "age_days": 1566,
+      "seconds": 2672,
+      "tags": [
+       "Silk Road website",
+       "Silk road dark web",
+       "Ross Ulbricht",
+       "Silk road kingpin",
+       "how did they catch ross Ulbricht",
+       "how did they find silk road"
+      ]
+     },
+     {
+      "title": "The Silk Road: Connecting the ancient world through trade - Shannon Harris Castelo",
+      "channel": "TED-Ed",
+      "views": 4438220,
+      "subs": 23000000,
+      "ratio": 0.2,
+      "age_days": 4572,
+      "seconds": 320,
+      "tags": [
+       "Steff Lee",
+       "Shannon Castelo",
+       "Silk Road",
+       "Globalization",
+       "silk",
+       "silk trade"
+      ]
+     },
+     {
+      "title": "How did The Silk Road Actually Work?",
+      "channel": "Knowledgia",
+      "views": 3182721,
+      "subs": 2200000,
+      "ratio": 1.4,
+      "age_days": 1796,
+      "seconds": 570,
+      "tags": [
+       "How did The Silk Road Actually Work?",
+       "How did Silk Road payments work?",
+       "How does Silk Road delivery work?",
+       "Silk Road",
+       "Merchants through the Silk Road",
+       "Ancient Silk Road"
+      ]
+     }
+    ]
+   }
+  },
+  "how does fusion power work": {
+   "suggest": [
+    {
+     "phrase": "how does fusion work",
+     "score": 10.25
+    },
+    {
+     "phrase": "how does fusion produce energy",
+     "score": 3.75
+    },
+    {
+     "phrase": "how do fusion reactors work",
+     "score": 2.75
+    },
+    {
+     "phrase": "what is fusion power",
+     "score": 1.5
+    },
+    {
+     "phrase": "how does fusion create energy",
+     "score": 1.5
+    },
+    {
+     "phrase": "how does a fusion reactor work",
+     "score": 1.0
+    },
+    {
+     "phrase": "how does nuclear fusion reactor work",
+     "score": 1.0
+    },
+    {
+     "phrase": "how does a tokamak fusion reactor work",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 379,
+    "share_shorts": 0.0,
+    "share_questions": 0.4,
+    "median_title_chars": 43,
+    "recurring_words": [
+     "fusion",
+     "nuclear",
+     "explained",
+     "power",
+     "with"
+    ],
+    "common_tags": [
+     "fusion",
+     "nuclear fusion",
+     "fusion energy",
+     "physics",
+     "what is nuclear fusion",
+     "engineering",
+     "science",
+     "technology"
+    ],
+    "outliers": [
+     {
+      "title": "Nuclear fusion in the sun. The 4 steps from hydrogen to helium.",
+      "channel": "Sky Bug",
+      "views": 117053,
+      "subs": 2150,
+      "ratio": 54.4,
+      "age_days": 1826,
+      "seconds": 370,
+      "tags": [
+       "fusion",
+       "sun fusion",
+       "solar fusion",
+       "p p chain"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Fusion Power Explained – Future or Failure",
+      "channel": "Kurzgesagt – In a Nutshell",
+      "views": 15273441,
+      "subs": 25900000,
+      "ratio": 0.6,
+      "age_days": 3681,
+      "seconds": 376,
+      "tags": [
+       "fusion",
+       "fusion energy",
+       "physics",
+       "global energy",
+       "fusion power",
+       "iter"
+      ]
+     },
+     {
+      "title": "A New Way to Achieve Nuclear Fusion: Helion",
+      "channel": "Real Engineering",
+      "views": 8375292,
+      "subs": 5130000,
+      "ratio": 1.6,
+      "age_days": 1453,
+      "seconds": 1848,
+      "tags": [
+       "engineering",
+       "science",
+       "technology",
+       "education",
+       "history",
+       "real"
+      ]
+     },
+     {
+      "title": "The Problem with Nuclear Fusion",
+      "channel": "Real Engineering",
+      "views": 4988128,
+      "subs": 5130000,
+      "ratio": 1.0,
+      "age_days": 1459,
+      "seconds": 1024,
+      "tags": [
+       "engineering",
+       "science",
+       "technology",
+       "education",
+       "history",
+       "real"
+      ]
+     },
+     {
+      "title": "The Final Barrier to (Nearly) Infinite Energy",
+      "channel": "PBS Space Time",
+      "views": 4178990,
+      "subs": 3540000,
+      "ratio": 1.2,
+      "age_days": 664,
+      "seconds": 1294,
+      "tags": []
+     },
+     {
+      "title": "Nuclear Fusion, explained for beginners",
+      "channel": "Cleo Abram",
+      "views": 998795,
+      "subs": 9220000,
+      "ratio": 0.1,
+      "age_days": 1524,
+      "seconds": 873,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "nuclear fusion explained": {
+   "suggest": [
+    {
+     "phrase": "nuclear fusion and fusion",
+     "score": 7.28
+    },
+    {
+     "phrase": "nuclear fusion gcse",
+     "score": 4.62
+    },
+    {
+     "phrase": "nuclear fusion or fission",
+     "score": 3.49
+    },
+    {
+     "phrase": "nuclear fusion explained in hindi",
+     "score": 2.25
+    },
+    {
+     "phrase": "nuclear fusion explained for beginners",
+     "score": 1.83
+    },
+    {
+     "phrase": "nuclear fusion explanation",
+     "score": 1.64
+    },
+    {
+     "phrase": "nuclear fission explained for dummies",
+     "score": 1.64
+    },
+    {
+     "phrase": "nuclear fusion explain",
+     "score": 1.56
+    },
+    {
+     "phrase": "nuclear fusion explained simply",
+     "score": 1.5
+    },
+    {
+     "phrase": "nuclear fusion simple explanation",
+     "score": 1.34
+    },
+    {
+     "phrase": "nuclear fission and fusion explained",
+     "score": 1.33
+    },
+    {
+     "phrase": "nuclear fusion explained tamil",
+     "score": 1.2
+    },
+    {
+     "phrase": "nuclear fusion reactor explained in hindi",
+     "score": 1.17
+    },
+    {
+     "phrase": "nuclear fission explained in tamil",
+     "score": 1.12
+    },
+    {
+     "phrase": "how nuclear fusion work",
+     "score": 1.0
+    },
+    {
+     "phrase": "why nuclear fusion is not possible",
+     "score": 1.0
+    },
+    {
+     "phrase": "what is a nuclear fusion",
+     "score": 1.0
+    },
+    {
+     "phrase": "how does nuclear fusion works",
+     "score": 1.0
+    },
+    {
+     "phrase": "how does nuclear fusion work",
+     "score": 1.0
+    },
+    {
+     "phrase": "is nuclear fusion possible",
+     "score": 1.0
+    },
+    {
+     "phrase": "nuclear fusion bomb explained",
+     "score": 1.0
+    },
+    {
+     "phrase": "nuclear fusion energy explained",
+     "score": 1.0
+    },
+    {
+     "phrase": "nuclear fusion power explained",
+     "score": 1.0
+    },
+    {
+     "phrase": "nuclear fusion reactor explained",
+     "score": 1.0
+    },
+    {
+     "phrase": "nuclear fission versus nuclear fusion",
+     "score": 0.78
+    },
+    {
+     "phrase": "nuclear fusion in the sun explained",
+     "score": 0.53
+    },
+    {
+     "phrase": "the problem with nuclear fusion",
+     "score": 0.5
+    },
+    {
+     "phrase": "nuclear fusion equation",
+     "score": 0.5
+    },
+    {
+     "phrase": "nuclear fusion in stars explained",
+     "score": 0.5
+    },
+    {
+     "phrase": "nuclear fusion reaction explained",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 379,
+    "share_shorts": 0.0,
+    "share_questions": 0.33,
+    "median_title_chars": 46,
+    "recurring_words": [
+     "fusion",
+     "nuclear",
+     "explained",
+     "power",
+     "with",
+     "energy"
+    ],
+    "common_tags": [
+     "fusion",
+     "nuclear fusion",
+     "what is nuclear fusion",
+     "fusion energy",
+     "nuclear energy",
+     "nuclear fission",
+     "science"
+    ],
+    "outliers": [
+     {
+      "title": "How Stars Turn MATTER into ENERGY | Nuclear Fusion",
+      "channel": "Science Workshop",
+      "views": 70778,
+      "subs": 14900,
+      "ratio": 4.8,
+      "age_days": 1391,
+      "seconds": 187,
+      "tags": [
+       "Nuclear Fusion",
+       "Fusion"
+      ]
+     },
+     {
+      "title": "Nuclear Fusion | Fusion energy explained with Hydrogen atom example | Physics animation video",
+      "channel": "Elearnin",
+      "views": 859776,
+      "subs": 317000,
+      "ratio": 2.7,
+      "age_days": 4965,
+      "seconds": 200,
+      "tags": [
+       "Elearning",
+       "elearnin",
+       "learning",
+       "online",
+       "English",
+       "animation"
+      ]
+     },
+     {
+      "title": "Nuclear Fusion Explained",
+      "channel": "ClickView",
+      "views": 330856,
+      "subs": 143000,
+      "ratio": 2.3,
+      "age_days": 2254,
+      "seconds": 473,
+      "tags": [
+       "nuclear fusion",
+       "nuclear energy",
+       "what is nuclear fusion",
+       "energy",
+       "nuclear fission",
+       "E=mc2"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Fusion Power Explained – Future or Failure",
+      "channel": "Kurzgesagt – In a Nutshell",
+      "views": 15273441,
+      "subs": 25900000,
+      "ratio": 0.6,
+      "age_days": 3681,
+      "seconds": 376,
+      "tags": [
+       "fusion",
+       "fusion energy",
+       "physics",
+       "global energy",
+       "fusion power",
+       "iter"
+      ]
+     },
+     {
+      "title": "The Problem with Nuclear Fusion",
+      "channel": "Real Engineering",
+      "views": 4988128,
+      "subs": 5130000,
+      "ratio": 1.0,
+      "age_days": 1459,
+      "seconds": 1024,
+      "tags": [
+       "engineering",
+       "science",
+       "technology",
+       "education",
+       "history",
+       "real"
+      ]
+     },
+     {
+      "title": "How Developments In Nuclear Fusion Change Everything | Neil deGrasse Tyson Explains...",
+      "channel": "StarTalk",
+      "views": 2583002,
+      "subs": 6070000,
+      "ratio": 0.4,
+      "age_days": 1455,
+      "seconds": 773,
+      "tags": [
+       "startalk",
+       "star talk",
+       "startalk radio",
+       "neil degrasse tyson",
+       "neil tyson",
+       "science"
+      ]
+     },
+     {
+      "title": "Nuclear Fusion, explained for beginners",
+      "channel": "Cleo Abram",
+      "views": 998795,
+      "subs": 9220000,
+      "ratio": 0.1,
+      "age_days": 1524,
+      "seconds": 873,
+      "tags": []
+     },
+     {
+      "title": "Nuclear Fusion | Fusion energy explained with Hydrogen atom example | Physics animation video",
+      "channel": "Elearnin",
+      "views": 859776,
+      "subs": 317000,
+      "ratio": 2.7,
+      "age_days": 4965,
+      "seconds": 200,
+      "tags": [
+       "Elearning",
+       "elearnin",
+       "learning",
+       "online",
+       "English",
+       "animation"
       ]
      }
     ]
