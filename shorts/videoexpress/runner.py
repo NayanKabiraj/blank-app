@@ -297,6 +297,7 @@ class Runner:
             self.page.wait_for_timeout(1500)
             for key, c in (("reference_photo_1_button", a), ("reference_photo_2_button", b)):
                 self.upload_reference(key, self.download(c["image"], workdir / f"{c['name']}.png"))
+        self.job = job
         self.image_type = job.get("image_type")
         if self.image_type:                                      # set separately by the job: Creative mode greys the image type out, so it goes OFF first (owner, 8 Dec 2026)
             self.set_named("image_creative_mode", False)
@@ -440,6 +441,17 @@ class Runner:
             if len(IMG_REQS) > n_req or self.slide_count() > before:
                 break
             log.error("create image not accepted on try %d (scene %d)", attempt, i)
+            try:
+                log.error("CREATE IMAGE BUTTON: %s", self.page.evaluate("""() => [...document.querySelectorAll('button')].filter(b => /Create Image/.test(b.innerText)).map(b => [b.disabled, b.className.slice(0, 60), b.offsetParent !== null])"""))
+                log.error("TOASTS: %s", json.dumps(self.page.evaluate("""() => [...document.querySelectorAll('[class*=toast],[class*=alert],[class*=swal],[role=alert],[class*=noty]')].filter(e => e.offsetParent !== null && (e.innerText || '').trim()).slice(0, 6).map(e => e.innerText.replace(/\\s+/g, ' ').slice(0, 200))""")))
+            except Exception as e:  # noqa: BLE001
+                log.error("diag failed: %s", e)
+            if attempt == 2:                                     # still ignored: open a fresh form (the site's form can stay locked after a video request)
+                log.error("create image: reopening the prompt form for scene %d", i)
+                self.open_creator(ratio)
+                self.configure(getattr(self, "job", {}) or {}, OUT / "refs")
+                self.set_ratio(ratio)
+                before = self.slide_count()
             self.find("image_prompt_box").fill(scene["image_prompt"])
         self.wait_image(f"image{i}", before)
         self.shot(f"image{i}_ready")
