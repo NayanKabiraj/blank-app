@@ -1,4 +1,0 @@
-# Optional: the cinematic 3D engine (shorts/cinematic3d). Needs Python 3.13 (the bpy 5.2 wheel is cp313). CPU only, about 400 MB wheel.
-bpy==5.2.5
-numpy
-pillow

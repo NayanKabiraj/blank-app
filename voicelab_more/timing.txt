@@ -1,0 +1,15 @@
+edge-en-neerja-in: FAILED ClientConnectorDNSError: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x7f5a3c04e030> [Name or service not known]
+edge-en-prabhat-in: FAILED ClientConnectorDNSError: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x7f5a3c04e030> [Name or service not known]
+edge-en-andrew-us: FAILED ClientConnectorDNSError: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x7f5a3c04e030> [Name or service not known]
+edge-en-aria-us: FAILED ClientConnectorDNSError: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x7f5a3c04e030> [Name or service not known]
+edge-en-guy-us: FAILED ClientConnectorDNSError: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x7f5a3c04e030> [Name or service not known]
+gtts-en-india: FAILED ModuleNotFoundError: No module named 'gtts'
+piper-en_US-ryan-high: 12.6s of audio in 9.0s
+piper-en_US-lessac-high: 14.5s of audio in 9.2s
+piper-en_US-hfc_female-medium: 15.7s of audio in 4.8s
+edge-hi-madhur: FAILED ClientConnectorDNSError: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x7f5a3c04e030> [Name or service not known]
+edge-hi-swara: FAILED ClientConnectorDNSError: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x7f5a3c04e030> [Name or service not known]
+gtts-hi: FAILED ModuleNotFoundError: No module named 'gtts'
+piper-hi_IN-priyamvada-medium: 17.7s of audio in 5.3s
+piper-hi_IN-rohan-medium: 17.4s of audio in 4.9s
+piper-hi_IN-pratham-medium: 15.8s of audio in 4.6s

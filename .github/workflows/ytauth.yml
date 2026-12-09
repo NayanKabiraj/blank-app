@@ -1,0 +1,39 @@
+name: YouTube sign-in helper
+
+# Phone-first Google sign-in (CLAUDE.md rule 14, docs/oauth-mobile.md). Empty auth_code = print the Google sign-in link for the chosen channel;
+# otherwise exchange the address the browser showed after approving (http://localhost/?code=...) for a refresh token.
+# Channels: main = CuriousLoop, scary = ScaryStories, storybook = StorySutra (choose that channel on Google's account screen).
+on:
+  workflow_dispatch:
+    inputs:
+      auth_code:
+        description: "empty = print the sign-in link; otherwise the address the browser shows after approving (http://localhost/?code=...)"
+        type: string
+        default: ""
+      yt_channel:
+        description: "which channel the sign-in is for: main, scary or storybook"
+        type: string
+        default: "main"
+
+permissions:
+  contents: read
+
+jobs:
+  ytauth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IN_CODE: ${{ inputs.auth_code }}
+      IN_CHANNEL: ${{ inputs.yt_channel }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r shorts/requirements.txt
+      - name: Sign in
+        run: |
+          if [ -z "$IN_CODE" ]; then python -m shorts.ytauth url "${IN_CHANNEL:-main}"; else python -m shorts.ytauth exchange "$IN_CODE"; fi

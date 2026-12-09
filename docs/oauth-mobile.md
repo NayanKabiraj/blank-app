@@ -23,7 +23,7 @@ code is single-use and useless without the PKCE verifier (stored encrypted with 
 
 ## Second channel: ScaryStories (2 Dec 2026)
 Story videos live on the ScaryStories channel. It has its OWN refresh token (`data/yt_token_scary.enc`) so a video can never land on the wrong channel; the main
-CuriousLoop token is untouched and the secret fallback `YT_REFRESH_TOKEN` is never used for it. To authorize it: dispatch `daily-shorts.yml` with `format` = `ytauth` and
+CuriousLoop token is untouched and the secret fallback `YT_REFRESH_TOKEN` is never used for it. To authorize it: dispatch `ytauth.yml` and
 `yt_channel` = `scary` (or `python -m shorts.ytauth url scary`), tap the 🔐 link and, on Google's account screen, choose the **ScaryStories** channel, tap Allow, then Submit new issue
 (the callback reads the channel from the pending request). `pending.publish(..., channel="scary")` / `upload.upload(..., channel=...)` pick the token; each channel has its own
 "daily limit reached / authorization needed" flag, so a blocked channel never stops the other. Queue folders of a non-main channel end in `_scary`; same-day videos no longer overwrite each other.

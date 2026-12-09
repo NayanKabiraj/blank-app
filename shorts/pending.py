@@ -7,7 +7,6 @@ tags, language, privacy), so it does not depend on a plan or on the videos/<date
 
     python -m shorts.pending list
     python -m shorts.pending flush [--langs en,hi]                    # upload what is waiting (the workflow's `upload` format)
-    python -m shorts.pending enqueue-saved --date 2026-11-16          # queue a saved day's Shorts (videos/<date>/ + data/plans/<date>.json)
     python -m shorts.pending enqueue-file video.mp4 --lang en --kind documentary --youtube-txt x_youtube.txt --date 2026-11-16
 """
 from __future__ import annotations
@@ -212,9 +211,6 @@ def main() -> int:
     sub.add_parser("list")
     f = sub.add_parser("flush")
     f.add_argument("--langs", default="")
-    s = sub.add_parser("enqueue-saved")
-    s.add_argument("--date", required=True)
-    s.add_argument("--langs", default=config.LANGS)
     e = sub.add_parser("enqueue-file")
     e.add_argument("video")
     e.add_argument("--lang", required=True)
@@ -233,20 +229,6 @@ def main() -> int:
         r = flush([x for x in a.langs.split(",") if x] or None)
         print(json.dumps(r))
         return 0 if not r["left"] else 1
-    if a.cmd == "enqueue-saved":
-        raw = (config.DATA_DIR / "plans" / f"{a.date}.json").read_text(encoding="utf-8")
-        if '"schemaVersion"' in raw:
-            from .director import manifest as dm
-            m = dm.complete(json.loads(raw))
-            scripts = {l: dm.script(dm.localize(m, l)) for l in a.langs.split(",")}
-            topic = m["creativeBrief"].get("topic", "")
-        else:
-            from .plan import Plan
-            p = Plan.model_validate_json(raw)
-            scripts, topic = {"en": p.english, "hi": p.hindi}, p.topic
-        for lang in a.langs.split(","):
-            enqueue(config.VIDEOS_DIR / a.date / f"{lang}.mp4", scripts[lang], lang, True, None, None, topic, a.date, "queued by hand")
-        return 0
     meta = _parse_txt(Path(a.youtube_txt))
     enqueue(Path(a.video), SimpleNamespace(**meta), a.lang, a.kind == "short", meta["description"], None, a.topic, a.date, "queued by hand")
     return 0

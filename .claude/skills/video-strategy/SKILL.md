@@ -17,25 +17,19 @@ first, the algorithm second, technical complexity last.
 
 ## 1. Repository first
 
-Before creating anything, look at what exists and reuse it: `shorts/README.md`, `shorts/CLAUDE_DAILY_TASK.md` (whiteboard
-Shorts), `shorts/CLAUDE_DOCUMENTARY_TASK.md`, `shorts/CLAUDE_DIRECTOR_TASK.md` (dynamic Three.js videos from a manifest),
-`shorts/CLAUDE_STOCKREEL_TASK.md` (real stock footage, same plan schema as the whiteboard Short - pick it only when real
-footage reads better than a coded scene, a city/nature/hands-at-work topic rather than a diagram or a "what if"), the
-`director-manifest`, `explainer-diagram` and `animated-explainer-method` skills, `shorts/director/engine/` (scene types, camera
-presets, text animations, transitions, environments), `shorts/director/thumbnail.py`, `shorts/pending.py` (upload queue). Search
-before building. Do not rebuild a working pipeline, add a library, duplicate a component or touch unrelated files.
+Before creating anything, look at what exists and reuse it: `shorts/README.md`, `shorts/DAILY_RUN.md`, `shorts/videoexpress/STORYBOARD.md` (how every video is made), the `dopamine-storyteller` and `edu-studio` skills, `shorts/pending.py` (upload queue).
+Search before building. Do not rebuild a working pipeline, add a library, duplicate a component or touch unrelated files.
 
 | Spec term | In this repository |
 |---|---|
-| storyboard.json, scene JSON | the `scenes` of a director manifest (`narration`, `sceneType`, `camera`, `environment`, `objects`, `textElements`, `soundEffects`, `transitionOut`) |
-| Three.js implementation | the registered presets of `shorts/director/engine/` (add a preset there only when no existing one fits) |
-| thumbnail.md, Thumbnail A/B/C | three concepts in your answer; the chosen one goes into the manifest `thumbnail` block (whiteboard plans: `thumbnail_text`) |
-| metadata.json | `publishingMetadata` + `localizations.<lang>` (title, description, tags, hashtags); a whiteboard plan's title/description/tags |
-| character.json | optional: keep the protagonist's look in the manifest `story` notes and reuse the same `objects`/colours scene to scene |
-| subtitles | automatic, word by word (`captions` in the manifest); `captions.srt` per language |
-| voice + audio | the usual TTS, music and cue-based effects, mixed by the workflow |
-| render, QC, upload | the workflow `daily-shorts.yml` (`format: director` / `director-documentary` / `shorts` / `documentary`): render, quality checks, thumbnail, private upload, queue if YouTube refuses |
-| videos/<slug>/ research files | `strategy/<slug>/` (research.md, strategy.md, titles.md, thumbnail.md, script.md) only when the owner runs RESEARCH or BUILD interactively. The scheduled daily tasks commit nothing. `videos/` is for rendered videos and is cleaned automatically |
+| storyboard, scene JSON | the `scenes` of a VideoExpress job (`image_prompt`, `video_prompt`, `narration`, `label`, `transition`) |
+| thumbnail A/B/C | three concepts in your answer; the upload takes a frame at 3 s (custom thumbnails need a verified channel) |
+| metadata | the job's `upload` block (title <= 65 characters, description with the lesson, 5-8 tags) |
+| character.json | the job's `characters`: a fixed identity tag repeated word for word in every prompt |
+| subtitles, labels | burned in by the runner from the narration and each scene's `label` |
+| voice + audio | the repository's own narrator (`shorts/tts.py`), ambient sound and music (`shorts/music.py`), mixed by ffmpeg |
+| render, QC, upload | the workflow `videoexpress.yml`; QC is the contact-frame check and listening to the narration |
+| research files | `strategy/<slug>/` only when the owner runs RESEARCH or BUILD interactively; the scheduled daily tasks commit nothing |
 
 ## 1b. Standing rules (apply to every video, interactive or scheduled)
 

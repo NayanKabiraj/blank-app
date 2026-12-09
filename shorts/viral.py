@@ -246,11 +246,6 @@ def main(argv: list[str]) -> int:
         OUT.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
         print(summary())
         return 0
-    if cmd == "plan" and len(argv) > 1:
-        from .plan import Plan
-        for p in plan_problems(Plan.model_validate_json(Path(argv[1]).read_text(encoding="utf-8"))):
-            print(p)
-        return 0
     print(summary())
     return 0
 
