@@ -413,7 +413,22 @@ class Runner:
             out.append(dest)
         return out
 
-    def wait_clips(self, count: int, minutes: int = 25):
+    def library_done(self, count: int) -> int:
+        """How many of the `count` newest clips in My AI Videos are finished (the library is the truth when a socket frame is lost)."""
+        try:
+            cats = self.page.evaluate("""async () => (await (await fetch('/library/get_categories/4', {credentials: 'same-origin'})).json())""")
+            cat = next((c for c in cats.get("data", []) if c.get("name") == "my_ai_videos"), None)
+            if not cat:
+                return 0
+            res = self.page.evaluate("""async (a) => (await (await fetch('/api/library/get_media/4?categoryId=' + a[0] + '&page=1&start=0&limit=' + a[1] + '&query=&orderBy=id&orderDir=desc&filter=', {credentials: 'same-origin'})).json())""", [cat["id"], count])
+            items = (res.get("results") or [])[:count]
+            log.error("LIBRARY poll: %s", json.dumps([(it.get("id"), it.get("status"), it.get("isPending"), it.get("duration")) for it in items]))
+            return sum(1 for it in items if not it.get("isPending") and it.get("duration"))
+        except Exception as e:  # noqa: BLE001
+            log.error("library poll failed: %s", e)
+            return 0
+
+    def wait_clips(self, count: int, minutes: int = 45):
         """Each finished clip is announced on the notification socket by a bare 'image2video' frame; wait for `count` of them."""
         end = time.time() + minutes * 60
         n = 0
@@ -424,6 +439,9 @@ class Runner:
                 log.error("CLIP WAIT %ds: %d of %d announced", n * 10, done, count)
             if done >= count:
                 self.page.wait_for_timeout(5000)
+                return
+            if n % 6 == 5 and self.library_done(count) >= count:       # every minute: the library knows even when a socket frame was lost
+                log.error("CLIP WAIT: the library shows all %d clips finished", count)
                 return
             n += 1
             time.sleep(10)
