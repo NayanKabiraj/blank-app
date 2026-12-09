@@ -429,8 +429,53 @@ class Runner:
             time.sleep(10)
         raise StepError(f"only {sum(1 for fr in WS_FRAMES if fr.strip() == 'image2video')} of {count} clips finished after {minutes} min. {self.shot('timeout_clips')}")
 
+    POST_JS = """async (a) => { const r = await fetch(a[0], {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest'}, body: new URLSearchParams(a[1])}); const t = await r.text(); try { return {status: r.status, json: JSON.parse(t)}; } catch (e) { return {status: r.status, text: t.slice(0, 300)}; } }"""
+    WS_JS = """async (a) => new Promise(res => { const ws = new WebSocket('wss://ws.talkingphotos.ai/'); const fr = []; const t = setTimeout(() => { ws.close(); res({ok: false, frames: fr}); }, a[1]); ws.onopen = () => ws.send(JSON.stringify({recipient_uuid: a[0], message: 'connected'})); ws.onmessage = e => { const d = String(e.data); fr.push(d.slice(0, 160)); if (a[2] === 'image' && d.includes('.jpg')) { clearTimeout(t); ws.close(); res({ok: true, frames: fr}); } }; if (a[2] === 'video') { window.__vx = window.__vx || []; window.__vx.push(ws); clearTimeout(t); res({ok: true, frames: fr}); } })"""
+
+    def csrf_token(self) -> str:
+        tok = self.page.evaluate("""() => { const i = document.querySelector('input[name="_csrf_token"],input[name="csrf_token"],input[name="_csrf"]'); if (i && i.value) return i.value; const m = document.querySelector('meta[name*="csrf" i]'); if (m && m.content) return m.content; return (window.csrf_token || window._csrf_token || window.csrfToken || ''); }""")
+        return tok or CSRF.get("t", "")
+
+    def post(self, path: str, fields: dict) -> dict:
+        res = self.page.evaluate(self.POST_JS, [f"https://app.videoexpress.ai{path}", fields])
+        log.error("DIRECT %s -> %s", path, json.dumps({k: (v if k != "json" else {kk: (str(vv)[:60]) for kk, vv in (v or {}).items()}) for k, v in res.items()}, ensure_ascii=False)[:400])
+        if res.get("status") != 200 or not (res.get("json") or {}).get("success"):
+            raise StepError(f"direct call {path} refused: {json.dumps(res, ensure_ascii=False)[:300]}")
+        return res["json"]
+
+    def direct_scene(self, i: int, scene: dict, ratio: str):
+        """The same three calls the form makes, sent straight to the site: enhance the image prompt, generate the image, make the video from it (all settings as in the form)."""
+        from .plan import full_video_prompt
+        tok = self.csrf_token()
+        if not tok:
+            raise StepError("no CSRF token on the page yet")
+        itype = getattr(self, "image_type", None)
+        base = {"_csrf_token": tok}
+        try:
+            enh = self.post("/ai/api/extend_prompt/image", {**base, "prompt": scene["image_prompt"], "imageType": itype or "human"}).get("prompt") or scene["image_prompt"]
+        except StepError as e:
+            log.error("DIRECT enhance failed (%s): the original image prompt is used", e)
+            enh = scene["image_prompt"]
+        img = self.post("/ai/api/generate_image", {**base, "prompt": enh, "enhancePrompt": "0", "type": itype or "creative", "uuid": "", "mediaId": "0", "seed": "", "aspect": ratio, "generatorName": "create_from_prompt"})["uuid"]
+        got = self.page.evaluate(self.WS_JS, [img, 240000, "image"])
+        if not got.get("ok"):
+            raise StepError(f"direct: the image {img} did not arrive: {got.get('frames')}")
+        log.error("DIRECT image %d ready", i)
+        self.page.wait_for_timeout(1500)
+        vid = {**base, "type": itype or "human", "imagePrompt": enh, "prompt": full_video_prompt(scene, getattr(self, "voice", "own")), "uuid": img, "mediaId": "0", "audioMediaId": "0",
+               "isShared": "1", "aspect": ratio, "videoLength": str(int(scene.get("seconds") or 10)), "enhanceHumanFace": "0", "isTalkingVideoFromText": "0", "isNarrationVideo": "0",
+               "enhanceVideoPrompt": "1", "videoOnly": "0", "speed": "", "generatorName": "create_from_prompt", "faceImageMediaId": "0", "faceSwap": "0", "mode": ""}
+        v = self.post("/ai/api/image2video", vid)
+        self.page.evaluate(self.WS_JS, [v["uuid"], 5000, "video"])   # keep a socket open for this clip: its 'image2video' frame arrives in WS_FRAMES
+        log.error("DIRECT video %d submitted (length %s s)", i, vid["videoLength"])
+
     def make_scene(self, i: int, scene: dict, ratio: str):
         from .plan import full_video_prompt
+        if os.environ.get("VX_DIRECT", "1") != "0":
+            try:
+                return self.direct_scene(i, scene, ratio)
+            except Exception as e:  # noqa: BLE001
+                log.error("DIRECT route failed for scene %d (%s): using the form", i, e)
         self.set_ratio(ratio)
         self.find("image_prompt_box").fill(scene["image_prompt"])
         before = self.slide_count()
@@ -672,6 +717,7 @@ class Runner:
         return dest
 
 
+CSRF: dict = {}              # the page's CSRF token (value never logged)
 IMG_REQS: list = []          # one entry per answered /ai/api/generate_image call
 LAST_I2V: dict = {}           # the latest answer of /ai/api/image2video (success flag and message)
 WS_FRAMES: list = []          # text frames the site's notification socket delivered (image previews, video progress and results)
@@ -729,6 +775,9 @@ def attach_network_log(page, store: list):
                     entry["req"] = _redact(json.loads(body))
                 except Exception:  # noqa: BLE001
                     entry["req_form_keys"] = [p.split("=")[0] for p in body.split("&")][:30] if "=" in body and len(body) < 4000 else f"<{len(body)} bytes>"
+                    if "/ai/api/" in req.url and "_csrf_token=" in body:   # the page's own token, kept for the direct route
+                        from urllib.parse import parse_qsl as _pq
+                        CSRF["t"] = dict(_pq(body, keep_blank_values=True)).get("_csrf_token", CSRF.get("t", ""))
                     if "/ai/api/" in req.url and "=" in body:           # calibration for the direct route: the form values of the generation calls (the CSRF token cut, long text shortened)
                         from urllib.parse import parse_qsl
                         entry["req_form"] = {k: ("<csrf>" if "csrf" in k else v[:300]) for k, v in parse_qsl(body, keep_blank_values=True)}
