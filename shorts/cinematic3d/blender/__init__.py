@@ -1,1 +1,0 @@
-"""The Blender Python library of the cinematic engine. Import these modules only inside a Python that has `bpy` (the `bpy` wheel, see ../README.md); everything that does not need Blender lives one level up."""

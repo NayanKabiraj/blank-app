@@ -40,7 +40,7 @@ def old_folders(today: dt.date, keep_days: int) -> list:
     return out
 
 
-OUTPUT_DIRS = ("output", "output_paperui", "output_claymation", "output_storybook", "output_director", "output_stockreel", "output_lineart", "output_anidoodle", "output_cinematic", "work", "renders")
+OUTPUT_DIRS = ("output", "output_videoexpress", "work", "renders")
 
 
 def outputs() -> list:

@@ -196,34 +196,8 @@ def test_flush_stops_and_keeps_the_queue_when_authorization_is_needed(env, monke
     assert json.loads((q / "unpublished" / "a" / "meta.json").read_text())["attempts"] == 0
 
 
-def test_trending_digest_and_hindi_vox_helpers():
-    from shorts import channel_trends as ct
-    from generated_animations.shared import vox
-    rows = [{"id": str(i), "title": t, "channel": "c", "views": 1000 * (i + 1), "seconds": s, "published": "2026-11-20", "tags": []}
-            for i, (t, s) in enumerate([("Why does ice float? Science", 45), ("How planes fly in 3 steps", 600), ("Why does ice float on water", 50), ("Why does ice melt", 55)])]
-    d = ct.trending_digest({"generated": "x", "charts": {"US/Education": rows, "IN/Education": {"error": "no chart"}}})
-    assert d["available"] and d["videos"] == 4 and d["share_questions"] == 0.25 and d["share_under_60s"] == 0.75 and "ice" in d["recurring_words"]
-    assert not ct.trending_digest({"charts": {}})["available"]
-    assert ct._seconds("PT1M5S") == 65 and ct._seconds("PT2H") == 7200
-    ctx = type("C", (), {"lang": "hi"})()
-    assert vox.L(ctx, "JUST GUESSING?", "सिर्फ़ अंदाज़ा?") == "सिर्फ़ अंदाज़ा?" and vox.L(type("C", (), {"lang": "en"})(), "A", "B") == "A"
-    from shorts import plan
-    assert not plan._pack_is_bilingual("chatgpt_vox")
 
 
-def test_hindi_is_back_and_stories_are_labelled_fiction(monkeypatch):
-    import json
-    from pathlib import Path
-    from shorts import config as cfg, niches, plan as P
-    monkeypatch.setattr(cfg, "LANGS", "en,hi")            # the default is English only since 7 Dec 2026 (rule 40); Hindi comes back with VIDEO_LANGS=en,hi
-    assert "hi" in cfg.LANGS.split(",")
-    assert "Horror & Suspense" not in niches.NAMES
-    p = P.Plan.model_validate(json.loads((Path(P.__file__).parent / "sample_plan.json").read_text(encoding="utf-8")))
-    en_only = p.model_copy(update={"hindi": None})
-    assert any("`hindi` block" in x for x in P._lang_and_fiction_problems(en_only))
-    monkeypatch.setattr(cfg, "LANGS", "en")
-    assert not P._lang_and_fiction_problems(en_only)
-    assert P.INTRO_CUE.search("Tonight: one hotel, one rule and a bell that rings by itself.")
 
 
 def test_monetization_scoreboard():
@@ -312,19 +286,6 @@ def test_seo_outliers_use_the_data_api_for_numbers(monkeypatch):
     assert seo.outliers("x") == {"available": False, "reason": "no search results returned"}
 
 
-def test_preview_contact_sheet_and_run_brief(tmp_path):
-    import subprocess
-    from generated_animations.authoring import preview
-    v = tmp_path / "t.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc=size=540x960:rate=10:duration=4", "-pix_fmt", "yuv420p", str(v)], check=True)
-    out = preview.contact_sheet(v, tmp_path / "sheet.png", n=6, width=90, cols=3)
-    from PIL import Image
-    assert Image.open(out).size[0] == 270
-    from shorts import runbrief
-    text = runbrief.brief()
-    assert text.startswith("# Run brief") and "Channel check:" in text and "research_summary must contain" in text
-    assert "6 uploads" in runbrief.target(runbrief.ROOT / "strategy" / "learnings.md")
-    assert runbrief.check_line({}, {"available": False, "reason": "x"}, __import__("datetime").date(2026, 11, 25)).startswith("Channel check: NOT AVAILABLE")
 
 
 def test_eligibility_section():

@@ -2,18 +2,9 @@ import wave
 
 import numpy as np
 
-from shorts import music, sfx
+from shorts import music
 
 
-def test_no_bell_cues_anywhere():
-    cfg = {"segments": [
-        {"start": 0, "end": 6, "hit": 2.0, "graphic": {"kind": "title", "items": []}},
-        {"start": 6, "end": 12, "hit": 8.0, "graphic": {"kind": "quiz", "items": ["a", "b", "c"]}},
-        {"start": 12, "end": 18, "hit": 14.0, "graphic": {"kind": "keyword", "items": []}},
-        {"start": 18, "end": 24, "hit": 20.0, "graphic": {"kind": "stat", "items": []}},
-    ]}
-    cues = sfx.cues_from_timeline(cfg)
-    assert cues and {k for _t, k in cues} == {"pop"}
 
 
 def test_ambient_music_is_warm_and_not_clipped(tmp_path):

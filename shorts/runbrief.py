@@ -110,11 +110,6 @@ def brief(now: dt.datetime | None = None) -> str:
     except Exception:                                                                      # the experiment line must never break the morning brief
         pass
     try:
-        from . import lineart
-        L += ["", lineart.brief_line(today)]
-    except Exception:                                                                      # the line-art line must never break the morning brief
-        pass
-    try:
         from .edu import planner as edu_planner
         slots = edu_planner.plan_day(today.isoformat(), 3, history=hist)
         L += ["", "EDUCATION FIRST (rule 38, from 7 Dec 2026): every Short topic comes from this mix of 30 knowledge domains; one slot is always WISDOM (the takeaway is a lesson to remember). The patterns above decide WHICH angle gets views, not whether it teaches. "

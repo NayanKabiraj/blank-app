@@ -1,11 +1,9 @@
 import json
 from pathlib import Path
 
-from shorts import channel_trends, plan, strategy
+from shorts import channel_trends, strategy
 
 
-def _plan():
-    return plan.Plan.model_validate_json(Path("shorts/sample_plan.json").read_text())
 
 
 def test_sources_line_is_added_once():
@@ -14,17 +12,8 @@ def test_sources_line_is_added_once():
     assert strategy.with_sources(d, "https://z.org") == d
 
 
-def test_seo_problems_flag_long_title_and_many_tags():
-    p = _plan()
-    s = p.english.model_copy(update={"title": "x" * 70, "tags": ["a"] * 10, "description": "no tags here"})
-    probs = plan._seo_problems("english", s)
-    assert len(probs) == 3
 
 
-def test_research_markers_required():
-    p = _plan()
-    probs = plan._strategy_problems(p)
-    assert any("Claims:" in x for x in probs) and any("Channel check:" in x for x in probs) and any("Gap:" in x for x in probs)
 
 
 def test_digest_joins_history_and_hedges_small_samples():
