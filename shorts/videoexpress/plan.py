@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 RATIOS = ("9:16", "16:9")                          # never 1:1 or other ratios (section 0)
-LENGTHS = {10: 1, 20: 2, 30: 3, 40: 4, 50: 5, 60: 6}      # seconds -> number of 10 s scenes (10 s is the longest clip the site makes)
+LENGTHS = {10 * n: n for n in range(1, 61)}                 # seconds -> number of 10 s scenes (10 s is the longest clip the site makes); a documentary has 12-60 scenes
 TRANSITIONS = ("match_on_action", "camera_move_bridge", "exit_and_entry", "time_or_place_jump")
 IMAGE_WORDS = (100, 240)                           # the prompt asks for about 120-220 words
 VIDEO_WORDS = (70, 190)                            # about 90-170 words
@@ -35,6 +35,11 @@ def outro_scene(job: dict) -> dict:  # noqa: D103
     """The automatic last clip (rule 8): the last scene's picture again, the characters wave goodbye and the narrator says the closing line. Disable with "outro": false."""
     last = job["scenes"][-1]
     tags = [c["tag"] for c in job.get("characters", []) if c.get("name") != last.get("solo")]
+    if not tags:                                                         # a documentary: no characters, a slow push-in on the last picture
+        st = (job.get("style") or "").strip()
+        vid = ("The shot holds in the same place and light as the previous scene. Initially everything is calm and the light glows a little warmer. A moment later the camera begins a slow, gentle push-in toward the horizon. "
+               "Then the movement eases to a stop on a quiet, beautiful final framing. Soft natural ambience and a gentle breeze fill the air." + (f" {st}" if st else ""))
+        return {"image_prompt": last["image_prompt"], "video_prompt": vid, "narration": CLOSING_LINE}
     who = " and ".join(tags) if tags else "the characters"
     vid = (f"The shot holds in the same place and light as the previous scene. Initially {who}, turn toward the camera and wave goodbye with big warm smiles. "
            "A moment later they nod happily and the light glows a little warmer around them. Then everything settles into a calm, friendly final pose. "
@@ -79,7 +84,10 @@ def validate(job: dict) -> list[str]:
     if n is None:
         out.append(f"length must be one of {', '.join(map(str, LENGTHS))} (seconds, 10 s per scene), got {job.get('length')!r}")
     chars = job.get("characters") or []
-    if not 1 <= len(chars) <= 3:
+    doc = job.get("kind") == "documentary"
+    if doc and chars:
+        out.append("a documentary has no characters: its pictures are held together by the shared `style` sentence instead (remove `characters`)")
+    if not doc and not 1 <= len(chars) <= 3:
         out.append("one to three characters are required (they differ from story to story; each is generated from its identity tag, no reference photo needed)")
     for i, c in enumerate(chars, 1):
         if not (c.get("name") and c.get("tag")):
@@ -138,11 +146,35 @@ def validate(job: dict) -> list[str]:
         out.append("channel must be main (CuriousLoop explainers) or storybook (StorySutra stories)")
     if job.get("privacy") not in (None, "private", "public"):
         out.append("privacy must be private or public")
-    if job.get("kind") not in (None, "story", "explainer", "recipe"):
-        out.append("kind must be story (StorySutra), explainer (CuriousLoop educational video) or recipe (cooking video)")
+    if job.get("kind") not in (None, "story", "explainer", "recipe", "documentary"):
+        out.append("kind must be story (StorySutra), explainer (CuriousLoop educational video), recipe (cooking video) or documentary (long-form, landscape)")
     for i, sc in enumerate(scenes, 1):
         if sc.get("label") is not None and not 1 <= len(sc["label"]) <= 140:
             out.append(f"scene {i}: label (the text shown on the picture) must be 1-140 characters")
+    if doc:
+        if len(scenes) < 12:
+            out.append("a documentary needs at least 12 scenes (about 2 minutes); the sample length, a full one has 30-60")
+        st = (job.get("style") or "").strip()
+        if len(st.split()) < 8:
+            out.append("a documentary needs `style`: one sentence (8+ words) describing the look, repeated word for word in every image and video prompt so the pictures match")
+        else:
+            for i, sc in enumerate(scenes, 1):
+                if st not in (sc.get("image_prompt") or "") or st not in (sc.get("video_prompt") or ""):
+                    out.append(f"scene {i}: the `style` sentence must appear word for word in the image prompt and the video prompt")
+        if job.get("ratio") != "16:9":
+            out.append("a documentary is landscape: ratio must be 16:9")
+        if not any(sc.get("chapter") for sc in scenes):
+            out.append("a documentary needs chapters: set `chapter` on the first scene of each chapter")
+        if job.get("channel") not in (None, "main"):
+            out.append("documentaries go to the main channel (CuriousLoop): set channel to main")
+        rs = job.get("research") or {}
+        if not (rs.get("lesson") or "").strip() or not rs.get("claims"):
+            out.append("a documentary needs research.lesson and research.claims (rule 4: statuses and sources)")
+    for i, sc in enumerate(scenes, 1):
+        if sc.get("source") is not None and not 1 <= len(sc["source"]) <= 70:
+            out.append(f"scene {i}: source (the small credit line on the picture) must be 1-70 characters")
+        if sc.get("chapter") is not None and not 1 <= len(sc["chapter"]) <= 60:
+            out.append(f"scene {i}: chapter must be 1-60 characters")
     if job.get("kind") == "recipe":
         from . import recipe as R
         if not job.get("recipe"):

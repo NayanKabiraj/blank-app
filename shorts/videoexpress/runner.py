@@ -556,6 +556,13 @@ class Runner:
         import subprocess
         scenes = job.get("scenes", [])
         narr = getattr(self, "narr", [])
+        pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0:s=x", str(video)], capture_output=True, text=True).stdout.strip()
+        try:
+            W, H = (int(v) for v in pr.split("x"))
+        except Exception:  # noqa: BLE001
+            W, H = 1080, 1920
+        land = W > H
+        scl = H / 1920 if not land else H / 1080                # font scale: the sizes below are designed for 1080x1920 (portrait) and 1920x1080 (landscape)
         def t(x: float) -> str:
             h, m, sec = int(x // 3600), int(x % 3600 // 60), x % 60
             return f"{h}:{m:02d}:{sec:05.2f}"
@@ -567,6 +574,10 @@ class Runner:
             if sc.get("label"):
                 lab = wrap_label(sc["label"])
                 ev.append(f"Dialogue: 1,{t(a + 0.2)},{t(b - 0.2)},Label,,0,0,0,,{lab}")
+            if sc.get("chapter"):
+                ev.append(f"Dialogue: 2,{t(a + 0.3)},{t(min(b - 0.2, a + 4.3))},Chapter,,0,0,0,,{sc['chapter']}")
+            if sc.get("source"):
+                ev.append(f"Dialogue: 1,{t(a + 0.2)},{t(b - 0.2)},Source,,0,0,0,,{sc['source']}")
             words = (sc.get("narration") or "").split()
             if words and k < len(narr):
                 nd = narr[k][1]
@@ -580,10 +591,14 @@ class Runner:
         if not ev:
             return video
         ass = OUT / "text.ass"
-        ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\n"
+        sub_sz, lab_sz, ch_sz, src_sz = (int(v * scl) for v in ((54, 54, 40, 30) if land else (64, 54, 46, 34)))
+        sub_mv, lab_mv, ch_mv, src_mv = (int(v * H) for v in ((0.09, 0.14, 0.04, 0.025) if land else (0.156, 0.12, 0.177, 0.13)))     # margins as fractions of the height: subtitles above the source line, label under the chapter row
+        ass.write_text(f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\nWrapStyle: 2\n\n[V4+ Styles]\n"
                        "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-                       "Style: Sub,DejaVu Sans,64,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,300,1\n"
-                       "Style: Label,DejaVu Sans,54,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,230,1\n\n"
+                       f"Style: Sub,DejaVu Sans,{sub_sz},&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,{sub_mv},1\n"
+                       f"Style: Label,DejaVu Sans,{lab_sz},&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,{lab_mv},1\n"
+                       f"Style: Chapter,DejaVu Sans,{ch_sz},&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,4,0,1,4,2,7,60,60,{ch_mv},1\n"
+                       f"Style: Source,DejaVu Sans,{src_sz},&H00DDDDDD,&H000000FF,&H00000000,&H90000000,0,1,0,0,100,100,0,0,1,3,1,1,60,60,{src_mv},1\n\n"
                        "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n" + "\n".join(ev) + "\n", encoding="utf-8")
         out = video.with_name(video.stem + "_text.mp4")
         p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vf", f"ass={ass}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "copy", "-movflags", "+faststart", str(out)], capture_output=True, text=True)

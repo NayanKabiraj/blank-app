@@ -69,6 +69,7 @@ def main(argv: list[str] | None = None) -> int:
     if not job.get("upload"):
         print("The job has no `upload` block (title, description, tags): Claude writes it with the storyboard.")
         return 2
+    short = job.get("ratio") == "9:16" and job.get("kind") != "documentary"          # a landscape documentary is a normal video, not a Short
     channel = a.channel or job.get("channel") or "storybook"
     privacy = job.get("privacy") or None            # "private" keeps a review-gated topic private (CLAUDE.md rules 36 and 38)
     video = Path(a.video)
@@ -80,10 +81,10 @@ def main(argv: list[str] | None = None) -> int:
     thumb = thumbnail_from(video, video.with_suffix(".thumb.jpg"))
     today = dt.date.today().isoformat()
     if a.queue:
-        folder = pending.enqueue(video, script, "en", True, script.description, privacy, job["title"], today, "", thumb, True, channel)
+        folder = pending.enqueue(video, script, "en", short, script.description, privacy, job["title"], today, "", thumb, True, channel)
         print("QUEUED:", folder)
         return 0 if folder else 1
-    res = pending.publish(video, script, "en", True, script.description, privacy, job["title"], today, thumb, True, channel)
+    res = pending.publish(video, script, "en", short, script.description, privacy, job["title"], today, thumb, True, channel)
     print("PUBLISH RESULT:", json.dumps(res))
     _remember(job, channel, res, today)
     return 0 if res.get("video_id") or res.get("queued") else 1

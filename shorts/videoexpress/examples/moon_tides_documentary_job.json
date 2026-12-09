@@ -1,0 +1,183 @@
+{
+ "title": "How the Moon Moves the Ocean 120s",
+ "kind": "documentary",
+ "channel": "main",
+ "domain": "Oceanography and Earth Science",
+ "topic": "How the Moon moves the ocean: why there are two tides a day",
+ "ratio": "16:9",
+ "length": 120,
+ "music": "calm",
+ "style": "Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+ "notes": "Documentary sample, 9 Dec 2026 (format study; the linked reference video could not be opened, so the structure is a general nature-documentary one: hook, three chapters, a source line on every factual card, calm narration, closing reflection). All claims PARTIALLY VERIFIED (search results only). Not copied from any video.",
+ "upload": {
+  "title": "How the Moon Moves the Ocean: Why Two Tides a Day?",
+  "description": "Why does the sea rise and fall twice a day? A short documentary on the Moon's pull, the two tidal bulges, spring and neap tides, the Bay of Fundy, tidal power and the Moon slowly drifting away. Lesson: the tide is the Moon's gravity at work.",
+  "tags": [
+   "how tides work",
+   "moon and tides",
+   "why two tides a day",
+   "spring and neap tides",
+   "bay of fundy",
+   "ocean documentary"
+  ]
+ },
+ "research": {
+  "lesson": "The ocean's rhythm is the Moon's gravity at work: an uneven pull makes two tidal bulges, and Earth spins through them twice a day.",
+  "claims": [
+   {
+    "text": "The Moon's gravity pulls harder on the near side of Earth than on the far side; this difference (the tidal force) leaves ocean bulges toward and away from the Moon, so most coasts have two high tides and two low tides a day.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/what-causes-tides",
+     "https://science.nasa.gov/moon/tides"
+    ]
+   },
+   {
+    "text": "A lunar day is about 24 hours 50 minutes, so tides arrive about 50 minutes later each day.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/what-causes-tides",
+     "https://www.skyatnightmagazine.com/space-science/two-high-low-tides-day"
+    ]
+   },
+   {
+    "text": "Spring tides occur near new and full Moon (Sun and Moon aligned), neap tides near the quarter Moons; about 20% above and below the normal range.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://oceanservice.noaa.gov/facts/springtide.html",
+     "https://parks.canada.ca/pn-np/nb/fundy/nature/environment/marees-tides/vives-mortes-spring-neap"
+    ]
+   },
+   {
+    "text": "The Bay of Fundy has the largest tidal range in the world, up to about 16 m (sources give 11.7 to 16.3 m depending on site and method).",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://www.timeanddate.com/astronomy/moon/tides.html",
+     "https://www.nps.gov/articles/coastal-processes-tides.htm"
+    ]
+   },
+   {
+    "text": "The Rance tidal power station in France opened on 26 November 1966, has 24 turbines and 240 MW capacity and is still in operation.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://www.guinnessworldrecords.com/world-records/382482-first-tidal-power-station",
+     "https://tethys.pnnl.gov/project-sites/la-rance-tidal-barrage"
+    ]
+   },
+   {
+    "text": "Lunar laser ranging shows the Moon receding about 3.8 cm a year; tidal friction takes energy from Earth's spin and lengthens the day (about 1 second every 40,000 years).",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://www.jpl.nasa.gov/news/earth-moon-system/",
+     "https://earthsky.org/tonight/wayward-moon-receding-from-earth/"
+    ]
+   },
+   {
+    "text": "The Moon is on average about 384,000 km from Earth.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://science.nasa.gov/moon/tides"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A cinematic documentary photograph, an aerial shot looking down on a wide coastal bay at dawn at low tide, where silver channels of shallow water wind through glistening brown mudflats and pale sand, with a thin line of calm sea far out and soft pink light on the horizon. A few small wooden fishing boats rest on the mud beside a stone harbour wall. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The aerial shot glides slowly forward over the bay at dawn. Initially the silver channels sparkle across the mudflats while the small boats rest quietly on the mud. A moment later the camera drifts higher and the thin line of the sea appears far out beyond the sand. Then soft pink light spreads across the wet flats and the whole bay glows. The camera ends high over the coast with the harbour wall in view. A gentle breeze, distant gulls and soft water trickles fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "Twice every day, the sea rises and falls. The reason is about three hundred eighty thousand kilometres away.",
+   "label": "Twice a day, the sea rises and falls",
+   "chapter": "Chapter 1 · The pull",
+   "source": "Distance: NASA (about 384,000 km)",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a wide shot of a huge, bright full Moon rising over a calm dark-blue sea at dusk, its grey seas and craters sharp and detailed, with a long glittering path of moonlight across the water and black rocks in the foreground. The sky glows deep orange at the horizon fading to indigo above. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The wide shot holds on the rising Moon over the sea. Initially the Moon sits low over the horizon and its glittering path of light trembles across the dark water. A moment later the Moon climbs slowly higher and the orange glow in the sky fades toward indigo. Then small waves roll toward the rocks in the foreground and catch the moonlight. The camera stays steady on the whole scene. Quiet waves, a faint breeze and a deep calm hush fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "The Moon's gravity pulls on everything on Earth, and the oceans, free to move, respond.",
+   "label": "The Moon's gravity pulls on the oceans",
+   "source": "NOAA",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a close-up of the edge of the sea on wet sand at golden hour, where a thin sheet of clear foamy water slides up the sand and then slowly draws back, leaving shining ripples, tiny bubbles and scattered small shells that glint in the low sun. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The close-up holds on the wet sand at the water's edge. Initially a thin sheet of foamy water slides up over the ripples and the shells and shines in the low sun. A moment later the water slowly draws back and leaves tiny bubbles popping on the sand. Then the next wave slides a little higher up the beach, reaching farther than the last. The camera stays low and steady. Soft fizzing foam, trickling water and gentle surf fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "But gravity weakens with distance, so the Moon pulls harder on the near side of Earth.",
+   "label": "Gravity weakens with distance",
+   "source": "NOAA",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a point-of-view shot from high above Earth in space looking down at the blue planet, its oceans deep blue and its clouds white, with the bright Moon small in the black sky at the edge of the frame and a faint glowing swell in the oceans on the side facing the Moon, drawn as a soft bluish bulge. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The point-of-view shot floats above Earth in space. Initially the blue planet turns slowly below while the small bright Moon hangs at the edge of the frame. A moment later a faint soft bulge of ocean glows on the side facing the Moon and another bulge glows on the opposite side. Then the camera drifts slowly sideways and both bulges stay in place while Earth turns beneath them. A low, soft space hum and a deep quiet fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "That uneven pull stretches the ocean into two bulges, one facing the Moon and one on the opposite side.",
+   "label": "Two tidal bulges",
+   "source": "NOAA",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a high-angle shot looking down on a long curved beach where the sea reaches high up the sand at one end and has drawn far back at the other, showing a wide band of dark wet sand between the dry sand and the water. Soft evening light stretches the long shadows of the dunes. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The high-angle shot holds above the long curved beach. Initially the sea lies far down the beach and a wide band of dark wet sand shines in the evening light. A moment later the water begins to slide steadily up the sand, covering the wet band and moving toward the dunes. Then the waves reach the line of dry sand and pause there. The camera stays high and steady. Gentle surf, a soft rushing of water and a distant gull fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "As Earth spins through those two bulges, a beach sees two high tides and two low tides.",
+   "label": "Two high tides, two low tides a day",
+   "chapter": "Chapter 2 · Two tides a day",
+   "source": "NOAA",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a medium shot of a small stone harbour in bright morning light, where several wooden fishing boats float high and level on calm green water beside old stone steps, their ropes hanging loose, with the water level close to the top of the harbour wall and weathered barnacles visible just below it. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The medium shot holds on the small harbour. Initially the fishing boats float high and level and the water sits close to the top of the stone wall. A moment later the water begins to sink slowly down the wall and the boats settle lower. Then wet stone and green weed appear above the waterline while the ropes slowly tighten. The camera stays steady. Lapping water, creaking ropes and distant gulls fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "Meanwhile the Moon keeps moving along its orbit, so each tide arrives about fifty minutes later than yesterday.",
+   "label": "About 50 minutes later each day",
+   "source": "NOAA",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a top-down shot of a wide sandy bay seen straight down from above at spring tide, with the bright sea reaching far up the beach and swirling in long curved lines of foam, the darker wet sand a thin strip beside the dry dunes and rocks near the top of the frame. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The top-down shot hangs straight above the sandy bay at spring tide. Initially the bright sea sits high on the beach with curved lines of foam drifting across it. A moment later the waves push a little farther up the sand and swirl around the rocks at the top of the frame. Then the water holds at its highest line before it slowly begins to turn back. The camera stays perfectly still. Rolling surf, soft foam and a deep sea hush fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "When the Sun and Moon line up, at new and full Moon, their pulls combine into stronger spring tides.",
+   "label": "Spring tides: new and full Moon",
+   "source": "NOAA",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a low-angle shot looking up from near the waterline at the base of a weathered stone pier at neap tide, where small calm waves lap gently against the dark stone well below the high-water line, with a pale half Moon visible in a clear blue afternoon sky above the pier. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The low-angle shot holds at the base of the stone pier. Initially small calm waves lap against the dark stone well below the high-water line. A moment later the water barely rises and falls, leaving the stripe of wet stone almost unchanged. Then the pale half Moon hangs quietly in the blue sky above the pier. The camera stays low and steady. Soft lapping water, a faint breeze and a quiet afternoon hush fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "At the quarter Moon, their pulls partly cancel, and the weaker neap tides barely climb the shore.",
+   "label": "Neap tides: quarter Moon",
+   "source": "NOAA",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a wide shot of a vast tidal flat at low tide in a deep bay with tall red sandstone cliffs, where a few fishing boats lie tilted on the shining red-brown mud far from the water, and a long silver channel of water winds toward the sea in the distance under a soft cloudy sky. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The wide shot holds on the vast tidal flat. Initially the boats lie tilted on the shining mud and the silver channel glimmers far away. A moment later the first thin sheet of seawater creeps across the flat and begins to fill the channel. Then the water spreads steadily around the stranded boats while clouds drift slowly over the red cliffs. The camera stays steady. Trickling water, a distant sea murmur and calling birds fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "In Canada's Bay of Fundy, the coastline's shape amplifies tides to a range of up to sixteen metres.",
+   "label": "Bay of Fundy: tides up to about 16 m",
+   "chapter": "Chapter 3 · Tides at work",
+   "source": "Parks Canada, NOAA",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a medium shot of a long concrete tidal barrage with large gates standing across the mouth of an estuary in soft grey morning light, with calm sea on one side and a still basin of water on the other, and a small control building at one end under a pale sky. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The medium shot holds on the tidal barrage across the estuary. Initially the water level on the sea side slowly rises against the concrete while the basin on the other side stays calm. A moment later a smooth, strong current begins to flow through the gates and the surface swirls gently. Then the flowing water carries on through the barrage toward the basin as the light brightens. The camera stays steady. A deep rushing of water, a low mechanical hum and distant gulls fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "In France, the Rance power station has turned the rising and falling tide into electricity since nineteen sixty-six.",
+   "label": "La Rance, France: tidal power since 1966",
+   "source": "Guinness World Records, PNNL Tethys",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, an extreme close-up of the cratered grey surface of the Moon in sharp sunlight with long black shadows, and in the black sky above the horizon the small blue and white Earth, glowing softly, with fine lunar dust and sharp rock edges in the foreground. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The extreme close-up holds on the Moon's surface. Initially the sunlight rakes across the craters and the long black shadows hold still. A moment later the camera drifts slowly sideways over the dust and rocks while the small blue Earth glows in the black sky. Then the Earth appears to drift a very little farther away as the camera settles. A deep, silent hush and a faint low hum fill the scene. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "Tidal friction slows Earth's spin, while the Moon drifts away by about four centimetres every year.",
+   "label": "The Moon drifts away: about 3.8 cm a year",
+   "source": "NASA JPL (lunar laser ranging)",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a wide silhouette shot at sunset of a quiet empty beach where the incoming tide spreads a thin sheet of shining water across the sand toward dark rocks, and a pale Moon already shows in the glowing orange and violet sky above the horizon, everything reduced to calm silhouettes and mirrored light. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The wide silhouette shot holds on the quiet beach at sunset. Initially thin sheets of shining water slide across the sand and mirror the orange sky. A moment later the sheet of water spreads a little farther toward the dark rocks while the pale Moon grows brighter above the horizon. Then the colours deepen from orange to violet and the water glows with the last light. The camera stays steady. Soft surf, a gentle breeze and a calm evening hush fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "So the next time you watch the tide come in, remember: you are watching the Moon move an ocean.",
+   "label": "The tide is the Moon's gravity at work"
+  }
+ ]
+}
