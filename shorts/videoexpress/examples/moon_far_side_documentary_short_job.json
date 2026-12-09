@@ -1,0 +1,100 @@
+{
+ "title": "Why The Moon Always Shows One Face 60s",
+ "kind": "documentary",
+ "channel": "main",
+ "domain": "Astronomy and Space",
+ "topic": "Why the Moon always shows the same face to Earth",
+ "ratio": "9:16",
+ "length": 60,
+ "music": "calm",
+ "style": "Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+ "notes": "Fresh vertical documentary Short, 9 Dec 2026, same documentary format as the Moon-tides sample (hook, source line on factual cards, calm narration, closing reflection). Claims PARTIALLY VERIFIED: source pages not opened in this session. Fiction elements: none; scene 4 is an illustrative stone-and-sand model, not a real experiment.",
+ "upload": {
+  "title": "Why Does the Moon Always Show the Same Face?",
+  "description": "Why do we never see the back of the Moon? It spins exactly once per orbit, locked in place by Earth's gravity. Lesson: tidal locking keeps one face turned to us. Narration and visuals are AI-generated.",
+  "tags": [
+   "moon facts",
+   "tidal locking",
+   "far side of the moon",
+   "space explained",
+   "why moon shows same face",
+   "astronomy documentary"
+  ]
+ },
+ "research": {
+  "lesson": "Tidal locking made the Moon's spin match its orbit, so the same face always points at Earth.",
+  "claims": [
+   {
+    "text": "The Moon rotates once on its axis in the same time it takes to orbit Earth, about 27.3 days, so the same side always faces Earth (synchronous rotation).",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://science.nasa.gov/moon/facts/",
+     "https://en.wikipedia.org/wiki/Tidal_locking"
+    ]
+   },
+   {
+    "text": "Earth's gravity (tidal forces) slowed the Moon's spin over a very long time until it locked.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Tidal_locking",
+     "https://science.nasa.gov/moon/facts/"
+    ]
+   },
+   {
+    "text": "The far side has more craters and far fewer dark lava plains than the near side, and was first photographed by the Soviet Luna 3 probe in 1959.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://science.nasa.gov/moon/facts/",
+     "https://en.wikipedia.org/wiki/Far_side_of_the_Moon"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A cinematic documentary photograph, a wide shot of a huge, bright full Moon rising over a calm dark sea at dusk, its familiar grey patches and bright craters sharp and detailed, with a long glittering path of moonlight across the water and black rocks in the foreground. The sky glows deep orange near the horizon and fades to indigo above, and the Moon sits slightly right of centre. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The wide shot holds on the rising Moon over the dark sea. Initially the Moon sits low above the horizon and its glittering path of light trembles across the water. A moment later the Moon climbs slowly higher and the orange glow in the sky fades toward indigo. Then small waves roll toward the black rocks in the foreground and the Moon's grey patches stay perfectly still. Soft waves, a light breeze and a deep calm hush fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "Every night, the Moon shows us the same face. Never once has anyone on Earth seen its back.",
+   "label": "The Moon always shows the same face",
+   "chapter": "The Moon's hidden side",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a close-up of the near side of the full Moon filling the frame, with the dark grey lava plains, bright rayed craters and pale highlands crisp and detailed, lit evenly by sunlight against the black sky, with a thin glowing edge along its round outline. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The close-up holds on the face of the full Moon. Initially the dark plains and the bright rayed craters sit perfectly still against the black sky. A moment later the camera pushes in very slowly toward one large bright crater. Then the thin glowing edge of the Moon shimmers faintly while the pattern of grey plains never shifts. Deep silence and a faint low hum of space fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "That is no accident. The Moon spins, but it takes exactly as long to spin as to orbit.",
+   "label": "Spin time = orbit time",
+   "source": "NASA (about 27.3 days for both)",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a point-of-view shot from high above the Earth in space looking toward the Moon, with the blue and white planet curving along the bottom of the frame and the grey Moon small in the black sky, one dark lava plain clearly facing the Earth and the far side already lit by the Sun behind it. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The point-of-view shot floats above Earth in space. Initially the small grey Moon hangs in the black sky with its dark plains turned toward the blue planet. A moment later the Moon drifts slowly along its orbit and a thin line of sunlight creeps across its far side, while its dark plains keep facing Earth. Then the planet turns gently below. Deep silence and a faint low hum of space fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "Over billions of years, Earth's gravity stretched the Moon's rock, and slowly braked its spin until it locked.",
+   "label": "Tidal locking",
+   "source": "NASA, tidal locking",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a high-angle shot looking down on a tabletop-like diagram built from nature: two round smooth stones, a large dark blue-green stone and a small pale grey stone, resting on a wide sheet of fine pale sand with a single curved line of tiny pebbles drawn around the large stone like an orbit, soft morning light from the left. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The high-angle shot holds above the sand. Initially the small pale stone sits on the curved line of pebbles beside the large dark stone. A moment later a gentle breeze pushes a thin drift of sand and the small stone seems to turn slowly while travelling along the curve, always keeping the same side toward the large stone. Then the camera rises a little to show the full circle. Soft wind and a quiet hush fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "It is like walking around a friend while always facing them. You turn once per lap, never more.",
+   "label": "Walk around a friend, facing them",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, an extreme close-up of the cratered grey surface of the far side of the Moon in sharp sunlight with long black shadows, almost no dark lava plains, only rough pale highlands covered in overlapping craters, with fine lunar dust and sharp rock edges in the foreground. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The extreme close-up holds on the far side's rough surface. Initially sunlight rakes across the overlapping craters and the long black shadows hold still. A moment later the camera drifts slowly sideways over the dust and rocks. Then the tiny blue and white Earth is nowhere to be seen in the black sky, only stars. Deep silence and a faint low hum of space fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "The far side looks very different: more craters, fewer dark plains. We first saw it in nineteen fifty-nine.",
+   "label": "The far side: more craters",
+   "source": "NASA, Luna 3 (1959)",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A cinematic documentary photograph, a wide silhouette shot at dusk of a quiet empty beach with the pale Moon already glowing in the violet and orange sky above the horizon, a thin sheet of shining water spreading across the sand, and dark rocks in the foreground, everything reduced to calm silhouettes and soft reflections. The mood is quiet, patient and awe-inspiring, with fine realistic detail in every texture and a natural sense of scale. Photorealistic textures and true-to-life colours, with a clear subject placed in the central area of the frame, and no people, no text, no numbers and no signs anywhere in the picture. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "video_prompt": "The wide silhouette shot holds on the quiet beach at dusk. Initially thin sheets of shining water slide across the sand and mirror the glowing sky. A moment later the sheet of water spreads a little farther while the pale Moon grows brighter above the horizon. Then the last light fades slowly into deep blue. Soft waves, a light breeze and a deep calm hush fill the air. Cinematic nature-documentary footage, natural light, realistic colours and a calm, steady camera.",
+   "narration": "So tonight, look up. You are seeing the one face the Moon has shown Earth for billions of years.",
+   "label": "One face, for billions of years"
+  }
+ ]
+}

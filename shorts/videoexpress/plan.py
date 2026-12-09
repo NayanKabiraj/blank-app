@@ -152,8 +152,10 @@ def validate(job: dict) -> list[str]:
         if sc.get("label") is not None and not 1 <= len(sc["label"]) <= 140:
             out.append(f"scene {i}: label (the text shown on the picture) must be 1-140 characters")
     if doc:
-        if len(scenes) < 12:
-            out.append("a documentary needs at least 12 scenes (about 2 minutes); the sample length, a full one has 30-60")
+        if job.get("ratio") not in ("16:9", "9:16"):
+            out.append("a documentary is landscape 16:9 (long form) or vertical 9:16 (a Short of 6 scenes): ratio must be 16:9 or 9:16")
+        elif len(scenes) < (12 if job.get("ratio") == "16:9" else 6):
+            out.append("a landscape documentary needs at least 12 scenes (about 2 minutes); a vertical documentary Short needs 6")
         st = (job.get("style") or "").strip()
         if len(st.split()) < 8:
             out.append("a documentary needs `style`: one sentence (8+ words) describing the look, repeated word for word in every image and video prompt so the pictures match")
@@ -161,8 +163,6 @@ def validate(job: dict) -> list[str]:
             for i, sc in enumerate(scenes, 1):
                 if st not in (sc.get("image_prompt") or "") or st not in (sc.get("video_prompt") or ""):
                     out.append(f"scene {i}: the `style` sentence must appear word for word in the image prompt and the video prompt")
-        if job.get("ratio") != "16:9":
-            out.append("a documentary is landscape: ratio must be 16:9")
         if not any(sc.get("chapter") for sc in scenes):
             out.append("a documentary needs chapters: set `chapter` on the first scene of each chapter")
         if job.get("channel") not in (None, "main"):

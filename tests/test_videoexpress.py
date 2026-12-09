@@ -221,8 +221,8 @@ def test_documentary_rules():
     assert any("needs `style`" in p for p in plan.validate(j))
     j = _doc(); j["scenes"][3]["video_prompt"] = j["scenes"][3]["video_prompt"].replace(j["style"], "")
     assert any("style` sentence must appear" in p for p in plan.validate(j))
-    j = _doc(); j["ratio"] = "9:16"
-    assert any("landscape" in p for p in plan.validate(j))
+    j = _doc(); j["ratio"] = "4:3"
+    assert any("16:9 (long form) or vertical 9:16" in p for p in plan.validate(j))
     j = _doc(); j["characters"] = [{"name": "A", "tag": "a character with a long enough tag for the check"}]
     assert any("no characters" in p for p in plan.validate(j))
     j = _doc()

@@ -69,7 +69,7 @@ def main(argv: list[str] | None = None) -> int:
     if not job.get("upload"):
         print("The job has no `upload` block (title, description, tags): Claude writes it with the storyboard.")
         return 2
-    short = job.get("ratio") == "9:16" and job.get("kind") != "documentary"          # a landscape documentary is a normal video, not a Short
+    short = job.get("ratio") == "9:16"          # a landscape documentary is a normal video; a vertical one is a Short
     channel = a.channel or job.get("channel") or "storybook"
     privacy = job.get("privacy") or None            # "private" keeps a review-gated topic private (CLAUDE.md rules 36 and 38)
     video = Path(a.video)
