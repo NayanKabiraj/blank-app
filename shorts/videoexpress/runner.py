@@ -433,7 +433,14 @@ class Runner:
         self.set_ratio(ratio)
         self.find("image_prompt_box").fill(scene["image_prompt"])
         before = self.slide_count()
-        self.click("create_image_button")                         # image-to-video route: first the still image, then the video animates it
+        for attempt in range(1, 5):                               # the site sometimes ignores a click: click again until a generate_image request is answered
+            n_req = len(IMG_REQS)
+            self.click("create_image_button")                     # image-to-video route: first the still image, then the video animates it
+            self.page.wait_for_timeout(20000)
+            if len(IMG_REQS) > n_req or self.slide_count() > before:
+                break
+            log.error("create image not accepted on try %d (scene %d)", attempt, i)
+            self.find("image_prompt_box").fill(scene["image_prompt"])
         self.wait_image(f"image{i}", before)
         self.shot(f"image{i}_ready")
         self.find("video_prompt_box").fill(full_video_prompt(scene, getattr(self, "voice", "own")))
@@ -653,6 +660,7 @@ class Runner:
         return dest
 
 
+IMG_REQS: list = []          # one entry per answered /ai/api/generate_image call
 LAST_I2V: dict = {}           # the latest answer of /ai/api/image2video (success flag and message)
 WS_FRAMES: list = []          # text frames the site's notification socket delivered (image previews, video progress and results)
 def wrap_label(label: str, width: int = 26) -> str:
@@ -714,6 +722,8 @@ def attach_network_log(page, store: list):
             if "json" in ct:
                 try:
                     body_json = resp.json()
+                    if req.url.endswith("/ai/api/generate_image"):
+                        IMG_REQS.append(1)
                     if req.url.endswith("/ai/api/image2video") and isinstance(body_json, dict):
                         LAST_I2V.clear()
                         LAST_I2V.update({k: body_json.get(k) for k in ("success", "message", "error")})
