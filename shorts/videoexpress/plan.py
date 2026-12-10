@@ -163,6 +163,8 @@ def validate_drama(job: dict) -> list[str]:
 
 def validate(job: dict) -> list[str]:
     """Every problem found, as readable sentences. Empty = the job may be run."""
+    if job.get("kind") == "probe":                     # a read-only look at the site (menus, libraries); nothing is created
+        return []
     if job.get("kind") == "drama":
         return validate_drama(job)
     out: list[str] = []
