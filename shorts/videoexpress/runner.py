@@ -585,6 +585,14 @@ class Runner:
         clips = self.library_clips(n)
         if len(clips) < n or any(c.stat().st_size < 10000 for c in clips):
             raise StepError("a clip file is missing or empty")
+        if job.get("clips_only"):                                # hand the clips over as they are (scene order): <title>_clip01_final.mp4 ... so the workflow keeps them for the outside editor
+            named = []
+            for k, c in enumerate(clips, 1):
+                dest = OUT / f"{job['title'].replace(' ', '_')}_clip{k:02d}_final.mp4"
+                dest.write_bytes(c.read_bytes())
+                named.append(dest)
+            log.error("CLIPS ONLY: %d clips saved, no joining, no narration", len(named))
+            return named[-1]
         if job.get("kind") == "drama":
             clips = self.trim_drama(job, clips)
         final = OUT / f"{job['title'].replace(' ', '_')}_final.mp4"
@@ -938,6 +946,9 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
         if job.get("outro", True):
             narrator.prepare_narration(job, [scenes[-1]])
             narrator.narr = [None] * (len(scenes) - 1) + narrator.narr
+    elif job.get("clips_only"):                                # clips for an outside editor (Videosly): no narration here, every clip the site's longest (10 s) so a longer voiceover fits
+        for sc in scenes:
+            sc["seconds"] = 10
     elif voice == "own":
         narrator.prepare_narration(job, scenes)               # speaks every line first, sets each clip's length
     sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
