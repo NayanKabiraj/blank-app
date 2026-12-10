@@ -13,7 +13,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-from .plan import full_video_prompt, outro_scene
+from .plan import full_video_prompt, outro_scene, CLOSING_LINE
 
 log = logging.getLogger("videoexpress")
 HERE = Path(__file__).resolve().parent
@@ -297,6 +297,7 @@ class Runner:
             self.page.wait_for_timeout(1500)
             for key, c in (("reference_photo_1_button", a), ("reference_photo_2_button", b)):
                 self.upload_reference(key, self.download(c["image"], workdir / f"{c['name']}.png"))
+        self.job = job
         self.image_type = job.get("image_type")
         if self.image_type:                                      # set separately by the job: Creative mode greys the image type out, so it goes OFF first (owner, 8 Dec 2026)
             self.set_named("image_creative_mode", False)
@@ -344,9 +345,12 @@ class Runner:
         for name, want in self.CHECKBOXES:                       # advanced mode first matters: it reveals the video options
             if name == "advanced_mode":
                 self.set_named(name, want)
+        drama = (getattr(self, "job", None) or {}).get("kind") == "drama"
         for name, want in self.CHECKBOXES:
             if name == "image_creative_mode":
                 want = creative
+            if drama and name in ("shared", "auto_enhance_prompt", "enhance_video_prompt"):
+                want = False                             # the Mini Drama playbook: the gallery box off, both enhance options off (the character lines are never rewritten)
             if name != "advanced_mode":
                 self.set_named(name, want)
         log.error("FORM CHECKBOXES: %s", json.dumps(self.checkbox_states()))
@@ -412,7 +416,22 @@ class Runner:
             out.append(dest)
         return out
 
-    def wait_clips(self, count: int, minutes: int = 25):
+    def library_done(self, count: int) -> int:
+        """How many of the `count` newest clips in My AI Videos are finished (the library is the truth when a socket frame is lost)."""
+        try:
+            cats = self.page.evaluate("""async () => (await (await fetch('/library/get_categories/4', {credentials: 'same-origin'})).json())""")
+            cat = next((c for c in cats.get("data", []) if c.get("name") == "my_ai_videos"), None)
+            if not cat:
+                return 0
+            res = self.page.evaluate("""async (a) => (await (await fetch('/api/library/get_media/4?categoryId=' + a[0] + '&page=1&start=0&limit=' + a[1] + '&query=&orderBy=id&orderDir=desc&filter=', {credentials: 'same-origin'})).json())""", [cat["id"], count])
+            items = (res.get("results") or [])[:count]
+            log.error("LIBRARY poll: %s", json.dumps([(it.get("id"), it.get("status"), it.get("isPending"), it.get("duration")) for it in items]))
+            return sum(1 for it in items if not it.get("isPending") and it.get("duration"))
+        except Exception as e:  # noqa: BLE001
+            log.error("library poll failed: %s", e)
+            return 0
+
+    def wait_clips(self, count: int, minutes: int = 45):
         """Each finished clip is announced on the notification socket by a bare 'image2video' frame; wait for `count` of them."""
         end = time.time() + minutes * 60
         n = 0
@@ -424,16 +443,93 @@ class Runner:
             if done >= count:
                 self.page.wait_for_timeout(5000)
                 return
+            if n % 6 == 5 and self.library_done(count) >= count:       # every minute: the library knows even when a socket frame was lost
+                log.error("CLIP WAIT: the library shows all %d clips finished", count)
+                return
             n += 1
             time.sleep(10)
         raise StepError(f"only {sum(1 for fr in WS_FRAMES if fr.strip() == 'image2video')} of {count} clips finished after {minutes} min. {self.shot('timeout_clips')}")
 
+    POST_JS = """async (a) => { const r = await fetch(a[0], {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest'}, body: new URLSearchParams(a[1])}); const t = await r.text(); try { return {status: r.status, json: JSON.parse(t)}; } catch (e) { return {status: r.status, text: t.slice(0, 300)}; } }"""
+    WS_JS = """async (a) => new Promise(res => { const ws = new WebSocket('wss://ws.talkingphotos.ai/'); const fr = []; const t = setTimeout(() => { ws.close(); res({ok: false, frames: fr}); }, a[1]); ws.onopen = () => ws.send(JSON.stringify({recipient_uuid: a[0], message: 'connected'})); ws.onmessage = e => { const d = String(e.data); fr.push(d.slice(0, 160)); if (a[2] === 'image' && d.includes('.jpg')) { clearTimeout(t); ws.close(); res({ok: true, frames: fr}); } }; if (a[2] === 'video') { window.__vx = window.__vx || []; window.__vx.push(ws); clearTimeout(t); res({ok: true, frames: fr}); } })"""
+
+    def csrf_token(self) -> str:
+        tok = self.page.evaluate("""() => { const i = document.querySelector('input[name="_csrf_token"],input[name="csrf_token"],input[name="_csrf"]'); if (i && i.value) return i.value; const m = document.querySelector('meta[name*="csrf" i]'); if (m && m.content) return m.content; return (window.csrf_token || window._csrf_token || window.csrfToken || ''); }""")
+        return tok or CSRF.get("t", "")
+
+    def post(self, path: str, fields: dict) -> dict:
+        res = self.page.evaluate(self.POST_JS, [f"https://app.videoexpress.ai{path}", fields])
+        log.error("DIRECT %s -> %s", path, json.dumps({k: (v if k != "json" else {kk: (str(vv)[:60]) for kk, vv in (v or {}).items()}) for k, v in res.items()}, ensure_ascii=False)[:400])
+        if res.get("status") != 200 or not (res.get("json") or {}).get("success"):
+            raise StepError(f"direct call {path} refused: {json.dumps(res, ensure_ascii=False)[:300]}")
+        return res["json"]
+
+    def direct_scene(self, i: int, scene: dict, ratio: str):
+        """The same three calls the form makes, sent straight to the site: enhance the image prompt, generate the image, make the video from it (all settings as in the form)."""
+        from .plan import full_video_prompt
+        tok = self.csrf_token()
+        if not tok:
+            raise StepError("no CSRF token on the page yet")
+        itype = getattr(self, "image_type", None)
+        base = {"_csrf_token": tok}
+        drama = (getattr(self, "job", None) or {}).get("kind") == "drama"
+        try:
+            if drama:
+                raise StepError("drama: the image prompt is used exactly as written (enhance off)")
+            enh = self.post("/ai/api/extend_prompt/image", {**base, "prompt": scene["image_prompt"], "imageType": itype or "human"}).get("prompt") or scene["image_prompt"]
+        except StepError as e:
+            log.error("DIRECT enhance failed (%s): the original image prompt is used", e)
+            enh = scene["image_prompt"]
+        img = self.post("/ai/api/generate_image", {**base, "prompt": enh, "enhancePrompt": "0", "type": itype or "creative", "uuid": "", "mediaId": "0", "seed": "", "aspect": ratio, "generatorName": "create_from_prompt"})["uuid"]
+        got = self.page.evaluate(self.WS_JS, [img, 240000, "image"])
+        if not got.get("ok"):
+            raise StepError(f"direct: the image {img} did not arrive: {got.get('frames')}")
+        log.error("DIRECT image %d ready", i)
+        self.page.wait_for_timeout(1500)
+        vid = {**base, "type": itype or "human", "imagePrompt": enh, "prompt": full_video_prompt(scene, getattr(self, "voice", "own")), "uuid": img, "mediaId": "0", "audioMediaId": "0",
+               "isShared": "0" if drama else "1", "aspect": ratio, "videoLength": str(int(scene.get("seconds") or 10)), "enhanceHumanFace": "0", "isTalkingVideoFromText": "0", "isNarrationVideo": "0",
+               "enhanceVideoPrompt": "0" if drama else "1", "videoOnly": "0", "speed": "", "generatorName": "create_from_prompt", "faceImageMediaId": "0", "faceSwap": "0", "mode": ""}
+        for wait_try in range(12):                                 # the site allows only a few videos in flight: wait and ask again (nothing was created by the refusal)
+            try:
+                v = self.post("/ai/api/image2video", vid)
+                break
+            except StepError as e:
+                if "wait until your existing videos" not in str(e) or wait_try == 11:
+                    raise
+                log.error("DIRECT video %d: the site is busy with earlier videos, waiting 30 s (try %d)", i, wait_try + 1)
+                self.page.wait_for_timeout(30000)
+        self.page.evaluate(self.WS_JS, [v["uuid"], 5000, "video"])   # keep a socket open for this clip: its 'image2video' frame arrives in WS_FRAMES
+        log.error("DIRECT video %d submitted (length %s s)", i, vid["videoLength"])
+
     def make_scene(self, i: int, scene: dict, ratio: str):
         from .plan import full_video_prompt
+        if os.environ.get("VX_DIRECT", "1") != "0":
+            try:
+                return self.direct_scene(i, scene, ratio)
+            except Exception as e:  # noqa: BLE001
+                log.error("DIRECT route failed for scene %d (%s): using the form", i, e)
         self.set_ratio(ratio)
         self.find("image_prompt_box").fill(scene["image_prompt"])
         before = self.slide_count()
-        self.click("create_image_button")                         # image-to-video route: first the still image, then the video animates it
+        for attempt in range(1, 5):                               # the site sometimes ignores a click: click again until a generate_image request is answered
+            n_req = len(IMG_REQS)
+            self.click("create_image_button")                     # image-to-video route: first the still image, then the video animates it
+            self.page.wait_for_timeout(20000)
+            if len(IMG_REQS) > n_req or self.slide_count() > before:
+                break
+            log.error("create image not accepted on try %d (scene %d)", attempt, i)
+            try:
+                log.error("CREATE IMAGE BUTTON: %s", self.page.evaluate("""() => [...document.querySelectorAll('button')].filter(b => /Create Image/.test(b.innerText)).map(b => [b.disabled, b.className.slice(0, 60), b.offsetParent !== null])"""))
+                log.error("TOASTS: %s", json.dumps(self.page.evaluate("""() => [...document.querySelectorAll('[class*=toast],[class*=alert],[class*=swal],[role=alert],[class*=noty]')].filter(e => e.offsetParent !== null && (e.innerText || '').trim()).slice(0, 6).map(e => e.innerText.replace(/\\s+/g, ' ').slice(0, 200))""")))
+            except Exception as e:  # noqa: BLE001
+                log.error("diag failed: %s", e)
+            if attempt == 2:                                     # still ignored: open a fresh form (the site's form can stay locked after a video request)
+                log.error("create image: reopening the prompt form for scene %d", i)
+                self.open_creator(ratio)
+                self.configure(getattr(self, "job", {}) or {}, OUT / "refs")
+                self.set_ratio(ratio)
+                before = self.slide_count()
+            self.find("image_prompt_box").fill(scene["image_prompt"])
         self.wait_image(f"image{i}", before)
         self.shot(f"image{i}_ready")
         self.find("video_prompt_box").fill(full_video_prompt(scene, getattr(self, "voice", "own")))
@@ -489,6 +585,8 @@ class Runner:
         clips = self.library_clips(n)
         if len(clips) < n or any(c.stat().st_size < 10000 for c in clips):
             raise StepError("a clip file is missing or empty")
+        if job.get("kind") == "drama":
+            clips = self.trim_drama(job, clips)
         final = OUT / f"{job['title'].replace(' ', '_')}_final.mp4"
         raw = OUT / "joined_nomusic.mp4"
         if n == 1:
@@ -501,6 +599,27 @@ class Runner:
         if p.returncode != 0 or not raw.exists():
             raise StepError("joining the clips failed: " + p.stderr[-300:])
         return self.finish_audio(raw, final, job, clips)
+
+    def trim_drama(self, job: dict, clips: list[Path]) -> list[Path]:
+        """The playbook's default dead-air trim (it cannot judge motion from here): a silent 4 s clip loses its first 0.5 s and last 1.0 s (keeps 2.5 s), a 5 s clip with a line loses 0.3 s and 0.6 s
+        (keeps 4.1 s); the closing clip is kept whole. Audio and picture are cut together and re-encoded so the joins stay clean."""
+        import subprocess
+        out = []
+        for k, c in enumerate(clips):
+            sc = job["scenes"][k] if k < len(job["scenes"]) else None
+            if not sc or not sc.get("seconds") or sc.get("narration") == CLOSING_LINE:      # the closing clip is kept whole
+                out.append(c)
+                continue
+            head, tail = (0.3, 0.6) if sc.get("line") else (0.5, 1.0)
+            o = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(c)], capture_output=True, text=True).stdout.strip()
+            keep = max(1.5, float(o or 0) - head - tail)
+            dest = c.with_name(c.stem + "_trim.mp4")
+            p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{head}", "-i", str(c), "-t", f"{keep:.2f}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "aac", "-b:a", "160k", str(dest)], capture_output=True, text=True)
+            if p.returncode != 0 or not dest.exists():
+                raise StepError(f"trimming clip {k + 1} failed: " + p.stderr[-200:])
+            log.error("TRIM clip %d: %.1f s -> %.1f s", k + 1, float(o or 0), keep)
+            out.append(dest)
+        return out
 
     def finish_audio(self, raw: Path, final: Path, job: dict, clips: list[Path]) -> Path:
         """The sound of the finished video: the clips' own ambient sound (quiet), the narration (the repository's own Chatterbox voice, one line per clip, starting just after the clip starts)
@@ -517,12 +636,14 @@ class Runner:
         inputs = ["-i", str(raw)]
         parts = []
         narr = getattr(self, "narr", [])
-        if narr:
-            for k, (wav, d) in enumerate(narr):
+        narr_in = [(k, e) for k, e in enumerate(narr) if e is not None]      # a drama has a narrator line only on the closing clip
+        if narr_in:
+            for j, (k, (wav, d)) in enumerate(narr_in):
                 inputs += ["-i", str(wav)]
                 delay = int((starts[k] + 0.35) * 1000) if k < len(starts) else int(total * 1000)
-                parts.append(f"[{k + 1}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={delay}|{delay}[n{k}]")
-            parts.append("".join(f"[n{k}]" for k in range(len(narr))) + f"amix=inputs={len(narr)}:duration=longest:normalize=0,apad[nv]")
+                parts.append(f"[{j + 1}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={delay}|{delay}[n{j}]")
+            parts.append("".join(f"[n{j}]" for j in range(len(narr_in))) + f"amix=inputs={len(narr_in)}:duration=longest:normalize=0,apad[nv]")
+        narr = narr_in
         mood = job.get("music")
         want_music = mood is not False
         if want_music:
@@ -532,10 +653,10 @@ class Runner:
             inputs += ["-i", str(wav)]
             mi = len(narr) + 1
             parts.append(f"[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.20,afade=t=in:d=1.5,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[mu]")
-        parts.append("[0:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.30[amb]")
+        parts.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={1.0 if job.get('kind') == 'drama' else 0.30}[amb]")     # a drama keeps the site's own dialogue and sound at full level
         mix = ["[amb]"]
         if narr:
-            parts.append("[nv]asplit=2[vo][sc]")
+            parts.append("[nv]asplit=2[vo][sc]" if want_music else "[nv]anull[vo]")
             mix.append("[vo]")
         if want_music:
             if narr:
@@ -556,6 +677,13 @@ class Runner:
         import subprocess
         scenes = job.get("scenes", [])
         narr = getattr(self, "narr", [])
+        pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0:s=x", str(video)], capture_output=True, text=True).stdout.strip()
+        try:
+            W, H = (int(v) for v in pr.split("x"))
+        except Exception:  # noqa: BLE001
+            W, H = 1080, 1920
+        land = W > H
+        scl = H / 1920 if not land else H / 1080                # font scale: the sizes below are designed for 1080x1920 (portrait) and 1920x1080 (landscape)
         def t(x: float) -> str:
             h, m, sec = int(x // 3600), int(x % 3600 // 60), x % 60
             return f"{h}:{m:02d}:{sec:05.2f}"
@@ -567,8 +695,14 @@ class Runner:
             if sc.get("label"):
                 lab = wrap_label(sc["label"])
                 ev.append(f"Dialogue: 1,{t(a + 0.2)},{t(b - 0.2)},Label,,0,0,0,,{lab}")
+            if sc.get("chapter"):
+                ev.append(f"Dialogue: 2,{t(a + 0.3)},{t(min(b - 0.2, a + 4.3))},Chapter,,0,0,0,,{sc['chapter']}")
+            if sc.get("source"):
+                ev.append(f"Dialogue: 1,{t(a + 0.2)},{t(b - 0.2)},Source,,0,0,0,,{sc['source']}")
+            if sc.get("line"):                                   # a drama: the spoken line as a subtitle
+                ev.append(f"Dialogue: 0,{t(a + 0.1)},{t(b - 0.05)},Sub,,0,0,0,,{sc['line']}")
             words = (sc.get("narration") or "").split()
-            if words and k < len(narr):
+            if words and k < len(narr) and narr[k] is not None:
                 nd = narr[k][1]
                 chunks = [words[i:i + 4] for i in range(0, len(words), 4)]
                 total_chars = sum(len(" ".join(c)) for c in chunks) or 1
@@ -580,10 +714,14 @@ class Runner:
         if not ev:
             return video
         ass = OUT / "text.ass"
-        ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\n"
+        sub_sz, lab_sz, ch_sz, src_sz = (int(v * scl) for v in ((54, 54, 40, 30) if land else (64, 54, 46, 34)))
+        sub_mv, lab_mv, ch_mv, src_mv = (int(v * H) for v in ((0.09, 0.14, 0.04, 0.025) if land else (0.156, 0.12, 0.177, 0.13)))     # margins as fractions of the height: subtitles above the source line, label under the chapter row
+        ass.write_text(f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\nWrapStyle: 2\n\n[V4+ Styles]\n"
                        "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-                       "Style: Sub,DejaVu Sans,64,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,300,1\n"
-                       "Style: Label,DejaVu Sans,54,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,230,1\n\n"
+                       f"Style: Sub,DejaVu Sans,{sub_sz},&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,{sub_mv},1\n"
+                       f"Style: Label,DejaVu Sans,{lab_sz},&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,{lab_mv},1\n"
+                       f"Style: Chapter,DejaVu Sans,{ch_sz},&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,4,0,1,4,2,7,60,60,{ch_mv},1\n"
+                       f"Style: Source,DejaVu Sans,{src_sz},&H00DDDDDD,&H000000FF,&H00000000,&H90000000,0,1,0,0,100,100,0,0,1,3,1,1,60,60,{src_mv},1\n\n"
                        "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n" + "\n".join(ev) + "\n", encoding="utf-8")
         out = video.with_name(video.stem + "_text.mp4")
         p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vf", f"ass={ass}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-c:a", "copy", "-movflags", "+faststart", str(out)], capture_output=True, text=True)
@@ -638,6 +776,8 @@ class Runner:
         return dest
 
 
+CSRF: dict = {}              # the page's CSRF token (value never logged)
+IMG_REQS: list = []          # one entry per answered /ai/api/generate_image call
 LAST_I2V: dict = {}           # the latest answer of /ai/api/image2video (success flag and message)
 WS_FRAMES: list = []          # text frames the site's notification socket delivered (image previews, video progress and results)
 def wrap_label(label: str, width: int = 26) -> str:
@@ -694,11 +834,19 @@ def attach_network_log(page, store: list):
                     entry["req"] = _redact(json.loads(body))
                 except Exception:  # noqa: BLE001
                     entry["req_form_keys"] = [p.split("=")[0] for p in body.split("&")][:30] if "=" in body and len(body) < 4000 else f"<{len(body)} bytes>"
+                    if "/ai/api/" in req.url and "_csrf_token=" in body:   # the page's own token, kept for the direct route
+                        from urllib.parse import parse_qsl as _pq
+                        CSRF["t"] = dict(_pq(body, keep_blank_values=True)).get("_csrf_token", CSRF.get("t", ""))
+                    if "/ai/api/" in req.url and "=" in body:           # calibration for the direct route: the form values of the generation calls (the CSRF token cut, long text shortened)
+                        from urllib.parse import parse_qsl
+                        entry["req_form"] = {k: ("<csrf>" if "csrf" in k else v[:300]) for k, v in parse_qsl(body, keep_blank_values=True)}
             ct = resp.headers.get("content-type", "")
             entry["ct"] = ct[:40]
             if "json" in ct:
                 try:
                     body_json = resp.json()
+                    if req.url.endswith("/ai/api/generate_image"):
+                        IMG_REQS.append(1)
                     if req.url.endswith("/ai/api/image2video") and isinstance(body_json, dict):
                         LAST_I2V.clear()
                         LAST_I2V.update({k: body_json.get(k) for k in ("success", "message", "error")})
@@ -706,7 +854,7 @@ def attach_network_log(page, store: list):
                 except Exception:  # noqa: BLE001
                     pass
             store.append(entry)
-            log.error("NET %s", json.dumps(entry, ensure_ascii=False)[:1500])
+            log.error("NET %s", json.dumps(entry, ensure_ascii=False)[:4500])
         except Exception:  # noqa: BLE001
             pass
     page.on("response", on_response)
@@ -746,7 +894,12 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
     voice = job.get("voice", "own")
     narrator = Runner.__new__(Runner)
     narrator.narr = []
-    if voice == "own":
+    if job.get("kind") == "drama":
+        voice = "native"                                       # dialogue and sound come from the site; only the closing line is the repository's own voice
+        if job.get("outro", True):
+            narrator.prepare_narration(job, [scenes[-1]])
+            narrator.narr = [None] * (len(scenes) - 1) + narrator.narr
+    elif voice == "own":
         narrator.prepare_narration(job, scenes)               # speaks every line first, sets each clip's length
     sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
     OUT.mkdir(parents=True, exist_ok=True)

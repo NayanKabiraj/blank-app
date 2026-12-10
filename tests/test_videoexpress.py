@@ -21,7 +21,7 @@ def test_ratio_and_length_are_restricted():
     assert any("ratio" in p for p in plan.validate(j))
     j = job(); j["length"] = 25
     assert any("length" in p for p in plan.validate(j))
-    j = job(); j["length"] = 70
+    j = job(); j["length"] = 610
     assert any("length" in p for p in plan.validate(j))
 
 
@@ -203,3 +203,54 @@ def test_qa_sheet_is_small_and_the_video_is_not_needed_afterwards(tmp_path):
     from shorts.videoexpress import qa
     sheet, report = qa.make(v, tmp_path / "qa")
     assert sheet.exists() and sheet.stat().st_size < 400_000 and "Demo" in report.read_text()
+
+
+def _doc():
+    return plan.load("shorts/videoexpress/examples/moon_tides_documentary_job.json")
+
+
+def test_documentary_example_validates_and_has_no_characters():
+    j = _doc()
+    assert plan.validate(j) == [] and j["ratio"] == "16:9" and "characters" not in j
+
+
+def test_documentary_rules():
+    j = _doc(); j["scenes"] = j["scenes"][:8]; j["length"] = 80
+    assert any("at least 12 scenes" in p for p in plan.validate(j))
+    j = _doc(); j["style"] = "short"
+    assert any("needs `style`" in p for p in plan.validate(j))
+    j = _doc(); j["scenes"][3]["video_prompt"] = j["scenes"][3]["video_prompt"].replace(j["style"], "")
+    assert any("style` sentence must appear" in p for p in plan.validate(j))
+    j = _doc(); j["ratio"] = "4:3"
+    assert any("16:9 (long form) or vertical 9:16" in p for p in plan.validate(j))
+    j = _doc(); j["characters"] = [{"name": "A", "tag": "a character with a long enough tag for the check"}]
+    assert any("no characters" in p for p in plan.validate(j))
+    j = _doc()
+    for sc in j["scenes"]:
+        sc.pop("chapter", None)
+    assert any("needs chapters" in p for p in plan.validate(j))
+
+
+def test_documentary_outro_is_a_calm_push_in_without_waving():
+    from shorts.videoexpress import runner
+    o = runner.outro_scene(_doc())
+    assert "wave" not in o["video_prompt"].lower() and _doc()["style"] in o["video_prompt"] and o["narration"] == plan.CLOSING_LINE
+
+
+def test_drama_example_validates_and_rules():
+    import copy, json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/supermoon_mini_drama_job.json").read_text())
+    assert plan.validate(j) == []
+    a = copy.deepcopy(j); a["scenes"][0]["line"] = "one two three four five six seven eight nine"
+    assert any("at most 8" in p for p in plan.validate(a))
+    b = copy.deepcopy(j); b["scenes"][2]["seconds"] = 4
+    assert any("seconds must be 5" in p for p in plan.validate(b))
+    c = copy.deepcopy(j); c["scenes"][1]["video_prompt"] = c["scenes"][1]["video_prompt"].replace("S02 —", "S09 —")
+    assert any("shot tag" in p for p in plan.validate(c))
+    d = copy.deepcopy(j); d["scenes"][3]["video_prompt"] += " The camera moves slowly."
+    assert any("slow word" in p for p in plan.validate(d))
+    e = copy.deepcopy(j)
+    for sc in e["scenes"]:
+        sc.pop("line", None); sc.pop("speaker", None)
+    assert any("silent" in p or "seconds must be 4" in p or "quoted" in p for p in plan.validate(e))
