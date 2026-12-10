@@ -17,6 +17,7 @@ search-only = PARTIALLY VERIFIED, worded as attributed or forecast; never invent
 Before writing narration read `strategy/story-craft.md` and `.claude/skills/dopamine-storyteller/SKILL.md` (hook, open loop, reversal, earned payoff).
 
 ## 3. Storyboard jobs
+**From 11 Dec 2026 (rule 45): every explainer and story is a 2D stick-figure film, clips from VideoExpress, voice/music/captions/posting in Videosly: follow `shorts/videoexpress/STICK_VIDEOSLY.md` instead of sections 3-4 below (they describe the old pipeline, now the fallback).**
 One job per video, written exactly as `shorts/videoexpress/STORYBOARD.md` says (6 scenes, `image_prompt`, `video_prompt`, `narration` 12-19 words, labels, `upload` block; explainers: `kind` explainer, `channel` main, `research` lesson + claims; stories: `kind` story, `channel` storybook;
 recipes: `kind` recipe). Put `Channel check`, `Learning applied`, `Gap`, `Growth` and `Viral` lines in each job's `notes`. Validate every job: `python3 -m shorts.videoexpress validate job.json`.
 

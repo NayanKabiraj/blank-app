@@ -3,6 +3,8 @@
 Owner instruction, 8 Dec 2026: this is the standing set of instructions for making videos in the owner's VideoExpress account.
 Claude writes the topic and the complete storyboard (prompts + narration); the workflow `videoexpress.yml` executes it. Nothing else is decided at run time.
 
+> **From 11 Dec 2026 (CLAUDE.md rule 45) the default is the 2D stick-figure film assembled in Videosly: `STICK_VIDEOSLY.md` and `jobkit.py`. The rest of this file describes the pipeline that remains the fallback.**
+
 ## Educational explainers for CuriousLoop (kind "explainer", channel "main")
 The day's 3 educational topics (`python3 -m shorts.edu plan --slots 3`, domains, formats, levels and the WISDOM slot as before, CLAUDE.md rule 38) are made in VideoExpress too. Same job file, plus:
 - `"kind": "explainer"`, `"channel": "main"`, `"domain"`, `"topic"`, and for a review-gated domain (civics, religion and culture, mythology) `"privacy": "private"`.

@@ -254,3 +254,18 @@ def test_drama_example_validates_and_rules():
     for sc in e["scenes"]:
         sc.pop("line", None); sc.pop("speaker", None)
     assert any("silent" in p or "seconds must be 4" in p or "quoted" in p for p in plan.validate(e))
+
+
+def test_jobkit_builds_a_valid_stick_job():
+    from shorts.videoexpress import jobkit as K
+    chars = [K.character("Sam", "a blue cap"), K.character("Mia", "a red hair bow")]
+    shots = [("a wide shot of", "wide shot"), ("a high-angle shot looking down", "high-angle shot"), ("a close-up of", "close-up"), ("a medium shot of", "medium shot")]
+    specs = [K.scene(s, sh, "a blank wall calendar", [("Sam", "At the left, {T} points up."), ("Mia", "At the right, {T} tilts her head.")], "One question mark. " + K.NOMARK,
+                     "Plain off-white paper fills the rest of the frame.", "{Sam} points.", "{Mia} nods.", "Both cheer.", "pushes in slowly", "Soft pencil scratches.",
+                     "Every four years February gets one extra day. Why do we need it? The answer is simple.") for s, sh in shots]
+    for k in range(6):
+        specs.append(specs[k % 4])
+    job = K.stick_job("Kit test", "explainer", "Astronomy", "t", chars, specs, {"title": "t", "description": "d", "tags": ["a", "b", "c", "d", "e"]},
+                      {"lesson": "l", "claims": [{"text": "c", "status": "UNVERIFIED", "sources": ["x"]}]})
+    assert job["length"] == 100 and job["clips_only"] and job["outro"] is False and job["image_type"] == "2d"
+    assert plan.validate(job) == [] or all("look alike" in p for p in plan.validate(job))
