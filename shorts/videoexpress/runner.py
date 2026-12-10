@@ -489,7 +489,15 @@ class Runner:
         vid = {**base, "type": itype or "human", "imagePrompt": enh, "prompt": full_video_prompt(scene, getattr(self, "voice", "own")), "uuid": img, "mediaId": "0", "audioMediaId": "0",
                "isShared": "0" if drama else "1", "aspect": ratio, "videoLength": str(int(scene.get("seconds") or 10)), "enhanceHumanFace": "0", "isTalkingVideoFromText": "0", "isNarrationVideo": "0",
                "enhanceVideoPrompt": "0" if drama else "1", "videoOnly": "0", "speed": "", "generatorName": "create_from_prompt", "faceImageMediaId": "0", "faceSwap": "0", "mode": ""}
-        v = self.post("/ai/api/image2video", vid)
+        for wait_try in range(12):                                 # the site allows only a few videos in flight: wait and ask again (nothing was created by the refusal)
+            try:
+                v = self.post("/ai/api/image2video", vid)
+                break
+            except StepError as e:
+                if "wait until your existing videos" not in str(e) or wait_try == 11:
+                    raise
+                log.error("DIRECT video %d: the site is busy with earlier videos, waiting 30 s (try %d)", i, wait_try + 1)
+                self.page.wait_for_timeout(30000)
         self.page.evaluate(self.WS_JS, [v["uuid"], 5000, "video"])   # keep a socket open for this clip: its 'image2video' frame arrives in WS_FRAMES
         log.error("DIRECT video %d submitted (length %s s)", i, vid["videoLength"])
 
@@ -648,7 +656,7 @@ class Runner:
         parts.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={1.0 if job.get('kind') == 'drama' else 0.30}[amb]")     # a drama keeps the site's own dialogue and sound at full level
         mix = ["[amb]"]
         if narr:
-            parts.append("[nv]asplit=2[vo][sc]")
+            parts.append("[nv]asplit=2[vo][sc]" if want_music else "[nv]anull[vo]")
             mix.append("[vo]")
         if want_music:
             if narr:
