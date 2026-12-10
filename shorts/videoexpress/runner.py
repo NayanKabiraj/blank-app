@@ -886,9 +886,48 @@ def attach_network_log(page, store: list):
     page.on("pageerror", lambda e: log.error("PAGEERROR: %s", str(e)[:300]))
 
 
+def probe(job: dict, storage_state: str, headless: bool = True) -> None:
+    """Read-only look at the signed-in site: every short label in the menus and what the Media Library, Audio and Music entries show. Creates nothing."""
+    from playwright.sync_api import sync_playwright
+    OUT.mkdir(parents=True, exist_ok=True)
+    sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
+    LABELS = """() => [...new Set([...document.querySelectorAll('a,button,li,span,div,label,h1,h2,h3,h4')].filter(e => e.offsetParent !== null && e.children.length < 3).map(e => (e.innerText || '').replace(/\\s+/g, ' ').trim()).filter(t => t && t.length <= 40))].slice(0, 400)"""
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=headless)
+        kw = {"storage_state": storage_state} if storage_state and os.path.exists(storage_state) else {}
+        ctx = browser.new_context(viewport={"width": 1440, "height": 900}, **kw)
+        page = ctx.new_page()
+        r = Runner(page, sel)
+        try:
+            page.goto(START_URL, wait_until="domcontentloaded")
+            if r.present("login_page", 4000):
+                r.login()
+            r.dismiss_popups()
+            page.wait_for_timeout(4000)
+            log.error("PROBE home labels: %s", json.dumps(page.evaluate(LABELS), ensure_ascii=False))
+            for label in job.get("probe_clicks", ["Media Library", "Music", "Audio", "Sound", "Library", "Editor", "Create with Editor", "Audio Library", "Music Library"]):
+                try:
+                    loc = page.locator(f"text=/^{label}$/i").first
+                    if loc.count() == 0 or not loc.is_visible():
+                        log.error("PROBE %s: not visible on this screen", label)
+                        continue
+                    loc.click(timeout=4000)
+                    page.wait_for_timeout(3500)
+                    log.error("PROBE after clicking %s: url=%s labels=%s", label, page.url, json.dumps(page.evaluate(LABELS), ensure_ascii=False)[:2500])
+                    r.shot("probe_" + re.sub(r"\W+", "_", label))
+                except Exception as e:  # noqa: BLE001
+                    log.error("PROBE %s failed: %s", label, str(e)[:150])
+        finally:
+            ctx.close()
+            browser.close()
+
+
 def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
     from playwright.sync_api import sync_playwright          # imported here so validation works without Playwright
     OUT.mkdir(parents=True, exist_ok=True)
+    if job.get("kind") == "probe":
+        probe(job, storage_state, headless)
+        raise Blocked("probe finished (read-only): read the PROBE lines in the log")
     scenes = list(job["scenes"]) + ([outro_scene(job)] if job.get("outro", True) else [])
     scenes = [dict(sc) for sc in scenes]
     voice = job.get("voice", "own")
