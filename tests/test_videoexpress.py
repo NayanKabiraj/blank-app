@@ -313,3 +313,13 @@ def test_recipe_card_with_a_safety_note_but_no_temperature():
     j = json.loads(Path("shorts/videoexpress/examples/luchi_asmr_short_job.json").read_text())
     card = R.card_markdown(j["recipe"])
     assert "Safety: Hot oil" in card and "cook to" not in card
+
+
+def test_job_can_write_its_own_closing_shot_and_keep_clips():
+    import json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/luchi_village_short_job.json").read_text())
+    assert plan.validate(j) == []
+    o = plan.outro_scene(j)
+    assert o["video_prompt"].startswith("S10") and o["narration"] == plan.CLOSING_LINE and "veranda" in o["image_prompt"]
+    assert sorted(map(int, j["keep_clips"])) == [1, 2, 3, 4, 6, 8, 9]

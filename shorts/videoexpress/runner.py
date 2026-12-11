@@ -416,6 +416,19 @@ class Runner:
             out.append(dest)
         return out
 
+    def download_ids(self, ids: list, prefix: str = "kept") -> list[Path]:
+        """Download library clips by id (clips kept from an earlier run)."""
+        out = []
+        for k, cid in enumerate(ids, 1):
+            resp = self.page.context.request.get(f"https://app.videoexpress.ai/library/download/{cid}", max_redirects=3)
+            if resp.status != 200:
+                raise StepError(f"download of kept clip {cid} failed: HTTP {resp.status}")
+            dest = OUT / f"{prefix}{k}.mp4"
+            dest.write_bytes(resp.body())
+            log.error("KEPT CLIP %s: %d bytes", cid, dest.stat().st_size)
+            out.append(dest)
+        return out
+
     def library_done(self, count: int) -> int:
         """How many of the `count` newest clips in My AI Videos are finished (the library is the truth when a socket frame is lost)."""
         try:
@@ -581,8 +594,11 @@ class Runner:
     def collect_clips(self, job: dict) -> Path:
         """Wait for every scene's clip, download them from the library, join them (ffmpeg) into one video and return it."""
         n = len(job["scenes"])
-        self.wait_clips(n)
-        clips = self.library_clips(n)
+        keep = {int(k): v for k, v in (job.get("keep_clips") or {}).items()}
+        self.wait_clips(n - len(keep))
+        new = iter(self.library_clips(n - len(keep)))                 # the newly made clips, oldest first = scene order
+        kept = dict(zip(sorted(keep), self.download_ids([keep[k] for k in sorted(keep)], "kept")))
+        clips = [kept[i] if i in kept else next(new) for i in range(1, n + 1)]
         if len(clips) < n or any(c.stat().st_size < 10000 for c in clips):
             raise StepError("a clip file is missing or empty")
         if job.get("clips_only"):                                # hand the clips over as they are (scene order): <title>_clip01_final.mp4 ... so the workflow keeps them for the outside editor
@@ -683,7 +699,7 @@ class Runner:
                 mix.append("[duck]")
             else:
                 mix.append("[mu]")
-        parts.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        parts.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84:level=false[a]")      # the limiter keeps the peaks under about -1.5 dB after loudnorm
         p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(parts), "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", "-movflags", "+faststart", str(final)], capture_output=True, text=True)
         if p.returncode != 0 or not final.exists():
             raise StepError("mixing the narration and music failed: " + p.stderr[-400:])
@@ -982,7 +998,14 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
                     pass
             r.configure(job, OUT / "refs")
             job = dict(job, scenes=scenes)
-            if job.get("reuse_library"):                         # the clips were already made (a run that stopped after submitting them): take the newest ones from the library, make nothing new
+            keep = {int(k): v for k, v in (job.get("keep_clips") or {}).items()}     # scene number -> library id of a clip already made: only the other scenes are made again
+            if keep:
+                for i, sc in enumerate(scenes, 1):
+                    if i in keep:
+                        log.error("KEEP scene %d: library clip %s", i, keep[i])
+                    else:
+                        r.make_scene(i, sc, job["ratio"])
+            elif job.get("reuse_library"):                         # the clips were already made (a run that stopped after submitting them): take the newest ones from the library, make nothing new
                 log.error("REUSE: making no clips, taking the %d newest clips of the library", len(scenes))
             else:
                 for i, sc in enumerate(scenes, 1):

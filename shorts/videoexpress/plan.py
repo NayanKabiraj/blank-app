@@ -34,6 +34,8 @@ CLOSING_LINE = "Thanks for watching the video! Please like, share and subscribe 
 def outro_scene(job: dict) -> dict:  # noqa: D103
     """The automatic last clip (rule 8): the last scene's picture again, the characters wave goodbye and the narrator says the closing line. Disable with "outro": false."""
     last = job["scenes"][-1]
+    if job.get("outro_video_prompt"):                                     # the job writes its own closing shot (e.g. hold on the characters instead of drifting away)
+        return {"image_prompt": job.get("outro_image_prompt") or last["image_prompt"], "video_prompt": job["outro_video_prompt"], "narration": CLOSING_LINE}
     tags = [c["tag"] for c in job.get("characters", []) if c.get("name") != last.get("solo")] if job.get("kind") != "drama" else []
     if not tags:                                                         # a documentary: no characters, a slow push-in on the last picture
         st = (job.get("style") or "").strip()
