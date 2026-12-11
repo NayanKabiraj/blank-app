@@ -592,6 +592,12 @@ class Runner:
                 dest.write_bytes(c.read_bytes())
                 named.append(dest)
             log.error("CLIPS ONLY: %d clips saved, no joining, no narration", len(named))
+            try:                                                 # topic memory for the research (a clips-only video is assembled and posted in Videosly, so nothing else records it)
+                import datetime as _dt
+                from .publish import _remember
+                _remember(job, job.get("channel") or "storybook", {"route": "videosly clips-only"}, _dt.date.today().isoformat())
+            except Exception as e:  # noqa: BLE001
+                log.error("history record failed: %s", e)
             return named[-1]
         if job.get("kind") == "drama":
             clips = self.trim_drama(job, clips)

@@ -46,9 +46,12 @@ def _remember(job: dict, channel: str, res: dict, today: str) -> None:
         hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
     except Exception:  # noqa: BLE001
         hist = []
-    hist.append({"date": today, "title": (job.get("upload") or {}).get("title") or job["title"], "topic": job.get("topic") or job["title"], "kind": job.get("kind", "story"),
+    title = (job.get("upload") or {}).get("title") or job["title"]
+    if any(h.get("date") == today and h.get("title") == title for h in hist):          # a retried run records a video once
+        return
+    hist.append({"date": today, "title": title, "topic": job.get("topic") or job["title"], "kind": job.get("kind", "story"),
                  "domain": job.get("domain", ""), "channel": channel, "characters": [c.get("name") for c in job.get("characters", [])],
-                 "video_id": res.get("video_id"), "queued": res.get("queued")})
+                 "video_id": res.get("video_id"), "queued": res.get("queued"), **({"route": res["route"]} if res.get("route") else {})})
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
 
