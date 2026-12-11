@@ -304,3 +304,12 @@ def test_cooking_asmr_short_checks_its_recipe():
     assert sum(s["seconds"] for s in j["scenes"]) + 10 <= 60          # a Short of 45-60 s with the closing clip
     j["recipe"]["steps"][3].pop("minutes")
     assert any("recipe:" in p and "minutes" in p for p in plan.validate(j))
+
+
+def test_recipe_card_with_a_safety_note_but_no_temperature():
+    from shorts.videoexpress import recipe as R
+    import json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/luchi_asmr_short_job.json").read_text())
+    card = R.card_markdown(j["recipe"])
+    assert "Safety: Hot oil" in card and "cook to" not in card

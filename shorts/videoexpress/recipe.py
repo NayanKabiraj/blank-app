@@ -141,8 +141,11 @@ def card_markdown(r: dict) -> str:
         lines += ["", f"Serving: {r['serving']}"]
     if r.get("storage"):
         lines += ["", f"Storage: {r['storage']}"]
-    if r.get("safety"):
-        lines += ["", f"Food safety: cook to {r['safety']['internal_temp_c']} C inside (source: {r['safety']['source']})"]
+    sf = r.get("safety") or {}
+    if sf.get("internal_temp_c"):
+        lines += ["", f"Food safety: cook to {sf['internal_temp_c']} C inside (source: {sf.get('source', 'not given')})"]
+    if sf.get("note"):
+        lines += ["", f"Safety: {sf['note']}"]
     if r.get("nutrition"):
         lines += ["", f"Nutrition (estimate): {r['nutrition']}"]
     return "\n".join(lines) + "\n"

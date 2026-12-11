@@ -982,8 +982,11 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
                     pass
             r.configure(job, OUT / "refs")
             job = dict(job, scenes=scenes)
-            for i, sc in enumerate(scenes, 1):
-                r.make_scene(i, sc, job["ratio"])
+            if job.get("reuse_library"):                         # the clips were already made (a run that stopped after submitting them): take the newest ones from the library, make nothing new
+                log.error("REUSE: making no clips, taking the %d newest clips of the library", len(scenes))
+            else:
+                for i, sc in enumerate(scenes, 1):
+                    r.make_scene(i, sc, job["ratio"])
             if not job.get("assemble"):                          # direct route: take each finished clip from the socket's result URL
                 if job.get("recipe"):
                     from . import recipe as R
