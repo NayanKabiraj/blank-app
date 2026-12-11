@@ -1,0 +1,35 @@
+# Add uploaded videos to a channel's playlist (shorts/playlist.py), e.g. videos that were uploaded before the playlist permission existed.
+name: playlist
+on:
+  workflow_dispatch:
+    inputs:
+      yt_channel:
+        description: "channel key: main, scary or storybook"
+        type: string
+        default: "storybook"
+      items:
+        description: "one or more items separated by ';', each <video_id>|<playlist title> (the playlist is created on first use)"
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IN_CHANNEL: ${{ inputs.yt_channel }}
+      IN_ITEMS: ${{ inputs.items }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r shorts/requirements.txt
+      - name: Add to playlists
+        run: |
+          IFS=';' read -ra ITEMS <<< "$IN_ITEMS"
+          python -m shorts.playlist "${IN_CHANNEL:-storybook}" "${ITEMS[@]}"
