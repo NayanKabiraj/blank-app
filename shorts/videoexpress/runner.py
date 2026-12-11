@@ -394,6 +394,8 @@ class Runner:
 
     def library_clips(self, count: int) -> list[Path]:
         """Download the `count` newest clips of the library's My AI Videos folder (oldest first = scene order) from /library/download/<id>."""
+        if count <= 0:                                           # every clip kept from earlier runs: nothing new to take
+            return []
         try:
             self.click("form_close")
         except Exception:  # noqa: BLE001

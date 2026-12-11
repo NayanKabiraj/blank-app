@@ -322,4 +322,4 @@ def test_job_can_write_its_own_closing_shot_and_keep_clips():
     assert plan.validate(j) == []
     o = plan.outro_scene(j)
     assert o["video_prompt"].startswith("S10") and o["narration"] == plan.CLOSING_LINE and "veranda" in o["image_prompt"]
-    assert sorted(map(int, j["keep_clips"])) == [1, 2, 3, 4, 6, 8, 9]
+    assert sorted(map(int, j["keep_clips"])) == list(range(1, 11))
