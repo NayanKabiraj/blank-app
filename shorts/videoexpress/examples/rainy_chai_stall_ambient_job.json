@@ -7,7 +7,7 @@
  "topic": "A cozy rainy-morning village chai stall (satisfying ambient Short)",
  "ratio": "9:16",
  "length": 60,
- "music": false,
+ "music": "calm",
  "style": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16.",
  "characters": [
   {
@@ -19,7 +19,7 @@
    "tag": "MEENA — 40, round face, long black braid, teal cotton saree with a thin red border, green glass bangles, small red dot on the forehead; voice: none"
   }
  ],
- "notes": "Satisfying ambient Short (owner request, 11 Dec 2026: 'create this type of satisfying shorts' after screenshots of a rainy village tea-stall animation on another channel). Only the TYPE is copied: cozy rain, warm firelight, tea and snacks being made, no talking, natural sounds, a hand-painted animated look. Original script, original characters (Babu and Meena), original shots; no title, frame, character or channel branding is copied, and no studio name is used in the prompts. FICTION, AI-generated: labelled in the description. Native clip sounds (rain, fire, sizzle) at full level, no music, no narration, closing line at the end in the repo voice (rule 8). Sample, not published.",
+ "notes": "Satisfying ambient Short (owner request, 11 Dec 2026: 'create this type of satisfying shorts' after screenshots of a rainy village tea-stall animation on another channel). Only the TYPE is copied: cozy rain, warm firelight, tea and snacks being made, no talking, natural sounds, a hand-painted animated look. Original script, original characters (Babu and Meena), original shots; no title, frame, character or channel branding is copied, and no studio name is used in the prompts. FICTION, AI-generated: labelled in the description. Native clip sounds (rain, fire, sizzle) at full level, no music, no narration, closing line at the end in the repo voice (rule 8). Sample, not published. v2 (11 Dec 2026, owner: the site's rain sounded unnatural, add a soothing score): the clips' own sound is turned down to 0.35, a rain bed made in code (shorts/rain.py) and soft evolving pads (music.synthesize_ambient, mood calm) are mixed in.",
  "upload": {
   "title": "Rainy Morning Chai Stall | Cozy Village Sounds",
   "description": "A cozy rainy morning at a little village tea stall: a match lights the stove, milk, ginger and tea bubble, pakoras sizzle and the chai is poured. No talking, just rain, fire and warm sounds. A fictional AI-generated animation made for relaxing and watching.",
@@ -104,5 +104,10 @@
    "seconds": 6,
    "cast": []
   }
- ]
+ ],
+ "rain": true,
+ "thunder": true,
+ "native_volume": 0.35,
+ "music_volume": 0.5,
+ "rain_volume": 1.0
 }

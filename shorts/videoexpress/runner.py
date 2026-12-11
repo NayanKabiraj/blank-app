@@ -657,12 +657,23 @@ class Runner:
         if want_music:
             mood = mood if isinstance(mood, str) and mood else ("inspiring" if job.get("kind") == "explainer" else "calm")
             from .. import music
-            wav = music.synthesize(mood, total + 1, OUT / "music.wav")
+            ambient = bool(job.get("ambient"))                          # an ambient Short: soft evolving pads (no beat), quiet under the sounds
+            wav = (music.synthesize_ambient if ambient else music.synthesize)(mood, total + 1, OUT / "music.wav")
             inputs += ["-i", str(wav)]
             mi = len(narr) + 1
-            parts.append(f"[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.20,afade=t=in:d=1.5,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[mu]")
-        parts.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={1.0 if job.get('kind') == 'drama' else 0.30}[amb]")     # a drama keeps the site's own dialogue and sound at full level
+            parts.append(f"[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,volume={job.get('music_volume', 0.5 if ambient else 0.20)},afade=t=in:d=1.5,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[mu]")
+        ambient = bool(job.get("ambient"))
+        native = job.get("native_volume", 0.35) if ambient else (1.0 if job.get("kind") == "drama" else 0.30)     # a drama keeps the site's own sound at full level; an ambient Short turns it down under the rain and music
+        rain_in = None
+        if ambient and job.get("rain", True):                           # the site's rain is not natural: a rain bed made in code goes under it (shorts/rain.py)
+            from .. import rain as rain_mod
+            inputs += ["-i", str(rain_mod.synthesize_rain(total + 1, OUT / "rain.wav", thunder=bool(job.get("thunder"))))]
+            rain_in = len(narr) + 1 + (1 if want_music else 0)
+            parts.append(f"[{rain_in}:a]aresample=44100,aformat=channel_layouts=stereo,volume={job.get('rain_volume', 1.0)}[rn]")
+        parts.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={native}[amb]")
         mix = ["[amb]"]
+        if rain_in is not None:
+            mix.append("[rn]")
         if narr:
             parts.append("[nv]asplit=2[vo][sc]" if want_music else "[nv]anull[vo]")
             mix.append("[vo]")
