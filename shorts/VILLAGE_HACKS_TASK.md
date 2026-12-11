@@ -1,6 +1,6 @@
 # Village Cooking Hacks Shorts (Hindi): "दादी के 5 रसोई नुस्खे"
 
-The owner asked for this on 11 Dec 2026: "5 amazing kitchen and cooking hacks which help in day-to-day life; every Short has 5 hacks, well narrated in Hindi, the same scene structure, 1990s village nostalgia style; playlist OklVillageCookingHacks."
+The owner asked for this on 11 Dec 2026: "5 amazing kitchen and cooking hacks which help in day-to-day life; every Short has 5 hacks, well narrated in Hindi, the same scene structure, 1990s village nostalgia style; playlist CookingHacks."
 
 **Status:** SAMPLE ONLY. Nothing is posted until the owner gives the final confirmation. After it, the daily rule and the scheduled task are updated through a pull request.
 
@@ -38,7 +38,7 @@ Weather and place rotate exactly as in that file (rain at most 2 days a week).
 1. Write the job by copying the reference job:
    - `kind` drama, `ambient` true, `clips_only` true, `outro` false
    - 10 scenes of `seconds` 10, each with the Hindi `narration` (22-28 words; Videosly reads it at about 8-9 s)
-   - `channel` storybook, `playlist` "OklVillageCookingHacks"
+   - `channel` storybook, `playlist` "CookingHacks"
 2. Validate with `python3 -m shorts.videoexpress validate`, then dispatch `videoexpress.yml` with `job_json` and `publish` false.
 3. Check one frame per clip from branch `videoexpress-out`. Remake bad clips with `keep_clips`.
 4. Assemble in Videosly:
@@ -47,4 +47,4 @@ Weather and place rotate exactly as in that file (rain at most 2 days a week).
    - look: voice `Aurora` (Hindi, warm female), captions `whirl` at 80, music `lazy-afternoon` at 0.12
 5. Post, after the owner's confirmation for the first one:
    - `videosly_post_video` to StorySutra with `aiGenerated` true, at a free release slot
-   - then add the video to the playlist **OklVillageCookingHacks** (`shorts/playlist.py`, which needs the StorySutra "manage" permission; until then the owner adds it by hand)
+   - then add the video to the playlist **CookingHacks** (`shorts/playlist.py`, which needs the StorySutra "manage" permission; until then the owner adds it by hand)
