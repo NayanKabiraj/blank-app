@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -31,6 +32,10 @@ def script_from(job: dict) -> SimpleNamespace:
         if story:
             desc += "\n\nThe story: " + story
     tags = list(up.get("tags") or [])
+    if up.get("hashtags"):                                   # contextual hashtags (shorts/contextual.py) go last, where YouTube reads them
+        for h in up["hashtags"]:
+            desc = desc.replace(h, "")
+        desc = re.sub(r"\n{3,}", "\n\n", desc).rstrip() + "\n\n" + " ".join(up["hashtags"])
     return SimpleNamespace(title=title, description=desc, tags=tags)
 
 

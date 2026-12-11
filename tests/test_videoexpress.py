@@ -343,3 +343,29 @@ def test_clips_only_run_records_the_topic_once(tmp_path, monkeypatch):
     import json
     h = json.loads((tmp_path / "data/videoexpress/history.json").read_text())
     assert len(h) == 1 and h[0]["route"] == "videosly clips-only" and h[0]["title"] == "A title"
+
+
+def test_contextual_tags_come_from_the_video_and_real_searches(tmp_path):
+    import json
+    from shorts import contextual as C
+    seo = tmp_path / "seo.json"
+    seo.write_text(json.dumps({"queries": {"luchi recipe": {"suggest": [
+        {"phrase": "luchi chicken recipe", "score": 9}, {"phrase": "luchi recipe bengali style", "score": 8},
+        {"phrase": "luchi recipe popi kitchen", "score": 7}, {"phrase": "how to make luchi recipe", "score": 6}]}}}))
+    job = {"title": "Dida's Luchi", "upload": {"title": "Dida's Luchi | Village ASMR", "description": "Luchi in a village kitchen."},
+           "context": ["bengali luchi", "luchi recipe", "luchi aloo dum", "village cooking", "rainy day cooking"], "series_hashtag": "#bengaliluchi"}
+    pk = C.package(job, [str(seo)])
+    assert "luchi chicken recipe" not in pk["tags"] and "luchi recipe popi kitchen" not in pk["tags"]      # not in the video / another channel
+    assert "luchi recipe bengali style" in pk["tags"] and 5 <= len(pk["tags"]) <= 8
+    assert pk["hashtags"][0] == "#bengaliluchi" and all(h.startswith("#") and " " not in h for h in pk["hashtags"])
+    assert pk["title"].startswith("Dida's Luchi | Village ASMR #") and pk["description"].endswith(" ".join(pk["hashtags"]))
+    assert C.hashtag("hari mirch ko store kaise kare") == "#harimirchstore"
+
+
+def test_series_jobs_need_contextual_tags():
+    import json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/dadi_5_hacks_job.json").read_text())
+    assert plan.validate(j) == []
+    j["upload"].pop("hashtags")
+    assert any("hashtags" in p for p in plan.validate(j))

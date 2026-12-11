@@ -58,3 +58,15 @@ Weather and place rotate exactly as in that file (rain at most 2 days a week).
 | 2026-12-11 | दादी के 5 रसोई नुस्खे (Videosly znXJocoybzrA) | garlic soaked in warm water; green chillies stems off, dry, paper-lined box in the fridge; dough ball test for hot oil; dry and oil the iron karahi against rust; tamarind and salt to shine brass |
 
 Next themes to rotate: winter storage (jaggery, ghee, pickles kept dry), quick prep (soaking rice and dal), leftovers (rotis, rice), cleaning (copper, steel, the chulha), monsoon kitchen (keeping salt and spices dry), festival sweets prep.
+
+
+## Contextual hashtags and tags (owner, 11 Dec 2026; CLAUDE.md rule 12)
+Never use a generic tag set. For every video:
+1. Dispatch `seo-research.yml` (at most 6 queries) with this video's own seeds: each hack phrased as people ask it in Hinglish ("hari mirch kaise store kare", "pital ke bartan kaise saaf kare"), plus "kitchen tips in hindi"; run it with hl=hi, gl=IN.
+2. Give the job a `context` list: 8-15 phrases about THIS video (dish, sides, ingredients, hacks, place, weather, season, series), and a `series_hashtag`.
+3. Run `python -m shorts.contextual apply job.json data/seo/latest.json`. It keeps only autocomplete phrases whose words all come from the video's context (no other channels' names, no dishes or products that are not in the video) and writes:
+   - the title with 2 hashtags at the end
+   - 3-5 hashtags at the end of the description
+   - 5-8 tags
+   If the SEO run failed it says "SEO data NOT AVAILABLE" and uses the context phrases only.
+4. The validator rejects a series job without them. For a Videosly post, pass the same title, description, tags and hashtags (`python -m shorts.contextual show ...`).
