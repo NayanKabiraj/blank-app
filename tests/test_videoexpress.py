@@ -269,3 +269,19 @@ def test_jobkit_builds_a_valid_stick_job():
                       {"lesson": "l", "claims": [{"text": "c", "status": "UNVERIFIED", "sources": ["x"]}]})
     assert job["length"] == 100 and job["clips_only"] and job["outro"] is False and job["image_type"] == "2d"
     assert plan.validate(job) == [] or all("look alike" in p for p in plan.validate(job))
+
+
+def test_clips_only_narration_length_is_for_the_videosly_voice():
+    import copy, json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/supermoon_mini_drama_job.json").read_text())
+    from shorts.videoexpress import jobkit as K
+    chars = [K.character("Sam", "a blue cap"), K.character("Mia", "a red hair bow")]
+    shots = [("a wide shot of", "wide shot"), ("a high-angle shot looking down", "high-angle shot"), ("a close-up of", "close-up"), ("a medium shot of", "medium shot")]
+    base = "Every four years February gets one extra day. Why do we need it? The answer is simple, and it comes from the way Earth moves around the Sun."
+    specs = [K.scene(a, b, "a blank wall calendar", [("Sam", "At the left, {T} points up."), ("Mia", "At the right, {T} tilts her head.")], "One question mark. " + K.NOMARK, "Plain off-white paper fills the rest of the frame.",
+                     "{Sam} points.", "{Mia} nods.", "Both cheer.", "pushes in slowly", "Soft pencil scratches.", base) for a, b in shots]
+    job = K.stick_job("Lint test", "story", "", "", chars, specs, {"title": "t", "description": "d", "tags": ["a", "b", "c", "d", "e"]})
+    assert not any("narration" in p for p in plan.validate(job))
+    job["scenes"][0]["narration"] = "Too short for ten seconds of the narrator."
+    assert any("narration has" in p for p in plan.validate(job))

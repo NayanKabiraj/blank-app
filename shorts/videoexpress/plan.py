@@ -222,7 +222,9 @@ def validate(job: dict) -> list[str]:
         if voice == "site" and dialogue_words(fvp) > MAX_DIALOGUE_WORDS:
             out.append(f"{w}: video_prompt plus narration has {dialogue_words(fvp)} spoken words, at most {MAX_DIALOGUE_WORDS} per 10 s clip")
         nw = words(sc.get("narration") or "")
-        if voice == "own" and sc.get("narration") is not None and not 12 <= nw <= 19:
+        if job.get("clips_only") and sc.get("narration") is not None and not 20 <= nw <= 30:
+            out.append(f"{w}: narration has {nw} words; the Videosly narrator fits about 29 words into a 10 s clip: write 20-30 words")
+        elif voice == "own" and not job.get("clips_only") and sc.get("narration") is not None and not 12 <= nw <= 19:
             out.append(f"{w}: narration has {nw} words; the narrator speaks about 2 words a second and the clip is at most 10 s: write 12-19 words so it fills the clip")
         if voice == "site" and sc.get("narration") is not None and nw < 8:
             out.append(f"{w}: narration is too short to fill a 10 s clip (8-20 words)")
