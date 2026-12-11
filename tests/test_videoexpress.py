@@ -262,7 +262,7 @@ def test_jobkit_builds_a_valid_stick_job():
     shots = [("a wide shot of", "wide shot"), ("a high-angle shot looking down", "high-angle shot"), ("a close-up of", "close-up"), ("a medium shot of", "medium shot")]
     specs = [K.scene(s, sh, "a blank wall calendar", [("Sam", "At the left, {T} points up."), ("Mia", "At the right, {T} tilts her head.")], "One question mark. " + K.NOMARK,
                      "Plain off-white paper fills the rest of the frame.", "{Sam} points.", "{Mia} nods.", "Both cheer.", "pushes in slowly", "Soft pencil scratches.",
-                     "Every four years February gets one extra day. Why do we need it? The answer is simple.") for s, sh in shots]
+                     "Every four years February gets one extra day. Why do we need it? The answer is simple, and it comes from the way Earth moves around the Sun.") for s, sh in shots]
     for k in range(6):
         specs.append(specs[k % 4])
     job = K.stick_job("Kit test", "explainer", "Astronomy", "t", chars, specs, {"title": "t", "description": "d", "tags": ["a", "b", "c", "d", "e"]},
@@ -332,3 +332,14 @@ def test_playlist_step_never_blocks_an_upload(monkeypatch):
     monkeypatch.setattr(ytauth, "credentials", boom)
     r = playlist.add("abc", "VillageCookingStories", "storybook")
     assert "error" in r and "manage" in r["error"]
+
+
+def test_clips_only_run_records_the_topic_once(tmp_path, monkeypatch):
+    from shorts.videoexpress import publish
+    monkeypatch.chdir(tmp_path)
+    job = {"title": "T 100s", "topic": "A topic", "kind": "explainer", "domain": "D", "characters": [{"name": "Sam"}], "upload": {"title": "A title"}}
+    publish._remember(job, "main", {"route": "videosly clips-only"}, "2026-12-11")
+    publish._remember(job, "main", {"route": "videosly clips-only"}, "2026-12-11")      # a retried run
+    import json
+    h = json.loads((tmp_path / "data/videoexpress/history.json").read_text())
+    assert len(h) == 1 and h[0]["route"] == "videosly clips-only" and h[0]["title"] == "A title"
