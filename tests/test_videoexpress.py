@@ -294,3 +294,13 @@ def test_ambient_example_validates_and_needs_no_line():
     assert plan.validate(j) == [] and j["ambient"] is True
     j["scenes"][0]["seconds"] = 3
     assert any("ambient shot" in p for p in plan.validate(j))
+
+
+def test_cooking_asmr_short_checks_its_recipe():
+    import json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/luchi_asmr_short_job.json").read_text())
+    assert plan.validate(j) == [] and j["ambient"] is True and j["music"] is False and j["rain"] is False
+    assert sum(s["seconds"] for s in j["scenes"]) + 10 <= 60          # a Short of 45-60 s with the closing clip
+    j["recipe"]["steps"][3].pop("minutes")
+    assert any("recipe:" in p and "minutes" in p for p in plan.validate(j))

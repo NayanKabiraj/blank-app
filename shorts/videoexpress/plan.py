@@ -153,6 +153,10 @@ def validate_drama(job: dict) -> list[str]:
     for c in rs.get("claims") or []:
         if c.get("status") not in ("VERIFIED", "PARTIALLY VERIFIED", "UNVERIFIED", "FICTIONAL ASSUMPTION"):
             out.append(f"research claim {c.get('text', '')[:40]!r} needs a status")
+    if job.get("recipe"):                                        # a cooking ASMR Short (The Nostalgic Kitchen): the recipe is checked as strictly as a recipe video's
+        from . import recipe as R
+        out += [f"recipe: {p}" for p in R.validate_recipe(job["recipe"])]
+        out += R.coverage_problems(job)
     up = job.get("upload")
     if up is not None:
         if not (up.get("title") or "").strip() or len(up["title"]) > 65:
