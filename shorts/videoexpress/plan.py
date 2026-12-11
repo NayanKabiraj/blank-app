@@ -155,13 +155,21 @@ def validate_drama(job: dict) -> list[str]:
     for c in rs.get("claims") or []:
         if c.get("status") not in ("VERIFIED", "PARTIALLY VERIFIED", "UNVERIFIED", "FICTIONAL ASSUMPTION"):
             out.append(f"research claim {c.get('text', '')[:40]!r} needs a status")
+    if job.get("playlist"):                                      # the village series (rules 46, 47): contextual tags and hashtags (shorts/contextual.py)
+        up = job.get("upload") or {}
+        if len(job.get("context") or []) < 5:
+            out.append("a series video needs `context`: 5+ phrases about THIS video (dish, ingredients, hacks, place, season) for its contextual tags")
+        if not 3 <= len(up.get("hashtags") or []) <= 5:
+            out.append("a series video needs 3-5 contextual upload.hashtags: run `python -m shorts.contextual apply job.json data/seo/latest.json`")
+        if not 5 <= len(up.get("tags") or []) <= 8:
+            out.append("upload.tags must be 5-8 contextual phrases (shorts/contextual.py)")
     if job.get("recipe"):                                        # a cooking ASMR Short (The Nostalgic Kitchen): the recipe is checked as strictly as a recipe video's
         from . import recipe as R
         out += [f"recipe: {p}" for p in R.validate_recipe(job["recipe"])]
         out += R.coverage_problems(job)
     up = job.get("upload")
     if up is not None:
-        if not (up.get("title") or "").strip() or len(up["title"]) > 65:
+        if not (up.get("title") or "").strip() or len(re.sub(r"\s#\S+", "", up["title"]).strip()) > 65:      # contextual hashtags at the end do not count
             out.append("upload.title is required and at most 65 characters")
         if not 5 <= len(up.get("tags") or []) <= 8:
             out.append("upload.tags needs 5-8 tags")
@@ -303,7 +311,7 @@ def validate(job: dict) -> list[str]:
             out.append("explainers go to the main channel (CuriousLoop): set channel to main")
     up = job.get("upload")
     if up is not None:
-        if not (up.get("title") or "").strip() or len(up["title"]) > 65:
+        if not (up.get("title") or "").strip() or len(re.sub(r"\s#\S+", "", up["title"]).strip()) > 65:      # contextual hashtags at the end do not count
             out.append("upload.title is required and at most 65 characters")
         if not 5 <= len(up.get("tags") or []) <= 8:
             out.append("upload.tags needs 5-8 tags")

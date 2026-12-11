@@ -186,3 +186,15 @@ Every recipe still goes through section 6 before a job is written.
 - If the result says the playlist "needs the YouTube 'manage' permission", the video is still uploaded. Print `python -m shorts.ytauth banner` for the owner (rule 14). After the owner authorizes StorySutra once more, the playlist step works.
 - Videos that missed the playlist are listed in `data/videoexpress/history.json` with their `video_id` and `playlist`. Add them with `python -c "from shorts import playlist; print(playlist.add('<id>', \"VillageCookingStories\", 'storybook'))"`.
 - The API quota is shared, about 6 uploads a day, and each playlist add costs 50 units. If YouTube refuses an upload, it waits in `videos/unpublished/` (flush-queue).
+
+
+## Contextual hashtags and tags (owner, 11 Dec 2026; CLAUDE.md rule 12)
+Never use a generic tag set. For every video:
+1. Dispatch `seo-research.yml` (at most 6 queries) with this video's own seeds: the dish name in English and in the local name, "<dish> recipe", "<dish> with <side>", the weather or season ("rainy day cooking", "winter breakfast").
+2. Give the job a `context` list: 8-15 phrases about THIS video (dish, sides, ingredients, hacks, place, weather, season, series), and a `series_hashtag`.
+3. Run `python -m shorts.contextual apply job.json data/seo/latest.json`. It keeps only autocomplete phrases whose words all come from the video's context (no other channels' names, no dishes or products that are not in the video) and writes:
+   - the title with 2 hashtags at the end
+   - 3-5 hashtags at the end of the description
+   - 5-8 tags
+   If the SEO run failed it says "SEO data NOT AVAILABLE" and uses the context phrases only.
+4. The validator rejects a series job without them. For a Videosly post, pass the same title, description, tags and hashtags (`python -m shorts.contextual show ...`).

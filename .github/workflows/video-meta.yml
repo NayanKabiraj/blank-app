@@ -1,0 +1,40 @@
+# Update an uploaded video's title, description and tags (shorts/videometa.py), e.g. to add contextual hashtags to videos already published.
+name: video-meta
+on:
+  workflow_dispatch:
+    inputs:
+      yt_channel:
+        description: "channel key: main, scary or storybook"
+        type: string
+        default: "storybook"
+      video_id:
+        description: "the YouTube video id"
+        type: string
+        required: true
+      meta_json:
+        description: 'JSON {"title": "...", "description": "...", "tags": ["..."]} (any of them)'
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IN_CHANNEL: ${{ inputs.yt_channel }}
+      IN_VIDEO: ${{ inputs.video_id }}
+      IN_META: ${{ inputs.meta_json }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r shorts/requirements.txt
+      - name: Update the video
+        run: |
+          printf '%s' "$IN_META" > "$RUNNER_TEMP/meta.json"
+          python -m shorts.videometa "${IN_CHANNEL:-storybook}" "$IN_VIDEO" "$RUNNER_TEMP/meta.json"
