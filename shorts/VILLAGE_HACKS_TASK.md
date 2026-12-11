@@ -1,0 +1,50 @@
+# Village Cooking Hacks Shorts (Hindi): "दादी के 5 रसोई नुस्खे"
+
+The owner asked for this on 11 Dec 2026: "5 amazing kitchen and cooking hacks which help in day-to-day life; every Short has 5 hacks, well narrated in Hindi, the same scene structure, 1990s village nostalgia style; playlist OklVillageCookingHacks."
+
+**Status:** SAMPLE ONLY. Nothing is posted until the owner gives the final confirmation. After it, the daily rule and the scheduled task are updated through a pull request.
+
+**Reference:** `shorts/videoexpress/examples/dadi_5_hacks_job.json`, Videosly video `znXJocoybzrA`.
+
+**Language:** Hindi narration and captions. The owner asked for Hindi, which overrides the English-only rule 40 for this series only. Titles are Hindi plus English for search.
+
+## The world and look
+The world and look are the same as `shorts/VILLAGE_KITCHEN_TASK.md` section 2:
+- the weather-neutral style tag
+- Dida, Tuktuk, Dadu and Mishti with their fixed tags
+- the house and the kitchen
+- the "Indoors only" line on indoor shots
+
+Weather and place rotate exactly as in that file (rain at most 2 days a week).
+
+## Shape (10 clips of 10 s, about 85-95 s with the closing line)
+| # | Beat |
+|---|---|
+| 1 | The village first (wide, living picture) with the hook line: "आज देखिए दादी के पाँच … नुस्खे" |
+| 2 | Into the home, with a character carrying the things the hacks need (this sets up the open loop) |
+| 3-7 | One hack per clip, in the order 1 to 5, with the best visual transformation last (e.g. brass shining). Each narration starts with "पहला/दूसरा/… नुस्खा।", names the problem as a question, then gives the fix in one or two short sentences |
+| 8 | The small story beat (Tuktuk tries a hack himself, and so on) |
+| 9 | The reward and the comment question ("आपको कौन सा नुस्खा सबसे काम का लगा?") |
+| 10 | The calm wide ending and an ask for the next hack topic in the comments |
+| + | Closing line (rule 8) in Hindi as the 11th Videosly segment: "वीडियो देखने के लिए धन्यवाद! ऐसे ही और दिलचस्प वीडियो देखने के लिए लाइक, शेयर और सब्सक्राइब ज़रूर करें।" |
+
+## Hack rules (rule 4, safety first)
+- Only hacks that at least two sources support. Mark each in `notes` as VERIFIED (a page actually opened; Wikipedia works on this network) or PARTIALLY VERIFIED (agreement in search results). A hack with no source is dropped; the wooden-spoon boil-over trick was dropped for that reason.
+- Never use hacks that involve health claims, home remedies, medicine, cleaning with mixed chemicals, gas cylinders, electricity, or anything unsafe for children to copy.
+- One theme per video works best: storage, cleaning, quick prep, frying, leftovers, festival prep, monsoon or winter kitchen.
+- Never repeat a hack. Keep a list in `data/videoexpress/history.json` (`notes`) and check it before choosing.
+
+## How it is made
+1. Write the job by copying the reference job:
+   - `kind` drama, `ambient` true, `clips_only` true, `outro` false
+   - 10 scenes of `seconds` 10, each with the Hindi `narration` (22-28 words; Videosly reads it at about 8-9 s)
+   - `channel` storybook, `playlist` "OklVillageCookingHacks"
+2. Validate with `python3 -m shorts.videoexpress validate`, then dispatch `videoexpress.yml` with `job_json` and `publish` false.
+3. Check one frame per clip from branch `videoexpress-out`. Remake bad clips with `keep_clips`.
+4. Assemble in Videosly:
+   - `videosly_find_media` (source videoexpress, query "hand-drawn") so the clips can be used
+   - `videosly_generate_video` with language `hi`, one segment per clip (`{media: "ve:<id>", volume: 0.25}` so the clips' own sounds stay faintly under the voice), and the closing line as segment 11
+   - look: voice `Aurora` (Hindi, warm female), captions `whirl` at 80, music `lazy-afternoon` at 0.12
+5. Post, after the owner's confirmation for the first one:
+   - `videosly_post_video` to StorySutra with `aiGenerated` true, at a free release slot
+   - then add the video to the playlist **OklVillageCookingHacks** (`shorts/playlist.py`, which needs the StorySutra "manage" permission; until then the owner adds it by hand)
