@@ -1,0 +1,113 @@
+{
+ "title": "Rainy Morning Chai Stall",
+ "kind": "drama",
+ "ambient": true,
+ "channel": "main",
+ "domain": "Culture",
+ "topic": "A cozy rainy-morning village chai stall (satisfying ambient Short)",
+ "ratio": "9:16",
+ "length": 60,
+ "music": "calm",
+ "style": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Babu",
+   "tag": "BABU — 55, weathered kind face, grey moustache, white head cloth, mustard-yellow shirt with rolled sleeves, a checked orange towel over one shoulder; voice: none"
+  },
+  {
+   "name": "Meena",
+   "tag": "MEENA — 40, round face, long black braid, teal cotton saree with a thin red border, green glass bangles, small red dot on the forehead; voice: none"
+  }
+ ],
+ "notes": "Satisfying ambient Short (owner request, 11 Dec 2026: 'create this type of satisfying shorts' after screenshots of a rainy village tea-stall animation on another channel). Only the TYPE is copied: cozy rain, warm firelight, tea and snacks being made, no talking, natural sounds, a hand-painted animated look. Original script, original characters (Babu and Meena), original shots; no title, frame, character or channel branding is copied, and no studio name is used in the prompts. FICTION, AI-generated: labelled in the description. Native clip sounds (rain, fire, sizzle) at full level, no music, no narration, closing line at the end in the repo voice (rule 8). Sample, not published. v2 (11 Dec 2026, owner: the site's rain sounded unnatural, add a soothing score): the clips' own sound is turned down to 0.35, a rain bed made in code (shorts/rain.py) and soft evolving pads (music.synthesize_ambient, mood calm) are mixed in. v3: measured levels (pads -13 dBFS, rain -24 dBFS) showed the pads 5 dB louder than the rain at 0.5, so the pads are mixed at 0.12 (about 7 dB under the rain).",
+ "upload": {
+  "title": "Rainy Morning Chai Stall | Cozy Village Sounds",
+  "description": "A cozy rainy morning at a little village tea stall: a match lights the stove, milk, ginger and tea bubble, pakoras sizzle and the chai is poured. No talking, just rain, fire and warm sounds. A fictional AI-generated animation made for relaxing and watching.",
+  "tags": [
+   "rainy day",
+   "village chai",
+   "cozy animation",
+   "satisfying video",
+   "asmr sounds",
+   "relaxing shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Wide shot, vertical 9:16 composition. no one in the frame yet, a small bamboo-and-tarp tea stall glowing with one warm lantern in the grey dawn. Steady rain falls on a small village lane with banana trees and green paddy fields behind, wet mud lane with shining puddles, soft grey-blue light. Rain drops ripple in the puddles and the banana leaves bend under the water. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S01 — Rainy dawn at the stall. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. The camera drifts gently forward from the lane toward the stall. raindrops ripple across the puddles and the lantern flame flickers behind the tarp. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: steady rain on leaves, a distant low rumble of thunder, a few birds. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": []
+  },
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Close-up, vertical 9:16 composition. MEENA — 40, round face, long black braid, teal cotton saree with a thin red border, green glass bangles, small red dot on the forehead; voice: none, her bangled hands strike a matchstick against a matchbox beside a small clay stove, the flame just catching. Inside the stall, a mud stove with dry twigs, warm orange light on her face and bangles. One matchbox, one match flame, a small pile of twigs. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S02 — A match lights the stove. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. Slow handheld push-in on the match. Meena strikes the match, touches it to the twigs and the fire crackles to life. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: a match scratch, then soft crackling twigs and gentle rain on the roof. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Meena"
+   ]
+  },
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Medium shot, vertical 9:16 composition. BABU — 55, weathered kind face, grey moustache, white head cloth, mustard-yellow shirt with rolled sleeves, a checked orange towel over one shoulder; voice: none, he pours white milk from a steel can into a blackened pot on the fire, steam beginning to rise. Inside the tea stall, warm firelight on his face, rain visible behind the tarp edge. One steel can, one pot on the clay stove, a small stack of firewood. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S03 — Milk into the pot. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. Locked camera with a very gentle drift. Babu tips the can and a smooth white stream of milk flows into the pot. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: milk glugging into the pot, the fire crackling, rain on the tarp. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Babu"
+   ]
+  },
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Extreme close-up, vertical 9:16 composition. a hand crushes tea leaves, ginger and cardamom in a stone mortar, then drops them into bubbling milk. A rustic mortar on a wooden shelf, the pot of milk bubbling at the edge of the frame in warm firelight. One stone mortar, a few tea leaves, one piece of ginger, green cardamom pods. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S04 — Spices and tea leaves. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. Macro camera pushes in slightly. the pestle crushes the ginger and cardamom, the crushed spices tumble into the bubbling milk and the milk turns golden brown. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: stone pounding, rolling milk bubbles, soft rain. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": []
+  },
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Close-up, vertical 9:16 composition. a steel spoon stirs a swirl of golden-brown tea as sugar crystals tumble in. A blackened pot over a low flame, steam curling upward, firelight glinting on the steel. One spoon, sparkling sugar crystals, a pot of tea. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S05 — Sugar swirls in. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. The camera holds close on the swirling tea. sugar pours in, the spoon stirs and the tea swirls and foams up the pot's edge. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: bubbling tea, spoon clinking, rain tapping the roof. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": []
+  },
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition. MEENA — 40, round face, long black braid, teal cotton saree with a thin red border, green glass bangles, small red dot on the forehead; voice: none, seen from behind her shoulder as her floury hands knead soft dough in a wide steel basin. At a low wooden table inside the stall, warm lantern light, flour dust floating in the air. One steel basin, soft white dough, a small bowl of oil. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S06 — Kneading the dough. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. Camera creeps slowly over her shoulder. Meena presses and folds the dough with both hands and flour puffs softly into the light. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: soft dough squishing, a gentle flour hiss, rain on the tarp. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Meena"
+   ]
+  },
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. High-angle shot, vertical 9:16 composition. golden pakoras sizzle in hot oil in a black iron kadai over the fire as spoonfuls of batter drop in. A round iron pan on the clay stove seen from above, warm orange firelight on the oil. One iron pan, bubbling oil, golden fritters, a slotted spoon. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S07 — Pakoras sizzle. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. Locked overhead camera. batter drops into the oil and puffs up golden while the bubbles dance around each fritter. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: loud happy sizzling, oil popping, soft rain. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": []
+  },
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Medium shot, vertical 9:16 composition. BABU — 55, weathered kind face, grey moustache, white head cloth, mustard-yellow shirt with rolled sleeves, a checked orange towel over one shoulder; voice: none, he lifts a steel pot high and pours a long stream of milky tea into small glasses lined up on the counter. Inside the stall, steam rising in the lantern light, a wooden counter with a row of small glasses. One steel pot, a row of small glass cups, rising steam. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S08 — A long pour of chai. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. Camera slowly tracks sideways along the row of glasses. Babu pours a long steady stream of tea from high above and the glasses fill one by one. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: tea pouring, glasses clinking, soft rain and the fire. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Babu"
+   ]
+  },
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Wide shot, vertical 9:16 composition. BABU — 55, weathered kind face, grey moustache, white head cloth, mustard-yellow shirt with rolled sleeves, a checked orange towel over one shoulder; voice: none MEENA — 40, round face, long black braid, teal cotton saree with a thin red border, green glass bangles, small red dot on the forehead; voice: none, Babu hands a glass of tea to a seated customer while Meena sets a plate of golden pakoras on the bench. A bamboo stall with a brown tarp roof in heavy rain, three customers in simple clothes sitting on benches, lantern glow, rain dripping off the roof edge into a puddle. Glasses of tea, a plate of pakoras, steam rising. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S09 — Everyone shelters together. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. Camera floats slowly back to reveal the whole stall. steam rises from the cups, the customers lift their glasses and the rain drips from the roof edge into the puddle. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: heavy rain, dripping water, soft clinks of glasses, warm murmurs of no words. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Babu",
+    "Meena"
+   ]
+  },
+  {
+   "image_prompt": "Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Extreme close-up, vertical 9:16 composition. two hands hold a small glass of hot tea with steam curling up, raindrops glistening on a banana leaf behind it. The stall's edge in soft evening-grey light with the green paddy field blurred behind. One glass of tea, curling steam, one banana leaf with raindrops. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field with the village softly blurred behind, the subject fills the frame.",
+   "video_prompt": "S10 — The first warm sip. Warm hand-painted animated-film look, soft painterly village scenery, gentle rim light, rich greens and earthy browns, cozy rainy-morning mood, vertical 9:16. Motion starts on the very first frame. The camera holds close and still. steam curls from the glass and a raindrop slides down the banana leaf and drips into the puddle. No one speaks. The clip keeps one calm continuous motion from the first frame to the last. Keep faces, hands, clothes and props identical to the start image. Sound: rain, a single drip, a soft warm hum of the stall. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": []
+  }
+ ],
+ "rain": true,
+ "thunder": true,
+ "native_volume": 0.35,
+ "music_volume": 0.12,
+ "rain_volume": 1.0
+}

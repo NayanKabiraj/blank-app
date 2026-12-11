@@ -287,6 +287,53 @@ def test_clips_only_narration_length_is_for_the_videosly_voice():
     assert any("narration has" in p for p in plan.validate(job))
 
 
+def test_ambient_example_validates_and_needs_no_line():
+    import json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/rainy_chai_stall_ambient_job.json").read_text())
+    assert plan.validate(j) == [] and j["ambient"] is True
+    j["scenes"][0]["seconds"] = 3
+    assert any("ambient shot" in p for p in plan.validate(j))
+
+
+def test_cooking_asmr_short_checks_its_recipe():
+    import json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/luchi_asmr_short_job.json").read_text())
+    assert plan.validate(j) == [] and j["ambient"] is True and j["music"] is False and j["rain"] is False
+    assert sum(s["seconds"] for s in j["scenes"]) + 10 <= 60          # a Short of 45-60 s with the closing clip
+    j["recipe"]["steps"][3].pop("minutes")
+    assert any("recipe:" in p and "minutes" in p for p in plan.validate(j))
+
+
+def test_recipe_card_with_a_safety_note_but_no_temperature():
+    from shorts.videoexpress import recipe as R
+    import json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/luchi_asmr_short_job.json").read_text())
+    card = R.card_markdown(j["recipe"])
+    assert "Safety: Hot oil" in card and "cook to" not in card
+
+
+def test_job_can_write_its_own_closing_shot_and_keep_clips():
+    import json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/luchi_village_short_job.json").read_text())
+    assert plan.validate(j) == []
+    o = plan.outro_scene(j)
+    assert o["video_prompt"].startswith("S10") and o["narration"] == plan.CLOSING_LINE and "veranda" in o["image_prompt"]
+    assert sorted(map(int, j["keep_clips"])) == list(range(1, 11))
+
+
+def test_playlist_step_never_blocks_an_upload(monkeypatch):
+    from shorts import playlist, ytauth
+    def boom(*a, **k):
+        raise RuntimeError("invalid_scope: Bad Request")
+    monkeypatch.setattr(ytauth, "credentials", boom)
+    r = playlist.add("abc", "VillageCookingStories", "storybook")
+    assert "error" in r and "manage" in r["error"]
+
+
 def test_clips_only_run_records_the_topic_once(tmp_path, monkeypatch):
     from shorts.videoexpress import publish
     monkeypatch.chdir(tmp_path)

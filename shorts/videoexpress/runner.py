@@ -394,6 +394,8 @@ class Runner:
 
     def library_clips(self, count: int) -> list[Path]:
         """Download the `count` newest clips of the library's My AI Videos folder (oldest first = scene order) from /library/download/<id>."""
+        if count <= 0:                                           # every clip kept from earlier runs: nothing new to take
+            return []
         try:
             self.click("form_close")
         except Exception:  # noqa: BLE001
@@ -413,6 +415,19 @@ class Runner:
             dest = OUT / f"clip{k}.mp4"
             dest.write_bytes(resp.body())
             log.error("CLIP %d: id %s, %d bytes", k, it["id"], dest.stat().st_size)
+            out.append(dest)
+        return out
+
+    def download_ids(self, ids: list, prefix: str = "kept") -> list[Path]:
+        """Download library clips by id (clips kept from an earlier run)."""
+        out = []
+        for k, cid in enumerate(ids, 1):
+            resp = self.page.context.request.get(f"https://app.videoexpress.ai/library/download/{cid}", max_redirects=3)
+            if resp.status != 200:
+                raise StepError(f"download of kept clip {cid} failed: HTTP {resp.status}")
+            dest = OUT / f"{prefix}{k}.mp4"
+            dest.write_bytes(resp.body())
+            log.error("KEPT CLIP %s: %d bytes", cid, dest.stat().st_size)
             out.append(dest)
         return out
 
@@ -581,8 +596,11 @@ class Runner:
     def collect_clips(self, job: dict) -> Path:
         """Wait for every scene's clip, download them from the library, join them (ffmpeg) into one video and return it."""
         n = len(job["scenes"])
-        self.wait_clips(n)
-        clips = self.library_clips(n)
+        keep = {int(k): v for k, v in (job.get("keep_clips") or {}).items()}
+        self.wait_clips(n - len(keep))
+        new = iter(self.library_clips(n - len(keep)))                 # the newly made clips, oldest first = scene order
+        kept = dict(zip(sorted(keep), self.download_ids([keep[k] for k in sorted(keep)], "kept")))
+        clips = [kept[i] if i in kept else next(new) for i in range(1, n + 1)]
         if len(clips) < n or any(c.stat().st_size < 10000 for c in clips):
             raise StepError("a clip file is missing or empty")
         if job.get("clips_only"):                                # hand the clips over as they are (scene order): <title>_clip01_final.mp4 ... so the workflow keeps them for the outside editor
@@ -599,7 +617,7 @@ class Runner:
             except Exception as e:  # noqa: BLE001
                 log.error("history record failed: %s", e)
             return named[-1]
-        if job.get("kind") == "drama":
+        if job.get("kind") == "drama" and not job.get("ambient"):      # an ambient Short keeps every clip whole
             clips = self.trim_drama(job, clips)
         final = OUT / f"{job['title'].replace(' ', '_')}_final.mp4"
         raw = OUT / "joined_nomusic.mp4"
@@ -663,12 +681,23 @@ class Runner:
         if want_music:
             mood = mood if isinstance(mood, str) and mood else ("inspiring" if job.get("kind") == "explainer" else "calm")
             from .. import music
-            wav = music.synthesize(mood, total + 1, OUT / "music.wav")
+            ambient = bool(job.get("ambient"))                          # an ambient Short: soft evolving pads (no beat), quiet under the sounds
+            wav = (music.synthesize_ambient if ambient else music.synthesize)(mood, total + 1, OUT / "music.wav")
             inputs += ["-i", str(wav)]
             mi = len(narr) + 1
-            parts.append(f"[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.20,afade=t=in:d=1.5,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[mu]")
-        parts.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={1.0 if job.get('kind') == 'drama' else 0.30}[amb]")     # a drama keeps the site's own dialogue and sound at full level
+            parts.append(f"[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,volume={job.get('music_volume', 0.5 if ambient else 0.20)},afade=t=in:d=1.5,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[mu]")
+        ambient = bool(job.get("ambient"))
+        native = job.get("native_volume", 0.35) if ambient else (1.0 if job.get("kind") == "drama" else 0.30)     # a drama keeps the site's own sound at full level; an ambient Short turns it down under the rain and music
+        rain_in = None
+        if ambient and job.get("rain", True):                           # the site's rain is not natural: a rain bed made in code goes under it (shorts/rain.py)
+            from .. import rain as rain_mod
+            inputs += ["-i", str(rain_mod.synthesize_rain(total + 1, OUT / "rain.wav", thunder=bool(job.get("thunder"))))]
+            rain_in = len(narr) + 1 + (1 if want_music else 0)
+            parts.append(f"[{rain_in}:a]aresample=44100,aformat=channel_layouts=stereo,volume={job.get('rain_volume', 1.0)}[rn]")
+        parts.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={native}[amb]")
         mix = ["[amb]"]
+        if rain_in is not None:
+            mix.append("[rn]")
         if narr:
             parts.append("[nv]asplit=2[vo][sc]" if want_music else "[nv]anull[vo]")
             mix.append("[vo]")
@@ -678,7 +707,7 @@ class Runner:
                 mix.append("[duck]")
             else:
                 mix.append("[mu]")
-        parts.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        parts.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84:level=false[a]")      # the limiter keeps the peaks under about -1.5 dB after loudnorm
         p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(parts), "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", "-movflags", "+faststart", str(final)], capture_output=True, text=True)
         if p.returncode != 0 or not final.exists():
             raise StepError("mixing the narration and music failed: " + p.stderr[-400:])
@@ -977,8 +1006,18 @@ def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
                     pass
             r.configure(job, OUT / "refs")
             job = dict(job, scenes=scenes)
-            for i, sc in enumerate(scenes, 1):
-                r.make_scene(i, sc, job["ratio"])
+            keep = {int(k): v for k, v in (job.get("keep_clips") or {}).items()}     # scene number -> library id of a clip already made: only the other scenes are made again
+            if keep:
+                for i, sc in enumerate(scenes, 1):
+                    if i in keep:
+                        log.error("KEEP scene %d: library clip %s", i, keep[i])
+                    else:
+                        r.make_scene(i, sc, job["ratio"])
+            elif job.get("reuse_library"):                         # the clips were already made (a run that stopped after submitting them): take the newest ones from the library, make nothing new
+                log.error("REUSE: making no clips, taking the %d newest clips of the library", len(scenes))
+            else:
+                for i, sc in enumerate(scenes, 1):
+                    r.make_scene(i, sc, job["ratio"])
             if not job.get("assemble"):                          # direct route: take each finished clip from the socket's result URL
                 if job.get("recipe"):
                     from . import recipe as R

@@ -1,0 +1,194 @@
+{
+ "title": "Dida's Sunday Luchi",
+ "kind": "drama",
+ "ambient": true,
+ "series": "Traditional Bengali Recipes / Grandma's 90s Kitchen",
+ "brand": "The Nostalgic Kitchen",
+ "channel": "main",
+ "domain": "Food",
+ "topic": "Bengali luchi (puffed fried bread), cooking ASMR Short",
+ "ratio": "9:16",
+ "length": 60,
+ "music": false,
+ "rain": false,
+ "native_volume": 1.0,
+ "style": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16.",
+ "notes": "First video of The Nostalgic Kitchen (owner brief, 11 Dec 2026). Cooking ASMR Short: no narration, no music, the clips' own cooking sounds at full level, minimal on-screen labels (quantities, heat, time), closing line clip at the end (CLAUDE.md rule 8). AI-generated (synthetic-content label). SAMPLE FOR APPROVAL: never published automatically; the channel is not connected yet. Recipe: maida, water and ghee, deep-fried individually, oil spooned over, flipped, golden, about 12.5-15 cm, served hot with aloo dum (VERIFIED, en.wikipedia.org/wiki/Luchi, opened 11 Dec 2026). Quantities (250 g maida, 2 tbsp ghee, about 150 ml water, 30 min rest, hot oil on medium-high) are PARTIALLY VERIFIED: consistent across several recipe sites in search results (vegrecipesofindia, bongeats, whiskaffair, borosil), pages not opened (hosts blocked by the network).",
+ "upload": {
+  "title": "Bengali Luchi Like Grandma Made | 90s Kitchen ASMR",
+  "description": "A quiet Sunday morning in a 1990s Bengali kitchen: flour, ghee and water become soft dough, rolled thin and fried until every luchi puffs into a golden balloon. No talking, just the sounds of cooking.\n\nRecipe (makes about 16 luchis): 250 g maida, 2 tbsp ghee, 1/2 tsp salt, about 150 ml water added little by little. Rub the ghee into the flour, knead a soft smooth dough, rest it covered for 30 minutes, roll small balls into thin 12 cm discs and fry one at a time in hot oil on medium-high, spooning oil over until it puffs, about 40 seconds each. Serve hot with aloo dum.\n\nWhich breakfast reminds you of your childhood? Tell us in the comments.\nSome flavours never leave our memories. Subscribe for more recipes from the kitchens of the 90s.\n\nThis video is AI-generated.",
+  "tags": [
+   "luchi recipe",
+   "bengali luchi",
+   "cooking asmr",
+   "90s kitchen",
+   "indian breakfast",
+   "grandma recipes",
+   "satisfying cooking"
+  ]
+ },
+ "recipe": {
+  "title": "Bengali Luchi",
+  "description": "Soft, puffed, deep-fried Bengali bread made with maida, ghee and water.",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 45,
+  "cook_min": 15,
+  "ingredients": [
+   {
+    "name": "maida",
+    "qty": 250,
+    "unit": "g",
+    "note": "all-purpose flour"
+   },
+   {
+    "name": "ghee",
+    "qty": 2,
+    "unit": "tbsp",
+    "substitute": "2 tbsp neutral oil"
+   },
+   {
+    "name": "salt",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "water",
+    "qty": 150,
+    "unit": "ml",
+    "note": "about; add a little at a time"
+   },
+   {
+    "name": "oil",
+    "qty": 500,
+    "unit": "ml",
+    "note": "for deep frying"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Mix the maida and salt in a wide bowl, add the ghee and rub it into the flour until it looks like crumbs that hold together when pressed.",
+    "ingredients": [
+     "maida",
+     "salt",
+     "ghee"
+    ]
+   },
+   {
+    "text": "Add the water a little at a time and knead for about 5 minutes to a soft, smooth dough.",
+    "ingredients": [
+     "water"
+    ]
+   },
+   {
+    "text": "Cover the dough with a damp cloth and let it rest for 30 minutes, then divide it into about 16 small balls."
+   },
+   {
+    "text": "Heat the oil in a karahi on high, then lower to medium-high once it is hot; a pinch of dough dropped in should rise at once.",
+    "heat": "medium-high",
+    "minutes": 5,
+    "ingredients": [
+     "oil"
+    ]
+   },
+   {
+    "text": "Roll each ball into a thin disc about 12 cm across, slide it into the hot oil and spoon oil over it until it puffs, then flip and fry until pale golden.",
+    "heat": "medium-high",
+    "minutes": 0.75
+   },
+   {
+    "text": "Lift it out, drain on paper and fry the rest the same way, one at a time. Serve hot with aloo dum."
+   }
+  ],
+  "serving": "Serve hot with aloo dum, begun bhaja or cholar dal.",
+  "storage": "Best eaten straight away; luchis go flat and chewy as they cool.",
+  "safety": {
+   "note": "Hot oil: keep the karahi at the back of the stove, never leave it unattended, keep water away from it."
+  }
+ },
+ "scenes": [
+  {
+   "image_prompt": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Extreme close-up, vertical 9:16 composition. THE KARAHI — a heavy black iron karahi with two round side handles on a black gas stove, half filled with clear golden mustard-coloured hot oil. A round luchi in the hot oil swells into a perfect golden balloon while a steel slotted spoon gently splashes oil over its top, tiny bubbles fizzing all around its edge. THE KITCHEN — a 1990s Bengali home kitchen with a lime-washed pale green wall, a wooden window with iron bars, a dark wooden worktop, brass and steel pots on a wooden shelf, a small clay water pot in the corner softly blurred behind. Realistic food textures, natural light and true colours, shallow depth of field, the subject fills the frame, no text anywhere in the picture.",
+   "video_prompt": "S01 — The luchi puffs. Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Motion starts on the very first frame. A macro camera holds close as the flat disc of dough rises and puffs into a round golden ball under the spoonfuls of hot oil, bubbles fizzing around it. No one speaks. The clip keeps one continuous natural movement from the first frame to the last. Keep the hands, utensils, food and light identical to the start image. Sound: close, crisp sizzling oil and soft fizzing bubbles, the gentle tap of the slotted spoon on the karahi. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Karahi"
+   ]
+  },
+  {
+   "image_prompt": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Top-down, vertical 9:16 composition. THE KITCHEN — a 1990s Bengali home kitchen with a lime-washed pale green wall, a wooden window with iron bars, a dark wooden worktop, brass and steel pots on a wooden shelf, a small clay water pot in the corner. On the dark wooden worktop: a wide brass bowl heaped with white maida flour, a small steel katori of golden ghee, a pinch bowl of salt and a steel tumbler of water, arranged neatly in morning sunlight. A wooden rolling board and rolling pin rest beside them. Realistic food textures, natural light and true colours, shallow depth of field, the subject fills the frame, no text anywhere in the picture.",
+   "video_prompt": "S02 — The ingredients. Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Motion starts on the very first frame. A top-down camera drifts across the arranged ingredients while a beam of window sunlight moves gently over the flour and a little dust of flour floats in the light. No one speaks. The clip keeps one continuous natural movement from the first frame to the last. Keep the hands, utensils, food and light identical to the start image. Sound: quiet morning kitchen room tone, a soft clink of the steel tumbler, distant birds outside the window. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [],
+   "label": "250 g maida · 2 tbsp ghee\n½ tsp salt · about 150 ml water"
+  },
+  {
+   "image_prompt": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Close-up, vertical 9:16 composition. DIDA'S HANDS — an elderly woman's wrinkled brown hands with short clean nails and one thin gold bangle on each wrist, the sleeve edge of a white cotton saree with a thin red border, rubbing melted golden ghee into white maida flour in the wide brass bowl so the flour turns into soft crumbs that hold together when pressed. THE KITCHEN — a 1990s Bengali home kitchen with a lime-washed pale green wall, a wooden window with iron bars, a dark wooden worktop, brass and steel pots on a wooden shelf, a small clay water pot in the corner behind, warm window light on the flour. Realistic food textures, natural light and true colours, shallow depth of field, the subject fills the frame, no text anywhere in the picture.",
+   "video_prompt": "S03 — Ghee into the flour. Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Motion starts on the very first frame. Close camera, nearly still. Dida's hands rub the ghee into the flour between her fingertips and press a crumbly handful together; then the water trickles in from the steel tumbler. No one speaks. The clip keeps one continuous natural movement from the first frame to the last. Keep the hands, utensils, food and light identical to the start image. Sound: soft rustle of flour between fingers, a quiet trickle of water into the bowl. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Hands"
+   ]
+  },
+  {
+   "image_prompt": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Medium shot, vertical 9:16 composition. DIDA'S HANDS — an elderly woman's wrinkled brown hands with short clean nails and one thin gold bangle on each wrist, the sleeve edge of a white cotton saree with a thin red border, kneading a smooth soft white dough on the dark wooden worktop, pushing it away with the heels of her palms and folding it back. THE KITCHEN — a 1990s Bengali home kitchen with a lime-washed pale green wall, a wooden window with iron bars, a dark wooden worktop, brass and steel pots on a wooden shelf, a small clay water pot in the corner, sunlight through the barred wooden window falling across the worktop. Realistic food textures, natural light and true colours, shallow depth of field, the subject fills the frame, no text anywhere in the picture.",
+   "video_prompt": "S04 — Kneading. Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Motion starts on the very first frame. A steady camera watches Dida's hands push, fold and turn the dough in an even rhythm until its surface is smooth. No one speaks. The clip keeps one continuous natural movement from the first frame to the last. Keep the hands, utensils, food and light identical to the start image. Sound: the soft thump and squeeze of dough on wood, a faint creak of the worktop, birds outside. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Hands"
+   ],
+   "label": "Knead until smooth · rest 30 min"
+  },
+  {
+   "image_prompt": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. High-angle, vertical 9:16 composition. DIDA'S HANDS — an elderly woman's wrinkled brown hands with short clean nails and one thin gold bangle on each wrist, the sleeve edge of a white cotton saree with a thin red border, rolling a small ball of white dough into a thin round disc with a wooden rolling pin on a round wooden rolling board, three rolled discs already waiting on a steel plate. THE KITCHEN — a 1990s Bengali home kitchen with a lime-washed pale green wall, a wooden window with iron bars, a dark wooden worktop, brass and steel pots on a wooden shelf, a small clay water pot in the corner below in soft light. Realistic food textures, natural light and true colours, shallow depth of field, the subject fills the frame, no text anywhere in the picture.",
+   "video_prompt": "S05 — Rolling. Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Motion starts on the very first frame. A high-angle camera looks down as the rolling pin presses forward and back and the dough spreads into an even thin round disc, turned a little after each roll. No one speaks. The clip keeps one continuous natural movement from the first frame to the last. Keep the hands, utensils, food and light identical to the start image. Sound: the rhythmic soft roll of the wooden pin on the wooden board, a gentle tap as the disc is turned. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Hands"
+   ],
+   "label": "Roll thin · about 12 cm across"
+  },
+  {
+   "image_prompt": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Close-up, vertical 9:16 composition. DIDA'S HANDS — an elderly woman's wrinkled brown hands with short clean nails and one thin gold bangle on each wrist, the sleeve edge of a white cotton saree with a thin red border, sliding a thin round disc of dough from her fingertips into THE KARAHI — a heavy black iron karahi with two round side handles on a black gas stove, half filled with clear golden mustard-coloured hot oil. The oil shimmers and the first bubbles rise around the disc. Realistic food textures, natural light and true colours, shallow depth of field, the subject fills the frame, no text anywhere in the picture.",
+   "video_prompt": "S06 — Into the hot oil. Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Motion starts on the very first frame. Close camera. The disc slips gently into the oil, sinks for a moment and floats up as bubbles surround it, then a steel slotted spoon presses it lightly and it starts to swell. No one speaks. The clip keeps one continuous natural movement from the first frame to the last. Keep the hands, utensils, food and light identical to the start image. Sound: a sharp bright sizzle as the dough touches the oil, then steady crackling and fizzing. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Hands",
+    "Karahi"
+   ],
+   "label": "Medium-high heat · about 40 s each"
+  },
+  {
+   "image_prompt": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Medium shot, vertical 9:16 composition. A steel slotted spoon lifting a fully puffed pale-golden luchi out of THE KARAHI — a heavy black iron karahi with two round side handles on a black gas stove, half filled with clear golden mustard-coloured hot oil, oil dripping back into the karahi, and a steel plate lined with paper beside the stove holding a small stack of puffed luchis. THE KITCHEN — a 1990s Bengali home kitchen with a lime-washed pale green wall, a wooden window with iron bars, a dark wooden worktop, brass and steel pots on a wooden shelf, a small clay water pot in the corner behind. Realistic food textures, natural light and true colours, shallow depth of field, the subject fills the frame, no text anywhere in the picture.",
+   "video_prompt": "S07 — Out of the oil. Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Motion starts on the very first frame. The spoon lifts the round luchi, it drips for a moment over the karahi and is set on the stack, where the puffed breads sit warm and glossy. No one speaks. The clip keeps one continuous natural movement from the first frame to the last. Keep the hands, utensils, food and light identical to the start image. Sound: soft dripping oil, a light sizzle fading, the gentle rustle of the luchi landing on the paper. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Karahi"
+   ]
+  },
+  {
+   "image_prompt": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Extreme close-up, vertical 9:16 composition. DIDA'S HANDS — an elderly woman's wrinkled brown hands with short clean nails and one thin gold bangle on each wrist, the sleeve edge of a white cotton saree with a thin red border, tearing a hot puffed luchi on a round brass plate so a little curl of steam escapes from inside, more golden luchis stacked behind and a small steel bowl of potato curry beside them. THE KITCHEN — a 1990s Bengali home kitchen with a lime-washed pale green wall, a wooden window with iron bars, a dark wooden worktop, brass and steel pots on a wooden shelf, a small clay water pot in the corner softly blurred. Realistic food textures, natural light and true colours, shallow depth of field, the subject fills the frame, no text anywhere in the picture.",
+   "video_prompt": "S08 — The first tear. Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Motion starts on the very first frame. Macro camera. The thumb and two fingers pinch the puffed luchi and tear it open; the thin crisp skin breaks and steam rises from the soft hollow inside. No one speaks. The clip keeps one continuous natural movement from the first frame to the last. Keep the hands, utensils, food and light identical to the start image. Sound: a delicate crisp crackle as the luchi tears, a soft breath of steam. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Hands"
+   ]
+  },
+  {
+   "image_prompt": "Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Wide shot, vertical 9:16 composition. THE KITCHEN — a 1990s Bengali home kitchen with a lime-washed pale green wall, a wooden window with iron bars, a dark wooden worktop, brass and steel pots on a wooden shelf, a small clay water pot in the corner, seen across the room in quiet morning light: a round brass plate stacked with golden puffed luchis and a small steel bowl of potato curry on a low wooden table near the barred window, steam rising, a steel tumbler of water beside it. No people in the frame. Realistic food textures, natural light and true colours, shallow depth of field, the subject fills the frame, no text anywhere in the picture.",
+   "video_prompt": "S09 — A quiet morning. Photorealistic 1990s Indian home-kitchen film look, warm amber and earthy colour grading, soft morning sunlight through a wooden window, light analogue film grain, vertical 9:16. Motion starts on the very first frame. The camera drifts gently toward the table as soft steam rises from the luchis and the sunlight through the window bars warms the room. No one speaks. The clip keeps one continuous natural movement from the first frame to the last. Keep the hands, utensils, food and light identical to the start image. Sound: quiet kitchen room tone, a few birds and a distant bicycle bell outside, a soft settling hush. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": []
+  }
+ ],
+ "characters": [
+  {
+   "name": "Hands",
+   "tag": "DIDA'S HANDS — an elderly woman's wrinkled brown hands with short clean nails and one thin gold bangle on each wrist, the sleeve edge of a white cotton saree with a thin red border"
+  },
+  {
+   "name": "Karahi",
+   "tag": "THE KARAHI — a heavy black iron karahi with two round side handles on a black gas stove, half filled with clear golden mustard-coloured hot oil"
+  }
+ ]
+}

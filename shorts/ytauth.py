@@ -44,7 +44,8 @@ TOKEN_URI = "https://oauth2.googleapis.com/token"
 AUTH_URI = "https://accounts.google.com/o/oauth2/v2/auth"
 SCOPE = " ".join(["https://www.googleapis.com/auth/youtube.upload",             # uploads + thumbnails
                   "https://www.googleapis.com/auth/youtube.readonly",          # the channel check (shorts/channel_trends.py)
-                  "https://www.googleapis.com/auth/yt-analytics.readonly"])
+                  "https://www.googleapis.com/auth/yt-analytics.readonly",
+                  "https://www.googleapis.com/auth/youtube"])                  # playlists (shorts/playlist.py), owner request 11 Dec 2026
 REQUIRED_SCOPE = "https://www.googleapis.com/auth/youtube.upload"
 PENDING = config.DATA_DIR / "oauth_pending.json"
 STATUS = config.DATA_DIR / "oauth_status.json"
