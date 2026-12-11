@@ -17,7 +17,7 @@ The world and look are the same as `shorts/VILLAGE_KITCHEN_TASK.md` section 2:
 
 Weather and place rotate exactly as in that file (rain at most 2 days a week).
 
-## Shape (10 clips of 10 s, about 85-95 s with the closing line)
+## Shape (10 clips of 10 s, about 75-85 s, no closing-line segment)
 | # | Beat |
 |---|---|
 | 1 | The village first (wide, living picture) with the hook line: "आज देखिए दादी के पाँच … नुस्खे" |
