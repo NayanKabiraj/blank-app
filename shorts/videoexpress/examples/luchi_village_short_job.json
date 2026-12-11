@@ -1,0 +1,194 @@
+{
+ "title": "Dida's Rainy Morning Luchi",
+ "kind": "drama",
+ "ambient": true,
+ "series": "Traditional Bengali Recipes / Grandma's 90s Kitchen",
+ "brand": "The Nostalgic Kitchen",
+ "channel": "main",
+ "domain": "Food",
+ "topic": "Bengali luchi (puffed fried bread), cooking ASMR Short",
+ "ratio": "9:16",
+ "length": 60,
+ "music": false,
+ "rain": true,
+ "native_volume": 1.0,
+ "style": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16.",
+ "notes": "Village version of video 1 (owner, 11 Dec 2026: keep the idea, make the visuals like the screenshots of a hand-drawn rainy village kitchen on another channel; more nostalgic, from a village point of view). Only the TYPE of look is used: hand-drawn animated village, rain, clay stove, people. Original characters (Dida, Tuktuk), original shots; no title, frame, character or channel branding copied; no studio name in prompts. Fiction, AI-generated (labelled). Sound: clips' own cooking sounds at full level, a light rain bed (shorts/rain.py, 0.6), no music, no narration, closing-line clip (rule 8). SAMPLE FOR APPROVAL, not published. Recipe: maida, water and ghee, deep-fried individually, oil spooned over, flipped, golden, about 12.5-15 cm, served hot with aloo dum (VERIFIED, en.wikipedia.org/wiki/Luchi, opened 11 Dec 2026). Quantities (250 g maida, 2 tbsp ghee, about 150 ml water, 30 min rest, hot oil on medium-high) are PARTIALLY VERIFIED: consistent across several recipe sites in search results (vegrecipesofindia, bongeats, whiskaffair, borosil), pages not opened (hosts blocked by the network).",
+ "upload": {
+  "title": "Grandma's Village Luchi on a Rainy Morning | 90s ASMR",
+  "description": "A rainy morning in a Bengal village: Dida cooks at the clay stove while her grandson watches: flour, ghee and water become soft dough, rolled thin and fried until every luchi puffs into a golden balloon. No talking, just the sounds of cooking.\n\nRecipe (makes about 16 luchis): 250 g maida, 2 tbsp ghee, 1/2 tsp salt, about 150 ml water added little by little. Rub the ghee into the flour, knead a soft smooth dough, rest it covered for 30 minutes, roll small balls into thin 12 cm discs and fry one at a time in hot oil on medium-high, spooning oil over until it puffs, about 40 seconds each. Serve hot with aloo dum.\n\nWhich breakfast reminds you of your childhood? Tell us in the comments.\nSome flavours never leave our memories. Subscribe for more recipes from the kitchens of the 90s.\n\nThis video is AI-generated.",
+  "tags": [
+   "luchi recipe",
+   "bengali luchi",
+   "village cooking",
+   "rainy day asmr",
+   "90s nostalgia",
+   "grandma recipes",
+   "cozy animation"
+  ]
+ },
+ "recipe": {
+  "title": "Bengali Luchi",
+  "description": "Soft, puffed, deep-fried Bengali bread made with maida, ghee and water.",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 45,
+  "cook_min": 15,
+  "ingredients": [
+   {
+    "name": "maida",
+    "qty": 250,
+    "unit": "g",
+    "note": "all-purpose flour"
+   },
+   {
+    "name": "ghee",
+    "qty": 2,
+    "unit": "tbsp",
+    "substitute": "2 tbsp neutral oil"
+   },
+   {
+    "name": "salt",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "water",
+    "qty": 150,
+    "unit": "ml",
+    "note": "about; add a little at a time"
+   },
+   {
+    "name": "oil",
+    "qty": 500,
+    "unit": "ml",
+    "note": "for deep frying"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Mix the maida and salt in a wide bowl, add the ghee and rub it into the flour until it looks like crumbs that hold together when pressed.",
+    "ingredients": [
+     "maida",
+     "salt",
+     "ghee"
+    ]
+   },
+   {
+    "text": "Add the water a little at a time and knead for about 5 minutes to a soft, smooth dough.",
+    "ingredients": [
+     "water"
+    ]
+   },
+   {
+    "text": "Cover the dough with a damp cloth and let it rest for 30 minutes, then divide it into about 16 small balls."
+   },
+   {
+    "text": "Heat the oil in a karahi on high, then lower to medium-high once it is hot; a pinch of dough dropped in should rise at once.",
+    "heat": "medium-high",
+    "minutes": 5,
+    "ingredients": [
+     "oil"
+    ]
+   },
+   {
+    "text": "Roll each ball into a thin disc about 12 cm across, slide it into the hot oil and spoon oil over it until it puffs, then flip and fry until pale golden.",
+    "heat": "medium-high",
+    "minutes": 0.75
+   },
+   {
+    "text": "Lift it out, drain on paper and fry the rest the same way, one at a time. Serve hot with aloo dum."
+   }
+  ],
+  "serving": "Serve hot with aloo dum, begun bhaja or cholar dal.",
+  "storage": "Best eaten straight away; luchis go flat and chewy as they cool.",
+  "safety": {
+   "note": "Hot oil: keep the karahi at the back of the stove, never leave it unattended, keep water away from it."
+  }
+ },
+ "scenes": [
+  {
+   "image_prompt": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Close-up, vertical 9:16 composition. one round luchi swelling into a golden balloon in the black iron karahi of hot oil on the clay chulha, a steel slotted spoon splashing oil over it, orange firewood flames licking under the karahi. Behind, a mud-walled village kitchen with a small wooden window open to the rain, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner, rain streaking past the open window. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field, the subject fills the frame, no text or letters anywhere in the picture.",
+   "video_prompt": "S01 — The luchi puffs. Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Motion starts on the very first frame. The flat round of dough rises into a puffed golden ball under spoonfuls of hot oil while the flames flicker below. The clip keeps one calm continuous movement from the first frame to the last. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: close crisp sizzling oil, fizzing bubbles, crackling firewood, soft rain outside. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": []
+  },
+  {
+   "image_prompt": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Wide shot, vertical 9:16 composition. a small Bengal village at dawn in gentle rain: a mud house with a thatched roof and a front veranda, thin grey smoke rising from its kitchen corner, banana trees and a coconut palm beside it, a bamboo fence, bright green paddy fields and a pond beyond, puddles shining in the mud courtyard, a few ducks by the pond. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field, the subject fills the frame, no text or letters anywhere in the picture.",
+   "video_prompt": "S02 — Rainy morning in the village. Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Motion starts on the very first frame. The camera drifts gently toward the mud house while rain ripples the puddles, banana leaves bend under the drops and kitchen smoke curls up into the grey sky. The clip keeps one calm continuous movement from the first frame to the last. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: steady soft rain on leaves and thatch, ducks quacking far away, a distant rooster. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": []
+  },
+  {
+   "image_prompt": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Top-down, vertical 9:16 composition. on the swept mud floor of a mud-walled village kitchen with a small wooden window open to the rain, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner: a wide brass bowl heaped with white maida flour, a small steel bowl of golden ghee, a pinch bowl of salt, a brass lota of water, a round wooden rolling board and rolling pin, all neatly arranged on a woven palm mat. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field, the subject fills the frame, no text or letters anywhere in the picture.",
+   "video_prompt": "S03 — The ingredients. Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Motion starts on the very first frame. A top-down camera glides across the mat as warm fire glow and grey window light play over the flour and ghee. The clip keeps one calm continuous movement from the first frame to the last. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: quiet room tone, soft rain on the roof, a gentle crackle of the fire. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [],
+   "label": "250 g maida · 2 tbsp ghee\n½ tsp salt · about 150 ml water"
+  },
+  {
+   "image_prompt": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Medium shot, vertical 9:16 composition. DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none, sitting on a low wooden stool on the mud floor, rubbing golden ghee into white maida flour in the wide brass bowl with her fingertips, smiling softly. Behind her, a mud-walled village kitchen with a small wooden window open to the rain, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner, rain falling past the open window. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field, the subject fills the frame, no text or letters anywhere in the picture.",
+   "video_prompt": "S04 — Ghee into the flour. Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Motion starts on the very first frame. Dida rubs the ghee into the flour, presses a crumbly handful together, then pours water in from the brass lota and starts to mix. The clip keeps one calm continuous movement from the first frame to the last. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: soft rustle of flour, a trickle of water, rain on the roof. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Dida"
+   ]
+  },
+  {
+   "image_prompt": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Extreme close-up, vertical 9:16 composition. the wrinkled hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none, kneading a smooth soft white dough in the brass bowl, pushing with the heels of her palms and folding it back, a dusting of flour on the bangles. Fire glow from the chulha at the edge of the frame. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field, the subject fills the frame, no text or letters anywhere in the picture.",
+   "video_prompt": "S05 — Kneading. Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Motion starts on the very first frame. The hands push, fold and turn the dough in an even rhythm until its surface is smooth and soft. The clip keeps one calm continuous movement from the first frame to the last. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: the soft squeeze and thump of dough, bangles clinking gently, rain outside. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Dida"
+   ],
+   "label": "Knead until smooth · rest 30 min"
+  },
+  {
+   "image_prompt": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Medium two-shot, vertical 9:16 composition. DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none, rolling small balls of dough into thin rounds with a wooden rolling pin on a round wooden board, while TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none, sits cross-legged beside her on the mud floor watching with wide hungry eyes, chin on his knees. Behind them, a mud-walled village kitchen with a small wooden window open to the rain, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field, the subject fills the frame, no text or letters anywhere in the picture.",
+   "video_prompt": "S06 — Rolling, with a little helper. Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Motion starts on the very first frame. The rolling pin presses forward and back and a thin round spreads out; Tuktuk leans closer and Dida smiles and taps his nose with a floury finger. The clip keeps one calm continuous movement from the first frame to the last. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: the rhythmic roll of the wooden pin on the board, a soft giggle with no words, rain on the roof. No music. No subtitles. No on-screen text.",
+   "seconds": 5,
+   "cast": [
+    "Dida",
+    "Tuktuk"
+   ],
+   "label": "Roll into thin small rounds"
+  },
+  {
+   "image_prompt": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Close-up, vertical 9:16 composition. the hand of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none, sliding a thin round of dough into the black iron karahi of shimmering hot oil on the clay chulha, burning firewood glowing orange beneath, the first bubbles rising around the dough. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field, the subject fills the frame, no text or letters anywhere in the picture.",
+   "video_prompt": "S07 — Into the hot oil. Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Motion starts on the very first frame. The round slips into the oil, sinks for a moment and floats up in a ring of bubbles, then a steel slotted spoon presses it lightly and it swells into a golden ball. The clip keeps one calm continuous movement from the first frame to the last. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a bright sizzle as the dough touches the oil, then steady fizzing and crackling firewood. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Dida"
+   ],
+   "label": "Very hot oil · about 40 s each"
+  },
+  {
+   "image_prompt": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Over-the-shoulder, vertical 9:16 composition. over the shoulder of TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none, sitting on the mud floor in front of a round brass plate with a stack of golden puffed luchis and a small steel bowl of potato curry, tearing a hot luchi so a curl of steam escapes from inside. Behind the plate, a mud-walled village kitchen with a small wooden window open to the rain, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field, the subject fills the frame, no text or letters anywhere in the picture.",
+   "video_prompt": "S08 — The first tear. Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Motion starts on the very first frame. Tuktuk pinches the puffed luchi and tears it open; the thin crisp skin breaks and steam rises from the soft hollow inside as he dips it into the curry. The clip keeps one calm continuous movement from the first frame to the last. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a delicate crisp crackle as the luchi tears, a happy little hum with no words, rain outside. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Tuktuk"
+   ]
+  },
+  {
+   "image_prompt": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Wide shot, vertical 9:16 composition. the front veranda of the thatched mud house in soft rain: DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none, and TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none, sitting side by side on a woven mat eating luchis from brass plates, two steel tumblers of water beside them, rain dripping from the thatch edge, the muddy courtyard, banana trees and green paddy fields beyond. Rich detail in every texture, soft painterly shading, warm firelight mixing with cool rainy-grey daylight, gentle depth of field, the subject fills the frame, no text or letters anywhere in the picture.",
+   "video_prompt": "S09 — A quiet morning together. Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16. Motion starts on the very first frame. The camera drifts gently back from the veranda as Dida strokes Tuktuk's hair, rain drips from the thatch and mist hangs over the paddy fields. The clip keeps one calm continuous movement from the first frame to the last. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: soft rain on thatch and leaves, drips from the roof edge, a distant bird. No music. No subtitles. No on-screen text.",
+   "seconds": 6,
+   "cast": [
+    "Dida",
+    "Tuktuk"
+   ]
+  }
+ ],
+ "characters": [
+  {
+   "name": "Dida",
+   "tag": "DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none"
+  },
+  {
+   "name": "Tuktuk",
+   "tag": "TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none"
+  }
+ ],
+ "rain_volume": 0.6
+}
