@@ -1,5 +1,7 @@
 # The Nostalgic Kitchen: channel plan (started 11 Dec 2026)
 
+> **Update, 11 Dec 2026 (owner review):** the approved look is now the hand-drawn Bengal village with Dida and Tuktuk, opening on the village, with weather that varies. The daily instructions live in `shorts/VILLAGE_KITCHEN_TASK.md`. Videos post as a series on StorySutra because no new channel can be created. The photoreal identity below is kept as history.
+
 This plan follows the owner's brief "Master autonomous AI cooking YouTube channel" of 11 Dec 2026. It covers 1990s Indian home cooking, shown as cinematic cooking with ASMR sound and no talking.
 The same rules apply as everywhere in this repository: never fabricate (rule 4), every video is made in VideoExpress (rule 43), recipes are validated (rule 44), and the closing line ends every video (rule 8).
 **Nothing is published until the owner approves it.** This brief overrides the repository's public-upload default for this channel.
