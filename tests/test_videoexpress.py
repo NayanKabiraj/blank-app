@@ -285,3 +285,12 @@ def test_clips_only_narration_length_is_for_the_videosly_voice():
     assert not any("narration" in p for p in plan.validate(job))
     job["scenes"][0]["narration"] = "Too short for ten seconds of the narrator."
     assert any("narration has" in p for p in plan.validate(job))
+
+
+def test_ambient_example_validates_and_needs_no_line():
+    import json
+    from pathlib import Path
+    j = json.loads(Path("shorts/videoexpress/examples/rainy_chai_stall_ambient_job.json").read_text())
+    assert plan.validate(j) == [] and j["ambient"] is True
+    j["scenes"][0]["seconds"] = 3
+    assert any("ambient shot" in p for p in plan.validate(j))

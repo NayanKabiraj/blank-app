@@ -593,7 +593,7 @@ class Runner:
                 named.append(dest)
             log.error("CLIPS ONLY: %d clips saved, no joining, no narration", len(named))
             return named[-1]
-        if job.get("kind") == "drama":
+        if job.get("kind") == "drama" and not job.get("ambient"):      # an ambient Short keeps every clip whole
             clips = self.trim_drama(job, clips)
         final = OUT / f"{job['title'].replace(' ', '_')}_final.mp4"
         raw = OUT / "joined_nomusic.mp4"

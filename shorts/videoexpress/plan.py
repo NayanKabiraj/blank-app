@@ -110,7 +110,10 @@ def validate_drama(job: dict) -> list[str]:
             out.append(f"{w}: image_prompt has {words(ip)} words, expected 80-240")
         if not DRAMA_PROMPT_WORDS["video"][0] <= words(vp) <= DRAMA_PROMPT_WORDS["video"][1]:
             out.append(f"{w}: video_prompt has {words(vp)} words, expected 60-190")
-        if sc.get("seconds") != (5 if line else 4):
+        if job.get("ambient"):                                   # satisfying ambient Short: no dialogue, clips of 4-10 s kept whole
+            if line or not 4 <= (sc.get("seconds") or 0) <= 10:
+                out.append(f"{w}: an ambient shot has no line and seconds from 4 to 10")
+        elif sc.get("seconds") != (5 if line else 4):
             out.append(f"{w}: seconds must be 5 with a line of dialogue and 4 without")
         if st and (st not in ip or st not in vp):
             out.append(f"{w}: the style tag must appear word for word in the image prompt and the video prompt")
@@ -137,7 +140,7 @@ def validate_drama(job: dict) -> list[str]:
             for rx, why in ((BOOSTERS, "quality boosters"), (TOOLS, "other tool or model names"), (TIMESTAMP, "timestamps"), (BULLET, "bullet or numbered lists")):
                 if rx.search(pr.replace("9:16", "")):         # the style tag itself says "vertical 9:16"
                     out.append(f"{w}: {name} contains {why}")
-        if PACE_WORDS.search(vp):
+        if PACE_WORDS.search(vp) and not job.get("ambient"):
             out.append(f"{w}: the video prompt uses a slow word (slowly, gradually, lingers, pauses ...): drama shots are fast")
     if scenes and silent < len(scenes) * 0.2:
         out.append("about a third of the shots should be silent (action and sound effects): fewer than 20% are")
