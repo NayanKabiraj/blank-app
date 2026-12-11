@@ -1,1567 +1,1229 @@
 {
- "generated": "2026-12-09T00:09:08+00:00",
+ "generated": "2026-12-11T16:39:42+00:00",
  "queries": {
-  "what is a hash table": {
+  "lahsun kaise chheele": {
    "suggest": [
     {
-     "phrase": "what is hash table in data structure",
-     "score": 4.0
+     "phrase": "lahsun kaise chile",
+     "score": 20.17
     },
     {
-     "phrase": "what is hash table in python",
-     "score": 2.17
+     "phrase": "lahsun kaise khaye",
+     "score": 8.25
     },
     {
-     "phrase": "how does a hash table work",
-     "score": 2.0
-    },
-    {
-     "phrase": "what is hash table and hash function",
-     "score": 2.0
-    },
-    {
-     "phrase": "what is hash table in c++",
-     "score": 1.83
-    },
-    {
-     "phrase": "how hash table works",
-     "score": 1.0
-    },
-    {
-     "phrase": "what is hash table and hashing",
-     "score": 0.5
-    },
-    {
-     "phrase": "how to make a hash table in c",
-     "score": 0.33
-    },
-    {
-     "phrase": "how to create a hash table in python",
-     "score": 0.25
-    },
-    {
-     "phrase": "how to make a hash table",
-     "score": 0.2
-    },
-    {
-     "phrase": "how to build a hash table",
-     "score": 0.17
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 806,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 35,
-    "recurring_words": [
-     "hash",
-     "tables",
-     "data",
-     "table",
-     "introduction",
-     "structures"
-    ],
-    "common_tags": [
-     "hash table",
-     "hash",
-     "hash tables",
-     "data structures",
-     "hashtable",
-     "hash function",
-     "table",
-     "hashing"
-    ],
-    "outliers": [
-     {
-      "title": "What is a HashTable Data Structure - Introduction to Hash Tables , Part 0",
-      "channel": "Paul Programming",
-      "views": 1183592,
-      "subs": 83900,
-      "ratio": 14.1,
-      "age_days": 4950,
-      "seconds": 457,
-      "tags": [
-       "what",
-       "is",
-       "hash",
-       "table",
-       "introduction",
-       "to"
-      ]
-     },
-     {
-      "title": "Hash Tables and Hash Functions",
-      "channel": "Computer Science Lessons",
-      "views": 1795971,
-      "subs": 254000,
-      "ratio": 7.1,
-      "age_days": 3566,
-      "seconds": 836,
-      "tags": [
-       "Hash table",
-       "Hash map",
-       "Hash algorithm",
-       "Hash function",
-       "Collision",
-       "Linear probing"
-      ]
-     },
-     {
-      "title": "Data Structures: Hash Tables",
-      "channel": "HackerRank",
-      "views": 1553533,
-      "subs": 279000,
-      "ratio": 5.6,
-      "age_days": 3725,
-      "seconds": 385,
-      "tags": []
-     },
-     {
-      "title": "Hash Tables: Everything You Need to Know",
-      "channel": "deep dive dev",
-      "views": 13830,
-      "subs": 4030,
-      "ratio": 3.4,
-      "age_days": 804,
-      "seconds": 456,
-      "tags": []
-     },
-     {
-      "title": "HashMaps & Dictionaries, Explained Simply",
-      "channel": "Nic Barker",
-      "views": 192269,
-      "subs": 67300,
-      "ratio": 2.9,
-      "age_days": 700,
-      "seconds": 1364,
-      "tags": []
-     },
-     {
-      "title": "Understanding and implementing a Hash Table (in C)",
-      "channel": "Jacob Sorber",
-      "views": 451096,
-      "subs": 196000,
-      "ratio": 2.3,
-      "age_days": 2515,
-      "seconds": 1494,
-      "tags": [
-       "hash table in c",
-       "c programming",
-       "learn to program",
-       "data structures",
-       "hashing",
-       "hash function"
-      ]
-     },
-     {
-      "title": "Hash tables in 4 minutes",
-      "channel": "Michael Sambol",
-      "views": 406733,
-      "subs": 198000,
-      "ratio": 2.1,
-      "age_days": 1633,
-      "seconds": 232,
-      "tags": [
-       "hash tables",
-       "hash table",
-       "data structures",
-       "algorithms",
-       "computer science",
-       "graph theory"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Hash Tables and Hash Functions",
-      "channel": "Computer Science Lessons",
-      "views": 1795971,
-      "subs": 254000,
-      "ratio": 7.1,
-      "age_days": 3566,
-      "seconds": 836,
-      "tags": [
-       "Hash table",
-       "Hash map",
-       "Hash algorithm",
-       "Hash function",
-       "Collision",
-       "Linear probing"
-      ]
-     },
-     {
-      "title": "Data Structures: Hash Tables",
-      "channel": "HackerRank",
-      "views": 1553533,
-      "subs": 279000,
-      "ratio": 5.6,
-      "age_days": 3725,
-      "seconds": 385,
-      "tags": []
-     },
-     {
-      "title": "What is a HashTable Data Structure - Introduction to Hash Tables , Part 0",
-      "channel": "Paul Programming",
-      "views": 1183592,
-      "subs": 83900,
-      "ratio": 14.1,
-      "age_days": 4950,
-      "seconds": 457,
-      "tags": [
-       "what",
-       "is",
-       "hash",
-       "table",
-       "introduction",
-       "to"
-      ]
-     },
-     {
-      "title": "Learn Hash Tables in 13 minutes #️⃣",
-      "channel": "Bro Code",
-      "views": 635075,
-      "subs": 3470000,
-      "ratio": 0.2,
-      "age_days": 1876,
-      "seconds": 806,
-      "tags": [
-       "Hash Table",
-       "Hashtable",
-       "Data structure",
-       "algorithm"
-      ]
-     },
-     {
-      "title": "Understanding and implementing a Hash Table (in C)",
-      "channel": "Jacob Sorber",
-      "views": 451096,
-      "subs": 196000,
-      "ratio": 2.3,
-      "age_days": 2515,
-      "seconds": 1494,
-      "tags": [
-       "hash table in c",
-       "c programming",
-       "learn to program",
-       "data structures",
-       "hashing",
-       "hash function"
-      ]
-     }
-    ]
-   }
-  },
-  "hash table explained": {
-   "suggest": [
-    {
-     "phrase": "hash tables and hashing",
-     "score": 8.5
-    },
-    {
-     "phrase": "hash tables hash functions",
-     "score": 4.83
-    },
-    {
-     "phrase": "how does hash table work",
-     "score": 2.0
-    },
-    {
-     "phrase": "hash table in analysis of algorithm",
-     "score": 2.0
-    },
-    {
-     "phrase": "how does a hash table work",
+     "phrase": "lahsun ko chilne ka tarika",
      "score": 1.33
     },
     {
-     "phrase": "hash table python explained",
-     "score": 1.25
-    },
-    {
-     "phrase": "how hash table works",
-     "score": 1.25
-    },
-    {
-     "phrase": "distributed hash table explained",
-     "score": 1.2
-    },
-    {
-     "phrase": "hash tables and dictionaries",
-     "score": 1.03
-    },
-    {
-     "phrase": "what is hash table",
-     "score": 1.0
-    },
-    {
-     "phrase": "what are hash tables",
-     "score": 1.0
-    },
-    {
-     "phrase": "hashing and hash table",
-     "score": 0.83
-    },
-    {
-     "phrase": "hash table probing",
-     "score": 0.83
-    },
-    {
-     "phrase": "hashmap explained",
-     "score": 0.5
-    },
-    {
-     "phrase": "hash table explanation",
+     "phrase": "lahsun khane se kya",
      "score": 0.33
     },
     {
-     "phrase": "hash tables and hash functions",
-     "score": 0.33
-    },
-    {
-     "phrase": "hash tables chaining",
-     "score": 0.33
-    },
-    {
-     "phrase": "hash tables",
-     "score": 0.14
+     "phrase": "lahsun ka chilka aasani se kaise nikale",
+     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 836,
+    "median_seconds": 419,
     "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 40,
+    "share_questions": 0.0,
+    "median_title_chars": 96,
     "recurring_words": [
-     "hash",
-     "tables",
-     "hashing",
-     "data",
-     "introduction"
+     "garlic",
+     "peel",
+     "lahsun",
+     "tarika",
+     "desi"
     ],
     "common_tags": [
-     "hash table",
-     "data structures",
-     "hash tables",
-     "hash function",
-     "collision",
-     "linear probing",
-     "hash",
-     "hashing"
+     "lahsun chilne ka tarika",
+     "how to peel garlic",
+     "लहसुन छिलने का आसान तरीका",
+     "lahsun ka chilka nikalne ka tarika",
+     "how to peel garlic quickly",
+     "लहसुन छिलने का आसान तरीका बताए",
+     "lahsun chilne",
+     "garlic chilne ka tarika"
     ],
     "outliers": [
      {
-      "title": "What is a HashTable Data Structure - Introduction to Hash Tables , Part 0",
-      "channel": "Paul Programming",
-      "views": 1183592,
-      "subs": 83900,
-      "ratio": 14.1,
-      "age_days": 4950,
-      "seconds": 457,
+      "title": "3 ways to Peel Garlic Fast | peel off Garlic in 5 minutes | How to peel Garlic easily| lahsun chilna",
+      "channel": "Rafia's Recipes",
+      "views": 1086063,
+      "subs": 8130,
+      "ratio": 133.6,
+      "age_days": 1174,
+      "seconds": 419,
       "tags": [
-       "what",
-       "is",
-       "hash",
-       "table",
-       "introduction",
-       "to"
+       "desi lehsan ko shelny ka tarika",
+       "5mint me desi lehsan ko peel krn",
+       "easy way to peel garlic",
+       "lahsun chilne ka tarika",
+       "how to peel garlic easy",
+       "how to peel garlic quickly"
       ]
      },
      {
-      "title": "Hash Tables and Hash Functions",
-      "channel": "Computer Science Lessons",
-      "views": 1795971,
-      "subs": 254000,
-      "ratio": 7.1,
-      "age_days": 3566,
-      "seconds": 836,
+      "title": "1 मिनट मे 1 किलो लहसुन छीलने  का आसान तरीका/  how to peel garlic/ peel garlic in 1 Minute",
+      "channel": "Awesome indianmom",
+      "views": 17620917,
+      "subs": 340000,
+      "ratio": 51.8,
+      "age_days": 3390,
+      "seconds": 314,
       "tags": [
-       "Hash table",
-       "Hash map",
-       "Hash algorithm",
-       "Hash function",
-       "Collision",
-       "Linear probing"
+       "How to peel garlic easy",
+       "How to peel garlic quickly",
+       "How to peel garlic",
+       "Garlic peeling",
+       "Peel garlic",
+       "Pee"
       ]
      },
      {
-      "title": "Data Structures: Hash Tables",
-      "channel": "HackerRank",
-      "views": 1553533,
-      "subs": 279000,
+      "title": "लेहेसून छीलने के 2-आसान तरिके जिस्से आप 1- किलो लेहेसुं भी 10- मिनट में चील लोगे Garlic Peel Trick",
+      "channel": "chahar cooking",
+      "views": 4042036,
+      "subs": 101000,
+      "ratio": 40.0,
+      "age_days": 1575,
+      "seconds": 423,
+      "tags": [
+       "how to peel garlic fast",
+       "how to peel garlic fast and easy",
+       "how to peel off garlic skin fast and easy thin slice",
+       "lahsun chilne ka asan tarika",
+       "lahsun chilne ka asan tarika bataen",
+       "lahsun chilne ka asan tarika batao"
+      ]
+     },
+     {
+      "title": "Desi Lehsan Chelny ka Asan Tarika || How to Peel Desi Garlic || Desi Lehsan Cheelny ka Tarika ||",
+      "channel": "Cooking and gardening",
+      "views": 44228,
+      "subs": 1230,
+      "ratio": 36.0,
+      "age_days": 1294,
+      "seconds": 238,
+      "tags": [
+       "Cook",
+       "Kitchen",
+       "desi lehsan cheelny ka tarika",
+       "lehsun chilne ka asan tarika",
+       "lahsun ka chilka nikalne ka tarika",
+       "desi lehsan ko shelny ka tarika"
+      ]
+     },
+     {
+      "title": "1kg क्या 10kg लहसुन 10 मिनट में छीले|Lahsun Chilne Ka Asan Tarika|How To Peel Garlic|Garlic Peeling",
+      "channel": "Taste Of States",
+      "views": 144821,
+      "subs": 17900,
+      "ratio": 8.1,
+      "age_days": 1556,
+      "seconds": 419,
+      "tags": [
+       "Lahsun Chilne Ka Asan Tarika",
+       "How To Peel Garlic",
+       "Garlic Peeling",
+       "lahsun chilne ka tarika",
+       "lahsun chilne ka tarika bataen",
+       "lahsun chilne ka trick"
+      ]
+     },
+     {
+      "title": "वाशिंग मशीन से लहसुन छीले अब घंटों का काम होगा मिनटों में लहसुन छिलना हुआ बच्चों का खेल kitchen tips",
+      "channel": "Vardan Pakwan",
+      "views": 8379909,
+      "subs": 1490000,
       "ratio": 5.6,
-      "age_days": 3725,
-      "seconds": 385,
-      "tags": []
-     },
-     {
-      "title": "Hash Tables: Everything You Need to Know",
-      "channel": "deep dive dev",
-      "views": 13830,
-      "subs": 4030,
-      "ratio": 3.4,
-      "age_days": 804,
-      "seconds": 456,
-      "tags": []
-     },
-     {
-      "title": "HashMaps & Dictionaries, Explained Simply",
-      "channel": "Nic Barker",
-      "views": 192269,
-      "subs": 67300,
-      "ratio": 2.9,
-      "age_days": 700,
-      "seconds": 1364,
-      "tags": []
-     },
-     {
-      "title": "Understanding and implementing a Hash Table (in C)",
-      "channel": "Jacob Sorber",
-      "views": 451096,
-      "subs": 196000,
-      "ratio": 2.3,
-      "age_days": 2515,
-      "seconds": 1494,
+      "age_days": 1458,
+      "seconds": 542,
       "tags": [
-       "hash table in c",
-       "c programming",
-       "learn to program",
-       "data structures",
-       "hashing",
-       "hash function"
-      ]
-     },
-     {
-      "title": "Hash tables in 4 minutes",
-      "channel": "Michael Sambol",
-      "views": 406733,
-      "subs": 198000,
-      "ratio": 2.1,
-      "age_days": 1633,
-      "seconds": 232,
-      "tags": [
-       "hash tables",
-       "hash table",
-       "data structures",
-       "algorithms",
-       "computer science",
-       "graph theory"
+       "kitchen tips",
+       "kitchen hack",
+       "useful kitchen tips",
+       "kitchen orgation idea",
+       "zero cost kitchen tips",
+       "easy kitchen tips"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "L-6.1: What is hashing with example | Hashing in data structure",
-      "channel": "Gate Smashers",
-      "views": 2791970,
-      "subs": 2940000,
-      "ratio": 0.9,
-      "age_days": 2153,
-      "seconds": 353,
+      "title": "1 मिनट मे 1 किलो लहसुन छीलने  का आसान तरीका/  how to peel garlic/ peel garlic in 1 Minute",
+      "channel": "Awesome indianmom",
+      "views": 17620917,
+      "subs": 340000,
+      "ratio": 51.8,
+      "age_days": 3390,
+      "seconds": 314,
       "tags": [
-       "hashing in data structure",
-       "hashing in dbms",
-       "hashing algorithm",
-       "hashing in java",
-       "hashing and indexing in dbms",
-       "hashing and collision"
+       "How to peel garlic easy",
+       "How to peel garlic quickly",
+       "How to peel garlic",
+       "Garlic peeling",
+       "Peel garlic",
+       "Pee"
       ]
      },
      {
-      "title": "Hashing | Maps | Time Complexity | Collisions | Division Rule of Hashing | Strivers A2Z DSA Course",
-      "channel": "take U forward",
-      "views": 2097331,
-      "subs": 1140000,
-      "ratio": 1.8,
-      "age_days": 1419,
-      "seconds": 3606,
-      "tags": [
-       "data structures",
-       "dsa in cpp",
-       "c++ in one video",
-       "c++ full course",
-       "c++ tutorial for beginners",
-       "beginners"
-      ]
-     },
-     {
-      "title": "Hash Tables and Hash Functions",
-      "channel": "Computer Science Lessons",
-      "views": 1795971,
-      "subs": 254000,
-      "ratio": 7.1,
-      "age_days": 3566,
-      "seconds": 836,
-      "tags": [
-       "Hash table",
-       "Hash map",
-       "Hash algorithm",
-       "Hash function",
-       "Collision",
-       "Linear probing"
-      ]
-     },
-     {
-      "title": "Data Structures: Hash Tables",
-      "channel": "HackerRank",
-      "views": 1553533,
-      "subs": 279000,
+      "title": "वाशिंग मशीन से लहसुन छीले अब घंटों का काम होगा मिनटों में लहसुन छिलना हुआ बच्चों का खेल kitchen tips",
+      "channel": "Vardan Pakwan",
+      "views": 8379909,
+      "subs": 1490000,
       "ratio": 5.6,
-      "age_days": 3725,
-      "seconds": 385,
-      "tags": []
+      "age_days": 1458,
+      "seconds": 542,
+      "tags": [
+       "kitchen tips",
+       "kitchen hack",
+       "useful kitchen tips",
+       "kitchen orgation idea",
+       "zero cost kitchen tips",
+       "easy kitchen tips"
+      ]
      },
      {
-      "title": "What is a HashTable Data Structure - Introduction to Hash Tables , Part 0",
-      "channel": "Paul Programming",
-      "views": 1183592,
-      "subs": 83900,
-      "ratio": 14.1,
-      "age_days": 4950,
-      "seconds": 457,
+      "title": "2 किलो लहसुन सिर्फ 2 मिनिट में छिलने के तीन बहुत ही नये और आसान तरीके। how to Peel garlic |...",
+      "channel": "Creative class @ SARIKA",
+      "views": 5566865,
+      "subs": 3470000,
+      "ratio": 1.6,
+      "age_days": 2376,
+      "seconds": 523,
       "tags": [
-       "what",
-       "is",
-       "hash",
-       "table",
-       "introduction",
-       "to"
+       "lahsun chilne ka tarika",
+       "लहसुन छिलने का आसान तरीका",
+       "लहसुन छिलने का आसान तरीका बताए",
+       "lahsun chilne",
+       "lahsun ka chilka nikalne ka tarika",
+       "garlic chilne ka tarika"
+      ]
+     },
+     {
+      "title": "लेहेसून छीलने के 2-आसान तरिके जिस्से आप 1- किलो लेहेसुं भी 10- मिनट में चील लोगे Garlic Peel Trick",
+      "channel": "chahar cooking",
+      "views": 4042036,
+      "subs": 101000,
+      "ratio": 40.0,
+      "age_days": 1575,
+      "seconds": 423,
+      "tags": [
+       "how to peel garlic fast",
+       "how to peel garlic fast and easy",
+       "how to peel off garlic skin fast and easy thin slice",
+       "lahsun chilne ka asan tarika",
+       "lahsun chilne ka asan tarika bataen",
+       "lahsun chilne ka asan tarika batao"
+      ]
+     },
+     {
+      "title": "3 ways to Peel Garlic Fast | peel off Garlic in 5 minutes | How to peel Garlic easily| lahsun chilna",
+      "channel": "Rafia's Recipes",
+      "views": 1086063,
+      "subs": 8130,
+      "ratio": 133.6,
+      "age_days": 1174,
+      "seconds": 419,
+      "tags": [
+       "desi lehsan ko shelny ka tarika",
+       "5mint me desi lehsan ko peel krn",
+       "easy way to peel garlic",
+       "lahsun chilne ka tarika",
+       "how to peel garlic easy",
+       "how to peel garlic quickly"
       ]
      }
     ]
    }
   },
-  "how did the silk road work": {
+  "hari mirch kaise store kare": {
    "suggest": [
     {
-     "phrase": "how the silk road works",
-     "score": 10.33
+     "phrase": "hari mirch ko store kaise kare",
+     "score": 13.92
     },
     {
-     "phrase": "how did the silk road actually work",
-     "score": 1.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 966,
-    "share_shorts": 0.0,
-    "share_questions": 0.13,
-    "median_title_chars": 52,
-    "recurring_words": [
-     "silk",
-     "road",
-     "world",
-     "ancient",
-     "history",
-     "trade",
-     "documentary",
-     "that"
-    ],
-    "common_tags": [
-     "silk road",
-     "history",
-     "documentary",
-     "china",
-     "full documentary",
-     "education",
-     "documentary series",
-     "ross ulbricht"
-    ],
-    "outliers": [
-     {
-      "title": "The Horrors of The Silk Road",
-      "channel": "Urban Atlas",
-      "views": 2505676,
-      "subs": 219000,
-      "ratio": 11.4,
-      "age_days": 98,
-      "seconds": 966,
-      "tags": [
-       "geography",
-       "history",
-       "silkroad",
-       "education",
-       "trade",
-       "china"
-      ]
-     },
-     {
-      "title": "The Dark Side Of The Silk Road",
-      "channel": "Barely Sociable",
-      "views": 13687124,
-      "subs": 1380000,
-      "ratio": 9.9,
-      "age_days": 2576,
-      "seconds": 4485,
-      "tags": [
-       "silk road",
-       "documentary",
-       "silk road documentary",
-       "deep web",
-       "the silk road"
-      ]
-     },
-     {
-      "title": "One Mistake Took Down a 29-Yr-Old Dark Web Drug Lord",
-      "channel": "Newsthink",
-      "views": 8829362,
-      "subs": 1240000,
-      "ratio": 7.1,
-      "age_days": 1742,
-      "seconds": 1368,
-      "tags": [
-       "silk road",
-       "ross ulbricht",
-       "ross ulbricht documentary",
-       "silk road documentary",
-       "silk road dark web explained",
-       "silk road dpr"
-      ]
-     },
-     {
-      "title": "What Was the Silk Road? | Fun History for Kids",
-      "channel": "Whimsy Wonders",
-      "views": 14208,
-      "subs": 2050,
-      "ratio": 6.9,
-      "age_days": 377,
-      "seconds": 239,
-      "tags": [
-       "Silk Road for kids",
-       "Silk Road explained",
-       "history for kids",
-       "ancient history for children",
-       "trade routes for kids",
-       "what is the Silk Road"
-      ]
-     },
-     {
-      "title": "The Most Illegal Business In The World: Silk Road",
-      "channel": "MagnatesMedia",
-      "views": 6068037,
-      "subs": 1860000,
-      "ratio": 3.3,
-      "age_days": 1566,
-      "seconds": 2672,
-      "tags": [
-       "Silk Road website",
-       "Silk road dark web",
-       "Ross Ulbricht",
-       "Silk road kingpin",
-       "how did they catch ross Ulbricht",
-       "how did they find silk road"
-      ]
-     },
-     {
-      "title": "The Real Impact of the Silk Road | Extra Long Historical Documentary",
-      "channel": "Get.factual",
-      "views": 2154916,
-      "subs": 867000,
-      "ratio": 2.5,
-      "age_days": 752,
-      "seconds": 9107,
-      "tags": [
-       "Documentary",
-       "Documentary series",
-       "Full Documentary",
-       "Nature",
-       "science",
-       "history"
-      ]
-     },
-     {
-      "title": "The Silk Road Explained: The Route That Built Civilizations | Extra Long Documentary",
-      "channel": "Get.history",
-      "views": 415389,
-      "subs": 185000,
-      "ratio": 2.2,
-      "age_days": 129,
-      "seconds": 9114,
-      "tags": [
-       "Get.history",
-       "documentary",
-       "full documentary",
-       "history",
-       "history documentary",
-       "historical documentary"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "The Dark Side Of The Silk Road",
-      "channel": "Barely Sociable",
-      "views": 13687124,
-      "subs": 1380000,
-      "ratio": 9.9,
-      "age_days": 2576,
-      "seconds": 4485,
-      "tags": [
-       "silk road",
-       "documentary",
-       "silk road documentary",
-       "deep web",
-       "the silk road"
-      ]
-     },
-     {
-      "title": "One Mistake Took Down a 29-Yr-Old Dark Web Drug Lord",
-      "channel": "Newsthink",
-      "views": 8829362,
-      "subs": 1240000,
-      "ratio": 7.1,
-      "age_days": 1742,
-      "seconds": 1368,
-      "tags": [
-       "silk road",
-       "ross ulbricht",
-       "ross ulbricht documentary",
-       "silk road documentary",
-       "silk road dark web explained",
-       "silk road dpr"
-      ]
-     },
-     {
-      "title": "The Silk Road and Ancient Trade: Crash Course World History #9",
-      "channel": "CrashCourse",
-      "views": 6245256,
-      "subs": 17300000,
-      "ratio": 0.4,
-      "age_days": 5375,
-      "seconds": 631,
-      "tags": [
-       "history",
-       "education",
-       "homework",
-       "homework help",
-       "world history",
-       "china"
-      ]
-     },
-     {
-      "title": "The Most Illegal Business In The World: Silk Road",
-      "channel": "MagnatesMedia",
-      "views": 6068037,
-      "subs": 1860000,
-      "ratio": 3.3,
-      "age_days": 1566,
-      "seconds": 2672,
-      "tags": [
-       "Silk Road website",
-       "Silk road dark web",
-       "Ross Ulbricht",
-       "Silk road kingpin",
-       "how did they catch ross Ulbricht",
-       "how did they find silk road"
-      ]
-     },
-     {
-      "title": "The Silk Road: Connecting the ancient world through trade - Shannon Harris Castelo",
-      "channel": "TED-Ed",
-      "views": 4438220,
-      "subs": 23000000,
-      "ratio": 0.2,
-      "age_days": 4572,
-      "seconds": 320,
-      "tags": [
-       "Steff Lee",
-       "Shannon Castelo",
-       "Silk Road",
-       "Globalization",
-       "silk",
-       "silk trade"
-      ]
-     }
-    ]
-   }
-  },
-  "silk road explained": {
-   "suggest": [
-    {
-     "phrase": "the silk road explained",
-     "score": 4.0
+     "phrase": "hari mirch kaise store karke rakhe",
+     "score": 11.06
     },
     {
-     "phrase": "explanation of silk road",
-     "score": 2.83
+     "phrase": "hari mirch kaise store karen",
+     "score": 7.0
     },
     {
-     "phrase": "the silk road explained the route that built civilizations",
-     "score": 2.75
+     "phrase": "hari mirch ko lambe samay tak kaise store kare",
+     "score": 3.7
     },
     {
-     "phrase": "silk road explain",
-     "score": 2.5
+     "phrase": "hari mirch ko store kaise kare bina fridge ke",
+     "score": 2.39
     },
     {
-     "phrase": "silk road explained dark web",
-     "score": 2.0
+     "phrase": "hari mirch ko fridge mein kaise store kare",
+     "score": 1.67
     },
     {
-     "phrase": "silk road easy explanation",
-     "score": 2.0
-    },
-    {
-     "phrase": "silk road movie explained in hindi",
-     "score": 1.77
-    },
-    {
-     "phrase": "silk road explanation in tamil",
+     "phrase": "hari mirch ko kaise store kare",
      "score": 1.5
     },
     {
-     "phrase": "silk road doc",
-     "score": 1.37
+     "phrase": "hari mirch ka paste kaise store kare",
+     "score": 1.5
     },
     {
-     "phrase": "silk road explain in hindi",
-     "score": 1.33
-    },
-    {
-     "phrase": "how silk road was caught",
-     "score": 1.0
-    },
-    {
-     "phrase": "what was the silk road",
-     "score": 1.0
-    },
-    {
-     "phrase": "silk road book summary",
-     "score": 1.0
-    },
-    {
-     "phrase": "silk road summary class 11",
-     "score": 1.0
-    },
-    {
-     "phrase": "silk road full explanation",
-     "score": 1.0
-    },
-    {
-     "phrase": "silk road hindi explanation",
-     "score": 1.0
-    },
-    {
-     "phrase": "silk road ki summary",
-     "score": 1.0
-    },
-    {
-     "phrase": "silk road lesson explanation",
-     "score": 1.0
-    },
-    {
-     "phrase": "silk road short summary",
-     "score": 1.0
-    },
-    {
-     "phrase": "silk road word meaning",
-     "score": 1.0
-    },
-    {
-     "phrase": "the silk road explained in 9 minutes",
-     "score": 0.98
-    },
-    {
-     "phrase": "story of silk road",
-     "score": 0.83
-    },
-    {
-     "phrase": "silk road summary in english",
-     "score": 0.71
-    },
-    {
-     "phrase": "silk road explanation in english",
+     "phrase": "hari mirch ko pees kar kaise store kare",
      "score": 0.7
     },
     {
-     "phrase": "silk road summary class 11th",
-     "score": 0.5
-    },
-    {
-     "phrase": "silk road english explanation",
-     "score": 0.5
-    },
-    {
-     "phrase": "silk road malayalam explanation",
-     "score": 0.5
-    },
-    {
-     "phrase": "silk road full story",
-     "score": 0.44
-    },
-    {
-     "phrase": "history of silk road",
+     "phrase": "hari mirch ko sukhakar kaise store kare",
      "score": 0.33
     },
     {
-     "phrase": "what is silk road",
-     "score": 0.33
+     "phrase": "hari mirch ki chutney store kaise karen",
+     "score": 0.25
+    },
+    {
+     "phrase": "hari mirch ko piskar kaise store kare",
+     "score": 0.12
+    },
+    {
+     "phrase": "hari mirch ka store kaise karen",
+     "score": 0.11
+    },
+    {
+     "phrase": "hari mirch ka achar store kaise karen",
+     "score": 0.1
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 661,
+    "median_seconds": 218,
     "share_shorts": 0.0,
-    "share_questions": 0.13,
-    "median_title_chars": 49,
+    "share_questions": 0.0,
+    "median_title_chars": 92,
     "recurring_words": [
-     "silk",
-     "road",
-     "ancient",
-     "world",
-     "trade",
-     "history",
-     "documentary",
-     "explained"
+     "store",
+     "green",
+     "mirch",
+     "chilli",
+     "hari",
+     "chillies",
+     "kaise",
+     "kare",
+     "paste"
     ],
     "common_tags": [
-     "silk road",
-     "history",
-     "documentary",
-     "full documentary",
-     "education",
-     "china",
-     "documentary series",
-     "get.history"
+     "hari mirch ko lambe samay ke liye store kaise kare",
+     "hari mirch ko fresh kaise rakhe",
+     "hari mirch ko lambe samay tak rakhane ka tarika"
     ],
-    "outliers": [
-     {
-      "title": "The Horrors of The Silk Road",
-      "channel": "Urban Atlas",
-      "views": 2505676,
-      "subs": 219000,
-      "ratio": 11.4,
-      "age_days": 98,
-      "seconds": 966,
-      "tags": [
-       "geography",
-       "history",
-       "silkroad",
-       "education",
-       "trade",
-       "china"
-      ]
-     },
-     {
-      "title": "The Dark Side Of The Silk Road",
-      "channel": "Barely Sociable",
-      "views": 13687124,
-      "subs": 1380000,
-      "ratio": 9.9,
-      "age_days": 2576,
-      "seconds": 4485,
-      "tags": [
-       "silk road",
-       "documentary",
-       "silk road documentary",
-       "deep web",
-       "the silk road"
-      ]
-     },
-     {
-      "title": "What Was the Silk Road? | Fun History for Kids",
-      "channel": "Whimsy Wonders",
-      "views": 14197,
-      "subs": 2050,
-      "ratio": 6.9,
-      "age_days": 377,
-      "seconds": 239,
-      "tags": [
-       "Silk Road for kids",
-       "Silk Road explained",
-       "history for kids",
-       "ancient history for children",
-       "trade routes for kids",
-       "what is the Silk Road"
-      ]
-     },
-     {
-      "title": "The Most Illegal Business In The World: Silk Road",
-      "channel": "MagnatesMedia",
-      "views": 6068037,
-      "subs": 1860000,
-      "ratio": 3.3,
-      "age_days": 1566,
-      "seconds": 2672,
-      "tags": [
-       "Silk Road website",
-       "Silk road dark web",
-       "Ross Ulbricht",
-       "Silk road kingpin",
-       "how did they catch ross Ulbricht",
-       "how did they find silk road"
-      ]
-     },
-     {
-      "title": "The Real Impact of the Silk Road | Extra Long Historical Documentary",
-      "channel": "Get.factual",
-      "views": 2154916,
-      "subs": 867000,
-      "ratio": 2.5,
-      "age_days": 752,
-      "seconds": 9107,
-      "tags": [
-       "Documentary",
-       "Documentary series",
-       "Full Documentary",
-       "Nature",
-       "science",
-       "history"
-      ]
-     },
-     {
-      "title": "The ENTIRE Story of the Silk Road | Ancient Trade Routes Across Asia | Ancient History",
-      "channel": "Bedtime & Historian ",
-      "views": 307630,
-      "subs": 128000,
-      "ratio": 2.4,
-      "age_days": 218,
-      "seconds": 9421,
-      "tags": [
-       "history",
-       "ancient history",
-       "ancient history documentary",
-       "history for sleep",
-       "history to fall asleep to",
-       "history for sleep asmr"
-      ]
-     },
-     {
-      "title": "The Silk Road Explained: The Route That Built Civilizations | Extra Long Documentary",
-      "channel": "Get.history",
-      "views": 415396,
-      "subs": 185000,
-      "ratio": 2.2,
-      "age_days": 129,
-      "seconds": 9114,
-      "tags": [
-       "Get.history",
-       "documentary",
-       "full documentary",
-       "history",
-       "history documentary",
-       "historical documentary"
-      ]
-     }
-    ],
+    "outliers": [],
     "top_by_views": [
      {
-      "title": "The Dark Side Of The Silk Road",
-      "channel": "Barely Sociable",
-      "views": 13687124,
-      "subs": 1380000,
-      "ratio": 9.9,
-      "age_days": 2576,
-      "seconds": 4485,
+      "title": "1-2 महीने तक हरी मिर्च और हरे धनिया को इस तरह करे स्टोर-How to store green chilli and coriander,long",
+      "channel": "Shaluzlovebook Kitchen. ",
+      "views": 2547413,
+      "subs": 3710000,
+      "ratio": 0.7,
+      "age_days": 2942,
+      "seconds": 493,
       "tags": [
-       "silk road",
-       "documentary",
-       "silk road documentary",
-       "deep web",
-       "the silk road"
+       "how to store coriander leaves",
+       "how to store coriander",
+       "coriander leaves",
+       "how to store coriander for long time",
+       "how to store curry leaves",
+       "how to store cilantro for long time"
       ]
      },
      {
-      "title": "The Silk Road and Ancient Trade: Crash Course World History #9",
-      "channel": "CrashCourse",
-      "views": 6245256,
-      "subs": 17300000,
-      "ratio": 0.4,
-      "age_days": 5375,
-      "seconds": 631,
-      "tags": [
-       "history",
-       "education",
-       "homework",
-       "homework help",
-       "world history",
-       "china"
-      ]
-     },
-     {
-      "title": "The Most Illegal Business In The World: Silk Road",
-      "channel": "MagnatesMedia",
-      "views": 6068037,
-      "subs": 1860000,
-      "ratio": 3.3,
-      "age_days": 1566,
-      "seconds": 2672,
-      "tags": [
-       "Silk Road website",
-       "Silk road dark web",
-       "Ross Ulbricht",
-       "Silk road kingpin",
-       "how did they catch ross Ulbricht",
-       "how did they find silk road"
-      ]
-     },
-     {
-      "title": "The Silk Road: Connecting the ancient world through trade - Shannon Harris Castelo",
-      "channel": "TED-Ed",
-      "views": 4438220,
-      "subs": 23000000,
+      "title": "How To Store Green Chillies For 6 Months हरी मिर्चको 6 महीने तक स्टोर करने की Tips & Tricks",
+      "channel": "Manisha Bharani's Kitchen",
+      "views": 169456,
+      "subs": 758000,
       "ratio": 0.2,
-      "age_days": 4572,
-      "seconds": 320,
+      "age_days": 3091,
+      "seconds": 242,
       "tags": [
-       "Steff Lee",
-       "Shannon Castelo",
-       "Silk Road",
-       "Globalization",
-       "silk",
-       "silk trade"
+       "manishabharani recipe",
+       "recipe in hindi",
+       "cook with manisha bharani",
+       "How To Store Green Chillies For 6 Months",
+       "हरी मिर्चको 6 महीने तक स्टोर करने की",
+       "Tips & Tricks"
       ]
      },
      {
-      "title": "How did The Silk Road Actually Work?",
-      "channel": "Knowledgia",
-      "views": 3182721,
-      "subs": 2200000,
-      "ratio": 1.4,
-      "age_days": 1796,
-      "seconds": 570,
+      "title": "Hari Mirch Ko Mehfooz Aur Paste Banane ka Tarika",
+      "channel": "Samiullah food secrets",
+      "views": 138121,
+      "subs": 1130000,
+      "ratio": 0.1,
+      "age_days": 1616,
+      "seconds": 263,
       "tags": [
-       "How did The Silk Road Actually Work?",
-       "How did Silk Road payments work?",
-       "How does Silk Road delivery work?",
-       "Silk Road",
-       "Merchants through the Silk Road",
-       "Ancient Silk Road"
+       "Samiullah Food Secrets",
+       "3 way to save green chill for long time",
+       "how to make green chilli paste",
+       "ہری مرچ کو محفوظ کرنے کا طریقہ",
+       "hari mirch ko lambe samay tak rakhane ka tarika",
+       "tips to store hari mirch for long time"
+      ]
+     },
+     {
+      "title": "हरी मिर्च लंबे समय के लिए कैसे स्टोर करे | Hari Mirch ko Lambe Samay ke Liye Store Kaise Kare",
+      "channel": "Shreejifood",
+      "views": 73261,
+      "subs": 1410000,
+      "ratio": 0.1,
+      "age_days": 3536,
+      "seconds": 107,
+      "tags": [
+       "how to store fresh chillies",
+       "how to store hari mirch",
+       "hari mirch ko store kaise kare",
+       "hari mirch ko lambe samay ke liye store kaise kare",
+       "storage tips for kitchen in hindi",
+       "hari mirch ko fresh kaise rakhe"
+      ]
+     },
+     {
+      "title": "हरीमिर्च खरीदने का झंझट ख़त्म,पूरे 1 साल तक स्टोर करने का तरीका /Sun-Dried Green Chilli Powder Recipe",
+      "channel": "Shaluzlovebook Kitchen. ",
+      "views": 41410,
+      "subs": 3710000,
+      "ratio": 0.0,
+      "age_days": 2118,
+      "seconds": 313,
+      "tags": [
+       "green chilli powder",
+       "green chilli powder recipe",
+       "homemade green chilli powder",
+       "hari mirch powder",
+       "chilli powder",
+       "hari mirch ka powder banane ki vidhi"
       ]
      }
     ]
    }
   },
-  "how does fusion power work": {
+  "kadhai me jung": {
    "suggest": [
     {
-     "phrase": "how does fusion work",
-     "score": 10.25
-    },
-    {
-     "phrase": "how does fusion produce energy",
-     "score": 3.75
-    },
-    {
-     "phrase": "how do fusion reactors work",
-     "score": 2.75
-    },
-    {
-     "phrase": "what is fusion power",
-     "score": 1.5
-    },
-    {
-     "phrase": "how does fusion create energy",
-     "score": 1.5
-    },
-    {
-     "phrase": "how does a fusion reactor work",
-     "score": 1.0
-    },
-    {
-     "phrase": "how does nuclear fusion reactor work",
-     "score": 1.0
-    },
-    {
-     "phrase": "how does a tokamak fusion reactor work",
-     "score": 0.5
+     "phrase": "kadhai kaise karte hain",
+     "score": 2.83
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 379,
+    "median_seconds": 360,
     "share_shorts": 0.0,
-    "share_questions": 0.4,
-    "median_title_chars": 43,
+    "share_questions": 0.0,
+    "median_title_chars": 93,
     "recurring_words": [
-     "fusion",
-     "nuclear",
-     "explained",
-     "power",
-     "with"
+     "kadhai",
+     "clean",
+     "iron",
+     "kadai",
+     "cleaning",
+     "aluminium",
+     "tips",
+     "saaf",
+     "kaise",
+     "kitchen"
     ],
     "common_tags": [
-     "fusion",
-     "nuclear fusion",
-     "fusion energy",
-     "physics",
-     "what is nuclear fusion",
-     "engineering",
-     "science",
-     "technology"
+     "clean with me",
+     "cleaning hacks",
+     "cleaning motivation",
+     "cleaning routine",
+     "how to cook",
+     "maa kaise banega",
+     "cleaning tips",
+     "kitchen tips"
     ],
     "outliers": [
      {
-      "title": "Nuclear fusion in the sun. The 4 steps from hydrogen to helium.",
-      "channel": "Sky Bug",
-      "views": 117053,
-      "subs": 2150,
-      "ratio": 54.4,
-      "age_days": 1826,
-      "seconds": 370,
+      "title": "How To Clean Kadhai In 2 Minutes | लोहे की कढ़ाई को बिना मेहनत झटपट चमकाएं | Kadhai Cleaning Hacks",
+      "channel": "Sq Kitchen Hacks .1M. Views ",
+      "views": 725279,
+      "subs": 8080,
+      "ratio": 89.8,
+      "age_days": 393,
+      "seconds": 441,
       "tags": [
-       "fusion",
-       "sun fusion",
-       "solar fusion",
-       "p p chain"
+       "Clean with me",
+       "cleaning",
+       "cleaning hacks",
+       "cleaning method",
+       "cleaning motivation",
+       "cleaning routine"
+      ]
+     },
+     {
+      "title": "Aluminium ki kadai kaise saaf karen, जली हुई कड़ाई कैसे साफ करें, how to clean burnt  utensils,",
+      "channel": "Hunar muskan ka",
+      "views": 10623927,
+      "subs": 153000,
+      "ratio": 69.4,
+      "age_days": 1806,
+      "seconds": 659,
+      "tags": []
+     },
+     {
+      "title": "Iron Kadhai Seasoning - उपयोग से पहले लोहे के बर्तन कैसे साफ करें Step By Step",
+      "channel": "Vandana Home & Kitchen",
+      "views": 34166,
+      "subs": 396,
+      "ratio": 34.2,
+      "age_days": 2175,
+      "seconds": 393,
+      "tags": [
+       "iron ke bartan kaise saaf kare",
+       "lohe ke bartan ki safai",
+       "lohe ke bartan kaise saaf karen",
+       "lohe ke bartan saaf karne ka tarika",
+       "lohe ke bartan se jung kaise hataye",
+       "how to clean iron utensil before first use"
+      ]
+     },
+     {
+      "title": "तेल वाली जली हुई कड़ाई कैसे साफ करें, how to clean burnt  utensils,  how to clean jali huee kadai,",
+      "channel": "Hunar muskan ka",
+      "views": 4499136,
+      "subs": 153000,
+      "ratio": 29.4,
+      "age_days": 1928,
+      "seconds": 432,
+      "tags": []
+     },
+     {
+      "title": "How to clean Iron Kadhai (Rusted) ॥ 2026 ॥लोखंडी कढई  साफ करण्याचा सोपा उपाय",
+      "channel": "Geeta Pawar",
+      "views": 133880,
+      "subs": 6420,
+      "ratio": 20.9,
+      "age_days": 2592,
+      "seconds": 191,
+      "tags": [
+       "howtocleanutencils#utencilscleanig#",
+       "how to cleanaluminiumutensils#lohekikadhai#loheki kadhaisaafkarnekividhi",
+       "lokhandi kadhai kashi saaf karaychi",
+       "lohe ki kadai saaf karne k upay",
+       "jang lagi kadai kaise saaf kare",
+       "kali kadai kaise saaf kare"
+      ]
+     },
+     {
+      "title": "एल्मुनियम की कड़ाही को साफ़ करने का सबसे आसान तरीका आज से पहले किसी ने नहीं बताया होगा। Kitchen Hack |",
+      "channel": "Ashu's Cooking Magic",
+      "views": 2305345,
+      "subs": 384000,
+      "ratio": 6.0,
+      "age_days": 1732,
+      "seconds": 518,
+      "tags": [
+       "aluminium ki kadhai kaise saaf kare",
+       "how to clean aluminium utensils",
+       "एल्मुनियम कढ़ाई कैसे साफ़ करे",
+       "aluminium kadhai saaf karne ka tarika",
+       "aluminum ki kadhai saaf karne ki vidhi",
+       "aluminium ke bartan ko kaise saaf kare"
+      ]
+     },
+     {
+      "title": "How to Clean Rust From Iron Karahi | Lohe ki Kadhai Saaf Karne Ka Tarika",
+      "channel": "shaista's kitchen and vlogs",
+      "views": 48308,
+      "subs": 8730,
+      "ratio": 5.5,
+      "age_days": 918,
+      "seconds": 220,
+      "tags": [
+       "How to remove rust from metal",
+       "Karahi ka zang saaf karne ka tarika",
+       "Kitchen tips",
+       "Shaistas kitchen",
+       "Zang ko kaise saaf kare",
+       "cleaning tips"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Fusion Power Explained – Future or Failure",
-      "channel": "Kurzgesagt – In a Nutshell",
-      "views": 15273441,
-      "subs": 25900000,
-      "ratio": 0.6,
-      "age_days": 3681,
-      "seconds": 376,
-      "tags": [
-       "fusion",
-       "fusion energy",
-       "physics",
-       "global energy",
-       "fusion power",
-       "iter"
-      ]
-     },
-     {
-      "title": "A New Way to Achieve Nuclear Fusion: Helion",
-      "channel": "Real Engineering",
-      "views": 8375292,
-      "subs": 5130000,
-      "ratio": 1.6,
-      "age_days": 1453,
-      "seconds": 1848,
-      "tags": [
-       "engineering",
-       "science",
-       "technology",
-       "education",
-       "history",
-       "real"
-      ]
-     },
-     {
-      "title": "The Problem with Nuclear Fusion",
-      "channel": "Real Engineering",
-      "views": 4988128,
-      "subs": 5130000,
-      "ratio": 1.0,
-      "age_days": 1459,
-      "seconds": 1024,
-      "tags": [
-       "engineering",
-       "science",
-       "technology",
-       "education",
-       "history",
-       "real"
-      ]
-     },
-     {
-      "title": "The Final Barrier to (Nearly) Infinite Energy",
-      "channel": "PBS Space Time",
-      "views": 4178990,
-      "subs": 3540000,
-      "ratio": 1.2,
-      "age_days": 664,
-      "seconds": 1294,
+      "title": "Aluminium ki kadai kaise saaf karen, जली हुई कड़ाई कैसे साफ करें, how to clean burnt  utensils,",
+      "channel": "Hunar muskan ka",
+      "views": 10623927,
+      "subs": 153000,
+      "ratio": 69.4,
+      "age_days": 1806,
+      "seconds": 659,
       "tags": []
      },
      {
-      "title": "Nuclear Fusion, explained for beginners",
-      "channel": "Cleo Abram",
-      "views": 998795,
-      "subs": 9220000,
-      "ratio": 0.1,
-      "age_days": 1524,
-      "seconds": 873,
+      "title": "कढ़ाई को मिनटों में साफ़ करें 1 सीक्रेट ट्रिक से | Kadhai Cleaning Tips & Tricks |",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 6646615,
+      "subs": 8330000,
+      "ratio": 0.8,
+      "age_days": 2211,
+      "seconds": 300,
+      "tags": [
+       "masala kitchen",
+       "poonam devnani",
+       "maa yeh kaise karun",
+       "how to cook",
+       "maa kaise banega",
+       "Kali gandi kadai ko saaf kerne ka tarika"
+      ]
+     },
+     {
+      "title": "तेल वाली जली हुई कड़ाई कैसे साफ करें, how to clean burnt  utensils,  how to clean jali huee kadai,",
+      "channel": "Hunar muskan ka",
+      "views": 4499136,
+      "subs": 153000,
+      "ratio": 29.4,
+      "age_days": 1928,
+      "seconds": 432,
       "tags": []
+     },
+     {
+      "title": "कोयले जैसी काली कढ़ाई कैसे साफ करें, how to clean kadai , aluminium kadai cleaning,",
+      "channel": "Cook with sarabjit",
+      "views": 3224139,
+      "subs": 1790000,
+      "ratio": 1.8,
+      "age_days": 1686,
+      "seconds": 557,
+      "tags": [
+       "cook with sarabjit",
+       "Sarabjit Kaur sain",
+       "breakfast recipe",
+       "how to cook",
+       "maa kaise banega",
+       "khaana banana"
+      ]
+     },
+     {
+      "title": "एल्मुनियम की कड़ाही को साफ़ करने का सबसे आसान तरीका आज से पहले किसी ने नहीं बताया होगा। Kitchen Hack |",
+      "channel": "Ashu's Cooking Magic",
+      "views": 2305345,
+      "subs": 384000,
+      "ratio": 6.0,
+      "age_days": 1732,
+      "seconds": 518,
+      "tags": [
+       "aluminium ki kadhai kaise saaf kare",
+       "how to clean aluminium utensils",
+       "एल्मुनियम कढ़ाई कैसे साफ़ करे",
+       "aluminium kadhai saaf karne ka tarika",
+       "aluminum ki kadhai saaf karne ki vidhi",
+       "aluminium ke bartan ko kaise saaf kare"
+      ]
      }
     ]
    }
   },
-  "nuclear fusion explained": {
+  "peetal ke bartan kaise chamkaye": {
    "suggest": [
     {
-     "phrase": "nuclear fusion and fusion",
-     "score": 7.28
+     "phrase": "pital ke bartan kaise saaf kare",
+     "score": 18.5
     },
     {
-     "phrase": "nuclear fusion gcse",
-     "score": 4.62
+     "phrase": "pital ke bartan kaise saaf karen",
+     "score": 7.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 381,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 97,
+    "recurring_words": [
+     "copper",
+     "brass",
+     "utensils",
+     "clean",
+     "bartan",
+     "hacks"
+    ],
+    "common_tags": [
+     "tambe ke bartan kaise chamkaye",
+     "maa yeh kaise karun",
+     "pooja ke bartan kaise saaf kare",
+     "pital aur tambe ke bartan kaise saaf kare",
+     "tambe aur pital ke bartan kaise saaf kare",
+     "tambe ki bottle kaise saaf karen",
+     "pital ke bartan kaise saaf kare",
+     "tambe ke bartan kaise saaf kare"
+    ],
+    "outliers": [
+     {
+      "title": "Pitambari Powder | बर्तन चमकाने का सही तरीका | Best Way to Use Pitambari\"",
+      "channel": "Priyanka RJ 13",
+      "views": 43639,
+      "subs": 1090,
+      "ratio": 40.0,
+      "age_days": 683,
+      "seconds": 292,
+      "tags": [
+       "#pitambaripowder",
+       "#howtousepitambaripowder",
+       "pitambari powder",
+       "how to use Pitamburipowder",
+       "bartan dhone wala powder"
+      ]
+     },
+     {
+      "title": "सालों पुराने काले पड़े तांबा पीतल के बर्तन चमकाएं बिल्कुल नए जैसे वह भी सिर्फ ₹1 में बिना मेहनत के",
+      "channel": "Sangeeta tyagi vlogs 🙏",
+      "views": 2968621,
+      "subs": 263000,
+      "ratio": 11.3,
+      "age_days": 446,
+      "seconds": 487,
+      "tags": []
+     },
+     {
+      "title": "बिना हाथ लगाए तांबा पीतल के बर्तन चमकाए वह भी सिर्फ 10 सेकंड में/ how to clean brass copper utensils",
+      "channel": "Cleaning with Manvi . 1M views",
+      "views": 430160,
+      "subs": 159000,
+      "ratio": 2.7,
+      "age_days": 624,
+      "seconds": 328,
+      "tags": [
+       "how to clean brass copper utensils",
+       "tamba Pital ke bartan kaise chamkaen",
+       "tamba Pital ke bartan Bina hath lagaye kaise chamkaen",
+       "tamba Pital ke bartan saaf karne ka aasan tarika",
+       "tamba Pital ke bartan kaise clean Karen",
+       "Puja ke bartan chamkane ka aasan tarika"
+      ]
+     },
+     {
+      "title": "10 सेकंड भी नहीं लगेंगे /और चमक उठेंगे आपके तांबा पीतल के काले पड़े बर्तन वह भी बिना हाथ लगाए",
+      "channel": "Cleaning with Manvi . 1M views",
+      "views": 395860,
+      "subs": 159000,
+      "ratio": 2.5,
+      "age_days": 721,
+      "seconds": 417,
+      "tags": [
+       "how to clean brass utensils",
+       "how to clean copper utensils at home",
+       "tamba Pital ke bartan kaise chamkaen",
+       "tamba Pital ke bartanon ko saaf karne ka aasan tarika",
+       "tamba Pital ke Kale pade bartanon ko naye jaisa kaise chamkaen",
+       "Bina hath lagaye tamba Pital ke bartan kaise chamkaen"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "बर्तन घिस-घिसकर हो गए परेशान - तो ये जादुई पाउडर दिलाएगा सारे झंझटों से आराम | Best Cleaning Tips",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 5455179,
+      "subs": 8330000,
+      "ratio": 0.7,
+      "age_days": 1552,
+      "seconds": 419,
+      "tags": [
+       "masala kitchen",
+       "poonam devnani",
+       "maa yeh kaise karun",
+       "steps to clean pooja vessels items",
+       "पूजा के बर्तन",
+       "tambe ke bartan kaise chamkaye"
+      ]
+     },
+     {
+      "title": "सालों पुराने काले पड़े तांबा पीतल के बर्तन चमकाएं बिल्कुल नए जैसे वह भी सिर्फ ₹1 में बिना मेहनत के",
+      "channel": "Sangeeta tyagi vlogs 🙏",
+      "views": 2968621,
+      "subs": 263000,
+      "ratio": 11.3,
+      "age_days": 446,
+      "seconds": 487,
+      "tags": []
+     },
+     {
+      "title": "पूजा के पहले इस जादुई पानी से निकाले मंदिर के बर्तन - नये जैसे चमकेंगे, बिना मेहनत | Tambe Ke Bartan",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 458154,
+      "subs": 8330000,
+      "ratio": 0.1,
+      "age_days": 795,
+      "seconds": 381,
+      "tags": [
+       "tambe ke bartan kaise chamkaye",
+       "maa yeh kaise karun",
+       "maa yeh kaise karun cleaning tips",
+       "तांबे के बर्तन घर पर कैसे साफ करे",
+       "cleaning silver jewlery",
+       "pooja ke bartan kaise saaf kare"
+      ]
+     },
+     {
+      "title": "बिना हाथ लगाए तांबा पीतल के बर्तन चमकाए वह भी सिर्फ 10 सेकंड में/ how to clean brass copper utensils",
+      "channel": "Cleaning with Manvi . 1M views",
+      "views": 430160,
+      "subs": 159000,
+      "ratio": 2.7,
+      "age_days": 624,
+      "seconds": 328,
+      "tags": [
+       "how to clean brass copper utensils",
+       "tamba Pital ke bartan kaise chamkaen",
+       "tamba Pital ke bartan Bina hath lagaye kaise chamkaen",
+       "tamba Pital ke bartan saaf karne ka aasan tarika",
+       "tamba Pital ke bartan kaise clean Karen",
+       "Puja ke bartan chamkane ka aasan tarika"
+      ]
+     },
+     {
+      "title": "10 सेकंड भी नहीं लगेंगे /और चमक उठेंगे आपके तांबा पीतल के काले पड़े बर्तन वह भी बिना हाथ लगाए",
+      "channel": "Cleaning with Manvi . 1M views",
+      "views": 395860,
+      "subs": 159000,
+      "ratio": 2.5,
+      "age_days": 721,
+      "seconds": 417,
+      "tags": [
+       "how to clean brass utensils",
+       "how to clean copper utensils at home",
+       "tamba Pital ke bartan kaise chamkaen",
+       "tamba Pital ke bartanon ko saaf karne ka aasan tarika",
+       "tamba Pital ke Kale pade bartanon ko naye jaisa kaise chamkaen",
+       "Bina hath lagaye tamba Pital ke bartan kaise chamkaen"
+      ]
+     }
+    ]
+   }
+  },
+  "tel garam hai ya nahi": {
+   "suggest": [
+    {
+     "phrase": "tel kab lagana chahiye",
+     "score": 3.0
     },
     {
-     "phrase": "nuclear fusion or fission",
-     "score": 3.49
+     "phrase": "himgange tel peene se kya hota hai",
+     "score": 2.0
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 150,
+    "share_shorts": 0.07,
+    "share_questions": 0.2,
+    "median_title_chars": 94,
+    "recurring_words": [
+     "thanda",
+     "garam",
+     "taseer",
+     "benefits"
+    ],
+    "common_tags": [],
+    "outliers": [
+     {
+      "title": "Til Ki Taseer | तिल की तासीर ठंडी है या गर्म | तिल खाने के फायदे | Sesame Seeds Benefits & Demerits",
+      "channel": "Buran Gyan",
+      "views": 61103,
+      "subs": 20400,
+      "ratio": 3.0,
+      "age_days": 1112,
+      "seconds": 260,
+      "tags": [
+       "Til in English",
+       "scientific name of til",
+       "sesame seeds family",
+       "types of til",
+       "sesame seeds",
+       "til"
+      ]
+     },
+     {
+      "title": "til ka tel garam hota hai ya thanda",
+      "channel": "saif agritech",
+      "views": 44473,
+      "subs": 17200,
+      "ratio": 2.6,
+      "age_days": 1423,
+      "seconds": 89,
+      "tags": [
+       "amla benefits",
+       "amla ki taseer kaisi hoti hai",
+       "ayurveda",
+       "ayurveda experience",
+       "ayurveda food",
+       "ayurveda massage"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "बार-बार गर्म पानी पीना चाहिए या नहीं | बार-बार गर्म पानी पीने से क्या होता है | Boldsky *health",
+      "channel": "Boldsky",
+      "views": 486487,
+      "subs": 7210000,
+      "ratio": 0.1,
+      "age_days": 1450,
+      "seconds": 210,
+      "tags": [
+       "Baar baar garm pani peene se kya hota hai",
+       "baar baar garm pani peena sahi hai",
+       "garam pani peene ke fayde",
+       "garam pani peene se kya hota hai",
+       "garm pani ke fayde",
+       "garm pani ke nuksan"
+      ]
+     },
+     {
+      "title": "गर्म सरसों का तेल बालों में लगाना चाहिए या नहीं | गर्म सरसों का तेल बालों में लगाने से क्या होता है।",
+      "channel": "Boldsky",
+      "views": 278174,
+      "subs": 7210000,
+      "ratio": 0.0,
+      "age_days": 1480,
+      "seconds": 131,
+      "tags": [
+       "can we apply mustard oil on hair daily",
+       "does mustard oil cause hair fall",
+       "how to apply mustard oil on hair",
+       "is mustard oil good for hair dandruff",
+       "mustard oil benefits for hair",
+       "mustard oil for hair side effects"
+      ]
+     },
+     {
+      "title": "Amla garma hai ya thanda:आमला गर्म है या ठंडा? वात पित्त कफ किसके लिए ज़्यादा अच्छा है।",
+      "channel": "MishraVeda(OJ Ayurveda)",
+      "views": 246424,
+      "subs": 1590000,
+      "ratio": 0.2,
+      "age_days": 1533,
+      "seconds": 54,
+      "tags": []
+     },
+     {
+      "title": "अलसी की तासीर ठंडी होती है या गर्म। Hakim Suleman Khan | Ishwar TV",
+      "channel": "Ishwar TV",
+      "views": 200071,
+      "subs": 1570000,
+      "ratio": 0.1,
+      "age_days": 1581,
+      "seconds": 88,
+      "tags": [
+       "sadhna",
+       "ishwar",
+       "ishwar tv live",
+       "ishwar tv channel",
+       "bhagwat katha",
+       "kirshna bhajan"
+      ]
+     },
+     {
+      "title": "फ़ोन गर्म/हैंग या बार-बार बंद हो जाता है या बैटरी जल्दी से खत्म हो जाता है ये सेटिंग करो ठीक हो जाएगा",
+      "channel": "CrazyGyaan",
+      "views": 167933,
+      "subs": 4400000,
+      "ratio": 0.0,
+      "age_days": 2372,
+      "seconds": 241,
+      "tags": [
+       "CrazyGyaan",
+       "Phone Overheating Problem Solve",
+       "Phone Hanging Problem Solution",
+       "Phone Battery Dranning Problem Solution",
+       "My Phone Auto Switch Off Problem Solution",
+       "Phone Touch Not Working Problem Solution"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips in hindi": {
+   "suggest": [
+    {
+     "phrase": "kitchen tips",
+     "score": 11.78
     },
     {
-     "phrase": "nuclear fusion explained in hindi",
-     "score": 2.25
+     "phrase": "kitchen टिप्स",
+     "score": 5.97
     },
     {
-     "phrase": "nuclear fusion explained for beginners",
-     "score": 1.83
+     "phrase": "kitchen tricks",
+     "score": 4.92
     },
     {
-     "phrase": "nuclear fusion explanation",
-     "score": 1.64
+     "phrase": "kitchen tips in hindi useful information",
+     "score": 4.5
     },
     {
-     "phrase": "nuclear fission explained for dummies",
-     "score": 1.64
+     "phrase": "kitchen tips and tricks in hindi",
+     "score": 2.2
     },
     {
-     "phrase": "nuclear fusion explain",
-     "score": 1.56
+     "phrase": "kitchen deep cleaning tips in hindi",
+     "score": 1.67
     },
     {
-     "phrase": "nuclear fusion explained simply",
-     "score": 1.5
+     "phrase": "kitchen tips and tricks",
+     "score": 1.48
     },
     {
-     "phrase": "nuclear fusion simple explanation",
-     "score": 1.34
+     "phrase": "kitchen cleaning tips and tricks in hindi",
+     "score": 1.48
     },
     {
-     "phrase": "nuclear fission and fusion explained",
+     "phrase": "kitchen cleaning tips in hindi",
      "score": 1.33
     },
     {
-     "phrase": "nuclear fusion explained tamil",
-     "score": 1.2
-    },
-    {
-     "phrase": "nuclear fusion reactor explained in hindi",
-     "score": 1.17
-    },
-    {
-     "phrase": "nuclear fission explained in tamil",
+     "phrase": "kitchen tips shorts",
      "score": 1.12
     },
     {
-     "phrase": "how nuclear fusion work",
+     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
      "score": 1.0
     },
     {
-     "phrase": "why nuclear fusion is not possible",
-     "score": 1.0
+     "phrase": "kitchen ke tips",
+     "score": 0.36
     },
     {
-     "phrase": "what is a nuclear fusion",
-     "score": 1.0
+     "phrase": "new kitchen tips",
+     "score": 0.33
     },
     {
-     "phrase": "how does nuclear fusion works",
-     "score": 1.0
-    },
-    {
-     "phrase": "how does nuclear fusion work",
-     "score": 1.0
-    },
-    {
-     "phrase": "is nuclear fusion possible",
-     "score": 1.0
-    },
-    {
-     "phrase": "nuclear fusion bomb explained",
-     "score": 1.0
-    },
-    {
-     "phrase": "nuclear fusion energy explained",
-     "score": 1.0
-    },
-    {
-     "phrase": "nuclear fusion power explained",
-     "score": 1.0
-    },
-    {
-     "phrase": "nuclear fusion reactor explained",
-     "score": 1.0
-    },
-    {
-     "phrase": "nuclear fission versus nuclear fusion",
-     "score": 0.78
-    },
-    {
-     "phrase": "nuclear fusion in the sun explained",
-     "score": 0.53
-    },
-    {
-     "phrase": "the problem with nuclear fusion",
-     "score": 0.5
-    },
-    {
-     "phrase": "nuclear fusion equation",
-     "score": 0.5
-    },
-    {
-     "phrase": "nuclear fusion in stars explained",
-     "score": 0.5
-    },
-    {
-     "phrase": "nuclear fusion reaction explained",
-     "score": 0.5
+     "phrase": "kitchen vastu tips in hindi",
+     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 379,
+    "median_seconds": 937,
     "share_shorts": 0.0,
-    "share_questions": 0.33,
-    "median_title_chars": 46,
+    "share_questions": 0.0,
+    "median_title_chars": 96,
     "recurring_words": [
-     "fusion",
-     "nuclear",
-     "explained",
-     "power",
-     "with",
-     "energy"
+     "kitchen",
+     "tips",
+     "hacks",
+     "amazing",
+     "hindi",
+     "best",
+     "cooking",
+     "tricks"
     ],
     "common_tags": [
-     "fusion",
-     "nuclear fusion",
-     "what is nuclear fusion",
-     "fusion energy",
-     "nuclear energy",
-     "nuclear fission",
-     "science"
+     "kitchen tips and tricks",
+     "best kitchen tips",
+     "new kitchen tips",
+     "cooking hacks",
+     "#kitchentips",
+     "#kitchenhacks",
+     "simple kitchen tips",
+     "latest kitchen tips"
     ],
     "outliers": [
      {
-      "title": "How Stars Turn MATTER into ENERGY | Nuclear Fusion",
-      "channel": "Science Workshop",
-      "views": 70778,
-      "subs": 14900,
-      "ratio": 4.8,
-      "age_days": 1391,
-      "seconds": 187,
+      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
+      "channel": "kitchen Tips and tricks",
+      "views": 2112597,
+      "subs": 39200,
+      "ratio": 53.9,
+      "age_days": 725,
+      "seconds": 1439,
       "tags": [
-       "Nuclear Fusion",
-       "Fusion"
+       "Kitchen tips and tricks",
+       "Kitchen tips in Hindi",
+       "कीचन टिप्स",
+       "Kitchen hacks cleaning",
+       "Kitchen storage hacks",
+       "Kitchen hacks in Hindi"
       ]
      },
      {
-      "title": "Nuclear Fusion | Fusion energy explained with Hydrogen atom example | Physics animation video",
-      "channel": "Elearnin",
-      "views": 859776,
-      "subs": 317000,
-      "ratio": 2.7,
-      "age_days": 4965,
-      "seconds": 200,
+      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
+      "channel": "Anaya Education Channel",
+      "views": 2501971,
+      "subs": 47600,
+      "ratio": 52.6,
+      "age_days": 460,
+      "seconds": 645,
+      "tags": []
+     },
+     {
+      "title": "दादी माँ के 26 देसी किचन जुगाड़ | घर के मास्टरशेफ बनें इन टिप्स के साथ | Hindi Kitchen Hacks",
+      "channel": "Picante Curry",
+      "views": 1096061,
+      "subs": 38300,
+      "ratio": 28.6,
+      "age_days": 596,
+      "seconds": 348,
       "tags": [
-       "Elearning",
-       "elearnin",
-       "learning",
-       "online",
-       "English",
-       "animation"
+       "picante curry",
+       "time saving breakfast",
+       "desi kitchen tips",
+       "किचन टिप्स",
+       "healthy tips and tricks",
+       "healthy tips"
       ]
      },
      {
-      "title": "Nuclear Fusion Explained",
-      "channel": "ClickView",
-      "views": 330856,
-      "subs": 143000,
-      "ratio": 2.3,
-      "age_days": 2254,
-      "seconds": 473,
+      "title": "61 best tips and hacks #kitchentips #quotes #viral #cookinghacks #suvichar #usefultips #trending ",
+      "channel": "Anaya Education Channel",
+      "views": 986430,
+      "subs": 47600,
+      "ratio": 20.7,
+      "age_days": 415,
+      "seconds": 629,
+      "tags": []
+     },
+     {
+      "title": "8 बहुत कम आने वाले किचन के टिप्स / 8 Amazing Kitchen Tips and Tricks In Hindi /Best Kitchen Tips",
+      "channel": "Chhaya Rasoi",
+      "views": 1900920,
+      "subs": 92700,
+      "ratio": 20.5,
+      "age_days": 922,
+      "seconds": 1232,
       "tags": [
-       "nuclear fusion",
-       "nuclear energy",
-       "what is nuclear fusion",
-       "energy",
-       "nuclear fission",
-       "E=mc2"
+       "Chhaya Rasoi",
+       "best kitchen tips",
+       "simple kitchen tips",
+       "new kitchen tips",
+       "latest kitchen tips",
+       "11 kitchen tips"
+      ]
+     },
+     {
+      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips and Tricks in Hindi/Best Kitchen Tips",
+      "channel": "Kadian's Cooking",
+      "views": 1419449,
+      "subs": 250000,
+      "ratio": 5.7,
+      "age_days": 903,
+      "seconds": 1037,
+      "tags": [
+       "11amazing kitchen tips",
+       "new kitchen tips",
+       "best kitchen tips",
+       "latest kitchen tips",
+       "simple kitchen tips",
+       "unique kitchen tips"
+      ]
+     },
+     {
+      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi/ Useful Kitchen Tips",
+      "channel": "Kadian's Cooking",
+      "views": 551343,
+      "subs": 250000,
+      "ratio": 2.2,
+      "age_days": 671,
+      "seconds": 988,
+      "tags": [
+       "11 बहुत काम आने वाले किचन के टिप्स",
+       "amazing kitchen tips",
+       "11 amazing kitchen tips in hindi",
+       "best kitchen tips",
+       "useful kitchen tips",
+       "new kitchen tips"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Fusion Power Explained – Future or Failure",
-      "channel": "Kurzgesagt – In a Nutshell",
-      "views": 15273441,
-      "subs": 25900000,
-      "ratio": 0.6,
-      "age_days": 3681,
-      "seconds": 376,
+      "title": "१० बहुत काम के किचन टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Kitchen Tips | KabitasKitchen",
+      "channel": "Kabita's Kitchen",
+      "views": 23014890,
+      "subs": 14600000,
+      "ratio": 1.6,
+      "age_days": 2488,
+      "seconds": 765,
       "tags": [
-       "fusion",
-       "fusion energy",
-       "physics",
-       "global energy",
-       "fusion power",
-       "iter"
+       "kitchen tips",
+       "kitchen cleaning",
+       "kitchen tips and tricks",
+       "किचन टिप्स इन हिंदी वीडियो",
+       "kitchen cleaning life hacks",
+       "easy kitchen tips"
       ]
      },
      {
-      "title": "The Problem with Nuclear Fusion",
-      "channel": "Real Engineering",
-      "views": 4988128,
-      "subs": 5130000,
-      "ratio": 1.0,
-      "age_days": 1459,
-      "seconds": 1024,
+      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
+      "channel": "Kabita's Kitchen",
+      "views": 16808113,
+      "subs": 14600000,
+      "ratio": 1.2,
+      "age_days": 2463,
+      "seconds": 674,
       "tags": [
-       "engineering",
-       "science",
-       "technology",
-       "education",
-       "history",
-       "real"
+       "kitchen tips and tricks",
+       "cooking hacks",
+       "cooking tips by kabita",
+       "kabitaskitchen",
+       "cooking tips",
+       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
       ]
      },
      {
-      "title": "How Developments In Nuclear Fusion Change Everything | Neil deGrasse Tyson Explains...",
-      "channel": "StarTalk",
-      "views": 2583002,
-      "subs": 6070000,
-      "ratio": 0.4,
-      "age_days": 1455,
-      "seconds": 773,
+      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
+      "channel": "Masala Kitchen",
+      "views": 2580829,
+      "subs": 8960000,
+      "ratio": 0.3,
+      "age_days": 1073,
+      "seconds": 1022,
       "tags": [
-       "startalk",
-       "star talk",
-       "startalk radio",
-       "neil degrasse tyson",
-       "neil tyson",
-       "science"
+       "kitchen hacks",
+       "small kitchen hacks",
+       "top 10 kitchen hacks",
+       "best kitchen hacks",
+       "kitchen hacks and tips",
+       "kitchen hacks and tricks"
       ]
      },
      {
-      "title": "Nuclear Fusion, explained for beginners",
-      "channel": "Cleo Abram",
-      "views": 998795,
-      "subs": 9220000,
-      "ratio": 0.1,
-      "age_days": 1524,
-      "seconds": 873,
+      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
+      "channel": "Anaya Education Channel",
+      "views": 2501971,
+      "subs": 47600,
+      "ratio": 52.6,
+      "age_days": 460,
+      "seconds": 645,
       "tags": []
      },
      {
-      "title": "Nuclear Fusion | Fusion energy explained with Hydrogen atom example | Physics animation video",
-      "channel": "Elearnin",
-      "views": 859776,
-      "subs": 317000,
-      "ratio": 2.7,
-      "age_days": 4965,
-      "seconds": 200,
+      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
+      "channel": "kitchen Tips and tricks",
+      "views": 2112597,
+      "subs": 39200,
+      "ratio": 53.9,
+      "age_days": 725,
+      "seconds": 1439,
       "tags": [
-       "Elearning",
-       "elearnin",
-       "learning",
-       "online",
-       "English",
-       "animation"
+       "Kitchen tips and tricks",
+       "Kitchen tips in Hindi",
+       "कीचन टिप्स",
+       "Kitchen hacks cleaning",
+       "Kitchen storage hacks",
+       "Kitchen hacks in Hindi"
       ]
      }
     ]
