@@ -2,7 +2,7 @@
 
 The owner asked for this on 11 Dec 2026: "5 amazing kitchen and cooking hacks which help in day-to-day life; every Short has 5 hacks, well narrated in Hindi, the same scene structure, 1990s village nostalgia style; playlist CookingHacks."
 
-**Status:** SAMPLE ONLY. Nothing is posted until the owner gives the final confirmation. After it, the daily rule and the scheduled task are updated through a pull request.
+**Status:** approved by the owner on 11 Dec 2026, posting DAILY (CLAUDE.md rule 47). The first video was posted on 11 Dec 2026.
 
 **Reference:** `shorts/videoexpress/examples/dadi_5_hacks_job.json`, Videosly video `znXJocoybzrA`.
 
@@ -45,6 +45,13 @@ Weather and place rotate exactly as in that file (rain at most 2 days a week).
    - `videosly_find_media` (source videoexpress, query "hand-drawn") so the clips can be used
    - `videosly_generate_video` with language `hi`, one segment per clip (`{media: "ve:<id>", volume: 0.25}` so the clips' own sounds stay faintly under the voice), and the closing line as segment 11
    - look: voice `Aurora` (Hindi, warm female), captions `whirl` at 80, music `lazy-afternoon` at 0.12
-5. Post, after the owner's confirmation for the first one:
+5. Post (pre-approved for the daily run):
    - `videosly_post_video` to StorySutra with `aiGenerated` true, at a free release slot
    - then add the video to the playlist **CookingHacks** (`shorts/playlist.py`, which needs the StorySutra "manage" permission; until then the owner adds it by hand)
+
+## Hacks already used (never repeat; add each day's five here in the daily summary PR or note them in the run summary)
+| Date | Video | Hacks |
+|---|---|---|
+| 2026-12-11 | दादी के 5 रसोई नुस्खे (Videosly znXJocoybzrA) | garlic soaked in warm water; green chillies stems off, dry, paper-lined box in the fridge; dough ball test for hot oil; dry and oil the iron karahi against rust; tamarind and salt to shine brass |
+
+Next themes to rotate: winter storage (jaggery, ghee, pickles kept dry), quick prep (soaking rice and dal), leftovers (rotis, rice), cleaning (copper, steel, the chulha), monsoon kitchen (keeping salt and spices dry), festival sweets prep.
