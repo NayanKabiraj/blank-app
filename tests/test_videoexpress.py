@@ -323,3 +323,12 @@ def test_job_can_write_its_own_closing_shot_and_keep_clips():
     o = plan.outro_scene(j)
     assert o["video_prompt"].startswith("S10") and o["narration"] == plan.CLOSING_LINE and "veranda" in o["image_prompt"]
     assert sorted(map(int, j["keep_clips"])) == list(range(1, 11))
+
+
+def test_playlist_step_never_blocks_an_upload(monkeypatch):
+    from shorts import playlist, ytauth
+    def boom(*a, **k):
+        raise RuntimeError("invalid_scope: Bad Request")
+    monkeypatch.setattr(ytauth, "credentials", boom)
+    r = playlist.add("abc", "Dida's Village Kitchen", "storybook")
+    assert "error" in r and "manage" in r["error"]

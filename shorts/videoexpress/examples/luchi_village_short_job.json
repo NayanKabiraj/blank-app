@@ -2,9 +2,9 @@
  "title": "Dida's Rainy Morning Luchi",
  "kind": "drama",
  "ambient": true,
- "series": "Traditional Bengali Recipes / Grandma's 90s Kitchen",
+ "series": "Dida's Village Kitchen",
  "brand": "The Nostalgic Kitchen",
- "channel": "main",
+ "channel": "storybook",
  "domain": "Food",
  "topic": "Bengali luchi (puffed fried bread), cooking ASMR Short",
  "ratio": "9:16",
@@ -13,10 +13,10 @@
  "rain": true,
  "native_volume": 1.0,
  "style": "Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic rainy-morning mood, vertical 9:16.",
- "notes": "Village version of video 1 (owner, 11 Dec 2026: keep the idea, make the visuals like the screenshots of a hand-drawn rainy village kitchen on another channel; more nostalgic, from a village point of view). Only the TYPE of look is used: hand-drawn animated village, rain, clay stove, people. Original characters (Dida, Tuktuk), original shots; no title, frame, character or channel branding copied; no studio name in prompts. Fiction, AI-generated (labelled). Sound: clips' own cooking sounds at full level, a light rain bed (shorts/rain.py, 0.6), no music, no narration, closing-line clip (rule 8). SAMPLE FOR APPROVAL, not published. Recipe: maida, water and ghee, deep-fried individually, oil spooned over, flipped, golden, about 12.5-15 cm, served hot with aloo dum (VERIFIED, en.wikipedia.org/wiki/Luchi, opened 11 Dec 2026). Quantities (250 g maida, 2 tbsp ghee, about 150 ml water, 30 min rest, hot oil on medium-high) are PARTIALLY VERIFIED: consistent across several recipe sites in search results (vegrecipesofindia, bongeats, whiskaffair, borosil), pages not opened (hosts blocked by the network). v2 (owner: make the changes): scenes 5 and 7 remade indoors (they came out outdoors with trees behind), the closing clip holds on both characters on the veranda (it had drifted to an empty field), a limiter keeps peaks under about -1.5 dB; the other 7 clips are kept from run 48724352511 (keep_clips, by library id). v3 (owner: start with the village, then the details): the same 10 clips re-cut so the rainy village opens the video and the puffing luchi follows the frying shot; no clip made again.",
+ "notes": "Village version of video 1 (owner, 11 Dec 2026: keep the idea, make the visuals like the screenshots of a hand-drawn rainy village kitchen on another channel; more nostalgic, from a village point of view). Only the TYPE of look is used: hand-drawn animated village, rain, clay stove, people. Original characters (Dida, Tuktuk), original shots; no title, frame, character or channel branding copied; no studio name in prompts. Fiction, AI-generated (labelled). Sound: clips' own cooking sounds at full level, a light rain bed (shorts/rain.py, 0.6), no music, no narration, closing-line clip (rule 8). SAMPLE FOR APPROVAL, not published. Recipe: maida, water and ghee, deep-fried individually, oil spooned over, flipped, golden, about 12.5-15 cm, served hot with aloo dum (VERIFIED, en.wikipedia.org/wiki/Luchi, opened 11 Dec 2026). Quantities (250 g maida, 2 tbsp ghee, about 150 ml water, 30 min rest, hot oil on medium-high) are PARTIALLY VERIFIED: consistent across several recipe sites in search results (vegrecipesofindia, bongeats, whiskaffair, borosil), pages not opened (hosts blocked by the network). v2 (owner: make the changes): scenes 5 and 7 remade indoors (they came out outdoors with trees behind), the closing clip holds on both characters on the veranda (it had drifted to an empty field), a limiter keeps peaks under about -1.5 dB; the other 7 clips are kept from run 48724352511 (keep_clips, by library id). v3 (owner: start with the village, then the details): the same 10 clips re-cut so the rainy village opens the video and the puffing luchi follows the frying shot; no clip made again. Owner approved v3 on 11 Dec 2026: published on StorySutra (second daily upload) in the playlist \"Dida's Village Kitchen\".",
  "upload": {
   "title": "Grandma's Village Luchi on a Rainy Morning | 90s ASMR",
-  "description": "A rainy morning in a Bengal village: Dida cooks at the clay stove while her grandson watches: flour, ghee and water become soft dough, rolled thin and fried until every luchi puffs into a golden balloon. No talking, just the sounds of cooking.\n\nRecipe (makes about 16 luchis): 250 g maida, 2 tbsp ghee, 1/2 tsp salt, about 150 ml water added little by little. Rub the ghee into the flour, knead a soft smooth dough, rest it covered for 30 minutes, roll small balls into thin 12 cm discs and fry one at a time in hot oil on medium-high, spooning oil over until it puffs, about 40 seconds each. Serve hot with aloo dum.\n\nWhich breakfast reminds you of your childhood? Tell us in the comments.\nSome flavours never leave our memories. Subscribe for more recipes from the kitchens of the 90s.\n\nThis video is AI-generated.",
+  "description": "A rainy morning in a Bengal village: Dida cooks at the clay stove while her grandson watches: flour, ghee and water become soft dough, rolled thin and fried until every luchi puffs into a golden balloon. No talking, just the sounds of cooking.\n\nRecipe (makes about 16 luchis): 250 g maida, 2 tbsp ghee, 1/2 tsp salt, about 150 ml water added little by little. Rub the ghee into the flour, knead a soft smooth dough, rest it covered for 30 minutes, roll small balls into thin 12 cm discs and fry one at a time in hot oil on medium-high, spooning oil over until it puffs, about 40 seconds each. Serve hot with aloo dum.\n\nWhich breakfast reminds you of your childhood? Tell us in the comments.\nSome flavours never leave our memories. Watch the whole series in the playlist \"Dida's Village Kitchen\" and subscribe for a new village recipe every day.\n\nThis video is AI-generated.",
   "tags": [
    "luchi recipe",
    "bengali luchi",
@@ -204,5 +204,7 @@
   "8": 52536955,
   "9": 52537002,
   "10": 52539676
- }
+ },
+ "playlist": "Dida's Village Kitchen",
+ "playlist_description": "Cozy hand-drawn Shorts from a 1990s Bengal village: Dida cooks real recipes (full quantities in every description), Tuktuk waits hungrily, no talking, just cooking and village sounds. AI-generated fiction."
 }

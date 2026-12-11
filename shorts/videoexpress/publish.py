@@ -48,7 +48,7 @@ def _remember(job: dict, channel: str, res: dict, today: str) -> None:
         hist = []
     hist.append({"date": today, "title": (job.get("upload") or {}).get("title") or job["title"], "topic": job.get("topic") or job["title"], "kind": job.get("kind", "story"),
                  "domain": job.get("domain", ""), "channel": channel, "characters": [c.get("name") for c in job.get("characters", [])],
-                 "video_id": res.get("video_id"), "queued": res.get("queued")})
+                 "video_id": res.get("video_id"), "queued": res.get("queued"), **({"playlist": job["playlist"]} if job.get("playlist") else {})})
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -85,6 +85,9 @@ def main(argv: list[str] | None = None) -> int:
         print("QUEUED:", folder)
         return 0 if folder else 1
     res = pending.publish(video, script, "en", short, script.description, privacy, job["title"], today, thumb, True, channel)
+    if res.get("video_id") and job.get("playlist"):            # a series playlist (e.g. "Dida's Village Kitchen"); never blocks the upload
+        from .. import playlist
+        res["playlist"] = playlist.add(res["video_id"], job["playlist"], channel, job.get("playlist_description", ""))
     print("PUBLISH RESULT:", json.dumps(res))
     _remember(job, channel, res, today)
     return 0 if res.get("video_id") or res.get("queued") else 1
