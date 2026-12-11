@@ -42,7 +42,9 @@ Paste these strings **word for word**.
 
 **Style tag:** weather-neutral, at the start of every image and video prompt. Weather and time of day go into each shot, never into the style tag.
 
-> Warm hand-drawn animated-film look, soft painterly Bengal village scenery, clean gentle outlines, earthy browns and rich greens, nostalgic 1990s village mood, vertical 9:16.
+> Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16.
+
+(Owner, 11 Dec 2026: "make them Ghibli style". The look is described by its features: lush watercolour backgrounds, soft cel shading, gentle faces, big clouds and dappled light. The studio's name is never put in prompts, titles, tags or descriptions, because the model follows the described features better and naming the studio implies a connection that does not exist. Earlier videos used the softer "Warm hand-drawn animated-film look …" tag.)
 
 **Characters:** a job may use 1 to 3, as the validator allows.
 
