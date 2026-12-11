@@ -177,17 +177,10 @@ Every recipe still goes through section 6 before a job is written.
 - **Thumbnail:** the sizzle-peak frame or the reveal frame, with 2-3 words such as "DIDA'S LUCHI".
 - **Playlist:** "Dida's Village Kitchen".
 
-## 10. Posting (no new channel)
+## 10. Posting (decided by the owner, 11 Dec 2026)
 
-The owner cannot create more channels. Post these as a **series on StorySutra** (`channel: storybook`).
-
-Why StorySutra:
-- They are wordless family stories with recurring characters, which fits a story channel better than the CuriousLoop explainers.
-- StorySutra is connected both in the repository (`shorts/videoexpress/publish.py`, channel key `storybook`) and in Videosly.
-- Make a playlist "Dida's Village Kitchen" so new viewers binge the series.
-
-**How a video gets posted, once the owner approves it:**
-- **(a) Automatic:** dispatch `videoexpress.yml` for the approved job with `publish` true and the job's `channel` set to `storybook`. It uploads with the synthetic-content label at the next release slot (rule 33). It counts toward the YouTube API quota, about 6 uploads a day across all channels.
-- **(b) By hand:** the owner downloads the MP4 and uploads it from the YouTube app to StorySutra. Turn on "altered or synthetic content" and paste the title, description and tags from the job.
-
-**Daily count:** StorySutra already carries 1 story a day (rule 16). This series is either a second daily StorySutra upload or alternates with the story. The owner decides, and CLAUDE.md rule 16 is updated through a pull request.
+- Every Village Kitchen Short goes to **StorySutra** as its **second upload of the day** (CLAUDE.md rules 16 and 46). In the job, set `"channel": "storybook"`, `"playlist": "Dida's Village Kitchen"` and `"series": "Dida's Village Kitchen"`, and dispatch `videoexpress.yml` with `publish` true.
+- It goes up public at the next release slot (rule 33) with the synthetic-content label. The playlist is created on the first upload and each new video is added to it (`shorts/playlist.py`).
+- If the result says the playlist "needs the YouTube 'manage' permission", the video is still uploaded. Print `python -m shorts.ytauth banner` for the owner (rule 14). After the owner authorizes StorySutra once more, the playlist step works.
+- Videos that missed the playlist are listed in `data/videoexpress/history.json` with their `video_id` and `playlist`. Add them with `python -c "from shorts import playlist; print(playlist.add('<id>', \"Dida's Village Kitchen\", 'storybook'))"`.
+- The API quota is shared, about 6 uploads a day, and each playlist add costs 50 units. If YouTube refuses an upload, it waits in `videos/unpublished/` (flush-queue).
