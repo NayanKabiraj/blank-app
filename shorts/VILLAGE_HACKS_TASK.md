@@ -26,7 +26,6 @@ Weather and place rotate exactly as in that file (rain at most 2 days a week).
 | 8 | The small story beat (Tuktuk tries a hack himself, and so on) |
 | 9 | The reward and the comment question ("आपको कौन सा नुस्खा सबसे काम का लगा?") |
 | 10 | The calm wide ending and an ask for the next hack topic in the comments |
-| + | Closing line (rule 8) in Hindi as the 11th Videosly segment: "वीडियो देखने के लिए धन्यवाद! ऐसे ही और दिलचस्प वीडियो देखने के लिए लाइक, शेयर और सब्सक्राइब ज़रूर करें।" |
 
 ## Hack rules (rule 4, safety first)
 - Only hacks that at least two sources support. Mark each in `notes` as VERIFIED (a page actually opened; Wikipedia works on this network) or PARTIALLY VERIFIED (agreement in search results). A hack with no source is dropped; the wooden-spoon boil-over trick was dropped for that reason.
@@ -43,7 +42,7 @@ Weather and place rotate exactly as in that file (rain at most 2 days a week).
 3. Check one frame per clip from branch `videoexpress-out`. Remake bad clips with `keep_clips`.
 4. Assemble in Videosly:
    - `videosly_find_media` (source videoexpress, query "hand-drawn") so the clips can be used
-   - `videosly_generate_video` with language `hi`, one segment per clip (`{media: "ve:<id>", volume: 0.6}` so the clips' own fire, kitchen and bird sounds stay under the voice), and the closing line as segment 11
+   - `videosly_generate_video` with language `hi`, one segment per clip (`{media: "ve:<id>", volume: 0.6}` so the clips' own fire, kitchen and bird sounds stay under the voice), and NO closing-line segment (the owner cut it as repetitive on 11 Dec 2026; the 10th clip's ask for the next hack topic is the ending)
    - look: voice `Aurora` (Hindi, warm female), captions `whirl` at 80, **music `none`**. The background is village ambience, like the Village Kitchen videos (owner, 11 Dec 2026). Give every segment one looping Videosly sound that matches its picture:
      - outdoor village: `night-crickets` (crickets) or `forest-morning` (birds)
      - courtyard in the sun: `garden-day`
