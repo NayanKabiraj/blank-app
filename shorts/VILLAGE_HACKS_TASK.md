@@ -10,7 +10,7 @@ The owner asked for this on 11 Dec 2026: "5 amazing kitchen and cooking hacks wh
 
 ## The world and look
 The world and look are the same as `shorts/VILLAGE_KITCHEN_TASK.md` section 2:
-- the weather-neutral style tag
+- the weather-neutral style tag (from 12 Dec 2026, the anime-film watercolour tag that replaced "Warm hand-drawn …"; the example job still carries the old one)
 - Dida, Tuktuk, Dadu and Mishti with their fixed tags
 - the house and the kitchen
 - the "Indoors only" line on indoor shots
