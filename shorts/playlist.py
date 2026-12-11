@@ -43,3 +43,22 @@ def add(video_id: str, title: str, channel: str = "storybook", description: str 
             msg = str(e)[:200]
         log.warning("PLAYLIST NOT UPDATED (%s): %s", kind, msg)
         return {"error": msg, "reason": kind}
+
+
+def main() -> int:
+    """python -m shorts.playlist <channel> "<video_id>|<playlist title>" ...  (adds each video; prints one JSON line per item)."""
+    import json
+    import sys
+    logging.basicConfig(level=logging.WARNING)
+    channel, items = sys.argv[1], sys.argv[2:]
+    bad = 0
+    for it in items:
+        vid, _, title = it.partition("|")
+        res = add(vid.strip(), title.strip(), channel) if vid.strip() and title.strip() else {"error": "expected <video_id>|<playlist title>"}
+        bad += "error" in res
+        print(json.dumps({"video_id": vid.strip(), "playlist": title.strip(), **res}, ensure_ascii=False))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
