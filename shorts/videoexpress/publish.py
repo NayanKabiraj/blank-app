@@ -85,7 +85,7 @@ def main(argv: list[str] | None = None) -> int:
         print("QUEUED:", folder)
         return 0 if folder else 1
     res = pending.publish(video, script, "en", short, script.description, privacy, job["title"], today, thumb, True, channel)
-    if res.get("video_id") and job.get("playlist"):            # a series playlist (e.g. "Dida's Village Kitchen"); never blocks the upload
+    if res.get("video_id") and job.get("playlist"):            # a series playlist (e.g. "VillageCookingStories"); never blocks the upload
         from .. import playlist
         res["playlist"] = playlist.add(res["video_id"], job["playlist"], channel, job.get("playlist_description", ""))
     print("PUBLISH RESULT:", json.dumps(res))

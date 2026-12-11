@@ -175,12 +175,12 @@ Every recipe still goes through section 6 before a job is written.
 - **Tags:** 5-8 tags: the dish name, "bengali recipe", "village cooking", "cozy animation", "90s nostalgia", plus the season.
 - **Pinned comment:** ask for tomorrow's dish ("Dida asks: what should she cook tomorrow?"), so the comments feed the calendar.
 - **Thumbnail:** the sizzle-peak frame or the reveal frame, with 2-3 words such as "DIDA'S LUCHI".
-- **Playlist:** "Dida's Village Kitchen".
+- **Playlist:** "VillageCookingStories".
 
 ## 10. Posting (decided by the owner, 11 Dec 2026)
 
-- Every Village Kitchen Short goes to **StorySutra** as its **second upload of the day** (CLAUDE.md rules 16 and 46). In the job, set `"channel": "storybook"`, `"playlist": "Dida's Village Kitchen"` and `"series": "Dida's Village Kitchen"`, and dispatch `videoexpress.yml` with `publish` true.
+- Every Village Kitchen Short goes to **StorySutra** as its **second upload of the day** (CLAUDE.md rules 16 and 46). In the job, set `"channel": "storybook"`, `"playlist": "VillageCookingStories"` and `"series": "VillageCookingStories"`, and dispatch `videoexpress.yml` with `publish` true.
 - It goes up public at the next release slot (rule 33) with the synthetic-content label. The playlist is created on the first upload and each new video is added to it (`shorts/playlist.py`).
 - If the result says the playlist "needs the YouTube 'manage' permission", the video is still uploaded. Print `python -m shorts.ytauth banner` for the owner (rule 14). After the owner authorizes StorySutra once more, the playlist step works.
-- Videos that missed the playlist are listed in `data/videoexpress/history.json` with their `video_id` and `playlist`. Add them with `python -c "from shorts import playlist; print(playlist.add('<id>', \"Dida's Village Kitchen\", 'storybook'))"`.
+- Videos that missed the playlist are listed in `data/videoexpress/history.json` with their `video_id` and `playlist`. Add them with `python -c "from shorts import playlist; print(playlist.add('<id>', \"VillageCookingStories\", 'storybook'))"`.
 - The API quota is shared, about 6 uploads a day, and each playlist add costs 50 units. If YouTube refuses an upload, it waits in `videos/unpublished/` (flush-queue).

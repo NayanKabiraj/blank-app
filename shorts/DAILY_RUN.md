@@ -9,7 +9,7 @@ EDUCATION FIRST mix, recent topics and the learnings rules. Do not re-run the in
 
 ## 1. Topics (rule 38, EDUCATION FIRST)
 The 3 educational topics come from `python3 -m shorts.edu plan --slots 3` (domain, format, level; one slot is WISDOM with a lesson to carry into life; sensitive domains get `"privacy": "private"`). The patterns digest, viral digest and SEO data
-choose the ANGLE, title and hook, never replace the lesson. A fourth video is the StorySutra story (rule 42). **A fifth is the Village Kitchen Short (rule 46): follow `shorts/VILLAGE_KITCHEN_TASK.md`, StorySutra's second upload of the day, added to the playlist "Dida's Village Kitchen".** Never repeat a topic (`python3 -m shorts.niches recent`, `data/videoexpress/history.json`). Cooking topics are recipe videos (rule 44).
+choose the ANGLE, title and hook, never replace the lesson. A fourth video is the StorySutra story (rule 42). **A fifth is the Village Kitchen Short (rule 46): follow `shorts/VILLAGE_KITCHEN_TASK.md`, StorySutra's second upload of the day, added to the playlist "VillageCookingStories".** Never repeat a topic (`python3 -m shorts.niches recent`, `data/videoexpress/history.json`). Cooking topics are recipe videos (rule 44).
 
 ## 2. Research (only what the dossier lacks)
 Viral Shorts first (rule 34): choose title shape, hook type and share trigger with the brief's viral block and record a `Viral:` line. Web-search the facts: two independent sources per fact, VERIFIED only from pages you opened (the page reader is blocked on most hosts:

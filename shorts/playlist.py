@@ -1,4 +1,4 @@
-"""Add an uploaded video to a named playlist on the channel, creating the playlist the first time (owner request 11 Dec 2026: "Dida's Village Kitchen" on StorySutra).
+"""Add an uploaded video to a named playlist on the channel, creating the playlist the first time (owner request 11 Dec 2026: "VillageCookingStories" on StorySutra).
 
 It needs the YouTube "manage" permission (scope youtube), which tokens authorized before 11 Dec 2026 do not have. Without it, nothing fails:
 the upload stands, and the result says the playlist step is waiting for the owner to authorize again (`python -m shorts.ytauth banner`).

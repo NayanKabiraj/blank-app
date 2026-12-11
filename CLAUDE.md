@@ -55,7 +55,7 @@ Paper UI, chalkboard, line art, claymation, storybook, cinematic 3D, generated a
     How: `shorts/videoexpress/STICK_VIDEOSLY.md`. Documentaries, mini dramas and recipe videos stay available on request (kinds `documentary`, `drama`, `recipe`).
 
 46. **Village Kitchen Shorts on StorySutra** (owner instruction, 11 Dec 2026): every day ONE 60 s hand-drawn 1990s Bengal village cooking Short, made as `shorts/VILLAGE_KITCHEN_TASK.md` says (village first, then the details; Dida and family; a wordless story beat; weather and place rotate, rain at most 2 days a week; a validated recipe; cooking and village sounds only, closing line clip at the end).
-    It is StorySutra's SECOND upload of the day (`channel` storybook, after the rule-42 story) and is added to the playlist "Dida's Village Kitchen" (`playlist` in the job, `shorts/playlist.py`; needs the YouTube manage permission, asked through the normal authorization flow). Public at a release slot (rule 33), synthetic-content label, never repeated.
+    It is StorySutra's SECOND upload of the day (`channel` storybook, after the rule-42 story) and is added to the playlist "VillageCookingStories" (`playlist` in the job, `shorts/playlist.py`; needs the YouTube manage permission, asked through the normal authorization flow). Public at a release slot (rule 33), synthetic-content label, never repeated.
 
 ## Retired (history; do not follow)
 Rules 10, 11, 13, 24, 26-32, 35, 37, 39 described the removed engines and the Hindi twin workflow (generated animations, vox look, line art, anidoodle chalkboard, Paper UI, claymation, cinematic 3D, documentaries, EN+HI twins). The Hindi writing rule (28) applies only if Hindi is restored.

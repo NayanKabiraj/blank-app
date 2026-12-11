@@ -330,5 +330,5 @@ def test_playlist_step_never_blocks_an_upload(monkeypatch):
     def boom(*a, **k):
         raise RuntimeError("invalid_scope: Bad Request")
     monkeypatch.setattr(ytauth, "credentials", boom)
-    r = playlist.add("abc", "Dida's Village Kitchen", "storybook")
+    r = playlist.add("abc", "VillageCookingStories", "storybook")
     assert "error" in r and "manage" in r["error"]
