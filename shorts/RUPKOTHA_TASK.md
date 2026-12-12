@@ -69,7 +69,7 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 - **Safety (rule 4):** never health remedies, medicine, chemicals, gas or electricity tricks, or anything unsafe for children to copy.
 
 ## 6. How it is made (the same pipeline as the other channels)
-1. Write the job: `kind` drama, `ambient` true, `music` false, `clips_only` true, `outro` false, `language` bn, `channel` rupkotha, 10 scenes of `seconds` 10, `series` RupkotharRannaghor, contextual `context`, hashtags and tags (rule 12; seeds in Banglish and Bengali, `seo-research.yml` with hl=bn gl=IN). Validate it with `python3 -m shorts.videoexpress validate`.
+1. Write the job: `kind` drama, `ambient` true, `music` false, `clips_only` true, `outro` false, `language` bn, `channel` rupkotha, 5 scenes (hack) or 6 scenes (recipe) of `seconds` 8, `series` RupkotharRannaghor, contextual `context`, hashtags and tags (rule 12; seeds in Banglish and Bengali, `seo-research.yml` with hl=bn gl=IN). Validate it with `python3 -m shorts.videoexpress validate`.
 2. Make the clips with `videoexpress.yml` (`clips_only`; it can join the day's batch). QA one frame per clip. Remake only bad clips with `keep_clips`.
 3. Assemble in Videosly:
    - language bn, voice as above, captions `whirl` at 80;
