@@ -1,5 +1,7 @@
 # Village Kitchen Shorts: the daily task (research + instructions)
 
+> **STOPPED, 12 Dec 2026 (owner):** "stop making the village kitchen story videos, only make the kitchen hack". Do not make these Shorts. This file stays as the reference for the village world, characters, weather rotation and style tag (section 2) that `shorts/VILLAGE_HACKS_TASK.md` uses.
+
 The owner asked for this on 11 Dec 2026: "start with a scene which shows the village first, then get into the details; not all scenes will have rain; make this a research and instructions file which gives this kind of video every day and makes them more interesting."
 
 **What it makes:** one 60-second vertical Short a day. It is a hand-drawn, nostalgic Bengal village from the 1990s, with a grandmother cooking a real recipe. The sound is cooking and village sounds only, with no talking, plus the repository's closing line (rule 8).
