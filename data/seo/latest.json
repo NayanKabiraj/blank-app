@@ -1,568 +1,130 @@
 {
- "generated": "2026-12-12T16:28:06+00:00",
+ "generated": "2026-12-12T16:30:42+00:00",
  "queries": {
-  "kochuri recipe bangla": {
+  "kitchen tips bangla": {
    "suggest": [
     {
-     "phrase": "kochuri recipe",
-     "score": 9.48
+     "phrase": "kitchen tips",
+     "score": 9.58
     },
     {
-     "phrase": "kochuri",
-     "score": 5.36
+     "phrase": "kitchen tips and tricks bangla",
+     "score": 2.5
     },
     {
-     "phrase": "kochuri recipe bangla niramish",
-     "score": 1.5
-    },
-    {
-     "phrase": "macher kochuri recipe in bangla",
-     "score": 1.5
-    },
-    {
-     "phrase": "dal kachori recipe bangla",
-     "score": 1.25
-    },
-    {
-     "phrase": "chatur kochuri recipe bangla",
-     "score": 1.17
-    },
-    {
-     "phrase": "koraishutir kochuri recipe bangla",
-     "score": 1.12
-    },
-    {
-     "phrase": "alur kochuri recipe bangla",
-     "score": 1.11
-    },
-    {
-     "phrase": "gorom kochuri recipe bangla",
+     "phrase": "kitchen tips in bangla",
      "score": 1.0
     },
     {
-     "phrase": "hinger kochuri recipe bangla",
-     "score": 1.0
+     "phrase": "kitchen cleaning tips and tricks bangla",
+     "score": 0.5
     },
     {
-     "phrase": "motor kochuri recipe bangla",
-     "score": 1.0
+     "phrase": "bangla tips",
+     "score": 0.33
     },
     {
-     "phrase": "kodai shutir kochuri bengali recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "dal kochuri recipe bangla",
-     "score": 1.0
-    },
-    {
-     "phrase": "kochuri recipe bengali niramish",
-     "score": 0.83
-    },
-    {
-     "phrase": "daler kochuri recipe bangla",
-     "score": 0.7
-    },
-    {
-     "phrase": "mug daler kochuri recipe bangla",
-     "score": 0.67
-    },
-    {
-     "phrase": "club kachori recipe bangla",
-     "score": 0.64
-    },
-    {
-     "phrase": "khasta kachori recipe bangla",
-     "score": 0.6
+     "phrase": "tips bengali",
+     "score": 0.2
     }
    ],
    "outliers": {
     "available": true,
-    "videos": 15,
-    "median_seconds": 511,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 94,
-    "recurring_words": [
-     "kochuri",
-     "recipe",
-     "koraishutir",
-     "bengali",
-     "kachori"
-    ],
-    "common_tags": [
-     "how to make koraishutir kochuri",
-     "koraishutir kochuri",
-     "koraishutir kochuri recipe",
-     "motorshutir kochuri",
-     "khasta kachori recipe in bengali",
-     "কচুরি রেসিপি",
-     "khasta kachori",
-     "হিং এর কচুরি"
-    ],
-    "outliers": [
-     {
-      "title": "কড়াইশুঁটির কচুরি||মটরশুঁটির কচুরি||এইভাবে বানালে পুর একটুও বাইরে বেরোবে না Koraishutir kochuri",
-      "channel": "Tanhir Paakshala",
-      "views": 8269266,
-      "subs": 2160000,
-      "ratio": 3.8,
-      "age_days": 2554,
-      "seconds": 611,
-      "tags": []
-     },
-     {
-      "title": "Koraishutir Kochuri Recipe–Green Peas-Hing Kachori–Motorshutir Kochuri–Bengali Vegetarian Recipe",
-      "channel": "Bong Eats",
-      "views": 5023334,
-      "subs": 1650000,
-      "ratio": 3.0,
-      "age_days": 3291,
-      "seconds": 500,
-      "tags": [
-       "koraishutir kochuri and aloo dum",
-       "Motor shutir kochuri",
-       "Green peas kachori recipe",
-       "Peas Kachori",
-       "How to make koraishutir kochuri",
-       "Matar sutir kochuri"
-      ]
-     },
-     {
-      "title": "পুর ভরার ঝামেলা ছাড়া সহজে বানাও কড়াইশুঁটির বা মটরশুঁটির কচুরি-Koraishutir Kochuri Bengali Recipe",
-      "channel": "Bake and More",
-      "views": 33453,
-      "subs": 12500,
-      "ratio": 2.7,
-      "age_days": 333,
-      "seconds": 388,
-      "tags": [
-       "bake and more",
-       "পুর ভরার ঝামেলা ছাড়া সহজে বানাও কড়াইশুঁটির বা মটরশুঁটির কচুরি",
-       "koraishutir kochuri bengali recipe",
-       "koraishutir kochuri",
-       "motorshutir kochuri",
-       "koraishutir kochuri recipe"
-      ]
-     },
-     {
-      "title": "Authentic Bengali Koraishutir Kachori & Dum Aloo Recipe | Flaky Pea-Stuffed Kachori Recipe",
-      "channel": "Sumi's Cooking Corner",
-      "views": 1623329,
-      "subs": 687000,
-      "ratio": 2.4,
-      "age_days": 727,
-      "seconds": 585,
-      "tags": [
-       "koraishutir kachori",
-       "dum aloo recipe",
-       "pea stuffed kachori",
-       "bengali food",
-       "green peas kachori",
-       "aloor dom"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "কড়াইশুঁটির কচুরি||মটরশুঁটির কচুরি||এইভাবে বানালে পুর একটুও বাইরে বেরোবে না Koraishutir kochuri",
-      "channel": "Tanhir Paakshala",
-      "views": 8269266,
-      "subs": 2160000,
-      "ratio": 3.8,
-      "age_days": 2554,
-      "seconds": 611,
-      "tags": []
-     },
-     {
-      "title": "কড়াইশুঁটির কচুরির আসল রেসিপিটা জেনে নিন | Koraishutir Kochuri Recipe | Green Peas Kachori",
-      "channel": "Atanur Rannaghar",
-      "views": 5583289,
-      "subs": 3960000,
-      "ratio": 1.4,
-      "age_days": 1409,
-      "seconds": 455,
-      "tags": [
-       "koraishutir kochuri",
-       "koraishutir kochuri recipe",
-       "recipe of koraishutir kochuri",
-       "motorshutir kochuri",
-       "peas kochuri recipe",
-       "how to make koraishutir kochuri"
-      ]
-     },
-     {
-      "title": "Koraishutir Kochuri Recipe–Green Peas-Hing Kachori–Motorshutir Kochuri–Bengali Vegetarian Recipe",
-      "channel": "Bong Eats",
-      "views": 5023334,
-      "subs": 1650000,
-      "ratio": 3.0,
-      "age_days": 3291,
-      "seconds": 500,
-      "tags": [
-       "koraishutir kochuri and aloo dum",
-       "Motor shutir kochuri",
-       "Green peas kachori recipe",
-       "Peas Kachori",
-       "How to make koraishutir kochuri",
-       "Matar sutir kochuri"
-      ]
-     },
-     {
-      "title": "Radhaballabhi—Bengali kochuri with biuli’r or kolai'er dal filling—Durga pujo special",
-      "channel": "Bong Eats",
-      "views": 2724766,
-      "subs": 1650000,
-      "ratio": 1.7,
-      "age_days": 2654,
-      "seconds": 437,
-      "tags": [
-       "bengali kochuri recipe",
-       "kochuri recipe",
-       "bengali style kochuri",
-       "dal puri recipe",
-       "biulir dal er kochuri",
-       "kolai er dal recipe"
-      ]
-     },
-     {
-      "title": "Koraishutir Kochuri r Aloor Dom Recipe",
-      "channel": "Banglar Rannaghor",
-      "views": 1810174,
-      "subs": 1990000,
-      "ratio": 0.9,
-      "age_days": 2202,
-      "seconds": 268,
-      "tags": [
-       "recipes"
-      ]
-     }
-    ]
-   }
-  },
-  "koraishutir kochuri": {
-   "suggest": [
-    {
-     "phrase": "koraishutir kochuri bengali",
-     "score": 8.84
-    },
-    {
-     "phrase": "koraishutir kochuri recipe",
-     "score": 6.82
-    },
-    {
-     "phrase": "koraishutir kochuri alur dom",
-     "score": 2.25
-    },
-    {
-     "phrase": "koraishutir kochuri street food",
-     "score": 2.0
-    },
-    {
-     "phrase": "koraishutir kochuri recipe in hindi",
-     "score": 1.68
-    },
-    {
-     "phrase": "koraishutir kochuri sathe torkari",
-     "score": 1.5
-    },
-    {
-     "phrase": "koraishutir kochuri r cholar dal",
-     "score": 1.42
-    },
-    {
-     "phrase": "koraishutir kochuri eating",
-     "score": 1.33
-    },
-    {
-     "phrase": "koraishutir kochuri mix",
-     "score": 1.2
-    },
-    {
-     "phrase": "koraishutir kochuri in air fryer",
-     "score": 1.17
-    },
-    {
-     "phrase": "koraishutir kochuri with atta",
-     "score": 1.14
-    },
-    {
-     "phrase": "niramish koraishutir kochuri bengali",
-     "score": 1.11
-    },
-    {
-     "phrase": "koraishutir kochuri recipe in bengali",
-     "score": 1.0
-    },
-    {
-     "phrase": "how to make koraishutir kochuri in bengali",
-     "score": 1.0
-    },
-    {
-     "phrase": "koraishutir kochuri bengali recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "koraishutir kochuri green peas kachori recipes madhus bong kitchen cooking",
-     "score": 1.0
-    },
-    {
-     "phrase": "koraishutir kochuri in kolkata",
-     "score": 1.0
-    },
-    {
-     "phrase": "koraishutir kochuri kolkata",
-     "score": 1.0
-    },
-    {
-     "phrase": "koraishutir kochuri packet",
-     "score": 1.0
-    },
-    {
-     "phrase": "koraishutir kochuri bong eats",
-     "score": 0.98
-    },
-    {
-     "phrase": "koraishutir kochuri r alur dom recipe",
-     "score": 0.95
-    },
-    {
-     "phrase": "koraishutir kochuri with frozen peas",
-     "score": 0.92
-    },
-    {
-     "phrase": "koraishutir kochuri bengali aloo dum recipe",
-     "score": 0.62
-    },
-    {
-     "phrase": "koraishutir kochuri aloo dum",
-     "score": 0.61
-    },
-    {
-     "phrase": "koraishutir kochuri easy recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "gits koraishutir kochuri",
-     "score": 0.5
-    },
-    {
-     "phrase": "best koraishutir kochuri in kolkata",
-     "score": 0.5
-    },
-    {
-     "phrase": "koraishutir kochuri masala",
-     "score": 0.5
-    },
-    {
-     "phrase": "koraishutir kochuri pur",
-     "score": 0.5
-    },
-    {
-     "phrase": "koraishutir kochuri with alur dom",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 500,
+    "videos": 14,
+    "median_seconds": 705,
     "share_shorts": 0.0,
     "share_questions": 0.0,
     "median_title_chars": 98,
     "recurring_words": [
-     "kochuri",
-     "recipe",
-     "koraishutir",
-     "kachori",
-     "bengali",
-     "green",
-     "peas"
-    ],
-    "common_tags": [
-     "koraishutir kochuri",
-     "koraishutir kochuri recipe",
-     "koraishutir kochuri and aloo dum",
-     "how to make koraishutir kochuri",
-     "motorshutir kochuri",
-     "motor shutir kochuri",
-     "green peas kachori recipe",
-     "peas kachori"
-    ],
-    "outliers": [
-     {
-      "title": "কড়াইশুঁটির কচুরির পুর কিভাবে বানাবেন | Koraishutir Kochuri | Green Peas Kachori | Kachori Recipe",
-      "channel": "Ranna Banna",
-      "views": 445741,
-      "subs": 32500,
-      "ratio": 13.7,
-      "age_days": 2578,
-      "seconds": 350,
-      "tags": [
-       "Koraishutir Pur",
-       "কড়াইশুঁটির পুর",
-       "Motorshutir Pur Recipe",
-       "Kochuri recipe",
-       "ranna banna",
-       "koraishutir kochuri and aloo dum"
-      ]
-     },
-     {
-      "title": "কড়াইশুঁটির কচুরি||মটরশুঁটির কচুরি||এইভাবে বানালে পুর একটুও বাইরে বেরোবে না Koraishutir kochuri",
-      "channel": "Tanhir Paakshala",
-      "views": 8269266,
-      "subs": 2160000,
-      "ratio": 3.8,
-      "age_days": 2554,
-      "seconds": 611,
-      "tags": []
-     },
-     {
-      "title": "Koraishutir Kochuri Recipe–Green Peas-Hing Kachori–Motorshutir Kochuri–Bengali Vegetarian Recipe",
-      "channel": "Bong Eats",
-      "views": 5023334,
-      "subs": 1650000,
-      "ratio": 3.0,
-      "age_days": 3291,
-      "seconds": 500,
-      "tags": [
-       "koraishutir kochuri and aloo dum",
-       "Motor shutir kochuri",
-       "Green peas kachori recipe",
-       "Peas Kachori",
-       "How to make koraishutir kochuri",
-       "Matar sutir kochuri"
-      ]
-     },
-     {
-      "title": "পুর ভরার ঝামেলা ছাড়া সহজে বানাও কড়াইশুঁটির বা মটরশুঁটির কচুরি-Koraishutir Kochuri Bengali Recipe",
-      "channel": "Bake and More",
-      "views": 33451,
-      "subs": 12500,
-      "ratio": 2.7,
-      "age_days": 333,
-      "seconds": 388,
-      "tags": [
-       "bake and more",
-       "পুর ভরার ঝামেলা ছাড়া সহজে বানাও কড়াইশুঁটির বা মটরশুঁটির কচুরি",
-       "koraishutir kochuri bengali recipe",
-       "koraishutir kochuri",
-       "motorshutir kochuri",
-       "koraishutir kochuri recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "কড়াইশুঁটির কচুরি||মটরশুঁটির কচুরি||এইভাবে বানালে পুর একটুও বাইরে বেরোবে না Koraishutir kochuri",
-      "channel": "Tanhir Paakshala",
-      "views": 8269266,
-      "subs": 2160000,
-      "ratio": 3.8,
-      "age_days": 2554,
-      "seconds": 611,
-      "tags": []
-     },
-     {
-      "title": "কড়াইশুঁটির কচুরির আসল রেসিপিটা জেনে নিন | Koraishutir Kochuri Recipe | Green Peas Kachori",
-      "channel": "Atanur Rannaghar",
-      "views": 5583289,
-      "subs": 3960000,
-      "ratio": 1.4,
-      "age_days": 1409,
-      "seconds": 455,
-      "tags": [
-       "koraishutir kochuri",
-       "koraishutir kochuri recipe",
-       "recipe of koraishutir kochuri",
-       "motorshutir kochuri",
-       "peas kochuri recipe",
-       "how to make koraishutir kochuri"
-      ]
-     },
-     {
-      "title": "Koraishutir Kochuri Recipe–Green Peas-Hing Kachori–Motorshutir Kochuri–Bengali Vegetarian Recipe",
-      "channel": "Bong Eats",
-      "views": 5023334,
-      "subs": 1650000,
-      "ratio": 3.0,
-      "age_days": 3291,
-      "seconds": 500,
-      "tags": [
-       "koraishutir kochuri and aloo dum",
-       "Motor shutir kochuri",
-       "Green peas kachori recipe",
-       "Peas Kachori",
-       "How to make koraishutir kochuri",
-       "Matar sutir kochuri"
-      ]
-     },
-     {
-      "title": "Koraishutir Kochuri r Aloor Dom Recipe",
-      "channel": "Banglar Rannaghor",
-      "views": 1810174,
-      "subs": 1990000,
-      "ratio": 0.9,
-      "age_days": 2202,
-      "seconds": 268,
-      "tags": [
-       "recipes"
-      ]
-     },
-     {
-      "title": "Koraisutire Kachori & Aaloo dum |मेरी फ्रेंड के लिए बनाया, आज Special वाला लंच |🤗",
-      "channel": "Bristi Home Kitchen",
-      "views": 1177899,
-      "subs": 7740000,
-      "ratio": 0.2,
-      "age_days": 710,
-      "seconds": 607,
-      "tags": [
-       "koraishutir kochuri and aloo dum",
-       "motor shutir kochuri",
-       "green peas kachori recipe",
-       "peas kachori",
-       "how to make koraishutir kochuri",
-       "matar sutir kochuri"
-      ]
-     }
-    ]
-   }
-  },
-  "rannaghorer tips": {
-   "suggest": [],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 283,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 95,
-    "recurring_words": [
      "tips",
      "kitchen",
-     "ranna",
      "tricks",
-     "bangla",
-     "ghorer",
-     "hacks",
-     "cooking"
+     "amazing",
+     "bengali"
     ],
     "common_tags": [
      "kitchen tips",
-     "কিচেন টিপস",
-     "kitchen tips and tricks",
-     "kitchen tips bangla",
+     "kitchen hacks",
      "tips",
-     "ranna ghorer tips",
-     "new kitchen tips",
-     "cooking tips"
+     "kitchen tips and tricks",
+     "tricks",
+     "15 kitchen tips",
+     "amazing kitchen tips and tricks",
+     "kitchen"
     ],
     "outliers": [
      {
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 464680,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 869,
+      "seconds": 722,
+      "tags": [
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
+     },
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325089,
+      "subs": 7750,
+      "ratio": 41.9,
+      "age_days": 1199,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 120165,
+      "subs": 7750,
+      "ratio": 15.5,
+      "age_days": 1214,
+      "seconds": 1338,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526244,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2337,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
       "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
       "channel": "Raiha Raisa Vlog ",
-      "views": 196224,
+      "views": 196226,
       "subs": 16500,
       "ratio": 11.9,
       "age_days": 1939,
@@ -574,6 +136,282 @@
        "50 kitchen tips",
        "new kitchen tips",
        "কিচেন টিপস"
+      ]
+     },
+     {
+      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 204446,
+      "subs": 19300,
+      "ratio": 10.6,
+      "age_days": 75,
+      "seconds": 1004,
+      "tags": []
+     },
+     {
+      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 138409,
+      "subs": 19300,
+      "ratio": 7.2,
+      "age_days": 483,
+      "seconds": 871,
+      "tags": []
+     },
+     {
+      "title": "39 Awesome Kitchen Tips and Tricks | Thaitrick",
+      "channel": "Thaitrick",
+      "views": 34648112,
+      "subs": 5140000,
+      "ratio": 6.7,
+      "age_days": 3437,
+      "seconds": 689,
+      "tags": [
+       "thaitrick",
+       "Kitchen Tips and Tricks",
+       "Kitchen",
+       "Kitchen Tips",
+       "Tips and Tricks"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "39 Awesome Kitchen Tips and Tricks | Thaitrick",
+      "channel": "Thaitrick",
+      "views": 34648112,
+      "subs": 5140000,
+      "ratio": 6.7,
+      "age_days": 3437,
+      "seconds": 689,
+      "tags": [
+       "thaitrick",
+       "Kitchen Tips and Tricks",
+       "Kitchen",
+       "Kitchen Tips",
+       "Tips and Tricks"
+      ]
+     },
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526244,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2337,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "10 kitchen tips & hacks you should Know!! #cleaningtips ‪@ArtkalaAngan",
+      "channel": "Artkala Angan",
+      "views": 951222,
+      "subs": 368000,
+      "ratio": 2.6,
+      "age_days": 514,
+      "seconds": 320,
+      "tags": [
+       "artkala",
+       "artkala4u",
+       "artkala angan",
+       "hacks",
+       "tips",
+       "kitchen hacks"
+      ]
+     },
+     {
+      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
+      "channel": "MA MASI KITCHEN",
+      "views": 649906,
+      "subs": 421000,
+      "ratio": 1.5,
+      "age_days": 2213,
+      "seconds": 368,
+      "tags": [
+       "কিচেন টিপস",
+       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
+       "kitchen tips and tricks in Bengali",
+       "bengali kitchen tips",
+       "kitchen hacks",
+       "useful kitchen hacks in bengali"
+      ]
+     },
+     {
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 464680,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 869,
+      "seconds": 722,
+      "tags": [
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
+     }
+    ]
+   }
+  },
+  "rannar tips bangla": {
+   "suggest": [
+    {
+     "phrase": "rannar recipes",
+     "score": 4.03
+    },
+    {
+     "phrase": "ranna recipe bangla",
+     "score": 0.45
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 351,
+    "share_shorts": 0.07,
+    "share_questions": 0.0,
+    "median_title_chars": 98,
+    "recurring_words": [
+     "tips",
+     "recipe",
+     "cooking",
+     "kitchen",
+     "tricks",
+     "bengali",
+     "bangla",
+     "ranna"
+    ],
+    "common_tags": [
+     "কিচেন টিপস",
+     "new kitchen tips",
+     "cooking tips"
+    ],
+    "outliers": [
+     {
+      "title": "রান্নার স্বাদ বাড়াতে ।To enhance the taste of cooking চমকে দেওয়া রান্নার ৩টি টিপস | 3 cooking tips",
+      "channel": "Lucky Cooking",
+      "views": 347419,
+      "subs": 2540,
+      "ratio": 136.8,
+      "age_days": 2066,
+      "seconds": 29,
+      "tags": [
+       "Lucky Cooking 2020",
+       "Best Cooking Lucky Cooking",
+       "Best Recepi Lucky Cooking",
+       "Best Foods Recepi Lucky Cooking2020",
+       "All The best Cooking Lucky Cooking",
+       "the bong poribar"
+      ]
+     },
+     {
+      "title": "এই টিপস গুলো জানলে প্রতিদিনের ঘরোয়া রান্নার স্বাদ বহুগুন বেড়ে যাবে | Usefull Kitchen Tips In Bengali",
+      "channel": " Sattvic Bengali Recipes",
+      "views": 300729,
+      "subs": 3490,
+      "ratio": 86.2,
+      "age_days": 1519,
+      "seconds": 364,
+      "tags": [
+       "usefull kitchen tips",
+       "amezing kitchen tips for women",
+       "cooking tips",
+       "kitchen tip"
+      ]
+     },
+     {
+      "title": "রান্নার জন্য চমকে দেওয়া সহজ ও মজার ১০ টিপস | 10 Cooking Tips in Bangla | Cooking Diary by Mousumi",
+      "channel": "Cooking Diary by Mousumi",
+      "views": 213212,
+      "subs": 4170,
+      "ratio": 51.1,
+      "age_days": 1953,
+      "seconds": 167,
+      "tags": [
+       "cooking tri tip",
+       "smoked tri tip",
+       "cooking tips",
+       "ranna tips",
+       "ranna tips bangla",
+       "rannar tips in bengali"
+      ]
+     },
+     {
+      "title": "রান্নার সাপ্তাহিক রুটিন ও দ্রুত রান্না শেষ করার কিছু প্রয়োজনীয় টিপসweekly meal planing & preparation",
+      "channel": "Colourful mom Lubna",
+      "views": 197805,
+      "subs": 3880,
+      "ratio": 51.0,
+      "age_days": 1168,
+      "seconds": 828,
+      "tags": [
+       "easy meal planning",
+       "easy meal prep",
+       "healthy meal prep",
+       "how to lose weight fast",
+       "how to meal plan",
+       "meal plan"
+      ]
+     },
+     {
+      "title": "বাচ্চা থেকে বড় সকলেই চেয়ে খাবে করলার এই রেসিপি/Ucche Recipe Bengali/Ucche/Karela Recipe",
+      "channel": "Anjanar Sathe",
+      "views": 2732268,
+      "subs": 77200,
+      "ratio": 35.4,
+      "age_days": 844,
+      "seconds": 441,
+      "tags": [
+       "ucche recipe bengali",
+       "ucche recipe",
+       "korola recipe",
+       "korola recipe in bengali",
+       "bengali korola recipes",
+       "ucche bengali recipe"
+      ]
+     },
+     {
+      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 196226,
+      "subs": 16500,
+      "ratio": 11.9,
+      "age_days": 1939,
+      "seconds": 490,
+      "tags": [
+       "৫০ টি কিচেন টিপস",
+       "50 clever kitchen tips",
+       "kitchen tips for the home",
+       "50 kitchen tips",
+       "new kitchen tips",
+       "কিচেন টিপস"
+      ]
+     },
+     {
+      "title": "ফুটন্ত গরম তেলে কাঁচা চাল দিয়ে এত অপূর্ব রেসিপি হয় দেখে অবাক হয়ে যাবে | Futonto Gorom Tele Chal",
+      "channel": "Rondhon Porichoy",
+      "views": 7480713,
+      "subs": 1060000,
+      "ratio": 7.1,
+      "age_days": 460,
+      "seconds": 207,
+      "tags": [
+       "futonto tele kacha chal",
+       "futonto gorom tele kacha chal",
+       "futonto tele chal recipe",
+       "futonto gorom tele chal",
+       "chal bhaja recipe",
+       "chal vaja recipe"
       ]
      },
      {
@@ -592,23 +430,686 @@
        "tips",
        "tips bangla"
       ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "ফুটন্ত গরম তেলে কাঁচা চাল দিয়ে এত অপূর্ব রেসিপি হয় দেখে অবাক হয়ে যাবে | Futonto Gorom Tele Chal",
+      "channel": "Rondhon Porichoy",
+      "views": 7480713,
+      "subs": 1060000,
+      "ratio": 7.1,
+      "age_days": 460,
+      "seconds": 207,
+      "tags": [
+       "futonto tele kacha chal",
+       "futonto gorom tele kacha chal",
+       "futonto tele chal recipe",
+       "futonto gorom tele chal",
+       "chal bhaja recipe",
+       "chal vaja recipe"
+      ]
      },
      {
-      "title": "✨রান্না ঘরের কাজ সহজ করার সেরা কিছু টিপস || একদিনের কষ্ট পুরো মাস জুড়ে আরাম |তেলাপোকা তাড়ানোর ওষুধ",
-      "channel": "Pospa Lifestyles ",
-      "views": 196053,
-      "subs": 36900,
-      "ratio": 5.3,
-      "age_days": 216,
-      "seconds": 1125,
+      "title": "বাচ্চা থেকে বড় সকলেই চেয়ে খাবে করলার এই রেসিপি/Ucche Recipe Bengali/Ucche/Karela Recipe",
+      "channel": "Anjanar Sathe",
+      "views": 2732268,
+      "subs": 77200,
+      "ratio": 35.4,
+      "age_days": 844,
+      "seconds": 441,
+      "tags": [
+       "ucche recipe bengali",
+       "ucche recipe",
+       "korola recipe",
+       "korola recipe in bengali",
+       "bengali korola recipes",
+       "ucche bengali recipe"
+      ]
+     },
+     {
+      "title": "সহজে মজার সবজি রান্নার রেসিপি || Sabji recipe || mix veg sabji recipe | sabzi recipe/Ranna recipe",
+      "channel": "Surovi Cooking House",
+      "views": 1734327,
+      "subs": 280000,
+      "ratio": 6.2,
+      "age_days": 760,
+      "seconds": 261,
+      "tags": [
+       "mixed vegetables recipe",
+       "স্পেশাল মশলায় পাঁচমিশালী নিরামিষ",
+       "sabji recipe",
+       "mix veg sabji recipe",
+       "sabzi recipe",
+       "mix vegetable recipe"
+      ]
+     },
+     {
+      "title": "গরুর মাংস দ্রুত সেদ্ধ করার উপায় | Cooking Beef | Channel 24",
+      "channel": "Channel 24 Entertainment",
+      "views": 1181252,
+      "subs": 2060000,
+      "ratio": 0.6,
+      "age_days": 578,
+      "seconds": 105,
+      "tags": [
+       "beef",
+       "how to cook beef",
+       "how to cook beef cubes",
+       "how to cook beef curry",
+       "how to cook beef in pressure cooker",
+       "how to cook beef stroganoff"
+      ]
+     },
+     {
+      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
+      "channel": "MA MASI KITCHEN",
+      "views": 649906,
+      "subs": 421000,
+      "ratio": 1.5,
+      "age_days": 2213,
+      "seconds": 368,
       "tags": [
        "কিচেন টিপস",
-       "kitchen cleaning",
-       "kitchen tips",
-       "weekly meal plan Bangla",
-       "রান্না ঘরের টিপস",
-       "Kitchen hacks Bangla"
+       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
+       "kitchen tips and tricks in Bengali",
+       "bengali kitchen tips",
+       "kitchen hacks",
+       "useful kitchen hacks in bengali"
       ]
+     }
+    ]
+   }
+  },
+  "begun bhaja": {
+   "suggest": [
+    {
+     "phrase": "begun bhaja recipe",
+     "score": 5.52
+    },
+    {
+     "phrase": "begun vaja recipe bangla",
+     "score": 2.78
+    },
+    {
+     "phrase": "begun bhaja with less oil",
+     "score": 1.58
+    },
+    {
+     "phrase": "begun bhaja air fryer",
+     "score": 1.5
+    },
+    {
+     "phrase": "begun bhaja recipe in hindi",
+     "score": 1.36
+    },
+    {
+     "phrase": "begun bhaja in air fryer",
+     "score": 1.33
+    },
+    {
+     "phrase": "begun bhaja bengali recipe",
+     "score": 1.25
+    },
+    {
+     "phrase": "begun bhaja kaise banaen",
+     "score": 1.2
+    },
+    {
+     "phrase": "begun vaja",
+     "score": 1.16
+    },
+    {
+     "phrase": "begun bhaja bong eats",
+     "score": 1.14
+    },
+    {
+     "phrase": "begun bhaja posto diye",
+     "score": 1.14
+    },
+    {
+     "phrase": "how to begun bhaja",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja cartoon",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja dikhao",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja eating",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja fry",
+     "score": 1.0
+    },
+    {
+     "phrase": "gol begun bhaja",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja luchi",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja masala",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja new recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja oven",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja song",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja tmkoc",
+     "score": 1.0
+    },
+    {
+     "phrase": "begun bhaja recipe bengali style",
+     "score": 0.92
+    },
+    {
+     "phrase": "begun bhaja street food",
+     "score": 0.83
+    },
+    {
+     "phrase": "begun bhaja without oil",
+     "score": 0.75
+    },
+    {
+     "phrase": "begun bhaja in microwave",
+     "score": 0.64
+    },
+    {
+     "phrase": "begun bhaja bengali style",
+     "score": 0.62
+    },
+    {
+     "phrase": "begun bhaja with garlic",
+     "score": 0.62
+    },
+    {
+     "phrase": "luchi begun bhaja eating",
+     "score": 0.58
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 14,
+    "median_seconds": 269,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 85,
+    "recurring_words": [
+     "recipe",
+     "begun",
+     "bhaja",
+     "bengali",
+     "eggplant",
+     "brinjal",
+     "baingan",
+     "fried",
+     "tawa"
+    ],
+    "common_tags": [
+     "begun bhaja recipe",
+     "begun bhaja",
+     "begun recipe bengali",
+     "baingan fry recipe",
+     "begun bhaja bengali recipe",
+     "baingan bhaja",
+     "বেগুন ভাজা",
+     "begun fry"
+    ],
+    "outliers": [
+     {
+      "title": "Begun Bhaja | বেগুন ভাজা রেসিপি | Begun Vaja Recipe Bangla | Bangla Recipe",
+      "channel": "Bangla Recipe",
+      "views": 57364,
+      "subs": 1270,
+      "ratio": 45.2,
+      "age_days": 1837,
+      "seconds": 289,
+      "tags": []
+     },
+     {
+      "title": "Air Fryer Recipe - Bengali Begun Bhaja using only 1 Tbsp. Oil! Debjanir Rannaghar",
+      "channel": "Debjanir Rannaghar",
+      "views": 41733,
+      "subs": 11900,
+      "ratio": 3.5,
+      "age_days": 1017,
+      "seconds": 251,
+      "tags": [
+       "begun bhaja recipe",
+       "bengali begun bhaja recipe",
+       "air fryer recipe",
+       "debjanir rannaghar begun bhaja recipe in air fryer",
+       "bengali air fryer recipe",
+       "air fryer begun bhaja"
+      ]
+     },
+     {
+      "title": "बंगाली बैंगन भाजा रेसिपी | Begun Bhaja | Baingan Fry Recipe | Bengali Fried Eggplant",
+      "channel": "Tulika's",
+      "views": 225971,
+      "subs": 78500,
+      "ratio": 2.9,
+      "age_days": 2385,
+      "seconds": 186,
+      "tags": [
+       "baingan bhaja recipe",
+       "baingan bhaja bengali recipe",
+       "baingan bhaja recipe in hindi",
+       "baingan bhaja recipe bengali style",
+       "baingan bhaja kaise banate hain",
+       "baingan bhaja banane ki vidhi"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Baingan Tawa Fry Recipe | How To Make Crispy Baingan Fry | MOTHER'S RECIPE | Begun Bhaja",
+      "channel": "Rajshri Food",
+      "views": 2803409,
+      "subs": 3390000,
+      "ratio": 0.8,
+      "age_days": 2024,
+      "seconds": 239,
+      "tags": [
+       "baingan tawa fry",
+       "brinjal fry recipe",
+       "fried eggplant recipe",
+       "begun bhaja recipe",
+       "brinjal tawa fry",
+       "baingan fry recipe"
+      ]
+     },
+     {
+      "title": "কম তেলে বাহারি স্বাদে বেগুন ভাজির টিপস| How to Make Bringal Fry | Begun Bhaja | Bengali Eggplant Fry",
+      "channel": "Recipes by Sheza's Mom",
+      "views": 1850470,
+      "subs": 1380000,
+      "ratio": 1.3,
+      "age_days": 2802,
+      "seconds": 322,
+      "tags": [
+       "begun bhaja recipe",
+       "begun bhaja bengali recipe",
+       "how to make begun bhaja",
+       "বেগুন ভাজা",
+       "begun fry",
+       "baingan fry recipe"
+      ]
+     },
+     {
+      "title": "Begun Bhaja Recipe - Baingan Fry Recipe - Brinjal Tawa Fry  - Eggplant Fry",
+      "channel": "NishaMadhulika",
+      "views": 966425,
+      "subs": 15200000,
+      "ratio": 0.1,
+      "age_days": 3573,
+      "seconds": 269,
+      "tags": [
+       "tawa brinjal masala",
+       "Bengali begun bhaja recipe",
+       "Baigun Bhajja",
+       "venkaya vepudu recipe",
+       "Begun Bhaja Recipe",
+       "Baingan Fry/Bhaji/Vaji"
+      ]
+     },
+     {
+      "title": "Brinjal Tawa Fry Recipe | Crispy Baingan Fry | Eggplant Recipe | Begun bhaja Recipe @HomeCookingShow",
+      "channel": "HomeCookingShow",
+      "views": 891615,
+      "subs": 3310000,
+      "ratio": 0.3,
+      "age_days": 1207,
+      "seconds": 298,
+      "tags": [
+       "Cook",
+       "cooking",
+       "homecooking",
+       "tasty",
+       "cuisine",
+       "food"
+      ]
+     },
+     {
+      "title": "Begun Bhaja | Bengali Fried Eggplant/Brinjal",
+      "channel": "Bong Eats",
+      "views": 813497,
+      "subs": 1650000,
+      "ratio": 0.5,
+      "age_days": 3634,
+      "seconds": 180,
+      "tags": [
+       "baingan bhaja",
+       "begun recipe bengali",
+       "begun bhaja",
+       "begun bhaja recipe",
+       "baingan fry bengali style",
+       "fried brinjal"
+      ]
+     }
+    ]
+   }
+  },
+  "mach bhaja tips": {
+   "suggest": [
+    {
+     "phrase": "mach recipe in bengali",
+     "score": 19.17
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 241,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 94,
+    "recurring_words": [
+     "bhaja",
+     "fish",
+     "mach",
+     "recipe",
+     "bengali",
+     "crispy",
+     "style",
+     "perfect",
+     "fried"
+    ],
+    "common_tags": [
+     "fish fry",
+     "mach bhaja",
+     "bengali",
+     "fish fry recipe",
+     "cook",
+     "how to cook",
+     "how to cook bengali food",
+     "bengali food"
+    ],
+    "outliers": [
+     {
+      "title": "সহজ এবং অসম্ভব মজার রুই মাছ ভাজি রেসিপি। ভাজা রুই মাছ। Rui Mach baji/ Vaji Recipe Bangla। Fish Fry।",
+      "channel": "Chef Anina's Easy Recipe ",
+      "views": 55978,
+      "subs": 2510,
+      "ratio": 22.3,
+      "age_days": 1717,
+      "seconds": 227,
+      "tags": [
+       "রুই মাছ,রুই মাছ ভাঁজি,মাছ ভাঁজি,ভাঁজা রুই মাছ,rui macher recipe,রুই মাছ রান্না,rui mach,rui mach vaji,mach vaji,bangla recipe,rui mach ranna,vaji ranna,rui macher jhal,rui mach vuna",
+       "Easy Recipe."
+      ]
+     },
+     {
+      "title": "মাছ ভাজার সময় কড়াইয়ে আটকে যাবে না অবশ্যই দেখুন টিপস সহ ভিডিও টি /Fish Fry Tips/Rehena's Studio",
+      "channel": "Rehena's Studio",
+      "views": 30300,
+      "subs": 1470,
+      "ratio": 20.6,
+      "age_days": 1611,
+      "seconds": 180,
+      "tags": [
+       "মাছ ভাজার সময় ভেঙ্গে যায়",
+       "কড়াইয়েআটকেযায়",
+       "মাছভাজা",
+       "ভাজার",
+       "vlog112",
+       "Vlog"
+      ]
+     },
+     {
+      "title": "বিয়ে বাড়ির স্বাদে মাছ ভাজা রেসিপি/মাছ ভাজা/ Biye Barir Mach Bhaja/ Fish fry/ Mach bhaja",
+      "channel": "Rannawala",
+      "views": 128049,
+      "subs": 17200,
+      "ratio": 7.4,
+      "age_days": 870,
+      "seconds": 253,
+      "tags": [
+       "Rannawala",
+       "fish fry",
+       "mach bhaja",
+       "fish fry recipe",
+       "maach bhaja",
+       "maach bhaja recipe"
+      ]
+     },
+     {
+      "title": "ମାଛ ଭଜା | Macha Bhaja Recipe in Odia | Masala Fish Fry Recipe in Odia |  Rohu Fish Fry|Indian flavor",
+      "channel": "Indian Flavor",
+      "views": 344477,
+      "subs": 85500,
+      "ratio": 4.0,
+      "age_days": 1297,
+      "seconds": 352,
+      "tags": [
+       "Indian flavor",
+       "odia",
+       "ମାଛ ଭଜା",
+       "Macha bhaja recipe in odia",
+       "Masala Fish Fry Recipe in Odia",
+       "Machha bhaja"
+      ]
+     },
+     {
+      "title": "মাছ ভাজতে গেলেই ভেঙ্গে যাচ্ছে? কোথায় ভুল হচ্ছে দেখুন",
+      "channel": "Calcutta Kitchen",
+      "views": 373512,
+      "subs": 141000,
+      "ratio": 2.6,
+      "age_days": 182,
+      "seconds": 241,
+      "tags": []
+     },
+     {
+      "title": "Mini FRY PUTI MACH BHAJA SMALL FISH FRY SUPER TASTY BENGALI STYLE SMALL FISH FRY || Wow Testy",
+      "channel": "Wow Testy",
+      "views": 2088,
+      "subs": 206,
+      "ratio": 2.1,
+      "age_days": 2117,
+      "seconds": 218,
+      "tags": [
+       "bisi bele bath",
+       "bisi bele bath recipe",
+       "bisibele bath recipe",
+       "bisibelebath recipe",
+       "bisi bele bath recipe in kannada",
+       "bisibelabath recipe"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "দারুন মুচমুচে মাসালা ফিশ ফ্রাই কত সহজ দেখুন বানানো |Masala Fish Fry Recipe Bangla |Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 1233207,
+      "subs": 3960000,
+      "ratio": 0.3,
+      "age_days": 830,
+      "seconds": 488,
+      "tags": [
+       "masala fish fry recipe",
+       "fish fry recipe",
+       "fish fry",
+       "masala fish fry",
+       "fish recipe",
+       "fry recipe"
+      ]
+     },
+     {
+      "title": "মাছ ভাজতে গেলেই ভেঙ্গে যাচ্ছে? কোথায় ভুল হচ্ছে দেখুন",
+      "channel": "Calcutta Kitchen",
+      "views": 373512,
+      "subs": 141000,
+      "ratio": 2.6,
+      "age_days": 182,
+      "seconds": 241,
+      "tags": []
+     },
+     {
+      "title": "ମାଛ ଭଜା | Macha Bhaja Recipe in Odia | Masala Fish Fry Recipe in Odia |  Rohu Fish Fry|Indian flavor",
+      "channel": "Indian Flavor",
+      "views": 344477,
+      "subs": 85500,
+      "ratio": 4.0,
+      "age_days": 1297,
+      "seconds": 352,
+      "tags": [
+       "Indian flavor",
+       "odia",
+       "ମାଛ ଭଜା",
+       "Macha bhaja recipe in odia",
+       "Masala Fish Fry Recipe in Odia",
+       "Machha bhaja"
+      ]
+     },
+     {
+      "title": "Ilish Maachh Bhaja—Hilsa Fish Fried in Mustard Oil—Bengali Fried Fish Recipe",
+      "channel": "Bong Eats",
+      "views": 300065,
+      "subs": 1650000,
+      "ratio": 0.2,
+      "age_days": 3081,
+      "seconds": 138,
+      "tags": [
+       "fried fish",
+       "fried fish recipe",
+       "Bengali fried fish",
+       "Fried ilish",
+       "ilish bhaja",
+       "ilish bhaja recipe"
+      ]
+     },
+     {
+      "title": "ঘরোয়া ভাবে মচমচে করে মাছ ভাজার সহজ রেসিপি | Crispy Fish Fry Recipe | Bengali Fish Fry | Fried fish",
+      "channel": "FnF Cooking",
+      "views": 225311,
+      "subs": 1680000,
+      "ratio": 0.1,
+      "age_days": 1496,
+      "seconds": 285,
+      "tags": [
+       "FnF Cooking",
+       "fish fry",
+       "fish fry recipe",
+       "masala fish fry",
+       "Fish fry easy & tasty recipe",
+       "ফিস ফ্রাই ঘরোয়া পদ্ধতিতে ঘরে থাকা উপকরন দিয়ে দুর্দান্ত স্বাদের রেসিপি"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen hacks bengali": {
+   "suggest": [
+    {
+     "phrase": "life hacks bangla",
+     "score": 0.58
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 491,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 96,
+    "recurring_words": [
+     "kitchen",
+     "tips",
+     "tricks",
+     "bengali",
+     "hacks",
+     "amazing",
+     "cooking"
+    ],
+    "common_tags": [
+     "kitchen tips",
+     "tips",
+     "kitchen hacks",
+     "tricks",
+     "kitchen tips and tricks",
+     "কিচেন টিপস",
+     "bengali kitchen tips"
+    ],
+    "outliers": [
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325089,
+      "subs": 7750,
+      "ratio": 41.9,
+      "age_days": 1199,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526244,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2337,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 196226,
+      "subs": 16500,
+      "ratio": 11.9,
+      "age_days": 1939,
+      "seconds": 490,
+      "tags": [
+       "৫০ টি কিচেন টিপস",
+       "50 clever kitchen tips",
+       "kitchen tips for the home",
+       "50 kitchen tips",
+       "new kitchen tips",
+       "কিচেন টিপস"
+      ]
+     },
+     {
+      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 138409,
+      "subs": 19300,
+      "ratio": 7.2,
+      "age_days": 483,
+      "seconds": 871,
+      "tags": []
      },
      {
       "title": "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
@@ -630,20 +1131,71 @@
     ],
     "top_by_views": [
      {
-      "title": "তেল চিটচিটে রান্নাঘর আর নয় শুধুমাত্র একটি জিনিস স্প্রে করুন \\ easy and smart tips\\ Useful tips",
-      "channel": "Sweet Home MS",
-      "views": 447335,
-      "subs": 361000,
-      "ratio": 1.2,
-      "age_days": 1626,
-      "seconds": 483,
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526244,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2337,
+      "seconds": 841,
       "tags": [
-       "রান্নাঘরের তেল চিটচিটে ভাব দূর করার উপায়",
-       "চিমনি পরিষ্কার",
        "kitchen tips",
-       "Cleaning tips",
-       "smart kitchen tips",
-       "রান্নাঘরের তেল চিটচিটে টাইলস পরিষ্কার"
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
+      "channel": "MA MASI KITCHEN",
+      "views": 649906,
+      "subs": 421000,
+      "ratio": 1.5,
+      "age_days": 2213,
+      "seconds": 368,
+      "tags": [
+       "কিচেন টিপস",
+       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
+       "kitchen tips and tricks in Bengali",
+       "bengali kitchen tips",
+       "kitchen hacks",
+       "useful kitchen hacks in bengali"
+      ]
+     },
+     {
+      "title": "All Our Kitchen Tools and Utensils: Bengali Kitchen Setup—Part 3",
+      "channel": "Bong Eats",
+      "views": 597436,
+      "subs": 1650000,
+      "ratio": 0.4,
+      "age_days": 2857,
+      "seconds": 1121,
+      "tags": [
+       "pantry essentials",
+       "pantry setup",
+       "indian pantry",
+       "indian kitchen organization",
+       "indian cooking setup",
+       "basic indian spices"
+      ]
+     },
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325089,
+      "subs": 7750,
+      "ratio": 41.9,
+      "age_days": 1199,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
       ]
      },
      {
@@ -661,730 +1213,260 @@
        "সহজ কিচেন টিপস",
        "rondhon porichoy"
       ]
-     },
-     {
-      "title": "৬টি অসম্ভব কাজের কিচেন টিপস আপনার রান্না ঘরের জীবন সহজ করবে,অপচয় থেকে বাঁচাবে।Kitchen Tips & Tricks",
-      "channel": "Mithila's Kitchen",
-      "views": 278430,
-      "subs": 304000,
-      "ratio": 0.9,
-      "age_days": 1525,
-      "seconds": 362,
-      "tags": [
-       "kitchen tips",
-       "crafts ideas",
-       "how to",
-       "crafts",
-       "do it yourself",
-       "tips"
-      ]
-     },
-     {
-      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
-      "channel": "Raiha Raisa Vlog ",
-      "views": 196224,
-      "subs": 16500,
-      "ratio": 11.9,
-      "age_days": 1939,
-      "seconds": 490,
-      "tags": [
-       "৫০ টি কিচেন টিপস",
-       "50 clever kitchen tips",
-       "kitchen tips for the home",
-       "50 kitchen tips",
-       "new kitchen tips",
-       "কিচেন টিপস"
-      ]
-     },
-     {
-      "title": "✨রান্না ঘরের কাজ সহজ করার সেরা কিছু টিপস || একদিনের কষ্ট পুরো মাস জুড়ে আরাম |তেলাপোকা তাড়ানোর ওষুধ",
-      "channel": "Pospa Lifestyles ",
-      "views": 196053,
-      "subs": 36900,
-      "ratio": 5.3,
-      "age_days": 216,
-      "seconds": 1125,
-      "tags": [
-       "কিচেন টিপস",
-       "kitchen cleaning",
-       "kitchen tips",
-       "weekly meal plan Bangla",
-       "রান্না ঘরের টিপস",
-       "Kitchen hacks Bangla"
-      ]
      }
     ]
    }
   },
-  "begun kalo hoye jay keno": {
+  "tomato paka": {
    "suggest": [
     {
-     "phrase": "mukh kalo hoye gele ki korbo",
-     "score": 21.5
+     "phrase": "tomato recipe",
+     "score": 12.65
     },
     {
-     "phrase": "kalo dag dur korar upay bangla",
-     "score": 6.32
+     "phrase": "tomato tok recipe",
+     "score": 8.95
     },
     {
-     "phrase": "kalo dag dur korar upay",
-     "score": 0.83
+     "phrase": "tomato tok bengali recipe",
+     "score": 4.72
     },
     {
-     "phrase": "sorirer kalo dag dur korar upay",
-     "score": 0.45
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 212,
-    "share_shorts": 0.0,
-    "share_questions": 0.27,
-    "median_title_chars": 92,
-    "recurring_words": [
-     "begun",
-     "brinjal"
-    ],
-    "common_tags": [
-     "health program",
-     "বেগুন",
-     "bangla song"
-    ],
-    "outliers": [
-     {
-      "title": "A Kon Betha",
-      "channel": "Jewel - Topic",
-      "views": 4726821,
-      "subs": 23000,
-      "ratio": 205.5,
-      "age_days": 3546,
-      "seconds": 284,
-      "tags": [
-       "Jewel",
-       "Beshi Kichu Noy",
-       "A Kon Betha"
-      ]
-     },
-     {
-      "title": "ঐ ছেড়া তোর কালা বেগুন ভালো লেগেছে Oi Chera Tor Kala Begun Miss Liton X Shakil Sorkar Dj Song 2025",
-      "channel": "JR Music",
-      "views": 2071765,
-      "subs": 17600,
-      "ratio": 117.7,
-      "age_days": 677,
-      "seconds": 212,
-      "tags": [
-       "ঐ ছেড়া তোর কালা বেগুন ভালো লেগেছে",
-       "Oi Chera Tor Kala Begun",
-       "Miss Liton X",
-       "Shakil Sorkar",
-       "Dj Song 2025",
-       "কাঁচা বড়ই গাছে"
-      ]
-     },
-     {
-      "title": "Obosh Onuvutir Deyal || অবশ অনুভুতির দেয়াল || Artcell || Onno Shomoy || Original Track",
-      "channel": "G Series World Music",
-      "views": 2420726,
-      "subs": 150000,
-      "ratio": 16.1,
-      "age_days": 2200,
-      "seconds": 414,
-      "tags": [
-       "g series",
-       "world music",
-       "agniveena",
-       "bangla song",
-       "bangla new song",
-       "official music video"
-      ]
-     },
-     {
-      "title": "বেগুনের পাতায় দাগ রোগ থেকে মুক্তি | Leaf spot of #brinjal",
-      "channel": "Village Works",
-      "views": 8689,
-      "subs": 1820,
-      "ratio": 4.8,
-      "age_days": 1169,
-      "seconds": 204,
-      "tags": [
-       "#BrinjalCare",
-       "#GardenTips",
-       "#PlantHealth",
-       "#FungicideTreatment",
-       "#EggplantCare",
-       "#GardeningSolutions"
-      ]
-     },
-     {
-      "title": "Jodi Himaloy Hoye (Official Music Video) | Prince Mahmud ft. Khalid",
-      "channel": "Gaanchill Music",
-      "views": 8781651,
-      "subs": 2710000,
-      "ratio": 3.2,
-      "age_days": 4148,
-      "seconds": 335,
-      "tags": [
-       "khalid",
-       "gaanchill",
-       "gaanchill music",
-       "bangla song",
-       "jodi himaloy hoye",
-       "himaloy"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Orom Takio Na | Lyrical Video | ওরম তাকিও না | Surojit Chatterjee | Bhoomi | Bangla Gaan",
-      "channel": "Saregama Bengali",
-      "views": 12713410,
-      "subs": 8860000,
-      "ratio": 1.4,
-      "age_days": 3151,
-      "seconds": 281,
-      "tags": [
-       "Orom Takio Na",
-       "Orom Takio Na lyrics",
-       "lyrics of Orom Takio Na",
-       "Orom Takio Na lyrics in Hindi",
-       "Orom Takio Na song lyrics in English",
-       "Orom Takio Na song karoake"
-      ]
-     },
-     {
-      "title": "Jodi Himaloy Hoye (Official Music Video) | Prince Mahmud ft. Khalid",
-      "channel": "Gaanchill Music",
-      "views": 8781651,
-      "subs": 2710000,
-      "ratio": 3.2,
-      "age_days": 4148,
-      "seconds": 335,
-      "tags": [
-       "khalid",
-       "gaanchill",
-       "gaanchill music",
-       "bangla song",
-       "jodi himaloy hoye",
-       "himaloy"
-      ]
-     },
-     {
-      "title": "A Kon Betha",
-      "channel": "Jewel - Topic",
-      "views": 4726821,
-      "subs": 23000,
-      "ratio": 205.5,
-      "age_days": 3546,
-      "seconds": 284,
-      "tags": [
-       "Jewel",
-       "Beshi Kichu Noy",
-       "A Kon Betha"
-      ]
-     },
-     {
-      "title": "Obosh Onuvutir Deyal || অবশ অনুভুতির দেয়াল || Artcell || Onno Shomoy || Original Track",
-      "channel": "G Series World Music",
-      "views": 2420726,
-      "subs": 150000,
-      "ratio": 16.1,
-      "age_days": 2200,
-      "seconds": 414,
-      "tags": [
-       "g series",
-       "world music",
-       "agniveena",
-       "bangla song",
-       "bangla new song",
-       "official music video"
-      ]
-     },
-     {
-      "title": "ঐ ছেড়া তোর কালা বেগুন ভালো লেগেছে Oi Chera Tor Kala Begun Miss Liton X Shakil Sorkar Dj Song 2025",
-      "channel": "JR Music",
-      "views": 2071765,
-      "subs": 17600,
-      "ratio": 117.7,
-      "age_days": 677,
-      "seconds": 212,
-      "tags": [
-       "ঐ ছেড়া তোর কালা বেগুন ভালো লেগেছে",
-       "Oi Chera Tor Kala Begun",
-       "Miss Liton X",
-       "Shakil Sorkar",
-       "Dj Song 2025",
-       "কাঁচা বড়ই গাছে"
-      ]
-     }
-    ]
-   }
-  },
-  "jhal kombe kivabe": {
-   "suggest": [
-    {
-     "phrase": "jhal muri masala recipe",
-     "score": 4.42
+     "phrase": "tomato achar",
+     "score": 4.04
     },
     {
-     "phrase": "jhal",
-     "score": 0.92
+     "phrase": "tomato vaji",
+     "score": 3.82
     },
     {
-     "phrase": "jhal kodom recipe",
+     "phrase": "tomato dal recipe",
+     "score": 3.49
+    },
+    {
+     "phrase": "paka tomato khele ki hoy",
+     "score": 2.0
+    },
+    {
+     "phrase": "paka tomato diye masoor dal recipe",
+     "score": 1.5
+    },
+    {
+     "phrase": "tomato bharta",
+     "score": 1.43
+    },
+    {
+     "phrase": "tomato pakane ka tarika",
+     "score": 1.0
+    },
+    {
+     "phrase": "how to make pakako tomato achar",
+     "score": 1.0
+    },
+    {
+     "phrase": "paka tomato chutney",
+     "score": 1.0
+    },
+    {
+     "phrase": "paka lal tomato song",
+     "score": 1.0
+    },
+    {
+     "phrase": "paka tomato makha",
+     "score": 1.0
+    },
+    {
+     "phrase": "tomato paka paka",
+     "score": 1.0
+    },
+    {
+     "phrase": "paka tomato recipes",
+     "score": 1.0
+    },
+    {
+     "phrase": "paka tomato song",
+     "score": 1.0
+    },
+    {
+     "phrase": "sopne paka tomato dekhle ki hoy",
+     "score": 0.5
+    },
+    {
+     "phrase": "paka paka tomato gaan",
+     "score": 0.5
+    },
+    {
+     "phrase": "paka tomato bhaji recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "tomato pakoda",
      "score": 0.33
+    },
+    {
+     "phrase": "tomato achar recipe",
+     "score": 0.33
+    },
+    {
+     "phrase": "paka paka tomato dj",
+     "score": 0.33
+    },
+    {
+     "phrase": "tomato pakane ki dava",
+     "score": 0.25
+    },
+    {
+     "phrase": "tomato chatni",
+     "score": 0.25
+    },
+    {
+     "phrase": "tomato pakanor medicine",
+     "score": 0.2
+    },
+    {
+     "phrase": "tomato aloo recipe",
+     "score": 0.2
+    },
+    {
+     "phrase": "tomato pakako achar recipe",
+     "score": 0.17
+    },
+    {
+     "phrase": "tomato pakako achar",
+     "score": 0.14
+    },
+    {
+     "phrase": "tomato pakanor upay",
+     "score": 0.12
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 136,
+    "median_seconds": 191,
     "share_shorts": 0.07,
-    "share_questions": 0.27,
-    "median_title_chars": 78,
+    "share_questions": 0.0,
+    "median_title_chars": 95,
     "recurring_words": [
-     "tips",
-     "health"
+     "paka",
+     "laal",
+     "tomato",
+     "remix",
+     "song",
+     "viral",
+     "dance",
+     "picnic",
+     "bass",
+     "special"
     ],
     "common_tags": [
-     "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
-     "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
-     "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
-     "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!",
-     "aysha siddika",
-     "nutrition",
-     "bangla health tips",
-     "health video"
+     "laal laal paka paka tomato dj remix",
+     "tomato viral dj remix 2026",
+     "picnic dance remix song"
     ],
     "outliers": [
      {
-      "title": "পেট ব্যথা কমানোর ঘরোয়া উপায় | Stomach Pain Relief, Best Lines Bangla | Health Tips",
-      "channel": "Mitali's Food Hut",
-      "views": 478305,
-      "subs": 7490,
-      "ratio": 63.9,
-      "age_days": 1311,
-      "seconds": 93,
-      "tags": [
-       "টিপস",
-       "tips",
-       "tips bangla",
-       "বাংলা টিপস",
-       "health tips bangla",
-       "Best Lines Bangla"
-      ]
-     },
-     {
-      "title": "১টা উপায়ে ম্যাজিকের মত অতিরিক্ত ঝাল কমে যাবে || তরকারির ঝাল কমানোর উপায় || তরকারির লবন কমানোর উপায়",
-      "channel": "Ishi's Foodbook",
-      "views": 258513,
-      "subs": 6490,
-      "ratio": 39.8,
-      "age_days": 2231,
-      "seconds": 191,
-      "tags": [
-       "ঝাল কমানোর উপায়",
-       "লবন কমানোর উপায়",
-       "কিভাবে ঝাল কমাবেন",
-       "কিভাবে লবন কমাবেন",
-       "কুকিং টিপস",
-       "ইজি রেসিপি"
-      ]
-     },
-     {
-      "title": "পায়ুপথে জ্বালাপোড়ার কারণ ও সমাধান।moldar e jala pora cano hoi",
-      "channel": "Fit up now",
-      "views": 35937,
-      "subs": 526,
-      "ratio": 35.9,
-      "age_days": 495,
-      "seconds": 294,
+      "title": "Laal Laal Paka Paka Tomato ✨Dj Babai Remix 💿 Instagram Viral Dj Song ✨Dj Susovan Remix",
+      "channel": "DJ DEBASIS PRESENT ",
+      "views": 48906,
+      "subs": 9940,
+      "ratio": 4.9,
+      "age_days": 380,
+      "seconds": 181,
       "tags": []
      },
      {
-      "title": "রান্নায় আদা বেশি হলে করণীয়।।@recipesandblogsbytomachowd6224",
-      "channel": "Recipes by Toma",
-      "views": 57312,
-      "subs": 1880,
-      "ratio": 30.5,
-      "age_days": 1320,
-      "seconds": 34,
+      "title": "🍅 Laal Laal Paka Paka Tomato DJ Remix 🔊 | Picnic Special Hard Bass Dance Song | Viral DJ Mix 2026✓",
+      "channel": "\nMix Master Akash",
+      "views": 71188,
+      "subs": 19900,
+      "ratio": 3.6,
+      "age_days": 354,
+      "seconds": 186,
       "tags": [
-       "kitchen tips",
-       "rannar tips"
+       "laal laal paka paka tomato dj remix",
+       "tomato viral dj remix 2026",
+       "picnic dance remix song",
+       "matal dj remix song",
+       "laal laal tomato orchestra song",
+       "bangla dj remix song"
       ]
      },
      {
-      "title": "রান্নায় অতিরিক্ত ঝাল হয়ে গেলে কমানোর সহজ উপায় | rannay jhal komanor upay | bengali home cook",
-      "channel": "Bengali home cook ",
-      "views": 58540,
-      "subs": 4020,
-      "ratio": 14.6,
-      "age_days": 758,
-      "seconds": 142,
-      "tags": [
-       "রান্নার অতিরিক্ত ঝাল কমানোর সহজ ঘরোয়া উপায়",
-       "Bengali home cook",
-       "Bengali cooking",
-       "bangla ranna banna video",
-       "bangla recipes",
-       "cooking tips and tricks"
-      ]
-     },
-     {
-      "title": "মরিচের ঝালে হাত জ্বালা করছে? তাৎক্ষণিক কি করবেন জেনে রাখুন। প্রকৃতির রং",
-      "channel": "প্রকৃতির রং",
-      "views": 231388,
-      "subs": 21500,
-      "ratio": 10.8,
-      "age_days": 2074,
-      "seconds": 136,
-      "tags": [
-       "প্রকৃতির রং",
-       "Prokrritir rong",
-       "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
-       "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
-       "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
-       "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!"
-      ]
-     },
-     {
-      "title": "Chilli Hacks | মরিচ কাটার পর হাত জ্বললে করণীয় কি | Bangla Health Tips",
-      "channel": "NK Health Care",
-      "views": 235387,
-      "subs": 26600,
-      "ratio": 8.8,
-      "age_days": 1422,
-      "seconds": 97,
-      "tags": [
-       "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
-       "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
-       "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
-       "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!",
-       "মরিচের ঝালে হাত জ্বালা করছে",
-       "মরিচ ঝাল লাগে কেন"
-      ]
-     },
-     {
-      "title": "Burning Sensation in mouth and tongue: মুখের ভিতর তীব্র জ্বালা! কী করবেন?",
-      "channel": "ENT DOCTOR",
-      "views": 45353,
-      "subs": 8540,
-      "ratio": 5.3,
-      "age_days": 398,
-      "seconds": 450,
-      "tags": [
-       "oral health",
-       "burning mouth",
-       "oral cancer",
-       "mouth ulcer"
-      ]
+      "title": "Laal Laal Paka Paka Tomato New Dj Remix Orchestra+Pancharas 2026 #lofi10k ",
+      "channel": "lofi10k",
+      "views": 2345,
+      "subs": 912,
+      "ratio": 2.3,
+      "age_days": 351,
+      "seconds": 171,
+      "tags": []
      }
     ],
     "top_by_views": [
      {
-      "title": "পেট ব্যথা কমানোর ঘরোয়া উপায় | Stomach Pain Relief, Best Lines Bangla | Health Tips",
-      "channel": "Mitali's Food Hut",
-      "views": 478305,
-      "subs": 7490,
-      "ratio": 63.9,
-      "age_days": 1311,
-      "seconds": 93,
+      "title": "Bengali Folk Songs || Laal Laal Paka Paka Tomato || Bangla Lokgeeti || Sumitra Paul || RS Music",
+      "channel": "RDC Banglar Geeti",
+      "views": 537168,
+      "subs": 6170000,
+      "ratio": 0.1,
+      "age_days": 4379,
+      "seconds": 215,
       "tags": [
-       "টিপস",
-       "tips",
-       "tips bangla",
-       "বাংলা টিপস",
-       "health tips bangla",
-       "Best Lines Bangla"
+       "Folk Music (Musical Genre)",
+       "Polli Geeti",
+       "Bengali Folk Song",
+       "Bangla",
+       "gaan",
+       "bengali lok geet"
       ]
      },
      {
-      "title": "মুড়ি খেয়েই কমবে ওজন, বাড়বে না বয়স | Muri | Health Tips | Channel 24",
-      "channel": "Channel 24 Entertainment",
-      "views": 398384,
-      "subs": 2060000,
+      "title": "লাল লাল পাকা পাকা টমেটো - DJ Song | Lal Lal Paka Paka Tomato Remix | 2026 Hard Bass Mix | DJ DS MIX ",
+      "channel": "DJ DS MIX",
+      "views": 357038,
+      "subs": 264000,
+      "ratio": 1.4,
+      "age_days": 363,
+      "seconds": 188,
+      "tags": []
+     },
+     {
+      "title": "🍅 Laal Laal Paka Paka Tomato DJ Remix 🔊 | Picnic Special Hard Bass Dance Song | Viral DJ Mix 2026✓",
+      "channel": "\nMix Master Akash",
+      "views": 71188,
+      "subs": 19900,
+      "ratio": 3.6,
+      "age_days": 354,
+      "seconds": 186,
+      "tags": [
+       "laal laal paka paka tomato dj remix",
+       "tomato viral dj remix 2026",
+       "picnic dance remix song",
+       "matal dj remix song",
+       "laal laal tomato orchestra song",
+       "bangla dj remix song"
+      ]
+     },
+     {
+      "title": "লাল লাল পাকা পাকা টমেটো - Dj Gan | Lal Lal Paka Paka Tomato Remix | 2026 Bengali EDM Trance RemiX",
+      "channel": "Rajib Official IND",
+      "views": 64805,
+      "subs": 288000,
       "ratio": 0.2,
-      "age_days": 719,
-      "seconds": 96,
-      "tags": [
-       "jhal muri",
-       "jhal muri recipe",
-       "king of jhal muri",
-       "masala mix jhal muri",
-       "jhal muri vorta",
-       "tasty jhal muri"
-      ]
+      "age_days": 365,
+      "seconds": 218,
+      "tags": []
      },
      {
-      "title": "১টা উপায়ে ম্যাজিকের মত অতিরিক্ত ঝাল কমে যাবে || তরকারির ঝাল কমানোর উপায় || তরকারির লবন কমানোর উপায়",
-      "channel": "Ishi's Foodbook",
-      "views": 258513,
-      "subs": 6490,
-      "ratio": 39.8,
-      "age_days": 2231,
-      "seconds": 191,
-      "tags": [
-       "ঝাল কমানোর উপায়",
-       "লবন কমানোর উপায়",
-       "কিভাবে ঝাল কমাবেন",
-       "কিভাবে লবন কমাবেন",
-       "কুকিং টিপস",
-       "ইজি রেসিপি"
-      ]
-     },
-     {
-      "title": "Chilli Hacks | মরিচ কাটার পর হাত জ্বললে করণীয় কি | Bangla Health Tips",
-      "channel": "NK Health Care",
-      "views": 235387,
-      "subs": 26600,
-      "ratio": 8.8,
-      "age_days": 1422,
-      "seconds": 97,
-      "tags": [
-       "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
-       "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
-       "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
-       "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!",
-       "মরিচের ঝালে হাত জ্বালা করছে",
-       "মরিচ ঝাল লাগে কেন"
-      ]
-     },
-     {
-      "title": "মরিচের ঝালে হাত জ্বালা করছে? তাৎক্ষণিক কি করবেন জেনে রাখুন। প্রকৃতির রং",
-      "channel": "প্রকৃতির রং",
-      "views": 231388,
-      "subs": 21500,
-      "ratio": 10.8,
-      "age_days": 2074,
-      "seconds": 136,
-      "tags": [
-       "প্রকৃতির রং",
-       "Prokrritir rong",
-       "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
-       "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
-       "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
-       "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!"
-      ]
-     }
-    ]
-   }
-  },
-  "muri mieye gele": {
-   "suggest": [
-    {
-     "phrase": "muri recipe",
-     "score": 23.0
-    },
-    {
-     "phrase": "muri",
-     "score": 9.93
-    },
-    {
-     "phrase": "muri makha recipe",
-     "score": 8.33
-    },
-    {
-     "phrase": "muri masala recipe",
-     "score": 4.53
-    },
-    {
-     "phrase": "muri makha",
-     "score": 3.65
-    },
-    {
-     "phrase": "muri diye recipe",
-     "score": 0.65
-    },
-    {
-     "phrase": "muri ghugni chop",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 6072,
-    "share_shorts": 0.07,
-    "share_questions": 0.0,
-    "median_title_chars": 68,
-    "recurring_words": [
-     "rain",
-     "asmr"
-    ],
-    "common_tags": [
-     "rain sounds for sleeping",
-     "rain sounds",
-     "rain",
-     "heav rain",
-     "thunder storm",
-     "relaxing",
-     "chinese drama"
-    ],
-    "outliers": [
-     {
-      "title": "Solwara Vavine - Jnr Raepom",
-      "channel": "McKenna Geno",
-      "views": 3398372,
-      "subs": 22500,
-      "ratio": 151.0,
-      "age_days": 2874,
-      "seconds": 240,
-      "tags": [
-       "Central Music",
-       "PNG",
-       "Jnr Raepom"
-      ]
-     },
-     {
-      "title": "Full Video: Father and Twin Sons Help an Abandoned Elderly Woman in a Run-Down Hut in the Forest",
-      "channel": "Triệu Hoan TV",
-      "views": 112945,
-      "subs": 3100,
-      "ratio": 36.4,
-      "age_days": 7,
-      "seconds": 12764,
-      "tags": [
-       "Trieu Hoan TV",
-       "Trieu Hoan",
-       "father and twin sons",
-       "twin sons",
-       "helping elderly woman",
-       "abandoned elderly woman"
-      ]
-     },
-     {
-      "title": "Super heavy rain in rural Indonesia, suitable for those of you who have insomnia and tinnitus, ASMR",
-      "channel": "PIPIR IMAH RAIN",
-      "views": 61145,
-      "subs": 8060,
-      "ratio": 7.6,
-      "age_days": 602,
-      "seconds": 6445,
-      "tags": [
-       "Rain sounds for sleeping",
-       "Rain Sounds",
-       "Rain",
-       "heav rain",
-       "Thunder storm",
-       "relaxing"
-      ]
-     },
-     {
-      "title": "SALZBURG: The Most Magical Christmas Market in the World 🎄 The Opening & Tree Lighting Ceremony",
-      "channel": "Travel Walks and Tours",
-      "views": 12044,
-      "subs": 2290,
-      "ratio": 5.3,
-      "age_days": 20,
-      "seconds": 4442,
-      "tags": [
-       "salzburg christmas market",
-       "salzburg christmas market 2026",
-       "salzburg christkindlmarkt",
-       "salzburg christkindlmarkt 2026",
-       "austria christmas market",
-       "best christmas market in europe"
-      ]
-     },
-     {
-      "title": "伺候瘫痪婆婆8年，遗产却只分我一间破老宅，全家等着看我笑话！殊不知婆婆早在菜地埋下巨额家产，我转身成了富婆，贪心全家跪着求分钱",
-      "channel": "七曜剧场MaxDrama",
-      "views": 17288,
-      "subs": 6980,
-      "ratio": 2.5,
-      "age_days": 15,
-      "seconds": 6072,
-      "tags": [
-       "女频",
-       "女频短剧",
-       "甜宠",
-       "虐恋",
-       "意难平",
-       "破镜重圆"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Solwara Vavine - Jnr Raepom",
-      "channel": "McKenna Geno",
-      "views": 3398372,
-      "subs": 22500,
-      "ratio": 151.0,
-      "age_days": 2874,
-      "seconds": 240,
-      "tags": [
-       "Central Music",
-       "PNG",
-       "Jnr Raepom"
-      ]
-     },
-     {
-      "title": "Full Video: Father and Twin Sons Help an Abandoned Elderly Woman in a Run-Down Hut in the Forest",
-      "channel": "Triệu Hoan TV",
-      "views": 112945,
-      "subs": 3100,
-      "ratio": 36.4,
-      "age_days": 7,
-      "seconds": 12764,
-      "tags": [
-       "Trieu Hoan TV",
-       "Trieu Hoan",
-       "father and twin sons",
-       "twin sons",
-       "helping elderly woman",
-       "abandoned elderly woman"
-      ]
-     },
-     {
-      "title": "Super heavy rain in rural Indonesia, suitable for those of you who have insomnia and tinnitus, ASMR",
-      "channel": "PIPIR IMAH RAIN",
-      "views": 61145,
-      "subs": 8060,
-      "ratio": 7.6,
-      "age_days": 602,
-      "seconds": 6445,
-      "tags": [
-       "Rain sounds for sleeping",
-       "Rain Sounds",
-       "Rain",
-       "heav rain",
-       "Thunder storm",
-       "relaxing"
-      ]
-     },
-     {
-      "title": "The Insane Story of the Richest Man in America | Howard Hughes",
-      "channel": "Evan Carmichael",
-      "views": 31120,
-      "subs": 4690000,
-      "ratio": 0.0,
-      "age_days": 5,
-      "seconds": 3053,
-      "tags": [
-       "entrepreneur",
-       "yt:cc=on",
-       "evancarmichael"
-      ]
-     },
-     {
-      "title": "伺候瘫痪婆婆8年，遗产却只分我一间破老宅，全家等着看我笑话！殊不知婆婆早在菜地埋下巨额家产，我转身成了富婆，贪心全家跪着求分钱",
-      "channel": "七曜剧场MaxDrama",
-      "views": 17288,
-      "subs": 6980,
-      "ratio": 2.5,
-      "age_days": 15,
-      "seconds": 6072,
-      "tags": [
-       "女频",
-       "女频短剧",
-       "甜宠",
-       "虐恋",
-       "意难平",
-       "破镜重圆"
-      ]
+      "title": "Laal Laal Paka Paka Tomato ✨Dj Babai Remix 💿 Instagram Viral Dj Song ✨Dj Susovan Remix",
+      "channel": "DJ DEBASIS PRESENT ",
+      "views": 48906,
+      "subs": 9940,
+      "ratio": 4.9,
+      "age_days": 380,
+      "seconds": 181,
+      "tags": []
      }
     ]
    }
