@@ -1,0 +1,227 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "length": 100,
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Thakuma",
+   "tag": "THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles"
+  },
+  {
+   "name": "Tuni",
+   "tag": "TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi"
+  }
+ ],
+ "ambient": true,
+ "music": false,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Wide shot, vertical 9:16 composition, of a foggy winter evening in a Bengal village: a thatched mud house, a lantern on the veranda, smoke from the kitchen; THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles sits on a mat shelling a heap of fresh green peas pods into a brass bowl while TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi helps. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Winter evening. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. The camera drifts toward the veranda as fog rolls over the fields and the lantern glows. One calm continuous movement. Sound: crickets, a distant conch shell. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "শীত এলেই বাংলার ঘরে ঘরে কড়াইশুঁটির কচুরি। আজ ঠাকুমার রান্নাঘরে শিখুন মাপ মতো ফুলকো কচুরি, প্রথম থেকে শেষ পর্যন্ত।",
+   "label": "কড়াইশুঁটির কচুরি",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Close-up, vertical 9:16 composition, of the hands of TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi shelling bright green peas into a brass bowl, beside three green chillies and a small piece of fresh ginger on a banana leaf, lantern light. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Shelling peas. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. TUNI pops a pod open and the bright green peas roll into the bowl. One short action. Sound: pods snapping, crickets. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "দেড়শো গ্রাম টাটকা কড়াইশুঁটি ছাড়িয়ে নিন। সঙ্গে তিনটে কাঁচা লঙ্কা আর এক ইঞ্চি আদা। এই দিয়েই হবে পুর।",
+   "label": "পুরের উপকরণ",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. High-angle shot, vertical 9:16 composition, looking down at THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles kneading a soft white dough of maida flour, salt, sugar and oil with warm water in a wide brass bowl on the kitchen floor. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — The dough. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. THAKUMA folds and presses the soft dough with her palms until it is smooth, then covers it with a cloth. One continuous action. Sound: soft kneading, a low fire crackle. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "দেড়শো গ্রাম ময়দায় নুন, দেড় চা চামচ চিনি আর এক টেবিল চামচ তেল মাখুন। পঁচাত্তর গ্রাম কুসুম গরম জলে নরম করে ঠেসে, ঢেকে রাখুন।",
+   "label": "ময়দা মাখা",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Medium shot, vertical 9:16 composition, of THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles grinding green peas, green chillies and ginger into a coarse green paste on a traditional flat grinding stone (shil-nora). Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Grinding. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. THAKUMA rolls the stone pestle back and forth and the peas turn into a coarse green paste. One continuous action. Sound: stone grinding on stone. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "শিলে কড়াইশুঁটি, লঙ্কা আর আদা আধবাটা করে নিন। একদম মিহি নয়, একটু দানা দানা থাকলে পুরের স্বাদ আরও ভালো হয়।",
+   "label": "শিলে বাটা",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition, from behind TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi watching THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles stir the green pea paste with a pinch of asafoetida and cumin seeds in a little oil in a black iron kadai on a low fire on a clay chulha. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Cooking the filling. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. THAKUMA stirs the green paste in the kadai until it turns drier and leaves the sides; TUNI watches from a safe distance. One continuous stirring motion. Sound: gentle sizzling. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "এক চামচ তেলে এক চিমটে হিং আর আধ চা চামচ জিরে দিন। বাটা কড়াইশুঁটি, নুন, এক চিমটে চিনি দিয়ে কম আঁচে নাড়ুন, যতক্ষণ না শুকনো হয়।",
+   "label": "পুর রান্না",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Close-up, vertical 9:16 composition, of the hands of TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi rolling small green balls of cooled pea filling, beside a row of eight smooth white dough balls on a brass plate. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Filling balls. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. TUNI rolls a green ball between her palms and sets it beside the dough balls. One short action. Sound: soft rolling, crickets outside. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "পুর ঠান্ডা হলে ছোট ছোট গুলি করুন। ময়দার আটটা লেচি কাটুন। প্রতিটা লেচির ভেতর একটা পুরের গুলি ভরে মুখটা ভালো করে বন্ধ করুন।",
+   "label": "পুর ভরা",
+   "seconds": 10,
+   "transition": "zoom"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Medium shot, vertical 9:16 composition, of THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles gently rolling a stuffed dough ball into a small round on a wooden rolling board (chaki) with a rolling pin (belun), a few rolled kochuris waiting on a plate. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Rolling. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. THAKUMA rolls lightly, turning the round, and the green filling shows faintly through without breaking. One continuous gentle action. Sound: the soft rolling pin. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "বেলুন দিয়ে আলতো হাতে ছোট গোল করে বেলুন। জোরে চাপ দেবেন না, নইলে পুর ফেটে বেরিয়ে আসবে।",
+   "label": "আলতো বেলা",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Extreme close-up, vertical 9:16 composition, of a round kochuri puffing up like a balloon in hot oil in a black iron kadai, turning pale creamy golden, small even bubbles around it, inside a village kitchen by a clay chulha. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Puffing. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. The kochuri slowly swells and rises in the oil and is turned once with a slotted spoon, pale golden on both sides. Only the food and oil move. Sound: a steady gentle sizzle. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "মাঝারি আঁচে গরম তেলে ভাজুন। দুপিঠ ফুলে উঠে হালকা সোনালি হলেই তুলে নিন। বেশি লাল করবেন না, তাহলে শক্ত হয়ে যাবে।",
+   "label": "ফুলকো কচুরি",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Low-angle shot, vertical 9:16 composition, of TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi breaking open a puffed golden kochuri with green filling and steam rising, a brass plate with more kochuris and a bowl of potato curry (aloor dom) in front of her, THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles smiling behind. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — The first bite. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. TUNI tears the kochuri open, steam rises from the green filling, and she grins at THAKUMA. One short happy action. Sound: a soft crackle, laughter. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ভাঙলেই ভেতরে সবুজ পুর আর গরম ধোঁয়া! আলুর দম বা ছোলার ডালের সঙ্গে জমে যায়। আপনার বাড়িতে কচুরি কীসের সঙ্গে খান? কমেন্টে লিখুন।",
+   "label": "গরম কচুরি",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Wide shot, vertical 9:16 composition, of the foggy winter village at night: THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles and TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi sitting on the lantern-lit veranda of the thatched mud house with plates of kochuri, fireflies, moonlight on the pond and palm trees. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Goodnight. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. The camera pulls back slowly as the lantern flickers and fog drifts over the pond. One calm continuous movement. Sound: crickets, a soft night breeze. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন। কাল ঠাকুমার রান্নাঘরে আবার নতুন রান্না, নতুন কৌশল।",
+   "label": "কাল আবার",
+   "seconds": 10
+  }
+ ],
+ "title": "Rupkothar Rannaghor sample B - koraishutir kochuri",
+ "recipe": {
+  "title": "Koraishutir Kochuri",
+  "description": "Bengali deep-fried flatbread stuffed with spiced green peas, a winter favourite.",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 30,
+  "cook_min": 30,
+  "ingredients": [
+   {
+    "name": "maida flour",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "name": "salt",
+    "qty": 1,
+    "unit": "tsp",
+    "note": "about 3 g in the dough, plus a pinch in the filling"
+   },
+   {
+    "name": "sugar",
+    "qty": 1.5,
+    "unit": "tsp",
+    "note": "about 7 g in the dough, plus a pinch in the filling"
+   },
+   {
+    "name": "oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "note": "about 15 g in the dough, 1 tsp for the filling, plus oil for frying"
+   },
+   {
+    "name": "warm water",
+    "qty": 75,
+    "unit": "ml"
+   },
+   {
+    "name": "green peas",
+    "qty": 150,
+    "unit": "g",
+    "note": "fresh, shelled"
+   },
+   {
+    "name": "green chillies",
+    "qty": 3,
+    "unit": "pieces"
+   },
+   {
+    "name": "ginger",
+    "qty": 1,
+    "unit": "piece",
+    "note": "about 1 inch"
+   },
+   {
+    "name": "asafoetida",
+    "qty": 1,
+    "unit": "pinch"
+   },
+   {
+    "name": "cumin seeds",
+    "qty": 0.5,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Rub the maida flour with the salt, sugar and oil, then knead with the warm water into a soft dough; cover and rest it.",
+    "ingredients": [
+     "maida flour",
+     "salt",
+     "sugar",
+     "oil",
+     "warm water"
+    ]
+   },
+   {
+    "text": "Grind the green peas, green chillies and ginger to a coarse paste.",
+    "ingredients": [
+     "green peas",
+     "green chillies",
+     "ginger"
+    ]
+   },
+   {
+    "text": "Heat a teaspoon of oil, add the asafoetida and cumin seeds, then the pea paste with a pinch of salt and sugar; stir until dry and it leaves the pan.",
+    "heat": "low",
+    "minutes": 10,
+    "ingredients": [
+     "asafoetida",
+     "cumin seeds"
+    ]
+   },
+   {
+    "text": "Cool the filling and roll it into 8 small balls; divide the dough into 8 balls."
+   },
+   {
+    "text": "Stuff each dough ball with a filling ball, seal well and roll gently into a small round."
+   },
+   {
+    "text": "Deep fry in hot oil on medium heat, turning once, until puffed and pale golden on both sides.",
+    "heat": "medium",
+    "minutes": 2
+   },
+   {
+    "text": "Drain and serve hot with aloor dom or cholar dal."
+   }
+  ],
+  "serving": "Serve hot with aloor dom or cholar dal.",
+  "storage": "Best eaten fresh and hot."
+ },
+ "upload": {
+  "title": "কড়াইশুঁটির কচুরি, মাপ সহ | Rupkothar Rannaghor",
+  "description": "SAMPLE",
+  "tags": [
+   "koraishutir kochuri recipe",
+   "koraishutir kochuri bengali",
+   "motorshutir kochuri",
+   "bengali winter recipe",
+   "kochuri recipe bangla"
+  ]
+ },
+ "notes": "SAMPLE B for the owner's approval (12 Dec 2026), not posted. Recipe: Koraishutir Kochuri. Quantities PARTIALLY VERIFIED (search-result snippets only; bongeats.com: 150 g maida, 3 g salt, 7 g sugar, 15 g oil, 75 g warm water, 150 g green peas, 3 green chillies; ginger, asafoetida pinch and cumin from other recipe snippets: spicingyourlife, gayathriscookspot, sanjeevkapoor, another listing 300 g peas, 1 inch ginger, 1 pinch asafoetida, 1/2 tsp cumin). Method PARTIALLY VERIFIED (snippets: deep fry on medium flame both sides till puffed; remove when pale creamish golden). Recipe pages could not be opened from this session (host blocked), so nothing is VERIFIED. Dough rest time not stated in the sources: narration says only 'cover it'. Frying done by Thakuma; Tuni stays away from hot oil."
+}

@@ -1,0 +1,117 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "length": 100,
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Thakuma",
+   "tag": "THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles"
+  },
+  {
+   "name": "Tuni",
+   "tag": "TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi"
+  }
+ ],
+ "ambient": true,
+ "music": false,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Wide shot, vertical 9:16 composition, of a misty winter morning in a Bengal village: a thatched mud house with a swept courtyard, a pond with ducks, banana trees and golden paddy stubble; THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles sits on the veranda with a brass plate while TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi runs in across the courtyard holding a cloth bag of puffed rice. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Village morning. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. The camera drifts toward the house while the mist lifts, ducks paddle and TUNI runs across the courtyard. One calm continuous movement. Sound: birds, ducks far away, a distant cycle bell. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ঠাকুমার রান্নাঘরে আজ ভাজার তিনটে কৌশল, যা অনেকেই জানেন না। মিইয়ে যাওয়া মুড়ি, কালো হয়ে যাওয়া বেগুন, আর তেলে ছিটকোনো মাছ।",
+   "label": "ঠাকুমার রান্নাঘর",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Medium shot, vertical 9:16 composition, of TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi inside the kitchen holding up a handful of soft puffed rice that bends limply, a sad face, an open tin of puffed rice beside her. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Soggy muri. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. TUNI squeezes the soft puffed rice and it bends instead of crunching; she frowns at it. One short action. Sound: a soft disappointed hum, birds outside. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "টুনির মুড়ি মিইয়ে গেছে, একদম নরম। কেন? মুড়ি বাতাসের জলীয় বাষ্প টেনে নেয়। ফেলে দেবে? না, ঠাকুমার কাছে উপায় আছে।",
+   "label": "মিইয়ে যাওয়া মুড়ি",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. High-angle shot, vertical 9:16 composition, looking down into a black iron kadai on a clay chulha stove with a low fire, THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles stirring puffed rice with a flat wooden spatula, the dry pan with no oil. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Dry roasting. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. THAKUMA keeps stirring the puffed rice in the dry kadai over a low fire; a faint wisp of steam rises. One continuous stirring motion. Sound: dry rice rustling, a low fire crackle. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "শুকনো লোহার কড়াইয়ে, তেল ছাড়া, কম আঁচে দু তিন মিনিট মুড়ি নাড়ুন। গরমে জল বেরিয়ে যায়, আর ঠান্ডা হলে মুড়ি আবার মুচমুচে।",
+   "label": "শুকনো কড়াইয়ে ভাজা",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Close-up, vertical 9:16 composition, of the hands of TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi pouring crisp puffed rice from a brass plate into a round tin box, and the tight lid waiting beside it on the kitchen floor. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Airtight tin. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. TUNI tips the crisp puffed rice into the tin and presses the lid on firmly. One smooth action. Sound: crisp rice pouring, a tin lid clicking shut. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ঠান্ডা হলে মুড়ি রাখুন মুখবন্ধ টিনের কৌটোয়। বাতাস না ঢুকলে মুড়ি থাকে মুচমুচে। এবার দ্বিতীয় কৌশল, বেগুন ভাজার আগে।",
+   "label": "মুখবন্ধ কৌটো",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Medium shot, vertical 9:16 composition, of THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles sitting on a low wooden stool cutting a big purple brinjal into round slices on a traditional bonti blade, a few older slices on a plate already turning brown. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Brinjal browns. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. THAKUMA slices the brinjal; on the plate the first slices slowly darken to brown. One short action. Sound: the soft slice of the blade, birds outside. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "কাটা বেগুন একটু রেখে দিলেই কালচে হয়ে যায়। কারণ বেগুনের কাটা জায়গা বাতাসের অক্সিজেন পেলেই রং বদলাতে শুরু করে।",
+   "label": "কালচে বেগুন",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition, from behind THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles as TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi slips fresh white brinjal slices into a brass bowl of lightly salted water, the slices staying pale under the water. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Salt water. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. TUNI drops the white slices one by one into the bowl of salted water; they sink and stay pale. One continuous action. Sound: soft plops of water. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "তাই বেগুন কেটেই নুন জলে ডুবিয়ে রাখুন। জল বেগুনকে বাতাস থেকে আড়াল করে, রং থাকে সাদা। ভাজার আগে কাপড়ে মুছে নিন।",
+   "label": "নুন জলে বেগুন",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Close-up, vertical 9:16 composition, of the hands of THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles pressing pieces of rohu fish rubbed with salt and turmeric between the folds of a clean checked cotton gamchha towel to dry them. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Dry the fish. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. THAKUMA presses the cloth firmly over the yellow fish pieces and lifts it, the fish now dry. One short action. Sound: cloth patting, birds outside. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "তৃতীয় কৌশল, মাছ ভাজা। নুন হলুদ মাখানো মাছ পরিষ্কার গামছায় চেপে শুকিয়ে নিন। ভেজা মাছ গরম তেলে পড়লেই তেল ছিটকোয়।",
+   "label": "মাছ শুকিয়ে নিন",
+   "seconds": 10,
+   "transition": "zoom"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Extreme close-up, vertical 9:16 composition, of dry yellow rohu fish pieces frying calmly in mustard oil in a black iron kadai, the oil bubbling gently without spatter, the fish turning golden at the edges, inside a village kitchen by a clay chulha. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Calm frying. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. The fish sizzles gently, small even bubbles, no spatter, the edges turning golden. Only the food and oil move. Sound: a gentle steady sizzle. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ভেজা মাছের জল গরম তেলে বাষ্প হয়ে ফেটে তেল ছেটায়, মাছও কড়াইয়ে লেগে যায়। শুকনো মাছ তাই সোনালি হয়, ভাঙে না।",
+   "label": "সোনালি মাছ ভাজা",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Low-angle shot, vertical 9:16 composition, of TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi sitting on a mat on the kitchen floor holding up a crisp golden fried fish piece and grinning, a brass plate with white rice, golden fried brinjal slices and a bowl of crisp puffed rice in front of her, THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles smiling behind. Indoors only: inside a mud-walled village kitchen with a clay chulha stove, a small wooden window, brass and steel pots on a wooden shelf. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — The reward. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. TUNI lifts the fish fry proudly and THAKUMA laughs softly behind her. One short happy action. Sound: a crunchy bite, soft laughter. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "দেখুন, মুচমুচে মুড়ি, সাদা বেগুন ভাজা, আর সোনালি মাছ ভাজা। এই তিনটের মধ্যে কোন কৌশলটা আপনি আগে জানতেন না? কমেন্টে লিখুন।",
+   "label": "তিন কৌশল",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Wide shot, vertical 9:16 composition, of the village at golden winter sunset: THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles and TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi sitting on the veranda of the thatched mud house, thin smoke rising from the kitchen, paddy fields and palm trees glowing orange behind. Warm natural light, rich painterly detail, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Sunset. Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16. Motion starts on the very first frame. The camera pulls back slowly as smoke curls up and birds fly home over the fields. One calm continuous movement. Sound: evening birds, a conch shell far away. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন। কাল ঠাকুমার রান্নাঘরে আবার নতুন কৌশল, নতুন রান্না।",
+   "label": "কাল আবার",
+   "seconds": 10
+  }
+ ],
+ "title": "Rupkothar Rannaghor sample A - three frying hacks",
+ "upload": {
+  "title": "মুড়ি, বেগুন, মাছ ভাজার ৩টি কৌশল | Rupkothar Rannaghor",
+  "description": "SAMPLE",
+  "tags": [
+   "muri crispy korar upay",
+   "begun kalo hoye jay keno",
+   "mach bhaja tel chite",
+   "bengali kitchen tips",
+   "ranna tips bangla"
+  ]
+ },
+ "notes": "SAMPLE A for the owner's approval (12 Dec 2026), not posted. New look: hand-painted gouache 1990s Bengal village (not StorySutra's anime watercolour). Hacks (rule 4): 1 soggy muri: dry-roast in a dry pan on low heat 2-3 min, cool, airtight tin: PARTIALLY VERIFIED (search results: girlandthekitchen.com, wikipedia Puffed rice result, several crispy-rice guides; low heat, keep stirring, crisps as it cools, airtight, no fridge); why: hygroscopic foods take up moisture from moist air: VERIFIED in principle (en.wikipedia.org/wiki/Hygroscopy opened 12 Dec 2026; the page names salt and sugar, not snacks). Saves: food waste. 2 cut brinjal browns; keep slices in salt water: why VERIFIED (en.wikipedia.org/wiki/Food_browning opened 12 Dec 2026: enzymatic browning requires oxygen; dipping into salt or sugar solutions keeps the food away from direct contact with oxygen); brinjal itself not named on the page. Saves: looks and waste. 3 pat fish dry before frying: water turns to steam in hot oil, spatters and makes fish stick: PARTIALLY VERIFIED (search results: chowhound, foodrepublic, reluctantgourmet, tastingtable; Deep frying page opened: hot oil heats the water in food, steaming it). Saves: burns, broken fish. Commonness: none on the too-common list."
+}
