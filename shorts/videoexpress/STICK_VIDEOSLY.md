@@ -22,6 +22,11 @@ The run ends with `BLOCKED ... probe`/no-video messages only for probe jobs; a c
 4. Quality gate: download the mp4 (`downloadUrl`), look at frames across the film and the audio level, say honestly what is wrong (a wrong picture can be swapped with `videosly_edit_video` or the clip remade).
 
 ## 4. Post (Videosly posts to the connected YouTube channels: `videosly_list_channels`)
+
+**YouTube-scheduled, not Videosly-held** (owner, 12 Dec 2026): post with `videosly_post_video` **now** (no `scheduledAt`) with `privacy` "private", so the video is on YouTube straight away.
+Then, as soon as `videosly_list_posts` shows its `platformPostUrl`, set YouTube's own scheduled release at the chosen slot: dispatch `video-meta.yml` with the channel key (`main` for CuriousLoop, `storybook` for StorySutra), the video id and `meta_json` `{"publishAt": "<slot in RFC 3339 UTC>"}`.
+The video then shows in YouTube Studio as "Scheduled" and goes public by itself. This needs the channel's "manage" permission (StorySutra has it since 11 Dec 2026; CuriousLoop needs one more sign-in, see `python -m shorts.ytauth banner`). Review-gated topics stay private and get no publishAt.
+The older text below about `scheduledAt` describes the previous way.
 `videosly_post_video` with the channel (CuriousLoop for explainers, StorySutra for stories), `title`, `description`, `tags`, `aiGenerated` true (the synthetic-content label, never off), `scheduledAt` at a free release slot (`python3 -m shorts.schedule slots`; spaced releases, rule 33), `privacy` public, **private for review-gated topics** (rules 36 and 38: health, food, finance, law, civics, religion and culture).
 **Limit: 2 YouTube posts a day per channel through Videosly.** A third educational video the same day uses the fallback pipeline (own narrator, `publish` true), still in stick-figure style, or waits for tomorrow.
 The Videosly posts are not in `data/upload_slots.json`: check `python3 -m shorts.schedule slots` and what Videosly already scheduled (`videosly_list_posts`) before choosing a slot.
