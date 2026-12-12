@@ -1,1206 +1,1389 @@
 {
- "generated": "2026-12-12T00:16:35+00:00",
+ "generated": "2026-12-12T16:28:06+00:00",
  "queries": {
-  "achar me fungus kyu lagta hai": {
+  "kochuri recipe bangla": {
    "suggest": [
     {
-     "phrase": "achar me fafund lag jaye to kya kare",
-     "score": 22.0
+     "phrase": "kochuri recipe",
+     "score": 9.48
     },
     {
-     "phrase": "achar mein fungus kyon lagta hai",
-     "score": 9.33
+     "phrase": "kochuri",
+     "score": 5.36
     },
     {
-     "phrase": "achar me fungus lag jaye to kya kare",
-     "score": 9.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 382,
-    "share_shorts": 0.0,
-    "share_questions": 0.13,
-    "median_title_chars": 95,
-    "recurring_words": [
-     "pickle",
-     "achar",
-     "fafundi",
-     "fungus"
-    ],
-    "common_tags": [
-     "फफूंदी लगे अचार को कैसे ठीक करें",
-     "how to fix spoiled pickles",
-     "achar ko kharab hone se bachane ke tarike",
-     "achar me fungus",
-     "achar ko sadne se bachae",
-     "how to preserve pickle",
-     "aam ka achar"
-    ],
-    "outliers": [
-     {
-      "title": "आम के आचार को खराब होने से बचाने का तरीके, फफूंद से बचाने  के उपाय meethi Aam ki Launji, mitha achar",
-      "channel": "CookingExam",
-      "views": 469990,
-      "subs": 28100,
-      "ratio": 16.7,
-      "age_days": 2344,
-      "seconds": 462,
-      "tags": [
-       "aam ka achar",
-       "aam ka mitha achar",
-       "achar ko kharab hone se bachane ke tarike",
-       "achar me fafund",
-       "achar me fungus",
-       "achar ko sadne se bachae"
-      ]
-     },
-     {
-      "title": "फफूंदी लगे अचार को 2 मिनटमें ठीक करने का उपाय 💯अचार फिर कभी खराब नहीं होगा/How to fix moldy pickles",
-      "channel": "Vandana Ki Rasoi",
-      "views": 97958,
-      "subs": 24800,
-      "ratio": 3.9,
-      "age_days": 923,
-      "seconds": 422,
-      "tags": [
-       "Vandana Ki Rasoi",
-       "How to make",
-       "cookin",
-       "kaise bnaye",
-       "achar ko kharab hone se bachane ke tarike, achar me fafund, achar me fungus, achar ko sadne se bachae, aam ki launji, aam ki mithi chatni, mango pickle, how to preserve pickle, tips to preserve pickles, easy remedies to save pickle-tips to preserve pickles, mango pickle recipe - tips to preserve it longer, achar ko kharab hone se kaise bachaye, achar kharab ho jaye to kya kare, achar ko kaharab hone se kaise bachaye"
-      ]
-     },
-     {
-      "title": "How to fix out fongus on pickle | Save Pickle | Humera Shafqat Vlogs",
-      "channel": "Humera Shafqat Vlogs",
-      "views": 3624,
-      "subs": 316,
-      "ratio": 3.6,
-      "age_days": 657,
-      "seconds": 130,
-      "tags": []
-     },
-     {
-      "title": "2 मिनट में फफूंदी लगे आचार को ठीक करने का उपाय जिसके बाद आचार सालों साल खराब नहीं होगा ",
-      "channel": "Maurya's Village Kitchen",
-      "views": 12418,
-      "subs": 3960,
-      "ratio": 3.1,
-      "age_days": 164,
-      "seconds": 252,
-      "tags": [
-       "खराब हुए अचार को कैसे ठीक करे",
-       "फफूंदी लगे अचार को कैसे ठीक करें",
-       "फंगलस लगे अचार को कैसे ठीक करे",
-       "how to fix spoiled pickles",
-       "achar ki fafundi kaise thik karen",
-       "kharab achar ko thikkaren"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "2 मिनट में फफूंदी लगे आचार को💯 ठीक करने का उपाय जिसके बाद आचार सालों साल खराब नहीं होगा| pickle",
-      "channel": "Kitchen Magic by Vanisha",
-      "views": 914945,
-      "subs": 748000,
-      "ratio": 1.2,
-      "age_days": 1561,
-      "seconds": 492,
-      "tags": [
-       "achar ko kharab hone se bachane ke tarike",
-       "achar me fungus",
-       "achar ko sadne se bachae",
-       "how to preserve pickle",
-       "achar kharab ho jaye to kya kare",
-       "achar ko kaharab hone se kaise bachaye"
-      ]
-     },
-     {
-      "title": "अचार को खराब होने और फफूंद से बचाने के उपाय | How to preserve pickle for long time",
-      "channel": "Cook with Usha",
-      "views": 617660,
-      "subs": 331000,
-      "ratio": 1.9,
-      "age_days": 1650,
-      "seconds": 336,
-      "tags": [
-       "mango pickle",
-       "how to preserve pickle",
-       "how to pickle peppers",
-       "tips to preserve pickles",
-       "easy remedies to save pickle -tips to preserve pickles",
-       "lemon pickle"
-      ]
-     },
-     {
-      "title": "आम के आचार को खराब होने से बचाने का तरीके, फफूंद से बचाने  के उपाय meethi Aam ki Launji, mitha achar",
-      "channel": "CookingExam",
-      "views": 469990,
-      "subs": 28100,
-      "ratio": 16.7,
-      "age_days": 2344,
-      "seconds": 462,
-      "tags": [
-       "aam ka achar",
-       "aam ka mitha achar",
-       "achar ko kharab hone se bachane ke tarike",
-       "achar me fafund",
-       "achar me fungus",
-       "achar ko sadne se bachae"
-      ]
-     },
-     {
-      "title": "फफूंदी लगे अचार को 2 मिनटमें ठीक करने का उपाय 💯अचार फिर कभी खराब नहीं होगा/How to fix moldy pickles",
-      "channel": "Vandana Ki Rasoi",
-      "views": 97958,
-      "subs": 24800,
-      "ratio": 3.9,
-      "age_days": 923,
-      "seconds": 422,
-      "tags": [
-       "Vandana Ki Rasoi",
-       "How to make",
-       "cookin",
-       "kaise bnaye",
-       "achar ko kharab hone se bachane ke tarike, achar me fafund, achar me fungus, achar ko sadne se bachae, aam ki launji, aam ki mithi chatni, mango pickle, how to preserve pickle, tips to preserve pickles, easy remedies to save pickle-tips to preserve pickles, mango pickle recipe - tips to preserve it longer, achar ko kharab hone se kaise bachaye, achar kharab ho jaye to kya kare, achar ko kaharab hone se kaise bachaye"
-      ]
-     },
-     {
-      "title": "🤮फफूंद लगे आम के अचार को कैसे ठीक करें?|Aam Ka Achar Kharab Ho Jaye To Kaise Theek Karen|",
-      "channel": "Bhojpuri Recipe",
-      "views": 27513,
-      "subs": 35300,
-      "ratio": 0.8,
-      "age_days": 541,
-      "seconds": 517,
-      "tags": [
-       "bhojpuri recipe",
-       "bhojpuri sakhi recipe",
-       "#bhojpurirecipe",
-       "Khana banane ki recipe",
-       "aam ke achar me fafund lag jaye to kaise theek karen",
-       "aam ka achar kharab hone lage to kaise theek karen"
-      ]
-     }
-    ]
-   }
-  },
-  "gud ko kaise store kare": {
-   "suggest": [
-    {
-     "phrase": "gud ko store kaise kare",
-     "score": 15.5
+     "phrase": "kochuri recipe bangla niramish",
+     "score": 1.5
     },
     {
-     "phrase": "gud ko store karne ka tarika",
-     "score": 15.31
+     "phrase": "macher kochuri recipe in bangla",
+     "score": 1.5
     },
     {
-     "phrase": "gud ko kaise store karen",
-     "score": 4.0
+     "phrase": "dal kachori recipe bangla",
+     "score": 1.25
     },
     {
-     "phrase": "gud kaise store karen",
-     "score": 0.33
+     "phrase": "chatur kochuri recipe bangla",
+     "score": 1.17
     },
     {
-     "phrase": "gud ko fridge mein kaise store karen",
-     "score": 0.25
+     "phrase": "koraishutir kochuri recipe bangla",
+     "score": 1.12
     },
     {
-     "phrase": "garmi mein gud ko kaise store karen",
-     "score": 0.2
+     "phrase": "alur kochuri recipe bangla",
+     "score": 1.11
     },
     {
-     "phrase": "gud ko lambe samay tak kaise store karen",
-     "score": 0.17
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 249,
-    "share_shorts": 0.07,
-    "share_questions": 0.13,
-    "median_title_chars": 84,
-    "recurring_words": [
-     "jaggery",
-     "store",
-     "kitchen",
-     "time"
-    ],
-    "common_tags": [],
-    "outliers": [
-     {
-      "title": "how to store gud(jeggery)गुड़ को सालभर कैसे स्टोर करे ताकि वो खराब नाहो रहेfresh|Aapke GharKiKitchen",
-      "channel": "Aapke Ghar Ki kitchen",
-      "views": 31297,
-      "subs": 834,
-      "ratio": 31.3,
-      "age_days": 1005,
-      "seconds": 294,
-      "tags": [
-       "Gud",
-       "jeggery",
-       "how to store gud(jeggery)गुड़ को सालभर कैसे स्टोर करे ताकि वो खराब ना हो रहे fresh",
-       "गुड़ को खराब होने से बचाने का उपाय"
-      ]
-     },
-     {
-      "title": "वर्षभर गुळ कसा साठवावा? वर्षभर ठेवला तरीही गुळाला ना बुरशी,ना आंबटपणा/How to Store Jaggery for 1year",
-      "channel": "Swad Katta ",
-      "views": 69366,
-      "subs": 10500,
-      "ratio": 6.6,
-      "age_days": 1345,
-      "seconds": 381,
-      "tags": []
-     },
-     {
-      "title": "गुड़ को लंबे समय तक स्टोर करने का बेहद आसान तरीका।how to store jaggery",
-      "channel": "Smart_Life_A2Z",
-      "views": 78000,
-      "subs": 15200,
-      "ratio": 5.1,
-      "age_days": 2015,
-      "seconds": 96,
-      "tags": [
-       "bangla minecraft",
-       "bangla minecraft video",
-       "bangladeshi minecraft",
-       "diy projects",
-       "golden craft",
-       "golden craft season 3"
-      ]
-     },
-     {
-      "title": "मानसून में गीला हुआ गुड़ कैसे ठीक करें | gud gila ho jaye to kya kare | store jaggery",
-      "channel": "Technical Dadi",
-      "views": 54020,
-      "subs": 17100,
-      "ratio": 3.2,
-      "age_days": 1570,
-      "seconds": 135,
-      "tags": [
-       "Gud ko nami se kaise bachaye",
-       "Gud ko thik karne ka tarika",
-       "Gud thek kaise karen",
-       "Gud thek karne ka gharelu upay",
-       "chemical free gurh",
-       "gurh bachayen"
-      ]
-     },
-     {
-      "title": "kharab gud ko kaise theek karen | गुड़ की फफूँद मिटायें | खराब हो चुके गुड को सही कैसे करें",
-      "channel": "Technical Dadi",
-      "views": 44645,
-      "subs": 17100,
-      "ratio": 2.6,
-      "age_days": 1544,
-      "seconds": 534,
-      "tags": [
-       "खराब हो चुके गुड को सही कैसे करें, खराब गुड़ को आसानी से gud(jaggery) taja kaise rak rakhen गुड़ को कैसे ख़राब होने से बचायेँ, How to preserve jaggery or gurh, how to store jaggery, फफूद लगें गुड को ताजा, क्या पुराने गुड़ मे फ़फूद लगी है तो चलिये एकदम ताज़ा कर देते हैं, waste jagery ko fresh banana, method to preserve jaggery, preservative free jaggery, store jaggery, keep kaggery safe, how to preserve jaggery, gurh ko kaise bachayein, gurh sadne se bachayen, gurh bachayen"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "गुड़ खराब होने से कैसे बचाएं, गुड़ को स्टोर करने का सही तरीका |Boldsky*Health",
-      "channel": "Boldsky",
-      "views": 88474,
-      "subs": 7210000,
-      "ratio": 0.0,
-      "age_days": 1489,
-      "seconds": 152,
-      "tags": [
-       "boldsky",
-       "gud khrab hona",
-       "gud khrab hone ke lakshan",
-       "gud khrab hone se kaise bachaye",
-       "gud khrab hone se kaise bachaye hindi me",
-       "gud khrab ya sahi kaise pehchane"
-      ]
-     },
-     {
-      "title": "How to Store Jaggery for long time |4 Methodsگڑکولمبےعرصےتک آسانی سے تازہ رکھیں",
-      "channel": "Easy Cooking Plus ",
-      "views": 79631,
-      "subs": 113000,
-      "ratio": 0.7,
-      "age_days": 1734,
-      "seconds": 308,
-      "tags": [
-       "how to store jaggery",
-       "store jaggery",
-       "how to preserve jaggery",
-       "how to make jaggery syrup",
-       "how to store jaggery syrup",
-       "how to store jaggery powder"
-      ]
-     },
-     {
-      "title": "गुड़ को लंबे समय तक स्टोर करने का बेहद आसान तरीका।how to store jaggery",
-      "channel": "Smart_Life_A2Z",
-      "views": 78000,
-      "subs": 15200,
-      "ratio": 5.1,
-      "age_days": 2015,
-      "seconds": 96,
-      "tags": [
-       "bangla minecraft",
-       "bangla minecraft video",
-       "bangladeshi minecraft",
-       "diy projects",
-       "golden craft",
-       "golden craft season 3"
-      ]
-     },
-     {
-      "title": "वर्षभर गुळ कसा साठवावा? वर्षभर ठेवला तरीही गुळाला ना बुरशी,ना आंबटपणा/How to Store Jaggery for 1year",
-      "channel": "Swad Katta ",
-      "views": 69366,
-      "subs": 10500,
-      "ratio": 6.6,
-      "age_days": 1345,
-      "seconds": 381,
-      "tags": []
-     },
-     {
-      "title": "गुड़ (jaggery) स्टोर करने का बहुत आसान तरीका(1 साल) के लिए💕कुछ टिप्स के साथ💕 वीना गुप्ता...",
-      "channel": "Veena's Kitchen",
-      "views": 60885,
-      "subs": 34900,
-      "ratio": 1.7,
-      "age_days": 3220,
-      "seconds": 249,
-      "tags": [
-       "गुड़ (jaggery) स्टोर करने का आसान तरीका",
-       "1साल के लिए गुड़ स्टोर करने की कुछ टिप्स।"
-      ]
-     }
-    ]
-   }
-  },
-  "basi roti ko naram kaise kare": {
-   "suggest": [
-    {
-     "phrase": "basi roti se kya banaye",
-     "score": 3.33
-    },
-    {
-     "phrase": "basi roti ke pohe",
-     "score": 3.0
-    },
-    {
-     "phrase": "roti ko kaise fulaye",
-     "score": 1.67
-    },
-    {
-     "phrase": "basi roti ka use kaise kare",
+     "phrase": "gorom kochuri recipe bangla",
      "score": 1.0
     },
     {
-     "phrase": "roti ko soft kaise banaye",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 167,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 89,
-    "recurring_words": [
-     "roti",
-     "basi",
-     "tarika",
-     "kaise",
-     "kare",
-     "garam",
-     "taza",
-     "fresh",
-     "urdu",
-     "hindi"
-    ],
-    "common_tags": [
-     "basi roti",
-     "basi roti recipe"
-    ],
-    "outliers": [
-     {
-      "title": "Basi Roti Nan ko Fresh Kern / Raat Ke Roti Ko Istmal Kern/ How To Make Fresh Roti/Nan Urdu/Hindi",
-      "channel": "Moon Tv",
-      "views": 36824,
-      "subs": 1760,
-      "ratio": 20.9,
-      "age_days": 2669,
-      "seconds": 184,
-      "tags": [
-       "MoonTv",
-       "Home make Cooking",
-       "easy cooking",
-       "best",
-       "recipe",
-       "basi roti"
-      ]
-     },
-     {
-      "title": "बासी रोटी को कैसे ताजा करें, रात का रोटी कैसे ताजा करें, बचा हुआ रोटी को कैसे ताजा करें",
-      "channel": "USHA KOMAL'S desi foods",
-      "views": 10232,
-      "subs": 128,
-      "ratio": 10.2,
-      "age_days": 2368,
-      "seconds": 137,
-      "tags": [
-       "basi Roti ko taaja kaise karen",
-       "Raat ka Roti ko refresh Karen",
-       "Raat ka roti ka recipe",
-       "bacha hua roti ka recipe",
-       "bacha hua Roti ko kaise banaen",
-       "bacha hua Roti ko kaise use Karen"
-      ]
-     },
-     {
-      "title": "basi roti ko taza kaise kare|bachi hui roti ko garam kaise kare|how to refresh tandoori roti",
-      "channel": "cooktuber sara",
-      "views": 14189,
-      "subs": 6720,
-      "ratio": 2.1,
-      "age_days": 1200,
-      "seconds": 123,
-      "tags": [
-       "Basi roti ko taza kaise kare",
-       "Basi roti ko garam kaise kare",
-       "Tandoori roti ko garam kaise kare",
-       "Basi Tandoori roti ko taza kaise kare",
-       "Roti ko taza kaise kare",
-       "Basi Roti ko naram kaise kare"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Basi Roti Nan ko Fresh Kern / Raat Ke Roti Ko Istmal Kern/ How To Make Fresh Roti/Nan Urdu/Hindi",
-      "channel": "Moon Tv",
-      "views": 36824,
-      "subs": 1760,
-      "ratio": 20.9,
-      "age_days": 2669,
-      "seconds": 184,
-      "tags": [
-       "MoonTv",
-       "Home make Cooking",
-       "easy cooking",
-       "best",
-       "recipe",
-       "basi roti"
-      ]
-     },
-     {
-      "title": "बासी रोटी से बनाए ताजे़ ख़स्ता परांठे बिना महनत के1मिनट से भी कम वक्त में,नही खराब होगी रात की रोटी",
-      "channel": "nazish cooking",
-      "views": 25780,
-      "subs": 34000,
-      "ratio": 0.8,
-      "age_days": 2296,
-      "seconds": 198,
-      "tags": [
-       "basi roti recipe",
-       "basi roti recipes indian",
-       "basi roti recipe in hindi easy",
-       "basi roti recipe in hindi without oil",
-       "basi roti recipe in hindi",
-       "basi roti"
-      ]
-     },
-     {
-      "title": "basi roti ko taza kaise kare|bachi hui roti ko garam kaise kare|how to refresh tandoori roti",
-      "channel": "cooktuber sara",
-      "views": 14189,
-      "subs": 6720,
-      "ratio": 2.1,
-      "age_days": 1200,
-      "seconds": 123,
-      "tags": [
-       "Basi roti ko taza kaise kare",
-       "Basi roti ko garam kaise kare",
-       "Tandoori roti ko garam kaise kare",
-       "Basi Tandoori roti ko taza kaise kare",
-       "Roti ko taza kaise kare",
-       "Basi Roti ko naram kaise kare"
-      ]
-     },
-     {
-      "title": "बासी रोटी को कैसे ताजा करें, रात का रोटी कैसे ताजा करें, बचा हुआ रोटी को कैसे ताजा करें",
-      "channel": "USHA KOMAL'S desi foods",
-      "views": 10232,
-      "subs": 128,
-      "ratio": 10.2,
-      "age_days": 2368,
-      "seconds": 137,
-      "tags": [
-       "basi Roti ko taaja kaise karen",
-       "Raat ka Roti ko refresh Karen",
-       "Raat ka roti ka recipe",
-       "bacha hua roti ka recipe",
-       "bacha hua Roti ko kaise banaen",
-       "bacha hua Roti ko kaise use Karen"
-      ]
-     },
-     {
-      "title": "Basi Roti Ko Taza Karne Ka Tarika in Urdu/Hindi",
-      "channel": "Aasan Totkay",
-      "views": 10033,
-      "subs": 14800,
-      "ratio": 0.7,
-      "age_days": 2928,
-      "seconds": 109,
-      "tags": [
-       "Basi Roti Ko Taza Karne Ka Tarika in Urdu",
-       "Basi Roti Ko Taza Karne Ka Tarika in Urdu/Hindi",
-       "basi roti ko taza karen",
-       "basi roti ko taza karen in hindi",
-       "basi roti ko taza karen in urdu",
-       "basi roti ko taza karnay ka tarika"
-      ]
-     }
-    ]
-   }
-  },
-  "ghee ko kaise store kare": {
-   "suggest": [
-    {
-     "phrase": "ghee ko store karne ka tarika",
-     "score": 19.67
-    },
-    {
-     "phrase": "ghee ko store kaise kare",
-     "score": 6.5
-    },
-    {
-     "phrase": "desi ghee ko lambe samay tak kaise store kare",
-     "score": 4.2
-    },
-    {
-     "phrase": "ghee ko lambe samay tak store kaise karen",
+     "phrase": "hinger kochuri recipe bangla",
      "score": 1.0
     },
     {
-     "phrase": "desi ghee ko store kaise karen",
-     "score": 0.33
+     "phrase": "motor kochuri recipe bangla",
+     "score": 1.0
     },
     {
-     "phrase": "ghee store kaise karen",
-     "score": 0.25
+     "phrase": "kodai shutir kochuri bengali recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "dal kochuri recipe bangla",
+     "score": 1.0
+    },
+    {
+     "phrase": "kochuri recipe bengali niramish",
+     "score": 0.83
+    },
+    {
+     "phrase": "daler kochuri recipe bangla",
+     "score": 0.7
+    },
+    {
+     "phrase": "mug daler kochuri recipe bangla",
+     "score": 0.67
+    },
+    {
+     "phrase": "club kachori recipe bangla",
+     "score": 0.64
+    },
+    {
+     "phrase": "khasta kachori recipe bangla",
+     "score": 0.6
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 362,
-    "share_shorts": 0.07,
-    "share_questions": 0.27,
-    "median_title_chars": 96,
+    "median_seconds": 511,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 94,
     "recurring_words": [
-     "ghee",
-     "store",
-     "tips",
-     "desi",
-     "make",
-     "kaise"
+     "kochuri",
+     "recipe",
+     "koraishutir",
+     "bengali",
+     "kachori"
     ],
     "common_tags": [
-     "make ghee from milk cream",
-     "how to make ghee from malai at home",
-     "how to store ghee",
-     "ghee",
-     "how to store ghee for long time"
+     "how to make koraishutir kochuri",
+     "koraishutir kochuri",
+     "koraishutir kochuri recipe",
+     "motorshutir kochuri",
+     "khasta kachori recipe in bengali",
+     "কচুরি রেসিপি",
+     "khasta kachori",
+     "হিং এর কচুরি"
     ],
     "outliers": [
      {
-      "title": "क्या आप भी मलाई से घी निकालने में घंटों बर्बाद करते हैं? बस ये 1 काम करें और मिनटों में पाएं डबल घी!",
-      "channel": "Mummy ki dish ",
-      "views": 378962,
-      "subs": 21000,
-      "ratio": 18.0,
-      "age_days": 56,
-      "seconds": 487,
+      "title": "কড়াইশুঁটির কচুরি||মটরশুঁটির কচুরি||এইভাবে বানালে পুর একটুও বাইরে বেরোবে না Koraishutir kochuri",
+      "channel": "Tanhir Paakshala",
+      "views": 8269266,
+      "subs": 2160000,
+      "ratio": 3.8,
+      "age_days": 2554,
+      "seconds": 611,
+      "tags": []
+     },
+     {
+      "title": "Koraishutir Kochuri Recipe–Green Peas-Hing Kachori–Motorshutir Kochuri–Bengali Vegetarian Recipe",
+      "channel": "Bong Eats",
+      "views": 5023334,
+      "subs": 1650000,
+      "ratio": 3.0,
+      "age_days": 3291,
+      "seconds": 500,
       "tags": [
-       "malai se ghee banane ki vidhi",
-       "kaise banaye ghar par ghee",
-       "ghee recipe without curd",
-       "malai se makhan banane ka tarika",
-       "desi ghee at home hindi",
-       "easy kitchen tips for ghee"
+       "koraishutir kochuri and aloo dum",
+       "Motor shutir kochuri",
+       "Green peas kachori recipe",
+       "Peas Kachori",
+       "How to make koraishutir kochuri",
+       "Matar sutir kochuri"
       ]
      },
      {
-      "title": "Best Kitchen Tips //How to preserve desi ghee for a long time #desighee #tips_and_tricks",
-      "channel": "Create & Vlog With Anita ",
-      "views": 11147,
-      "subs": 2140,
-      "ratio": 5.2,
-      "age_days": 1324,
-      "seconds": 287,
+      "title": "পুর ভরার ঝামেলা ছাড়া সহজে বানাও কড়াইশুঁটির বা মটরশুঁটির কচুরি-Koraishutir Kochuri Bengali Recipe",
+      "channel": "Bake and More",
+      "views": 33453,
+      "subs": 12500,
+      "ratio": 2.7,
+      "age_days": 333,
+      "seconds": 388,
       "tags": [
-       "how to preserve Desi ghee for long time",
-       "desi ghi ko jyada din tak kaise store kare",
-       "how to keep desi ghi smell free",
-       "desi ghi ko Kala hone se kaise bachayen",
-       "desi ghi kaise banate hain",
-       "shuddh Desi ghi ke fayde"
+       "bake and more",
+       "পুর ভরার ঝামেলা ছাড়া সহজে বানাও কড়াইশুঁটির বা মটরশুঁটির কচুরি",
+       "koraishutir kochuri bengali recipe",
+       "koraishutir kochuri",
+       "motorshutir kochuri",
+       "koraishutir kochuri recipe"
       ]
      },
      {
-      "title": "Bina Firdge ke Ghee Kaise Banaye | How to Store Malai and Make Ghee Without Using A Refrigerator",
-      "channel": "Shiuly Gaikwad Hindi",
-      "views": 34482,
-      "subs": 8500,
-      "ratio": 4.1,
-      "age_days": 2040,
-      "seconds": 656,
-      "tags": [
-       "ghee",
-       "homemade ghee",
-       "how to make ghee from malai at home",
-       "make ghee from milk cream",
-       "bina mixi ke ghee kaise banaye",
-       "milk cream to ghee"
-      ]
-     },
-     {
-      "title": "Lambe Samay Tak ghi ko store kaise karen | ghi kaise garm karen taki ki Jale Nahin घी केसे सटोर करें",
-      "channel": "SITA GHODELA",
-      "views": 2424,
-      "subs": 691,
+      "title": "Authentic Bengali Koraishutir Kachori & Dum Aloo Recipe | Flaky Pea-Stuffed Kachori Recipe",
+      "channel": "Sumi's Cooking Corner",
+      "views": 1623329,
+      "subs": 687000,
       "ratio": 2.4,
-      "age_days": 412,
-      "seconds": 431,
+      "age_days": 727,
+      "seconds": 585,
       "tags": [
-       "ghee garam karne ka tarika",
-       "ghee ki smell kaise dur kare",
-       "ghee ko freeze me rakhna chahiye",
-       "how to store ghee for long time",
-       "ghee ko lambe samay tak kaise rakhe",
-       "ghee me se smell kaise dur kare"
-      ]
-     },
-     {
-      "title": "फ्रिज में मलाई स्टोर करें बिना तीस दिन की मलाई से घी  मिठाई बनाने का ये तरीका किसीने बताया नहीं होगा",
-      "channel": "ICONIC CHEF",
-      "views": 2256,
-      "subs": 910,
-      "ratio": 2.3,
-      "age_days": 1011,
-      "seconds": 821,
-      "tags": [
-       "घी बनाने की रेसिपी by iconicchef",
-       "Ghee nikalne ki recipe by iconicchef",
-       "Desi ghee nikalne ka tarika Ghar per",
-       "घी केसे बनाएं",
-       "मलाई से घी निकालने का तरीका बिना मिक्सी के",
-       "बिना फ्रिज के मलाई स्टोर कर ने का परफेक्ट तरीका"
+       "koraishutir kachori",
+       "dum aloo recipe",
+       "pea stuffed kachori",
+       "bengali food",
+       "green peas kachori",
+       "aloor dom"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "क्या आप भी मलाई से घी निकालने में घंटों बर्बाद करते हैं? बस ये 1 काम करें और मिनटों में पाएं डबल घी!",
-      "channel": "Mummy ki dish ",
-      "views": 378962,
-      "subs": 21000,
-      "ratio": 18.0,
-      "age_days": 56,
-      "seconds": 487,
-      "tags": [
-       "malai se ghee banane ki vidhi",
-       "kaise banaye ghar par ghee",
-       "ghee recipe without curd",
-       "malai se makhan banane ka tarika",
-       "desi ghee at home hindi",
-       "easy kitchen tips for ghee"
-      ]
-     },
-     {
-      "title": "How to Store, Preserve & Remove Smell from Ghee-How to make Ghee from Malai at home Tips",
-      "channel": "CookwithParul",
-      "views": 198766,
-      "subs": 11000000,
-      "ratio": 0.0,
-      "age_days": 3488,
-      "seconds": 342,
-      "tags": [
-       "ghee",
-       "indian pure ghee reciepe",
-       "ghee making process",
-       "मलाई घी रेसेपी",
-       "how to make pure ghee at home",
-       "how to make pure ghee"
-      ]
-     },
-     {
-      "title": "शुद्ध घी को स्टोर करने से पहले एक छोटा सा काम कर ले 10 साल तक की खराब नही होगा खुशबू भी बरकरार रहेगी",
-      "channel": "Raksha ki Rasoi",
-      "views": 152982,
-      "subs": 8690000,
-      "ratio": 0.0,
-      "age_days": 2899,
-      "seconds": 247,
-      "tags": [
-       "घी बनाने का सबसे आसान और सटीक तरीका",
-       "make ghee from milk cream",
-       "how to make ghee from malai at home",
-       "how to make clarified butter at home",
-       "how to make butter",
-       "how to store ghee"
-      ]
-     },
-     {
-      "title": "घी कभी खराब होता है ?। क्या घी की कोई एक्सपायरी डेट होती है?। Kya Ghee Kabhi Kharab Hota hai",
-      "channel": "Boldsky",
-      "views": 121072,
-      "subs": 7210000,
-      "ratio": 0.0,
-      "age_days": 1928,
-      "seconds": 108,
-      "tags": [
-       "Ghee Kabhi Kharab Hota hai",
-       "Ghee ki expiry hoti",
-       "benefit of ghee in hindi",
-       "benefits of ghee during pregnancy",
-       "benefits of ghee for hair",
-       "benefits of ghee for lips"
-      ]
-     },
-     {
-      "title": "पुराने घी की बदबू कैसे दूर करें??घी को लंबे समय तक स्टोर कैसे करें।",
-      "channel": "Beauty Secrets by Shikha",
-      "views": 92849,
-      "subs": 221000,
-      "ratio": 0.4,
-      "age_days": 2826,
-      "seconds": 390,
-      "tags": []
-     }
-    ]
-   }
-  },
-  "namak me chawal kyu dalte hai": {
-   "suggest": [
-    {
-     "phrase": "chawal me kide na lagne ke upay",
-     "score": 3.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 520,
-    "share_shorts": 0.0,
-    "share_questions": 0.27,
-    "median_title_chars": 98,
-    "recurring_words": [
-     "rice",
-     "chawal"
-    ],
-    "common_tags": [
-     "धान की खेती",
-     "technical agriculture"
-    ],
-    "outliers": [
-     {
-      "title": "प्रेशर कुकर में 2 गिलास चावल के लिए कितना पानी डालना चाहिए | Preshar cooker rice |",
-      "channel": "Shail Ki Rasoi",
-      "views": 202694,
-      "subs": 10200,
-      "ratio": 19.9,
-      "age_days": 1537,
-      "seconds": 328,
-      "tags": [
-       "Shail ki Rasoi",
-       "Easy recipe",
-       "Rice",
-       "Rice recipe",
-       "Chawal recipe",
-       "How to make rice in preshar cooker"
-      ]
-     },
-     {
-      "title": "यूरिया में नमक मिलाने का सच |धान में सिर्फ ₹50 का नमक?  Rice Farming New Trick 2025 | Paddy Farming",
-      "channel": "DPS Anaj Special ",
-      "views": 165963,
-      "subs": 28100,
-      "ratio": 5.9,
-      "age_days": 142,
-      "seconds": 570,
-      "tags": [
-       "धान की खेती",
-       "धान में नमक",
-       "धान में यूरिया",
-       "यूरिया में नमक",
-       "Paddy Farming",
-       "Rice Farming"
-      ]
-     },
-     {
-      "title": "चावल मे नमक डालना भूल जाए तो ...... l  #chawal @Sheevlog74",
-      "channel": "Experience Shee vlog ",
-      "views": 5630,
-      "subs": 80,
-      "ratio": 5.6,
-      "age_days": 575,
-      "seconds": 81,
-      "tags": [
-       "chawal me namak dalna bhul gaye to kya kare",
-       "chawal me jyada namak pad jaye to kya kare",
-       "chawal pe jyada namak pad jaye to kya kare",
-       "trending video",
-       "trending short",
-       "namak"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "न भिगाना, न उबालना - बस १ कप कच्चे चावल से जब हलवाई जैसी यह रेसिपी घर में बनाएंगे, सभी फेन हो जाएंगे",
-      "channel": "Papa Mummy Kitchen - Specials",
-      "views": 8748363,
-      "subs": 5500000,
-      "ratio": 1.6,
-      "age_days": 1192,
-      "seconds": 653,
-      "tags": [
-       "papa mummy kitchen",
-       "papa mummy kitchen recipes",
-       "recipes",
-       "Indian recipes",
-       "Indian food",
-       "papa mummy kitchen hindi"
-      ]
-     },
-     {
-      "title": "गारंटी है पुलाव की ऐसी ट्रिक नहीं जानते होंगे | Aloo matar Pulav Recipe  - Vegetable Dum Pulao",
-      "channel": "bharatzkitchen HINDI",
-      "views": 7371052,
-      "subs": 15000000,
-      "ratio": 0.5,
-      "age_days": 1775,
-      "seconds": 554,
-      "tags": [
-       "veg pulao recipe",
-       "how to make veg pulao",
-       "how to cook veg pulao",
-       "pulao bnane ki vidhi",
-       "pulao kaise bnate hai",
-       "dhaba style veg pulao"
-      ]
-     },
-     {
-      "title": "पुलाव तो हज़ारो बार बनये होंगे सिर्फ1बार मेरा ये तरीका देखलेंगे तोअभी केअभी बनएंगे Vegetable DumPulao",
-      "channel": "bharatzkitchen HINDI",
-      "views": 4281164,
-      "subs": 15000000,
-      "ratio": 0.3,
-      "age_days": 1447,
-      "seconds": 595,
+      "title": "কড়াইশুঁটির কচুরি||মটরশুঁটির কচুরি||এইভাবে বানালে পুর একটুও বাইরে বেরোবে না Koraishutir kochuri",
+      "channel": "Tanhir Paakshala",
+      "views": 8269266,
+      "subs": 2160000,
+      "ratio": 3.8,
+      "age_days": 2554,
+      "seconds": 611,
       "tags": []
      },
      {
-      "title": "चावल के कुरकुरे पापड़ बनायें, टिप्स के साथ, न बेलने की झंझट. न धूप में सुखाने की - Rice Papad Recipe",
-      "channel": "NishaMadhulika",
-      "views": 2929917,
-      "subs": 15200000,
-      "ratio": 0.2,
-      "age_days": 1289,
-      "seconds": 520,
+      "title": "কড়াইশুঁটির কচুরির আসল রেসিপিটা জেনে নিন | Koraishutir Kochuri Recipe | Green Peas Kachori",
+      "channel": "Atanur Rannaghar",
+      "views": 5583289,
+      "subs": 3960000,
+      "ratio": 1.4,
+      "age_days": 1409,
+      "seconds": 455,
       "tags": [
-       "Rice papad without sun-drying",
-       "Rice papad recipe",
-       "rice flour papad recipe",
-       "Homemade rice papad",
-       "Rice papad fry",
-       "Crispy rice papad recipe"
+       "koraishutir kochuri",
+       "koraishutir kochuri recipe",
+       "recipe of koraishutir kochuri",
+       "motorshutir kochuri",
+       "peas kochuri recipe",
+       "how to make koraishutir kochuri"
       ]
      },
      {
-      "title": "कुकर में इस तरीके से डालेंगे दाल चावल आलू तो देख कर कहेंगे 15 min में भी बनालू - DAL Chawal Chokha",
-      "channel": "bharatzkitchen HINDI",
-      "views": 1442444,
-      "subs": 15000000,
-      "ratio": 0.1,
-      "age_days": 1041,
-      "seconds": 363,
+      "title": "Koraishutir Kochuri Recipe–Green Peas-Hing Kachori–Motorshutir Kochuri–Bengali Vegetarian Recipe",
+      "channel": "Bong Eats",
+      "views": 5023334,
+      "subs": 1650000,
+      "ratio": 3.0,
+      "age_days": 3291,
+      "seconds": 500,
       "tags": [
-       "dal",
-       "dal tadka",
-       "dal tadka recipe",
-       "how to make dal tadka",
-       "dal tadka recipe video",
-       "authentic dal tadka recipe"
+       "koraishutir kochuri and aloo dum",
+       "Motor shutir kochuri",
+       "Green peas kachori recipe",
+       "Peas Kachori",
+       "How to make koraishutir kochuri",
+       "Matar sutir kochuri"
+      ]
+     },
+     {
+      "title": "Radhaballabhi—Bengali kochuri with biuli’r or kolai'er dal filling—Durga pujo special",
+      "channel": "Bong Eats",
+      "views": 2724766,
+      "subs": 1650000,
+      "ratio": 1.7,
+      "age_days": 2654,
+      "seconds": 437,
+      "tags": [
+       "bengali kochuri recipe",
+       "kochuri recipe",
+       "bengali style kochuri",
+       "dal puri recipe",
+       "biulir dal er kochuri",
+       "kolai er dal recipe"
+      ]
+     },
+     {
+      "title": "Koraishutir Kochuri r Aloor Dom Recipe",
+      "channel": "Banglar Rannaghor",
+      "views": 1810174,
+      "subs": 1990000,
+      "ratio": 0.9,
+      "age_days": 2202,
+      "seconds": 268,
+      "tags": [
+       "recipes"
       ]
      }
     ]
    }
   },
-  "kitchen tips in hindi": {
+  "koraishutir kochuri": {
    "suggest": [
     {
-     "phrase": "kitchen tips",
-     "score": 11.58
+     "phrase": "koraishutir kochuri bengali",
+     "score": 8.84
     },
     {
-     "phrase": "kitchen टिप्स",
-     "score": 6.13
+     "phrase": "koraishutir kochuri recipe",
+     "score": 6.82
     },
     {
-     "phrase": "kitchen tricks",
-     "score": 4.5
+     "phrase": "koraishutir kochuri alur dom",
+     "score": 2.25
     },
     {
-     "phrase": "kitchen tips in hindi useful information",
-     "score": 4.5
+     "phrase": "koraishutir kochuri street food",
+     "score": 2.0
     },
     {
-     "phrase": "kitchen tips and tricks in hindi",
-     "score": 2.2
+     "phrase": "koraishutir kochuri recipe in hindi",
+     "score": 1.68
     },
     {
-     "phrase": "kitchen deep cleaning tips in hindi",
-     "score": 1.67
+     "phrase": "koraishutir kochuri sathe torkari",
+     "score": 1.5
     },
     {
-     "phrase": "kitchen cleaning tips and tricks in hindi",
-     "score": 1.48
+     "phrase": "koraishutir kochuri r cholar dal",
+     "score": 1.42
     },
     {
-     "phrase": "kitchen tips shorts",
-     "score": 1.43
-    },
-    {
-     "phrase": "kitchen cleaning tips in hindi",
+     "phrase": "koraishutir kochuri eating",
      "score": 1.33
     },
     {
-     "phrase": "kitchen tips and tricks",
-     "score": 1.28
+     "phrase": "koraishutir kochuri mix",
+     "score": 1.2
     },
     {
-     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "phrase": "koraishutir kochuri in air fryer",
+     "score": 1.17
+    },
+    {
+     "phrase": "koraishutir kochuri with atta",
+     "score": 1.14
+    },
+    {
+     "phrase": "niramish koraishutir kochuri bengali",
+     "score": 1.11
+    },
+    {
+     "phrase": "koraishutir kochuri recipe in bengali",
      "score": 1.0
     },
     {
-     "phrase": "kitchen ke tips",
-     "score": 0.69
+     "phrase": "how to make koraishutir kochuri in bengali",
+     "score": 1.0
     },
     {
-     "phrase": "new kitchen tips",
-     "score": 0.33
+     "phrase": "koraishutir kochuri bengali recipe",
+     "score": 1.0
     },
     {
-     "phrase": "kitchen vastu tips in hindi",
-     "score": 0.25
+     "phrase": "koraishutir kochuri green peas kachori recipes madhus bong kitchen cooking",
+     "score": 1.0
+    },
+    {
+     "phrase": "koraishutir kochuri in kolkata",
+     "score": 1.0
+    },
+    {
+     "phrase": "koraishutir kochuri kolkata",
+     "score": 1.0
+    },
+    {
+     "phrase": "koraishutir kochuri packet",
+     "score": 1.0
+    },
+    {
+     "phrase": "koraishutir kochuri bong eats",
+     "score": 0.98
+    },
+    {
+     "phrase": "koraishutir kochuri r alur dom recipe",
+     "score": 0.95
+    },
+    {
+     "phrase": "koraishutir kochuri with frozen peas",
+     "score": 0.92
+    },
+    {
+     "phrase": "koraishutir kochuri bengali aloo dum recipe",
+     "score": 0.62
+    },
+    {
+     "phrase": "koraishutir kochuri aloo dum",
+     "score": 0.61
+    },
+    {
+     "phrase": "koraishutir kochuri easy recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "gits koraishutir kochuri",
+     "score": 0.5
+    },
+    {
+     "phrase": "best koraishutir kochuri in kolkata",
+     "score": 0.5
+    },
+    {
+     "phrase": "koraishutir kochuri masala",
+     "score": 0.5
+    },
+    {
+     "phrase": "koraishutir kochuri pur",
+     "score": 0.5
+    },
+    {
+     "phrase": "koraishutir kochuri with alur dom",
+     "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 867,
+    "median_seconds": 500,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 96,
+    "median_title_chars": 98,
     "recurring_words": [
-     "tips",
-     "kitchen",
-     "hindi",
-     "hacks",
-     "best",
-     "amazing",
-     "cooking"
+     "kochuri",
+     "recipe",
+     "koraishutir",
+     "kachori",
+     "bengali",
+     "green",
+     "peas"
     ],
     "common_tags": [
-     "kitchen tips and tricks",
-     "kitchen tips",
-     "kitchen tips in hindi",
-     "kitchen hacks",
-     "#kitchentips",
-     "#kitchenhacks"
+     "koraishutir kochuri",
+     "koraishutir kochuri recipe",
+     "koraishutir kochuri and aloo dum",
+     "how to make koraishutir kochuri",
+     "motorshutir kochuri",
+     "motor shutir kochuri",
+     "green peas kachori recipe",
+     "peas kachori"
     ],
     "outliers": [
      {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2783394,
-      "subs": 18800,
-      "ratio": 148.1,
-      "age_days": 601,
-      "seconds": 289,
+      "title": "কড়াইশুঁটির কচুরির পুর কিভাবে বানাবেন | Koraishutir Kochuri | Green Peas Kachori | Kachori Recipe",
+      "channel": "Ranna Banna",
+      "views": 445741,
+      "subs": 32500,
+      "ratio": 13.7,
+      "age_days": 2578,
+      "seconds": 350,
       "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
-       "kitchen tips",
-       "viral kitchen tips"
+       "Koraishutir Pur",
+       "কড়াইশুঁটির পুর",
+       "Motorshutir Pur Recipe",
+       "Kochuri recipe",
+       "ranna banna",
+       "koraishutir kochuri and aloo dum"
       ]
      },
      {
-      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
-      "channel": "kitchen Tips and tricks",
-      "views": 2113340,
-      "subs": 39300,
-      "ratio": 53.8,
-      "age_days": 726,
-      "seconds": 1439,
+      "title": "কড়াইশুঁটির কচুরি||মটরশুঁটির কচুরি||এইভাবে বানালে পুর একটুও বাইরে বেরোবে না Koraishutir kochuri",
+      "channel": "Tanhir Paakshala",
+      "views": 8269266,
+      "subs": 2160000,
+      "ratio": 3.8,
+      "age_days": 2554,
+      "seconds": 611,
+      "tags": []
+     },
+     {
+      "title": "Koraishutir Kochuri Recipe–Green Peas-Hing Kachori–Motorshutir Kochuri–Bengali Vegetarian Recipe",
+      "channel": "Bong Eats",
+      "views": 5023334,
+      "subs": 1650000,
+      "ratio": 3.0,
+      "age_days": 3291,
+      "seconds": 500,
       "tags": [
-       "Kitchen tips and tricks",
-       "Kitchen tips in Hindi",
-       "कीचन टिप्स",
-       "Kitchen hacks cleaning",
-       "Kitchen storage hacks",
-       "Kitchen hacks in Hindi"
+       "koraishutir kochuri and aloo dum",
+       "Motor shutir kochuri",
+       "Green peas kachori recipe",
+       "Peas Kachori",
+       "How to make koraishutir kochuri",
+       "Matar sutir kochuri"
       ]
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212427,
-      "subs": 39600,
-      "ratio": 30.6,
-      "age_days": 557,
-      "seconds": 764,
+      "title": "পুর ভরার ঝামেলা ছাড়া সহজে বানাও কড়াইশুঁটির বা মটরশুঁটির কচুরি-Koraishutir Kochuri Bengali Recipe",
+      "channel": "Bake and More",
+      "views": 33451,
+      "subs": 12500,
+      "ratio": 2.7,
+      "age_days": 333,
+      "seconds": 388,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
-      ]
-     },
-     {
-      "title": "8 बहुत कम आने वाले किचन के टिप्स / 8 Amazing Kitchen Tips and Tricks In Hindi /Best Kitchen Tips",
-      "channel": "Chhaya Rasoi",
-      "views": 1902065,
-      "subs": 92700,
-      "ratio": 20.5,
-      "age_days": 923,
-      "seconds": 1232,
-      "tags": [
-       "Chhaya Rasoi",
-       "best kitchen tips",
-       "simple kitchen tips",
-       "new kitchen tips",
-       "latest kitchen tips",
-       "11 kitchen tips"
-      ]
-     },
-     {
-      "title": "10 kitchen tips & hacks you should Know!! #cleaningtips ‪@ArtkalaAngan",
-      "channel": "Artkala Angan",
-      "views": 7492018,
-      "subs": 368000,
-      "ratio": 20.4,
-      "age_days": 479,
-      "seconds": 200,
-      "tags": [
-       "artkala",
-       "artkala4u",
-       "artkala angan",
-       "hacks",
-       "tips",
-       "kitchen hacks"
+       "bake and more",
+       "পুর ভরার ঝামেলা ছাড়া সহজে বানাও কড়াইশুঁটির বা মটরশুঁটির কচুরি",
+       "koraishutir kochuri bengali recipe",
+       "koraishutir kochuri",
+       "motorshutir kochuri",
+       "koraishutir kochuri recipe"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 16808338,
-      "subs": 14600000,
-      "ratio": 1.2,
-      "age_days": 2464,
-      "seconds": 674,
+      "title": "কড়াইশুঁটির কচুরি||মটরশুঁটির কচুরি||এইভাবে বানালে পুর একটুও বাইরে বেরোবে না Koraishutir kochuri",
+      "channel": "Tanhir Paakshala",
+      "views": 8269266,
+      "subs": 2160000,
+      "ratio": 3.8,
+      "age_days": 2554,
+      "seconds": 611,
+      "tags": []
+     },
+     {
+      "title": "কড়াইশুঁটির কচুরির আসল রেসিপিটা জেনে নিন | Koraishutir Kochuri Recipe | Green Peas Kachori",
+      "channel": "Atanur Rannaghar",
+      "views": 5583289,
+      "subs": 3960000,
+      "ratio": 1.4,
+      "age_days": 1409,
+      "seconds": 455,
       "tags": [
-       "kitchen tips and tricks",
-       "cooking hacks",
-       "cooking tips by kabita",
-       "kabitaskitchen",
-       "cooking tips",
-       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
+       "koraishutir kochuri",
+       "koraishutir kochuri recipe",
+       "recipe of koraishutir kochuri",
+       "motorshutir kochuri",
+       "peas kochuri recipe",
+       "how to make koraishutir kochuri"
       ]
      },
      {
-      "title": "10 kitchen tips & hacks you should Know!! #cleaningtips ‪@ArtkalaAngan",
-      "channel": "Artkala Angan",
-      "views": 7492018,
-      "subs": 368000,
-      "ratio": 20.4,
-      "age_days": 479,
-      "seconds": 200,
+      "title": "Koraishutir Kochuri Recipe–Green Peas-Hing Kachori–Motorshutir Kochuri–Bengali Vegetarian Recipe",
+      "channel": "Bong Eats",
+      "views": 5023334,
+      "subs": 1650000,
+      "ratio": 3.0,
+      "age_days": 3291,
+      "seconds": 500,
       "tags": [
-       "artkala",
-       "artkala4u",
-       "artkala angan",
-       "hacks",
+       "koraishutir kochuri and aloo dum",
+       "Motor shutir kochuri",
+       "Green peas kachori recipe",
+       "Peas Kachori",
+       "How to make koraishutir kochuri",
+       "Matar sutir kochuri"
+      ]
+     },
+     {
+      "title": "Koraishutir Kochuri r Aloor Dom Recipe",
+      "channel": "Banglar Rannaghor",
+      "views": 1810174,
+      "subs": 1990000,
+      "ratio": 0.9,
+      "age_days": 2202,
+      "seconds": 268,
+      "tags": [
+       "recipes"
+      ]
+     },
+     {
+      "title": "Koraisutire Kachori & Aaloo dum |मेरी फ्रेंड के लिए बनाया, आज Special वाला लंच |🤗",
+      "channel": "Bristi Home Kitchen",
+      "views": 1177899,
+      "subs": 7740000,
+      "ratio": 0.2,
+      "age_days": 710,
+      "seconds": 607,
+      "tags": [
+       "koraishutir kochuri and aloo dum",
+       "motor shutir kochuri",
+       "green peas kachori recipe",
+       "peas kachori",
+       "how to make koraishutir kochuri",
+       "matar sutir kochuri"
+      ]
+     }
+    ]
+   }
+  },
+  "rannaghorer tips": {
+   "suggest": [],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 283,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 95,
+    "recurring_words": [
+     "tips",
+     "kitchen",
+     "ranna",
+     "tricks",
+     "bangla",
+     "ghorer",
+     "hacks",
+     "cooking"
+    ],
+    "common_tags": [
+     "kitchen tips",
+     "কিচেন টিপস",
+     "kitchen tips and tricks",
+     "kitchen tips bangla",
+     "tips",
+     "ranna ghorer tips",
+     "new kitchen tips",
+     "cooking tips"
+    ],
+    "outliers": [
+     {
+      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 196224,
+      "subs": 16500,
+      "ratio": 11.9,
+      "age_days": 1939,
+      "seconds": 490,
+      "tags": [
+       "৫০ টি কিচেন টিপস",
+       "50 clever kitchen tips",
+       "kitchen tips for the home",
+       "50 kitchen tips",
+       "new kitchen tips",
+       "কিচেন টিপস"
+      ]
+     },
+     {
+      "title": "দ্রুত রান্না শেষ করার কিছু টিপস রান্নার গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 101486,
+      "subs": 16500,
+      "ratio": 6.2,
+      "age_days": 1760,
+      "seconds": 163,
+      "tags": [
+       "clever kitchen tips",
+       "new kitchen tips",
+       "কিচেন টিপস",
+       "টিপস",
        "tips",
-       "kitchen hacks"
+       "tips bangla"
       ]
      },
      {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2783394,
-      "subs": 18800,
-      "ratio": 148.1,
-      "age_days": 601,
-      "seconds": 289,
+      "title": "✨রান্না ঘরের কাজ সহজ করার সেরা কিছু টিপস || একদিনের কষ্ট পুরো মাস জুড়ে আরাম |তেলাপোকা তাড়ানোর ওষুধ",
+      "channel": "Pospa Lifestyles ",
+      "views": 196053,
+      "subs": 36900,
+      "ratio": 5.3,
+      "age_days": 216,
+      "seconds": 1125,
       "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
+       "কিচেন টিপস",
+       "kitchen cleaning",
        "kitchen tips",
-       "viral kitchen tips"
+       "weekly meal plan Bangla",
+       "রান্না ঘরের টিপস",
+       "Kitchen hacks Bangla"
       ]
      },
      {
-      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
-      "channel": "Masala Kitchen",
-      "views": 2581068,
-      "subs": 8960000,
+      "title": "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
+      "channel": "Cooking Art BD.",
+      "views": 125858,
+      "subs": 29600,
+      "ratio": 4.3,
+      "age_days": 2560,
+      "seconds": 262,
+      "tags": [
+       "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
+       "রান্না ঘরের সেরা টিপস",
+       "Kitchen Tips and Tricks",
+       "ranna",
+       "rannaghorer tips",
+       "ranna ghorer tips"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "তেল চিটচিটে রান্নাঘর আর নয় শুধুমাত্র একটি জিনিস স্প্রে করুন \\ easy and smart tips\\ Useful tips",
+      "channel": "Sweet Home MS",
+      "views": 447335,
+      "subs": 361000,
+      "ratio": 1.2,
+      "age_days": 1626,
+      "seconds": 483,
+      "tags": [
+       "রান্নাঘরের তেল চিটচিটে ভাব দূর করার উপায়",
+       "চিমনি পরিষ্কার",
+       "kitchen tips",
+       "Cleaning tips",
+       "smart kitchen tips",
+       "রান্নাঘরের তেল চিটচিটে টাইলস পরিষ্কার"
+      ]
+     },
+     {
+      "title": "রান্নাঘরের কাজ অনেকটাই সহজ করবে এই ১০টি কিচেন টিপস | 10 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Rondhon Porichoy",
+      "views": 302932,
+      "subs": 1060000,
       "ratio": 0.3,
-      "age_days": 1074,
-      "seconds": 1022,
+      "age_days": 1993,
+      "seconds": 404,
       "tags": [
-       "kitchen hacks",
-       "small kitchen hacks",
-       "top 10 kitchen hacks",
-       "best kitchen hacks",
-       "kitchen hacks and tips",
-       "kitchen hacks and tricks"
+       "kitchen tips bangla",
+       "kitchen tips bengali",
+       "কিচেন টিপস বাংলা",
+       "সহজ কিচেন টিপস",
+       "rondhon porichoy"
       ]
      },
      {
-      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
-      "channel": "kitchen Tips and tricks",
-      "views": 2113340,
-      "subs": 39300,
-      "ratio": 53.8,
-      "age_days": 726,
-      "seconds": 1439,
+      "title": "৬টি অসম্ভব কাজের কিচেন টিপস আপনার রান্না ঘরের জীবন সহজ করবে,অপচয় থেকে বাঁচাবে।Kitchen Tips & Tricks",
+      "channel": "Mithila's Kitchen",
+      "views": 278430,
+      "subs": 304000,
+      "ratio": 0.9,
+      "age_days": 1525,
+      "seconds": 362,
       "tags": [
-       "Kitchen tips and tricks",
-       "Kitchen tips in Hindi",
-       "कीचन टिप्स",
-       "Kitchen hacks cleaning",
-       "Kitchen storage hacks",
-       "Kitchen hacks in Hindi"
+       "kitchen tips",
+       "crafts ideas",
+       "how to",
+       "crafts",
+       "do it yourself",
+       "tips"
+      ]
+     },
+     {
+      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 196224,
+      "subs": 16500,
+      "ratio": 11.9,
+      "age_days": 1939,
+      "seconds": 490,
+      "tags": [
+       "৫০ টি কিচেন টিপস",
+       "50 clever kitchen tips",
+       "kitchen tips for the home",
+       "50 kitchen tips",
+       "new kitchen tips",
+       "কিচেন টিপস"
+      ]
+     },
+     {
+      "title": "✨রান্না ঘরের কাজ সহজ করার সেরা কিছু টিপস || একদিনের কষ্ট পুরো মাস জুড়ে আরাম |তেলাপোকা তাড়ানোর ওষুধ",
+      "channel": "Pospa Lifestyles ",
+      "views": 196053,
+      "subs": 36900,
+      "ratio": 5.3,
+      "age_days": 216,
+      "seconds": 1125,
+      "tags": [
+       "কিচেন টিপস",
+       "kitchen cleaning",
+       "kitchen tips",
+       "weekly meal plan Bangla",
+       "রান্না ঘরের টিপস",
+       "Kitchen hacks Bangla"
+      ]
+     }
+    ]
+   }
+  },
+  "begun kalo hoye jay keno": {
+   "suggest": [
+    {
+     "phrase": "mukh kalo hoye gele ki korbo",
+     "score": 21.5
+    },
+    {
+     "phrase": "kalo dag dur korar upay bangla",
+     "score": 6.32
+    },
+    {
+     "phrase": "kalo dag dur korar upay",
+     "score": 0.83
+    },
+    {
+     "phrase": "sorirer kalo dag dur korar upay",
+     "score": 0.45
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 212,
+    "share_shorts": 0.0,
+    "share_questions": 0.27,
+    "median_title_chars": 92,
+    "recurring_words": [
+     "begun",
+     "brinjal"
+    ],
+    "common_tags": [
+     "health program",
+     "বেগুন",
+     "bangla song"
+    ],
+    "outliers": [
+     {
+      "title": "A Kon Betha",
+      "channel": "Jewel - Topic",
+      "views": 4726821,
+      "subs": 23000,
+      "ratio": 205.5,
+      "age_days": 3546,
+      "seconds": 284,
+      "tags": [
+       "Jewel",
+       "Beshi Kichu Noy",
+       "A Kon Betha"
+      ]
+     },
+     {
+      "title": "ঐ ছেড়া তোর কালা বেগুন ভালো লেগেছে Oi Chera Tor Kala Begun Miss Liton X Shakil Sorkar Dj Song 2025",
+      "channel": "JR Music",
+      "views": 2071765,
+      "subs": 17600,
+      "ratio": 117.7,
+      "age_days": 677,
+      "seconds": 212,
+      "tags": [
+       "ঐ ছেড়া তোর কালা বেগুন ভালো লেগেছে",
+       "Oi Chera Tor Kala Begun",
+       "Miss Liton X",
+       "Shakil Sorkar",
+       "Dj Song 2025",
+       "কাঁচা বড়ই গাছে"
+      ]
+     },
+     {
+      "title": "Obosh Onuvutir Deyal || অবশ অনুভুতির দেয়াল || Artcell || Onno Shomoy || Original Track",
+      "channel": "G Series World Music",
+      "views": 2420726,
+      "subs": 150000,
+      "ratio": 16.1,
+      "age_days": 2200,
+      "seconds": 414,
+      "tags": [
+       "g series",
+       "world music",
+       "agniveena",
+       "bangla song",
+       "bangla new song",
+       "official music video"
+      ]
+     },
+     {
+      "title": "বেগুনের পাতায় দাগ রোগ থেকে মুক্তি | Leaf spot of #brinjal",
+      "channel": "Village Works",
+      "views": 8689,
+      "subs": 1820,
+      "ratio": 4.8,
+      "age_days": 1169,
+      "seconds": 204,
+      "tags": [
+       "#BrinjalCare",
+       "#GardenTips",
+       "#PlantHealth",
+       "#FungicideTreatment",
+       "#EggplantCare",
+       "#GardeningSolutions"
+      ]
+     },
+     {
+      "title": "Jodi Himaloy Hoye (Official Music Video) | Prince Mahmud ft. Khalid",
+      "channel": "Gaanchill Music",
+      "views": 8781651,
+      "subs": 2710000,
+      "ratio": 3.2,
+      "age_days": 4148,
+      "seconds": 335,
+      "tags": [
+       "khalid",
+       "gaanchill",
+       "gaanchill music",
+       "bangla song",
+       "jodi himaloy hoye",
+       "himaloy"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Orom Takio Na | Lyrical Video | ওরম তাকিও না | Surojit Chatterjee | Bhoomi | Bangla Gaan",
+      "channel": "Saregama Bengali",
+      "views": 12713410,
+      "subs": 8860000,
+      "ratio": 1.4,
+      "age_days": 3151,
+      "seconds": 281,
+      "tags": [
+       "Orom Takio Na",
+       "Orom Takio Na lyrics",
+       "lyrics of Orom Takio Na",
+       "Orom Takio Na lyrics in Hindi",
+       "Orom Takio Na song lyrics in English",
+       "Orom Takio Na song karoake"
+      ]
+     },
+     {
+      "title": "Jodi Himaloy Hoye (Official Music Video) | Prince Mahmud ft. Khalid",
+      "channel": "Gaanchill Music",
+      "views": 8781651,
+      "subs": 2710000,
+      "ratio": 3.2,
+      "age_days": 4148,
+      "seconds": 335,
+      "tags": [
+       "khalid",
+       "gaanchill",
+       "gaanchill music",
+       "bangla song",
+       "jodi himaloy hoye",
+       "himaloy"
+      ]
+     },
+     {
+      "title": "A Kon Betha",
+      "channel": "Jewel - Topic",
+      "views": 4726821,
+      "subs": 23000,
+      "ratio": 205.5,
+      "age_days": 3546,
+      "seconds": 284,
+      "tags": [
+       "Jewel",
+       "Beshi Kichu Noy",
+       "A Kon Betha"
+      ]
+     },
+     {
+      "title": "Obosh Onuvutir Deyal || অবশ অনুভুতির দেয়াল || Artcell || Onno Shomoy || Original Track",
+      "channel": "G Series World Music",
+      "views": 2420726,
+      "subs": 150000,
+      "ratio": 16.1,
+      "age_days": 2200,
+      "seconds": 414,
+      "tags": [
+       "g series",
+       "world music",
+       "agniveena",
+       "bangla song",
+       "bangla new song",
+       "official music video"
+      ]
+     },
+     {
+      "title": "ঐ ছেড়া তোর কালা বেগুন ভালো লেগেছে Oi Chera Tor Kala Begun Miss Liton X Shakil Sorkar Dj Song 2025",
+      "channel": "JR Music",
+      "views": 2071765,
+      "subs": 17600,
+      "ratio": 117.7,
+      "age_days": 677,
+      "seconds": 212,
+      "tags": [
+       "ঐ ছেড়া তোর কালা বেগুন ভালো লেগেছে",
+       "Oi Chera Tor Kala Begun",
+       "Miss Liton X",
+       "Shakil Sorkar",
+       "Dj Song 2025",
+       "কাঁচা বড়ই গাছে"
+      ]
+     }
+    ]
+   }
+  },
+  "jhal kombe kivabe": {
+   "suggest": [
+    {
+     "phrase": "jhal muri masala recipe",
+     "score": 4.42
+    },
+    {
+     "phrase": "jhal",
+     "score": 0.92
+    },
+    {
+     "phrase": "jhal kodom recipe",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 136,
+    "share_shorts": 0.07,
+    "share_questions": 0.27,
+    "median_title_chars": 78,
+    "recurring_words": [
+     "tips",
+     "health"
+    ],
+    "common_tags": [
+     "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
+     "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
+     "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
+     "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!",
+     "aysha siddika",
+     "nutrition",
+     "bangla health tips",
+     "health video"
+    ],
+    "outliers": [
+     {
+      "title": "পেট ব্যথা কমানোর ঘরোয়া উপায় | Stomach Pain Relief, Best Lines Bangla | Health Tips",
+      "channel": "Mitali's Food Hut",
+      "views": 478305,
+      "subs": 7490,
+      "ratio": 63.9,
+      "age_days": 1311,
+      "seconds": 93,
+      "tags": [
+       "টিপস",
+       "tips",
+       "tips bangla",
+       "বাংলা টিপস",
+       "health tips bangla",
+       "Best Lines Bangla"
+      ]
+     },
+     {
+      "title": "১টা উপায়ে ম্যাজিকের মত অতিরিক্ত ঝাল কমে যাবে || তরকারির ঝাল কমানোর উপায় || তরকারির লবন কমানোর উপায়",
+      "channel": "Ishi's Foodbook",
+      "views": 258513,
+      "subs": 6490,
+      "ratio": 39.8,
+      "age_days": 2231,
+      "seconds": 191,
+      "tags": [
+       "ঝাল কমানোর উপায়",
+       "লবন কমানোর উপায়",
+       "কিভাবে ঝাল কমাবেন",
+       "কিভাবে লবন কমাবেন",
+       "কুকিং টিপস",
+       "ইজি রেসিপি"
+      ]
+     },
+     {
+      "title": "পায়ুপথে জ্বালাপোড়ার কারণ ও সমাধান।moldar e jala pora cano hoi",
+      "channel": "Fit up now",
+      "views": 35937,
+      "subs": 526,
+      "ratio": 35.9,
+      "age_days": 495,
+      "seconds": 294,
+      "tags": []
+     },
+     {
+      "title": "রান্নায় আদা বেশি হলে করণীয়।।@recipesandblogsbytomachowd6224",
+      "channel": "Recipes by Toma",
+      "views": 57312,
+      "subs": 1880,
+      "ratio": 30.5,
+      "age_days": 1320,
+      "seconds": 34,
+      "tags": [
+       "kitchen tips",
+       "rannar tips"
+      ]
+     },
+     {
+      "title": "রান্নায় অতিরিক্ত ঝাল হয়ে গেলে কমানোর সহজ উপায় | rannay jhal komanor upay | bengali home cook",
+      "channel": "Bengali home cook ",
+      "views": 58540,
+      "subs": 4020,
+      "ratio": 14.6,
+      "age_days": 758,
+      "seconds": 142,
+      "tags": [
+       "রান্নার অতিরিক্ত ঝাল কমানোর সহজ ঘরোয়া উপায়",
+       "Bengali home cook",
+       "Bengali cooking",
+       "bangla ranna banna video",
+       "bangla recipes",
+       "cooking tips and tricks"
+      ]
+     },
+     {
+      "title": "মরিচের ঝালে হাত জ্বালা করছে? তাৎক্ষণিক কি করবেন জেনে রাখুন। প্রকৃতির রং",
+      "channel": "প্রকৃতির রং",
+      "views": 231388,
+      "subs": 21500,
+      "ratio": 10.8,
+      "age_days": 2074,
+      "seconds": 136,
+      "tags": [
+       "প্রকৃতির রং",
+       "Prokrritir rong",
+       "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
+       "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
+       "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
+       "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!"
+      ]
+     },
+     {
+      "title": "Chilli Hacks | মরিচ কাটার পর হাত জ্বললে করণীয় কি | Bangla Health Tips",
+      "channel": "NK Health Care",
+      "views": 235387,
+      "subs": 26600,
+      "ratio": 8.8,
+      "age_days": 1422,
+      "seconds": 97,
+      "tags": [
+       "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
+       "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
+       "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
+       "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!",
+       "মরিচের ঝালে হাত জ্বালা করছে",
+       "মরিচ ঝাল লাগে কেন"
+      ]
+     },
+     {
+      "title": "Burning Sensation in mouth and tongue: মুখের ভিতর তীব্র জ্বালা! কী করবেন?",
+      "channel": "ENT DOCTOR",
+      "views": 45353,
+      "subs": 8540,
+      "ratio": 5.3,
+      "age_days": 398,
+      "seconds": 450,
+      "tags": [
+       "oral health",
+       "burning mouth",
+       "oral cancer",
+       "mouth ulcer"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "পেট ব্যথা কমানোর ঘরোয়া উপায় | Stomach Pain Relief, Best Lines Bangla | Health Tips",
+      "channel": "Mitali's Food Hut",
+      "views": 478305,
+      "subs": 7490,
+      "ratio": 63.9,
+      "age_days": 1311,
+      "seconds": 93,
+      "tags": [
+       "টিপস",
+       "tips",
+       "tips bangla",
+       "বাংলা টিপস",
+       "health tips bangla",
+       "Best Lines Bangla"
+      ]
+     },
+     {
+      "title": "মুড়ি খেয়েই কমবে ওজন, বাড়বে না বয়স | Muri | Health Tips | Channel 24",
+      "channel": "Channel 24 Entertainment",
+      "views": 398384,
+      "subs": 2060000,
+      "ratio": 0.2,
+      "age_days": 719,
+      "seconds": 96,
+      "tags": [
+       "jhal muri",
+       "jhal muri recipe",
+       "king of jhal muri",
+       "masala mix jhal muri",
+       "jhal muri vorta",
+       "tasty jhal muri"
+      ]
+     },
+     {
+      "title": "১টা উপায়ে ম্যাজিকের মত অতিরিক্ত ঝাল কমে যাবে || তরকারির ঝাল কমানোর উপায় || তরকারির লবন কমানোর উপায়",
+      "channel": "Ishi's Foodbook",
+      "views": 258513,
+      "subs": 6490,
+      "ratio": 39.8,
+      "age_days": 2231,
+      "seconds": 191,
+      "tags": [
+       "ঝাল কমানোর উপায়",
+       "লবন কমানোর উপায়",
+       "কিভাবে ঝাল কমাবেন",
+       "কিভাবে লবন কমাবেন",
+       "কুকিং টিপস",
+       "ইজি রেসিপি"
+      ]
+     },
+     {
+      "title": "Chilli Hacks | মরিচ কাটার পর হাত জ্বললে করণীয় কি | Bangla Health Tips",
+      "channel": "NK Health Care",
+      "views": 235387,
+      "subs": 26600,
+      "ratio": 8.8,
+      "age_days": 1422,
+      "seconds": 97,
+      "tags": [
+       "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
+       "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
+       "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
+       "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!",
+       "মরিচের ঝালে হাত জ্বালা করছে",
+       "মরিচ ঝাল লাগে কেন"
+      ]
+     },
+     {
+      "title": "মরিচের ঝালে হাত জ্বালা করছে? তাৎক্ষণিক কি করবেন জেনে রাখুন। প্রকৃতির রং",
+      "channel": "প্রকৃতির রং",
+      "views": 231388,
+      "subs": 21500,
+      "ratio": 10.8,
+      "age_days": 2074,
+      "seconds": 136,
+      "tags": [
+       "প্রকৃতির রং",
+       "Prokrritir rong",
+       "মরিচ কাটলে হাত থেকে ঝাল দূর করার উপাই কি?",
+       "মরিচ কাটার পর হাত জ্বলতেছে কি করবো?",
+       "মরিচ লেগে হাতে জ্বলুনি হলে তা নিরাময়ে করণীয়?",
+       "কাঁচা বা শুকনা মরিচ থেকে ঝাল দূর করার একটি দারুণ কৌশল!"
+      ]
+     }
+    ]
+   }
+  },
+  "muri mieye gele": {
+   "suggest": [
+    {
+     "phrase": "muri recipe",
+     "score": 23.0
+    },
+    {
+     "phrase": "muri",
+     "score": 9.93
+    },
+    {
+     "phrase": "muri makha recipe",
+     "score": 8.33
+    },
+    {
+     "phrase": "muri masala recipe",
+     "score": 4.53
+    },
+    {
+     "phrase": "muri makha",
+     "score": 3.65
+    },
+    {
+     "phrase": "muri diye recipe",
+     "score": 0.65
+    },
+    {
+     "phrase": "muri ghugni chop",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 6072,
+    "share_shorts": 0.07,
+    "share_questions": 0.0,
+    "median_title_chars": 68,
+    "recurring_words": [
+     "rain",
+     "asmr"
+    ],
+    "common_tags": [
+     "rain sounds for sleeping",
+     "rain sounds",
+     "rain",
+     "heav rain",
+     "thunder storm",
+     "relaxing",
+     "chinese drama"
+    ],
+    "outliers": [
+     {
+      "title": "Solwara Vavine - Jnr Raepom",
+      "channel": "McKenna Geno",
+      "views": 3398372,
+      "subs": 22500,
+      "ratio": 151.0,
+      "age_days": 2874,
+      "seconds": 240,
+      "tags": [
+       "Central Music",
+       "PNG",
+       "Jnr Raepom"
+      ]
+     },
+     {
+      "title": "Full Video: Father and Twin Sons Help an Abandoned Elderly Woman in a Run-Down Hut in the Forest",
+      "channel": "Triệu Hoan TV",
+      "views": 112945,
+      "subs": 3100,
+      "ratio": 36.4,
+      "age_days": 7,
+      "seconds": 12764,
+      "tags": [
+       "Trieu Hoan TV",
+       "Trieu Hoan",
+       "father and twin sons",
+       "twin sons",
+       "helping elderly woman",
+       "abandoned elderly woman"
+      ]
+     },
+     {
+      "title": "Super heavy rain in rural Indonesia, suitable for those of you who have insomnia and tinnitus, ASMR",
+      "channel": "PIPIR IMAH RAIN",
+      "views": 61145,
+      "subs": 8060,
+      "ratio": 7.6,
+      "age_days": 602,
+      "seconds": 6445,
+      "tags": [
+       "Rain sounds for sleeping",
+       "Rain Sounds",
+       "Rain",
+       "heav rain",
+       "Thunder storm",
+       "relaxing"
+      ]
+     },
+     {
+      "title": "SALZBURG: The Most Magical Christmas Market in the World 🎄 The Opening & Tree Lighting Ceremony",
+      "channel": "Travel Walks and Tours",
+      "views": 12044,
+      "subs": 2290,
+      "ratio": 5.3,
+      "age_days": 20,
+      "seconds": 4442,
+      "tags": [
+       "salzburg christmas market",
+       "salzburg christmas market 2026",
+       "salzburg christkindlmarkt",
+       "salzburg christkindlmarkt 2026",
+       "austria christmas market",
+       "best christmas market in europe"
+      ]
+     },
+     {
+      "title": "伺候瘫痪婆婆8年，遗产却只分我一间破老宅，全家等着看我笑话！殊不知婆婆早在菜地埋下巨额家产，我转身成了富婆，贪心全家跪着求分钱",
+      "channel": "七曜剧场MaxDrama",
+      "views": 17288,
+      "subs": 6980,
+      "ratio": 2.5,
+      "age_days": 15,
+      "seconds": 6072,
+      "tags": [
+       "女频",
+       "女频短剧",
+       "甜宠",
+       "虐恋",
+       "意难平",
+       "破镜重圆"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Solwara Vavine - Jnr Raepom",
+      "channel": "McKenna Geno",
+      "views": 3398372,
+      "subs": 22500,
+      "ratio": 151.0,
+      "age_days": 2874,
+      "seconds": 240,
+      "tags": [
+       "Central Music",
+       "PNG",
+       "Jnr Raepom"
+      ]
+     },
+     {
+      "title": "Full Video: Father and Twin Sons Help an Abandoned Elderly Woman in a Run-Down Hut in the Forest",
+      "channel": "Triệu Hoan TV",
+      "views": 112945,
+      "subs": 3100,
+      "ratio": 36.4,
+      "age_days": 7,
+      "seconds": 12764,
+      "tags": [
+       "Trieu Hoan TV",
+       "Trieu Hoan",
+       "father and twin sons",
+       "twin sons",
+       "helping elderly woman",
+       "abandoned elderly woman"
+      ]
+     },
+     {
+      "title": "Super heavy rain in rural Indonesia, suitable for those of you who have insomnia and tinnitus, ASMR",
+      "channel": "PIPIR IMAH RAIN",
+      "views": 61145,
+      "subs": 8060,
+      "ratio": 7.6,
+      "age_days": 602,
+      "seconds": 6445,
+      "tags": [
+       "Rain sounds for sleeping",
+       "Rain Sounds",
+       "Rain",
+       "heav rain",
+       "Thunder storm",
+       "relaxing"
+      ]
+     },
+     {
+      "title": "The Insane Story of the Richest Man in America | Howard Hughes",
+      "channel": "Evan Carmichael",
+      "views": 31120,
+      "subs": 4690000,
+      "ratio": 0.0,
+      "age_days": 5,
+      "seconds": 3053,
+      "tags": [
+       "entrepreneur",
+       "yt:cc=on",
+       "evancarmichael"
+      ]
+     },
+     {
+      "title": "伺候瘫痪婆婆8年，遗产却只分我一间破老宅，全家等着看我笑话！殊不知婆婆早在菜地埋下巨额家产，我转身成了富婆，贪心全家跪着求分钱",
+      "channel": "七曜剧场MaxDrama",
+      "views": 17288,
+      "subs": 6980,
+      "ratio": 2.5,
+      "age_days": 15,
+      "seconds": 6072,
+      "tags": [
+       "女频",
+       "女频短剧",
+       "甜宠",
+       "虐恋",
+       "意难平",
+       "破镜重圆"
       ]
      }
     ]
