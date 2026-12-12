@@ -18,7 +18,11 @@ The owner asked for this on 12 Dec 2026: a second YouTube account, posting Benga
 > - The courtyard, chulha and banana leaves stay as a soft blurred background.
 > - Maa and Minu (section 2) are no longer used in the frame.
 > - Style tag for food-first shots: "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16."
-> - A recipe Short opens on the finished dish, then a top-down shot of ALL the ingredients while their quantities are spoken, then one step per clip (7 clips, about 55 s).
+> - **The making process is the heart of every Short** (owner, 12 Dec 2026: "Making process should be emphasized"):
+>   - At least two thirds of the clips are numbered steps, each opening its narration with "ধাপ এক / দুই / …" and showing the action happening: water pouring, grinding on the shil-nora, cumin crackling, the paste drying, sealing, rolling, the kochuri puffing.
+>   - The hook and the serving shot get one short clip each, with short narration.
+>   - A recipe Short is the finished dish (hook) → a top-down shot of ALL the ingredients with quantities → one clip per step (5-6 steps) → serve. That makes 8-9 clips, about 65-75 s.
+>   - A hack Short is the problem → the fix as 3-4 numbered steps (for example: lower the heat, whisk, add a spoon at a time, simmer and taste) → the result. That makes 6 clips, about 45 s, and the "why" is spoken during the step it explains.
 
 ## 1. What makes it different from StorySutra's hacks
 
