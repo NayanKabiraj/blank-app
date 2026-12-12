@@ -1,1653 +1,1789 @@
 {
- "generated": "2026-12-12T00:11:50+00:00",
+ "generated": "2026-12-12T00:14:18+00:00",
  "queries": {
-  "how to learn a skill faster": {
+  "the ant and the grasshopper story": {
    "suggest": [
     {
-     "phrase": "how to learn a skill fast",
-     "score": 8.38
+     "phrase": "the ant and the grasshopper story in hindi",
+     "score": 4.08
     },
     {
-     "phrase": "fastest way to learn a skill",
-     "score": 4.53
+     "phrase": "the ant and the grasshopper story in tamil",
+     "score": 2.78
     },
     {
-     "phrase": "how to learn skills faster huberman lab podcast",
-     "score": 3.25
-    },
-    {
-     "phrase": "how to learn a skill quickly",
-     "score": 2.9
-    },
-    {
-     "phrase": "how to learn a new skill quickly and effectively",
-     "score": 2.0
-    },
-    {
-     "phrase": "how to learn any skill faster in hindi",
-     "score": 1.79
-    },
-    {
-     "phrase": "how to learn any skill faster with ai",
-     "score": 1.64
-    },
-    {
-     "phrase": "how to learn any skill so fast it feels illegal",
-     "score": 1.5
-    },
-    {
-     "phrase": "how to learn skills faster football",
-     "score": 1.2
-    },
-    {
-     "phrase": "how to learn a new skill faster",
-     "score": 1.18
-    },
-    {
-     "phrase": "how to learn any skill faster",
-     "score": 1.17
-    },
-    {
-     "phrase": "how to learn technical skills faster",
-     "score": 1.11
-    },
-    {
-     "phrase": "how to learn calisthenics skills faster",
-     "score": 1.1
-    },
-    {
-     "phrase": "how to learn motor skills faster",
-     "score": 1.0
-    },
-    {
-     "phrase": "how to learn any skill so fast it feels like cheating",
-     "score": 0.98
-    },
-    {
-     "phrase": "how to learn any skill so fast it feels",
-     "score": 0.71
-    },
-    {
-     "phrase": "how to learn skills fast alex hormozi",
-     "score": 0.7
-    },
-    {
-     "phrase": "how to learn a skill",
-     "score": 0.61
-    },
-    {
-     "phrase": "how to learn skills fast",
-     "score": 0.5
-    },
-    {
-     "phrase": "how to learn calisthenics skills fast",
-     "score": 0.5
-    },
-    {
-     "phrase": "how to learn football skills fast",
-     "score": 0.5
-    },
-    {
-     "phrase": "how to learn physical skills faster",
-     "score": 0.5
-    },
-    {
-     "phrase": "how to learn any skill so fast that it feels like cheating",
-     "score": 0.5
-    },
-    {
-     "phrase": "how to learn any skill so fast it feels illegal collin the chad",
-     "score": 0.37
-    },
-    {
-     "phrase": "how to learn a new skill quickly",
-     "score": 0.33
-    },
-    {
-     "phrase": "how to learn technology skills fast",
-     "score": 0.33
-    },
-    {
-     "phrase": "how to learn any skill fast",
-     "score": 0.25
-    },
-    {
-     "phrase": "how to learn skills faster andrew huberman",
-     "score": 0.25
-    },
-    {
-     "phrase": "how to learn complex skills so fast",
-     "score": 0.25
-    },
-    {
-     "phrase": "how to learn fast typing skills",
-     "score": 0.25
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 755,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 47,
-    "recurring_words": [
-     "learn",
-     "fast",
-     "anything",
-     "faster",
-     "skill",
-     "feels",
-     "illegal",
-     "skills"
-    ],
-    "common_tags": [
-     "andrew huberman",
-     "huberman lab podcast",
-     "huberman podcast",
-     "dr. andrew huberman",
-     "neuroscience",
-     "huberman lab",
-     "justin sung",
-     "dr justin sung"
-    ],
-    "outliers": [
-     {
-      "title": "The Lazy Method I Used to Learn Skills 10x Faster",
-      "channel": "GRIT WISE",
-      "views": 503507,
-      "subs": 8930,
-      "ratio": 56.4,
-      "age_days": 493,
-      "seconds": 260,
-      "tags": [
-       "self improvement",
-       "mindset",
-       "personal development",
-       "online marketing",
-       "online business",
-       "make money online"
-      ]
-     },
-     {
-      "title": "How To Learn Any Skill So Fast It Feels Like Cheating",
-      "channel": "Scattered",
-      "views": 1663716,
-      "subs": 35300,
-      "ratio": 47.1,
-      "age_days": 683,
-      "seconds": 638,
-      "tags": [
-       "Skills"
-      ]
-     },
-     {
-      "title": "how to learn ANYTHING faster than anyone",
-      "channel": "Older Brother",
-      "views": 5113222,
-      "subs": 127000,
-      "ratio": 40.3,
-      "age_days": 673,
-      "seconds": 353,
-      "tags": []
-     },
-     {
-      "title": "how to become a f*cking expert at anything FAST",
-      "channel": "Older Brother",
-      "views": 1046707,
-      "subs": 127000,
-      "ratio": 8.2,
-      "age_days": 883,
-      "seconds": 287,
-      "tags": []
-     },
-     {
-      "title": "How To Learn Anything Fast | Dr. Andrew Huberman",
-      "channel": "Brain Mindset",
-      "views": 603483,
-      "subs": 141000,
-      "ratio": 4.3,
-      "age_days": 1352,
-      "seconds": 565,
-      "tags": []
-     },
-     {
-      "title": "How To Learn So Fast It’s Almost Unfair",
-      "channel": "Sandeep Swadia",
-      "views": 6399088,
-      "subs": 1780000,
-      "ratio": 3.6,
-      "age_days": 358,
-      "seconds": 755,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "The first 20 hours -- how to learn anything | Josh Kaufman | TEDxCSU",
-      "channel": "TEDx Talks",
-      "views": 44023811,
-      "subs": 44800000,
-      "ratio": 1.0,
-      "age_days": 5021,
-      "seconds": 1167,
-      "tags": [
-       "United States (Country)",
-       "tedx talk",
-       "Psychology",
-       "Colorado State University",
-       "English",
-       "tedx"
-      ]
-     },
-     {
-      "title": "How To Learn So Fast It’s Almost Unfair",
-      "channel": "Sandeep Swadia",
-      "views": 6399088,
-      "subs": 1780000,
-      "ratio": 3.6,
-      "age_days": 358,
-      "seconds": 755,
-      "tags": []
-     },
-     {
-      "title": "how to learn ANYTHING faster than anyone",
-      "channel": "Older Brother",
-      "views": 5113222,
-      "subs": 127000,
-      "ratio": 40.3,
-      "age_days": 673,
-      "seconds": 353,
-      "tags": []
-     },
-     {
-      "title": "How To Learn Any Skill So Fast It Feels Illegal",
-      "channel": "Justin Sung",
-      "views": 3330486,
-      "subs": 2320000,
-      "ratio": 1.4,
-      "age_days": 932,
-      "seconds": 828,
-      "tags": [
-       "justin sung",
-       "dr justin sung",
-       "studying"
-      ]
-     },
-     {
-      "title": "How to Learn Skills Faster",
-      "channel": "Andrew Huberman",
-      "views": 1752788,
-      "subs": 8070000,
-      "ratio": 0.2,
-      "age_days": 2035,
-      "seconds": 6735,
-      "tags": [
-       "andrew huberman",
-       "huberman lab podcast",
-       "huberman podcast",
-       "dr. andrew huberman",
-       "neuroscience",
-       "huberman lab"
-      ]
-     }
-    ]
-   }
-  },
-  "spaced repetition": {
-   "suggest": [
-    {
-     "phrase": "does spaced repetition work",
-     "score": 3.25
-    },
-    {
-     "phrase": "how spaced repetition works",
-     "score": 2.37
-    },
-    {
-     "phrase": "spaced repetition app",
-     "score": 1.5
-    },
-    {
-     "phrase": "what is spaced repetition",
-     "score": 1.5
-    },
-    {
-     "phrase": "spaced repetition hindi",
-     "score": 1.49
-    },
-    {
-     "phrase": "spaced repetition how to do",
-     "score": 1.39
-    },
-    {
-     "phrase": "spaced repetition obsidian",
-     "score": 1.25
-    },
-    {
-     "phrase": "spaced repetition flashcards",
-     "score": 1.2
-    },
-    {
-     "phrase": "spaced repetition example",
-     "score": 1.16
-    },
-    {
-     "phrase": "spaced repetition plugin obsidian",
-     "score": 1.12
-    },
-    {
-     "phrase": "spaced repetition method",
-     "score": 1.12
-    },
-    {
-     "phrase": "spaced repetition reminder app",
-     "score": 1.11
-    },
-    {
-     "phrase": "spaced repetition technique",
-     "score": 1.11
-    },
-    {
-     "phrase": "why spaced repetition works",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition bangla",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition chess",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition days",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition english",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition google sheets",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition in obsidian",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition kurdish",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition language learning",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition notion",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition song",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition without flashcards",
-     "score": 1.0
-    },
-    {
-     "phrase": "spaced repetition app free",
-     "score": 0.83
-    },
-    {
-     "phrase": "what is spaced repetition technique",
-     "score": 0.83
-    },
-    {
-     "phrase": "how does anki spaced repetition work",
-     "score": 0.82
-    },
-    {
-     "phrase": "spaced repetition reading",
-     "score": 0.76
-    },
-    {
-     "phrase": "spaced repetition chart",
-     "score": 0.75
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 627,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 53,
-    "recurring_words": [
-     "spaced",
-     "repetition",
-     "study"
-    ],
-    "common_tags": [
-     "spaced repetition",
-     "study tips",
-     "how to study",
-     "how to study for exams",
-     "learn faster",
-     "language learning",
-     "language",
-     "languages"
-    ],
-    "outliers": [
-     {
-      "title": "How to Use Spaced Repetition in 3 Minutes",
-      "channel": "Karl Avillo, MD",
-      "views": 204511,
-      "subs": 66000,
-      "ratio": 3.1,
-      "age_days": 1332,
-      "seconds": 181,
-      "tags": []
-     },
-     {
-      "title": "Spaced Repetition:  The most powerful study technique",
-      "channel": "Tiny Medicine",
-      "views": 216939,
-      "subs": 87300,
-      "ratio": 2.5,
-      "age_days": 2738,
-      "seconds": 153,
-      "tags": [
-       "spaced repetition",
-       "forgetting curves",
-       "how to study",
-       "how to study effectively",
-       "how to study for exams",
-       "how to study for finals"
-      ]
-     },
-     {
-      "title": "Improve Your Art With Spaced Repetition - the ultimate step-by-step guide",
-      "channel": "10,000hrs",
-      "views": 78652,
-      "subs": 37200,
-      "ratio": 2.1,
-      "age_days": 1003,
-      "seconds": 2022,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "How to Study for Exams - Spaced Repetition | Evidence-based revision tips",
-      "channel": "Ali Abdaal",
-      "views": 2288621,
-      "subs": 6710000,
-      "ratio": 0.3,
-      "age_days": 3169,
-      "seconds": 1582,
-      "tags": [
-       "study tips",
-       "how to study",
-       "revision tips",
-       "how to revise",
-       "exam revision",
-       "exam study"
-      ]
-     },
-     {
-      "title": "The PROBLEM with Active Recall and Spaced Repetition (Truth Behind Studying Smarter)",
-      "channel": "Justin Sung",
-      "views": 1264625,
-      "subs": 2320000,
-      "ratio": 0.5,
-      "age_days": 1879,
-      "seconds": 2501,
-      "tags": [
-       "justin sung",
-       "dr justin sung"
-      ]
-     },
-     {
-      "title": "Spaced repetition in learning theory",
-      "channel": "Osmosis from Elsevier",
-      "views": 708314,
-      "subs": 3820000,
-      "ratio": 0.2,
-      "age_days": 3775,
-      "seconds": 268,
-      "tags": [
-       "Health (Industry)",
-       "Medicine (Field of Study)",
-       "Osmosis",
-       "Pathology (Medical Specialty)",
-       "what is",
-       "nursing (field of study)"
-      ]
-     },
-     {
-      "title": "11 Ways to Spaced Repetition in 11 Minutes",
-      "channel": "Mike and Matty",
-      "views": 380097,
-      "subs": 1370000,
-      "ratio": 0.3,
-      "age_days": 1982,
-      "seconds": 662,
-      "tags": [
-       "Spaced Repetition",
-       "spaced repetition app",
-       "remnote",
-       "mike and matty",
-       "spaced repetition flashcards",
-       "spaced repetition system"
-      ]
-     },
-     {
-      "title": "Spaced Repetition:  The most powerful study technique",
-      "channel": "Tiny Medicine",
-      "views": 216939,
-      "subs": 87300,
-      "ratio": 2.5,
-      "age_days": 2738,
-      "seconds": 153,
-      "tags": [
-       "spaced repetition",
-       "forgetting curves",
-       "how to study",
-       "how to study effectively",
-       "how to study for exams",
-       "how to study for finals"
-      ]
-     }
-    ]
-   }
-  },
-  "why does music make you want to dance": {
-   "suggest": [
-    {
-     "phrase": "a song that makes you want to dance",
-     "score": 20.67
-    },
-    {
-     "phrase": "music that makes you want to dance",
-     "score": 7.28
-    },
-    {
-     "phrase": "why do we dance to music",
-     "score": 5.67
-    },
-    {
-     "phrase": "how to feel the music when dancing",
-     "score": 5.58
-    },
-    {
-     "phrase": "how does this music make you feel",
-     "score": 2.57
-    },
-    {
-     "phrase": "song that will make you want to dance",
-     "score": 2.08
-    },
-    {
-     "phrase": "why does music move us",
-     "score": 1.33
-    },
-    {
-     "phrase": "music that makes me dance at 3am",
-     "score": 1.25
-    },
-    {
-     "phrase": "music make you want to dance",
-     "score": 1.0
-    },
-    {
-     "phrase": "song that fits any dance",
-     "score": 0.67
-    },
-    {
-     "phrase": "songs that make me wanna dance at 3am",
-     "score": 0.5
-    },
-    {
-     "phrase": "music can make you dance",
-     "score": 0.33
-    },
-    {
-     "phrase": "the songs will make you dance",
-     "score": 0.33
-    },
-    {
-     "phrase": "the music that makes me dance",
-     "score": 0.33
-    },
-    {
-     "phrase": "when the music make you move",
-     "score": 0.2
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 253,
-    "share_shorts": 0.0,
-    "share_questions": 0.2,
-    "median_title_chars": 48,
-    "recurring_words": [
-     "dance",
-     "music",
-     "video",
-     "official",
-     "make",
-     "that"
-    ],
-    "common_tags": [
-     "science",
-     "psychology",
-     "pop music"
-    ],
-    "outliers": [
-     {
-      "title": "Debbie deb When I Hear Music It makes me dance",
-      "channel": "GEE DOGG 714",
-      "views": 541643,
-      "subs": 1020,
-      "ratio": 531.0,
-      "age_days": 3617,
-      "seconds": 390,
-      "tags": []
-     },
-     {
-      "title": "Music Explained in 4 Minutes",
-      "channel": "reality",
-      "views": 618350,
-      "subs": 14700,
-      "ratio": 42.1,
-      "age_days": 912,
-      "seconds": 241,
-      "tags": [
-       "science",
-       "psychology",
-       "human nature"
-      ]
-     },
-     {
-      "title": "Party music mix ~ Best songs that make you dance",
-      "channel": "A.C Vibes",
-      "views": 16709142,
-      "subs": 709000,
-      "ratio": 23.6,
-      "age_days": 1610,
-      "seconds": 3445,
-      "tags": [
-       "AC Vibes",
-       "pop music",
-       "songs makes you feel better",
-       "happy songs",
-       "party music",
-       "songs to put you in a good mood"
-      ]
-     },
-     {
-      "title": "Why Do People Dance To Music",
-      "channel": "Hubble",
-      "views": 20966,
-      "subs": 1230,
-      "ratio": 17.0,
-      "age_days": 2123,
-      "seconds": 373,
-      "tags": []
-     },
-     {
-      "title": "Digital Underground - The Humpty Dance (Official 4K Music Video)",
-      "channel": "Tommy Boy",
-      "views": 58678785,
-      "subs": 3630000,
-      "ratio": 16.2,
-      "age_days": 3242,
-      "seconds": 304,
-      "tags": [
-       "Hip Hop",
-       "Los Angeles",
-       "Classic Hip Hop",
-       "Tommy Boy",
-       "Digital Underground",
-       "90s"
-      ]
-     },
-     {
-      "title": "Dance Dance Dance Battle (Music Video)",
-      "channel": "MattyBRaps",
-      "views": 162977594,
-      "subs": 15500000,
-      "ratio": 10.5,
-      "age_days": 1583,
-      "seconds": 150,
-      "tags": [
-       "Dance Dance Dance Battle",
-       "Dance Battle",
-       "Dance",
-       "MattyBRaps",
-       "JoJo",
-       "Kids"
-      ]
-     },
-     {
-      "title": "Can You Dance - KRS-One (Official Music Video)",
-      "channel": "KRS- One",
-      "views": 974676,
-      "subs": 145000,
-      "ratio": 6.7,
-      "age_days": 1746,
-      "seconds": 209,
-      "tags": []
-     },
-     {
-      "title": "Bruno Mars - I Just Might [Official Music Video]",
-      "channel": "Bruno Mars",
-      "views": 191597824,
-      "subs": 44800000,
-      "ratio": 4.3,
-      "age_days": 337,
-      "seconds": 213,
-      "tags": [
-       "bruno mars",
-       "bruno",
-       "atlantic records",
-       "official video",
-       "pop music",
-       "R&B"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Bruno Mars - I Just Might [Official Music Video]",
-      "channel": "Bruno Mars",
-      "views": 191597824,
-      "subs": 44800000,
-      "ratio": 4.3,
-      "age_days": 337,
-      "seconds": 213,
-      "tags": [
-       "bruno mars",
-       "bruno",
-       "atlantic records",
-       "official video",
-       "pop music",
-       "R&B"
-      ]
-     },
-     {
-      "title": "Dance Dance Dance Battle (Music Video)",
-      "channel": "MattyBRaps",
-      "views": 162977594,
-      "subs": 15500000,
-      "ratio": 10.5,
-      "age_days": 1583,
-      "seconds": 150,
-      "tags": [
-       "Dance Dance Dance Battle",
-       "Dance Battle",
-       "Dance",
-       "MattyBRaps",
-       "JoJo",
-       "Kids"
-      ]
-     },
-     {
-      "title": "Digital Underground - The Humpty Dance (Official 4K Music Video)",
-      "channel": "Tommy Boy",
-      "views": 58678785,
-      "subs": 3630000,
-      "ratio": 16.2,
-      "age_days": 3242,
-      "seconds": 304,
-      "tags": [
-       "Hip Hop",
-       "Los Angeles",
-       "Classic Hip Hop",
-       "Tommy Boy",
-       "Digital Underground",
-       "90s"
-      ]
-     },
-     {
-      "title": "Party music mix ~ Best songs that make you dance",
-      "channel": "A.C Vibes",
-      "views": 16709142,
-      "subs": 709000,
-      "ratio": 23.6,
-      "age_days": 1610,
-      "seconds": 3445,
-      "tags": [
-       "AC Vibes",
-       "pop music",
-       "songs makes you feel better",
-       "happy songs",
-       "party music",
-       "songs to put you in a good mood"
-      ]
-     },
-     {
-      "title": "Zapp - I Can Make You Dance (Official Music Video)",
-      "channel": "RHINO",
-      "views": 7086681,
-      "subs": 8860000,
-      "ratio": 0.8,
-      "age_days": 2720,
-      "seconds": 253,
-      "tags": [
-       "zapp",
-       "zapp Music Videos",
-       "zapp Videos",
-       "zapp Songs",
-       "zapp 80s",
-       "zapp playlist"
-      ]
-     }
-    ]
-   }
-  },
-  "what is syncopation": {
-   "suggest": [
-    {
-     "phrase": "what is syncopation in music",
-     "score": 8.77
-    },
-    {
-     "phrase": "what is syncopated rhythm",
-     "score": 7.95
-    },
-    {
-     "phrase": "syncopation vs non syncopation",
-     "score": 3.59
-    },
-    {
-     "phrase": "what is syzygy",
-     "score": 2.98
-    },
-    {
-     "phrase": "what does syncopation sound like",
+     "phrase": "the ant and the grasshopper story telling",
      "score": 2.5
     },
     {
-     "phrase": "what is syncopation in drums",
-     "score": 2.33
+     "phrase": "the ant the grasshopper story",
+     "score": 2.13
     },
     {
-     "phrase": "what is syncopation guitar",
-     "score": 2.07
-    },
-    {
-     "phrase": "what is a syncopated beat",
+     "phrase": "the ant and the grasshopper story in english",
      "score": 2.0
     },
     {
-     "phrase": "what is syncopation in piano",
-     "score": 1.45
+     "phrase": "the ant and the grasshopper story in telugu",
+     "score": 1.82
     },
     {
-     "phrase": "what is syncopation in guitar",
-     "score": 0.92
+     "phrase": "the ant and the grasshopper story writing",
+     "score": 1.73
     },
     {
-     "phrase": "syncopation on third count",
-     "score": 0.2
+     "phrase": "the ant and the grasshopper story hindi",
+     "score": 1.68
     },
     {
-     "phrase": "what is synchrotron",
-     "score": 0.17
+     "phrase": "the ant and the grasshopper story moral",
+     "score": 1.41
+    },
+    {
+     "phrase": "the ant and the grasshopper story telling competition",
+     "score": 1.38
+    },
+    {
+     "phrase": "the ant and the grasshopper story by william somerset maugham in english",
+     "score": 1.3
+    },
+    {
+     "phrase": "the ant and the grasshopper story tagalog",
+     "score": 1.12
+    },
+    {
+     "phrase": "the ant and the grasshopper story ai",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story class 3",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story drawing",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story english",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story for lkg",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story grade 1",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story kannada",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story lkg",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper nursery story",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper original story",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story picture",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story reading",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story short",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story in urdu",
+     "score": 1.0
+    },
+    {
+     "phrase": "the ant and the grasshopper story with action",
+     "score": 0.87
+    },
+    {
+     "phrase": "the ant and the grasshopper kannada",
+     "score": 0.86
+    },
+    {
+     "phrase": "the ant and the grasshopper story with props",
+     "score": 0.83
+    },
+    {
+     "phrase": "the ant and the grasshopper story in bangla",
+     "score": 0.79
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 176,
-    "share_shorts": 0.13,
-    "share_questions": 0.4,
-    "median_title_chars": 29,
+    "median_seconds": 421,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 67,
     "recurring_words": [
-     "syncopation",
-     "what"
+     "grasshopper",
+     "kids",
+     "fables",
+     "english",
+     "stories",
+     "story",
+     "aesop's",
+     "bedtime",
+     "fairy",
+     "ants"
     ],
     "common_tags": [
-     "syncopation",
-     "rhythm",
-     "music theory",
-     "music",
-     "jazz",
-     "piano"
+     "the ant and the grasshopper",
+     "ant",
+     "grasshopper",
+     "the ant and the grasshopper (book)"
     ],
     "outliers": [
      {
-      "title": "SYNCOPATION in 3 Minutes",
-      "channel": "Nice Guy Music",
-      "views": 129250,
-      "subs": 1380,
-      "ratio": 93.7,
-      "age_days": 1468,
-      "seconds": 207,
-      "tags": [
-       "music theory",
-       "rhythm",
-       "composers"
-      ]
-     },
-     {
-      "title": "Syncopation Example",
-      "channel": "Berkley H.S. Bands",
-      "views": 59998,
-      "subs": 218,
-      "ratio": 60.0,
-      "age_days": 2118,
-      "seconds": 16,
+      "title": "Silly Symphony The Grasshopper And The Ants",
+      "channel": "Tưis rubi",
+      "views": 320963,
+      "subs": 667,
+      "ratio": 321.0,
+      "age_days": 3367,
+      "seconds": 460,
       "tags": []
      },
      {
-      "title": "Syncopation for Kids (5th - Lesson 2)",
-      "channel": "Mr. Hunt's Music (Mr. Hunt's Music)",
-      "views": 21855,
-      "subs": 493,
-      "ratio": 21.9,
-      "age_days": 2264,
-      "seconds": 122,
+      "title": "Aesop's Fables \"The Ant and the Grasshopper\" Short Film",
+      "channel": "Animaza Studios",
+      "views": 1846738,
+      "subs": 16600,
+      "ratio": 111.2,
+      "age_days": 2751,
+      "seconds": 309,
       "tags": [
-       "music for kids",
-       "syncopation for kids",
-       "syncopation lesson",
-       "syncopation for children",
-       "5th grade music lessons",
-       "k-5 music lessons"
+       "Animaza Studios",
+       "Ant",
+       "Grasshopper",
+       "Aesop",
+       "Fable",
+       "Animation"
       ]
      },
      {
-      "title": "What is Syncopation?",
-      "channel": "Lerner's Education",
-      "views": 20431,
-      "subs": 919,
-      "ratio": 20.4,
-      "age_days": 2082,
-      "seconds": 176,
-      "tags": [
-       "what is syncopation?",
-       "what is syncopation in music?",
-       "examples of syncopation",
-       "examples of syncopated rhythms",
-       "syncopation",
-       "syncopation example"
-      ]
-     },
-     {
-      "title": "Visual Demonstration of Syncopation",
-      "channel": "Music Teacher Videos",
-      "views": 29090,
-      "subs": 3660,
-      "ratio": 7.9,
-      "age_days": 1642,
-      "seconds": 29,
+      "title": "The Grasshopper and the Ants",
+      "channel": "Nostalgimannen",
+      "views": 57039,
+      "subs": 745,
+      "ratio": 57.0,
+      "age_days": 454,
+      "seconds": 505,
       "tags": []
      },
      {
-      "title": "What does \"Syncopation\" mean?",
-      "channel": "Andi Rohde: English Channel",
-      "views": 26950,
-      "subs": 5010,
-      "ratio": 5.4,
-      "age_days": 2011,
-      "seconds": 343,
+      "title": "The Ant & The Grasshopper - Bedtime Stories | English Cartoon For Kids | Fairy Tales In English",
+      "channel": "Kids Planet English",
+      "views": 6777826,
+      "subs": 181000,
+      "ratio": 37.4,
+      "age_days": 2661,
+      "seconds": 441,
       "tags": [
-       "musical expressions",
-       "explained",
-       "explanation",
-       "defined",
-       "definition",
-       "syncopation"
+       "kids movies",
+       "kids movies in english",
+       "english animated full movies",
+       "english movie",
+       "animated movies",
+       "cartoon movie"
       ]
      },
      {
-      "title": "A Guide to Rhythm Reading: Syncopation ~Papaya Edition~",
-      "channel": "Visual Musical Minds",
-      "views": 823887,
-      "subs": 203000,
-      "ratio": 4.1,
-      "age_days": 2994,
-      "seconds": 176,
+      "title": "The Ant and the Grasshopper 🐜🎻 Bedtime Stories for Kids | 3D Fairy Tale",
+      "channel": "Zgapariko English",
+      "views": 1668013,
+      "subs": 45000,
+      "ratio": 37.1,
+      "age_days": 267,
+      "seconds": 639,
       "tags": [
-       "Rhythm Reading",
-       "Syncopated Rhythms",
-       "A Guide To Rhythm Reading",
-       "ti ta ti",
-       "syncopate",
-       "Shake the papaya down"
+       "the ant and the grasshopper",
+       "ant and grasshopper story",
+       "bedtime stories for kids",
+       "fairy tales in english",
+       "3d animation fairy tale",
+       "aesops fables for kids"
       ]
      },
      {
-      "title": "Music Theory: Syncopation",
-      "channel": "Drummers Academy",
-      "views": 15592,
-      "subs": 7860,
-      "ratio": 2.0,
-      "age_days": 2519,
-      "seconds": 147,
+      "title": "Aesop’s Fables #006 | The Ant and the Grasshopper | Moral Story for Kids",
+      "channel": "BoBo Kids English",
+      "views": 63888,
+      "subs": 2620,
+      "ratio": 24.4,
+      "age_days": 522,
+      "seconds": 182,
+      "tags": []
+     },
+     {
+      "title": "Aesop's Fables: The Ant and the Grasshopper",
+      "channel": "English Short Stories",
+      "views": 24324,
+      "subs": 276,
+      "ratio": 24.3,
+      "age_days": 2316,
+      "seconds": 103,
       "tags": [
-       "John Vooght",
-       "jvdrumlessons",
-       "drum lessons",
-       "music theory",
-       "syncopation"
+       "aesops fables",
+       "aesops fable",
+       "aesop's fable",
+       "moral lesson",
+       "moral",
+       "learn english"
+      ]
+     },
+     {
+      "title": "The Grasshopper and the Ants 🦗🐜 | ABCmouse Aesop Fables Read-Along for Kids 📚",
+      "channel": "ABCmouse",
+      "views": 36821507,
+      "subs": 2400000,
+      "ratio": 15.3,
+      "age_days": 2809,
+      "seconds": 229,
+      "tags": [
+       "abcmouse.com",
+       "abcmouse",
+       "abc",
+       "mouse",
+       "abc mouse",
+       "kids"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "when the beat hits.. wrong?",
-      "channel": "Synthet",
-      "views": 1941888,
-      "subs": 1640000,
-      "ratio": 1.2,
-      "age_days": 793,
-      "seconds": 138,
+      "title": "The Ant and the Grasshopper | CoComelon Nursery Rhymes & Kids Songs",
+      "channel": "Cocomelon - Nursery Rhymes",
+      "views": 653869434,
+      "subs": 203000000,
+      "ratio": 3.2,
+      "age_days": 2951,
+      "seconds": 178,
       "tags": [
-       "music",
-       "fl studio",
-       "producer tutorial",
-       "music producer",
-       "how to produce",
-       "fl studio 2024"
+       "kids animation",
+       "baby songs",
+       "kid songs",
+       "kindergarten",
+       "kids entertainment",
+       "preschool"
       ]
      },
      {
-      "title": "A Guide to Rhythm Reading: Syncopation ~Papaya Edition~",
-      "channel": "Visual Musical Minds",
-      "views": 823887,
-      "subs": 203000,
-      "ratio": 4.1,
-      "age_days": 2994,
-      "seconds": 176,
+      "title": "The Grasshopper and the Ants 🦗🐜 | ABCmouse Aesop Fables Read-Along for Kids 📚",
+      "channel": "ABCmouse",
+      "views": 36821507,
+      "subs": 2400000,
+      "ratio": 15.3,
+      "age_days": 2809,
+      "seconds": 229,
       "tags": [
-       "Rhythm Reading",
-       "Syncopated Rhythms",
-       "A Guide To Rhythm Reading",
-       "ti ta ti",
-       "syncopate",
-       "Shake the papaya down"
+       "abcmouse.com",
+       "abcmouse",
+       "abc",
+       "mouse",
+       "abc mouse",
+       "kids"
       ]
      },
      {
-      "title": "What is Syncopation?",
-      "channel": "David Bennett",
-      "views": 342095,
-      "subs": 1330000,
-      "ratio": 0.3,
-      "age_days": 684,
-      "seconds": 1122,
+      "title": "The Ant & The Grasshopper - Bedtime Stories | English Cartoon For Kids | Fairy Tales In English",
+      "channel": "Kids Planet English",
+      "views": 6777826,
+      "subs": 181000,
+      "ratio": 37.4,
+      "age_days": 2661,
+      "seconds": 441,
       "tags": [
-       "syncopation",
-       "rhythm",
-       "examples",
-       "songs",
-       "8th note",
-       "16th note"
+       "kids movies",
+       "kids movies in english",
+       "english animated full movies",
+       "english movie",
+       "animated movies",
+       "cartoon movie"
       ]
      },
      {
-      "title": "How to Count Syncopated Rhythms for Beginners",
-      "channel": "Piano Lessons On The Web",
-      "views": 250167,
-      "subs": 328000,
-      "ratio": 0.8,
-      "age_days": 2589,
-      "seconds": 758,
+      "title": "The Ant and the Grasshopper 🐜🎻 | 3D 4K | English Fairy Tale and Stories",
+      "channel": "Fairy Tales and Stories for Kids",
+      "views": 4252211,
+      "subs": 3210000,
+      "ratio": 1.3,
+      "age_days": 84,
+      "seconds": 1208,
       "tags": [
-       "rhythm",
-       "rhythm training",
-       "piano",
-       "syncopation",
-       "how syncopation works",
-       "how to syncopate a rhythm"
+       "the ant and the grasshopper",
+       "the ant and the grasshopper story",
+       "3d fairy tale",
+       "4k cartoon",
+       "educational cartoon",
+       "bedtime story"
       ]
      },
      {
-      "title": "SYNCOPATION in 3 Minutes",
-      "channel": "Nice Guy Music",
-      "views": 129250,
-      "subs": 1380,
-      "ratio": 93.7,
-      "age_days": 1468,
-      "seconds": 207,
+      "title": "The Ant and the Grasshopper Bedtime Stories for Kids in English",
+      "channel": "Fairy Tales and Stories for Kids",
+      "views": 4075534,
+      "subs": 3210000,
+      "ratio": 1.3,
+      "age_days": 2969,
+      "seconds": 538,
       "tags": [
-       "music theory",
-       "rhythm",
-       "composers"
+       "Ant",
+       "and",
+       "Grasshopper",
+       "story",
+       "for kids",
+       "cartoon"
       ]
      }
     ]
    }
   },
-  "why do ships float": {
+  "ant and grasshopper moral": {
    "suggest": [
     {
-     "phrase": "why do ships float on water",
-     "score": 10.0
+     "phrase": "ant and grasshopper moral story",
+     "score": 17.17
     },
     {
-     "phrase": "why do big ships float",
-     "score": 5.17
+     "phrase": "ant and the grasshopper moral",
+     "score": 16.17
     },
     {
-     "phrase": "why do heavy ships float",
-     "score": 2.8
+     "phrase": "the ant and the grasshopper story moral lesson",
+     "score": 2.17
     },
     {
-     "phrase": "why do ships float dr binocs",
-     "score": 2.33
+     "phrase": "the ant and the grasshopper moral story in english",
+     "score": 2.0
     },
     {
-     "phrase": "why do boats float rings of power",
-     "score": 2.29
-    },
-    {
-     "phrase": "why do boats float in water",
-     "score": 2.05
-    },
-    {
-     "phrase": "why does ship float on water without sinking",
-     "score": 1.7
-    },
-    {
-     "phrase": "why do cruise ships float",
-     "score": 1.11
-    },
-    {
-     "phrase": "why does ship float on water",
-     "score": 1.07
-    },
-    {
-     "phrase": "how do ships float",
+     "phrase": "the ant and the grasshopper moral of the story",
      "score": 1.0
     },
     {
-     "phrase": "why does a ship float on water",
+     "phrase": "ant and grasshopper story with moral",
      "score": 1.0
     },
     {
-     "phrase": "why do boats float kindergarten",
-     "score": 1.0
-    },
-    {
-     "phrase": "why do metal ships float",
-     "score": 1.0
-    },
-    {
-     "phrase": "why does a ship float and a coin sink",
-     "score": 1.0
-    },
-    {
-     "phrase": "why do steel ships float",
-     "score": 1.0
-    },
-    {
-     "phrase": "why does the ship float on water",
-     "score": 1.0
-    },
-    {
-     "phrase": "why does a ship float and a nail sink",
-     "score": 0.75
-    },
-    {
-     "phrase": "archimedes principle why do ships float",
-     "score": 0.75
-    },
-    {
-     "phrase": "why ship float on water",
-     "score": 0.71
-    },
-    {
-     "phrase": "why does ship floats on water",
-     "score": 0.58
-    },
-    {
-     "phrase": "how do ships float on water",
+     "phrase": "the ant and the grasshopper moral",
      "score": 0.5
     },
     {
-     "phrase": "why does boat float on water",
-     "score": 0.45
+     "phrase": "ant and the grasshopper moral story",
+     "score": 0.5
     },
     {
-     "phrase": "how do ships float things explained buoyancy",
+     "phrase": "the ant and the grasshopper with moral",
+     "score": 0.5
+    },
+    {
+     "phrase": "story of ant and grasshopper",
      "score": 0.33
     },
     {
-     "phrase": "why does a ship float",
+     "phrase": "story of grasshopper and ants",
      "score": 0.33
     },
     {
-     "phrase": "how do ships float things explained",
-     "score": 0.25
-    },
-    {
-     "phrase": "how does ship float in water",
-     "score": 0.2
-    },
-    {
-     "phrase": "why boat can float on water",
-     "score": 0.2
-    },
-    {
-     "phrase": "why does ship float",
-     "score": 0.17
-    },
-    {
-     "phrase": "how does ship float in water tamil",
-     "score": 0.17
-    },
-    {
-     "phrase": "how does ship float in water telugu",
-     "score": 0.14
+     "phrase": "story of the ant and the grasshopper with moral lesson",
+     "score": 0.33
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 236,
-    "share_shorts": 0.07,
-    "share_questions": 0.8,
-    "median_title_chars": 50,
+    "median_seconds": 241,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 72,
     "recurring_words": [
-     "ships",
-     "float",
-     "buoyancy",
-     "explained",
-     "principle",
-     "cruise",
-     "archimedes",
-     "science"
+     "grasshopper",
+     "story",
+     "kids",
+     "english",
+     "stories",
+     "fables",
+     "moral",
+     "aesop's",
+     "bedtime",
+     "fairy"
     ],
     "common_tags": [
-     "buoyancy",
-     "science",
-     "why do ships float",
-     "physics",
-     "archimedes principle",
-     "science for kids"
+     "grasshopper",
+     "the ant and the grasshopper",
+     "ant",
+     "ant and grasshopper story",
+     "aesops fables for kids",
+     "the ant and the grasshopper (book)",
+     "stories for kids",
+     "stories for children"
     ],
     "outliers": [
      {
-      "title": "Why do ships float? Smart question, clever answer!",
-      "channel": "Smartypants",
-      "views": 98969,
-      "subs": 625,
-      "ratio": 99.0,
-      "age_days": 4393,
-      "seconds": 100,
+      "title": "Aesop's Fables \"The Ant and the Grasshopper\" Short Film",
+      "channel": "Animaza Studios",
+      "views": 1846738,
+      "subs": 16600,
+      "ratio": 111.2,
+      "age_days": 2751,
+      "seconds": 309,
       "tags": [
-       "Boat",
-       "small",
-       "Float",
-       "Clever Answer",
-       "Smart Question",
-       "Why"
+       "Animaza Studios",
+       "Ant",
+       "Grasshopper",
+       "Aesop",
+       "Fable",
+       "Animation"
       ]
      },
      {
-      "title": "How do ships float? Buoyancy!",
-      "channel": "learnbiologically",
-      "views": 836823,
-      "subs": 10800,
-      "ratio": 77.5,
-      "age_days": 5401,
-      "seconds": 60,
+      "title": "The Ant & The Grasshopper - Bedtime Stories | English Cartoon For Kids | Fairy Tales In English",
+      "channel": "Kids Planet English",
+      "views": 6777826,
+      "subs": 181000,
+      "ratio": 37.4,
+      "age_days": 2661,
+      "seconds": 441,
       "tags": [
-       "Buoyancy",
-       "Ship"
+       "kids movies",
+       "kids movies in english",
+       "english animated full movies",
+       "english movie",
+       "animated movies",
+       "cartoon movie"
       ]
      },
      {
-      "title": "The Physics Trick That Keeps Cruise Ships From Flipping Over",
-      "channel": "Simple Things Simplified",
-      "views": 397867,
-      "subs": 10800,
-      "ratio": 36.8,
-      "age_days": 273,
-      "seconds": 457,
+      "title": "The Ant and the Grasshopper 🐜🎻 Bedtime Stories for Kids | 3D Fairy Tale",
+      "channel": "Zgapariko English",
+      "views": 1668013,
+      "subs": 45000,
+      "ratio": 37.1,
+      "age_days": 267,
+      "seconds": 639,
+      "tags": [
+       "the ant and the grasshopper",
+       "ant and grasshopper story",
+       "bedtime stories for kids",
+       "fairy tales in english",
+       "3d animation fairy tale",
+       "aesops fables for kids"
+      ]
+     },
+     {
+      "title": "Aesop’s Fables #006 | The Ant and the Grasshopper | Moral Story for Kids",
+      "channel": "BoBo Kids English",
+      "views": 63888,
+      "subs": 2620,
+      "ratio": 24.4,
+      "age_days": 522,
+      "seconds": 182,
       "tags": []
      },
      {
-      "title": "How Do Ships Float On Water? | Archimedes Principle Explained",
-      "channel": "Black Story",
-      "views": 124882,
-      "subs": 5160,
-      "ratio": 24.2,
-      "age_days": 1364,
-      "seconds": 236,
+      "title": "Aesop's Fables: The Ant and the Grasshopper",
+      "channel": "English Short Stories",
+      "views": 24324,
+      "subs": 276,
+      "ratio": 24.3,
+      "age_days": 2316,
+      "seconds": 103,
       "tags": [
-       "how ship float on water",
-       "how ships float",
-       "how ships work",
-       "how do ships float",
-       "how metal ships float",
-       "how steel ships float"
+       "aesops fables",
+       "aesops fable",
+       "aesop's fable",
+       "moral lesson",
+       "moral",
+       "learn english"
       ]
      },
      {
-      "title": "HOW do CRUISE SHIPS FLOAT? The SCIENCE and HISTORY Behind them",
-      "channel": "CultureXplore",
-      "views": 15800,
-      "subs": 514,
-      "ratio": 15.8,
-      "age_days": 853,
-      "seconds": 450,
+      "title": "The Grasshopper and the Ants 🦗🐜 | ABCmouse Aesop Fables Read-Along for Kids 📚",
+      "channel": "ABCmouse",
+      "views": 36821507,
+      "subs": 2400000,
+      "ratio": 15.3,
+      "age_days": 2809,
+      "seconds": 229,
       "tags": [
-       "#youtube",
-       "#youtuber",
-       "#youtubechannel",
-       "#youtubevideo",
-       "#youtubevideos",
-       "#smallyoutuber"
+       "abcmouse.com",
+       "abcmouse",
+       "abc",
+       "mouse",
+       "abc mouse",
+       "kids"
       ]
      },
      {
-      "title": "How Do Ships Float? | Things Explained: Buoyancy",
-      "channel": "GPB Education",
-      "views": 201321,
-      "subs": 83500,
-      "ratio": 2.4,
-      "age_days": 3293,
-      "seconds": 138,
+      "title": "The Ant And The Grasshopper | English Moral Story For Kids | Animated Stories With English Subtitles",
+      "channel": "Anon Animation Rhymes for Kids",
+      "views": 690919,
+      "subs": 68600,
+      "ratio": 10.1,
+      "age_days": 3404,
+      "seconds": 141,
       "tags": [
-       "buoyancy",
-       "gpb",
-       "Georgia Public Broadcasting",
-       "science",
-       "STEM",
-       "georgia port authority"
+       "stories for kids",
+       "kids story",
+       "story for kids",
+       "stories for children",
+       "kids stories",
+       "moral stories for kids"
       ]
      },
      {
-      "title": "Why Do Ships Float? 🛳️ The Amazing Science for Kids! | Buoyancy Explained",
-      "channel": "Kidobotica: The Educational Encyclopedia for Kids",
-      "views": 2265,
-      "subs": 879,
-      "ratio": 2.3,
-      "age_days": 625,
-      "seconds": 285,
+      "title": "The Ant and the Grasshopper | Moral Stories for Kids | 3D Animated Story",
+      "channel": "Prodigy Creekside",
+      "views": 4851,
+      "subs": 180,
+      "ratio": 4.9,
+      "age_days": 38,
+      "seconds": 241,
       "tags": [
-       "why do ships float",
-       "buoyancy for kids",
-       "science for kids",
-       "educational video for children",
-       "kids learning video",
-       "preschool science cartoon"
+       "the ant and the grasshopper",
+       "ant and grasshopper story",
+       "the ant and the grasshopper story",
+       "moral stories for kids",
+       "english moral stories",
+       "aesops fables for kids"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Why Cruise Ships Don't Sink",
-      "channel": "The Infographics Show",
-      "views": 2065965,
-      "subs": 15500000,
-      "ratio": 0.1,
-      "age_days": 1516,
-      "seconds": 506,
-      "tags": []
-     },
-     {
-      "title": "Why Do Ships Float?",
-      "channel": "SciShow Kids",
-      "views": 883964,
-      "subs": 1750000,
-      "ratio": 0.5,
-      "age_days": 4280,
-      "seconds": 233,
+      "title": "The Ant and the Grasshopper | CoComelon Nursery Rhymes & Kids Songs",
+      "channel": "Cocomelon - Nursery Rhymes",
+      "views": 653869434,
+      "subs": 203000000,
+      "ratio": 3.2,
+      "age_days": 2951,
+      "seconds": 178,
       "tags": [
-       "scishow",
-       "scishowkids",
-       "Jessi Knudsen",
-       "Jessi Knudsen Castaneda",
-       "Squeaks",
-       "science"
+       "kids animation",
+       "baby songs",
+       "kid songs",
+       "kindergarten",
+       "kids entertainment",
+       "preschool"
       ]
      },
      {
-      "title": "How do ships float? Buoyancy!",
-      "channel": "learnbiologically",
-      "views": 836823,
-      "subs": 10800,
-      "ratio": 77.5,
-      "age_days": 5401,
-      "seconds": 60,
+      "title": "The Grasshopper and the Ants 🦗🐜 | ABCmouse Aesop Fables Read-Along for Kids 📚",
+      "channel": "ABCmouse",
+      "views": 36821507,
+      "subs": 2400000,
+      "ratio": 15.3,
+      "age_days": 2809,
+      "seconds": 229,
       "tags": [
-       "Buoyancy",
-       "Ship"
+       "abcmouse.com",
+       "abcmouse",
+       "abc",
+       "mouse",
+       "abc mouse",
+       "kids"
       ]
      },
      {
-      "title": "Why do big ships float? [Buoyancy and flotation explained]",
-      "channel": "Casual Navigation",
-      "views": 696484,
-      "subs": 634000,
-      "ratio": 1.1,
-      "age_days": 2983,
-      "seconds": 260,
+      "title": "The Ant & The Grasshopper - Bedtime Stories | English Cartoon For Kids | Fairy Tales In English",
+      "channel": "Kids Planet English",
+      "views": 6777826,
+      "subs": 181000,
+      "ratio": 37.4,
+      "age_days": 2661,
+      "seconds": 441,
       "tags": [
-       "buoyancy",
-       "flotation",
-       "why do ships float",
-       "why do ships float on water",
-       "why don't ships sink",
-       "why don't ships made of iron sink"
+       "kids movies",
+       "kids movies in english",
+       "english animated full movies",
+       "english movie",
+       "animated movies",
+       "cartoon movie"
       ]
      },
      {
-      "title": "How Do Boats Float? | CURIOUS QUESTIONS",
-      "channel": "Universal Jr.",
-      "views": 470164,
-      "subs": 1660000,
-      "ratio": 0.3,
-      "age_days": 2267,
-      "seconds": 152,
+      "title": "The Ant and the Grasshopper Bedtime Stories for Kids in English",
+      "channel": "Fairy Tales and Stories for Kids",
+      "views": 4075534,
+      "subs": 3210000,
+      "ratio": 1.3,
+      "age_days": 2969,
+      "seconds": 538,
       "tags": [
-       "universal kids",
-       "universal kids preschool",
-       "unikids",
-       "peacock jr",
-       "peachicks",
-       "curious questions"
+       "Ant",
+       "and",
+       "Grasshopper",
+       "story",
+       "for kids",
+       "cartoon"
+      ]
+     },
+     {
+      "title": "The Ant and The Grasshopper Story (English Short Story for Kids)",
+      "channel": "T-Series Kids Hut",
+      "views": 2275407,
+      "subs": 3730000,
+      "ratio": 0.6,
+      "age_days": 4144,
+      "seconds": 439,
+      "tags": [
+       "kids hut stories",
+       "The Ant And The Grasshopper (Book)",
+       "Grasshopper (Organism Classification)",
+       "kids bedtime stories",
+       "three little pigs story",
+       "kids short story"
       ]
      }
     ]
    }
   },
-  "how does a steel ship float": {
+  "nolen gur payesh": {
    "suggest": [
     {
-     "phrase": "how does a steel boat float",
-     "score": 21.33
+     "phrase": "nolen gur payesh recipe",
+     "score": 16.12
     },
     {
-     "phrase": "how does steel ship float in water",
-     "score": 15.08
+     "phrase": "nolen gur kheer recipe",
+     "score": 5.05
     },
     {
-     "phrase": "why steel ship float on water",
-     "score": 1.5
+     "phrase": "how to make nolen gurer payesh",
+     "score": 3.67
     },
     {
-     "phrase": "how does a cargo ship float",
-     "score": 1.17
+     "phrase": "nolen gurer payesh recipe",
+     "score": 2.76
     },
     {
-     "phrase": "why do steel ships float",
-     "score": 1.08
+     "phrase": "nolen gurer payesh bong eats",
+     "score": 1.64
     },
     {
-     "phrase": "how does a ship float",
+     "phrase": "nolen gurer payesh atanur rannaghar",
+     "score": 1.39
+    },
+    {
+     "phrase": "nolen gurer chanar payesh recipe",
+     "score": 1.12
+    },
+    {
+     "phrase": "gur payesh recipe bengali",
+     "score": 1.0
+    },
+    {
+     "phrase": "khejur gur diye payesh",
+     "score": 1.0
+    },
+    {
+     "phrase": "khejur gurer payesh",
+     "score": 1.0
+    },
+    {
+     "phrase": "khejur gurer payesh narkel diye",
+     "score": 1.0
+    },
+    {
+     "phrase": "nolen gurer semai payesh",
+     "score": 1.0
+    },
+    {
+     "phrase": "khejur gur payesh recipe",
+     "score": 0.83
+    },
+    {
+     "phrase": "liquid nolen gurer payesh",
+     "score": 0.75
+    },
+    {
+     "phrase": "nolen gurer payesh recipe bengali atanur rannaghar",
+     "score": 0.58
+    },
+    {
+     "phrase": "khejur gurer payesh bengali recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "nolen gur kheer",
+     "score": 0.5
+    },
+    {
+     "phrase": "patali gur diye payesh",
+     "score": 0.5
+    },
+    {
+     "phrase": "khejur gur diye payesh recipe",
+     "score": 0.44
+    },
+    {
+     "phrase": "how to cook gurer payesh",
      "score": 0.33
     },
     {
-     "phrase": "how do steel ships float",
+     "phrase": "nolen gurer payesh recipe bengali",
+     "score": 0.33
+    },
+    {
+     "phrase": "how to make payesh with gur",
+     "score": 0.25
+    },
+    {
+     "phrase": "patali gur payesh",
+     "score": 0.2
+    },
+    {
+     "phrase": "patali gurer payesh recipe bengali",
+     "score": 0.2
+    },
+    {
+     "phrase": "patali gurer payesh recipe",
+     "score": 0.17
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 298,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 95,
+    "recurring_words": [
+     "payesh",
+     "gurer",
+     "recipe",
+     "nolen",
+     "bengali",
+     "kheer",
+     "jaggery",
+     "khejur",
+     "with",
+     "patali"
+    ],
+    "common_tags": [
+     "nolen gurer payesh",
+     "khejur gurer payesh",
+     "gurer payesh",
+     "bengali sweet recipe",
+     "gur ki kheer",
+     "gurer payesh recipe",
+     "nolen gurer payesh recipe"
+    ],
+    "outliers": [
+     {
+      "title": "Patali Gurer Payesh - Payesh Recipe with Jaggery Bengali Sweet Recipe",
+      "channel": "Anwesha Kitchen",
+      "views": 46172,
+      "subs": 6240,
+      "ratio": 7.4,
+      "age_days": 1792,
+      "seconds": 223,
+      "tags": [
+       "paresh",
+       "gurer payesh",
+       "jaggery paresh",
+       "Bengali Food",
+       "bengali kheer",
+       "bengali rahna"
+      ]
+     },
+     {
+      "title": "Bengali Nolen Gurer Payesh (bengali gur ki kheer) / बंगाली गुड़ की खीर",
+      "channel": "Tulika's",
+      "views": 186130,
+      "subs": 78500,
+      "ratio": 2.4,
+      "age_days": 3630,
+      "seconds": 173,
+      "tags": [
+       "bengali nolen gurer payesh",
+       "nolen gurer payesh",
+       "patali gurer payesh",
+       "nolen gurer paayesh",
+       "patali gurer paayesh",
+       "gur ki kheer"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Nolen Gurer Payesh Recipe—Khejur Patali Gurer Payesh—Payesh Recipe with Jaggery—Bengali Sweet Recipe",
+      "channel": "Bong Eats",
+      "views": 1163131,
+      "subs": 1650000,
+      "ratio": 0.7,
+      "age_days": 3256,
+      "seconds": 298,
+      "tags": [
+       "gurer payesh recipe bengali",
+       "payesh recipe with jaggery",
+       "chaler payesh recipe",
+       "recipe of payesh in bengali language",
+       "bengali payesh recipe video",
+       "khejur gurer payesh"
+      ]
+     },
+     {
+      "title": "খেজুর গুড়ের পায়েস | Notun Khejur Gurer Payesh | Nolen Gurer Payesh | Date palm Jaggery Recipe",
+      "channel": "Aysha Siddika",
+      "views": 941351,
+      "subs": 2410000,
+      "ratio": 0.4,
+      "age_days": 3265,
+      "seconds": 405,
+      "tags": [
+       "gurer payesh",
+       "khejur gurer payesh",
+       "nolen gurer payesh",
+       "notun gurer payesh",
+       "bengali gurer payesh recipe",
+       "traditional gurer payesh recipe"
+      ]
+     },
+     {
+      "title": "গুড়ের পায়েস | Gurer Payesh | Notun Gurer Payesh Recipe | Bangla Payesh Recipe| Payesh with Jaggery",
+      "channel": "Spice Bangla",
+      "views": 722625,
+      "subs": 2420000,
+      "ratio": 0.3,
+      "age_days": 3242,
+      "seconds": 290,
+      "tags": [
+       "Spice Bangla",
+       "Bangla Recipes",
+       "গুড়ের পায়েস",
+       "Gurer Payesh",
+       "Notun Gurer Payesh Recipe",
+       "Bangla Payesh Recipe"
+      ]
+     },
+     {
+      "title": "স্পেশাল খেজুরে গুুঁড়ের পায়েস || khejur Gurer Payesh | Nolen Gurer Payesh | Bengali Sweet Recipe",
+      "channel": "RB Kitchen",
+      "views": 415061,
+      "subs": 2490000,
+      "ratio": 0.2,
+      "age_days": 2206,
+      "seconds": 359,
+      "tags": [
+       "স্পেশাল খেজুরে গুুঁড়ের পায়েস",
+       "Khejur gurer payesh",
+       "Nolen gurer payesh",
+       "Date palm jaggery recipe",
+       "Khejur gurer payesh by RB kitchen",
+       "Bengali sweet recipe"
+      ]
+     },
+     {
+      "title": "Bengali Nolen Gurer Payesh (bengali gur ki kheer) / बंगाली गुड़ की खीर",
+      "channel": "Tulika's",
+      "views": 186130,
+      "subs": 78500,
+      "ratio": 2.4,
+      "age_days": 3630,
+      "seconds": 173,
+      "tags": [
+       "bengali nolen gurer payesh",
+       "nolen gurer payesh",
+       "patali gurer payesh",
+       "nolen gurer paayesh",
+       "patali gurer paayesh",
+       "gur ki kheer"
+      ]
+     }
+    ]
+   }
+  },
+  "payesh recipe": {
+   "suggest": [
+    {
+     "phrase": "how to make kheer payesh",
+     "score": 2.58
+    },
+    {
+     "phrase": "how to cook payesh bengali",
+     "score": 2.5
+    },
+    {
+     "phrase": "how to make payesh recipe",
+     "score": 2.42
+    },
+    {
+     "phrase": "payesh recipe odia",
+     "score": 1.5
+    },
+    {
+     "phrase": "payesh recipe bengali",
+     "score": 1.33
+    },
+    {
+     "phrase": "payesh recipe with milkmaid",
+     "score": 1.25
+    },
+    {
+     "phrase": "payesh recipe hindi",
+     "score": 1.2
+    },
+    {
+     "phrase": "payesh recipe atanur rannaghar",
+     "score": 1.17
+    },
+    {
+     "phrase": "how to make payesh",
+     "score": 1.17
+    },
+    {
+     "phrase": "am payesh recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh recipe chakma",
+     "score": 1.0
+    },
+    {
+     "phrase": "kheer recipe dry fruits",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh recipe easy",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh recipe for baby",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh recipe gurer",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh recipe in odia",
+     "score": 1.0
+    },
+    {
+     "phrase": "kheer recipe kunal kapoor",
+     "score": 1.0
+    },
+    {
+     "phrase": "kheer recipe lubna",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh mix recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh narkel recipe bengali",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh recipe popi kitchen",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh recipe rb kitchen",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh recipe simple",
+     "score": 1.0
+    },
+    {
+     "phrase": "payesh recipe tonnir pakshala",
+     "score": 1.0
+    },
+    {
+     "phrase": "1kg chaler payesh recipe",
+     "score": 0.75
+    },
+    {
+     "phrase": "how to make payesh at home",
+     "score": 0.7
+    },
+    {
+     "phrase": "payesh recipe bengali gurer",
+     "score": 0.64
+    },
+    {
+     "phrase": "payesh recipe with condensed milk",
+     "score": 0.6
+    },
+    {
+     "phrase": "instant payesh recipe bengali",
+     "score": 0.5
+    },
+    {
+     "phrase": "payesh recipe assamese",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 311,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 92,
+    "recurring_words": [
+     "payesh",
+     "recipe",
+     "gurer",
+     "bengali",
+     "special",
+     "kheer",
+     "rice",
+     "milk"
+    ],
+    "common_tags": [
+     "payesh",
+     "payesh recipe",
+     "rice kheer recipe",
+     "পায়েস রেসিপি",
+     "bengali payesh recipe",
+     "rice kheer",
+     "payesh recipe bengali",
+     "khejur gurer payesh"
+    ],
+    "outliers": [
+     {
+      "title": "মাত্র ২ মিনিটের ভিডিওতে সম্পূর্ণ পায়েস রেসিপি | চিনিগুড়া চালের পায়েস | payesh ranna recipe",
+      "channel": "KAKOLI'S just own cook",
+      "views": 1029965,
+      "subs": 5200,
+      "ratio": 198.1,
+      "age_days": 683,
+      "seconds": 105,
+      "tags": [
+       "payesh",
+       "payesh recipe",
+       "payesh ranna",
+       "payesh recipe bengali",
+       "milk payesh",
+       "Milk Recipe"
+      ]
+     },
+     {
+      "title": "পায়েস একবার এইভাবে বানিয়ে ফেলুন যার স্বাদ মুখে লেগে থাকবে|| Payesh ||Rice kheer Puja Special recipe",
+      "channel": "Tanhir Paakshala",
+      "views": 6774811,
+      "subs": 2160000,
+      "ratio": 3.1,
+      "age_days": 2249,
+      "seconds": 424,
+      "tags": []
+     },
+     {
+      "title": "মুখে স্বাদ লেগে থাকার মতো মাত্র 20 মিনিটে তৈরি অসম্ভব মজাদার দুধের পায়েস/ Payesh Recipe/ Dessert",
+      "channel": "It's Tonnir Pakshala ",
+      "views": 838583,
+      "subs": 299000,
+      "ratio": 2.8,
+      "age_days": 833,
+      "seconds": 469,
+      "tags": [
+       "গরুর দুধের পায়েস রেসিপি",
+       "পায়েস রেসিপি",
+       "পায়েস বানানোর রেসিপি",
+       "গুড়া দুধের পায়েস রেসিপি",
+       "দুধের পায়েস বানানোর রেসিপি",
+       "দুধের পায়েস"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "পায়েস রেসিপি সঠিক ভাবে কি করে করবেন জেনেনিন | payesh recipe bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 7270492,
+      "subs": 3960000,
+      "ratio": 1.8,
+      "age_days": 1164,
+      "seconds": 435,
+      "tags": [
+       "payesh recipe",
+       "bengali payesh recipe",
+       "payesh",
+       "rice kheer recipe",
+       "rice kheer",
+       "পায়েস রেসিপি"
+      ]
+     },
+     {
+      "title": "পায়েস একবার এইভাবে বানিয়ে ফেলুন যার স্বাদ মুখে লেগে থাকবে|| Payesh ||Rice kheer Puja Special recipe",
+      "channel": "Tanhir Paakshala",
+      "views": 6774811,
+      "subs": 2160000,
+      "ratio": 3.1,
+      "age_days": 2249,
+      "seconds": 424,
+      "tags": []
+     },
+     {
+      "title": "রাজকীয় স্বাদে দুধের পায়েস এইভাবে বানালে যার স্বাদ মুখে লেগে থাকবে ? Payesh Recipe | Best Milk Khir",
+      "channel": "FnF Cooking",
+      "views": 1896758,
+      "subs": 1680000,
+      "ratio": 1.1,
+      "age_days": 1769,
+      "seconds": 320,
+      "tags": [
+       "FnF Cooking",
+       "রাজকীয় স্বাদের পায়েস রেসিপি",
+       "দুধ পায়েস",
+       "খীর পায়েস",
+       "গুঁড়ো দুধের পায়েস রেসিপি",
+       "powder milk payes recipe"
+      ]
+     },
+     {
+      "title": "Nolen Gurer Payesh Recipe—Khejur Patali Gurer Payesh—Payesh Recipe with Jaggery—Bengali Sweet Recipe",
+      "channel": "Bong Eats",
+      "views": 1163131,
+      "subs": 1650000,
+      "ratio": 0.7,
+      "age_days": 3256,
+      "seconds": 298,
+      "tags": [
+       "gurer payesh recipe bengali",
+       "payesh recipe with jaggery",
+       "chaler payesh recipe",
+       "recipe of payesh in bengali language",
+       "bengali payesh recipe video",
+       "khejur gurer payesh"
+      ]
+     },
+     {
+      "title": "মাত্র ২ মিনিটের ভিডিওতে সম্পূর্ণ পায়েস রেসিপি | চিনিগুড়া চালের পায়েস | payesh ranna recipe",
+      "channel": "KAKOLI'S just own cook",
+      "views": 1029965,
+      "subs": 5200,
+      "ratio": 198.1,
+      "age_days": 683,
+      "seconds": 105,
+      "tags": [
+       "payesh",
+       "payesh recipe",
+       "payesh ranna",
+       "payesh recipe bengali",
+       "milk payesh",
+       "Milk Recipe"
+      ]
+     }
+    ]
+   }
+  },
+  "bengali payesh": {
+   "suggest": [
+    {
+     "phrase": "bengali payesh recipe",
+     "score": 9.53
+    },
+    {
+     "phrase": "bengali payesh recipe in hindi",
+     "score": 6.65
+    },
+    {
+     "phrase": "bengali payesh ranna",
+     "score": 4.03
+    },
+    {
+     "phrase": "how to cook payesh bengali",
+     "score": 2.7
+    },
+    {
+     "phrase": "bengali payesh recipe with condensed milk",
+     "score": 1.92
+    },
+    {
+     "phrase": "how to make bengali payesh",
+     "score": 1.5
+    },
+    {
+     "phrase": "bengali chanar payesh recipe",
+     "score": 1.2
+    },
+    {
+     "phrase": "payesh bengali full movie",
+     "score": 1.14
+    },
+    {
+     "phrase": "bengali gurer payesh recipe",
+     "score": 1.14
+    },
+    {
+     "phrase": "payesh bengali movie",
+     "score": 1.12
+    },
+    {
+     "phrase": "traditional bengali payesh recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "chaler atar payesh",
+     "score": 1.0
+    },
+    {
+     "phrase": "chaler payesh bong eats",
+     "score": 1.0
+    },
+    {
+     "phrase": "easy bengali payesh recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "bangla natok payesh",
+     "score": 1.0
+    },
+    {
+     "phrase": "bengali style payesh recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "chaler payesh tonnir pakshala",
+     "score": 1.0
+    },
+    {
+     "phrase": "chaler payesh with gur",
+     "score": 1.0
+    },
+    {
+     "phrase": "bengali chaler payesh recipe",
+     "score": 0.99
+    },
+    {
+     "phrase": "chaler payesh recipe bengali atanur rannaghar",
+     "score": 0.86
+    },
+    {
+     "phrase": "payesh bengali short film",
+     "score": 0.83
+    },
+    {
+     "phrase": "bengali full movie payesh",
+     "score": 0.75
+    },
+    {
+     "phrase": "bengali payesh recipe with gur",
+     "score": 0.7
+    },
+    {
+     "phrase": "bengali nolen gurer payesh",
+     "score": 0.67
+    },
+    {
+     "phrase": "chaler payesh by atanur rannaghar",
+     "score": 0.5
+    },
+    {
+     "phrase": "chaler payesh for baby",
+     "score": 0.5
+    },
+    {
+     "phrase": "chaler gurer payesh",
+     "score": 0.5
+    },
+    {
+     "phrase": "payesh in bengali",
+     "score": 0.5
+    },
+    {
+     "phrase": "bengali movie payesh full movie",
+     "score": 0.5
+    },
+    {
+     "phrase": "how to cook payesh",
      "score": 0.33
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 260,
-    "share_shorts": 0.13,
-    "share_questions": 0.8,
-    "median_title_chars": 53,
+    "median_seconds": 266,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 93,
     "recurring_words": [
-     "float",
-     "steel",
-     "ships",
-     "does",
-     "ship",
-     "buoyancy",
-     "explained"
+     "payesh",
+     "recipe",
+     "bengali",
+     "gurer",
+     "rice",
+     "chaler",
+     "kheer",
+     "special"
     ],
     "common_tags": [
-     "buoyancy",
-     "science",
-     "ship",
-     "how ships float",
-     "archimedes principle",
-     "did you know"
+     "payesh recipe",
+     "payesh",
+     "rice kheer recipe",
+     "rice kheer",
+     "পায়েস রেসিপি",
+     "indian rice pudding"
     ],
     "outliers": [
      {
-      "title": "How do ships float? Buoyancy!",
-      "channel": "learnbiologically",
-      "views": 836809,
-      "subs": 10800,
-      "ratio": 77.5,
-      "age_days": 5401,
-      "seconds": 60,
+      "title": "Patali Gurer Payesh - Payesh Recipe with Jaggery Bengali Sweet Recipe",
+      "channel": "Anwesha Kitchen",
+      "views": 46172,
+      "subs": 6240,
+      "ratio": 7.4,
+      "age_days": 1792,
+      "seconds": 223,
       "tags": [
-       "Buoyancy",
-       "Ship"
+       "paresh",
+       "gurer payesh",
+       "jaggery paresh",
+       "Bengali Food",
+       "bengali kheer",
+       "bengali rahna"
       ]
      },
      {
-      "title": "The Physics Trick That Keeps Cruise Ships From Flipping Over",
-      "channel": "Simple Things Simplified",
-      "views": 397859,
-      "subs": 10800,
-      "ratio": 36.8,
-      "age_days": 273,
-      "seconds": 457,
+      "title": "পায়েস একবার এইভাবে বানিয়ে ফেলুন যার স্বাদ মুখে লেগে থাকবে|| Payesh ||Rice kheer Puja Special recipe",
+      "channel": "Tanhir Paakshala",
+      "views": 6774811,
+      "subs": 2160000,
+      "ratio": 3.1,
+      "age_days": 2249,
+      "seconds": 424,
       "tags": []
      },
      {
-      "title": "How Do Ships Float On Water? | Archimedes Principle Explained",
-      "channel": "Black Story",
-      "views": 124882,
-      "subs": 5160,
-      "ratio": 24.2,
-      "age_days": 1364,
-      "seconds": 236,
+      "title": "Payesh | পায়েশ | Full Natok | Partho Sheikh | Sumona Yasmin Sayma | Rubel Anush | 1952 Entertainment",
+      "channel": "1952 Entertainment",
+      "views": 670214,
+      "subs": 230000,
+      "ratio": 2.9,
+      "age_days": 226,
+      "seconds": 2475,
       "tags": [
-       "how ship float on water",
-       "how ships float",
-       "how ships work",
-       "how do ships float",
-       "how metal ships float",
-       "how steel ships float"
+       "Payesh",
+       "পায়েশ",
+       "Full Natok",
+       "Partho Sheikh",
+       "Sumona Yasmin Sayma",
+       "Rubel Anush"
       ]
      },
      {
-      "title": "How Do Ships Float? | Things Explained: Buoyancy",
-      "channel": "GPB Education",
-      "views": 201321,
-      "subs": 83500,
-      "ratio": 2.4,
-      "age_days": 3293,
-      "seconds": 138,
+      "title": "মুখে স্বাদ লেগে থাকার মতো মাত্র 20 মিনিটে তৈরি অসম্ভব মজাদার দুধের পায়েস/ Payesh Recipe/ Dessert",
+      "channel": "It's Tonnir Pakshala ",
+      "views": 838583,
+      "subs": 299000,
+      "ratio": 2.8,
+      "age_days": 833,
+      "seconds": 469,
       "tags": [
-       "buoyancy",
-       "gpb",
-       "Georgia Public Broadcasting",
-       "science",
-       "STEM",
-       "georgia port authority"
+       "গরুর দুধের পায়েস রেসিপি",
+       "পায়েস রেসিপি",
+       "পায়েস বানানোর রেসিপি",
+       "গুড়া দুধের পায়েস রেসিপি",
+       "দুধের পায়েস বানানোর রেসিপি",
+       "দুধের পায়েস"
+      ]
+     },
+     {
+      "title": "গোবিন্দভোগ চালের পায়েস || Traditional Bengali Payesh Recipe || @MojarKitchen",
+      "channel": "Mojar Kitchen",
+      "views": 11727,
+      "subs": 4580,
+      "ratio": 2.6,
+      "age_days": 1219,
+      "seconds": 228,
+      "tags": [
+       "গোবিন্দভোগ চালের পায়েস",
+       "Traditional Bengali Payesh Recipe",
+       "payesh recipe",
+       "bengali sweet recipe",
+       "kolkata food recipe",
+       "indian sweet recipe"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "How do ships float? Buoyancy!",
-      "channel": "learnbiologically",
-      "views": 836809,
-      "subs": 10800,
-      "ratio": 77.5,
-      "age_days": 5401,
-      "seconds": 60,
+      "title": "পায়েস রেসিপি সঠিক ভাবে কি করে করবেন জেনেনিন | payesh recipe bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 7270492,
+      "subs": 3960000,
+      "ratio": 1.8,
+      "age_days": 1164,
+      "seconds": 435,
       "tags": [
-       "Buoyancy",
-       "Ship"
+       "payesh recipe",
+       "bengali payesh recipe",
+       "payesh",
+       "rice kheer recipe",
+       "rice kheer",
+       "পায়েস রেসিপি"
       ]
      },
      {
-      "title": "Why do big ships float? [Buoyancy and flotation explained]",
-      "channel": "Casual Navigation",
-      "views": 696484,
-      "subs": 634000,
-      "ratio": 1.1,
-      "age_days": 2983,
-      "seconds": 260,
-      "tags": [
-       "buoyancy",
-       "flotation",
-       "why do ships float",
-       "why do ships float on water",
-       "why don't ships sink",
-       "why don't ships made of iron sink"
-      ]
-     },
-     {
-      "title": "The Physics Trick That Keeps Cruise Ships From Flipping Over",
-      "channel": "Simple Things Simplified",
-      "views": 397859,
-      "subs": 10800,
-      "ratio": 36.8,
-      "age_days": 273,
-      "seconds": 457,
+      "title": "পায়েস একবার এইভাবে বানিয়ে ফেলুন যার স্বাদ মুখে লেগে থাকবে|| Payesh ||Rice kheer Puja Special recipe",
+      "channel": "Tanhir Paakshala",
+      "views": 6774811,
+      "subs": 2160000,
+      "ratio": 3.1,
+      "age_days": 2249,
+      "seconds": 424,
       "tags": []
      },
      {
-      "title": "How do big ships float?",
-      "channel": "Oceanliner Designs",
-      "views": 245811,
-      "subs": 988000,
-      "ratio": 0.2,
-      "age_days": 983,
-      "seconds": 621,
+      "title": "Nolen Gurer Payesh Recipe—Khejur Patali Gurer Payesh—Payesh Recipe with Jaggery—Bengali Sweet Recipe",
+      "channel": "Bong Eats",
+      "views": 1163131,
+      "subs": 1650000,
+      "ratio": 0.7,
+      "age_days": 3256,
+      "seconds": 298,
       "tags": [
-       "great ocean liners",
-       "maritime history",
-       "ocean liners",
-       "famous oceanliners",
-       "ships documentary",
-       "history of ships"
+       "gurer payesh recipe bengali",
+       "payesh recipe with jaggery",
+       "chaler payesh recipe",
+       "recipe of payesh in bengali language",
+       "bengali payesh recipe video",
+       "khejur gurer payesh"
       ]
      },
      {
-      "title": "How Do Ships Float? | Things Explained: Buoyancy",
-      "channel": "GPB Education",
-      "views": 201321,
-      "subs": 83500,
-      "ratio": 2.4,
-      "age_days": 3293,
-      "seconds": 138,
+      "title": "মুখে স্বাদ লেগে থাকার মতো মাত্র 20 মিনিটে তৈরি অসম্ভব মজাদার দুধের পায়েস/ Payesh Recipe/ Dessert",
+      "channel": "It's Tonnir Pakshala ",
+      "views": 838583,
+      "subs": 299000,
+      "ratio": 2.8,
+      "age_days": 833,
+      "seconds": 469,
       "tags": [
-       "buoyancy",
-       "gpb",
-       "Georgia Public Broadcasting",
-       "science",
-       "STEM",
-       "georgia port authority"
+       "গরুর দুধের পায়েস রেসিপি",
+       "পায়েস রেসিপি",
+       "পায়েস বানানোর রেসিপি",
+       "গুড়া দুধের পায়েস রেসিপি",
+       "দুধের পায়েস বানানোর রেসিপি",
+       "দুধের পায়েস"
+      ]
+     },
+     {
+      "title": "Payesh | পায়েশ | Full Natok | Partho Sheikh | Sumona Yasmin Sayma | Rubel Anush | 1952 Entertainment",
+      "channel": "1952 Entertainment",
+      "views": 670214,
+      "subs": 230000,
+      "ratio": 2.9,
+      "age_days": 226,
+      "seconds": 2475,
+      "tags": [
+       "Payesh",
+       "পায়েশ",
+       "Full Natok",
+       "Partho Sheikh",
+       "Sumona Yasmin Sayma",
+       "Rubel Anush"
+      ]
+     }
+    ]
+   }
+  },
+  "winter morning village": {
+   "suggest": [
+    {
+     "phrase": "winter morning in village",
+     "score": 10.42
+    },
+    {
+     "phrase": "winter morning village style cauliflower curry",
+     "score": 2.25
+    },
+    {
+     "phrase": "winter morning in village drawing",
+     "score": 1.67
+    },
+    {
+     "phrase": "winter morning village life",
+     "score": 1.33
+    },
+    {
+     "phrase": "winter morning in bangladesh village",
+     "score": 1.31
+    },
+    {
+     "phrase": "winter morning village scenery drawing",
+     "score": 1.2
+    },
+    {
+     "phrase": "winter morning in punjab village",
+     "score": 1.17
+    },
+    {
+     "phrase": "winter morning music village",
+     "score": 1.12
+    },
+    {
+     "phrase": "a winter morning in village",
+     "score": 1.0
+    },
+    {
+     "phrase": "winter morning in village status",
+     "score": 0.81
+    },
+    {
+     "phrase": "winter morning village video",
+     "score": 0.5
+    },
+    {
+     "phrase": "winter morning composition",
+     "score": 0.5
+    },
+    {
+     "phrase": "winter in village life",
+     "score": 0.5
+    },
+    {
+     "phrase": "village winter morning cinematic video",
+     "score": 0.5
+    },
+    {
+     "phrase": "winter morning routıne in village",
+     "score": 0.35
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 1048,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 95,
+    "recurring_words": [
+     "village",
+     "winter",
+     "morning",
+     "snowy",
+     "life",
+     "cozy",
+     "music",
+     "jazz",
+     "quiet",
+     "ghibli"
+    ],
+    "common_tags": [
+     "শীতের সকাল",
+     "asmr",
+     "ambience",
+     "ambiance",
+     "background sounds",
+     "relaxing sounds",
+     "relaxation"
+    ],
+    "outliers": [
+     {
+      "title": "Village Winter Morning to Night ❄️Desi Family Routine | گاؤں کی سردیاں #villagelife #pakistaniwinter",
+      "channel": "AZI Creations",
+      "views": 180679,
+      "subs": 638,
+      "ratio": 180.7,
+      "age_days": 37,
+      "seconds": 288,
+      "tags": []
+     },
+     {
+      "title": "Early Morning in Village Heavy Winter Fog Punjab Pakistan 🇵🇰 ||Village Life in Punjab Pakistan ",
+      "channel": "Stunning Charda Punjab ",
+      "views": 229563,
+      "subs": 6390,
+      "ratio": 35.9,
+      "age_days": 343,
+      "seconds": 942,
+      "tags": []
+     },
+     {
+      "title": "Cold Winter Morning to Cozy Bonfire Night 🔥 | 1990s Village Life” |Ghibli style animation ",
+      "channel": "GhibliNest",
+      "views": 32610,
+      "subs": 830,
+      "ratio": 32.6,
+      "age_days": 28,
+      "seconds": 480,
+      "tags": []
+     },
+     {
+      "title": "cozy snowy day: dreamy december winter morning playlist ☃️🤍 romanticize your life with guitar music",
+      "channel": "madeline's daydream",
+      "views": 1266234,
+      "subs": 43000,
+      "ratio": 29.4,
+      "age_days": 752,
+      "seconds": 22784,
+      "tags": [
+       "madeline daydream",
+       "winter playlist",
+       "romanticize your life playlist",
+       "dreamy december morning playlist",
+       "stress relief guitar music",
+       "slow living winter music"
+      ]
+     },
+     {
+      "title": "Old Village Winter Morning | Cozy 2D Ghibli Animation.",
+      "channel": "Mahi ai world ",
+      "views": 35082,
+      "subs": 1680,
+      "ratio": 20.9,
+      "age_days": 8,
+      "seconds": 964,
+      "tags": [
+       "village vides",
+       "cartoon cartoon",
+       "cozy winter animation",
+       "ghibli 2d animation",
+       "ghibli animation",
+       "winter morning village"
+      ]
+     },
+     {
+      "title": "Warm Winter Morning Jazz ❄️ Snowy Day Coffee & Bakery in a Quiet Small Town | Peaceful Jazz Vibes ☕",
+      "channel": "Dreams Jazz Moments",
+      "views": 816780,
+      "subs": 53300,
+      "ratio": 15.3,
+      "age_days": 321,
+      "seconds": 12660,
+      "tags": [
+       "jazz",
+       "jazz music",
+       "jazz ambience",
+       "warm jazz music",
+       "warm winter jazz",
+       "warm morning jazz"
+      ]
+     },
+     {
+      "title": "Walking Through a Snowy New England Village ❄️ Smooth Jazz, Cozy Café & Falling Snow for Relaxation",
+      "channel": "Soft Jazz Rhythms",
+      "views": 114119,
+      "subs": 7910,
+      "ratio": 14.4,
+      "age_days": 38,
+      "seconds": 12466,
+      "tags": [
+       "snowy new england village",
+       "smooth jazz",
+       "relaxing jazz",
+       "winter jazz",
+       "cafe jazz",
+       "snowy village ambience"
+      ]
+     },
+     {
+      "title": "First Winter Morning Rain in a 1990s Indian Village🌧️| Fish Pulusu, Egg Puffs & Cutlets |Ghibli ASMR",
+      "channel": "Cookee Asmr",
+      "views": 17519,
+      "subs": 3080,
+      "ratio": 5.7,
+      "age_days": 2,
+      "seconds": 872,
+      "tags": [
+       "ai animation",
+       "cosy winter rain",
+       "cozy winter rain",
+       "ghibli style asmr",
+       "rain sounds for sleeping",
+       "cooking asmr no talking"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "cozy snowy day: dreamy december winter morning playlist ☃️🤍 romanticize your life with guitar music",
+      "channel": "madeline's daydream",
+      "views": 1266234,
+      "subs": 43000,
+      "ratio": 29.4,
+      "age_days": 752,
+      "seconds": 22784,
+      "tags": [
+       "madeline daydream",
+       "winter playlist",
+       "romanticize your life playlist",
+       "dreamy december morning playlist",
+       "stress relief guitar music",
+       "slow living winter music"
+      ]
+     },
+     {
+      "title": "Warm Winter Morning Jazz ❄️ Snowy Day Coffee & Bakery in a Quiet Small Town | Peaceful Jazz Vibes ☕",
+      "channel": "Dreams Jazz Moments",
+      "views": 816780,
+      "subs": 53300,
+      "ratio": 15.3,
+      "age_days": 321,
+      "seconds": 12660,
+      "tags": [
+       "jazz",
+       "jazz music",
+       "jazz ambience",
+       "warm jazz music",
+       "warm winter jazz",
+       "warm morning jazz"
+      ]
+     },
+     {
+      "title": "Early Morning in Village Heavy Winter Fog Punjab Pakistan 🇵🇰 ||Village Life in Punjab Pakistan ",
+      "channel": "Stunning Charda Punjab ",
+      "views": 229563,
+      "subs": 6390,
+      "ratio": 35.9,
+      "age_days": 343,
+      "seconds": 942,
+      "tags": []
+     },
+     {
+      "title": "গ্রাম বাংলায় শীতের সকাল | Winter Morning In Bangladeshi Village | North Bengal ",
+      "channel": "Independent Bangladesh",
+      "views": 196099,
+      "subs": 1200000,
+      "ratio": 0.2,
+      "age_days": 333,
+      "seconds": 1048,
+      "tags": [
+       "শীতের সকাল",
+       "গ্রাম বাংলায় শীতের সকাল",
+       "কুয়াশাচ্ছন্ন সকাল",
+       "খেজুরের রস",
+       "শীতের আমেজ",
+       "শীতের গ্রাম"
+      ]
+     },
+     {
+      "title": "Everyday Magic ❄ A Winter Day in the Quiet Village | Gentle Storybook Folk Music",
+      "channel": "The Quiet Village",
+      "views": 189238,
+      "subs": 66500,
+      "ratio": 2.8,
+      "age_days": 338,
+      "seconds": 4005,
+      "tags": [
+       "quiet village music",
+       "storybook folk music",
+       "magical winter music",
+       "cozy folk ambient",
+       "calm background music",
+       "winter village music"
       ]
      }
     ]
