@@ -97,8 +97,9 @@ def validate_drama(job: dict) -> list[str]:
         if not (c.get("name") and c.get("tag")) or len(c["tag"].split()) < 8:
             out.append(f"character {i} needs a name and an identity line of at least 8 words")
     scenes = job.get("scenes") or []
-    if not 8 <= len(scenes) <= 30:
-        out.append(f"a drama has 8-30 shots (length / 3), the job has {len(scenes)}")
+    lo = 4 if job.get("clips_only") else 8                       # clips-only Shorts (Rupkothar Rannaghor, 12 Dec 2026) may be 4-7 quick shots
+    if not lo <= len(scenes) <= 30:
+        out.append(f"a drama has {lo}-30 shots (length / 3), the job has {len(scenes)}")
     names = {c.get("name") for c in chars}
     silent = 0
     for i, sc in enumerate(scenes, 1):
