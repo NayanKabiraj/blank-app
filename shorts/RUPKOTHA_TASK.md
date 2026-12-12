@@ -11,6 +11,15 @@ The owner asked for this on 12 Dec 2026: a second YouTube account, posting Benga
 
 > **Format set by the owner's banner, 12 Dec 2026:** "Create the videos in this format; make the videos shorter to engage attention; keep them vertical." The banner shows a warm, sunlit, semi-realistic painted village courtyard: a Bengali woman in a white saree with a red border cooking at a clay chulha, a hanging lantern, banana and mango leaves, clay pots, dried red chillies and an orange-and-white cat. This look replaces the folk-art look and the gouache look of the earlier samples.
 
+> **Food first, 12 Dec 2026 (owner):** "Make them more focused on the recipe, not the person; focus on the ingredients and the making process."
+> - Every shot is of the FOOD: the ingredients laid out (top-down), the dough, the paste, the pan, the bubbling oil, the finished plate.
+> - Only the cook's HANDS appear, never a face. Use the character `HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown`, and end each image prompt with "No face in the picture, only hands. The food fills the frame."
+> - Use these shots: top-down, extreme close-up, close-up and high-angle.
+> - The courtyard, chulha and banana leaves stay as a soft blurred background.
+> - Maa and Minu (section 2) are no longer used in the frame.
+> - Style tag for food-first shots: "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16."
+> - A recipe Short opens on the finished dish, then a top-down shot of ALL the ingredients while their quantities are spoken, then one step per clip (7 clips, about 55 s).
+
 ## 1. What makes it different from StorySutra's hacks
 
 | | StorySutra Cooking Hacks (rule 47) | Rupkothar Rannaghor |
@@ -88,3 +97,5 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 | 2026-12-12 | SHORT SAMPLE 1 (banner look) | too-spicy curry: whisked doi on a low flame |
 | 2026-12-12 | SHORT SAMPLE 2 (banner look) | cut brinjal in salt water |
 | 2026-12-12 | SHORT SAMPLE 3 (banner look) | Koraishutir Kochuri (short) |
+| 2026-12-12 | FOOD-FIRST SAMPLE 1 | Koraishutir Kochuri (hands only) |
+| 2026-12-12 | FOOD-FIRST SAMPLE 2 | too-spicy curry: whisked doi (hands only) |
