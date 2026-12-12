@@ -1,0 +1,58 @@
+# Upload a finished Videosly MP4 (a https://assets.videosly.ai/... link) to a channel Videosly cannot post to (shorts/urlupload.py), e.g. Rupkothar Rannaghor
+# (channel key account2). Public uploads get YouTube's own scheduled release at the channel's next free slot; the AI label is on. No video is committed.
+name: upload-url
+on:
+  workflow_dispatch:
+    inputs:
+      yt_channel:
+        description: "channel key, e.g. account2 (Rupkothar Rannaghor)"
+        type: string
+        default: "account2"
+      video_url:
+        description: "the finished MP4 link (assets.videosly.ai only)"
+        type: string
+        required: true
+      meta_json:
+        description: 'JSON {"title": "...", "description": "...", "tags": ["5-8"], "lang": "bn", "privacy": "public", "topic": "..."}'
+        type: string
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: upload-url
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_PRIVACY: public
+      YT_SCHEDULE: ${{ vars.YT_SCHEDULE || 'waking' }}
+      IN_CHANNEL: ${{ inputs.yt_channel }}
+      IN_URL: ${{ inputs.video_url }}
+      IN_META: ${{ inputs.meta_json }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r shorts/requirements.txt
+      - name: Upload
+        run: |
+          printf '%s' "$IN_META" > "$RUNNER_TEMP/meta.json"
+          python -m shorts.urlupload "${IN_CHANNEL:-account2}" "$IN_URL" "$RUNNER_TEMP/meta.json"
+      - name: Commit the upload record (release slots, history)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/upload_slots.json data/urlupload/ 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: upload record [skip ci]"
+          for i in 1 2 3 4; do
+            git pull --rebase -q && git push && break
+            echo "push attempt $i failed, retrying"; git rebase --abort 2>/dev/null || true; sleep $((i * 7))
+          done

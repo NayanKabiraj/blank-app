@@ -393,3 +393,28 @@ def test_videometa_sets_a_youtube_scheduled_release(monkeypatch):
     assert r["privacy"] == "private" and r["publishAt"] == "2026-12-12T11:30:00Z"
     part, body = calls[-1]
     assert part == "status" and body["status"]["containsSyntheticMedia"] is True and len(calls) == 1      # snippet untouched, AI label kept
+
+
+def test_clips_only_short_may_have_four_shots():
+    """Rupkothar Rannaghor Shorts (12 Dec 2026): a clips-only drama may be 4-7 quick shots; a full drama still needs 8."""
+    import json
+    from shorts.videoexpress import plan
+    job = json.load(open("jobs/rupkotha/short1_jhal.json"))
+    assert not [p for p in plan.validate(job) if "shots (length / 3)" in p]
+    job2 = dict(job, clips_only=False)
+    assert [p for p in plan.validate(job2) if "8-30 shots" in p]
+
+
+def test_urlupload_only_takes_videosly_mp4_links_and_full_metadata():
+    import pytest
+    from shorts import urlupload
+    assert urlupload.check_url("https://assets.videosly.ai/videosly/composer/abc/export_1.mp4")
+    for bad in ("http://assets.videosly.ai/x.mp4", "https://example.com/x.mp4", "https://assets.videosly.ai/x.webp"):
+        with pytest.raises(ValueError):
+            urlupload.check_url(bad)
+    ok = {"title": "t", "description": "d", "tags": ["a", "b", "c", "d", "e"]}
+    assert urlupload.check_meta(ok)
+    with pytest.raises(ValueError):
+        urlupload.check_meta(dict(ok, tags=["a"]))
+    with pytest.raises(ValueError):
+        urlupload.check_meta(dict(ok, privacy="unlisted"))

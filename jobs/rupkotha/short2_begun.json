@@ -1,0 +1,77 @@
+{
+ "title": "Rupkothar short 2 - brinjal salt water",
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "length": 50,
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Maa",
+   "tag": "MAA — 45, warm smiling Bengali woman, dark hair in a low bun, red bindi and red sindoor, white saree with a broad red border, red blouse, red-and-white shakha-pola bangles"
+  },
+  {
+   "name": "Minu",
+   "tag": "MINU — a fluffy orange-and-white village cat with green eyes"
+  }
+ ],
+ "ambient": true,
+ "music": false,
+ "scenes": [
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Close-up, vertical 9:16 composition, of brinjal slices on a steel plate turning dark brown, next to fresh white-cut slices, the hand of MAA — 45, warm smiling Bengali woman, dark hair in a low bun, red bindi and red sindoor, white saree with a broad red border, red blouse, red-and-white shakha-pola bangles holding a new brinjal in a sunlit courtyard kitchen beside a mud house with a tiled roof: a clay chulha stove with burning firewood, a hanging lantern, banana and mango leaves, clay pots, a bunch of dried red chillies on the wall. The subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Brown brinjal. Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Motion starts on the very first frame. The cut slices on the plate visibly darken while a fresh slice beside them stays pale. One slow change. Sound: birds, a distant cycle bell. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "বেগুন কেটে রাখলেই কালো হয়ে যায়? ভাজার পরেও কালচে দেখায়? এক মুঠো নুন দিয়েই এর সমাধান।",
+   "label": "বেগুন কালো?",
+   "seconds": 8,
+   "transition": "zoom"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Medium shot, vertical 9:16 composition, of MAA — 45, warm smiling Bengali woman, dark hair in a low bun, red bindi and red sindoor, white saree with a broad red border, red blouse, red-and-white shakha-pola bangles sitting on a low stool cutting a big purple brinjal into round slices on a traditional bonti blade, MINU — a fluffy orange-and-white village cat with green eyes sitting a safe distance away in a sunlit courtyard kitchen beside a mud house with a tiled roof: a clay chulha stove with burning firewood, a hanging lantern, banana and mango leaves, clay pots, a bunch of dried red chillies on the wall. The subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Cutting. Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Motion starts on the very first frame. MAA slices the brinjal on the bonti, slice after slice falling into her hand. One continuous action. Sound: the soft slice of the blade, birds. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "কেন কালো হয়? বেগুনের কাটা জায়গা বাতাসের অক্সিজেন পেলেই রং বদলাতে শুরু করে।",
+   "label": "কেন কালো হয়",
+   "seconds": 8,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition, from behind MAA — 45, warm smiling Bengali woman, dark hair in a low bun, red bindi and red sindoor, white saree with a broad red border, red blouse, red-and-white shakha-pola bangles as she drops fresh white brinjal slices into a brass bowl of salted water, the slices sinking and staying pale in a sunlit courtyard kitchen beside a mud house with a tiled roof: a clay chulha stove with burning firewood, a hanging lantern, banana and mango leaves, clay pots, a bunch of dried red chillies on the wall. The subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Salt water. Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Motion starts on the very first frame. MAA slips the slices one by one into the salted water; they sink and stay pale. One continuous action. Sound: soft plops of water. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "তাই কাটার সঙ্গে সঙ্গে বেগুন নুন জলে ডুবিয়ে রাখুন। জল বাতাসকে আটকায়, রং থাকে সাদা।",
+   "label": "নুন জলে রাখুন",
+   "seconds": 8,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Extreme close-up, vertical 9:16 composition, of pale brinjal slices, patted dry, frying golden in mustard oil in a black iron kadai on the clay chulha, small even bubbles in a sunlit courtyard kitchen beside a mud house with a tiled roof: a clay chulha stove with burning firewood, a hanging lantern, banana and mango leaves, clay pots, a bunch of dried red chillies on the wall. The subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Golden fry. Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Motion starts on the very first frame. The slices sizzle and turn evenly golden. Only the food and oil move. Sound: a gentle steady sizzle. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ভাজার আগে কাপড়ে জল মুছে নিন, তেল ছিটকোবে না। দেখুন, সোনালি বেগুন ভাজা, একটুও কালচে নয়।",
+   "label": "সোনালি ভাজা",
+   "seconds": 8,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Wide shot, vertical 9:16 composition, of MAA — 45, warm smiling Bengali woman, dark hair in a low bun, red bindi and red sindoor, white saree with a broad red border, red blouse, red-and-white shakha-pola bangles serving golden fried brinjal with white rice and dal on a banana leaf in the sunlit courtyard, MINU — a fluffy orange-and-white village cat with green eyes sniffing hopefully nearby, the lantern glowing in a sunlit courtyard kitchen beside a mud house with a tiled roof: a clay chulha stove with burning firewood, a hanging lantern, banana and mango leaves, clay pots, a bunch of dried red chillies on the wall. The subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Lunch. Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16. Motion starts on the very first frame. MAA places the brinjal on the rice and laughs as MINU sniffs at the plate. One calm movement. Sound: birds, a soft laugh. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আপনি কি এই কৌশলটা জানতেন? কমেন্টে লিখুন। ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+   "label": "জানতেন?",
+   "seconds": 8
+  }
+ ],
+ "upload": {
+  "title": "বেগুন কালো হয়ে যায়? নুন জলের কৌশল | Rupkothar Rannaghor",
+  "description": "SAMPLE",
+  "tags": [
+   "begun kalo hoye jay keno",
+   "begun bhaja tips",
+   "brinjal turning black",
+   "bengali kitchen tips",
+   "ranna tips bangla"
+  ]
+ },
+ "notes": "SAMPLE (banner look, 12 Dec 2026). Hack: cut brinjal into salted water; why: enzymatic browning needs oxygen; dipping into salt solutions keeps food away from oxygen: VERIFIED (en.wikipedia.org/wiki/Food_browning opened 12 Dec 2026; brinjal itself not named). Pat dry before frying (water in hot oil spatters): PARTIALLY VERIFIED (search results: chowhound, foodrepublic)."
+}

@@ -97,8 +97,9 @@ def validate_drama(job: dict) -> list[str]:
         if not (c.get("name") and c.get("tag")) or len(c["tag"].split()) < 8:
             out.append(f"character {i} needs a name and an identity line of at least 8 words")
     scenes = job.get("scenes") or []
-    if not 8 <= len(scenes) <= 30:
-        out.append(f"a drama has 8-30 shots (length / 3), the job has {len(scenes)}")
+    lo = 4 if job.get("clips_only") else 8                       # clips-only Shorts (Rupkothar Rannaghor, 12 Dec 2026) may be 4-7 quick shots
+    if not lo <= len(scenes) <= 30:
+        out.append(f"a drama has {lo}-30 shots (length / 3), the job has {len(scenes)}")
     names = {c.get("name") for c in chars}
     silent = 0
     for i, sc in enumerate(scenes, 1):
@@ -253,8 +254,8 @@ def validate(job: dict) -> list[str]:
         types = [shot_type((sc.get("image_prompt") or "")) for sc in scenes]
         if len(set(types)) < min(4, len(scenes)) or max(types.count(t) for t in set(types)) > max(2, len(scenes) // 3):
             out.append(f"the scenes look alike: shot types {types}; use at least 4 different ones (wide, medium, close-up, high-angle, low-angle, over-the-shoulder, aerial, silhouette ...) and no type on more than a third of the scenes, and change the place or the light between scenes (characters stay the same, the picture must not)")
-    if job.get("channel") not in (None, "main", "storybook"):
-        out.append("channel must be main (CuriousLoop explainers) or storybook (StorySutra stories)")
+    if job.get("channel") not in (None, "main", "storybook", "rupkotha"):
+        out.append("channel must be main (CuriousLoop explainers), storybook (StorySutra stories) or rupkotha (Rupkothar Rannaghor)")
     if job.get("privacy") not in (None, "private", "public"):
         out.append("privacy must be private or public")
     if job.get("kind") not in (None, "story", "explainer", "recipe", "documentary", "drama"):
