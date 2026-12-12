@@ -253,8 +253,8 @@ def validate(job: dict) -> list[str]:
         types = [shot_type((sc.get("image_prompt") or "")) for sc in scenes]
         if len(set(types)) < min(4, len(scenes)) or max(types.count(t) for t in set(types)) > max(2, len(scenes) // 3):
             out.append(f"the scenes look alike: shot types {types}; use at least 4 different ones (wide, medium, close-up, high-angle, low-angle, over-the-shoulder, aerial, silhouette ...) and no type on more than a third of the scenes, and change the place or the light between scenes (characters stay the same, the picture must not)")
-    if job.get("channel") not in (None, "main", "storybook"):
-        out.append("channel must be main (CuriousLoop explainers) or storybook (StorySutra stories)")
+    if job.get("channel") not in (None, "main", "storybook", "rupkotha"):
+        out.append("channel must be main (CuriousLoop explainers), storybook (StorySutra stories) or rupkotha (Rupkothar Rannaghor)")
     if job.get("privacy") not in (None, "private", "public"):
         out.append("privacy must be private or public")
     if job.get("kind") not in (None, "story", "explainer", "recipe", "documentary", "drama"):

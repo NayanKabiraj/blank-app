@@ -1,0 +1,121 @@
+{
+ "title": "Rupkothar Rannaghor sample: Bhombol and the too-hot curry",
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "length": 100,
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Thakuma",
+   "tag": "THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, white saree with a broad red border, a patterned kantha-stitched cloth bag on her lap"
+  },
+  {
+   "name": "Tuni",
+   "tag": "TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi"
+  },
+  {
+   "name": "Bhombol",
+   "tag": "BHOMBOL — a big friendly comic ogre, round green face, two small blunt horns, curly black hair, huge curled moustache, kind round eyes, orange striped dhoti, funny and gentle, never scary"
+  }
+ ],
+ "ambient": true,
+ "music": false,
+ "scenes": [
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Wide shot, vertical 9:16 composition, night in a Bengal village courtyard lit by a glowing hurricane lantern: THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, white saree with a broad red border, a patterned kantha-stitched cloth bag on her lap sits on a woven mat and opens the cloth bag, while TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi sits close beside her, eyes wide; a thatched mud house, a tulsi plant on its stand, fireflies and a big round moon behind banana leaves. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — The bag opens. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Motion starts on the very first frame. The camera drifts slowly toward the mat as THAKUMA loosens the bag's string and the lantern flame flickers; fireflies blink. One calm continuous movement for ten seconds. Sound: crickets, a soft night breeze. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "রাত নামলেই ঠাকুমার কাঁথার ঝুলি খোলে, আর বেরিয়ে আসে রূপকথা। আজ সেই ঝুলি থেকে বেরোবে এক রাক্ষসের গল্প, আর রান্নাঘরের এক আশ্চর্য কৌশল।",
+   "label": "ঠাকুমার ঝুলি",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Close-up, vertical 9:16 composition, of the hands of THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, white saree with a broad red border, a patterned kantha-stitched cloth bag on her lap lifting one shiny dried red chilli out of the patterned cloth bag; the chilli glows warmly in the lantern light, swirling folk-art vines curl out of the bag around it, TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi leans in at the edge of the frame. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — The magic chilli. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Motion starts on the very first frame. THAKUMA's hand raises the chilli slowly; a soft glow and painted vines swirl outward from it like a story opening. One smooth movement. Sound: a soft chime, crickets. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "ঠাকুমা ঝুলি থেকে বের করলেন একটা টুকটুকে লাল শুকনো লঙ্কা। টুনি জিজ্ঞেস করল, এ লঙ্কায় কী গল্প আছে ঠাকুমা? ঠাকুমা হেসে বললেন, শোন।",
+   "label": "লাল লঙ্কা",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Aerial view, vertical 9:16 composition, of a grand folk-art palace courtyard with domes and painted arches, long banana-leaf rows laid for a royal feast; BHOMBOL — a big friendly comic ogre, round green face, two small blunt horns, curly black hair, huge curled moustache, kind round eyes, orange striped dhoti, funny and gentle, never scary strides happily through the palace gate as an invited guest, and TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi, now in the tale, watches from beside a big brass pot. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — The royal feast. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Motion starts on the very first frame. The camera glides down from above as BHOMBOL walks in waving cheerfully and guests turn to look. One continuous movement. Sound: shehnai far away, chatter, footsteps. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "অনেক দিন আগে, এক রাজার বাড়িতে মস্ত ভোজ। নেমন্তন্ন পেয়ে এল এক হাসিখুশি রাক্ষস, নাম তার ভোম্বল। কিন্তু রাঁধুনি সেদিন ঝোলে লঙ্কা দিয়েছিল বড্ড বেশি।",
+   "label": "রাজবাড়ির ভোজ",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Medium shot, vertical 9:16 composition, of BHOMBOL — a big friendly comic ogre, round green face, two small blunt horns, curly black hair, huge curled moustache, kind round eyes, orange striped dhoti, funny and gentle, never scary sitting cross-legged at the feast and taking a huge bite of fiery red curry from a banana leaf; his green face turns bright red, comic puffs of steam shoot from his ears, TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi covers her mouth in surprise beside him. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Too hot! Motion starts on the very first frame. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. BHOMBOL chews, freezes, and his face slowly turns red as cartoon steam puffs from his ears; TUNI gasps. Funny, gentle, never scary. Sound: a comic sizzle, a surprised hum. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "প্রথম গ্রাস মুখে দিতেই ভোম্বলের সবুজ মুখ টকটকে লাল! কান দিয়ে বেরোচ্ছে ধোঁয়া। ঝালের চোটে বেচারা রাক্ষস লাফিয়ে উঠল, জল, জল!",
+   "label": "ঝালে জ্বলা",
+   "seconds": 10,
+   "transition": "zoom"
+  },
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Low-angle shot, vertical 9:16 composition, looking up at BHOMBOL — a big friendly comic ogre, round green face, two small blunt horns, curly black hair, huge curled moustache, kind round eyes, orange striped dhoti, funny and gentle, never scary gulping water from a huge clay pitcher, water splashing down his moustache, yet small comic flames still puff from his mouth; TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi stands below holding an empty brass glass. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Water fails. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Motion starts on the very first frame. BHOMBOL tips the huge pitcher and gulps; a cartoon flame still puffs from his mouth after each gulp. One continuous action. Sound: big gulping, water splashing, a comic puff. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "কলসি কলসি জল খেল ভোম্বল, তবু ঝাল কমে না, মুখে যেন আগুন! টুনি ভাবল, জলে যদি না কমে, তাহলে কীসে কমবে?",
+   "label": "জলে কমে না",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition, from behind TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi as she holds out a round clay bowl of thick white doi with both hands toward BHOMBOL — a big friendly comic ogre, round green face, two small blunt horns, curly black hair, huge curled moustache, kind round eyes, orange striped dhoti, funny and gentle, never scary, who looks down at it hopefully, his face still red. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — The idea. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Motion starts on the very first frame. TUNI steps forward and raises the clay bowl of white doi; BHOMBOL bends down toward it, sniffing hopefully. One smooth movement. Sound: a soft hopeful chime. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "বুদ্ধিমতী টুনি ছুটে গিয়ে আনল এক বাটি টক দই। বলল, ভোম্বলদাদা, জল নয়, এটা খাও। দেখো, ঝাল কেমন পালায়!",
+   "label": "দইয়ের বাটি",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Close-up, vertical 9:16 composition, of the face of BHOMBOL — a big friendly comic ogre, round green face, two small blunt horns, curly black hair, huge curled moustache, kind round eyes, orange striped dhoti, funny and gentle, never scary sipping white doi from the clay bowl; the red colour drains away from his face back to green, the steam stops, and he smiles a huge relieved smile; TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi's hand is visible holding the bowl. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Relief. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Motion starts on the very first frame. As BHOMBOL sips, the red fades from his face to green and the steam vanishes; his eyes close happily. One continuous change. Sound: a gentle sigh, a soft sparkle. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "দই খেতেই ম্যাজিক! ভোম্বলের মুখ আবার সবুজ, ধোঁয়া উধাও। খুশিতে রাক্ষস বলল, আহা, বাঁচালি টুনি! কিন্তু ঝোলটার কী হবে?",
+   "label": "ঝাল পালাল",
+   "seconds": 10,
+   "transition": "zoom"
+  },
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. High-angle shot, vertical 9:16 composition, looking down into a big brass pot of bright red curry as TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi stirs in spoonfuls of whisked white doi with a wooden ladle on a low flame; one half of the curry is still deep red and the stirred half turns a soft creamy orange, BHOMBOL — a big friendly comic ogre, round green face, two small blunt horns, curly black hair, huge curled moustache, kind round eyes, orange striped dhoti, funny and gentle, never scary peeks over the rim. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Fixing the curry. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Motion starts on the very first frame. TUNI stirs slowly; white swirls spread and the deep red curry turns soft creamy orange. One continuous stirring motion. Sound: gentle stirring, a low simmer. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "টুনি একটু ফেটানো দই কম আঁচে ঝোলে মিশিয়ে দিল। লাল ঝোল হল নরম কমলা, ঝালও কমল। দই আগে ফেটিয়ে নিলে কেটে যায় না।",
+   "label": "ঝোলে দই",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Medium shot, vertical 9:16 composition, back in the lantern-lit courtyard: THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, white saree with a broad red border, a patterned kantha-stitched cloth bag on her lap holds up the red chilli in one hand and a small clay bowl of white doi in the other, explaining warmly, while TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi listens with her chin on her hands. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — Why it works. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Motion starts on the very first frame. THAKUMA lifts the chilli, then the bowl of doi, nodding as she explains; TUNI nods along. One gentle movement. Sound: crickets, lantern hiss. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "ঠাকুমা বললেন, লঙ্কার ঝাল জলে ধোয় না। দুধ আর দইয়ের কেসিন নামের প্রোটিন ঝালকে টেনে সরিয়ে দেয়। তাই ঝাল লাগলে জল নয়, দুধ বা দই।",
+   "label": "কেন কাজ করে",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Wide shot, vertical 9:16 composition, of the moonlit village at night from the courtyard edge: THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, white saree with a broad red border, a patterned kantha-stitched cloth bag on her lap closes the patterned cloth bag and TUNI — 9-year-old clever girl, two black braids tied with red ribbons, yellow frock with tiny white flowers, a small red bindi yawns happily on the mat, the lantern glowing, fireflies rising over the pond and palm trees. Rich folk-art detail, flat colours, bold outlines, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Goodnight. Bengal folk-art scroll painting (patachitra style), bold black outlines, flat vermilion, indigo, ochre and leaf-green colours, floral vine borders, aged paper texture, vertical 9:16. Motion starts on the very first frame. The camera pulls back slowly as THAKUMA ties the bag and TUNI yawns; fireflies drift up into the moonlit sky. One calm continuous movement. Sound: crickets, soft flute far away. Keep faces, clothes, food and props identical to the start image. No one speaks. No subtitles. No on-screen text.",
+   "narration": "আপনার রান্নাঘরে ঝাল কমানোর কী কৌশল আছে, কমেন্টে লিখুন। ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন। কাল আবার ঝুলি খুলবে নতুন গল্পে।",
+   "label": "কাল আবার",
+   "seconds": 10
+  }
+ ],
+ "notes": "SAMPLE for the owner's approval (12 Dec 2026), not posted. New channel Rupkothar Rannaghor (YouTube key rupkotha, sign-in stored as account2): Bengali hack tale, folk-art scroll-painting look, invented folk tale (FICTIONAL ASSUMPTION, labelled as a tale), no text from any book or show. Hack: when curry or a mouthful is too hot, water does not help; milk or doi does, and whisked doi stirred into the curry on a low flame softens the heat. Why: capsaicin barely dissolves in water; casein in milk binds it. Sources: en.wikipedia.org/wiki/Capsaicin (opened 12 Dec 2026, 'Treatment after exposure': plain water is ineffective; cold milk may relieve the burning due to caseins; solubility in water 0.0013 g/100 mL): VERIFIED. Yogurt to cool an over-spicy curry, add late or whisked so it does not curdle: PARTIALLY VERIFIED (search results: tastingtable.com, thetakeout.com, huffingtonpost.co.uk, edu.rsc.org). Saves: food waste (the dish is rescued). Commonness: not on the too-common list.",
+ "upload": {
+  "title": "ঝাল বেশি হলে কী করবেন? রাক্ষসের গল্প | Rupkothar Rannaghor",
+  "description": "SAMPLE",
+  "tags": [
+   "jhal komanor upay",
+   "torkari jhal hole ki korbo",
+   "bengali cooking tips",
+   "rupkothar golpo",
+   "doi diye jhal komano"
+  ]
+ }
+}
