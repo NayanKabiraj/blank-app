@@ -2,7 +2,9 @@
 
 The owner asked for this on 12 Dec 2026: a second YouTube account, posting Bengali kitchen hacks and cooking recipes told as folk tales, in the spirit of a grandmother's bag of stories (*thakumar jhuli*), and looking clearly different from StorySutra's Hindi Cooking Hacks. The owner's choices were Bengali, a folk-art look, the name "Rupkothar Rannaghor", and 5 hack tales plus 2 recipe tales a week.
 
-**Status:** SAMPLE stage (three short samples in the banner look, 12 Dec 2026). Nothing is posted until the owner approves the sample. After that, one Short is posted a day.
+**Status:** LIVE from 13 Dec 2026 (owner: "make it ready for auto publish from tomorrow; 2 videos a day, 1 hack and 1 recipe"). The first two Shorts were uploaded on 12 Dec 2026: _YsEMp-la-0 (5 hacks) and _oNTyG62irg (kochuri).
+
+**Every day: TWO Shorts.** (1) a 5-hack Short and (2) a recipe Short, both in the food-first, process-first format below. Nothing is posted until the owner approves the sample. After that, one Short is posted a day.
 
 **Channels:**
 - Repository key `rupkotha`. The sign-in was stored on 12 Dec 2026 as `data/yt_token_account2.enc`; rename it to `yt_token_rupkotha.enc` when the series goes live.
@@ -31,7 +33,7 @@ The owner asked for this on 12 Dec 2026: a second YouTube account, posting Benga
 | Language | Hindi, voice Aurora | **Bengali**, voice `ben-arfa-female` (Arfa, Bengali (IN)) |
 | Look | Anime-film watercolour, pastel, Dida (grandmother) in a kitchen | **Warm sunlit semi-realistic painting**, golden light, an outdoor courtyard kitchen, **Maa** (45) and **Minu the cat** |
 | Length | About 75-100 s, 5 hacks | **About 40-55 s: ONE hack per Short, or one quick recipe** |
-| Sound | Village ambience, no music | **No music** (owner, 12 Dec 2026). Only the clips' own cooking and village sounds, kept LOW under the narration: clip volume 0.3, one looping Videosly sound at 0.2 where it fits |
+| Sound | Village ambience, no music | **No music** (owner, 12 Dec 2026). Only the clips' own cooking and village sounds, kept LOW under the narration (owner, 12 Dec 2026: they were overpowering it): clip volume **0.15**, at most one looping Videosly sound at **0.1** |
 
 **Style tag** (word for word, at the start of every image and video prompt):
 > Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16.
@@ -87,10 +89,32 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 3. Assemble in Videosly:
    - language bn, voice as above, captions `whirl` at 80;
    - music `none` (owner, 12 Dec 2026: the music did not match);
-   - each clip as `{media: "lib:<id>", volume: 0.3}` (upload the clip from the public `videoexpress-out` raw link with `videosly_upload_media`, because `ve:` links can fail with a 404), plus at most one looping sound at 0.2 (fire-crackle at the chulha, forest-morning or garden-day in the courtyard), so nothing covers the narration.
+   - each clip as `{media: "lib:<id>", volume: 0.15}` (upload the clip from the public `videoexpress-out` raw link with `videosly_upload_media`, because `ve:` links can fail with a 404), plus at most one looping sound at 0.1 (fire-crackle at the chulha, forest-morning or garden-day in the courtyard), so nothing covers the narration.
    - Check the mp4's frames and loudness.
 4. Post with `videosly_post_video` to the Rupkothar Rannaghor channel straight away, with NO scheduledAt, privacy private and `aiGenerated` true. Then set YouTube's `publishAt` at a free release slot with `video-meta.yml` (channel `rupkotha`), and add the video to the playlist "RupkotharRannaghor" with `playlist.yml`.
 5. Add the hack or recipe to the "Used" table below.
+
+## 7. Daily run (from 13 Dec 2026): 2 Shorts
+1. **Research:**
+   - 5 NEW hacks (two sources each, a sourced "why", never in either "used" table, safe) and 1 NEW seasonal Bengali recipe (quantities from search snippets or opened pages; statuses in `notes`).
+   - Dispatch `seo-research.yml` with hl=bn gl=IN on Banglish seeds (e.g. "kitchen tips bangla", "<dish> recipe bangla").
+2. **Jobs** (copy `jobs/rupkotha/hacks5.json` and `jobs/rupkotha/kochuri10.json` for structure only):
+   - Clips are 10 s (`seconds` 10). Narration is at most 18 Bengali words per clip, so the clip always outlasts the narration and nothing freezes.
+   - The hack Short has 7 clips: hook, 5 hacks, end. The recipe Short has 8-9 clips: dish, ingredients, 5-6 numbered steps, serve.
+   - Transitions are fade or dissolve. Only hands appear (the HANDS tag).
+   - Write `context` and `series_hashtag` "#rupkotharrannaghor", then run `python -m shorts.contextual apply` and drop any phrase about a different dish or topic.
+   - Validate both jobs.
+3. **Clips:** add both jobs to the day's ONE `videoexpress.yml` batch (`clips_only`). QA one frame per clip and remake bad clips with `keep_clips`.
+4. **Assemble in Videosly:**
+   - Upload every clip with `videosly_upload_media` from its public `videoexpress-out` raw link.
+   - Settings: `ben-arfa-female`, `whirl` captions at 80, music `none`, look `transition` "soft", clips at volume 0.15, at most one looping sound at 0.1.
+   - Download the MP4 and check it: `freezedetect` finds no freeze of 0.5 s or more, and the frames show the right step under each line.
+5. **Publish:**
+   - Dispatch `upload-url.yml` on main with `yt_channel` account2, `video_url` set to the Videosly downloadUrl, and `meta_json` {title, description, tags, lang "bn", privacy "public", topic}.
+   - YouTube schedules it at the channel's next free slot, with the AI label.
+   - Read the `video_id` and the `release` time from the log.
+   - Never commit an MP4.
+6. **Record:** add the day's 5 hacks and the recipe to the "Used" table in the run summary.
 
 ## Used (never repeat)
 | Date | Video | Hack or recipe |
@@ -103,3 +127,5 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 | 2026-12-12 | SHORT SAMPLE 3 (banner look) | Koraishutir Kochuri (short) |
 | 2026-12-12 | FOOD-FIRST SAMPLE 1 | Koraishutir Kochuri (hands only) |
 | 2026-12-12 | FOOD-FIRST SAMPLE 2 | too-spicy curry: whisked doi (hands only) |
+| 2026-12-12 | PUBLISHED _YsEMp-la-0 (5 hacks) | soggy muri in a dry kadai; brinjal in salt water; pat fish dry; whisked doi for a too-spicy curry; green tomatoes ripened with a ripe banana in a covered basket |
+| 2026-12-12 | PUBLISHED _oNTyG62irg (recipe) | Koraishutir Kochuri |

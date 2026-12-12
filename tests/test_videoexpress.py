@@ -403,3 +403,18 @@ def test_clips_only_short_may_have_four_shots():
     assert not [p for p in plan.validate(job) if "shots (length / 3)" in p]
     job2 = dict(job, clips_only=False)
     assert [p for p in plan.validate(job2) if "8-30 shots" in p]
+
+
+def test_urlupload_only_takes_videosly_mp4_links_and_full_metadata():
+    import pytest
+    from shorts import urlupload
+    assert urlupload.check_url("https://assets.videosly.ai/videosly/composer/abc/export_1.mp4")
+    for bad in ("http://assets.videosly.ai/x.mp4", "https://example.com/x.mp4", "https://assets.videosly.ai/x.webp"):
+        with pytest.raises(ValueError):
+            urlupload.check_url(bad)
+    ok = {"title": "t", "description": "d", "tags": ["a", "b", "c", "d", "e"]}
+    assert urlupload.check_meta(ok)
+    with pytest.raises(ValueError):
+        urlupload.check_meta(dict(ok, tags=["a"]))
+    with pytest.raises(ValueError):
+        urlupload.check_meta(dict(ok, privacy="unlisted"))
