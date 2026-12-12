@@ -1,0 +1,164 @@
+{
+ "title": "Why Ships Float 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "explainer",
+ "channel": "main",
+ "image_type": "2d",
+ "clips_only": false,
+ "outro": true,
+ "notes": "Educational slot 3 (experimental), Aviation and Transportation, comparing two (nail vs ship), advanced concept made simple. Seed 'How a wing makes lift' was made on 10 Dec (history.json), so the domain's 'How a ship floats' seed is used. Channel check: space+nature niche strongest (40.9 views/video); this physics-in-everyday-life angle fits it. Learning applied: object the viewer owns (a nail, a bowl), payoff in scene 4. Growth: classic why-question title. Fallback pipeline (own narrator, publish true): CuriousLoop has one Videosly post left today.",
+ "upload": {
+  "title": "Why Does a Steel Ship Float but a Nail Sinks? #buoyancy #archimedesprinciple",
+  "description": "Why does a giant steel ship float while a tiny steel nail sinks? Buoyancy: water pushes up with a force equal to the weight of the water an object moves aside, and a ship's wide hull full of air moves aside a lot. The pictures are AI-generated.\n\n    sink\n\n#buoyancy #archimedesprinciple #shipfloat #float #loadline",
+  "tags": [
+   "how do ships float",
+   "why do steel ships float",
+   "how does a ship float",
+   "archimedes principle why do ships float",
+   "how do steel ships float",
+   "how do ships float things explained buoyancy",
+   "how does a steel ship float",
+   "why does a ship float"
+  ],
+  "hashtags": [
+   "#buoyancy",
+   "#archimedesprinciple",
+   "#shipfloat",
+   "#float",
+   "#loadline"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Odi",
+   "tag": "Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes"
+  },
+  {
+   "name": "Lumi",
+   "tag": "Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes"
+  }
+ ],
+ "domain": "Aviation and Transportation",
+ "topic": "why a steel ship floats but a steel nail sinks",
+ "research": {
+  "lesson": "Whether something floats depends on how much water it pushes aside (its shape and the air inside), not only on what it is made of.",
+  "claims": [
+   {
+    "text": "The buoyant force on an object in a fluid equals the weight of the fluid it displaces (Archimedes' principle).",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Archimedes%27_principle"
+    ]
+   },
+   {
+    "text": "A ship floats even though steel is much denser than water because it encloses a volume of air.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Buoyancy"
+    ]
+   },
+   {
+    "text": "Ships display a load line (Plimsoll line) showing the safe loading depth.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Buoyancy",
+     "https://en.wikipedia.org/wiki/Archimedes%27_principle"
+    ]
+   },
+   {
+    "text": "Steel is about eight times denser than water (about 7.8-8 g/cm3 vs 1 g/cm3).",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Steel"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a big clear tub of water on a table with a small steel nail and a small steel bowl beside it, in flat even drawing light. At the left, Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes holds up a small steel nail. At the right, Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes holds up a small steel bowl. One tub of water, one steel nail, one steel bowl. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes holds the steel nail over the water. A moment later Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes holds the steel bowl over the water. Then Both of them look at each other with a curious grin. The camera pushes in slowly on the nail and the bowl. Water sloshing, a metal clink and a curious hum. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "A tiny steel nail sinks. A giant steel ship floats. Same metal, so why?",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of the steel nail dropping into the tub of water and sinking straight to the bottom, in flat even drawing light. At the top, the hand of Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes lets go of the steel nail. One tub of water, one nail sinking with a trail of tiny bubbles. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes lets go and the nail drops into the water. A moment later It sinks straight down with a trail of tiny bubbles. Then It lands on the bottom with a small clink. The camera follows the nail down to the bottom. A plop, bubbles and a soft clink. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Steel is about eight times heavier than the same amount of water, so the nail drops.",
+   "transition": "camera_move_bridge",
+   "solo": "Lumi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an extreme close-up of the surface of the water pushing up from below on a small shape, drawn as many little upward arrows, in flat even drawing light. At the right edge, Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes peeks into the tub, watching the arrows. Many small upward arrows under the water surface. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The extreme close-up holds on that framing. Initially Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes peeks into the tub as little arrows appear under the water, all pointing up. A moment later They push gently against the surface. Then The arrows pulse as if water is pushing back. The camera pushes in slowly on the upward arrows. A soft water hum and gentle bubbles. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Water pushes up on anything put into it. This push is called buoyancy.",
+   "transition": "time_or_place_jump",
+   "solo": "Odi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of the steel bowl being set on the water and floating, with the water level in the tub rising a little and blue arrows pushing up under it, in flat even drawing light. At the top left, the hands of Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes set the bowl gently on the water. One floating steel bowl, a slightly raised water line, upward arrows under the bowl. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes sets the steel bowl gently on the water. A moment later The bowl dips a little and the water level rises. Then It bobs and stays on top, floating. The camera pushes in slightly on the floating bowl. A gentle splash, a bob and a happy chime. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "The push equals the weight of water an object moves aside. Archimedes worked this out long ago.",
+   "transition": "match_on_action",
+   "solo": "Odi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down looking down at the tub showing the tiny nail moving aside a tiny bit of water and the wide bowl moving aside a lot of water, drawn as two blue shaded shapes, in flat even drawing light. At the left edge, Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes leans over the tub pointing at the two shapes. Two blue shaded shapes: a tiny one by the nail and a big one under the bowl. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes points as a tiny blue shape appears around the nail. A moment later A big blue shape appears under the wide bowl. Then The big shape glows, much larger than the tiny one. The camera rises slowly to show both shapes. A soft compare chime and water lapping. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "The nail is small, so it moves aside little water. The wide bowl moves aside a lot.",
+   "transition": "camera_move_bridge",
+   "solo": "Lumi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind Lumi's shoulder in the foreground as Odi taps the bowl to show it is full of air inside, in flat even drawing light. In the foreground right, we see the back of Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes, her orange life jacket. At the centre left, Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes taps the inside of the floating bowl. One floating bowl with air drawn as light swirls inside. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes taps the inside of the floating bowl. A moment later Light swirls inside show the air filling it. Then Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes, in the foreground, nods slowly. The camera pushes in slightly past Lumi to the bowl. A hollow tap, a soft whoosh and a nod. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "A bowl or a ship is mostly air inside. Steel plus air is lighter than that much water.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a big drawn ship sailing on calm sea with a dashed line on its hull and blue arrows pushing up under it, in flat even drawing light. At the lower left, Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes waves from the shore with a small flag. One big ship with a dashed line on its hull, calm sea, upward arrows. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes waves from the shore as a big ship sails slowly across the calm sea. A moment later Blue arrows push up under its wide hull. Then The water reaches the dashed line on the side. The camera tracks slowly along the ship. Sea waves, a distant horn and seagulls. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "A ship's wide hull pushes aside tons of water, enough to hold up all its steel.",
+   "transition": "camera_move_bridge",
+   "solo": "Odi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up from low looking up at the ship's side with a dashed load line, as boxes are loaded and it sits lower in the water, in flat even drawing light. At the lower right, Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes watches from the dock with his hands on his hips. One ship side with a dashed load line, stacked boxes being lowered onto it. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes watches from the dock as boxes are lowered onto the ship one by one. A moment later The ship sinks a little lower in the water. Then The water rises up to the dashed line and stops there. The camera tilts up slowly to the stacked boxes. Creaking ropes, thuds and lapping water. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Load it more and it sits lower. That is why ships have a safe load line painted on.",
+   "transition": "time_or_place_jump",
+   "solo": "Lumi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of Odi and Lumi at the tub, flattening a ball of clay into a boat shape that floats, in flat even drawing light. At the left, Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes holds a ball of clay that has sunk. At the right, Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes holds up a clay boat shape that floats. One tub of water, one sunk clay ball, one floating clay boat. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes lifts a clay ball from the bottom of the tub. A moment later Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes presses the clay into a wide boat shape. Then She sets it on the water and it floats. The camera pushes in slightly on the floating clay boat. A squish, a splash and a cheer. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Try it: a ball of clay sinks, but the same clay shaped like a boat floats.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of Odi and Lumi smiling beside the tub with the floating bowl and clay boat, in flat even drawing light. At the left, Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes smiles and gives a thumbs up. At the right, Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes smiles and points at the floating boats. The floating bowl and clay boat. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Odi, the simple stick figure with a round white head, thick black line limbs, a blue sailor cap and two dot eyes gives a thumbs up. A moment later Lumi, the simple stick figure with a round white head, thick black line limbs, an orange life jacket and two dot eyes points at the floating boats. Then Both of them wave at the camera. The camera pushes in slowly on their smiles. Water lapping and a cheerful chime. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "It is not just what something is made of, but its shape. What else floats in your house?"
+  }
+ ],
+ "context": [
+  "why do ships float",
+  "how does a steel ship float",
+  "why does a ship float and a nail sink",
+  "buoyancy",
+  "archimedes principle",
+  "why things float",
+  "float and sink",
+  "steel ship",
+  "physics explained simply",
+  "load line"
+ ],
+ "series_hashtag": "#buoyancy",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/-home-user-blank-app/c21883ce-d4db-5117-9907-5ddc02534f43/scratchpad/nk/seo_edu.json"
+  ]
+ }
+}

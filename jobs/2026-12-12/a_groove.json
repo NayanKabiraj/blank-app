@@ -1,0 +1,160 @@
+{
+ "title": "Why Music Makes You Move 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "explainer",
+ "channel": "main",
+ "image_type": "2d",
+ "clips_only": true,
+ "outro": false,
+ "notes": "Educational slot 2 (WISDOM), Art, Music and Culture, complex concepts explained simply, enthusiast. Seed 'why some chords sound happy' was already made on 10 Dec (history.json), so the domain's 'what makes a rhythm groove' seed is used. Channel check: 48 subscribers, Shorts 42.4 % viewed; top videos are why/how questions (GPS 912 views). Learning applied: everyday hook in the first line (your foot taps by itself), payoff early. Gap: groove is rarely explained for kids in plain words. Growth: question title (1.14x for question shapes), wisdom takeaway for shares. Viral: question title, 'why you' opener like this week's top Shorts. Videosly route (CuriousLoop's second Videosly post today; the perspective video holds the first).",
+ "upload": {
+  "title": "Why Does Some Music Make You Want to Move? #musictheory #syncopation",
+  "description": "Why do some songs make your foot tap on its own? A steady beat plus a few surprises (syncopation) is what musicians call groove. Lesson: keep a steady plan and add one small surprise. The pictures and voice are AI-generated.\n\n#musictheory #syncopation #groove #musicbeat #rhythm",
+  "tags": [
+   "music make you want to dance",
+   "what is syncopation in music",
+   "what is syncopation",
+   "why music makes you want to dance",
+   "syncopation in music",
+   "groove in music",
+   "what is groove",
+   "music beat"
+  ],
+  "hashtags": [
+   "#musictheory",
+   "#syncopation",
+   "#groove",
+   "#musicbeat",
+   "#rhythm"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Juno",
+   "tag": "Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes"
+  },
+  {
+   "name": "Pax",
+   "tag": "Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes"
+  }
+ ],
+ "domain": "Art, Music and Culture",
+ "topic": "why some music makes you want to move (groove and syncopation)",
+ "research": {
+  "lesson": "A steady beat with a few well-placed surprises (syncopation) creates groove; outside music, a steady routine with one small surprise keeps a day feeling alive.",
+  "claims": [
+   {
+    "text": "Groove describes music that makes people want to move or dance.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Groove_(music)"
+    ]
+   },
+   {
+    "text": "Syncopation places rhythmic stresses or accents where they would not normally occur (off-beat).",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Syncopation"
+    ]
+   },
+   {
+    "text": "Syncopation is used in many genres (ragtime, rock, rap; funk, reggae, film songs named as everyday examples).",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Syncopation"
+    ]
+   },
+   {
+    "text": "Too much irregularity loses the beat (the brain stops predicting): presented as an explanation, not a measured result.",
+    "status": "UNVERIFIED",
+    "sources": []
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a small room with a record player on a low table and a big blank speaker, in flat even drawing light. At the left, Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes taps one foot and bobs her head to the music. At the right, Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes sits stiffly on a stool with his arms folded. One record player, one blank speaker with three sound-wave lines. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes starts tapping her foot and bobbing her head. A moment later Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes keeps his arms folded, then his foot twitches on its own. Then Pax looks down at his own tapping foot in surprise. The camera pushes in slowly on Pax's tapping foot. A bouncy drum beat, a foot tap and a surprised gasp. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Some songs make your foot tap before you even decide to move. Pax wanted to stay still, but his foot had other plans. Why does that happen?",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a stage of blank drawn boxes where each box is one beat, eight boxes in a row on the floor, in flat even drawing light. In the centre, Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes points at the row of eight boxes on the floor. Eight blank square boxes in a row on the floor, evenly spaced. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes points to the row of eight boxes on the floor. A moment later She steps from box to box, one step on each box, slow and even. Then Each box glows softly as her foot lands on it. The camera tracks sideways slowly along the glowing boxes. Steady clock-like ticks and soft footsteps. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Music has a steady pulse called the beat, like footsteps: one, two, three, four. Musicians call the feeling that makes you want to move groove.",
+   "transition": "camera_move_bridge",
+   "solo": "Pax"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a drum with a big drumstick hitting it exactly on each glowing box beat, in flat even drawing light. At the left, Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes hits a drum in a perfectly even rhythm with a bored face. One drum, one drumstick, four glowing dots in a row above it. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes hits the drum on every beat, exactly the same each time. A moment later Four dots above the drum light up one by one, perfectly even. Then Pax yawns while he keeps the same plain rhythm. The camera pushes in slightly on the even dots. Plain even drum hits and a sleepy yawn. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "If every hit lands exactly on the beat, the rhythm is steady but plain, like a clock ticking. It is easy to follow, and easy to ignore.",
+   "transition": "time_or_place_jump",
+   "solo": "Juno"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an extreme close-up of the drumstick hitting slightly between two glowing dots so a small spark pops in the gap, in flat even drawing light. At the right edge, the hand of Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes guides the drumstick to hit between two dots. Four glowing dots in a row and one bright spark in the gap between the second and third dot. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The extreme close-up holds on that framing. Initially Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes guides the drumstick so it lands in the gap between two dots instead of on one. A moment later A small bright spark pops in the gap where nobody expected a hit. Then The spark leaves a little ripple that spreads outward. The camera pushes in slowly on the spark in the gap. An off-beat snap, a sparkle chime and a soft ripple. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Now move one hit a little early, between the beats. That surprise is called syncopation: a stress where your ears did not expect one.",
+   "transition": "match_on_action",
+   "solo": "Pax"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down the room floor with eight boxes, Juno and Pax standing on it as small surprise sparks pop between some of the boxes, in flat even drawing light. At the left, Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes hops lightly between two boxes. At the right, Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes starts nodding with one shoulder bouncing. Eight boxes on the floor, three small sparks between some of them. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes hops lightly into the gap between two boxes. A moment later Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes starts nodding along, one shoulder bouncing. Then Both of them sway together as the sparks pop in the gaps. The camera rises slowly to show the whole floor of boxes and sparks. A syncopated drum groove, light hops and a happy laugh. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Your brain keeps guessing where the next beat will fall. A small surprise makes it lean in to check, and your body starts moving to help it follow.",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind Pax's shoulder in the foreground as he watches Juno throw so many sparks into the air that the boxes disappear in a messy cloud, in flat even drawing light. In the foreground right, we see the back of Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes, his green bucket hat tilted in confusion. At the centre left, Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes waves her arms as dozens of sparks fly everywhere. A messy cloud of many sparks hiding the boxes. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes throws sparks everywhere, one after another. A moment later The boxes on the floor disappear under the messy cloud. Then Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes, in the foreground, stops moving and scratches his head. The camera pushes in slightly past Pax's hat to the messy cloud. A jumble of clattering drums and a confused hum. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "But too many surprises and the beat gets lost. Your brain cannot guess anymore, so it stops trying. Groove lives between too plain and too messy.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up from low on the floor looking up at Juno and Pax dancing on the boxes with just a few sparks in the gaps, in flat even drawing light. At the left, Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes dances with her arms up, smiling. At the right, Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes dances with his hat bouncing, grinning. Eight boxes, a few sparks in the gaps, a big blank speaker behind them. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes and Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes dance together on the boxes. A moment later A few sparks pop in the gaps, right on time. Then Both of them laugh and spin once. The camera tilts up slowly to their happy faces. A lively groove, happy laughter and a cheerful spin. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "A steady beat with a few well-placed surprises: that mix is what makes funk, reggae and Bollywood songs so hard to sit still to.",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a blank calendar on the wall beside a simple desk, where Juno draws little boxes for each day and adds a small star to one of them, in flat even drawing light. At the left, Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes points to one day box on the blank calendar with a small star in it. One blank calendar with plain day squares and one small star. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes points at the row of plain day boxes on the calendar. A moment later She draws one small star into a single box. Then The starred day glows softly among the plain ones. The camera pushes in slowly on the starred day. A pencil scratch, a soft chime and quiet room tone. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "The same idea works outside music. A day that is all routine feels flat. A day with no routine feels lost. A small surprise inside a steady plan feels alive.",
+   "transition": "time_or_place_jump",
+   "solo": "Pax"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of Pax sitting at the desk with a plain routine of boxes in front of him, adding one small spark to his own plan, in flat even drawing light. In the centre, Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes sits at a desk and adds one small spark to a plain row of boxes, smiling. A plain row of blank boxes on a sheet with one small spark added. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes looks at his plain row of boxes and taps his pencil. A moment later He adds one small spark in a gap between two boxes. Then He smiles and his foot starts tapping again. The camera pushes in slightly on the new spark. A pencil tap, a sparkle chime and a foot tap. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "So keep the beat, and add one small off-beat thing: a new route home, a new song, a new question in class. That is how you keep life in groove.",
+   "transition": "match_on_action",
+   "solo": "Juno"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of Juno and Pax side by side, each tapping a foot, with one glowing spark floating between them, in flat even drawing light. At the left, Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes taps her foot and smiles. At the right, Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes taps his foot and grins. One glowing spark floating between them. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Juno, the simple stick figure with a round white head, thick black line limbs, a yellow headband with a tiny music note on it and two dot eyes and Pax, the simple stick figure with a round white head, thick black line limbs, a green bucket hat and two dot eyes tap their feet together. A moment later The spark between them pulses in time with their tapping. Then Both of them nod at the camera with a smile. The camera pushes in slowly on the glowing spark. A gentle groove, two foot taps and a warm chime. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Remember: steady enough to follow, surprising enough to notice. That is groove in music, and a good way to live too. What song makes your foot tap?"
+  }
+ ],
+ "context": [
+  "why music makes you want to dance",
+  "what is syncopation",
+  "syncopation in music",
+  "groove in music",
+  "what is groove",
+  "music beat",
+  "why does music make you dance",
+  "rhythm and beat",
+  "music explained simply",
+  "steady beat"
+ ],
+ "series_hashtag": "#musictheory",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/-home-user-blank-app/c21883ce-d4db-5117-9907-5ddc02534f43/scratchpad/nk/seo_edu.json"
+  ]
+ }
+}
