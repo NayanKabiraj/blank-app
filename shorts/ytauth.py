@@ -103,7 +103,7 @@ def _fernet():
 
 # Upload channels (owner decision 2 Dec 2026): "main" = CuriousLoop (explainers; tokens per language as before, Hindi uses the English one),
 # "scary" = ScaryStories (story videos), "storybook" = the new Storybook channel (7 Dec 2026, fables in the storybook look). Each extra channel has ONE token of its own, stored in data/yt_token_<channel>.enc.
-CHANNELS = {"main": "CuriousLoop", "scary": "ScaryStories", "storybook": "Storybook"}
+CHANNELS = {"main": "CuriousLoop", "scary": "ScaryStories", "storybook": "Storybook", "account2": "Rupkothar Rannaghor"}   # account2: the second Google account (12 Dec 2026)
 
 
 def channel_name(channel: str) -> str:
