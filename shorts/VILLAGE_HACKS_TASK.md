@@ -33,6 +33,19 @@ Weather and place rotate exactly as in that file (rain at most 2 days a week).
 - One theme per video works best: storage, cleaning, quick prep, frying, leftovers, festival prep, monsoon or winter kitchen.
 - Never repeat a hack. Keep a list in `data/videoexpress/history.json` (`notes`) and check it before choosing.
 
+## Unique hacks that teach (owner, 12 Dec 2026: "bring unique hacks so people learn from them")
+The viewer should finish the Short knowing something they did not know, and why it works. Pick each hack with these tests, in this order:
+1. **Not the usual list.** Drop any hack that is on the "too common" list below, or that the first results already show again and again. Before choosing, search each candidate as people would (`vidiq_youtube_search`, or the autocomplete data from `seo-research.yml`); if most top results for the generic phrase ("kitchen tips in hindi", "kitchen hacks") already show it, replace it. At most ONE familiar hack per video, and only as hack 1, the warm-up.
+2. **It teaches a reason.** Every hack carries a one-line "क्यों" (why it works: moisture, air, heat, starch, acid, salt, steam), said in the narration in plain words after the fix, and sourced like the hack itself (two sources; the reason may be VERIFIED from a Wikipedia page on the science, such as Hygroscopy, Starch gelatinization, Maillard reaction, Oxidation). A hack without a sourced reason is dropped.
+3. **It saves something real.** Say what it saves (time, fuel, money, food waste, effort) in the problem question or the fix.
+4. **It shows a change.** The clip must show a before and after a viewer can see (lumpy then smooth, dull then shining, soggy then crisp). A hack that cannot be shown is dropped.
+5. **Variety inside one theme.** The five hacks cover at least three kinds: a technique (how to cook or cut), storage, a rescue (fixing a mistake: too salty, burnt, lumpy, soggy), a saving (fuel, water, leftovers) and cleaning. Include at least one rescue hack per video; viewers share those most.
+6. **Safe and honest.** The safety rules above still win; never a health claim, never "magic", never a hack that only works in a lab.
+
+Write each hack's `notes` entry as: hack, why, what it saves, two sources with status, and the commonness check result (for example "not in the top 10 results for 'kitchen tips in hindi'"). The run summary lists the same.
+
+**Too common (do not use, except as the one warm-up hack):** rice in the salt jar; lemon or salt on a cutting board; potato to fix too much salt; ice water for crisp vegetables; bread slice to soften brown sugar or cookies; peeling garlic by shaking it in a box; keeping coriander in a jar of water; a wooden spoon across a boiling pot; dry spoon for pickles; banana stems wrapped in foil.
+
 ## How it is made
 1. Write the job by copying the reference job:
    - `kind` drama, `ambient` true, `clips_only` true, `outro` false
@@ -56,6 +69,7 @@ Weather and place rotate exactly as in that file (rain at most 2 days a week).
 | Date | Video | Hacks |
 |---|---|---|
 | 2026-12-11 | दादी के 5 रसोई नुस्खे (Videosly znXJocoybzrA) | garlic soaked in warm water; green chillies stems off, dry, paper-lined box in the fridge; dough ball test for hot oil; dry and oil the iron karahi against rust; tamarind and salt to shine brass |
+| 2026-12-12 | सर्दियों के 5 रसोई नुस्खे (YouTube QrfcwHjdcMs) | rice grains in the salt jar; jaggery broken into pieces in a dry airtight box; ghee with a clean dry spoon in a cool dark place; pickle with a dry spoon and the oil layer kept on top; stale roti with a few drops of water reheated on a hot tawa |
 
 Next themes to rotate: winter storage (jaggery, ghee, pickles kept dry), quick prep (soaking rice and dal), leftovers (rotis, rice), cleaning (copper, steel, the chulha), monsoon kitchen (keeping salt and spices dry), festival sweets prep.
 
