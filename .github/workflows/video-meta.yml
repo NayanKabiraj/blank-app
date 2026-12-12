@@ -12,7 +12,7 @@ on:
         type: string
         required: true
       meta_json:
-        description: 'JSON {"title": "...", "description": "...", "tags": ["..."]} (any of them)'
+        description: 'JSON {"title": "...", "description": "...", "tags": ["..."], "publishAt": "2026-12-12T11:30:00Z"} (any of them; publishAt = YouTube-scheduled release)'
         type: string
         required: true
 permissions:

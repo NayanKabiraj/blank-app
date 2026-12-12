@@ -369,3 +369,27 @@ def test_series_jobs_need_contextual_tags():
     assert plan.validate(j) == []
     j["upload"].pop("hashtags")
     assert any("hashtags" in p for p in plan.validate(j))
+
+
+def test_videometa_sets_a_youtube_scheduled_release(monkeypatch):
+    import sys, types
+    from shorts import videometa, ytauth
+    calls = []
+    class Req:
+        def __init__(self, r): self.r = r
+        def execute(self): return self.r
+    class Videos:
+        def list(self, **k): return Req({"items": [{"snippet": {"title": "t", "categoryId": "22"}, "status": {"privacyStatus": "public", "containsSyntheticMedia": True, "selfDeclaredMadeForKids": False}}]})
+        def update(self, part, body):
+            calls.append((part, body))
+            return Req({"status": body["status"]} if part == "status" else {"snippet": body["snippet"]})
+    class YT:
+        def videos(self): return Videos()
+    fake = types.ModuleType("googleapiclient.discovery")
+    fake.build = lambda *a, **k: YT()
+    monkeypatch.setitem(sys.modules, "googleapiclient.discovery", fake)
+    monkeypatch.setattr(ytauth, "credentials", lambda *a, **k: None)
+    r = videometa.update("storybook", "abc", {"publishAt": "2026-12-12T11:30:00Z"})
+    assert r["privacy"] == "private" and r["publishAt"] == "2026-12-12T11:30:00Z"
+    part, body = calls[-1]
+    assert part == "status" and body["status"]["containsSyntheticMedia"] is True and len(calls) == 1      # snippet untouched, AI label kept

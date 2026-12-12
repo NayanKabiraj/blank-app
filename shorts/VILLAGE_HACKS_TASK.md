@@ -48,7 +48,7 @@ Weather and place rotate exactly as in that file (rain at most 2 days a week).
      - courtyard in the sun: `garden-day`
      - at the clay stove: `fire-crackle`
      - volume: 0.4-0.6 under the voice
-5. Post (pre-approved for the daily run):
+5. Post (pre-approved for the daily run). From 12 Dec 2026 post with no `scheduledAt` and privacy private, then set YouTube's own scheduled release with `video-meta.yml` (`publishAt`), as `shorts/videoexpress/STICK_VIDEOSLY.md` section 4 says:
    - `videosly_post_video` to StorySutra with `aiGenerated` true, at a free release slot
    - then add the video to the playlist **CookingHacks** (`shorts/playlist.py`, which needs the StorySutra "manage" permission; until then the owner adds it by hand)
 
