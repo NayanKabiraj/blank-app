@@ -2,62 +2,59 @@
 
 The owner asked for this on 12 Dec 2026: a second YouTube account, posting Bengali kitchen hacks and cooking recipes told as folk tales, in the spirit of a grandmother's bag of stories (*thakumar jhuli*), and looking clearly different from StorySutra's Hindi Cooking Hacks. The owner's choices were Bengali, a folk-art look, the name "Rupkothar Rannaghor", and 5 hack tales plus 2 recipe tales a week.
 
-**Status:** SAMPLE stage (samples A and B, 12 Dec 2026, in the new look). Nothing is posted until the owner approves the sample. After that, one Short is posted a day.
+**Status:** SAMPLE stage (three short samples in the banner look, 12 Dec 2026). Nothing is posted until the owner approves the sample. After that, one Short is posted a day.
 
 **Channels:**
 - Repository key `rupkotha`. The sign-in was stored on 12 Dec 2026 as `data/yt_token_account2.enc`; rename it to `yt_token_rupkotha.enc` when the series goes live.
 - Videosly: the channel must be connected in the owner's Videosly account before Videosly can post to it. Until then the sample is assembled in Videosly but not posted.
 - CuriousLoop and StorySutra are not affected.
 
-> **Look changed, 12 Dec 2026 (owner):** "Don't like the style of image; make nostalgic 90s village style cooking videos, Bengali style; unique cooking hacks and new cooking recipes every day." The folk-art look and the ogre tale of the first sample are dropped.
+> **Format set by the owner's banner, 12 Dec 2026:** "Create the videos in this format; make the videos shorter to engage attention; keep them vertical." The banner shows a warm, sunlit, semi-realistic painted village courtyard: a Bengali woman in a white saree with a red border cooking at a clay chulha, a hanging lantern, banana and mango leaves, clay pots, dried red chillies and an orange-and-white cat. This look replaces the folk-art look and the gouache look of the earlier samples.
 
 ## 1. What makes it different from StorySutra's hacks
 
 | | StorySutra Cooking Hacks (rule 47) | Rupkothar Rannaghor |
 |---|---|---|
-| Language | Hindi, voice Aurora | **Bengali**, voice `ben-arfa-female` (Arfa, Bengali (IN); the owner may pick another) |
-| Look | Anime-film watercolour, pastel green and gold, Dida | **Hand-painted gouache storybook illustration** of a 1990s Bengal village: visible brush strokes, paper grain, muted retro teal, mustard, brick red and cream |
-| Shape | 5 quick hacks, one per clip | **3 hacks on one theme, each with its why** (hack days) or **one full recipe with quantities** (recipe days) |
-| Sound | Village ambience, no music | Folk-style music `village-fireside` at 0.12, plus kitchen and village sounds at 0.6 |
+| Language | Hindi, voice Aurora | **Bengali**, voice `ben-arfa-female` (Arfa, Bengali (IN)) |
+| Look | Anime-film watercolour, pastel, Dida (grandmother) in a kitchen | **Warm sunlit semi-realistic painting**, golden light, an outdoor courtyard kitchen, **Maa** (45) and **Minu the cat** |
+| Length | About 75-100 s, 5 hacks | **About 40-55 s: ONE hack per Short, or one quick recipe** |
+| Sound | Village ambience, no music | `village-fireside` music at 0.12, plus kitchen and bird sounds at 0.6 |
 
-**Style tag** (word for word, at the start of every image and video prompt; it is short so the shot word stays inside the first 40 words):
-> Hand-painted gouache storybook illustration, nostalgic 1990s Bengal village, visible brush strokes, soft paper grain, muted retro teal, mustard, brick-red and cream colours, vertical 9:16.
+**Style tag** (word for word, at the start of every image and video prompt):
+> Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16.
+
+**Place line** (in every courtyard shot): "in a sunlit courtyard kitchen beside a mud house with a tiled roof: a clay chulha stove with burning firewood, a hanging lantern, banana and mango leaves, clay pots, a bunch of dried red chillies on the wall"
 
 ## 2. Characters (fixed tags, repeated word for word)
-- **THAKUMA:** "THAKUMA — 75, round kind face, round wire spectacles, silver hair in a low bun, off-white cotton saree with a broad green-and-gold border, a maroon woollen shawl, red-and-white shell bangles" (the shawl is for winter; in summer write a plain cotton saree)
-- **TUNI:** "TUNI — 9-year-old girl, two black braids tied with red ribbons, mustard-yellow cardigan over a blue checked frock, a small red bindi"
+- **MAA:** "MAA — 45, warm smiling Bengali woman, dark hair in a low bun, red bindi and red sindoor, white saree with a broad red border, red blouse, red-and-white shakha-pola bangles"
+- **MINU:** "MINU — a fluffy orange-and-white village cat with green eyes". Minu appears in about 2 shots per Short, always away from the fire and the blade.
 
-Both are different from StorySutra's Dida and Tuktuk. Tuni never goes near hot oil or a blade; only Thakuma cooks with them.
+## 3. Weather and light
+- Golden morning or afternoon light for most Shorts.
+- Seasons follow the calendar: winter haze, summer mango shade, and monsoon rain at most 2 days a week.
 
-## 3. Places and weather
-- The thatched mud house, the swept courtyard, the pond, and the mud-walled kitchen with a clay chulha. Shots inside the kitchen carry the "Indoors only" line.
-- Seasons follow the calendar: winter fog and shawls (Dec to Feb), summer mango shade, monsoon rain at most 2 days a week, autumn festive light.
-- Morning for hack days, evening lantern light for recipe days.
-
-## 4. Shapes (10 clips of 10 s, about 100 s)
-**Hack day (5 a week):** 3 unique hacks on one theme (for example frying, storage or leftovers).
+## 4. Shapes (vertical 9:16, clips of 8 s, `seconds` 8)
+**Hack Short (5 a week): 5 clips, about 45 s, ONE unique hack.**
 
 | # | Beat |
 |---|---|
-| 1 | The village first (wide), with a hook that names the 3 problems |
-| 2-4 | Hack 1: the problem, the fix, the result |
-| 5-6 | Hack 2: the problem and why, then the fix |
-| 7-8 | Hack 3: the fix, then the why with the result |
-| 9 | The reward shot and a comment question |
-| 10 | Wide ending, with like, share and subscribe in Bengali and "কাল আবার…" |
+| 1 | **Hook in the first second:** the problem shown and asked as a question ("ঝোলে ঝাল বেশি হয়ে গেছে?") |
+| 2 | Preparing the fix, with the practical detail |
+| 3 | The fix and a visible change |
+| 4 | Why it works (the sourced reason) |
+| 5 | The reward shot, plus a comment question or like/share/subscribe in Bengali |
 
-**Recipe day (2 a week):** a Bengali dish that has not been made on either channel, in season.
+**Recipe Short (2 a week): 6 clips, about 55 s.**
 
 | # | Beat |
 |---|---|
-| 1 | The village first, with the dish named |
-| 2-8 | Ingredients with quantities, then each step with heat and time, with the quantities spoken |
-| 9 | Breaking or tasting the dish, and a comment question |
-| 10 | Wide ending as above |
+| 1 | Hook: the finished dish torn open or poured, with steam |
+| 2-5 | The quantities and steps, with heat and time spoken |
+| 6 | Serving, plus the comment question and subscribe |
 
-The recipe day carries a validated `recipe` block (rule 44).
+The recipe Short carries a validated `recipe` block (rule 44).
 
-Narration is 20-30 Bengali words per clip, in simple spoken Kolkata Bengali. The closing request (rule 8) is spoken in Bengali inside clip 10.
+Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The closing request (rule 8) is spoken in Bengali inside the last clip. The validator accepts 4-7 shots for a `clips_only` drama.
 
 ## 5. The hacks and recipes
 - **Hack days (5 a week):** apply `shorts/VILLAGE_HACKS_TASK.md` "Unique hacks that teach" in full:
@@ -88,3 +85,6 @@ Narration is 20-30 Bengali words per clip, in simple spoken Kolkata Bengali. The
 | 2026-12-12 | SAMPLE (folk-art look, dropped): Bhombol and the too-hot curry | too-spicy food: milk or doi rather than water; whisked doi stirred into the curry on a low flame (casein; Capsaicin page VERIFIED) |
 | 2026-12-12 | SAMPLE A: three frying hacks | dry-roast soggy muri; cut brinjal into salt water; pat fish dry before frying |
 | 2026-12-12 | SAMPLE B: recipe | Koraishutir Kochuri |
+| 2026-12-12 | SHORT SAMPLE 1 (banner look) | too-spicy curry: whisked doi on a low flame |
+| 2026-12-12 | SHORT SAMPLE 2 (banner look) | cut brinjal in salt water |
+| 2026-12-12 | SHORT SAMPLE 3 (banner look) | Koraishutir Kochuri (short) |
