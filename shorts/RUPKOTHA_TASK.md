@@ -18,7 +18,7 @@ The owner asked for this on 12 Dec 2026: a second YouTube account, posting Benga
 | Language | Hindi, voice Aurora | **Bengali**, voice `ben-arfa-female` (Arfa, Bengali (IN)) |
 | Look | Anime-film watercolour, pastel, Dida (grandmother) in a kitchen | **Warm sunlit semi-realistic painting**, golden light, an outdoor courtyard kitchen, **Maa** (45) and **Minu the cat** |
 | Length | About 75-100 s, 5 hacks | **About 40-55 s: ONE hack per Short, or one quick recipe** |
-| Sound | Village ambience, no music | `village-fireside` music at 0.12, plus kitchen and bird sounds at 0.6 |
+| Sound | Village ambience, no music | **No music** (owner, 12 Dec 2026). Only the clips' own cooking and village sounds, kept LOW under the narration: clip volume 0.3, one looping Videosly sound at 0.2 where it fits |
 
 **Style tag** (word for word, at the start of every image and video prompt):
 > Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16.
@@ -73,8 +73,8 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 2. Make the clips with `videoexpress.yml` (`clips_only`; it can join the day's batch). QA one frame per clip. Remake only bad clips with `keep_clips`.
 3. Assemble in Videosly:
    - language bn, voice as above, captions `whirl` at 80;
-   - music `village-fireside` at 0.12;
-   - each clip as `{media: "ve:<id>", volume: 0.6}`.
+   - music `none` (owner, 12 Dec 2026: the music did not match);
+   - each clip as `{media: "lib:<id>", volume: 0.3}` (upload the clip from the public `videoexpress-out` raw link with `videosly_upload_media`, because `ve:` links can fail with a 404), plus at most one looping sound at 0.2 (fire-crackle at the chulha, forest-morning or garden-day in the courtyard), so nothing covers the narration.
    - Check the mp4's frames and loudness.
 4. Post with `videosly_post_video` to the Rupkothar Rannaghor channel straight away, with NO scheduledAt, privacy private and `aiGenerated` true. Then set YouTube's `publishAt` at a free release slot with `video-meta.yml` (channel `rupkotha`), and add the video to the playlist "RupkotharRannaghor" with `playlist.yml`.
 5. Add the hack or recipe to the "Used" table below.
