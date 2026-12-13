@@ -16,6 +16,10 @@ on:
         description: "channel key (account2 = Rupkothar Rannaghor)"
         type: string
         default: "account2"
+      thumbnail_for:
+        description: "only set the film's thumbnail on this already uploaded video id (no build, no upload)"
+        type: string
+        default: ""
       publish:
         description: "upload after the build (false = build and check only)"
         type: boolean
@@ -38,6 +42,7 @@ jobs:
       IN_FILM: ${{ inputs.film }}
       IN_CHANNEL: ${{ inputs.yt_channel }}
       IN_REF: ${{ inputs.film_ref }}
+      IN_THUMB_FOR: ${{ inputs.thumbnail_for }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,17 +56,23 @@ jobs:
           git fetch -q --depth 1 origin "$IN_REF"
           git checkout FETCH_HEAD -- "$(dirname "$IN_FILM")"
           git reset -q
+      - name: Set the thumbnail only
+        if: inputs.thumbnail_for != ''
+        run: python -m shorts.docfilm thumbnail "$IN_FILM" "$IN_THUMB_FOR" "${IN_CHANNEL:-account2}"
       - name: Check the film job
+        if: inputs.thumbnail_for == ''
         run: python -m shorts.docfilm check "$IN_FILM"
       - name: Build (1080p, stretched clips, pan/zoom, crossfades, labels, end screen)
+        if: inputs.thumbnail_for == ''
         run: python -m shorts.docfilm build "$IN_FILM" "$RUNNER_TEMP/film.mp4" | tee "$RUNNER_TEMP/qa.json"
       - name: Quality gate (no frozen stretch of 0.5 s or more)
+        if: inputs.thumbnail_for == ''
         run: python -c "import json,sys; q=json.loads(open(sys.argv[1]).read().splitlines()[-1]); print(q); sys.exit(1 if q['freezes'] else 0)" "$RUNNER_TEMP/qa.json"
       - name: Upload
-        if: inputs.publish
+        if: inputs.publish && inputs.thumbnail_for == ''
         run: python -m shorts.docfilm publish "$IN_FILM" "$RUNNER_TEMP/film.mp4" "${IN_CHANNEL:-account2}"
       - name: Commit the upload record (release slots, history)
-        if: always() && inputs.publish
+        if: always() && inputs.publish && inputs.thumbnail_for == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
