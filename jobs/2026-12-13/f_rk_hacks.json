@@ -43,8 +43,8 @@
    "transition": "dissolve"
   },
   {
-   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Extreme close-up, vertical 9:16 composition, of white poppy seeds soaking in a brass bowl of warm water, the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown pouring the soft swollen seeds onto a stone slab where they turn into a smooth creamy paste on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
-   "video_prompt": "S04 — Hack three, posto. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The soaked seeds pour onto the stone and are ground into a smooth white paste. One continuous action. Sound: water pouring, soft grinding. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Extreme close-up, vertical 9:16 composition, of tiny ivory-white poppy seeds soaking in a brass bowl of warm water, the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown pouring the soft swollen seeds onto a pale beige sandstone grinding slab where they turn into a smooth creamy ivory-white paste, the paste clearly white like thick cream, never grey or black on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hack three, posto. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The soaked ivory-white seeds pour onto the pale beige stone and are ground into a smooth creamy white paste; the paste stays white the whole time. One continuous action. Sound: water pouring, soft grinding. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
    "narration": "তিন। পোস্ত দু ঘণ্টা গরম জলে ভিজিয়ে রাখুন। নরম দানা সহজে মিহি বাটা হয়।",
    "label": "৩: পোস্ত",
    "seconds": 10,
@@ -112,5 +112,13 @@
  "contextual": {
   "seo_available": true,
   "source": "seo-research.yml 13 Dec 2026 (hl=hi/bn), phrases picked by hand from the qualifying suggestions"
+ },
+ "keep_clips": {
+  "1": 52794005,
+  "2": 52794057,
+  "3": 52794086,
+  "5": 52794119,
+  "6": 52794139,
+  "7": 52794171
  }
 }
