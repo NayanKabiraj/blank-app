@@ -1,0 +1,187 @@
+{
+ "title": "How an Arch Holds Itself Up 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "explainer",
+ "channel": "main",
+ "image_type": "2d",
+ "clips_only": true,
+ "outro": false,
+ "notes": "Educational slot 1 (trending stand-in, least-covered domain), Architecture and Construction, Five things you didn't know, advanced concept made simple. Channel check: 48 subscribers, Shorts 41.1 % viewed; why/how questions lead. Learning applied: object the viewer walks under every day, payoff by scene 4 (keystone). Gap: arches explained with a keystone and thrust in plain words. Growth: question title (question shapes 1.01-1.11x); recommended slot space+nature not used because the edu plan names Architecture (education first, rule 38). Viral: 'why'/'how' question opener. Videosly route, CuriousLoop post 1.",
+ "upload": {
+  "title": "How Does an Arch Hold Itself Up? The Keystone Secret #arch #keystone",
+  "description": "Why don't stone arches fall? Wedge-shaped stones squeeze each other, the keystone locks them, and solid ends hold back the outward push called thrust. Lesson: every piece holding its neighbour carries more than any piece alone. The pictures and voice are AI-generated.\n\n#architecture #arch #archbridge #keystone",
+  "tags": [
+   "how does an arch bridge work",
+   "why are arches so strong",
+   "how does an arch work",
+   "arch",
+   "arches",
+   "stone arch",
+   "keystone",
+   "arch bridge"
+  ],
+  "hashtags": [
+   "#architecture",
+   "#arch",
+   "#archbridge",
+   "#keystone"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Tavi",
+   "tag": "Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes"
+  },
+  {
+   "name": "Mora",
+   "tag": "Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes"
+  }
+ ],
+ "domain": "Architecture and Construction",
+ "topic": "how a stone arch holds itself up (compression, keystone, thrust)",
+ "research": {
+  "lesson": "An arch stands because its wedge-shaped stones squeeze each other (compression), the keystone locks them, and solid ends resist the outward thrust; in a team, every piece holding its neighbour carries more than any piece alone.",
+  "claims": [
+   {
+    "text": "Elements of an arch are mostly subject to compression.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Arch"
+    ]
+   },
+   {
+    "text": "The keystone is placed last and locks all the stones into position; a masonry arch cannot be self-supporting until it is placed.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Keystone_(architecture)"
+    ]
+   },
+   {
+    "text": "The horizontal forces at the ends of an arch (thrust) need heavy abutments; in an arcade neighbouring thrusts counterbalance, end arches need buttressing.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Arch"
+    ]
+   },
+   {
+    "text": "Romans perfected the arch, e.g. the Pont du Gard.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Arch"
+    ]
+   },
+   {
+    "text": "Builders support the stones on temporary centring while building.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Arch (summarised part, 'centering')"
+    ]
+   },
+   {
+    "text": "Squeezed stone holds weight very well (stack-of-books analogy).",
+    "status": "UNVERIFIED",
+    "sources": [
+     "analogy, general knowledge"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a tall stone arch bridge drawn over a small river, in flat even drawing light. At the left, Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes points up at the arch. At the right, Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes looks up with her hands on her hips. One big curved stone arch made of wedge-shaped blocks. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes points at the curve of stones. A moment later Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes tilts her head, puzzled. Then both of them step under the arch and look up. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Stack stones in a curve and they should fall. Yet Roman stone arches, like the Pont du Gard, have stood for many centuries. What holds them up?",
+   "transition": "match_on_action",
+   "label": "What holds it up?"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of the stones of the arch, in flat even drawing light. Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes rests one hand on a stone. Five wedge-shaped stone blocks side by side in a curve, each one wider at the top. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes taps one wedge-shaped stone. A moment later small arrows appear showing each stone leaning on its neighbours. Then Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes nods. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "An arch is a curve of wedge-shaped stones. Each stone leans on its neighbours, so the stones press together instead of pulling apart.",
+   "transition": "camera_move_bridge",
+   "label": "Wedge stones",
+   "solo": "Mora"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a workbench with a stack of books, in flat even drawing light. Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes presses down on a stack of books with both hands. A stack of five books on a table. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes presses down on the books. A moment later the books squeeze a little but hold firm. Then Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes smiles at the strong stack. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "That squeezing is called compression. In an arch almost every stone is being squeezed, and squeezed stone holds weight very well, like pressed books.",
+   "transition": "time_or_place_jump",
+   "label": "Compression",
+   "solo": "Tavi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at a half-built arch on a building site, in flat even drawing light. Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes lowers the top stone into the gap at the very top. A stone arch with one empty gap at its top centre and a wedge stone in a rope sling. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes guides the last wedge stone down. A moment later the stone slides into the gap at the top. Then all the stones settle tightly together. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "The top stone is the keystone. Builders place it last, and it locks every other stone into position, like the final piece of a puzzle.",
+   "transition": "match_on_action",
+   "label": "Keystone",
+   "solo": "Mora"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a half-built arch resting on a curved wooden frame, in flat even drawing light. At the right, Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes holds a hammer next to the wooden frame. A curved temporary wooden frame under a half-built stone arch with no top stone. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes taps the wooden frame. A moment later the stones rest on the curved frame. Then Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes points at the empty gap at the top. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Before the keystone goes in, the arch cannot stand by itself, so builders rest the stones on a temporary curved wooden frame while they work.",
+   "transition": "camera_move_bridge",
+   "label": "Wooden frame",
+   "solo": "Tavi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up at the finished arch with a heavy block on top, in flat even drawing light. Below, Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes watches the arch. A finished stone arch with one heavy block on top and two outward arrows at its feet. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially a heavy block is set on top of the arch. A moment later arrows appear pushing down and then outward at both feet. Then Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes spreads his arms wide to show the outward push. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Now press down on the top. The weight does not only go straight down. It also pushes the two feet of the arch outward.",
+   "transition": "match_on_action",
+   "label": "Outward push",
+   "solo": "Mora"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind Mora, looking at the foot of the arch, in flat even drawing light. In front, Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes stands with her back to us. Beyond her, Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes pushes a heavy stone block against the arch's foot. The foot of a stone arch with a big solid stone block beside it. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes slides a heavy block against the foot of the arch. A moment later the outward arrow stops at the block. Then Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes gives a thumbs up. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "That outward push is called thrust. So arches need heavy solid blocks at their ends, called abutments, to stop the feet from sliding apart.",
+   "transition": "camera_move_bridge",
+   "label": "Thrust"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a long bridge made of many arches in a row, in flat even drawing light. At the left end, Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes leans on the end block. At the right end, Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes leans on the other end block. A row of five stone arches side by side, with small arrows meeting between them. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially arrows between the arches push against each other. A moment later the arrows meet and cancel out in the middle. Then only the two ends glow as Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes and Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes hold them. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "In a row of arches, each arch pushes against its neighbour, and their thrusts cancel out. Only the arches at the two ends need extra support.",
+   "transition": "time_or_place_jump",
+   "label": "Arches in a row"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an extreme close-up of a curved line of stones with a glowing path, in flat even drawing light. At the edge, Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes traces the curve with one finger. Close stones of an arch with a glowing line running along the curve down to the ground. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The extreme close-up holds on that framing. Initially a glowing line runs along the curve of stones. A moment later the line flows down both sides into the ground. Then Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes follows it with his finger. The camera pulls back slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "So an arch turns a heavy load into a gentle squeeze that travels along the curve and down into solid ground on both sides.",
+   "transition": "match_on_action",
+   "label": "Load path",
+   "solo": "Mora"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a garden gateway with a small stone arch, in flat even drawing light. Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes walks through the gateway and looks up. Beside her, Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes looks up too. A small stone garden gateway arch. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Mora, the simple stick figure with a round white head, thick black line limbs, a long blue scarf and two dot eyes and Tavi, the simple stick figure with a round white head, thick black line limbs, a yellow hard hat and two dot eyes walk under the gateway. A moment later they both look up at the stones. Then they smile at each other. The camera pulls back slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Next time you walk under a gateway or a bridge, look up. The stones are holding each other up, and the whole curve shares the work.",
+   "label": "Look up"
+  }
+ ],
+ "context": [
+  "how does an arch work",
+  "arch",
+  "arches",
+  "stone arch",
+  "keystone",
+  "arch bridge",
+  "roman arch",
+  "compression",
+  "thrust",
+  "why are arches so strong",
+  "architecture"
+ ],
+ "series_hashtag": "#architecture",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/-home-user-blank-app/c21883ce-d4db-5117-9907-5ddc02534f43/scratchpad/d13/seo_edu.json"
+  ]
+ }
+}

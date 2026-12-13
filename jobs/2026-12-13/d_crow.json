@@ -1,0 +1,127 @@
+{
+ "title": "The Crow and the Pitcher 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "story",
+ "channel": "storybook",
+ "image_type": "2d",
+ "clips_only": true,
+ "outro": false,
+ "notes": "StorySutra story (rule 42): Aesop's 'The Crow and the Pitcher' (Perry Index 390), public domain, retold (FICTIONAL story, labelled as a fable); new characters Kaala and Chiri (Chiri is added for the retelling). Never used before (history.json). Moral from en.wikipedia.org/wiki/The_Crow_and_the_Pitcher (opened 13 Dec 2026): 'thoughtfulness is superior to brute strength'; Bird and Emery 2009, Current Biology: rooks raised water with stones (VERIFIED from the same page). Channel check: story family 1.24x (best family). Videosly route, StorySutra post 1, voice Clara.",
+ "upload": {
+  "title": "The Thirsty Crow and the Pitcher | A Clever Bedtime Story #thirstycrow #bedtimestory",
+  "description": "A thirsty crow cannot reach the water at the bottom of a pitcher, so he drops in pebbles one by one until the water rises. Moral: cleverness can do what strength cannot. A retelling of Aesop's fable (Perry Index 390); in a 2009 study in Current Biology, rooks raised water with stones in the same way. The pictures and voice are AI-generated.\n\n#bedtimestory #thirstycrow #aesopsfables #crowandthepitcher #moralstory",
+  "tags": [
+   "thirsty crow story for kids",
+   "the crow and the pitcher",
+   "story of thirsty crow",
+   "the crow and the pitcher moral story",
+   "clever crow story",
+   "aesop fables story in english",
+   "bedtime story for kids",
+   "crow story for kids"
+  ],
+  "hashtags": [
+   "#bedtimestory",
+   "#thirstycrow",
+   "#aesopsfables",
+   "#crowandthepitcher",
+   "#moralstory"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Kaala",
+   "tag": "Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes"
+  },
+  {
+   "name": "Chiri",
+   "tag": "Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes"
+  }
+ ],
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of dry summer fields under a blazing sun, in flat even drawing light. Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes flies low over the fields. Cracked dry ground, an empty dried-up pond, a big round sun. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes flies over a dry pond. A moment later he looks down at the cracked ground. Then he flaps on, tired. The camera pans slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "On the hottest day of summer, Kaala the crow flew from field to field, searching for a single drop of water. Every pond was dry.",
+   "transition": "match_on_action",
+   "solo": "Chiri"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a quiet garden with a clay pitcher, in flat even drawing light. Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes lands beside a tall clay pitcher and peeks inside. A tall narrow clay pitcher on the ground, small round pebbles scattered around it. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes swoops down. A moment later he lands beside the pitcher. Then he peeks inside hopefully. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "At last he spotted a clay pitcher in a garden. He dived down, full of hope, and peeked inside. There was water, but only a little.",
+   "transition": "camera_move_bridge",
+   "solo": "Chiri"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an extreme close-up of the inside of the clay pitcher, in flat even drawing light. From the top, Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes pushes his beak down into the pitcher. A little water at the very bottom of the narrow pitcher. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The extreme close-up holds on that framing. Initially Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes pushes his beak down. A moment later his beak stops far above the water. Then he pulls back, frustrated. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "The water lay far at the bottom. Kaala pushed his beak in as deep as it would go, but he could not reach a single drop.",
+   "transition": "time_or_place_jump",
+   "solo": "Chiri"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of the garden with the pitcher, in flat even drawing light. At the left, Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes flutters down. At the right, Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes pushes hard against the pitcher with both wings. The tall clay pitcher, pebbles around it. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes lands and points at the pitcher. A moment later Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes pushes with all his strength. Then the pitcher does not move at all. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "His friend Chiri the sparrow fluttered down. 'Push it over!' she said. Kaala pushed with all his strength, but the heavy pitcher did not move.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up at a shady tree above the garden, in flat even drawing light. Up on a branch, Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes sighs and settles down to rest. Below, Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes slumps beside the pitcher, then looks at the ground. A tree branch, the pitcher and pebbles below. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes flies up to the shady branch. A moment later Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes slumps sadly. Then Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes notices the pebbles on the ground. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "'It's hopeless,' sighed Chiri, and she flew away to rest in the shade. Kaala felt like giving up too. Then he noticed the pebbles.",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of the mouth of the pitcher, in flat even drawing light. Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes drops a round pebble from his beak into the pitcher. One pebble falling into the pitcher, the water level shown rising a little. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes picks up a pebble. A moment later he drops it into the pitcher with a plop. Then the water rises a tiny bit. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Small round pebbles lay all around the pitcher. Kaala picked one up in his beak and dropped it in. Plop. The water rose, just a tiny bit.",
+   "transition": "match_on_action",
+   "solo": "Chiri"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at the garden seen from above, in flat even drawing light. Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes hops back and forth between the pebbles and the pitcher. The pitcher, a shrinking pile of pebbles, a hot sun. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes carries pebble after pebble. A moment later he wipes his brow in the heat. Then he keeps going. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "So he kept going. One pebble, then another, then another. His wings ached in the heat, but each plop lifted the water a little higher.",
+   "transition": "camera_move_bridge",
+   "solo": "Chiri"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of the pitcher, now full to the top, in flat even drawing light. Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes drinks from the brim of the pitcher. Behind him, Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes lands and stares in amazement. The pitcher full of water to the top, pebbles inside. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes drinks happily from the top. A moment later Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes lands behind him. Then Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes stares with her wings open in surprise. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "At last the cool water reached the top. Kaala drank and drank until he was no longer thirsty. Chiri came back and stared in amazement.",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind Chiri, facing Kaala, in flat even drawing light. In front, Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes stands with her back to us. Facing her, Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes holds up one small pebble and smiles. The full pitcher between them. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes asks with her wings spread. A moment later Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes holds up one pebble. Then Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes smiles proudly. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "'How did you do it?' she asked. Kaala smiled. 'I could not push the pitcher, so I thought of another way, one small pebble at a time.'",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of the garden at sunset, in flat even drawing light. On the pitcher's rim, Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes sits happily. Beside him, Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes sits and drinks. The full pitcher, the sun setting, long soft shadows. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Kaala, the simple stick figure with a round white head, thick black line limbs, a black crow mask with a pointed yellow beak and small black feather wings and two dot eyes and Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes sit on the rim. A moment later Chiri, the simple stick figure with a round white head, thick black line limbs, a small brown sparrow mask with a tiny beak and little brown wings and two dot eyes drinks too. Then they watch the sunset together. The camera pulls back slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Cleverness can do what strength cannot. When a problem seems too big, look for a smarter way, and keep going one small step at a time."
+  }
+ ],
+ "context": [
+  "thirsty crow story",
+  "crow and the pitcher",
+  "the crow and the pitcher",
+  "thirsty crow",
+  "aesop fables",
+  "bedtime story",
+  "moral story",
+  "story for kids",
+  "kids story",
+  "crow"
+ ],
+ "series_hashtag": "#bedtimestory",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/-home-user-blank-app/c21883ce-d4db-5117-9907-5ddc02534f43/scratchpad/d13/seo_story.json"
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "title": "How a Plot Twist Works 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "explainer",
+ "channel": "main",
+ "image_type": "2d",
+ "clips_only": true,
+ "outro": false,
+ "notes": "Educational slot 2 (WISDOM), Literature and Famous Books, Why does this happen?, beginner. The seed 'hero's journey' was made on 11 Dec (history.json), so the domain's 'how a plot twist works' seed is used. Channel check: why/how questions lead; Shorts 41.1 % viewed. Learning applied: the viewer's own moment (finishing a story and gasping) as the hook. Gap: twists explained as a fair technique plus a life lesson. Growth: question title; wisdom takeaway for shares. Videosly route, CuriousLoop post 2.",
+ "upload": {
+  "title": "How Does a Plot Twist Work? Clues Hidden in Plain Sight #plottwist #writingtips",
+  "description": "How do writers surprise you fairly? They plant small hints early (foreshadowing), distract you with a red herring, or use an unreliable narrator. Lesson: look again before you judge. The pictures and voice are AI-generated.\n\n#writingtips #plottwist #foreshadowing #redherring",
+  "tags": [
+   "what is plot twist",
+   "how to make a plot twist",
+   "how does a plot twist work",
+   "foreshadowing",
+   "red herring",
+   "unreliable narrator",
+   "story",
+   "writing"
+  ],
+  "hashtags": [
+   "#writingtips",
+   "#plottwist",
+   "#foreshadowing",
+   "#redherring"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Rila",
+   "tag": "Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes"
+  },
+  {
+   "name": "Teo",
+   "tag": "Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes"
+  }
+ ],
+ "domain": "Literature and Famous Books",
+ "topic": "how a plot twist works (foreshadowing, red herring, unreliable narrator)",
+ "research": {
+  "lesson": "A plot twist is fair when its clues were planted early; in life, look again before you judge, because a first guess can be a red herring.",
+  "claims": [
+   {
+    "text": "A plot twist introduces a radical change in the direction of the plot.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Plot_twist"
+    ]
+   },
+   {
+    "text": "A plot twist may be foreshadowed to prepare the audience to accept it.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Plot_twist"
+    ]
+   },
+   {
+    "text": "A red herring is a false clue intended to lead toward an incorrect solution.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Plot_twist"
+    ]
+   },
+   {
+    "text": "An unreliable narrator has manipulated or fabricated the preceding story; examples include The Murder of Roger Ackroyd and The Usual Suspects.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Plot_twist"
+    ]
+   },
+   {
+    "text": "Applying the idea to first impressions in life is the WISDOM takeaway, an interpretation, not a fact claim.",
+    "status": "UNVERIFIED",
+    "sources": [
+     "lesson"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a cosy reading corner, in flat even drawing light. Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes snaps a book shut, mouth open in a gasp. Beside her, Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes stares in surprise. An armchair, a small lamp, one closed book. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes reaches the last page. A moment later she snaps the book shut and gasps. Then Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes leans in, eyes wide. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "You finish a story and gasp, then realise the clues were there all along. How do writers hide a twist in plain sight?",
+   "transition": "match_on_action",
+   "label": "How?"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a long winding road drawn as a story path, in flat even drawing light. Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes walks along the road. A road that suddenly bends sharply in a new direction, with a blank signpost. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes walks straight along the road. A moment later the road suddenly bends sharply. Then Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes stops and scratches his head. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "A plot twist is a sudden change in the direction of a story. Suddenly everything you believed about the events looks different.",
+   "transition": "camera_move_bridge",
+   "label": "Plot twist",
+   "solo": "Rila"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of an open book on a table, in flat even drawing light. Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes points to a tiny drawing on an early page. An open book with blank pages and one tiny drawn key in the margin. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes turns to an early page. A moment later a tiny key drawing glows softly in the margin. Then Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes taps it with a knowing smile. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Good writers plant small, quiet hints early. This is called foreshadowing. It prepares you to accept the twist when it finally arrives.",
+   "transition": "time_or_place_jump",
+   "label": "Foreshadowing",
+   "solo": "Teo"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a small stage with a magician's table, in flat even drawing light. Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes waves one hand high while the other hides a card. A magician's table with a top hat and one blank card. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes waves one hand in the air. A moment later a red fish-shaped arrow points the wrong way. Then his other hand quietly hides the card. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Then they distract you with a red herring, a false clue that points your attention the wrong way, like a magician's waving hand.",
+   "transition": "match_on_action",
+   "label": "Red herring",
+   "solo": "Rila"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind Rila, listening to a storyteller, in flat even drawing light. In front, Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes sits with her back to us. Facing her, Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes tells a story with big hand gestures, fingers crossed behind his back. A small campfire drawn in simple lines. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes tells the story with big gestures. A moment later his crossed fingers show behind his back. Then Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes listens, trusting every word. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Some stories use an unreliable narrator, a storyteller who hides or changes the truth, so you trust the wrong version of events from the start.",
+   "transition": "camera_move_bridge",
+   "label": "Unreliable narrator"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at a library table with two items, in flat even drawing light. Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes sets a thick book next to a film reel. A thick book with a blank cover and a film reel on a table. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes sets down the book. A moment later she places a film reel beside it. Then she points at both. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Agatha Christie's The Murder of Roger Ackroyd is a famous example, and so is the film The Usual Suspects. Both turn on the storyteller.",
+   "transition": "match_on_action",
+   "label": "Famous twists",
+   "solo": "Teo"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an extreme close-up of Teo's face with floating puzzle pieces, in flat even drawing light. Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes looks up as puzzle pieces drift around his head. Four blank puzzle pieces floating near his head. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The extreme close-up holds on that framing. Initially puzzle pieces float around Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes. A moment later they click together one by one. Then a light bulb shape appears and Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes grins. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "When the twist lands, you go back in your memory and every clue suddenly fits. That click of understanding feels really great.",
+   "transition": "camera_move_bridge",
+   "label": "It clicks",
+   "solo": "Rila"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up at a big open book standing upright, in flat even drawing light. Below, Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes looks up at the giant open book. A giant open book standing upright with blank pages and the tiny key drawing. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially the giant book opens. A moment later the tiny key drawing on page one glows. Then Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes laughs and points at it. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "A good twist is surprising but fair. The answer was always on the page, you just looked at it the wrong way.",
+   "transition": "time_or_place_jump",
+   "label": "Fair twist",
+   "solo": "Teo"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a school corridor, in flat even drawing light. At the left, Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes frowns at a classmate. At the right, Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes is drawn as a new classmate holding a heavy box. A corridor with one closed door and a heavy box. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes frowns, thinking Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes is ignoring him. A moment later a thought bubble shows a red fish-shaped arrow. Then Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes sees the heavy box and runs to help. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Life works like that too. Our first guess about a person or a problem can be a red herring we told ourselves.",
+   "transition": "match_on_action",
+   "label": "First guess"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of two friends sharing a book, in flat even drawing light. Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes holds the book open. Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes turns back to the first page. One open book with the tiny key drawing. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes flips back to the first page. A moment later the key drawing glows. Then Rila, the simple stick figure with a round white head, thick black line limbs, round purple reading glasses and two dot eyes and Teo, the simple stick figure with a round white head, thick black line limbs, a red cap worn backwards and two dot eyes both smile. The camera pulls back slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "So when something surprises you, look again before you judge. The real clues are often already there, waiting for a second look.",
+   "label": "Look again"
+  }
+ ],
+ "context": [
+  "plot twist",
+  "what is a plot twist",
+  "how does a plot twist work",
+  "foreshadowing",
+  "red herring",
+  "unreliable narrator",
+  "story",
+  "writing",
+  "books",
+  "plot twists"
+ ],
+ "series_hashtag": "#writingtips",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/-home-user-blank-app/c21883ce-d4db-5117-9907-5ddc02534f43/scratchpad/d13/seo_edu.json"
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "title": "False Dilemma 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "explainer",
+ "channel": "main",
+ "image_type": "2d",
+ "clips_only": false,
+ "outro": true,
+ "notes": "Educational slot 3 (experimental), Philosophy and Critical Thinking, Lessons from history format adapted to everyday examples (no politics), intermediate. Never made before (history.json). Channel check: why/what questions lead. Learning applied: the viewer's own life (homework, shopping) in the hook. Gap: a fallacy explained with a 'third choice' habit. Growth: 'What is' question title. FALLBACK route (own narrator, publish true): CuriousLoop's 2 Videosly posts go to the arch and plot-twist explainers.",
+ "upload": {
+  "title": "What Is a False Dilemma? The Either-Or Trick #falsedilemma #criticalthinking",
+  "description": "'Either this or that' often hides other options. That trick is called a false dilemma. Lesson: when you hear either-or, ask what else could be done. The pictures and voice are AI-generated.\n\n#criticalthinking #falsedilemma #logicalfallacies #falsedilemmafallacy",
+  "tags": [
+   "what is false dilemma",
+   "the false dilemma fallacy",
+   "false dilemma",
+   "false dilemma fallacy examples",
+   "logical fallacies false dilemma",
+   "false dilemma examples",
+   "false dichotomy",
+   "either or fallacy"
+  ],
+  "hashtags": [
+   "#criticalthinking",
+   "#falsedilemma",
+   "#logicalfallacies",
+   "#falsedilemmafallacy"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Kip",
+   "tag": "Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes"
+  },
+  {
+   "name": "Nia",
+   "tag": "Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes"
+  }
+ ],
+ "domain": "Philosophy and Critical Thinking",
+ "topic": "what a false dilemma is and how to spot it",
+ "research": {
+  "lesson": "When someone offers only two choices, ask what else could be done; there are usually more options.",
+  "claims": [
+   {
+    "text": "A false dilemma is an informal fallacy based on a premise that erroneously limits the available options; also called false dichotomy.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/False_dilemma"
+    ]
+   },
+   {
+    "text": "It oversimplifies the choice by excluding viable alternatives.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/False_dilemma"
+    ]
+   },
+   {
+    "text": "Example: 'Either you tell the truth, or you lie' ignores staying silent.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/False_dilemma"
+    ]
+   },
+   {
+    "text": "Become aware of additional options; critical thinking and creativity help find new alternatives.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/False_dilemma"
+    ]
+   },
+   {
+    "text": "The homework, phone and pizza examples are invented illustrations.",
+    "status": "FICTIONAL ASSUMPTION",
+    "sources": [
+     "illustration"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a study desk with a pile of homework, in flat even drawing light. Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes holds up two signs in a panic. Beside him, Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes raises an eyebrow. Two blank signs, one green and one red, a pile of blank papers. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes holds up the green sign. A moment later he holds up the red sign. Then Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes raises an eyebrow, unconvinced. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Finish all your homework tonight, or fail the whole year. Really only two choices?",
+   "transition": "match_on_action",
+   "label": "Only two?"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a crossroads with only two roads drawn, in flat even drawing light. Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes stands at the crossroads. A path splitting into exactly two roads, with a blank signpost. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes looks left. A moment later she looks right. Then she frowns at the two roads. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "This trick has a name: the false dilemma, also called a false dichotomy.",
+   "transition": "camera_move_bridge",
+   "label": "False dilemma",
+   "solo": "Kip"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at a map with many paths, in flat even drawing light. Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes points at the two thick roads on a big map. A big map with two thick roads and many thin faded paths between them. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes points at the two thick roads. A moment later many thin paths fade into view between them. Then Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes looks surprised. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "It pretends there are only two options, when there are really many more.",
+   "transition": "time_or_place_jump",
+   "label": "Many options",
+   "solo": "Nia"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a speech bubble scene, in flat even drawing light. Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes stands between a green bubble and a red bubble, then raises a finger to her lips. One green blank speech bubble, one red blank speech bubble. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially a green bubble appears. A moment later a red bubble appears. Then Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes puts a finger to her lips and stays quiet. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Example: either you tell the truth, or you lie. But you could also stay silent.",
+   "transition": "match_on_action",
+   "label": "A third choice",
+   "solo": "Kip"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind Kip at a shop counter, in flat even drawing light. In front, Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes stands with his back to us. Behind the counter, Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes holds up a big shiny phone, pretending to be a seller. A shop counter, one big phone, a small piggy bank. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes pushes the big phone forward. A moment later Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes hugs his small piggy bank. Then Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes shakes his head. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Another: buy this big phone today, or you will never own a good one.",
+   "transition": "camera_move_bridge",
+   "label": "Pressure"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up at a tall wall with two doors, in flat even drawing light. Below, Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes looks up at a wall with only two doors. A tall wall with two doors and a big sheet of paper covering the rest. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes looks at the two doors. A moment later the paper sheet flutters. Then it starts to peel away. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "It misleads because it hides the middle ground and all the other paths.",
+   "transition": "match_on_action",
+   "label": "Hidden paths",
+   "solo": "Nia"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a thinking corner, in flat even drawing light. Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes taps her head with one finger, thinking. Beside her, Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes listens. A blank question mark card floating between them. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes taps her head. A moment later a blank card flips over. Then Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes nods slowly. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "The fix is simple. When you hear either-or, ask: what else could we do?",
+   "transition": "camera_move_bridge",
+   "label": "Ask what else"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an extreme close-up of a lightbulb and three new arrows, in flat even drawing light. At the edge, Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes watches with wide eyes. A glowing lightbulb with three new arrows pointing in different directions. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The extreme close-up holds on that framing. Initially the lightbulb switches on. A moment later a third arrow appears. Then Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes grins as a fourth and fifth arrow appear. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Thinking creatively often finds a third, fourth or fifth way nobody mentioned.",
+   "transition": "time_or_place_jump",
+   "label": "More ways",
+   "solo": "Nia"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a street corner with three shops, in flat even drawing light. At the left, Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes points at a pizza shop. At the right, Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes points at a rice bowl shop. A pizza shop, a rice shop and a café in the middle selling both. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes points at the pizza shop. A moment later Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes points at the rice shop. Then both turn and grin at the café in the middle. The camera pushes in slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Kip wanted pizza, Nia wanted rice. They found a third choice: a café serving both.",
+   "transition": "match_on_action",
+   "label": "Third choice"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a room with two doors and an open window, in flat even drawing light. Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes opens the window wide. Beside her, Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes smiles. Two closed doors and one bright open window. All cards, clocks and calendar squares are blank, with no letters, no numbers and no marks on them. Plain off-white paper fills the rest of the frame. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Nia, the simple stick figure with a round white head, thick black line limbs, an orange beret and two dot eyes walks past the two doors. A moment later she opens the window. Then sunlight pours in and Kip, the simple stick figure with a round white head, thick black line limbs, a green striped scarf and two dot eyes smiles. The camera pulls back slowly. Soft paper rustle and light ambient room sound. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "So when life offers only two doors, look around. There is often a window.",
+   "label": "Look around"
+  }
+ ],
+ "context": [
+  "false dilemma",
+  "what is a false dilemma",
+  "false dilemma examples",
+  "false dichotomy",
+  "either or fallacy",
+  "logical fallacy",
+  "logical fallacies",
+  "critical thinking",
+  "fallacy",
+  "philosophy"
+ ],
+ "series_hashtag": "#criticalthinking",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/-home-user-blank-app/c21883ce-d4db-5117-9907-5ddc02534f43/scratchpad/d13/seo_edu.json"
+  ]
+ }
+}
