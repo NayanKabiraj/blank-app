@@ -279,8 +279,8 @@ def validate(job: dict) -> list[str]:
                     out.append(f"scene {i}: the `style` sentence must appear word for word in the image prompt and the video prompt")
         if not any(sc.get("chapter") for sc in scenes):
             out.append("a documentary needs chapters: set `chapter` on the first scene of each chapter")
-        if job.get("channel") not in (None, "main", "rupkotha"):
-            out.append("documentaries go to the main channel (CuriousLoop) or, for Bengali food history, rupkotha: set channel to main or rupkotha")
+        if job.get("channel") not in (None, "main", "rupkotha", "storybook"):
+            out.append("documentaries go to main (CuriousLoop), rupkotha (Bengali food history) or storybook (StorySutra Hindi history)")
         rs = job.get("research") or {}
         if not (rs.get("lesson") or "").strip() or not rs.get("claims"):
             out.append("a documentary needs research.lesson and research.claims (rule 4: statuses and sources)")

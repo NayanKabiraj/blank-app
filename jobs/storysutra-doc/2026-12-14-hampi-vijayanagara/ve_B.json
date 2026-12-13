@@ -1,0 +1,693 @@
+{
+ "title": "StorySutra doc hampi part B",
+ "kind": "documentary",
+ "channel": "storybook",
+ "ratio": "16:9",
+ "length": 420,
+ "clips_only": true,
+ "outro": false,
+ "language": "hi",
+ "music": false,
+ "ambient": true,
+ "style": "Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+ "notes": "Hindi history documentary 'हम्पी का इतिहास: विजयनगर साम्राज्य का उदय और पतन (1336-1565)' part B (shorts/histdoc.py).",
+ "upload": {
+  "title": "विजयनगर साम्राज्य की पूरी कहानी | History of Hampi #hampi #vijayanagara",
+  "description": "हम्पी, यानी विजयनगर साम्राज्य की राजधानी: 1336 में तुंगभद्रा के किनारे बना एक राज्य, जो कृष्णदेवराय के दौर में दक्षिण भारत की सबसे बड़ी ताक़त बना, और 1565 में तालिकोटा की एक लड़ाई के बाद खंडहर में बदल गया। इस डॉक्यूमेंट्री में देखिए विजयनगर का उदय, पुर्तगाली यात्रियों की आँखों से उसकी दौलत, रामराय क",
+  "tags": [
+   "hampi history in hindi",
+   "vijayanagara empire",
+   "vijaynagar samrajya ka patan",
+   "krishnadevaraya history in hindi",
+   "battle of talikota in hindi",
+   "history of hampi in hindi",
+   "indian history",
+   "history documentary"
+  ]
+ },
+ "research": {
+  "lesson": "Vijayanagara rose for two centuries on trade, horses and strong walls; most historians today trace its fall at Talikota to shifting alliances and a lag in artillery, not to a war of religions.",
+  "claims": [
+   {
+    "text": "Vijayanagara was founded in 1336 by the brothers Harihara I and Bukka Raya I (Sangama dynasty)",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+     "https://en.wikipedia.org/wiki/Harihara_I"
+    ]
+   },
+   {
+    "text": "The founders' earlier service (Hoysala officers or Kakatiya commanders) is disputed",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+     "https://en.wikipedia.org/wiki/Harihara_I"
+    ]
+   },
+   {
+    "text": "Sage Vidyaranya's role in the founding is a tradition with limited inscriptional support",
+    "status": "LEGEND",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "The Kampili kingdom fell to Tughlaq forces in the 1320s; Vijayanagara arose afterwards",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "The first capital was Anegondi on the north bank; it moved under Bukka Raya I for easier defence",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    ]
+   },
+   {
+    "text": "Vijayanagara means City of Victory",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    ]
+   },
+   {
+    "text": "Hampi lies on the Tungabhadra among granite boulders",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "Niccolò de' Conti visited about 1420; the Hampi article cites his circumference of 60 miles",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Niccol%C3%B2_de%27_Conti",
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "The Hazara Rama temple is dated to the early 15th century and attributed to Devaraya I",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "Krishnadevaraya of the Tuluva dynasty ruled 1509-1529",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "An inscription of 1509 at the Virupaksha temple records his coronation",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "From 1510 he had friendly relations with the Portuguese in Goa and obtained guns and Arabian horses",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "Battle of Raichur, 19 May 1520: victory over Ismail Adil Shah; about 16,000 Vijayanagara soldiers died",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya",
+     "https://en.wikipedia.org/wiki/Battle_of_Raichur"
+    ]
+   },
+   {
+    "text": "Army sizes at Raichur (700,000 foot) are said, and figures vary between accounts",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya",
+     "https://en.wikipedia.org/wiki/Battle_of_Raichur"
+    ]
+   },
+   {
+    "text": "In 1513 at Pangal he was defeated by Golconda and retreated",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "He wrote the Telugu Amuktamalyada; eight Telugu poets were the Ashtadiggajas; he knew Kannada, Sanskrit, Telugu and Tamil; Kannada was the court language",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "Domingo Paes, about 1520, found the city comparable to Rome, with lakes, aqueducts and a market of precious stones",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Domingo_Paes",
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "Fernão Nunes (1535-1537) wrote of massive fortifications and watch towers",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fern%C3%A3o_Nunes"
+    ]
+   },
+   {
+    "text": "Babur considered Krishnadevaraya the most powerful Indian ruler",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "The Vittala temple (early-mid 16th century) and its stone chariot",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "The Vittala pillars sound when struck; their use for music and dance is tradition",
+    "status": "LEGEND",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "Virupaksha is the oldest shrine, extended in the Vijayanagara era, with a tall gopuram",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "Trade in horses (through ports such as Cannanore), pepper and cardamom, cotton and Kollur diamonds",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    ]
+   },
+   {
+    "text": "Modern estimates call it the world's second-largest city by 1500 and probably India's richest",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "The Mahanavami platform, the Lotus Mahal of unclear use and the elephant stables of eleven chambers",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "Krishnadevaraya died on 17 October 1529 (the Raichur article says 1530)",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya",
+     "https://en.wikipedia.org/wiki/Battle_of_Raichur"
+    ]
+   },
+   {
+    "text": "Eaton argues Krishna Raya underestimated military technology after Raichur",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Raichur"
+    ]
+   },
+   {
+    "text": "Achyuta Deva Raya ruled to 1542; the minor Sadasiva Raya was a puppet; Rama Raya, son-in-law of Krishnadevaraya, was regent 1542-1565",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Aliya_Rama_Raya",
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    ]
+   },
+   {
+    "text": "Rama Raya kept the sultanates divided, fought for Ahmadnagar in 1549 (Kalyana) and allied with Bijapur in 1557; the strategy worked about twenty years",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Aliya_Rama_Raya",
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   },
+   {
+    "text": "Rama Raya made a treaty with the Portuguese to stop horses reaching Bijapur",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    ]
+   },
+   {
+    "text": "Ahmadnagar, Bijapur, Bidar and Golconda united through marriage alliances (Berar's part is argued)",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   },
+   {
+    "text": "Battle of Talikota, 23 January 1565, near Rakshasi-Tangadi by the Krishna",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+     "https://en.wikipedia.org/wiki/Aliya_Rama_Raya",
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    ]
+   },
+   {
+    "text": "The account that the Gilani brothers defected is rejected by many scholars as later speculation by Cesare de Federici",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   },
+   {
+    "text": "The sultanates' artillery and the gap in gunpowder technology decided the battle (the page's main explanation); its duration is debated",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   },
+   {
+    "text": "Rama Raya was beheaded; Venkatadri was likely killed; Tirumala withdrew",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+     "https://en.wikipedia.org/wiki/Aliya_Rama_Raya"
+    ]
+   },
+   {
+    "text": "After the battle the armies plundered the city unopposed",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "Older accounts say the city burned or was sacked for six months; the extent of destruction is contested",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "A 1346 inscription for a grant to the Sringeri matha calls Harihara ruler of the land between the eastern and western seas and names the capital Vidya Nagara",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Harihara_I"
+    ]
+   },
+   {
+    "text": "Ports of the empire included Mangalore, Honavar, Bhatkal, Barkur, Cochin, Cannanore and Machilipatnam",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    ]
+   },
+   {
+    "text": "Timmarusu was his prime minister and Tenali Ramakrishna one of his advisers",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "In 1524 he made his son Tirumala Raya crown prince; the prince died soon after, reportedly poisoned, and Krishnadevaraya had Timmarusu blinded on suspicion",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "After Raichur he occupied the palace at Bijapur and proclaimed a son of a former Bahmani king as king of the Deccan, which stiffened the sultans' hostility",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Raichur"
+    ]
+   },
+   {
+    "text": "The sultanates used the Malik-i-Maidan cannon, stated to be the largest cast bronze ordnance in the world",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   },
+   {
+    "text": "Girish Karnad's play Crossing to Talikota is based on Eaton's analysis",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   },
+   {
+    "text": "Federici wrote the city was not altogether destroyed; the Royal Center was never rebuilt and royal patronage ceased",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi",
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   },
+   {
+    "text": "Tirumala stayed two years then moved to Penukonda; later capitals Chandragiri (1592) and Vellore (1604); the empire broke up by the 1640s",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   },
+   {
+    "text": "Colonial and nationalist historians framed Talikota as a clash of civilizations; Eaton, Thapar, Stein, Subrahmanyam and others reject it",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   },
+   {
+    "text": "Hampi: UNESCO World Heritage Site 1986, endangered 1999-2006, more than 1,600 remains over about 4,100 ha",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "The name Hampi from Pampa is a traditional etymology",
+    "status": "LEGEND",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "After the Sangama came the Saluva and then the Tuluva dynasty (the article's dates disagree)",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    ]
+   },
+   {
+    "text": "Paes and Barbosa called him an able administrator who led campaigns and tended wounded soldiers",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "He besieged Udayagiri of the Gajapatis; the Krishna river became the boundary",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    ]
+   },
+   {
+    "text": "Portuguese accounts say Bijapur used cannons extensively at Raichur, Vijayanagara minimally",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Raichur"
+    ]
+   },
+   {
+    "text": "Aqueducts fed the city; the royal stepped tank was excavated in the 1980s",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hampi"
+    ]
+   },
+   {
+    "text": "The sultanates' alliance did not last long",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A profile view of the emperor listening to scholars holding four different manuscripts, a window behind showing the city towers. The figure is a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1510s-1520s. The light is soft afternoon light from the window. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The profile holds on the emperor in profile. Initially a scholar presents a manuscript. A moment later the emperor smiles slightly. Then a breeze stirs the curtain. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall and a breeze are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A medium shot of an older minister with a white turban and a smiling witty courtier in a bright turban standing before the emperor, courtiers laughing. The figure is a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1510s-1520s. The light is warm afternoon light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot moves slowly across the three men. Initially the courtier gestures playfully. A moment later the emperor laughs. Then the minister shakes his head with a smile. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only laughter in a hall are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A low-angle view of the carved stone chariot in the temple courtyard with its stone wheels and carved halls behind. The place is the Vittala temple at Hampi, with carved granite halls, slender stone pillars and the stone chariot in the courtyard. Period: 1500s. The light is golden early morning light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The low-angle rises slowly around the chariot. Initially sunlight climbs the carvings. A moment later birds land on the halls. Then shadows shorten. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only morning birds and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. An extreme close-up of a hand gently tapping a slender carved granite pillar in a temple hall. The place is the Vittala temple at Hampi, with carved granite halls, slender stone pillars and the stone chariot in the courtyard. Period: 1500s. The light is soft warm side light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The extreme close-up holds close on the pillar. Initially the finger taps the stone. A moment later dust trembles off the carving. Then light shifts on the granite. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only soft ringing stone and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of a tall stepped stone platform with carved friezes, crowds and dancers below it during a festival, lamps and silk canopies above. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1500s. The light is warm festive torchlight at dusk. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pushes in slowly towards the platform. Initially dancers whirl. A moment later torches flare. Then the crowd raises their hands. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only drums and a festive crowd are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A high-angle view of a square stepped stone tank with symmetrical flights of steps and a stone aqueduct channel feeding it. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1500s. The light is clear warm afternoon light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The high-angle descends slowly into the tank. Initially water trickles from the channel. A moment later ripples spread. Then light glints on the steps. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only trickling water are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of a long building with a row of eleven domed chambers and arched doorways, elephants standing in some of them. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1500s. The light is soft golden evening light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pans slowly along the domes. Initially an elephant steps out. A moment later a keeper walks beside it. Then the domes glow in the sun. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only elephants and footsteps are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A silhouette of the emperor standing alone in a dark palace corridor beside a small empty royal cradle-seat, a single lamp behind him. The figure is a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1524-1525. The light is dim cold blue light with one warm lamp. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The silhouette holds still on the lonely figure. Initially the lamp flickers. A moment later the emperor lowers his head. Then a curtain moves in the draft. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only silence and wind in the corridor are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A silhouette of the palace towers against a fading sunset, a single lamp burning in one high window. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1529. The light is deep orange fading sunset. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The silhouette holds still on the palace. Initially the sky darkens. A moment later the lamp flickers. Then the lamp goes out. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only evening wind and silence are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A medium shot of a young boy king seated on a large throne that dwarfs him, courtiers bowing before him. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1529-1542. The light is cool pale light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the boy. Initially courtiers bow. A moment later the boy looks around uncertainly. Then a curtain moves behind him. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "chapter": "रामराय की चाल",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A close-up of the regent's face in his court, eyes calm and sharp, hand resting on a sword hilt. The figure is an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1542. The light is dramatic warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close-up pushes in slowly on the regent. Initially he narrows his eyes. A moment later the lamp flickers. Then he grips the hilt. The figure stays an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall and a lamp are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A point-of-view view through a carved stone window lattice into a quiet palace room where the young king sits alone, guards at the door. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1542-1565. The light is dim cool light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The point-of-view looks through the lattice. Initially the boy turns a page. A moment later a guard shifts. Then shadows lengthen. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only silence and a distant gong are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A top-down view of a large painted map of the Deccan without lettering on a table, coloured carved pieces for armies, the regent's hand moving one piece. The place is a historian's study with old books, rolled maps, a brass lamp and a wooden desk. Period: 1540s. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The top-down holds above the map. Initially a hand moves a piece. A moment later another piece is pushed aside. Then the lamp shadow sways. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of a stone fort being handed over, one army marching out and another marching in under different plain banners. The place is a hill fort of the Deccan in the 1500s, with stone ramparts climbing a rocky hill. Period: 1549-1557. The light is bright midday light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pans slowly across the gate. Initially one army marches out. A moment later another marches in. Then banners are swapped on the wall. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only marching and drums are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A medium shot of envoys in rich robes leaving a court angrily, one envoy looking back over his shoulder. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: 1550s-1560s. The light is tense amber light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot follows the envoys out. Initially an envoy turns away. A moment later a door closes behind them. Then dust swirls in the doorway. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only footsteps and a closing door are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A close shot of a harbour gate closing in front of a line of horses held back by guards, ships in the bay behind. The place is a palm-lined harbour on the west coast of India in the early 1500s, with wooden sailing ships, warehouses and a sandy shore. Period: 1550s. The light is hard white daylight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close shot holds on the gate. Initially the gate swings shut. A moment later a horse rears. Then a guard raises his hand. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only creaking wood and horses are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of a royal wedding procession of the Deccan with decorated elephants and horsemen under four different coloured canopies meeting at a palace gate. The place is a Deccan sultanate army camp in the 1560s, with large white tents, plain cloth banners, war elephants and bronze cannons. Period: 1564. The light is warm festive afternoon light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pans slowly along the procession. Initially elephants walk in step. A moment later canopies join together. Then petals fall. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only drums, shehnai and a crowd are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of a huge army camp with rows of bronze cannons being pulled by oxen, elephants and white tents to the horizon. The place is a Deccan sultanate army camp in the 1560s, with large white tents, plain cloth banners, war elephants and bronze cannons. Period: 1564. The light is hazy golden morning light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot glides slowly over the camp. Initially oxen pull a cannon. A moment later soldiers polish bronze barrels. Then smoke rises from cooking fires. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a busy camp and oxen are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A low-angle view of an enormous bronze cannon with a decorated muzzle on a heavy wooden carriage, soldiers tiny beside it. The place is a Deccan sultanate army camp in the 1560s, with large white tents, plain cloth banners, war elephants and bronze cannons. Period: 1560s. The light is dramatic golden side light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The low-angle rises slowly along the barrel. Initially soldiers polish the bronze. A moment later a flag of plain cloth stirs above it. Then sunlight glints on the muzzle. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and murmuring soldiers are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. An aerial view of two armies drawn up on a plain beside a broad river, villages small at the edges, dust rising. The place is the flat dusty plain beside the Krishna river near Talikota in the Deccan in January 1565, with low scrub, dust clouds and distant hills. Period: January 1565. The light is harsh golden morning light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The aerial glides slowly towards the armies. Initially the lines begin to move. A moment later dust rises. Then the river glints. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and distant drums are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "chapter": "तालिकोटा, 23 जनवरी 1565",
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A low-angle view of the regent on his war elephant raising his hand to signal, two commanders on horseback beside him. The figure is an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The place is the flat dusty plain beside the Krishna river near Talikota in the Deccan in January 1565, with low scrub, dust clouds and distant hills. Period: January 1565. The light is bright hard sunlight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The low-angle rises slowly towards the regent. Initially he raises his hand. A moment later the horns sound. Then the commanders ride forward. The figure stays an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only horns and a roaring army are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of a row of bronze cannons firing across the plain in great clouds of smoke, ranks of soldiers in front breaking apart. The place is the flat dusty plain beside the Krishna river near Talikota in the Deccan in January 1565, with low scrub, dust clouds and distant hills. Period: January 1565. The light is flashes of fire in thick smoke. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot shakes gently with each blast. Initially the cannons fire. A moment later smoke rolls forward. Then the ranks scatter. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only cannon thunder and shouts are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A silhouette of two horsemen riding away from one army towards another through drifting smoke. The place is the flat dusty plain beside the Krishna river near Talikota in the Deccan in January 1565, with low scrub, dust clouds and distant hills. Period: January 1565. The light is low red light through smoke. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The silhouette follows the riders slowly. Initially the riders gallop. A moment later smoke closes behind them. Then they vanish into the haze. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only hooves and distant battle are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A medium shot of a historian's desk with an open old book with blank pages, a small model bronze cannon and a magnifying glass. The place is a historian's study with old books, rolled maps, a brass lamp and a wooden desk. Period: today. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the model cannon. Initially a hand sets down the magnifying glass. A moment later a page turns. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A close shot of a fallen gilded royal parasol lying in the dust of the battlefield, smoke drifting over it. The place is the flat dusty plain beside the Krishna river near Talikota in the Deccan in January 1565, with low scrub, dust clouds and distant hills. Period: January 1565. The light is dim grey light through smoke. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close shot holds on the parasol. Initially dust settles on the gold. A moment later smoke drifts past. Then a broken banner falls nearby. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and distant cries are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of armies streaming through the great open stone gateway of the city, carts being loaded in the street. The place is the massive cut-stone fortification walls of Vijayanagara, with square bastions, a stone gateway and granite hills behind. Period: 1565. The light is harsh grey afternoon light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds on the gateway. Initially soldiers pour through the gate. A moment later carts roll out. Then dust fills the street. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a crowd and cart wheels are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A high-angle view of the stone bazaar street at night with wooden roofs burning and smoke rising into a red sky, the street empty. The place is the long stone-pillared bazaar street of Vijayanagara in the 1500s, with stone colonnades, traders' stalls and a tall temple tower at the far end. Period: 1565. The light is red firelight against a dark sky. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The high-angle drifts slowly down the street. Initially flames rise from a roof. A moment later sparks float up. Then a wooden beam falls. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only crackling fire and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A medium shot of a half-burnt stone hall still standing with its pillars intact, morning light breaking through the smoke. The place is Vijayanagara on the Tungabhadra river in the Deccan of South India in the 1500s, with giant rounded granite boulders, stone temples with tall towers and green palm-lined fields. Period: 1565. The light is pale morning light through smoke. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly between the pillars. Initially smoke thins away. A moment later light falls on the pillars. Then a bird lands on a beam. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only silence and birds are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of the empty royal enclosure with the stone platform and halls overgrown with grass, no people anywhere. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: after 1565. The light is flat grey light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pans slowly across the enclosure. Initially grass waves in the wind. A moment later a crow lands on the platform. Then clouds pass over. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and a crow are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of a royal caravan with carts and elephants climbing a road towards a hill fort with stone walls. The place is a hill fort of the Deccan in the 1500s, with stone ramparts climbing a rocky hill. Period: 1567-1640s. The light is dusky orange light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot follows the caravan slowly. Initially the carts climb the road. A moment later the elephants plod on. Then the fort gate opens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only carts and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. An over-the-shoulder view from behind a nineteenth-century writer at a desk writing a thick book with blank pages, a framed painting of a battle on the wall. The place is a historian's study with old books, rolled maps, a brass lamp and a wooden desk. Period: today. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The over-the-shoulder holds over his shoulder. Initially his pen moves. A moment later he turns a page. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a scratching pen are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "chapter": "हार की असली वजह",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A medium shot of the regent and a Deccan sultan's envoy clasping hands in a court, both courts' officials watching. The figure is an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white. Period: today. The light is warm golden light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the handshake. Initially the two clasp hands. A moment later officials nod. Then a curtain stirs. The figure stays an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet court are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A close-up of a weathered bronze cannon half buried in grass beside the river, its barrel pointing at the sky. The place is the rocky bank of the wide Tungabhadra river in the Deccan of South India, with granite boulders, round coracle boats and palm trees. Period: 1520-1565. The light is low golden evening light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close-up pulls back slowly from the cannon. Initially grass sways around it. A moment later the river glints behind. Then the light turns orange. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and the river are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of four armies marching away from each other in four directions across a plain, their dust trails parting. The place is the flat dusty plain beside the Krishna river near Talikota in the Deccan in January 1565, with low scrub, dust clouds and distant hills. Period: after 1565. The light is soft late afternoon light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot rises slowly above the plain. Initially the armies split apart. A moment later dust trails spread. Then the plain empties. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and fading drums are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of a lamp-lit traditional theatre stage with actors in sixteenth-century Deccan costume facing each other, an audience in silhouette. The place is a historian's study with old books, rolled maps, a brass lamp and a wooden desk. Period: today. The light is warm stage lamplight in darkness. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pushes in slowly towards the stage. Initially an actor raises his hand. A moment later the audience leans forward. Then the stage light brightens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a hushed audience are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. An aerial view over the ruins of Hampi at sunset, temple towers and stone halls scattered among giant boulders beside the river. The place is the ruins of Hampi today, with broken stone halls, temple towers and giant granite boulders under a wide sky. Period: today. The light is deep golden sunset light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The aerial glides slowly over the ruins. Initially long shadows stretch. A moment later the river shines. Then the sun touches the hills. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and evening birds are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A low-angle view of the stone chariot at dawn with a few small visitors standing quietly before it. The place is the Vittala temple at Hampi, with carved granite halls, slender stone pillars and the stone chariot in the courtyard. Period: today. The light is soft pink dawn light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The low-angle rises slowly towards the chariot. Initially the visitors look up. A moment later sunlight touches the carvings. Then birds fly past. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only morning birds and quiet voices are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A wide shot of a coracle drifting on the river at sunset among granite boulders, temple towers small on the far bank. The place is the rocky bank of the wide Tungabhadra river in the Deccan of South India, with granite boulders, round coracle boats and palm trees. Period: today. The light is warm sunset light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds steady on the river. Initially the coracle drifts. A moment later ripples spread. Then the sun sinks. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and evening birds are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. An aerial view rising over the river and the boulder hills at dusk, the first stars appearing above the ruins. The place is the ruins of Hampi today, with broken stone halls, temple towers and giant granite boulders under a wide sky. Period: today. The light is deep blue dusk light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The aerial rises slowly into the sky. Initially the light fades. A moment later stars appear. Then the river darkens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and crickets are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A dense multi-layered epic history collage in widescreen: on the left third a large regal portrait of the emperor from the chest up, looking towards the right, and behind and to the right the stone chariot, a towering temple gateway tower, the Tungabhadra river with coracles, giant granite boulders and war elephants on a ridge under a golden amber sunset sky. The figure is a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The upper right two-thirds of the sky is kept open and calm, a plain dark sky with nothing in it, reserved for a title. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds almost still on the collage. Initially the clouds drift slowly. A moment later light glints on the stone and metal. Then the flags and water move gently. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a soft wind is heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A dense multi-layered epic history collage in widescreen: on the right third the regent on a war elephant from the waist up raising a sword, and to the left a battlefield with bronze cannons firing smoke, cavalry charging, and far behind the burning towers of a stone city under a crimson sky. The figure is an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The upper left two-thirds of the sky is kept open and calm, a plain dark sky with nothing in it, reserved for a title. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds almost still on the collage. Initially the clouds drift slowly. A moment later light glints on the stone and metal. Then the flags and water move gently. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a soft wind is heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of medieval South India with cinematic movie-poster drama. A dense multi-layered epic history collage in widescreen: on the left third the Portuguese traveller in a black hat holding his notebook, looking at a vast stone city of temples, lakes and bazaars spread below him, the stone chariot and boulder hills in golden light, a plain parchment map shape of South India faintly in the sky. The figure is a Portuguese traveller of the 1520s with a short dark beard, a black felt hat, a dark doublet with a white collar and a leather notebook. The upper right two-thirds of the sky is kept open and calm, a plain dark sky with nothing in it, reserved for a title. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds almost still on the collage. Initially the clouds drift slowly. A moment later light glints on the stone and metal. Then the flags and water move gently. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a soft wind is heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+   "seconds": 10
+  }
+ ]
+}

@@ -1,4 +1,5 @@
-"""Long-form documentaries for Rupkothar Rannaghor (owner, 13 Dec 2026: Bengali food-history films, 8-10 min, two a week).
+"""Long-form documentaries: Rupkothar Rannaghor (owner, 13 Dec 2026: Bengali food-history films, 8-10 min, two a week) and
+StorySutra (owner, 14 Dec 2026: Hindi history documentaries, about 15 min, two a week; written by shorts/histdoc.py).
 
 The pictures are VideoExpress image-to-video clips (clips_only jobs, 16:9, 10 s each) and the narrator is Videosly
 (one line per scene, so its scene list gives every line's exact length). This module cuts the film itself:
@@ -34,6 +35,11 @@ W, H, FPS = 1920, 1080, 30
 CLIP_PREFIX = "https://raw.githubusercontent.com/NayanKabiraj/blank-app/videoexpress-out/"
 VOICE_PREFIX = "https://assets.videosly.ai/"
 HISTORY = Path("data/docfilm/history.json")
+FONTS = {"bn": ("Noto Serif Bengali", "Noto Sans Bengali"), "hi": ("Noto Serif Devanagari", "Noto Sans Devanagari")}
+TEXT = {
+    "bn": {"chapters": "অধ্যায়:", "sources": "তথ্যসূত্র: ", "ai": "ভয়েসওভারে এআই কণ্ঠ এবং এআই-তে তৈরি ছবি ব্যবহার করা হয়েছে।"},
+    "hi": {"chapters": "अध्याय:", "sources": "स्रोत: ", "ai": "इस वीडियो में एआई आवाज़ और एआई से बनी ऐतिहासिक चित्रकारी का उपयोग किया गया है; चित्र कलात्मक पुनर्निर्माण हैं, असली तस्वीरें नहीं।"},
+}
 STYLES = [
     "Style: navy,Noto Serif Bengali,38,&H00FFFFFF,&H00FFFFFF,&H00602A1B,&H80000000,1,0,0,0,100,100,0,0,3,10,2,8,30,30,40,1",
     "Style: red,Noto Serif Bengali,38,&H00FFFFFF,&H00FFFFFF,&H00202090,&H80000000,1,0,0,0,100,100,0,0,3,10,2,8,30,30,40,1",
@@ -95,10 +101,11 @@ def chapter_lines(film: dict) -> list[str]:
 
 
 def description(film: dict) -> str:
-    parts = [film["description"].strip(), "অধ্যায়:\n" + "\n".join(chapter_lines(film))]
+    t = TEXT.get(film.get("lang", "bn"), TEXT["bn"])
+    parts = [film["description"].strip(), t["chapters"] + "\n" + "\n".join(chapter_lines(film))]
     if film.get("sources"):
-        parts.append("তথ্যসূত্র: " + "; ".join(film["sources"]))
-    parts.append("ভয়েসওভারে এআই কণ্ঠ এবং এআই-তে তৈরি ছবি ব্যবহার করা হয়েছে।")
+        parts.append(t["sources"] + "; ".join(film["sources"]))
+    parts.append(t["ai"])
     return "\n\n".join(parts)[:4900]
 
 
@@ -108,10 +115,12 @@ def _ts(x: float) -> str:
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def _ass(events: list[str]) -> str:
+def _ass(events: list[str], lang: str = "bn") -> str:
+    serif, sans = FONTS.get(lang, FONTS["bn"])
+    styles = [st.replace("Noto Serif Bengali", serif).replace("Noto Sans Bengali", sans) for st in STYLES]
     head = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1280", "PlayResY: 720", "", "[V4+ Styles]",
             "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-            *STYLES, "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+            *styles, "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     return "\n".join(head + events) + "\n"
 
 
@@ -155,7 +164,7 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
     end = film["end"]
     (work / "end.ass").write_text(_ass([
         f"Dialogue: 0,{_ts(0.4)},{_ts(END)},ch,,0,0,0,,{{\\fad(500,0)}}{end.get('channel', '')}",
-        f"Dialogue: 0,{_ts(0.9)},{_ts(END)},sub,,0,0,0,,{{\\fad(500,0)}}{end.get('line', '')}"]), encoding="utf-8")
+        f"Dialogue: 0,{_ts(0.9)},{_ts(END)},sub,,0,0,0,,{{\\fad(500,0)}}{end.get('line', '')}"], film.get("lang", "bn")), encoding="utf-8")
     vf = (f"setpts=PTS*2.1,fps={FPS},scale={W * 3 // 2}:{H * 3 // 2},zoompan=z='1.05+0.08*on/{int(END * FPS)}':"
           f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},boxblur=6:1,eq=brightness=-0.12,"
           f"trim=duration={END},setpts=PTS-STARTPTS,ass={work / 'end.ass'},format=yuv420p")
@@ -167,7 +176,7 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
             t = S[i] + 0.5
             events.append(f"Dialogue: 0,{_ts(t)},{_ts(t + 4.0)},{['navy', 'red'][k % 2]},,0,0,0,,{{\\fad(350,350)}}{b['label']}")
             k += 1
-    (work / "labels.ass").write_text(_ass(events), encoding="utf-8")
+    (work / "labels.ass").write_text(_ass(events, film.get("lang", "bn")), encoding="utf-8")
     voice = work / "voice.wav"
     parts = []
     for j, u in enumerate(film["narration"]):
