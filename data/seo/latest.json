@@ -1,1147 +1,1468 @@
 {
- "generated": "2026-12-13T00:16:25+00:00",
+ "generated": "2026-12-13T00:19:08+00:00",
  "queries": {
-  "pyaz katne se aansu kyu aate hai": {
+  "patishapta recipe": {
    "suggest": [
     {
-     "phrase": "pyaaz kaatne se aansu kyu aate hain",
-     "score": 6.0
+     "phrase": "patishapta recipe in bengali",
+     "score": 2.37
     },
     {
-     "phrase": "pyaj ko katne se aansu kyon aate hain",
-     "score": 4.0
+     "phrase": "patishapta recipe in hindi",
+     "score": 1.83
+    },
+    {
+     "phrase": "patishapta recipe narkel diye",
+     "score": 1.44
+    },
+    {
+     "phrase": "patishapta pitha recipe moyda diye",
+     "score": 1.4
+    },
+    {
+     "phrase": "patishapta pitha recipe rb kitchen",
+     "score": 1.36
+    },
+    {
+     "phrase": "patishapta recipe dikhao",
+     "score": 1.2
+    },
+    {
+     "phrase": "patishapta pitha recipe suji maida",
+     "score": 1.14
+    },
+    {
+     "phrase": "patishapta pitha recipe narkel diye",
+     "score": 1.08
+    },
+    {
+     "phrase": "patishapta recipe assamese",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta recipe bengali",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta recipe coconut",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta recipe easy",
+     "score": 1.0
+    },
+    {
+     "phrase": "recipe for patishapta",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha recipe gurer",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta kheer recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha recipe leena mili",
+     "score": 1.0
+    },
+    {
+     "phrase": "recipe of patishapta pitha",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta recipe pitha",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha recipe tonnir pakshala",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta recipe without maida",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha recipe atanur rannaghar",
+     "score": 0.96
+    },
+    {
+     "phrase": "patishapta pitha recipe chaler gura chara",
+     "score": 0.83
+    },
+    {
+     "phrase": "patishapta recipe atanur ramnagar",
+     "score": 0.7
+    },
+    {
+     "phrase": "patishapta recipe in bengali narkel pur",
+     "score": 0.69
+    },
+    {
+     "phrase": "patishapta pitha recipe chini diye",
+     "score": 0.67
+    },
+    {
+     "phrase": "patishapta pitha recipe",
+     "score": 0.67
+    },
+    {
+     "phrase": "patishapta pitha recipe bengali",
+     "score": 0.62
+    },
+    {
+     "phrase": "how to make patishapta pitha",
+     "score": 0.62
+    },
+    {
+     "phrase": "patishapta recipe with khoya",
+     "score": 0.61
+    },
+    {
+     "phrase": "patishapta recipe bangla",
+     "score": 0.6
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 129,
+    "median_seconds": 392,
     "share_shorts": 0.0,
-    "share_questions": 0.6,
-    "median_title_chars": 87,
+    "share_questions": 0.0,
+    "median_title_chars": 94,
     "recurring_words": [
-     "onion",
-     "tears",
-     "cutting",
-     "does",
-     "aansu",
-     "aate",
-     "hain",
-     "story",
-     "hindi",
-     "onions"
-    ],
-    "common_tags": [
-     "onions",
-     "amazing facts",
-     "facts in hindi",
-     "science behind onion tears"
-    ],
-    "outliers": [
-     {
-      "title": "आखिर क्यों? आते है प्याज काटने पर आंसू|Why does cutting an onion brings tears? Random facts",
-      "channel": "AllSecret FactZ 1M",
-      "views": 3211,
-      "subs": 512,
-      "ratio": 3.2,
-      "age_days": 1810,
-      "seconds": 130,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "अब प्याज काटते समय नहीं बहाने पड़ेंगे आंसू,  अपनाएं ये उपाय । Boldksy",
-      "channel": "Boldsky",
-      "views": 83627,
-      "subs": 7210000,
-      "ratio": 0.0,
-      "age_days": 2516,
-      "seconds": 77,
-      "tags": [
-       "कैसे बिना रोएं काटे प्‍याज",
-       "प्‍याज काटने का सही तरीका",
-       "कैसे प्‍याज काटते हुए रोने से बचें",
-       "how do chefs chop onions without crying",
-       "10 proven ways to cut an onion without crying",
-       "how to not cry when cutting onions"
-      ]
-     },
-     {
-      "title": "जानिये : प्याज काटने पर आंसू क्यों आते हैं‌? वैज्ञानिक कारण | Why does cutting an onion bring tears",
-      "channel": "Dr.Lokendra Gaud",
-      "views": 79180,
-      "subs": 3430000,
-      "ratio": 0.0,
-      "age_days": 1677,
-      "seconds": 298,
-      "tags": [
-       "onion",
-       "onion facts",
-       "onions",
-       "amazing facts",
-       "the onion",
-       "facts in hindi"
-      ]
-     },
-     {
-      "title": "आखिर क्यों? आते है प्याज काटने पर आंसू|Why does cutting an onion brings tears? Random facts",
-      "channel": "AllSecret FactZ 1M",
-      "views": 3211,
-      "subs": 512,
-      "ratio": 3.2,
-      "age_days": 1810,
-      "seconds": 130,
-      "tags": []
-     },
-     {
-      "title": "प्याज काटने पर आंसू क्यों आता है/Funny Onion Story|kids Story/Hindi kahaniya/BedtimeMoral Story",
-      "channel": "Kids’zone channel ",
-      "views": 2826,
-      "subs": 1660,
-      "ratio": 1.7,
-      "age_days": 1063,
-      "seconds": 172,
-      "tags": [
-       "trending",
-       "basicdepartment",
-       "#viralstory",
-       "BedtimeMoral",
-       "BedtimeMoral Story",
-       "kids Story"
-      ]
-     },
-     {
-      "title": "Desh Ki Pathshala: प्याज काटते ही आंखों से आंसू क्यों आते हैं? ऐसा होता क्यों है BOSS?|Sushant Sinha",
-      "channel": "News18 India",
-      "views": 1614,
-      "subs": 41800000,
-      "ratio": 0.0,
-      "age_days": 138,
-      "seconds": 65,
-      "tags": [
-       "desh ki pathshala",
-       "sushant sinha",
-       "onion cutting tears",
-       "why onion makes eyes water",
-       "science behind onion tears",
-       "onion science"
-      ]
-     }
-    ]
-   }
-  },
-  "dal jaldi kaise pakaye": {
-   "suggest": [
-    {
-     "phrase": "dal ko jaldi kaise pakaye",
-     "score": 18.75
-    },
-    {
-     "phrase": "dal ko jaldi kaise galaye",
-     "score": 7.62
-    },
-    {
-     "phrase": "dal jaldi pakane ka tarika",
-     "score": 6.58
-    },
-    {
-     "phrase": "chana dal jaldi kaise pakaye",
-     "score": 1.33
-    },
-    {
-     "phrase": "chane ki dal jaldi kaise pakaye",
-     "score": 1.25
-    },
-    {
-     "phrase": "chana dal ko jaldi kaise pakaye",
-     "score": 0.87
-    },
-    {
-     "phrase": "dal ubalne ka tarika",
-     "score": 0.58
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 316,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 98,
-    "recurring_words": [
+     "patishapta",
+     "pitha",
      "recipe",
-     "cooker",
-     "pressure",
-     "moong",
-     "tadka"
+     "bengali",
+     "bangladeshi",
+     "with"
     ],
     "common_tags": [
-     "dal tadka",
-     "arhar dal recipe",
-     "arhar dal tadka",
-     "dal recipe",
-     "how to cook perfect dal in pressure cooker",
-     "pressure cooker me dal kaise banaye",
-     "sushmar rannaghar.",
-     "dal"
+     "patishapta pitha recipe",
+     "patishapta pitha",
+     "pitha recipe",
+     "patishapta recipe",
+     "patishapta",
+     "recipes",
+     "simple recipes",
+     "quick and easy recipes"
     ],
     "outliers": [
      {
-      "title": "How to cook dal in pressure cooker | कुकर में दाल कैसे पकाये |",
-      "channel": "Sushmar Rannaghar ",
-      "views": 387528,
-      "subs": 3620,
-      "ratio": 107.1,
-      "age_days": 2964,
-      "seconds": 81,
+      "title": "গুড়া দুধের ক্ষীরসায় পাটিসাপটা পিঠা রেসিপি ॥ Quick & Easy Patishapta Pitha ॥Pitha Recipe",
+      "channel": "Mukti's Cooking World",
+      "views": 8028265,
+      "subs": 2450000,
+      "ratio": 3.3,
+      "age_days": 2559,
+      "seconds": 451,
       "tags": [
-       "How to cook dal in pressure cooker",
-       "How to cook perfect dal in pressure cooker",
-       "Pressure cooker me dal kaise banaye",
-       "Sushmar Rannaghar.",
-       "dal",
-       "dal recipe"
+       "patishapta pitha recipe",
+       "khirsha pitishapta pitha",
+       "pitishapta",
+       "kheer pitishapta",
+       "dudh puli pitha",
+       "malai patishapta pitha"
       ]
      },
      {
-      "title": "भगौने या पतीले में अरहर की दाल बनाने का तरीका। विना कुकुर के। daal ki recipe @manishiwithceartivity",
-      "channel": "manishi with creativity",
-      "views": 310851,
-      "subs": 4190,
-      "ratio": 74.2,
-      "age_days": 1226,
-      "seconds": 218,
+      "title": "১০ মিনিটের সহজ ক্ষীরসা দিয়ে ২রকম পাটিসাপটা পিঠা | Bengali patishapta pitha recipe, khirsha recipe",
+      "channel": "Aysha Siddika",
+      "views": 7306998,
+      "subs": 2410000,
+      "ratio": 3.0,
+      "age_days": 1782,
+      "seconds": 636,
       "tags": [
-       "Patila ya bhagone Mein arhar ki daal banane ka tarika",
-       "Bina kukar ke arhar ki daal Kaise banaen",
-       "without cooker arhar daal",
-       "dal fry Kaise banaen",
-       "arhar ki daal ko fry kaise karen",
-       "how to make arhar daal"
+       "patisapta",
+       "recipe",
+       "patisapta pitha",
+       "pitha recipe",
+       "aysha siddika recipe",
+       "aysha's recipe"
       ]
      },
      {
-      "title": "अरहर की दाल ऐसे बना कर देखना | arhar dal tadka | दाल का ऐसा स्वाद आएगा कि पेट भर जाएगा पर मन नहीं",
-      "channel": "Vardan Pakwan",
-      "views": 38610494,
-      "subs": 1500000,
-      "ratio": 25.7,
-      "age_days": 1942,
-      "seconds": 538,
+      "title": "Alpana Habib's Recipe: Patishapta Pitha",
+      "channel": "Alpana Habib",
+      "views": 330246,
+      "subs": 120000,
+      "ratio": 2.8,
+      "age_days": 5251,
+      "seconds": 372,
       "tags": [
-       "arhar dal",
-       "arhar dal tadka",
-       "yellow dal",
-       "arhar dal recipe",
-       "arhar ki daal kaise banaen",
-       "अरहर दाल"
-      ]
-     },
-     {
-      "title": "Moong dal recipe without pressure cooker बिना प्रेशर कुकर के मूंग दाल की रेसिपी Moong dal tadka मूंग",
-      "channel": "Baby home food",
-      "views": 152959,
-      "subs": 8220,
-      "ratio": 18.6,
-      "age_days": 2158,
-      "seconds": 362,
-      "tags": [
-       "moong dal recipe without pressure cooker",
-       "dal recipe without pressure cooker",
-       "how to make dal without pressure cooker",
-       "dal without pressure cooker",
-       "how to cook dal without pressure cooker",
-       "bina cooker ke dal kaise banaye"
-      ]
-     },
-     {
-      "title": "अब दाल उबालते समय कुकर में से पानी निकलने की टेंशन खत्म अपनाओ ये तरीका ।।",
-      "channel": "Reenas Kitchen and Blogs ",
-      "views": 141732,
-      "subs": 8700,
-      "ratio": 16.3,
-      "age_days": 1440,
-      "seconds": 121,
-      "tags": [
-       "अब दाल उबालते समय कुकर में से पानी निकलने की टेंशन खत्म अपनाओ ये तरीका ।।",
-       "daal kese banate hai",
-       "daal kese banayen",
-       "daal kese ubalte hai",
-       "cooker me daal kese ubale ki pani na nikle",
-       "usefull kitchen tips"
-      ]
-     },
-     {
-      "title": "World Famous Hyderabadi Khatti Dal/Toor Dal Ki khatti Dal/Hyderabadi Famous Friday Special Khati Dal",
-      "channel": "Deccani's kitchen",
-      "views": 2257399,
-      "subs": 582000,
-      "ratio": 3.9,
-      "age_days": 1403,
-      "seconds": 337,
-      "tags": []
-     },
-     {
-      "title": "होटल जैसी असली दाल फ्राई बनाने का सही तरीका/Restaurant Style Dal Fry/Dal Tadka/Dal Fry/Chef Ashok",
-      "channel": "Cooking With Chef Ashok",
-      "views": 13719216,
-      "subs": 4070000,
-      "ratio": 3.4,
-      "age_days": 1293,
-      "seconds": 470,
-      "tags": [
-       "dal tadka",
-       "dal tadka recipe",
-       "restaurant style dal fry",
-       "dal fry recipe",
-       "dal tadka recipe in hindi",
-       "how to make dal tadka"
+       "Alpana",
+       "Alpana Habib",
+       "Alpana Habib's Recipe",
+       "recipe",
+       "cooking",
+       "Cook"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "अरहर की दाल ऐसे बना कर देखना | arhar dal tadka | दाल का ऐसा स्वाद आएगा कि पेट भर जाएगा पर मन नहीं",
-      "channel": "Vardan Pakwan",
-      "views": 38610494,
-      "subs": 1500000,
-      "ratio": 25.7,
-      "age_days": 1942,
-      "seconds": 538,
+      "title": "গুড়া দুধের ক্ষীরসায় পাটিসাপটা পিঠা রেসিপি ॥ Quick & Easy Patishapta Pitha ॥Pitha Recipe",
+      "channel": "Mukti's Cooking World",
+      "views": 8028265,
+      "subs": 2450000,
+      "ratio": 3.3,
+      "age_days": 2559,
+      "seconds": 451,
       "tags": [
-       "arhar dal",
-       "arhar dal tadka",
-       "yellow dal",
-       "arhar dal recipe",
-       "arhar ki daal kaise banaen",
-       "अरहर दाल"
+       "patishapta pitha recipe",
+       "khirsha pitishapta pitha",
+       "pitishapta",
+       "kheer pitishapta",
+       "dudh puli pitha",
+       "malai patishapta pitha"
       ]
      },
      {
-      "title": "परफेक्ट दाल खिचड़ी कुकर में कैसे बनाये | Dal Khichdi Recipe | Pressure Cooker Khichdi | Kabitaskitcen",
-      "channel": "Kabita's Kitchen",
-      "views": 19161786,
-      "subs": 14600000,
-      "ratio": 1.3,
-      "age_days": 2164,
-      "seconds": 403,
+      "title": "১০ মিনিটের সহজ ক্ষীরসা দিয়ে ২রকম পাটিসাপটা পিঠা | Bengali patishapta pitha recipe, khirsha recipe",
+      "channel": "Aysha Siddika",
+      "views": 7306998,
+      "subs": 2410000,
+      "ratio": 3.0,
+      "age_days": 1782,
+      "seconds": 636,
       "tags": [
-       "dal khichdi",
-       "masala khichdi recipe",
-       "masala khichdi",
-       "moong dal khichdi",
-       "मूंग दाल की खिचड़ी",
-       "moong dal khichdi recipe"
+       "patisapta",
+       "recipe",
+       "patisapta pitha",
+       "pitha recipe",
+       "aysha siddika recipe",
+       "aysha's recipe"
       ]
      },
      {
-      "title": "होटल जैसी असली दाल फ्राई बनाने का सही तरीका/Restaurant Style Dal Fry/Dal Tadka/Dal Fry/Chef Ashok",
-      "channel": "Cooking With Chef Ashok",
-      "views": 13719216,
-      "subs": 4070000,
-      "ratio": 3.4,
-      "age_days": 1293,
-      "seconds": 470,
+      "title": "সহজ পাটিসাপটা পিঠা রেসিপি  দুরকম পূর সহ | patishapta pitha recipe in bengali | Atanur rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 3912708,
+      "subs": 3960000,
+      "ratio": 1.0,
+      "age_days": 1062,
+      "seconds": 418,
       "tags": [
-       "dal tadka",
-       "dal tadka recipe",
-       "restaurant style dal fry",
-       "dal fry recipe",
-       "dal tadka recipe in hindi",
-       "how to make dal tadka"
+       "patishapta pitha recipe",
+       "patishapta recipe",
+       "pitha recipe",
+       "pati shapta recipe",
+       "patishapta pitha",
+       "পাটিসাপটা রেসিপি"
       ]
      },
      {
-      "title": "World Famous Hyderabadi Khatti Dal/Toor Dal Ki khatti Dal/Hyderabadi Famous Friday Special Khati Dal",
-      "channel": "Deccani's kitchen",
-      "views": 2257399,
-      "subs": 582000,
-      "ratio": 3.9,
-      "age_days": 1403,
-      "seconds": 337,
-      "tags": []
+      "title": "গুঁড়ের পাটিসাপটা পিঠা | Patishapta Pitha | Patishapta Recipe Bangla | Bangladeshi Patishapta Recipe",
+      "channel": "Spice Bangla",
+      "views": 2658969,
+      "subs": 2420000,
+      "ratio": 1.1,
+      "age_days": 3278,
+      "seconds": 424,
+      "tags": [
+       "Spice Bangla",
+       "Bangla Recipes",
+       "Patishapta Pitha",
+       "Patishapta Recipe Bangla",
+       "Bangladeshi Patishapta Recipe",
+       "bangla pitha recipe"
+      ]
      },
      {
-      "title": "🔥ढाबे वाली दाल का अलग ही स्वाद होता है , घर पर सीखो हलवाई से ढाबे वाली दाल बनाना -DHABA DAL Recipe",
-      "channel": "YnM - Foodie",
-      "views": 2209092,
-      "subs": 1520000,
-      "ratio": 1.5,
-      "age_days": 1520,
-      "seconds": 258,
+      "title": "যাদুকরী পাটিসাপটা পিঠা, একবার খেলে সারাজীবন মনে থাকবে। Patishapta Pitha | Patisahpta Pitha Recipe",
+      "channel": "Elisa's Cooking Recipes",
+      "views": 2453310,
+      "subs": 2570000,
+      "ratio": 1.0,
+      "age_days": 1851,
+      "seconds": 191,
       "tags": [
-       "Dal tadka",
-       "Pili daal",
-       "Daal recipe",
-       "Dal tadka banana sikho",
-       "Daal banana sikho"
+       "পাটিসাপটা পিঠা",
+       "Patishapta Pitha",
+       "Patisahpta Pitha Recipe",
+       "Pitha Recipe",
+       "patishapta",
+       "pitha"
       ]
      }
     ]
    }
   },
-  "chawal chipakne se kaise bachaye": {
+  "patishapta pitha": {
    "suggest": [
     {
-     "phrase": "chawal chipak jaye to kya kare",
-     "score": 20.0
+     "phrase": "patishapta pitha recipe",
+     "score": 2.09
     },
     {
-     "phrase": "chawal m chiti kaise nikale",
-     "score": 2.0
+     "phrase": "patishapta pitha narkeler pur recipe",
+     "score": 1.2
     },
     {
-     "phrase": "chawal kharab hone se kaise bachaye",
-     "score": 2.0
+     "phrase": "patishapta pitha fete gele ki koronio",
+     "score": 1.2
     },
     {
-     "phrase": "chawal me ghun ho jaye to kya kare",
+     "phrase": "patishapta pitha suji diye",
+     "score": 1.14
+    },
+    {
+     "phrase": "patishapta pitha moyda diye recipe",
+     "score": 1.12
+    },
+    {
+     "phrase": "patishapta pitha banana",
+     "score": 1.1
+    },
+    {
+     "phrase": "how make patishapta pitha",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha assamese recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha camera",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha dikhao",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha eating",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha gur recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha halwa recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha lege gele ki korbo",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha recipe only maida",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha puri recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha toiri",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha without coconut recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "patishapta pitha recipe pur",
+     "score": 0.75
+    },
+    {
+     "phrase": "patishapta pitha by alpana habib",
+     "score": 0.67
+    },
+    {
+     "phrase": "patishapta pitha recipe suji maida",
+     "score": 0.56
+    },
+    {
+     "phrase": "how to cook patishapta pitha",
+     "score": 0.5
+    },
+    {
+     "phrase": "patishapta pitha atanur rannaghar",
+     "score": 0.5
+    },
+    {
+     "phrase": "patishapta pitha banane sikhe",
+     "score": 0.5
+    },
+    {
+     "phrase": "patishapta pitha recipe chaler gura chara",
+     "score": 0.5
+    },
+    {
+     "phrase": "patishapta pitha design",
+     "score": 0.5
+    },
+    {
+     "phrase": "patishapta pitha easy recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "patishapta pitha filling recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "patishapta pitha recipe gurer",
+     "score": 0.5
+    },
+    {
+     "phrase": "patishapta pitha kheer recipe",
      "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 220,
+    "median_seconds": 372,
     "share_shorts": 0.0,
-    "share_questions": 0.13,
-    "median_title_chars": 87,
+    "share_questions": 0.0,
+    "median_title_chars": 88,
     "recurring_words": [
-     "rice",
-     "chawal",
+     "patishapta",
+     "pitha",
      "recipe",
-     "make"
+     "bengali",
+     "bangladeshi",
+     "with"
     ],
     "common_tags": [
-     "biryani",
-     "chawal aise ubalte hain"
+     "patishapta pitha",
+     "patishapta pitha recipe",
+     "pitha recipe",
+     "patishapta recipe",
+     "পাটিসাপটা পিঠা",
+     "recipes",
+     "simple recipes",
+     "quick and easy recipes"
     ],
     "outliers": [
      {
-      "title": "चावल का पुआ || Chawal ka Pua बनाने का सबसे आसान तरीका",
-      "channel": "Aapki Rasoi with Anjana Tiwari",
-      "views": 2829568,
-      "subs": 23300,
-      "ratio": 121.4,
-      "age_days": 1743,
-      "seconds": 347,
+      "title": "Bengali Patishapta Pitha Recipe / Patishapta Pitha Narkel er Pur diye",
+      "channel": "Asmi Jana's Kitchen",
+      "views": 30418,
+      "subs": 5930,
+      "ratio": 5.1,
+      "age_days": 1802,
+      "seconds": 281,
       "tags": [
-       "chawal ka pua",
-       "pua recipe",
-       "chawal ki recipe",
-       "aapki rasoi with Anjana Tiwari",
-       "Anjana Tiwari",
-       "Anjana ki"
+       "#patishaptaitha",
+       "#bengalipatishaptapitha",
+       "#youtube"
       ]
      },
      {
-      "title": "चावल की रोटी अगर इस तरह देशी तरीके से बनाएँगे, तो हर कोई  वाह वाह करेंगे आपके खाने की ।",
-      "channel": "Desi videshi khana with sanyog",
-      "views": 331249,
-      "subs": 4100,
-      "ratio": 80.8,
-      "age_days": 2985,
-      "seconds": 169,
-      "tags": []
-     },
-     {
-      "title": "How to make New rice/नये चावल कैसे पकाये",
-      "channel": "DiyMosmi",
-      "views": 175036,
-      "subs": 2360,
-      "ratio": 74.2,
-      "age_days": 2081,
-      "seconds": 335,
-      "tags": []
-     },
-     {
-      "title": "(बचे हुए चावल से दोसा बनाने का आसान तरीका)Instant Chawal Dosa//How to make a Dosa Recipe #breakfast",
-      "channel": "SAPNA'S KITCHEN HUB",
-      "views": 82821,
-      "subs": 1120,
-      "ratio": 73.9,
-      "age_days": 1155,
-      "seconds": 121,
+      "title": "গুড়া দুধের ক্ষীরসায় পাটিসাপটা পিঠা রেসিপি ॥ Quick & Easy Patishapta Pitha ॥Pitha Recipe",
+      "channel": "Mukti's Cooking World",
+      "views": 8028265,
+      "subs": 2450000,
+      "ratio": 3.3,
+      "age_days": 2559,
+      "seconds": 451,
       "tags": [
-       "5 min dosa recipe",
-       "Breakfast recipes",
-       "Chawal se Dosa without Dahi",
-       "Dosa banane ka aasan tarika",
-       "Dosa bnane ka aasan तारीख",
-       "Dosa bnane ka naya tarika"
+       "patishapta pitha recipe",
+       "khirsha pitishapta pitha",
+       "pitishapta",
+       "kheer pitishapta",
+       "dudh puli pitha",
+       "malai patishapta pitha"
       ]
      },
      {
-      "title": "बिरयानी गरम करने का तरीका | Biryani Kaise garam kare | Biryani Garam karne ka tarika",
-      "channel": "Asan Recipe 24",
-      "views": 44113,
-      "subs": 509,
-      "ratio": 44.1,
-      "age_days": 1406,
-      "seconds": 156,
+      "title": "৫ মিনিটে তৈরি ক্ষীরসা দিয়ে পাটিসাপটা পিঠা || Patishapta Pitha Recipe || Bangladeshi Pitha Recipe",
+      "channel": "My Cooking House",
+      "views": 3413353,
+      "subs": 1110000,
+      "ratio": 3.1,
+      "age_days": 2222,
+      "seconds": 607,
       "tags": [
-       "बिरयानी गरम करने का तरीका",
-       "biryani kaise gram kare",
-       "How to biryani steam",
-       "Biryani kaise garam ki jati h",
-       "Biryani kaise garam karen",
-       "Biryani"
+       "পাটিসাপটা পিঠা",
+       "পাটিসাপটা পিঠা বানানোর নিয়ম",
+       "patisapta",
+       "how to make patishapta pitha",
+       "instant patishapta pitha",
+       "দুধ পুলি পিঠা"
       ]
      },
      {
-      "title": "मिनटों में बिना भिगोए खिले खिले चावल बनाने का सबसे सरल तरीका | how to make rice perfectly",
-      "channel": "Yummy Food HINDI",
-      "views": 213805,
-      "subs": 28700,
-      "ratio": 7.4,
-      "age_days": 2270,
-      "seconds": 215,
+      "title": "১০ মিনিটের সহজ ক্ষীরসা দিয়ে ২রকম পাটিসাপটা পিঠা | Bengali patishapta pitha recipe, khirsha recipe",
+      "channel": "Aysha Siddika",
+      "views": 7306998,
+      "subs": 2410000,
+      "ratio": 3.0,
+      "age_days": 1782,
+      "seconds": 636,
       "tags": [
-       "how to make rice",
-       "rice recipes",
-       "rice kaise banate hain",
-       "yummy food hindi",
-       "rice kaise banaye",
-       "rice kaise banta hai"
+       "patisapta",
+       "recipe",
+       "patisapta pitha",
+       "pitha recipe",
+       "aysha siddika recipe",
+       "aysha's recipe"
       ]
      },
      {
-      "title": "चावल की रोटी अब ना ही टूटेगी और ना ही चिपके गी। अगर आप यह tips follow करेंगे तो.",
-      "channel": "Desi videshi khana with sanyog",
-      "views": 29886,
-      "subs": 4100,
-      "ratio": 7.3,
-      "age_days": 2400,
-      "seconds": 176,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "जब भूख लगी हो जोरों से तब यह नमकीन चावल एक बार जरूर बना कर देखें/namkeen chawal recipe",
-      "channel": "Raksha ki Rasoi",
-      "views": 5907790,
-      "subs": 8690000,
-      "ratio": 0.7,
-      "age_days": 2242,
-      "seconds": 220,
+      "title": "Alpana Habib's Recipe: Patishapta Pitha",
+      "channel": "Alpana Habib",
+      "views": 330246,
+      "subs": 120000,
+      "ratio": 2.8,
+      "age_days": 5251,
+      "seconds": 372,
       "tags": [
-       "namkeen chawal recipe",
-       "rice recipe",
-       "fried rice",
-       "chawal recipe",
-       "biryani",
-       "Raksha ki Rasoi"
-      ]
-     },
-     {
-      "title": "बचे हुए चावलऔर 2बूँद तेल में इतना टेस्टी नाश्ता जिसे झटसे बनाओ चटसे ख़तम| Leftover Rice Nasta Recipe",
-      "channel": "CookwithParul",
-      "views": 2867452,
-      "subs": 11000000,
-      "ratio": 0.3,
-      "age_days": 1546,
-      "seconds": 509,
-      "tags": [
-       "बचे हुए चावल का नाश्ता",
-       "Leftover Rice Breakfast Recipe",
-       "Leftover Rice Breakfast",
-       "leftover rice recipe",
-       "leftover roti recipe",
-       "bache hue chawal ki recipe"
-      ]
-     },
-     {
-      "title": "चावल का पुआ || Chawal ka Pua बनाने का सबसे आसान तरीका",
-      "channel": "Aapki Rasoi with Anjana Tiwari",
-      "views": 2829568,
-      "subs": 23300,
-      "ratio": 121.4,
-      "age_days": 1743,
-      "seconds": 347,
-      "tags": [
-       "chawal ka pua",
-       "pua recipe",
-       "chawal ki recipe",
-       "aapki rasoi with Anjana Tiwari",
-       "Anjana Tiwari",
-       "Anjana ki"
-      ]
-     },
-     {
-      "title": "Burnt Garlic Fried Rice with Soy Basil Paneer | होटेल जैसा फ़्राइड राइस और पनीर | Chef Sanjyot Keer",
-      "channel": "Your Food Lab",
-      "views": 2687874,
-      "subs": 7440000,
-      "ratio": 0.4,
-      "age_days": 1780,
-      "seconds": 713,
-      "tags": [
-       "Recipes",
-       "Comfort food",
-       "Street food",
-       "Indiancuisine"
-      ]
-     },
-     {
-      "title": "बचे हुए चावल से ऐसी मलाईदार खीर बनाएंगे तो सारे पुराने तरीके भूल जायेंगे | Rice Kheer Recipe",
-      "channel": "Masala Kitchen",
-      "views": 807525,
-      "subs": 8960000,
-      "ratio": 0.1,
-      "age_days": 1553,
-      "seconds": 365,
-      "tags": [
-       "chawal ki kheer",
-       "rice kheer",
-       "malai kheer",
-       "pudding recipe",
-       "rice dessert",
-       "basundi recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "seb kala kyu hota hai": {
-   "suggest": [],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 161,
-    "share_shorts": 0.07,
-    "share_questions": 0.33,
-    "median_title_chars": 90,
-    "recurring_words": [
-     "apple",
-     "black",
-     "boldsky",
-     "treatment"
-    ],
-    "common_tags": [],
-    "outliers": [
-     {
-      "title": "सेब की रस्टिंग (Russeting)का समाधान।Russeting treatment in Apple#apple#farmar",
-      "channel": "Jai Shankar ORCH",
-      "views": 7637,
-      "subs": 1620,
-      "ratio": 4.7,
-      "age_days": 1176,
-      "seconds": 161,
-      "tags": [
-       "Russeting treatment in Apple",
-       "apple resting ke karan",
-       "apple russeting",
-       "apple russeting ke bachav",
-       "apple rusting",
-       "jaishankarorch"
-      ]
-     },
-     {
-      "title": "सेब काटने के बाद काला क्यों पड़ने लगता है ? ।। Why chopped apple turns black ll Techno facts 🔥🔥",
-      "channel": "Himanshu Raj",
-      "views": 2132,
-      "subs": 618,
-      "ratio": 2.1,
-      "age_days": 1858,
-      "seconds": 48,
-      "tags": [
-       "काटे हुए सेव काले क्यों पड़ने लगते है।",
-       "कटे हुए सेव भूरे क्यों हो जाते है।",
-       "Why chopped apple turns black or brown ?",
-       "interesting facts in hindi",
-       "hindi facts",
-       "techno facts"
+       "Alpana",
+       "Alpana Habib",
+       "Alpana Habib's Recipe",
+       "recipe",
+       "cooking",
+       "Cook"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "क्या आप भी खाली पेट सेब खाते हैं?",
-      "channel": "Acharya Balkrishna",
-      "views": 1546073,
-      "subs": 3050000,
-      "ratio": 0.5,
-      "age_days": 108,
-      "seconds": 71,
+      "title": "গুড়া দুধের ক্ষীরসায় পাটিসাপটা পিঠা রেসিপি ॥ Quick & Easy Patishapta Pitha ॥Pitha Recipe",
+      "channel": "Mukti's Cooking World",
+      "views": 8028265,
+      "subs": 2450000,
+      "ratio": 3.3,
+      "age_days": 2559,
+      "seconds": 451,
       "tags": [
-       "Acharya Balkrishna",
-       "Ghar Ghar Ayurveda",
-       "माइग्रेन",
-       "माइग्रेन के लिए सेब",
-       "सिरदर्द",
-       "आधासीसी"
+       "patishapta pitha recipe",
+       "khirsha pitishapta pitha",
+       "pitishapta",
+       "kheer pitishapta",
+       "dudh puli pitha",
+       "malai patishapta pitha"
       ]
      },
      {
-      "title": "रोजाना एक सेब खाने के बेमिसाल फायदे | Benefits of Eating Apple Daily |  | Dr. Bimal Chhajer | SAAOL",
-      "channel": "SAAOL Heart Center",
-      "views": 1004087,
-      "subs": 4800000,
-      "ratio": 0.2,
-      "age_days": 1304,
-      "seconds": 186,
+      "title": "১০ মিনিটের সহজ ক্ষীরসা দিয়ে ২রকম পাটিসাপটা পিঠা | Bengali patishapta pitha recipe, khirsha recipe",
+      "channel": "Aysha Siddika",
+      "views": 7306998,
+      "subs": 2410000,
+      "ratio": 3.0,
+      "age_days": 1782,
+      "seconds": 636,
       "tags": [
-       "Saaol",
-       "bimal chhajer",
-       "dr chhajer",
-       "dr bimal chhajer",
-       "dr.bimal chhajer",
-       "heart"
+       "patisapta",
+       "recipe",
+       "patisapta pitha",
+       "pitha recipe",
+       "aysha siddika recipe",
+       "aysha's recipe"
       ]
      },
      {
-      "title": "सेब फ्रिज में रखने से क्या होता है | सेब फ्रिज में रखना चाहिए या नहीं | Boldsky*Health",
-      "channel": "Boldsky",
-      "views": 63056,
-      "subs": 7210000,
-      "ratio": 0.0,
-      "age_days": 1579,
-      "seconds": 164,
+      "title": "সহজ পাটিসাপটা পিঠা রেসিপি  দুরকম পূর সহ | patishapta pitha recipe in bengali | Atanur rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 3912708,
+      "subs": 3960000,
+      "ratio": 1.0,
+      "age_days": 1062,
+      "seconds": 418,
       "tags": [
-       "apple should kept in fridge or not",
-       "apple stores",
-       "seb fridge me store krne ka tarika",
-       "seb ko fresh kaise rakhe",
-       "seb ko fridge me kaise rakhe",
-       "seb ko fridge me kaise rakhna chahiye"
+       "patishapta pitha recipe",
+       "patishapta recipe",
+       "pitha recipe",
+       "pati shapta recipe",
+       "patishapta pitha",
+       "পাটিসাপটা রেসিপি"
       ]
      },
      {
-      "title": "कटे हुए सेब कभी काले नहीं होंगे, बस करें ये 1 छोटा सा काम | How To Keep Apple Fresh",
-      "channel": "Maa, yeh kaise karun?",
-      "views": 53686,
-      "subs": 8330000,
-      "ratio": 0.0,
-      "age_days": 162,
-      "seconds": 614,
+      "title": "৫ মিনিটে তৈরি ক্ষীরসা দিয়ে পাটিসাপটা পিঠা || Patishapta Pitha Recipe || Bangladeshi Pitha Recipe",
+      "channel": "My Cooking House",
+      "views": 3413353,
+      "subs": 1110000,
+      "ratio": 3.1,
+      "age_days": 2222,
+      "seconds": 607,
       "tags": [
-       "tiffin tips",
-       "kitchen hacks hindi",
-       "apple kaala na ho",
-       "tamatar store karna",
-       "crispy idli trick",
-       "doodh phatne se bachao"
+       "পাটিসাপটা পিঠা",
+       "পাটিসাপটা পিঠা বানানোর নিয়ম",
+       "patisapta",
+       "how to make patishapta pitha",
+       "instant patishapta pitha",
+       "দুধ পুলি পিঠা"
       ]
      },
      {
-      "title": "सेब खाने के बाद चाय पीने से क्या होता है ? | Apple खाने बाद चाय पीने से होता है ये | Boldsky *health",
-      "channel": "Boldsky",
-      "views": 48873,
-      "subs": 7210000,
-      "ratio": 0.0,
-      "age_days": 1557,
-      "seconds": 169,
+      "title": "গুঁড়ের পাটিসাপটা পিঠা | Patishapta Pitha | Patishapta Recipe Bangla | Bangladeshi Patishapta Recipe",
+      "channel": "Spice Bangla",
+      "views": 2658969,
+      "subs": 2420000,
+      "ratio": 1.1,
+      "age_days": 3278,
+      "seconds": 424,
       "tags": [
-       "apple benefits",
-       "apple benefits for health",
-       "apple ke fayde",
-       "chai ke sath kya",
-       "chai peene ke fayde",
-       "chai peene ke fayde aur nuksan"
+       "Spice Bangla",
+       "Bangla Recipes",
+       "Patishapta Pitha",
+       "Patishapta Recipe Bangla",
+       "Bangladeshi Patishapta Recipe",
+       "bangla pitha recipe"
       ]
      }
     ]
    }
   },
-  "sardi me dahi kaise jamaye": {
+  "bhaja moshla recipe": {
    "suggest": [
     {
-     "phrase": "sardi ke mausam me dahi kaise jamaye",
+     "phrase": "bhaja moshla recipe bong eats",
+     "score": 2.5
+    },
+    {
+     "phrase": "puchka bhaja moshla recipe",
      "score": 2.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 266,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 89,
-    "recurring_words": [
-     "dahi",
-     "curd",
-     "make",
-     "jamane",
-     "tarika",
-     "winter",
-     "sardi",
-     "yogurt",
-     "recipe",
-     "kaise"
-    ],
-    "common_tags": [
-     "sardiyo me dahi kaise jamaye",
-     "curd recipe",
-     "dahi jamane ka sahi tareeka halwai jaisa",
-     "dahi jamane ka tarika",
-     "dahi",
-     "yogurt recipe",
-     "baba food rrc",
-     "chef rizwan"
-    ],
-    "outliers": [
-     {
-      "title": "सर्दियों में कैसे दही जमाये | दही ज़माने का आसान तरीका",
-      "channel": "Chalo Rasoi Me",
-      "views": 9263,
-      "subs": 269,
-      "ratio": 9.3,
-      "age_days": 1456,
-      "seconds": 188,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "सर्दी में दही जमाने का सीक्रेट वो भी कई तरीकों से | How to Make Curd at Home In Winter | Curd Recipe",
-      "channel": "Masala Kitchen",
-      "views": 2380013,
-      "subs": 8960000,
-      "ratio": 0.3,
-      "age_days": 2950,
-      "seconds": 635,
-      "tags": [
-       "how to make curd at home",
-       "winter season curd at home",
-       "curd recipe",
-       "dahi jamane ka sabse as an tarika",
-       "sari mien dahi kaise jamaye",
-       "secret curd recipe winter season"
-      ]
-     },
-     {
-      "title": "Dahi Jamane Ka Sahi Tarika | میٹھا سخت موٹی بلائی والا دھی جمانے کا طریقہ | BaBa Food RRC",
-      "channel": "BaBa Food RRC",
-      "views": 2280090,
-      "subs": 5360000,
-      "ratio": 0.4,
-      "age_days": 1772,
-      "seconds": 387,
-      "tags": [
-       "baba food rrc",
-       "baba food kitchen",
-       "baba food recipes",
-       "baba food Chef Rizwan",
-       "Chef Rizwan",
-       "dahi jamane ka sahi tareeka halwai jaisa"
-      ]
-     },
-     {
-      "title": "How to make set Curd at home in Winters | कैसे दही जमाए मार्केट जैसा जमाना | Kunal Kapur Recipes",
-      "channel": "Kunal Kapur",
-      "views": 2143558,
-      "subs": 6240000,
-      "ratio": 0.3,
-      "age_days": 2873,
-      "seconds": 145,
-      "tags": [
-       "Kunal Kapoor recipes",
-       "curd",
-       "how to set curd",
-       "set curd",
-       "dahi",
-       "सर्दियों में दही कैसे जमाएँ"
-      ]
-     },
-     {
-      "title": "How to make thick Curd at home | ऐसे बनाएंगे तो एक ही बार मे मास्टर हो जाएंगे |😃",
-      "channel": "Bristi Home Kitchen",
-      "views": 2025134,
-      "subs": 7740000,
-      "ratio": 0.3,
-      "age_days": 1065,
-      "seconds": 369,
-      "tags": [
-       "dahi recipe",
-       "curd recipe",
-       "दही जमाने का सही तरीका",
-       "how to make dahi",
-       "yogurt recipe",
-       "dahi recipe in hindi"
-      ]
-     },
-     {
-      "title": "सर्दियों में दही कैसे जमाए? सर्दियों में दही जमाने का सबसे सही तरीका ? दही जमाने की विधि",
-      "channel": "Anita Ji Ka Kitchen ‎‎‎",
-      "views": 497542,
-      "subs": 1940000,
-      "ratio": 0.3,
-      "age_days": 1429,
-      "seconds": 1015,
-      "tags": []
-     }
-    ]
-   }
-  },
-  "kitchen tips in hindi": {
-   "suggest": [
-    {
-     "phrase": "kitchen tips",
-     "score": 10.62
     },
     {
-     "phrase": "kitchen टिप्स",
-     "score": 9.29
+     "phrase": "jhal muri masala recipe",
+     "score": 0.58
     },
     {
-     "phrase": "kitchen tricks",
-     "score": 5.85
-    },
-    {
-     "phrase": "kitchen tips in hindi useful information",
-     "score": 4.5
-    },
-    {
-     "phrase": "kitchen tips and tricks in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "kitchen deep cleaning tips in hindi",
-     "score": 1.67
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks in hindi",
-     "score": 1.48
-    },
-    {
-     "phrase": "kitchen cleaning tips in hindi",
-     "score": 1.33
-    },
-    {
-     "phrase": "kitchen tips shorts",
-     "score": 1.27
-    },
-    {
-     "phrase": "kitchen tips and tricks",
-     "score": 1.03
-    },
-    {
-     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
-     "score": 1.0
-    },
-    {
-     "phrase": "kitchen ke tips",
-     "score": 0.75
-    },
-    {
-     "phrase": "new kitchen tips",
-     "score": 0.33
-    },
-    {
-     "phrase": "kitchen vastu tips in hindi",
+     "phrase": "dal vaja recipe",
      "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 961,
+    "median_seconds": 160,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 97,
+    "median_title_chars": 90,
     "recurring_words": [
-     "kitchen",
-     "tips",
-     "hacks",
-     "hindi",
-     "best",
-     "amazing",
-     "cooking",
-     "tricks"
+     "bhaja",
+     "masala",
+     "bengali",
+     "recipe",
+     "moshla",
+     "spice",
+     "roasted",
+     "ghugni",
+     "garam",
+     "powder"
     ],
     "common_tags": [
-     "kitchen tips and tricks",
-     "kitchen hacks",
-     "kitchen tips",
-     "kitchen tips in hindi",
-     "#kitchentips",
-     "#kitchenhacks",
-     "chhaya rasoi",
-     "best kitchen tips"
+     "bhaja masala",
+     "bhaja masala recipe",
+     "bengali bhaja moshla recipe",
+     "bengali bhaja mashla recipe",
+     "bengali bhaja masala"
     ],
     "outliers": [
      {
-      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
-      "channel": "kitchen Tips and tricks",
-      "views": 2115191,
-      "subs": 39300,
-      "ratio": 53.8,
-      "age_days": 727,
-      "seconds": 1439,
+      "title": "Bhaja Masala Recipe. Baritey Bhaja Masala Ki kore Korey.",
+      "channel": "Athina's Kitchen",
+      "views": 126066,
+      "subs": 1190,
+      "ratio": 105.9,
+      "age_days": 2308,
+      "seconds": 230,
       "tags": [
-       "Kitchen tips and tricks",
-       "Kitchen tips in Hindi",
-       "कीचन टिप्स",
-       "Kitchen hacks cleaning",
-       "Kitchen storage hacks",
-       "Kitchen hacks in Hindi"
+       "bhaja",
+       "masala",
+       "bhaja masala",
+       "bhaja masala recipe",
+       "bhaja masala banana recipe",
+       "bhaja masla ki kore banay"
       ]
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212448,
-      "subs": 39600,
-      "ratio": 30.6,
-      "age_days": 558,
-      "seconds": 764,
+      "title": "Bengali Bhaja Masala Recipe | 4 ধরনের ভাজা মশলার রেসিপি | Bhaja Moshla | Bengali Roasted Spice Mix",
+      "channel": "Jhuma's Delicacy ",
+      "views": 51062,
+      "subs": 2490,
+      "ratio": 20.5,
+      "age_days": 2047,
+      "seconds": 283,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
+       "ভাজামশলারেসিপি",
+       "ভাজামশলা",
+       "bengalibhajamasalarecipe",
+       "bhajamasalabengalistyle",
+       "ভাজামসলা",
+       "bhajamasala"
       ]
      },
      {
-      "title": "दादी माँ के 26 देसी किचन जुगाड़ | घर के मास्टरशेफ बनें इन टिप्स के साथ | Hindi Kitchen Hacks",
-      "channel": "Picante Curry",
-      "views": 1096196,
-      "subs": 38300,
-      "ratio": 28.6,
-      "age_days": 598,
-      "seconds": 348,
+      "title": "Jowan Recipe||হজমের সমস্যা হবে দূর এই মশলায় গুণ প্রচুর!! || Ajwain Recipe In Bengali||Bhaja Masala",
+      "channel": "Cook N bake with mou",
+      "views": 76376,
+      "subs": 13000,
+      "ratio": 5.9,
+      "age_days": 1746,
+      "seconds": 442,
       "tags": [
-       "picante curry",
-       "time saving breakfast",
-       "desi kitchen tips",
-       "किचन टिप्स",
-       "healthy tips and tricks",
-       "healthy tips"
+       "#jowanrecipe",
+       "#ajwainrecipe",
+       "#joanrecipeinbengali"
       ]
      },
      {
-      "title": "61 best tips and hacks #kitchentips #quotes #viral #cookinghacks #suvichar #usefultips #trending ",
-      "channel": "Anaya Education Channel",
-      "views": 992449,
-      "subs": 47700,
-      "ratio": 20.8,
-      "age_days": 417,
-      "seconds": 629,
-      "tags": []
-     },
-     {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips and Tricks in Hindi/Best Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 1419679,
-      "subs": 250000,
-      "ratio": 5.7,
-      "age_days": 905,
-      "seconds": 1037,
+      "title": "Bengali Bhaja Masala for chutney |Bengali roasted spice mix for chutney | Bhaja Moshla for chutney|",
+      "channel": "Eat & Drink",
+      "views": 16116,
+      "subs": 5200,
+      "ratio": 3.1,
+      "age_days": 2421,
+      "seconds": 129,
       "tags": [
-       "11amazing kitchen tips",
-       "new kitchen tips",
-       "best kitchen tips",
-       "latest kitchen tips",
-       "simple kitchen tips",
-       "unique kitchen tips"
-      ]
-     },
-     {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi/ Useful Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 551749,
-      "subs": 250000,
-      "ratio": 2.2,
-      "age_days": 673,
-      "seconds": 988,
-      "tags": [
-       "11 बहुत काम आने वाले किचन के टिप्स",
-       "amazing kitchen tips",
-       "11 amazing kitchen tips in hindi",
-       "best kitchen tips",
-       "useful kitchen tips",
-       "new kitchen tips"
+       "bengali style bhaja masala",
+       "vaja moshla",
+       "bhaja masala for chutney & pickles",
+       "bengali bhaja moshla recipe",
+       "bengali roasted spice mix",
+       "bengali bhaja mashla recipe"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 16809259,
-      "subs": 14600000,
-      "ratio": 1.2,
-      "age_days": 2465,
-      "seconds": 674,
+      "title": "Bhaja Masala  | A Bengali Moshla Mix for Ghugni, Jhal Muri, Phuchka, Churmur",
+      "channel": "Bong Eats",
+      "views": 1126484,
+      "subs": 1650000,
+      "ratio": 0.7,
+      "age_days": 3431,
+      "seconds": 90,
       "tags": [
-       "kitchen tips and tricks",
-       "cooking hacks",
-       "cooking tips by kabita",
-       "kabitaskitchen",
-       "cooking tips",
-       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
+       "bhaja masala",
+       "bhaja masala bengali",
+       "bhaja masala for chutney",
+       "bhaja masala for ghugni",
+       "bhaja masala ingredients",
+       "bhaja masala recipe bangla mosla"
       ]
      },
      {
-      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
-      "channel": "Masala Kitchen",
-      "views": 2581741,
-      "subs": 8960000,
-      "ratio": 0.3,
-      "age_days": 1075,
-      "seconds": 1022,
+      "title": "ভাজা মশলা|এক চামচেই বাজি মাত আমিষ নিরামিষ যে কোন রান্নায়|Bhaja Masala|Roasted Garam Masala recipe",
+      "channel": "Tanhir Paakshala",
+      "views": 814907,
+      "subs": 2160000,
+      "ratio": 0.4,
+      "age_days": 1347,
+      "seconds": 435,
+      "tags": []
+     },
+     {
+      "title": "Shahi Garam Masala Recipe | The Ultimate Bengali Garam Masala Powder",
+      "channel": "Bong Eats",
+      "views": 393318,
+      "subs": 1650000,
+      "ratio": 0.2,
+      "age_days": 3544,
+      "seconds": 160,
       "tags": [
-       "kitchen hacks",
-       "small kitchen hacks",
-       "top 10 kitchen hacks",
-       "best kitchen hacks",
-       "kitchen hacks and tips",
-       "kitchen hacks and tricks"
+       "shahi garam masala recipe",
+       "shahi garam masala recipe in hindi",
+       "shahi garam masala powder",
+       "shahi garam masala ingredients",
+       "shahi garam masala",
+       "Home Made Garam Masala"
       ]
      },
      {
-      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
-      "channel": "kitchen Tips and tricks",
-      "views": 2115191,
-      "subs": 39300,
-      "ratio": 53.8,
-      "age_days": 727,
-      "seconds": 1439,
+      "title": "Bengali Bhaja Masala Recipe | 2 Types of Bhaja Moshla Spice Mix for Aloo Dum, Ghugni, Chatni",
+      "channel": "Simple and Sizzling Recipes",
+      "views": 309553,
+      "subs": 856000,
+      "ratio": 0.4,
+      "age_days": 3091,
+      "seconds": 284,
       "tags": [
-       "Kitchen tips and tricks",
-       "Kitchen tips in Hindi",
-       "कीचन टिप्स",
-       "Kitchen hacks cleaning",
-       "Kitchen storage hacks",
-       "Kitchen hacks in Hindi"
+       "bengali bhaja mashla recipe",
+       "bengali bhaja moshla recipe",
+       "jhaalmuri recipe",
+       "aamer misti chatni",
+       "tomator chatni recipe",
+       "bengali chatni recipe"
       ]
      },
      {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips and Tricks in Hindi/Best Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 1419679,
-      "subs": 250000,
+      "title": "Bengali Garam Masala Powder Recipe",
+      "channel": "Bong Eats",
+      "views": 262431,
+      "subs": 1650000,
+      "ratio": 0.2,
+      "age_days": 3670,
+      "seconds": 109,
+      "tags": [
+       "bengali garam masala",
+       "garam masala bengali",
+       "kitchen hack",
+       "darchini",
+       "cinnamon",
+       "cloves"
+      ]
+     }
+    ]
+   }
+  },
+  "shorshe bata": {
+   "suggest": [
+    {
+     "phrase": "shorshe ilish recipe",
+     "score": 11.12
+    },
+    {
+     "phrase": "shorshe ilish",
+     "score": 6.95
+    },
+    {
+     "phrase": "shorshe bata teto hole ki korbo",
+     "score": 2.61
+    },
+    {
+     "phrase": "shorshe bata diye macher recipe",
+     "score": 1.5
+    },
+    {
+     "phrase": "shorshe bata ilish recipe",
+     "score": 1.31
+    },
+    {
+     "phrase": "shorshe bata chingri",
+     "score": 1.25
+    },
+    {
+     "phrase": "shorshe bata maach recipe",
+     "score": 1.25
+    },
+    {
+     "phrase": "shorshe bata niramish recipe",
+     "score": 1.11
+    },
+    {
+     "phrase": "shorshe bata bhindi recipe",
+     "score": 1.1
+    },
+    {
+     "phrase": "shorshe bata diye macher jhol",
+     "score": 1.08
+    },
+    {
+     "phrase": "shorshe bata recipe in bengali",
+     "score": 1.03
+    },
+    {
+     "phrase": "how to make shorshe bata",
+     "score": 1.0
+    },
+    {
+     "phrase": "shorshe bata alu diye macher jhol",
+     "score": 1.0
+    },
+    {
+     "phrase": "shorshe bata fish recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "shorshe bata katla",
+     "score": 1.0
+    },
+    {
+     "phrase": "shorshe bata packet",
+     "score": 1.0
+    },
+    {
+     "phrase": "shorshe bata recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "shorshe shak bata",
+     "score": 1.0
+    },
+    {
+     "phrase": "shorshe bata maach",
+     "score": 0.62
+    },
+    {
+     "phrase": "shorshe bata diye parshe macher recipe",
+     "score": 0.62
+    },
+    {
+     "phrase": "shorshe bata diye ilish macher recipe",
+     "score": 0.53
+    },
+    {
+     "phrase": "shorshe bata diye jolpai achar",
+     "score": 0.5
+    },
+    {
+     "phrase": "shorshe bata diye bhindi recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "shorshe bata chicken",
+     "score": 0.5
+    },
+    {
+     "phrase": "shorshe bata diye chicken recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "shorshe bata fish",
+     "score": 0.5
+    },
+    {
+     "phrase": "shorshe bata ilish",
+     "score": 0.5
+    },
+    {
+     "phrase": "shorshe posto bata",
+     "score": 0.5
+    },
+    {
+     "phrase": "shorshe bata diye sojne data recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "shorshe bata die tilapia macher jhal",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 217,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 79,
+    "recurring_words": [
+     "recipe",
+     "shorshe",
+     "bata",
+     "mustard",
+     "fish",
+     "sorse",
+     "paste",
+     "maach",
+     "curry",
+     "bengali"
+    ],
+    "common_tags": [
+     "sorse bata",
+     "recipe",
+     "shorshe bata recipe",
+     "mustard paste recipe",
+     "shorshe",
+     "alpana",
+     "alpana habib",
+     "alpana habib's recipe"
+    ],
+    "outliers": [
+     {
+      "title": "Shorshe Maach Recipe | Fish Mustard Curry | Authentic Bengali recipe",
+      "channel": "The Spice Pan",
+      "views": 187223,
+      "subs": 3220,
+      "ratio": 58.1,
+      "age_days": 2074,
+      "seconds": 303,
+      "tags": [
+       "shorshe maach",
+       "shorshe maach recipe",
+       "shorshe maach recipe in hindi",
+       "shorshe bata maach",
+       "shorshe bata maach ranna",
+       "shorshe diye bata maach"
+      ]
+     },
+     {
+      "title": "Shorshe Bata | সর্ষে বাটা | सरसों पेस्ट | Mustard Paste Recipe | Sorse Bata Recipe | Sarson Paste",
+      "channel": "Paka Kshetra",
+      "views": 22169,
+      "subs": 313,
+      "ratio": 22.2,
+      "age_days": 2251,
+      "seconds": 201,
+      "tags": [
+       "सरसों पेस्ट",
+       "সর্ষে বাটা",
+       "Shorshe Bata",
+       "mustard paste recipe",
+       "Sorse bata",
+       "Shorshe baata"
+      ]
+     },
+     {
+      "title": "Shorshe Katla || Shorshe bata die Katla mach || Katla Fish",
+      "channel": "Spicy Tadka",
+      "views": 28348,
+      "subs": 1920,
+      "ratio": 14.8,
+      "age_days": 2317,
+      "seconds": 211,
+      "tags": [
+       "katla",
+       "shorshe",
+       "mach",
+       "katla recipe",
+       "shorshe recipe",
+       "recipe"
+      ]
+     },
+     {
+      "title": "Sorse Bata | Sorse Diye Bata Mach Recipe | Shorshe Bata Recipe | বাটা মাছের ঝাল",
+      "channel": "Recipe House",
+      "views": 1101842,
+      "subs": 195000,
       "ratio": 5.7,
-      "age_days": 905,
-      "seconds": 1037,
+      "age_days": 2596,
+      "seconds": 186,
       "tags": [
-       "11amazing kitchen tips",
-       "new kitchen tips",
-       "best kitchen tips",
-       "latest kitchen tips",
-       "simple kitchen tips",
-       "unique kitchen tips"
+       "Sorse Bata",
+       "Sorse Diye Bata Mach Recipe",
+       "Shorshe Bata Recipe",
+       "বাটা মাছের ঝাল",
+       "bata fish jhal",
+       "mustard with bata fish"
       ]
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212448,
-      "subs": 39600,
-      "ratio": 30.6,
-      "age_days": 558,
-      "seconds": 764,
+      "title": "এই পদ্ধতিতে সর্ষে বাটলে আর কখনো তেতো লাগবে না | Shorshe Bata Recipe | Mustard Paste Recipe at Home",
+      "channel": "Ranna Banna",
+      "views": 113462,
+      "subs": 32500,
+      "ratio": 3.5,
+      "age_days": 2698,
+      "seconds": 162,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
+       "shorshe bata recipe",
+       "mustard paste recipe",
+       "how to make mustard paste",
+       "how to make sarso paste",
+       "sarson paste recipe",
+       "sarso paste"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "বাটা মাছের ঝাল সব থেকে সহজ পদ্ধতিতে | Bata Macher Recipe Bangla | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 2015783,
+      "subs": 3960000,
+      "ratio": 0.5,
+      "age_days": 376,
+      "seconds": 444,
+      "tags": [
+       "bata macher jhal recipe",
+       "bata macher jhal",
+       "bata fish curry bengali fish recipes",
+       "bengali style fish recipes",
+       "fish recipes in bengali",
+       "traditional bengali fish recipes"
+      ]
+     },
+     {
+      "title": "Sorse Bata | Sorse Diye Bata Mach Recipe | Shorshe Bata Recipe | বাটা মাছের ঝাল",
+      "channel": "Recipe House",
+      "views": 1101842,
+      "subs": 195000,
+      "ratio": 5.7,
+      "age_days": 2596,
+      "seconds": 186,
+      "tags": [
+       "Sorse Bata",
+       "Sorse Diye Bata Mach Recipe",
+       "Shorshe Bata Recipe",
+       "বাটা মাছের ঝাল",
+       "bata fish jhal",
+       "mustard with bata fish"
+      ]
+     },
+     {
+      "title": "সরষে রুই রেসিপি |shorshe rui maach recipe | Rui Macher Shorshe Jhaal | Shorshe Bata Rui",
+      "channel": "Atanur Rannaghar",
+      "views": 698509,
+      "subs": 3960000,
+      "ratio": 0.2,
+      "age_days": 1457,
+      "seconds": 294,
+      "tags": [
+       "bengali shorshe rui recipe",
+       "sorshe rui recipe",
+       "bengali fish curry recipe",
+       "rui maacher sorse jhaal",
+       "rohu fish with mustard paste",
+       "rui macher sorhse bata"
+      ]
+     },
+     {
+      "title": "Machh'er Jhal, shorshe posto diye—Bengali fish curry recipe with mustard & poppy",
+      "channel": "Bong Eats",
+      "views": 339653,
+      "subs": 1650000,
+      "ratio": 0.2,
+      "age_days": 1346,
+      "seconds": 334,
+      "tags": [
+       "macher jhal",
+       "machher jhal",
+       "machher jhaal",
+       "jhal recipe",
+       "bengali fish curry",
+       "shorshe mach"
+      ]
+     },
+     {
+      "title": "Shorshe Maach Recipe | Fish Mustard Curry | Authentic Bengali recipe",
+      "channel": "The Spice Pan",
+      "views": 187223,
+      "subs": 3220,
+      "ratio": 58.1,
+      "age_days": 2074,
+      "seconds": 303,
+      "tags": [
+       "shorshe maach",
+       "shorshe maach recipe",
+       "shorshe maach recipe in hindi",
+       "shorshe bata maach",
+       "shorshe bata maach ranna",
+       "shorshe diye bata maach"
+      ]
+     }
+    ]
+   }
+  },
+  "macher gondho dur korar upay": {
+   "suggest": [
+    {
+     "phrase": "pangas macher gondho dur korar upay",
+     "score": 3.5
+    },
+    {
+     "phrase": "rui macher gondho dur korar upay",
+     "score": 2.67
+    },
+    {
+     "phrase": "machi taranor upay",
+     "score": 2.08
+    },
+    {
+     "phrase": "golay macher kata dhukle ki korbo",
+     "score": 2.0
+    },
+    {
+     "phrase": "chingri macher gondho dur korar upay",
+     "score": 1.8
+    },
+    {
+     "phrase": "shing macher gondho dur korar upay",
+     "score": 1.67
+    },
+    {
+     "phrase": "pocha macher gondho dur korar upay",
+     "score": 1.5
+    },
+    {
+     "phrase": "macher aste gondho dur korar upay",
+     "score": 1.0
+    },
+    {
+     "phrase": "macher dimer gondho dur korar upay",
+     "score": 1.0
+    },
+    {
+     "phrase": "mukhe durgondho dur korar upay",
+     "score": 0.54
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 195,
+    "share_shorts": 0.07,
+    "share_questions": 0.07,
+    "median_title_chars": 78,
+    "recurring_words": [
+     "fish",
+     "remove",
+     "smell",
+     "gondho"
+    ],
+    "common_tags": [
+     "#ds kitchen",
+     "মাছ ধোয়ার পদ্ধতি",
+     "মাছের গন্ধ",
+     "lifestyle of rima",
+     "lifestyle vlog",
+     "fish",
+     "ঘর থেকে সহজে মাছের আঁশটে গন্ধ দূর করার টিপস",
+     "সহজে মাছের আঁশটে গন্ধ দূর করার টিপস"
+    ],
+    "outliers": [
+     {
+      "title": "চাষের মাছের দুর্গন্ধ দূর করার দারুন উপায়|how to clean fish#fishcleaning",
+      "channel": "karachitee in Manikganj 🇧🇩",
+      "views": 6656,
+      "subs": 357,
+      "ratio": 6.7,
+      "age_days": 1843,
+      "seconds": 196,
+      "tags": []
+     },
+     {
+      "title": "ফ্রোজেন মাছের আশটে গন্ধ দূর করুন ঘরোয়া পদ্ধতিতে ||best useful  kitchen tips",
+      "channel": "easy tips & tricks  by lubna",
+      "views": 7363,
+      "subs": 1140,
+      "ratio": 6.5,
+      "age_days": 1486,
+      "seconds": 301,
+      "tags": []
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "চাষের মাছে গন্ধ হয় কেন, কী করলে গন্ধ থাকবে না? | BBC Bangla",
+      "channel": "BBC News বাংলা",
+      "views": 90344,
+      "subs": 6630000,
+      "ratio": 0.0,
+      "age_days": 123,
+      "seconds": 219,
+      "tags": [
+       "bbc news bangla",
+       "bbc news",
+       "bbc bangla",
+       "trending",
+       "bbc probaho",
+       "bangladesh"
+      ]
+     },
+     {
+      "title": "মাছের আঁশটে গন্ধ দূর করার সহজ উপায় | মাছ পরিষ্কার করার কৌশল | How to Remove Fishy Smell",
+      "channel": "The Foodie 2.0",
+      "views": 34540,
+      "subs": 17800,
+      "ratio": 1.9,
+      "age_days": 2003,
+      "seconds": 75,
+      "tags": [
+       "মাছ পরিস্কারের পদ্ধতি",
+       "মাছ ধোয়ার সঠিক পদ্ধতি",
+       "মাছ ধোয়ার পদ্ধতি",
+       "মাছের গন্ধ দূর করার পদ্ধতি",
+       "মাছের গন্ধ দূর করবার উপায়",
+       "মাছের গন্ধ"
+      ]
+     },
+     {
+      "title": "পাঙ্গাস মাছের গন্ধ দূর করার জাদু করি টিপস।",
+      "channel": "Bangladeshi Vlogger Rasheda",
+      "views": 29022,
+      "subs": 39400,
+      "ratio": 0.7,
+      "age_days": 1472,
+      "seconds": 67,
+      "tags": []
+     },
+     {
+      "title": "মাছের আঁশটে দুর্গন্ধ দূর করার কয়েকটি সহজ উপায় | রাতে মাছ নিয়ে আসলে ৫ মিনিটে পরিস্কার করার টিপস্ |",
+      "channel": "Satkhira Blogger Riktha's Kitchen",
+      "views": 9833,
+      "subs": 24400,
+      "ratio": 0.4,
+      "age_days": 1273,
+      "seconds": 495,
+      "tags": []
+     },
+     {
+      "title": "ফ্রোজেন মাছের আশটে গন্ধ দূর করুন ঘরোয়া পদ্ধতিতে ||best useful  kitchen tips",
+      "channel": "easy tips & tricks  by lubna",
+      "views": 7363,
+      "subs": 1140,
+      "ratio": 6.5,
+      "age_days": 1486,
+      "seconds": 301,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "mosla tips bangla": {
+   "suggest": [
+    {
+     "phrase": "bengali health tips",
+     "score": 1.25
+    },
+    {
+     "phrase": "health tips bangla",
+     "score": 0.5
+    },
+    {
+     "phrase": "bangla health tips",
+     "score": 0.5
+    },
+    {
+     "phrase": "bangla health tips 4u",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 434,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 91,
+    "recurring_words": [
+     "masala",
+     "recipe",
+     "garam",
+     "bengali",
+     "powder",
+     "bangla",
+     "atanur",
+     "rannaghar",
+     "jhal",
+     "muri"
+    ],
+    "common_tags": [
+     "recipe",
+     "jhal muri masala recipe",
+     "jhal muri recipe"
+    ],
+    "outliers": [
+     {
+      "title": "ঘরে তৈরি স্পেশাল গরম মসলা গুড়া। garam masala powder || special garam masala powder recipe.",
+      "channel": "Sanjida's Cook",
+      "views": 165474,
+      "subs": 2720,
+      "ratio": 60.8,
+      "age_days": 1217,
+      "seconds": 208,
+      "tags": []
+     },
+     {
+      "title": "মামাদের গোপন ঝাল মুড়ির মসলা রেসিপি | Jhal Muri Masala Recipe | Jhal Muri Recipe",
+      "channel": "আসুন দেখি রান্না শিখি",
+      "views": 5753803,
+      "subs": 218000,
+      "ratio": 26.4,
+      "age_days": 955,
+      "seconds": 434,
+      "tags": [
+       "ঝাল মুড়ির মসলা রেসিপি",
+       "jhal muri masala recipe",
+       "jhal muri recipe",
+       "bangladeshi jhal muri",
+       "jhal muri mosla banano",
+       "jhal murir masala bangla recipe"
+      ]
+     },
+     {
+      "title": "স্কুল গেটের মামাদের গোপন ঝালমুড়ি মসলা রেসিপি⁉️Jhal muri masala recipe/ Jhal muri recipe/ iftar item",
+      "channel": "It's Tonnir Pakshala ",
+      "views": 2882710,
+      "subs": 300000,
+      "ratio": 9.6,
+      "age_days": 303,
+      "seconds": 425,
+      "tags": [
+       "Jhal muri masala recipe",
+       "মুড়ির মসলা রেসিপি",
+       "jhal muri recipe",
+       "ঝাল মুড়ি রেসিপি",
+       "jhal muri masala",
+       "মুড়ির মশলা"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "মামাদের গোপন ঝাল মুড়ির মসলা রেসিপি | Jhal Muri Masala Recipe | Jhal Muri Recipe",
+      "channel": "আসুন দেখি রান্না শিখি",
+      "views": 5753803,
+      "subs": 218000,
+      "ratio": 26.4,
+      "age_days": 955,
+      "seconds": 434,
+      "tags": [
+       "ঝাল মুড়ির মসলা রেসিপি",
+       "jhal muri masala recipe",
+       "jhal muri recipe",
+       "bangladeshi jhal muri",
+       "jhal muri mosla banano",
+       "jhal murir masala bangla recipe"
+      ]
+     },
+     {
+      "title": "অনুষ্ঠান বাড়ির মতো চানা মাসালা রেসিপি সহজ পদ্ধতিতে | Chana masala recipe Bangla | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 4507429,
+      "subs": 3960000,
+      "ratio": 1.1,
+      "age_days": 778,
+      "seconds": 519,
+      "tags": [
+       "chana masala recipe",
+       "chana masala",
+       "chana masala recipe bengali style",
+       "bengali recipe",
+       "চানা মশলা রেসিপি",
+       "চানা মশলা"
+      ]
+     },
+     {
+      "title": "মশলা ধোসা রেসিপি সাথে দুরকম চাটনি রেসিপি | Masala dosa | Dosa recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 3531734,
+      "subs": 3960000,
+      "ratio": 0.9,
+      "age_days": 1116,
+      "seconds": 811,
+      "tags": [
+       "masala dosa recipe",
+       "how to make dosa",
+       "south indian food recipe in bengali",
+       "south indian recipes bangla",
+       "masala dosa recipe video",
+       "dosa recipe in bengali"
+      ]
+     },
+     {
+      "title": "স্কুল গেটের মামাদের গোপন ঝালমুড়ি মসলা রেসিপি⁉️Jhal muri masala recipe/ Jhal muri recipe/ iftar item",
+      "channel": "It's Tonnir Pakshala ",
+      "views": 2882710,
+      "subs": 300000,
+      "ratio": 9.6,
+      "age_days": 303,
+      "seconds": 425,
+      "tags": [
+       "Jhal muri masala recipe",
+       "মুড়ির মসলা রেসিপি",
+       "jhal muri recipe",
+       "ঝাল মুড়ি রেসিপি",
+       "jhal muri masala",
+       "মুড়ির মশলা"
+      ]
+     },
+     {
+      "title": "চিকেন মাসালা সহজ পদ্ধতিতে | Chicken masala recipe bangla | chicken masala fry recipe bangla",
+      "channel": "Atanur Rannaghar",
+      "views": 2844590,
+      "subs": 3960000,
+      "ratio": 0.7,
+      "age_days": 1403,
+      "seconds": 476,
+      "tags": [
+       "চিকেন মাসালা",
+       "masala chicken",
+       "chicken masala bengali style",
+       "masala murgh",
+       "indian chicken masala",
+       "chicken masala"
       ]
      }
     ]
