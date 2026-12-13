@@ -72,14 +72,11 @@ The recipe Short carries a validated `recipe` block (rule 44).
 Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The closing request (rule 8) is spoken in Bengali inside the last clip. The validator accepts 4-7 shots for a `clips_only` drama.
 
 ## 5. The hacks and recipes
-- **Hack days (5 a week):** apply `shorts/VILLAGE_HACKS_TASK.md` "Unique hacks that teach" in full:
-  - not the usual tips, and checked against the top search results;
-  - a sourced why;
-  - what it saves;
-  - a visible change;
-  - rescue hacks are preferred;
-  - two sources, with statuses in `notes`.
-  - Never repeat a hack used on either channel (check both "used" tables).
+- **Hacks: the SAME 5 hacks as the day's Hindi Cooking Hacks Short, in Bengali** (owner, 13 Dec 2026: "don't invent hacks for Bengali separately; use the same hacks, only the language will be Bengali").
+  - Research nothing new for this Short: take the 5 hacks, their order, their "why", what each saves and their sources and statuses from the day's rule-47 job (`shorts/VILLAGE_HACKS_TASK.md`), and copy the statuses into this job's `notes`.
+  - Translate the narration into simple spoken Kolkata Bengali (at most 18 words per clip). Keep the meaning; never add a new claim.
+  - Only the language and the look differ: Bengali voice and captions, this channel's hands-only banner look and its own pictures (never reuse the Hindi clips).
+  - The Hindi Short's "never repeat" check covers both channels; record the hacks in this file's "Used" table as "same as Hindi <date>".
 - **Recipe days (2 a week, for example Wednesday and Sunday):** a traditional or new Bengali dish, in season. The job carries a validated `recipe` block (rule 44: exact quantities, heat, minutes) and shows the quantities in the narration. Recipes are never repeated, including ones made earlier by the stopped Village Kitchen series (`data/videoexpress/history.json`).
 - **Safety (rule 4):** never health remedies, medicine, chemicals, gas or electricity tricks, or anything unsafe for children to copy.
 
@@ -96,7 +93,8 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 
 ## 7. Daily run (from 13 Dec 2026): 2 Shorts
 1. **Research:**
-   - 5 NEW hacks (two sources each, a sourced "why", never in either "used" table, safe) and 1 NEW seasonal Bengali recipe (quantities from search snippets or opened pages; statuses in `notes`).
+   - Hacks: research NOTHING new. Use the day's Hindi Cooking Hacks Short's 5 hacks (same order, same "why", same sources and statuses), translated into Bengali (section 5). Write the Hindi job first.
+   - 1 NEW seasonal Bengali recipe (quantities from search snippets or opened pages; statuses in `notes`).
    - Dispatch `seo-research.yml` with hl=bn gl=IN on Banglish seeds (e.g. "kitchen tips bangla", "<dish> recipe bangla").
 2. **Jobs** (copy `jobs/rupkotha/hacks5.json` and `jobs/rupkotha/kochuri10.json` for structure only):
    - Clips are 10 s (`seconds` 10). Narration is at most 18 Bengali words per clip, so the clip always outlasts the narration and nothing freezes.
@@ -113,8 +111,9 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
    - Dispatch `upload-url.yml` on main with `yt_channel` account2, `video_url` set to the Videosly downloadUrl, and `meta_json` {title, description, tags, lang "bn", privacy "public", topic}.
    - YouTube schedules it at the channel's next free slot, with the AI label.
    - Read the `video_id` and the `release` time from the log.
+   - Dispatch the second Short only after the first upload run has finished: a dispatched run uses the commit that was on main when it was dispatched, so two runs dispatched together pick the same slot (this happened on 13 Dec 2026).
    - Never commit an MP4.
-6. **Record:** add the day's 5 hacks and the recipe to the "Used" table in the run summary.
+6. **Record:** add the day's 5 hacks ("same as Hindi <date>") and the recipe to the "Used" table in the run summary.
 
 ## Used (never repeat)
 | Date | Video | Hack or recipe |
