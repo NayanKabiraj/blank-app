@@ -369,8 +369,8 @@ def thumbs(doc: dict, folder: Path) -> list[Path]:
         ass = folder / f"thumb_{t['id']}.ass"
         ass.write_text("\n".join(["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1280", "PlayResY: 720", "", "[V4+ Styles]",
             "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-            f"Style: big,Noto Serif Devanagari,150,&H0000D7FF,&H00FFFFFF,&H00101010,&HA0000000,1,0,0,0,100,100,0,0,1,9,7,{align},{x},{x},70,1",
-            f"Style: small,Noto Serif Devanagari,64,&H00F0FAFF,&H00FFFFFF,&H00101010,&HA0000000,1,0,0,0,100,100,0,0,1,6,5,{align},{x},{x},250,1",
+            f"Style: big,Noto Serif Devanagari,190,&H0000D7FF,&H00FFFFFF,&H00101010,&HA0000000,1,0,0,0,100,100,0,0,1,9,7,{align},{x},{x},70,1",
+            f"Style: small,Noto Serif Devanagari,76,&H00F0FAFF,&H00FFFFFF,&H00101010,&HA0000000,1,0,0,0,100,100,0,0,1,6,5,{align},{x},{x},240,1",
             f"Style: box,Noto Sans Devanagari,46,&H00FFFFFF,&H00FFFFFF,&H001C1CB0,&H00000000,1,0,0,0,100,100,0,0,3,12,0,{align - 6 if align > 6 else 2},{x},{x},50,1",
             "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
             f"Dialogue: 0,0:00:00.00,0:00:05.00,big,,0,0,0,,{t['main']}",
