@@ -8,6 +8,10 @@ on:
         description: "path of the film.json, e.g. jobs/rupkotha-doc/2026-12-13-biryani-aloo/film.json"
         type: string
         required: true
+      film_ref:
+        description: "branch that holds the film job folder (empty = the folder is on main); the run itself stays on main"
+        type: string
+        default: ""
       yt_channel:
         description: "channel key (account2 = Rupkothar Rannaghor)"
         type: string
@@ -33,6 +37,7 @@ jobs:
       YT_SCHEDULE: ${{ vars.YT_SCHEDULE || 'waking' }}
       IN_FILM: ${{ inputs.film }}
       IN_CHANNEL: ${{ inputs.yt_channel }}
+      IN_REF: ${{ inputs.film_ref }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,6 +45,12 @@ jobs:
           python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core
       - run: pip install -q -r shorts/requirements.txt
+      - name: Take the film job folder from its branch (scheduled runs keep it off main, rule 7)
+        if: inputs.film_ref != ''
+        run: |
+          git fetch -q --depth 1 origin "$IN_REF"
+          git checkout FETCH_HEAD -- "$(dirname "$IN_FILM")"
+          git reset -q
       - name: Check the film job
         run: python -m shorts.docfilm check "$IN_FILM"
       - name: Build (1080p, stretched clips, pan/zoom, crossfades, labels, end screen)
