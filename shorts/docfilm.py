@@ -11,6 +11,7 @@ The pictures are VideoExpress image-to-video clips (clips_only jobs, 16:9, 10 s 
     python -m shorts.docfilm check   jobs/rupkotha-doc/<film>/film.json
     python -m shorts.docfilm build   jobs/rupkotha-doc/<film>/film.json out.mp4
     python -m shorts.docfilm publish jobs/rupkotha-doc/<film>/film.json out.mp4 [channel]
+    python -m shorts.docfilm thumbnail jobs/rupkotha-doc/<film>/film.json <video_id> [channel]   (set it later, e.g. after channel verification)
 
 film.json: {"title", "description", "tags": [5-8], "lang", "privacy", "topic", "narration": [Videosly mp4 links in order],
 "durations": [seconds per line], "beats": [{"clip": url, "text": line, "chapter": str|null, "label": str|null}],
@@ -216,7 +217,7 @@ def publish(film: dict, video: Path, channel: str = "account2", film_dir: Path |
 
 
 def main(argv: list[str]) -> int:
-    if len(argv) < 2 or argv[0] not in ("check", "build", "publish"):
+    if len(argv) < 2 or argv[0] not in ("check", "build", "publish", "thumbnail"):
         print(__doc__)
         return 2
     path = Path(argv[1])
@@ -230,6 +231,14 @@ def main(argv: list[str]) -> int:
         out = build(film, argv[2])
         print(json.dumps(qa(out)))
         return 0
+    if argv[0] == "thumbnail":
+        from googleapiclient.discovery import build as gbuild
+        from . import upload, ytauth
+        creds = ytauth.credentials(film.get("lang", "bn"), upload.SCOPES, argv[3] if len(argv) > 3 else "account2")
+        yt = gbuild("youtube", "v3", credentials=creds, cache_discovery=False)
+        ok = upload.set_thumbnail(yt, argv[2], path.parent / film["thumbnail"])
+        print(json.dumps({"video_id": argv[2], "thumbnail_set": ok}))
+        return 0 if ok else 1
     print(json.dumps(publish(film, Path(argv[2]), argv[3] if len(argv) > 3 else "account2", path.parent), ensure_ascii=False))
     return 0
 
