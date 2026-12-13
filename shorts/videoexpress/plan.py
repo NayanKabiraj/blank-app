@@ -240,6 +240,8 @@ def validate(job: dict) -> list[str]:
         if voice == "site" and dialogue_words(fvp) > MAX_DIALOGUE_WORDS:
             out.append(f"{w}: video_prompt plus narration has {dialogue_words(fvp)} spoken words, at most {MAX_DIALOGUE_WORDS} per 10 s clip")
         nw = words(sc.get("narration") or "")
+        if job.get("language") not in (None, "en"):
+            nw = len((sc.get("narration") or "").split())       # \w splits Bengali and Devanagari words at their vowel signs: count spoken words by spaces
         if job.get("clips_only") and sc.get("narration") is not None and not 20 <= nw <= 30:
             out.append(f"{w}: narration has {nw} words; the Videosly narrator fits about 29 words into a 10 s clip: write 20-30 words")
         elif voice == "own" and not job.get("clips_only") and sc.get("narration") is not None and not 12 <= nw <= 19:
@@ -277,8 +279,8 @@ def validate(job: dict) -> list[str]:
                     out.append(f"scene {i}: the `style` sentence must appear word for word in the image prompt and the video prompt")
         if not any(sc.get("chapter") for sc in scenes):
             out.append("a documentary needs chapters: set `chapter` on the first scene of each chapter")
-        if job.get("channel") not in (None, "main"):
-            out.append("documentaries go to the main channel (CuriousLoop): set channel to main")
+        if job.get("channel") not in (None, "main", "rupkotha"):
+            out.append("documentaries go to the main channel (CuriousLoop) or, for Bengali food history, rupkotha: set channel to main or rupkotha")
         rs = job.get("research") or {}
         if not (rs.get("lesson") or "").strip() or not rs.get("claims"):
             out.append("a documentary needs research.lesson and research.claims (rule 4: statuses and sources)")
