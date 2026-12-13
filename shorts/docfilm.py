@@ -1,0 +1,238 @@
+"""Long-form documentaries for Rupkothar Rannaghor (owner, 13 Dec 2026: Bengali food-history films, 8-10 min, two a week).
+
+The pictures are VideoExpress image-to-video clips (clips_only jobs, 16:9, 10 s each) and the narrator is Videosly
+(one line per scene, so its scene list gives every line's exact length). This module cuts the film itself:
+
+- every clip is stretched to its line so it never holds a frozen frame (owner: "clips get stuck before the next one");
+- every shot gets a visible push-in, pull-out or pan (owner: "I don't see the pan/zoom effect");
+- 0.6 s crossfades centred on each new line, Bengali labels and a title card (libass, so the script is shaped correctly);
+- a 20 s end screen with room for YouTube's end cards, chapters from the exact line starts.
+
+    python -m shorts.docfilm check   jobs/rupkotha-doc/<film>/film.json
+    python -m shorts.docfilm build   jobs/rupkotha-doc/<film>/film.json out.mp4
+    python -m shorts.docfilm publish jobs/rupkotha-doc/<film>/film.json out.mp4 [channel]
+
+film.json: {"title", "description", "tags": [5-8], "lang", "privacy", "topic", "narration": [Videosly mp4 links in order],
+"durations": [seconds per line], "beats": [{"clip": url, "text": line, "chapter": str|null, "label": str|null}],
+"title_card": str, "end": {"clip": url, "channel": str, "line": str}, "thumbnail": "thumbnail.jpg", "sources": [str]}
+No video is committed (rule 41): the film is built on the runner and uploaded from there.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+from types import SimpleNamespace
+
+T = 0.6                       # crossfade
+END = 20.0                    # end screen
+W, H, FPS = 1920, 1080, 30
+CLIP_PREFIX = "https://raw.githubusercontent.com/NayanKabiraj/blank-app/videoexpress-out/"
+VOICE_PREFIX = "https://assets.videosly.ai/"
+HISTORY = Path("data/docfilm/history.json")
+STYLES = [
+    "Style: navy,Noto Serif Bengali,38,&H00FFFFFF,&H00FFFFFF,&H00602A1B,&H80000000,1,0,0,0,100,100,0,0,3,10,2,8,30,30,40,1",
+    "Style: red,Noto Serif Bengali,38,&H00FFFFFF,&H00FFFFFF,&H00202090,&H80000000,1,0,0,0,100,100,0,0,3,10,2,8,30,30,40,1",
+    "Style: title,Noto Serif Bengali,60,&H0000D7FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,3,2,40,40,80,1",
+    "Style: ch,Noto Serif Bengali,64,&H0000D7FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,3,8,40,40,60,1",
+    "Style: sub,Noto Sans Bengali,40,&H00FFFFFF,&H00FFFFFF,&H001C1CD8,&H00000000,1,0,0,0,100,100,0,0,3,10,0,8,40,40,160,1",
+]
+
+
+def load(path) -> dict:
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def check(film: dict) -> list[str]:
+    out = []
+    for k in ("title", "description", "narration", "durations", "beats", "title_card", "end"):
+        if not film.get(k):
+            out.append(f"{k} is required")
+    if out:
+        return out
+    if not 5 <= len(film.get("tags") or []) <= 8:
+        out.append("5-8 tags (rule 12)")
+    if len(film["title"]) > 100:
+        out.append("title is over 100 characters")
+    if film.get("privacy", "public") not in ("public", "private"):
+        out.append("privacy must be public or private")
+    if len(film["durations"]) != len(film["beats"]):
+        out.append(f"{len(film['durations'])} durations for {len(film['beats'])} beats")
+    if any(not 2 <= d <= 15 for d in film["durations"]):
+        out.append("every line lasts 2-15 s (a clip is 10 s; longer lines need splitting)")
+    for u in film["narration"]:
+        if not (u.startswith(VOICE_PREFIX) and u.endswith(".mp4")):
+            out.append(f"narration must be a Videosly mp4 link: {u}")
+    for i, b in enumerate(film["beats"], 1):
+        if not str(b.get("clip", "")).startswith(CLIP_PREFIX):
+            out.append(f"beat {i}: clip must be a videoexpress-out link")
+        if not (b.get("text") or "").strip():
+            out.append(f"beat {i}: text (the narration line) is required")
+    if not str(film["end"].get("clip", "")).startswith(CLIP_PREFIX):
+        out.append("end.clip must be a videoexpress-out link")
+    chapters = chapter_lines(film)
+    if len(chapters) < 3 or not chapters[0].startswith("0:00 "):
+        out.append("at least 3 chapters, the first on beat 1 (YouTube shows chapters only then)")
+    return out
+
+
+def starts(film: dict) -> list[float]:
+    d = film["durations"]
+    return [round(sum(d[:i]), 3) for i in range(len(d))]
+
+
+def chapter_lines(film: dict) -> list[str]:
+    S, out = starts(film), []
+    for i, b in enumerate(film["beats"]):
+        if b.get("chapter"):
+            t = int(S[i])
+            out.append(f"{t // 60}:{t % 60:02d} {b['chapter']}")
+    return out
+
+
+def description(film: dict) -> str:
+    parts = [film["description"].strip(), "অধ্যায়:\n" + "\n".join(chapter_lines(film))]
+    if film.get("sources"):
+        parts.append("তথ্যসূত্র: " + "; ".join(film["sources"]))
+    parts.append("ভয়েসওভারে এআই কণ্ঠ এবং এআই-তে তৈরি ছবি ব্যবহার করা হয়েছে।")
+    return "\n\n".join(parts)[:4900]
+
+
+def _ts(x: float) -> str:
+    h, x = divmod(x, 3600)
+    m, s = divmod(x, 60)
+    return f"{int(h)}:{int(m):02d}:{s:05.2f}"
+
+
+def _ass(events: list[str]) -> str:
+    head = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1280", "PlayResY: 720", "", "[V4+ Styles]",
+            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+            *STYLES, "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    return "\n".join(head + events) + "\n"
+
+
+def motion(i: int, L: float) -> str:
+    """zoompan on a 1.5x upscale (smooth): push-in, pull-out, pan right, pan left in turn."""
+    n = max(int(L * FPS), 1)
+    z0, z1 = [(1.0, 1.18), (1.18, 1.0), (1.14, 1.14), (1.14, 1.14)][i % 4]
+    cx, cy = "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
+    if i % 4 == 2:
+        cx = f"(iw-iw/zoom)*on/{n}"
+    if i % 4 == 3:
+        cx = f"(iw-iw/zoom)*(1-on/{n})"
+    return f"zoompan=z='{z0}+({z1}-{z0})*on/{n}':x='{cx}':y='{cy}':d=1:s={W}x{H}:fps={FPS}"
+
+
+def _ff(*args):
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", *map(str, args)])
+
+
+def segment(i: int, url: str, L: float, out: Path) -> Path:
+    f = max(1.0, L / 9.9)                       # slow the clip just enough that it lasts the whole line
+    vf = (f"setpts=PTS*{f:.4f},fps={FPS},scale={W * 3 // 2}:{H * 3 // 2},{motion(i, L)},"
+          f"trim=duration={L:.3f},setpts=PTS-STARTPTS,format=yuv420p")
+    _ff("-i", url, "-an", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", out)
+    return out
+
+
+def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
+    problems = check(film)
+    if problems:
+        raise ValueError("; ".join(problems))
+    work = Path(work or tempfile.mkdtemp(prefix="docfilm_"))
+    work.mkdir(parents=True, exist_ok=True)
+    d, S, beats = film["durations"], starts(film), film["beats"]
+    total = sum(d)
+    segs = []
+    for i, b in enumerate(beats):
+        L = d[i] + (T / 2 if i == 0 else T * 1.5 if i == len(d) - 1 else T)
+        segs.append(segment(i, b["clip"], L, work / f"s{i:02d}.mp4"))
+        print(f"segment {i + 1}/{len(beats)}", flush=True)
+    end = film["end"]
+    (work / "end.ass").write_text(_ass([
+        f"Dialogue: 0,{_ts(0.4)},{_ts(END)},ch,,0,0,0,,{{\\fad(500,0)}}{end.get('channel', '')}",
+        f"Dialogue: 0,{_ts(0.9)},{_ts(END)},sub,,0,0,0,,{{\\fad(500,0)}}{end.get('line', '')}"]), encoding="utf-8")
+    vf = (f"setpts=PTS*2.1,fps={FPS},scale={W * 3 // 2}:{H * 3 // 2},zoompan=z='1.05+0.08*on/{int(END * FPS)}':"
+          f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},boxblur=6:1,eq=brightness=-0.12,"
+          f"trim=duration={END},setpts=PTS-STARTPTS,ass={work / 'end.ass'},format=yuv420p")
+    _ff("-i", end["clip"], "-an", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", work / "end.mp4")
+    segs.append(work / "end.mp4")
+    events, k = [f"Dialogue: 0,{_ts(0.3)},{_ts(4.8)},title,,0,0,0,,{{\\fad(300,400)}}{film['title_card']}"], 0
+    for i, b in enumerate(beats):
+        if b.get("label") and i > 0:
+            t = S[i] + 0.5
+            events.append(f"Dialogue: 0,{_ts(t)},{_ts(t + 4.0)},{['navy', 'red'][k % 2]},,0,0,0,,{{\\fad(350,350)}}{b['label']}")
+            k += 1
+    (work / "labels.ass").write_text(_ass(events), encoding="utf-8")
+    voice = work / "voice.wav"
+    parts = []
+    for j, u in enumerate(film["narration"]):
+        p = work / f"v{j}.wav"
+        _ff("-i", u, "-vn", "-ac", "2", "-ar", "48000", "-c:a", "pcm_s16le", p)
+        parts.append(p)
+    _ff(*sum((["-i", p] for p in parts), []), "-filter_complex", "".join(f"[{j}:a]" for j in range(len(parts))) + f"concat=n={len(parts)}:v=0:a=1",
+        "-c:a", "pcm_s16le", voice)
+    got = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(voice)]))
+    if abs(got - total) > 1.5:
+        raise ValueError(f"the narration lasts {got:.1f} s but the line durations add up to {total:.1f} s: re-read the Videosly scene list")
+    fc, prev = [], "[0:v]"
+    for i in range(1, len(segs)):
+        off = S[i] - T / 2 if i < len(d) else total + T / 2
+        fc.append(f"{prev}[{i}:v]xfade=transition=fade:duration={T}:offset={off:.3f}[x{i}]")
+        prev = f"[x{i}]"
+    fc += [f"{prev}ass={work / 'labels.ass'}[vo]", f"[{len(segs)}:a]loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]"]
+    _ff(*sum((["-i", s] for s in segs), []), "-i", voice, "-filter_complex", ";".join(fc), "-map", "[vo]", "-map", "[ao]",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+        "-t", f"{total + END:.2f}", out)
+    return Path(out)
+
+
+def qa(video: Path) -> dict:
+    """Frozen stretches (>= 0.5 s) and loudness of the finished film."""
+    log = subprocess.run(["ffmpeg", "-v", "info", "-i", str(video), "-vf", "scale=320:-1,freezedetect=n=0.001:d=0.5", "-af", "volumedetect",
+                          "-f", "null", "-"], capture_output=True, text=True).stderr
+    freezes = [ln.split("freeze_start: ")[1].strip() for ln in log.splitlines() if "freeze_start" in ln]
+    mean = next((ln.split("mean_volume: ")[1] for ln in log.splitlines() if "mean_volume" in ln), "?")
+    return {"freezes": freezes, "mean_volume": mean}
+
+
+def publish(film: dict, video: Path, channel: str = "account2", film_dir: Path | None = None) -> dict:
+    from . import schedule, upload
+    privacy = film.get("privacy", "public")
+    slot = schedule.publish_at(privacy, channel)
+    script = SimpleNamespace(title=film["title"], description=film["description"], tags=list(film["tags"]))
+    thumb = (film_dir / film["thumbnail"]) if film_dir and film.get("thumbnail") else None
+    vid = upload.upload(Path(video), script, film.get("lang", "bn"), short=False, description=description(film),
+                        privacy=privacy, thumbnail=thumb, synthetic=True, channel=channel)
+    res = {"video_id": vid, "url": f"https://youtube.com/watch?v={vid}", "channel": channel, "release": slot.isoformat() if slot else None}
+    HISTORY.parent.mkdir(parents=True, exist_ok=True)
+    hist = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else []
+    hist.append({"date": dt.date.today().isoformat(), "topic": film.get("topic", ""), "title": film["title"], **res})
+    HISTORY.write_text(json.dumps(hist, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return res
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) < 2 or argv[0] not in ("check", "build", "publish"):
+        print(__doc__)
+        return 2
+    path = Path(argv[1])
+    film = load(path)
+    if argv[0] == "check":
+        problems = check(film)
+        print("\n".join(f"PROBLEM: {p}" for p in problems) or f"FILM OK: {len(film['beats'])} lines, {sum(film['durations']) + END:.0f} s with the end screen")
+        print("\n".join(chapter_lines(film)))
+        return 1 if problems else 0
+    if argv[0] == "build":
+        out = build(film, argv[2])
+        print(json.dumps(qa(out)))
+        return 0
+    print(json.dumps(publish(film, Path(argv[2]), argv[3] if len(argv) > 3 else "account2", path.parent), ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

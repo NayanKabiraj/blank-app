@@ -1,0 +1,292 @@
+{
+ "title": "Rupkotha doc biryani potato part B",
+ "kind": "documentary",
+ "channel": "rupkotha",
+ "ratio": "16:9",
+ "length": 300,
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "music": false,
+ "ambient": true,
+ "style": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+ "notes": "Bengali food-history documentary sample (owner, 13 Dec 2026: image-to-video in VideoExpress, 8-10 min). Facts from Wikipedia pages opened 13 Dec 2026: Kolkata biryani, Wajid Ali Shah, Garden Reach (Metiabruz), Oudh State, History of the potato, Biryani; one encyclopedic source each = PARTIALLY VERIFIED. Both potato origin accounts told as accounts. No real person's face shown. Not copied from the reference video.",
+ "upload": {
+  "title": "কলকাতার বিরিয়ানিতে আলু কেন? নবাবের নির্বাসনের গল্প #kolkatabiryani #biryanihistory",
+  "description": "Kolkata biryani history documentary in Bengali.",
+  "tags": [
+   "kolkata biryani history",
+   "kolkata biryani aloo",
+   "wajid ali shah",
+   "metiabruz",
+   "biryani history in bengali",
+   "awadhi biryani"
+  ]
+ },
+ "research": {
+  "lesson": "Kolkata biryani was born in the mid-1800s in the exiled kitchen of Wajid Ali Shah at Metiabruz; why it has a potato is told in two accounts, neither proven.",
+  "claims": [
+   {
+    "text": "Oudh annexed by the East India Company in February 1856 on grounds of alleged misrule; Wajid Ali Shah deposed",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wajid_Ali_Shah",
+     "https://en.wikipedia.org/wiki/Oudh_State"
+    ]
+   },
+   {
+    "text": "He landed at Bichali Ghat near Metiabruz on 13 May 1856 and died in Calcutta on 1 September 1887",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wajid_Ali_Shah"
+    ]
+   },
+   {
+    "text": "Kolkata biryani arose in his Metiabruz kitchen in the 1850s-60s; potato explained either by cost cutting or as an exotic experiment",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kolkata_biryani",
+     "https://en.wikipedia.org/wiki/Garden_Reach"
+    ]
+   },
+   {
+    "text": "Potatoes mentioned in Surat gardens in a 1675 travel record; British traders introduced potatoes to Bengal; cultivated in northern hill areas by the end of the 18th century",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_the_potato"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide shot at dusk from a hill across a dry plain: columns of smoke rising from a distant town, horsemen galloping along a road in the middle ground kicking up dust, and a line of soldiers running towards walls, all small and far away. The place is the dusty plains of northern India in 1857, with mud-walled villages, scattered trees and long dirt roads. The light is dramatic red and orange sunset light from the right under dark clouds. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot pans slowly across the plain. Initially the horsemen gallop along the road. A moment later smoke rises higher from the town. Then the light turns deeper red. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only distant hooves, wind and far-off drums are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "পরের বছর, আঠারোশো সাতান্ন সালে, উত্তর ভারত জুড়ে কোম্পানির বিরুদ্ধে বিরাট বিদ্রোহ ছড়িয়ে পড়ল। সিপাহি থেকে সাধারণ মানুষ, নানা শহরে শুরু হল লড়াই।",
+   "seconds": 10,
+   "chapter": "১৮৫৭ আর ফোর্ট উইলিয়াম",
+   "label": "১৮৫৭",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. An over-the-shoulder view from behind a woman in a rich veil and long robes standing beside a young boy in a jewelled cap at a palace parapet, both looking down at a courtyard where armed men in turbans gather in rows with plain cloth banners. The place is Lucknow in northern India in the 1850s, with cream and gold palaces, onion domes, arched gateways and wide formal gardens. The light is warm golden late-afternoon light from the left. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The over-the-shoulder holds behind the two figures. Initially the men in the courtyard raise their banners. A moment later the woman rests a hand on the boy's shoulder. Then the banners ripple in the wind. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a crowd below and flapping cloth are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "লখনউয়ে নবাবের স্ত্রী বেগম হজরত মহল তাঁদের ছেলে বিরজিস কদরকে আওধের শাসক ঘোষণা করলেন। আর ছেলের হয়ে নিজেই রাজ্য চালালেন, লড়লেন ইংরেজদের বিরুদ্ধে।",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide shot down a long stone corridor to a heavy iron-barred door standing open, a red-coated guard with a musket in profile beside it, and through the door a stout figure in a white robe sitting on a wooden bench with his back to the camera. The place is Fort William in Calcutta in 1857, with thick red brick walls, iron-barred windows and long stone corridors. The light is a single hard beam of pale light from a small high barred window. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot moves slowly down the corridor. Initially the guard turns his head. A moment later the iron door swings slowly half shut. Then the beam of light shifts on the floor. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only footsteps on stone and a turning key are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "আর এদিকে কলকাতায়, বিদ্রোহের ভয়ে, ইংরেজরা নবাব ওয়াজিদ আলি শাহকে তাঁর প্রধানমন্ত্রী সহ বন্দি করে রাখল ফোর্ট উইলিয়ামের পুরু দেওয়ালের ভিতরে।",
+   "seconds": 10,
+   "label": "ফোর্ট উইলিয়াম",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A high-angle wide view from a lawn of a stout royal figure in a white robe walking slowly away from the camera along a garden path lined with palm trees towards a white house with a long veranda, a servant holding a parasol over him. The place is Metiabruz on the Hooghly river south of Calcutta in the 1850s, with white garden houses, wide lawns, palm trees and an imambara with small white domes. The light is soft warm morning light from the right with long shadows on the grass. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The high-angle wide view follows slowly behind them. Initially the two figures walk along the path. A moment later palm shadows slide across them. Then they reach the steps of the veranda. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only birdsong, footsteps on gravel and the river are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "ছাড়া পাওয়ার পর তিনি ফিরে এলেন মেটিয়াবুরুজে। গার্ডেনরিচের একটা বড় বাড়িতে, গঙ্গার ধারেই, কাটল তাঁর বাকি জীবন। আর চলতে থাকল সেই রান্নাঘর।",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A top-down view of a large round platter of golden pilaf rice studded with almonds, raisins and saffron threads beside small bowls of whole spices on a richly patterned carpet. The place is an old explorer's map spread on a dark wooden table, lit by a brass lamp. The light is warm lamplight from the upper left. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The top-down rotates very slowly above the platter. Initially steam rises gently from the rice. A moment later a hand sprinkles a few saffron threads. Then the lamp flame flickers on the brass. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a quiet room and a soft lamp hiss are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "এবার একটু পিছিয়ে যাই। বিরিয়ানি নিজে এল কোথা থেকে? এ নিয়ে ইতিহাসবিদেরা একমত নন। অনেকে মনে করেন, এর শিকড় পারস্যের পোলাও জাতীয় ভাতের পদে।",
+   "seconds": 10,
+   "chapter": "বিরিয়ানির শিকড়",
+   "label": "বিরিয়ানি এল কোথা থেকে?",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide shot of a vast royal kitchen with red sandstone arches and carved pillars, cooks in turbans tending great copper cauldrons over long fires, servants carrying baskets of rice and trays of meat between them. The place is a Mughal royal kitchen in the late 1500s, with red sandstone arches, carved stone pillars and great copper cauldrons. The light is warm firelight from below and shafts of daylight through the arches. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot moves slowly between the pillars. Initially a cook stirs a great cauldron with a long paddle. A moment later servants cross with baskets of rice. Then smoke rises through the shafts of light. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only roaring fires, clanking pots and busy kitchen sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "কেউ বলেন বিরিয়ানির জন্ম মোগল রাজাদের রান্নাঘরে, সম্রাট আকবরের আমলে। আবার কেউ বলেন, মোগলদের আসার আগেই দাক্ষিণাত্য হয়ে এই রান্না ভারতে এসেছিল।",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot of a traveller priest in a long black robe and wide hat seen from behind, sitting on a low stool at a street food stall and writing in a small notebook of blank pages while a cook ladles rice from a big pot. The place is a busy street outside a Mughal fort in Lahore in the 1640s, with red sandstone walls, food stalls and travellers. The light is warm late-afternoon light from the right. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pushes in slowly past the stall. Initially the cook ladles steaming rice onto a plate. A moment later the priest writes in his notebook. Then passers-by walk behind the stall. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a busy street, voices far off and clinking plates are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "আকবরের সময়ের বই আইন-ই-আকবরিতে বিরিয়ান নামের পদের উল্লেখ আছে। আর ষোলোশো একচল্লিশ সালে এক পর্তুগিজ পাদ্রি লাহোরে মোগল বিরিয়ানির কথা লিখে গেছেন।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A close-up of a dough-sealed clay pot being cracked open by a pair of hands, a thick cloud of fragrant steam pouring out above layers of white and saffron rice and dark meat inside. The place is a royal kitchen at Metiabruz near Calcutta in the 1850s, with clay hearths along a whitewashed wall, copper pots and brass spice boxes. The light is soft golden light from a high window cutting through the steam. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The close-up pushes in slowly into the steam. Initially the dough seal cracks open. A moment later steam pours out of the pot. Then the rice layers appear through the steam. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a cracking crust and a hiss of steam are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "মোগল দরবার থেকে বিরিয়ানি ছড়িয়ে পড়ল নানা শহরে। লখনউয়ে তা পেল দমে রাঁধা নরম, সুগন্ধি রূপ। আর এবার সেই রান্না এসে পৌঁছল কলকাতায়।",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A high-angle view of an old hand-painted map without lettering showing the Americas on the left and Europe and Africa on the right, a small painted sailing ship crossing the ocean and little painted potato plants with white flowers in the corners. The place is an old explorer's map spread on a dark wooden table, lit by a brass lamp. The light is warm even lamplight on the aged paper. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The high-angle drifts slowly across the map from left to right. Initially the painted ship seems to sail across the ocean. A moment later the lamp light flickers on the paper. Then the map edge curls slightly. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a quiet room and paper rustling are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "এবার আসি আলুর কথায়। আলু কিন্তু এ দেশের গাছ নয়। এর জন্ম আমেরিকা মহাদেশে, দক্ষিণ আমেরিকার পাহাড়ি দেশে। সেখান থেকে লম্বা পথ পেরিয়ে এসেছে।",
+   "seconds": 10,
+   "chapter": "আলু ভারতে এল কীভাবে",
+   "label": "আলু এল কোথা থেকে?",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide shot of tall sailing ships with square white sails at anchor in a calm bay, sailors rowing small boats loaded with sacks and wooden crates towards the shore. The place is a trading harbour on the coast of India in the 1600s, with palm trees, a sandy beach and wooden jetties. The light is soft hazy morning light from behind the ships. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot holds steady on the bay. Initially the rowing boats move towards the shore. A moment later the sails of a ship are lowered. Then waves lap the sandy beach. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only gulls, oars in water and creaking ships are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "ষোলো শতকের দ্বিতীয় ভাগে স্পেনীয়রা আমেরিকা থেকে আলু নিয়ে আসে ইউরোপে। তারপর জাহাজে জাহাজে, বণিকদের হাত ধরে, আলু ছড়িয়ে পড়ে পৃথিবীর নানা দেশে।",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot of a sailor in a striped shirt and cap carrying a woven basket of small brown potatoes down a wooden jetty, a ship with square sails behind him. The place is a trading harbour on the coast of India in the 1600s, with palm trees, a sandy beach and wooden jetties. The light is bright warm daylight from the left. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot follows the sailor along the jetty. Initially the sailor walks along the jetty. A moment later a potato tumbles from the basket and rolls. Then he stops to pick it up. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only footsteps on wood, waves and gulls are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "ভারতে আলু প্রথম কে আনল, তা নিয়ে দুরকম কথা পাওয়া যায়। এক সূত্র বলে, পর্তুগিজ নাবিক আর বণিকেরাই প্রথম আলু নিয়ে আসে এ দেশের উপকূলে।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A close-up of two hands lifting a freshly dug potato plant from dark soil, a cluster of small brown potatoes hanging from its roots, green leaves and white flowers above. The place is a walled vegetable garden near Surat in western India in the 1600s, with neat beds, a stone well and fruit trees. The light is soft warm morning light from the right. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The close-up rises slowly with the plant. Initially the hands pull the plant from the soil. A moment later the potatoes swing gently on the roots. Then soil crumbles and falls away. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only birdsong and a quiet garden are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "আর এক সূত্র বলে, ইংরেজ ব্যবসায়ীরাই বাংলায় আলু নিয়ে আসে, মাটির নিচের ফসল হিসেবে। বাংলায় তার নাম হল আলু, যে নাম আজও চলছে।",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A point-of-view view of a walled vegetable garden with neat green beds of leafy plants with small white flowers, a gardener in a white dhoti watering them from a clay pot and a traveller in a European coat seen from behind, looking on. The place is a walled vegetable garden near Surat in western India in the 1600s, with neat beds, a stone well and fruit trees. The light is warm golden morning light from the left. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The point-of-view view pans slowly across the beds. Initially water pours from the clay pot. A moment later the gardener moves to the next bed. Then the traveller turns to look at the well. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a garden, trickling water and birds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "ষোলোশো পঁচাত্তর সালে লেখা এক ইংরেজ পর্যটকের ভ্রমণকাহিনিতে পশ্চিম ভারতের সুরাটের সবজি বাগানে আলুর কথা পাওয়া যায়। অর্থাৎ তখন আলু এ দেশে চাষ হচ্ছে।",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. An aerial view of terraced green fields climbing a misty hillside, farmers in shawls bending over rows of leafy potato plants, one lifting a basket of freshly dug potatoes, stone houses with slate roofs above. The place is the green terraced hills of northern India in the late 1700s, with stone houses, pine trees and drifting mist. The light is cool soft morning light with mist in the valley below. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The aerial glides slowly up the terraces. Initially the mist drifts across the terraces. A moment later a farmer lifts a full basket. Then the sun breaks through over the ridge. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only wind, a distant bell and birds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "আঠারো শতকের শেষে উত্তর ভারতের পাহাড়ি এলাকায় আলুর চাষ ছড়িয়ে পড়ে। তবে বাংলার রোজকার রান্নায় আলু তখন কতটা ঢুকেছিল, তা নিশ্চিত করে বলা কঠিন।",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A close-up from above of a small cloth pouch lying open on a wooden table with only a few silver coins spilling out beside an open ledger with blank pages and a brass oil lamp, a cook's hand resting on the ledger. The place is a royal kitchen at Metiabruz near Calcutta in the 1850s, with clay hearths along a whitewashed wall, copper pots and brass spice boxes. The light is warm dim lamplight from the right. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The close-up drifts slowly across the table. Initially a last coin slides out of the pouch. A moment later the hand taps the ledger. Then the lamp flame dips and rises. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a coin on wood and a quiet kitchen are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "তাহলে আলু বিরিয়ানির হাঁড়িতে ঢুকল কীভাবে? এ নিয়ে দুটো গল্প চালু আছে। সবচেয়ে বেশি শোনা যায় যে গল্প, সেটা হল টাকার টানের গল্প।",
+   "seconds": 10,
+   "chapter": "গল্প ১: টাকার টান",
+   "label": "গল্প ১: টাকার টান",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide shot of a long row of people in white sitting on the floor of a courtyard eating from leaf plates, servants walking along the row with buckets of rice, and more people still arriving at the gate. The place is a dining hall at Metiabruz near Calcutta in the 1850s, with white floor sheets, round bolster cushions and brass oil lamps. The light is warm midday light from above. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot pans slowly along the long row. Initially servants ladle rice onto the plates. A moment later people pass dishes along the row. Then more guests arrive at the gate. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only many people eating and quiet chatter are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "এই গল্প অনুযায়ী, রাজ্য হারিয়ে নবাবের আয় অনেক কমে গিয়েছিল। অথচ রোজ দুবেলা খাওয়াতে হত বিশাল এক দলবলকে, শিল্পী থেকে কর্মচারী, সবাইকে।",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot at counter height of a cook in a white cap measuring a small handful of whole spices from a large brass spice box into a pot, most compartments still full, while a few pieces of raw mutton sit on a large empty brass plate beside him. The place is a royal kitchen at Metiabruz near Calcutta in the 1850s, with clay hearths along a whitewashed wall, copper pots and brass spice boxes. The light is warm firelight from a hearth on the left. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot holds on the cook's hands. Initially he drops a small handful of spice into the pot. A moment later he closes the spice box. Then he looks at the few pieces of meat. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a crackling hearth and quiet clinks are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "তাই খরচ বাঁচাতে রাঁধুনিরা মশলা কমালেন। মাংস আর ভাতের অনুপাতও কমিয়ে দিলেন, মানে একই হাঁড়িতে ভাতের তুলনায় মাংসের টুকরো রইল অনেক কম।",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A top-down view into a wide copper pot where two hands place large peeled golden potato halves between pieces of mutton on a bed of half-cooked rice, a few boiled eggs already nestled in the layer. The place is a royal kitchen at Metiabruz near Calcutta in the 1850s, with clay hearths along a whitewashed wall, copper pots and brass spice boxes. The light is warm orange firelight from below and the side. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The top-down holds above the pot. Initially the hands set a potato into the rice. A moment later another potato goes in beside the meat. Then an egg is pressed into the layer. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a simmering pot and soft kitchen sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "আর মাংসের সেই ফাঁক ভরাতে হাঁড়িতে পড়ল বড় বড় আলুর টুকরো। কোনও কোনও বিবরণে বলা হয়, ডিমও বিরিয়ানিতে এসেছিল ঠিক এই একই কারণে।",
+   "seconds": 10,
+   "label": "আলু",
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide shot of a lavish evening feast seen from the end of a long white floor sheet, rows of guests in white seated before brass platters and silver bowls, servants carrying in more dishes and musicians playing at the far end. The place is a dining hall at Metiabruz near Calcutta in the 1850s, with white floor sheets, round bolster cushions and brass oil lamps. The light is rich warm golden light from dozens of oil lamps along the walls. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot moves slowly down the long feast. Initially servants set down more platters. A moment later guests reach for the dishes. Then the musicians begin a new tune. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only music, clinking dishes and happy voices are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "কিন্তু এই গল্পে একটা বড় খটকা আছে। রাজ্য হারানোর পরেও নবাবের বছরে প্রায় বারো লক্ষ টাকা আয় ছিল, আর তিনি সেই টাকা খরচ করতেন দুহাতে।",
+   "seconds": 10,
+   "label": "বছরে প্রায় ১২ লক্ষ টাকা",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. An extreme close-up of a small heap of raw brown potatoes displayed like a treasure on a silver tray lined with red velvet, next to a little silver bowl of saffron threads and a tiny brass box of cardamom pods. The place is a royal kitchen at Metiabruz near Calcutta in the 1850s, with clay hearths along a whitewashed wall, copper pots and brass spice boxes. The light is soft warm lamplight from above that makes the silver gleam. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The extreme close-up circles slowly around the tray. Initially the silver tray gleams in the lamplight. A moment later a saffron thread drifts onto the velvet. Then the light glints on the potatoes. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a quiet room and a soft lamp are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "দ্বিতীয় গল্পটা একেবারে উল্টো। এই গল্পে আলু মোটেই গরিবের ভরসা নয়। বরং আলু ছিল দামি, শৌখিন, বিদেশি সবজি, যা সবার পাতে উঠত না।",
+   "seconds": 10,
+   "chapter": "গল্প ২: শৌখিন আলু",
+   "label": "গল্প ২: শৌখিন আলু",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium two-shot of a busy old market lane: a vegetable seller under a cloth awning behind heaps of gourds, greens and onions, keeping one small basket of potatoes apart on a raised stool, while a buyer in a fine white robe points at it. The place is a crowded vegetable market in Calcutta in the 1850s, with cloth awnings, bamboo stalls and baskets on the ground. The light is warm morning light slanting in from the right. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium two-shot moves slowly towards the basket of potatoes. Initially the buyer points at the potatoes. A moment later the seller lifts the basket proudly. Then coins change hands. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a busy market, distant bargaining and carts are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "এই বিবরণ বলে, তখন আলুর চাষ ছিল খুব কম, বাজারে সহজে পাওয়াও যেত না। তাই আলুকে ধরা হত বিদেশি, বিশেষ জিনিস, প্রায় একটা বিলাসের মতো।",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium close shot of an old cook with a white beard and white cap carefully lowering whole peeled potatoes coloured golden with saffron into a copper pot of layered rice with a slotted brass spoon, a younger cook watching over his shoulder. The place is a royal kitchen at Metiabruz near Calcutta in the 1850s, with clay hearths along a whitewashed wall, copper pots and brass spice boxes. The light is warm firelight from a hearth on the left. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium close shot pushes in gently on the two cooks. Initially the old cook lowers a potato into the rice. A moment later the young cook leans closer. Then the old cook nods and reaches for another. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a crackling hearth and a simmering pot are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "এই গল্পে মেটিয়াবুরুজের রাঁধুনিরা নাকি শখ করে, নতুন কিছু করার জন্য, পরীক্ষা হিসেবে বিরিয়ানির হাঁড়িতে কয়েকটা গোটা আলু দিয়ে দেখেছিলেন।",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. An over-the-shoulder view from behind a stout royal figure in a white robe and jewelled cap seated on a carpet against a round bolster, holding up a piece of golden potato above a silver plate of biryani, two servants standing respectfully behind the plate. The place is a dining hall at Metiabruz near Calcutta in the 1850s, with white floor sheets, round bolster cushions and brass oil lamps. The light is warm golden lamplight. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The over-the-shoulder holds behind his shoulder. Initially he lifts the golden potato to taste it. A moment later the servants glance at each other. Then he gestures for another serving. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a quiet hall and soft music far off are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "জাফরানের সুবাসে, মাংসের রসে রাঁধা সেই আলু নবাবের এত ভালো লেগেছিল যে তারপর থেকে আলু ছাড়া তাঁর রান্নাঘরে বিরিয়ানি আর হতই না।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide shot of a courtyard kitchen in a wealthy house where two women in red-bordered white saris tend a copper pot on a clay stove, one holding up a potato as if asking, while a man in a fine white kurta gestures towards the pot from the doorway. The place is a wealthy Calcutta townhouse in the 1860s, with an open courtyard, green shutters and red stone floors. The light is soft warm afternoon light through a carved wooden arch. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot pans slowly from the doorway to the stove. Initially the man points towards the pot. A moment later the woman drops the potato in. Then steam rises from the pot. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a home courtyard, birds and a simmering pot are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "শোনা যায়, নবাবের দেখাদেখি কলকাতার অভিজাত পরিবারগুলোও নিজেদের বাড়ির রাঁধুনিদের বলতেন, বিরিয়ানিতে আলু দিতেই হবে। এভাবে আলু ছড়াল শহর জুড়ে।",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A top-down view of a wooden table with two plain blank sheets of old paper side by side, a single potato on the left sheet and a small stack of silver coins on the right sheet, an inkpot and quill between them. The place is an old record room in Calcutta, with tall wooden shelves, tied bundles of paper and a high ceiling. The light is soft even daylight from a window above. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The top-down holds still above the table. Initially the light shifts slowly across the two sheets. A moment later the quill rolls a little on the table. Then a shadow passes over the coins. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a quiet room and a ticking clock are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "তাহলে কোন গল্পটা সত্যি? সৎ উত্তর হল, আমরা নিশ্চিত জানি না। দুটো গল্পই নানা লেখায় পাওয়া যায়, আর দুটোর পক্ষেই লোকে যুক্তি দেন।",
+   "seconds": 10,
+   "chapter": "কোনটা সত্যি?",
+   "label": "কোনটা সত্যি?",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide shot of a dim record room with tall wooden shelves packed with tied bundles of old papers and leather-bound books, a single reading table in the middle with an open blank ledger under a brass lamp and an empty chair. The place is an old record room in Calcutta, with tall wooden shelves, tied bundles of paper and a high ceiling. The light is soft warm lamplight in the centre and deep shadows at the edges. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot moves slowly towards the empty table. Initially dust floats in the lamplight. A moment later a page of the ledger turns in a draft. Then the lamp flame steadies. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a hushed room and turning pages are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "কিন্তু সেই রান্নাঘরের কোনও লেখা হিসেবের খাতা আমাদের হাতে নেই, যা একটা গল্পকে প্রমাণ করবে আর অন্যটাকে পুরোপুরি বাতিল করে দেবে।",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. An aerial view at golden evening over the green Metiabruz bank with white garden houses, palms and the small white domes of an imambara, a thin column of kitchen smoke rising straight up from behind one house into the calm sky. The place is Metiabruz on the Hooghly river south of Calcutta in the 1850s, with white garden houses, wide lawns, palm trees and an imambara with small white domes. The light is warm low sunlight from the left reflected in the water. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The aerial glides slowly towards the rising smoke. Initially the kitchen smoke rises straight up. A moment later the river glows gold. Then birds fly home over the palms. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only evening birds and a calm river are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "যেটুকু নিশ্চিত, তা হল কলকাতার বিরিয়ানির জন্ম উনিশ শতকের মাঝামাঝি, আঠারোশো পঞ্চাশ আর ষাটের দশকে। আর তার শিকড় মেটিয়াবুরুজে, নবাবের রান্নাঘরে।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A high-angle wide view of a large copper biryani pot sealed with dough on glowing coals at the front of a small old eatery, a cook lifting its lid so steam pours out, a narrow lane with a hand-pulled rickshaw and old buildings with green balconies behind him. The place is an old lane in central Kolkata today, with green balconies, a small eatery front and a hand-pulled rickshaw. The light is warm evening light from street lamps and the glowing coals. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The high-angle wide view pushes in slowly towards the pot. Initially the cook lifts the lid and steam pours out. A moment later he scoops rice with a potato onto a plate. Then the rickshaw passes behind him. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a city lane, a rickshaw bell and sizzling are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "আজ কলকাতার বিরিয়ানি চেনা যায় হালকা মশলা, ঝরঝরে ভাত, মাংস, ডিম আর সেই আলুতে। লখনউয়ের দম গঙ্গা বেয়ে এসে বাংলায় পেল নতুন চেহারা।",
+   "seconds": 10,
+   "chapter": "আজকের কলকাতা বিরিয়ানি",
+   "label": "কলকাতার বিরিয়ানি",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide shot at dusk of a white garden house with a long veranda, its windows dark except one with a small lamp glowing, an empty cushioned chair on the veranda and palm trees dark against an orange and purple sky. The place is Metiabruz on the Hooghly river south of Calcutta in the 1850s, with white garden houses, wide lawns, palm trees and an imambara with small white domes. The light is quiet soft fading light from the setting sun behind the house. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot holds still on the house. Initially the lamp in the window flickers. A moment later the sky darkens from orange to purple. Then the lamp goes out. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only crickets and a soft evening wind are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "নবাব ওয়াজিদ আলি শাহ মারা যান আঠারোশো সাতাশি সালের পয়লা সেপ্টেম্বর, কলকাতাতেই। লখনউ ছাড়ার পর প্রায় একত্রিশ বছর কেটেছিল এই শহরে। রাজ্য আর ফেরেনি।",
+   "seconds": 10,
+   "chapter": "নবাবের শেষ দিন",
+   "label": "১৮৮৭",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A top-down view of a table with two plates of Kolkata biryani side by side, a golden potato and a halved egg on each, a small brass bowl of raita between them and two hands reaching in from opposite sides to share. The place is a simple Kolkata home dining table by an open window with green wooden shutters, today. The light is soft warm natural light from the window at the top. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The top-down holds still above the plates. Initially the two hands reach for the plates. A moment later one hand breaks a potato with a spoon. Then steam rises from both plates. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only a home, a ceiling fan and a soft laugh far off are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+   "narration": "আপনার মতে আলু এসেছিল টাকার টানে, না শখে? কমেন্টে লিখুন। ভিডিওটি দেখার জন্য ধন্যবাদ, ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+   "seconds": 10,
+   "label": "আপনার মত?"
+  }
+ ]
+}
