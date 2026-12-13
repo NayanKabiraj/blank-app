@@ -67,6 +67,7 @@ Paper UI, chalkboard, line art, claymation, storybook, cinematic 3D, generated a
     - food first, the making process first, only the cook's hands on screen, in the owner's banner look (a sunlit village courtyard kitchen);
     - Bengali narration (Videosly voice Arfa) with no music, the cooking sounds kept low (clips 0.15, sounds 0.1), and 10 s clips with at most 18 words each so nothing freezes.
     VideoExpress makes the clips (`clips_only`, job `channel` rupkotha) and Videosly assembles them. Videosly cannot post to this channel, so `upload-url.yml` uploads the Videosly MP4 with the account's own sign-in (channel key `account2`), public at a release slot (rule 33), AI label on, contextual title, description and tags (rule 12, Banglish search phrases). No MP4 is committed.
+    **Documentaries, two a week** (owner, 13 Dec 2026): 8-10 min Bengali food-history films, 16:9, VideoExpress image-to-video clips, Videosly narrator Ayan Mukhopadhyay, cut and published by `docfilm.yml` (`shorts/docfilm.py`: no frozen frames, pan/zoom on every shot, crossfades, labels, end screen, chapters, custom thumbnail). How: `shorts/RUPKOTHA_DOC.md`.
 
 ## Retired (history; do not follow)
 Rules 10, 11, 13, 24, 26-32, 35, 37, 39 described the removed engines and the Hindi twin workflow (generated animations, vox look, line art, anidoodle chalkboard, Paper UI, claymation, cinematic 3D, documentaries, EN+HI twins). The Hindi writing rule (28) applies only if Hindi is restored.

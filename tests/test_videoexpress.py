@@ -418,3 +418,21 @@ def test_urlupload_only_takes_videosly_mp4_links_and_full_metadata():
         urlupload.check_meta(dict(ok, tags=["a"]))
     with pytest.raises(ValueError):
         urlupload.check_meta(dict(ok, privacy="unlisted"))
+
+
+def test_docfilm_job_is_valid_and_has_chapters():
+    from shorts import docfilm
+    film = docfilm.load("jobs/rupkotha-doc/2026-12-13-biryani-aloo/film.json")
+    film = {**film, "tags": film["tags"] or ["a", "b", "c", "d", "e"]}
+    assert docfilm.check(film) == []
+    ch = docfilm.chapter_lines(film)
+    assert ch[0].startswith("0:00 ") and len(ch) >= 3
+    assert "অধ্যায়:" in docfilm.description(film)
+
+
+def test_docfilm_refuses_mismatched_durations_and_foreign_links():
+    from shorts import docfilm
+    film = docfilm.load("jobs/rupkotha-doc/2026-12-13-biryani-aloo/film.json")
+    bad = {**film, "tags": ["a", "b", "c", "d", "e"], "durations": film["durations"][:-1], "narration": ["https://example.com/x.mp4"]}
+    problems = " ".join(docfilm.check(bad))
+    assert "durations for" in problems and "Videosly mp4" in problems

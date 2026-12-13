@@ -1,0 +1,63 @@
+# Build a Rupkothar Rannaghor documentary (shorts/docfilm.py) from its film.json and upload it as a long video with chapters,
+# the custom thumbnail and the AI label, released at the channel's next free slot (rule 33). No video is committed.
+name: docfilm
+on:
+  workflow_dispatch:
+    inputs:
+      film:
+        description: "path of the film.json, e.g. jobs/rupkotha-doc/2026-12-13-biryani-aloo/film.json"
+        type: string
+        required: true
+      yt_channel:
+        description: "channel key (account2 = Rupkothar Rannaghor)"
+        type: string
+        default: "account2"
+      publish:
+        description: "upload after the build (false = build and check only)"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: docfilm
+  cancel-in-progress: false
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_PRIVACY: public
+      YT_SCHEDULE: ${{ vars.YT_SCHEDULE || 'waking' }}
+      IN_FILM: ${{ inputs.film }}
+      IN_CHANNEL: ${{ inputs.yt_channel }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core
+      - run: pip install -q -r shorts/requirements.txt
+      - name: Check the film job
+        run: python -m shorts.docfilm check "$IN_FILM"
+      - name: Build (1080p, stretched clips, pan/zoom, crossfades, labels, end screen)
+        run: python -m shorts.docfilm build "$IN_FILM" "$RUNNER_TEMP/film.mp4" | tee "$RUNNER_TEMP/qa.json"
+      - name: Quality gate (no frozen stretch of 0.5 s or more)
+        run: python -c "import json,sys; q=json.loads(open(sys.argv[1]).read().splitlines()[-1]); print(q); sys.exit(1 if q['freezes'] else 0)" "$RUNNER_TEMP/qa.json"
+      - name: Upload
+        if: inputs.publish
+        run: python -m shorts.docfilm publish "$IN_FILM" "$RUNNER_TEMP/film.mp4" "${IN_CHANNEL:-account2}"
+      - name: Commit the upload record (release slots, history)
+        if: always() && inputs.publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/upload_slots.json data/docfilm/ 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: documentary upload record [skip ci]"
+          for i in 1 2 3 4; do
+            git pull --rebase -q && git push && break
+            echo "push attempt $i failed, retrying"; git rebase --abort 2>/dev/null || true; sleep $((i * 7))
+          done
