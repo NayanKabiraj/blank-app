@@ -63,7 +63,7 @@ Paper UI, chalkboard, line art, claymation, storybook, cinematic 3D, generated a
     Made as `shorts/VILLAGE_HACKS_TASK.md` says: VideoExpress clips (`clips_only`), assembled and posted by Videosly to StorySutra (its SECOND upload of the day, after the rule-42 story) at a free release slot with `aiGenerated` true, then added to the playlist "CookingHacks". Hacks need two sources (statuses in `notes`); never health remedies or unsafe tricks; never repeated.
 
 48. **Rupkothar Rannaghor (রূপকথার রান্নাঘর), the second Google account** (owner instruction, 12 Dec 2026; live from 13 Dec 2026): every day TWO Bengali Shorts, made as `shorts/RUPKOTHA_TASK.md` says:
-    - one Short of 5 unique, sourced kitchen hacks and one recipe Short;
+    - one Short of the SAME 5 hacks as the day's Hindi Cooking Hacks Short (rule 47), only translated into Bengali (owner, 13 Dec 2026: no separate Bengali hacks), and one recipe Short;
     - food first, the making process first, only the cook's hands on screen, in the owner's banner look (a sunlit village courtyard kitchen);
     - Bengali narration (Videosly voice Arfa) with no music, the cooking sounds kept low (clips 0.15, sounds 0.1), and 10 s clips with at most 18 words each so nothing freezes.
     VideoExpress makes the clips (`clips_only`, job `channel` rupkotha) and Videosly assembles them. Videosly cannot post to this channel, so `upload-url.yml` uploads the Videosly MP4 with the account's own sign-in (channel key `account2`), public at a release slot (rule 33), AI label on, contextual title, description and tags (rule 12, Banglish search phrases). No MP4 is committed.
