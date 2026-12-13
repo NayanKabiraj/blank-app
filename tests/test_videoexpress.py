@@ -436,3 +436,33 @@ def test_docfilm_refuses_mismatched_durations_and_foreign_links():
     bad = {**film, "tags": ["a", "b", "c", "d", "e"], "durations": film["durations"][:-1], "narration": ["https://example.com/x.mp4"]}
     problems = " ".join(docfilm.check(bad))
     assert "durations for" in problems and "Videosly mp4" in problems
+
+
+def test_histdoc_reference_film_is_complete_and_maps_one_to_one(tmp_path):
+    import json
+    from shorts import histdoc
+    doc = histdoc.load("jobs/storysutra-doc/2026-12-14-hampi-vijayanagara/doc.json")
+    assert histdoc.check(doc) == []
+    files = {p.name for p in histdoc.render(doc, tmp_path)}
+    for need in ("01_script.md", "02_image_prompts.json", "03_motion_prompts.json", "04_metadata.md", "05_thumbnails.md",
+                 "06_research_sources.md", "07_visual_style_guide.md", "08_character_reference.md", "09_production_checklist.md",
+                 "10_asset_manifest.json", "11_qa_report.md", "production_config.json"):
+        assert need in files
+    imgs = json.loads((tmp_path / "02_image_prompts.json").read_text())
+    mots = json.loads((tmp_path / "03_motion_prompts.json").read_text())
+    assert [i["scene_id"] for i in imgs] == [m["scene_id"] for m in mots] == [s["id"] for s in doc["scenes"]]
+    film = histdoc.film(doc, [10.0] * len(doc["scenes"]), ["https://assets.videosly.ai/x.mp4"])
+    assert film["lang"] == "hi" and len(film["beats"]) == len(doc["scenes"]) and film["beats"][0]["chapter"]
+
+
+def test_histdoc_refuses_untagged_disputed_claims_and_fake_verified():
+    import copy
+    from shorts import histdoc
+    doc = histdoc.load("jobs/storysutra-doc/2026-12-14-hampi-vijayanagara/doc.json")
+    bad = copy.deepcopy(doc)
+    s = next(x for x in bad["scenes"] if x.get("framing"))
+    s.pop("framing")
+    bad["claims"][0]["status"] = "VERIFIED"
+    bad["claims"][0]["sources"] = bad["claims"][0]["sources"][:1]
+    problems = " ".join(histdoc.check(bad))
+    assert "needs framing" in problems and "VERIFIED needs two opened sources" in problems

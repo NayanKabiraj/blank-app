@@ -1,0 +1,782 @@
+[
+ {
+  "scene_id": "S01",
+  "input_image": "S01 (02_image_prompts)",
+  "main_motion": "dust drifts between the two lines; an elephant raises its trunk; the banners ripple in the wind",
+  "camera_motion": "pushes in slowly over the plain",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly over the plain. Initially dust drifts between the two lines. A moment later an elephant raises its trunk. Then the banners ripple in the wind. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind, distant drums and elephants are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S02",
+  "input_image": "S02 (02_image_prompts)",
+  "main_motion": "the regent turns his head slowly; the elephant's ears move; dust passes in front of him",
+  "camera_motion": "holds steady on the regent",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle close-up holds steady on the regent. Initially the regent turns his head slowly. A moment later the elephant's ears move. Then dust passes in front of him. The figure stays an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and the low rumble of an army are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S03",
+  "input_image": "S03 (02_image_prompts)",
+  "main_motion": "smoke from kitchens rises; birds wheel over the temple towers; light glints on the river",
+  "camera_motion": "glides slowly forward over the city",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly forward over the city. Initially smoke from kitchens rises. A moment later birds wheel over the temple towers. Then light glints on the river. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only birds and a faint city murmur are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S04",
+  "input_image": "S04 (02_image_prompts)",
+  "main_motion": "traders look up towards the smoke; a bullock cart stops; the smoke column grows",
+  "camera_motion": "pans slowly along the street",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pans slowly along the street. Initially traders look up towards the smoke. A moment later a bullock cart stops. Then the smoke column grows. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a busy street falling quiet are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S05",
+  "input_image": "S05 (02_image_prompts)",
+  "main_motion": "long shadows creep across the stones; a hawk circles above; the sun sinks behind a boulder hill",
+  "camera_motion": "drifts slowly over the ruins",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The high-angle drifts slowly over the ruins. Initially long shadows creep across the stones. A moment later a hawk circles above. Then the sun sinks behind a boulder hill. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind over empty stones are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S06",
+  "input_image": "S06 (02_image_prompts)",
+  "main_motion": "the lamplight flickers; the parchment edge curls slightly; the river line seems to glow",
+  "camera_motion": "moves slowly across the map",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down moves slowly across the map. Initially the lamplight flickers. A moment later the parchment edge curls slightly. Then the river line seems to glow. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room and paper rustling are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S07",
+  "input_image": "S07 (02_image_prompts)",
+  "main_motion": "mist lifts from the water; a coracle drifts downstream; sunlight touches the boulder tops",
+  "camera_motion": "glides slowly along the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly along the river. Initially mist lifts from the water. A moment later a coracle drifts downstream. Then sunlight touches the boulder tops. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only flowing water and morning birds are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S08",
+  "input_image": "S08 (02_image_prompts)",
+  "main_motion": "water runs over the steps; an oil lamp flickers; a leaf floats past",
+  "camera_motion": "holds close on the water",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close shot holds close on the water. Initially water runs over the steps. A moment later an oil lamp flickers. Then a leaf floats past. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and a temple bell far away are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S09",
+  "input_image": "S09 (02_image_prompts)",
+  "main_motion": "smoke rises from the fort; the horsemen ride on; the clouds darken",
+  "camera_motion": "pans slowly across the hill",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the hill. Initially smoke rises from the fort. A moment later the horsemen ride on. Then the clouds darken. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and distant hooves are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S10",
+  "input_image": "S10 (02_image_prompts)",
+  "main_motion": "the sun rises behind them; their capes stir in the wind; light spreads across the valley",
+  "camera_motion": "holds still behind the two figures",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The silhouette holds still behind the two figures. Initially the sun rises behind them. A moment later their capes stir in the wind. Then light spreads across the valley. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and the river below are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S11",
+  "input_image": "S11 (02_image_prompts)",
+  "main_motion": "a page turns in a draft; the lamp flame dips; the palm leaves rustle",
+  "camera_motion": "moves slowly between the two books",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down moves slowly between the two books. Initially a page turns in a draft. A moment later the lamp flame dips. Then the palm leaves rustle. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room and turning pages are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S12",
+  "input_image": "S12 (02_image_prompts)",
+  "main_motion": "the visitors walk on; leaves drift down; smoke rises from the hut",
+  "camera_motion": "pushes in slowly along the path",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly along the path. Initially the visitors walk on. A moment later leaves drift down. Then smoke rises from the hut. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only forest birds and a stream are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S12b",
+  "input_image": "S12b (02_image_prompts)",
+  "main_motion": "the hand brushes the dust away; light rakes across the grooves; a leaf falls on the stone",
+  "camera_motion": "slides slowly along the carved lines",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up slides slowly along the carved lines. Initially the hand brushes the dust away. A moment later light rakes across the grooves. Then a leaf falls on the stone. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and a soft brush are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S13",
+  "input_image": "S13 (02_image_prompts)",
+  "main_motion": "the coracles cross the water; workers lift stone blocks; a new wall rises on the far bank",
+  "camera_motion": "drifts slowly across the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The high-angle drifts slowly across the river. Initially the coracles cross the water. A moment later workers lift stone blocks. Then a new wall rises on the far bank. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water, voices far away and tapping stone are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S14",
+  "input_image": "S14 (02_image_prompts)",
+  "main_motion": "guards change position; a cart rolls through the gate; a flag of plain cloth unfurls on top",
+  "camera_motion": "rises slowly up the gateway",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly up the gateway. Initially guards change position. A moment later a cart rolls through the gate. Then a flag of plain cloth unfurls on top. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind, cart wheels and footsteps are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S15",
+  "input_image": "S15 (02_image_prompts)",
+  "main_motion": "a block is lowered into place; workers pull ropes; dust rises from chisels",
+  "camera_motion": "pans slowly along the wall",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly along the wall. Initially a block is lowered into place. A moment later workers pull ropes. Then dust rises from chisels. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only chisels, ropes and voices are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S16",
+  "input_image": "S16 (02_image_prompts)",
+  "main_motion": "he stops and looks up; a trader points to the gate; horses pass beside him",
+  "camera_motion": "follows the merchant slowly",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot follows the merchant slowly. Initially he stops and looks up. A moment later a trader points to the gate. Then horses pass beside him. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a busy gateway and hooves are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S17",
+  "input_image": "S17 (02_image_prompts)",
+  "main_motion": "light moves across the reliefs; dust motes float; the shadow deepens in the grooves",
+  "camera_motion": "slides slowly along the carvings",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The extreme close-up slides slowly along the carvings. Initially light moves across the reliefs. A moment later dust motes float. Then the shadow deepens in the grooves. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet courtyard and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S18",
+  "input_image": "S18 (02_image_prompts)",
+  "main_motion": "pigeons fly from the tower; pilgrims walk through the gate; the sky turns deeper orange",
+  "camera_motion": "tilts slowly up the tower",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle tilts slowly up the tower. Initially pigeons fly from the tower. A moment later pilgrims walk through the gate. Then the sky turns deeper orange. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only bells far away and pigeons are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S19",
+  "input_image": "S19 (02_image_prompts)",
+  "main_motion": "the canopy stirs; dust floats in the light; a lamp is lit beside the throne",
+  "camera_motion": "pushes in slowly towards the throne",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly towards the throne. Initially the canopy stirs. A moment later dust floats in the light. Then a lamp is lit beside the throne. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall and soft wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S20",
+  "input_image": "S20 (02_image_prompts)",
+  "main_motion": "water pours from a brass vessel; the emperor bows his head; flower petals fall",
+  "camera_motion": "pushes in slowly on the emperor",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium close pushes in slowly on the emperor. Initially water pours from a brass vessel. A moment later the emperor bows his head. Then flower petals fall. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only chanting far away and temple bells are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S21",
+  "input_image": "S21 (02_image_prompts)",
+  "main_motion": "the sails are lowered; boats row towards the shore; waves lap the sand",
+  "camera_motion": "holds steady on the bay",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot holds steady on the bay. Initially the sails are lowered. A moment later boats row towards the shore. Then waves lap the sand. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only gulls, oars and waves are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S22",
+  "input_image": "S22 (02_image_prompts)",
+  "main_motion": "a horse steps onto the jetty; a groom calms it; a trader writes in a ledger",
+  "camera_motion": "follows a horse down the ramp",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot follows a horse down the ramp. Initially a horse steps onto the jetty. A moment later a groom calms it. Then a trader writes in a ledger. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only hooves on wood and waves are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S22b",
+  "input_image": "S22b (02_image_prompts)",
+  "main_motion": "ships raise their sails; boats ferry sacks to the shore; gulls wheel over the masts",
+  "camera_motion": "glides slowly along the harbour",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly along the harbour. Initially ships raise their sails. A moment later boats ferry sacks to the shore. Then gulls wheel over the masts. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only gulls, waves and a busy port are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S23",
+  "input_image": "S23 (02_image_prompts)",
+  "main_motion": "an envoy bows; a musket is laid on a carpet; the horse tosses its head",
+  "camera_motion": "holds behind the emperor's shoulder",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The over-the-shoulder holds behind the emperor's shoulder. Initially an envoy bows. A moment later a musket is laid on a carpet. Then the horse tosses its head. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a hushed court and hooves are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S24",
+  "input_image": "S24 (02_image_prompts)",
+  "main_motion": "a hand weighs pepper on the scales; diamonds glint in the pouch; cotton fluffs stir",
+  "camera_motion": "drifts slowly over the goods",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down drifts slowly over the goods. Initially a hand weighs pepper on the scales. A moment later diamonds glint in the pouch. Then cotton fluffs stir. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a busy market and clinking scales are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S25",
+  "input_image": "S25 (02_image_prompts)",
+  "main_motion": "he lifts his hat; the carts roll through the gate; he opens his notebook",
+  "camera_motion": "tracks slowly beside the traveller",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot tracks slowly beside the traveller. Initially he lifts his hat. A moment later the carts roll through the gate. Then he opens his notebook. The figure stays a Portuguese traveller of the 1520s with a short dark beard, a black felt hat, a dark doublet with a white collar and a leather notebook. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only carts, hooves and voices are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S26",
+  "input_image": "S26 (02_image_prompts)",
+  "main_motion": "his pen moves across the page; lamps begin to glow in the city; birds cross the lake",
+  "camera_motion": "holds over his shoulder",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The over-the-shoulder holds over his shoulder. Initially his pen moves across the page. A moment later lamps begin to glow in the city. Then birds cross the lake. The figure stays a Portuguese traveller of the 1520s with a short dark beard, a black felt hat, a dark doublet with a white collar and a leather notebook. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet terrace and distant bells are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S27",
+  "input_image": "S27 (02_image_prompts)",
+  "main_motion": "the gem sparkles; pearls are poured into a bowl; coins are stacked",
+  "camera_motion": "pushes in slowly on the gems",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up pushes in slowly on the gems. Initially the gem sparkles. A moment later pearls are poured into a bowl. Then coins are stacked. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a busy bazaar and clinking coins are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S28",
+  "input_image": "S28 (02_image_prompts)",
+  "main_motion": "the horse splashes through water; soldiers raise their spears; spray catches the sun",
+  "camera_motion": "follows the emperor across the ford",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle follows the emperor across the ford. Initially the horse splashes through water. A moment later soldiers raise their spears. Then spray catches the sun. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only hooves in water and a cheering army are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S29",
+  "input_image": "S29 (02_image_prompts)",
+  "main_motion": "soldiers carry ladders; smoke drifts across the hill; a horn is raised on the wall",
+  "camera_motion": "pans slowly around the fort",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly around the fort. Initially soldiers carry ladders. A moment later smoke drifts across the hill. Then a horn is raised on the wall. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a war camp and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S30",
+  "input_image": "S30 (02_image_prompts)",
+  "main_motion": "soldiers trudge on; a horse limps; the sun sinks behind the hills",
+  "camera_motion": "tracks slowly beside the column",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The profile tracks slowly beside the column. Initially soldiers trudge on. A moment later a horse limps. Then the sun sinks behind the hills. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only tired footsteps and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S31",
+  "input_image": "S31 (02_image_prompts)",
+  "main_motion": "smoke bursts from the walls; cavalry charges across the plain; dust rises high",
+  "camera_motion": "circles slowly over the fort",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial circles slowly over the fort. Initially smoke bursts from the walls. A moment later cavalry charges across the plain. Then dust rises high. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only cannon thunder and a roaring army are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S32",
+  "input_image": "S32 (02_image_prompts)",
+  "main_motion": "a cannon fires; smoke rolls over the wall; soldiers surge forward again",
+  "camera_motion": "shakes gently with each blast",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot shakes gently with each blast. Initially a cannon fires. A moment later smoke rolls over the wall. Then soldiers surge forward again. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only cannon blasts and shouting are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S33",
+  "input_image": "S33 (02_image_prompts)",
+  "main_motion": "the parasol is raised; smoke thins away; a few soldiers kneel",
+  "camera_motion": "pulls back slowly from the gate",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pulls back slowly from the gate. Initially the parasol is raised. A moment later smoke thins away. Then a few soldiers kneel. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet battlefield and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S34",
+  "input_image": "S34 (02_image_prompts)",
+  "main_motion": "the column moves forward; dust rises behind it; the haze softens the horizon",
+  "camera_motion": "drifts slowly along the column",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The high-angle drifts slowly along the column. Initially the column moves forward. A moment later dust rises behind it. Then the haze softens the horizon. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a marching army far away are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S34b",
+  "input_image": "S34b (02_image_prompts)",
+  "main_motion": "the emperor rides in; nobles step back on the balconies; dust fills the courtyard",
+  "camera_motion": "follows the army through the gate",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot follows the army through the gate. Initially the emperor rides in. A moment later nobles step back on the balconies. Then dust fills the courtyard. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only marching feet and drums are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S35",
+  "input_image": "S35 (02_image_prompts)",
+  "main_motion": "smoke curls from the barrel; a gunner wipes the bronze; embers glow on the ground",
+  "camera_motion": "pushes in slowly on the cannon",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up pushes in slowly on the cannon. Initially smoke curls from the barrel. A moment later a gunner wipes the bronze. Then embers glow on the ground. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a distant blast and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S36",
+  "input_image": "S36 (02_image_prompts)",
+  "main_motion": "the emperor turns a palm leaf; a poet nods; a lamp flame sways",
+  "camera_motion": "moves slowly around the circle",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot moves slowly around the circle. Initially the emperor turns a palm leaf. A moment later a poet nods. Then a lamp flame sways. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall and soft voices are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S37",
+  "input_image": "S37 (02_image_prompts)",
+  "main_motion": "a scholar presents a manuscript; the emperor smiles slightly; a breeze stirs the curtain",
+  "camera_motion": "holds on the emperor in profile",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The profile holds on the emperor in profile. Initially a scholar presents a manuscript. A moment later the emperor smiles slightly. Then a breeze stirs the curtain. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall and a breeze are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S37b",
+  "input_image": "S37b (02_image_prompts)",
+  "main_motion": "the courtier gestures playfully; the emperor laughs; the minister shakes his head with a smile",
+  "camera_motion": "moves slowly across the three men",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot moves slowly across the three men. Initially the courtier gestures playfully. A moment later the emperor laughs. Then the minister shakes his head with a smile. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only laughter in a hall are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S38",
+  "input_image": "S38 (02_image_prompts)",
+  "main_motion": "sunlight climbs the carvings; birds land on the halls; shadows shorten",
+  "camera_motion": "rises slowly around the chariot",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly around the chariot. Initially sunlight climbs the carvings. A moment later birds land on the halls. Then shadows shorten. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only morning birds and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S39",
+  "input_image": "S39 (02_image_prompts)",
+  "main_motion": "the finger taps the stone; dust trembles off the carving; light shifts on the granite",
+  "camera_motion": "holds close on the pillar",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The extreme close-up holds close on the pillar. Initially the finger taps the stone. A moment later dust trembles off the carving. Then light shifts on the granite. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only soft ringing stone and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S40",
+  "input_image": "S40 (02_image_prompts)",
+  "main_motion": "dancers whirl; torches flare; the crowd raises their hands",
+  "camera_motion": "pushes in slowly towards the platform",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly towards the platform. Initially dancers whirl. A moment later torches flare. Then the crowd raises their hands. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only drums and a festive crowd are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S41",
+  "input_image": "S41 (02_image_prompts)",
+  "main_motion": "water trickles from the channel; ripples spread; light glints on the steps",
+  "camera_motion": "descends slowly into the tank",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The high-angle descends slowly into the tank. Initially water trickles from the channel. A moment later ripples spread. Then light glints on the steps. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only trickling water are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S42",
+  "input_image": "S42 (02_image_prompts)",
+  "main_motion": "an elephant steps out; a keeper walks beside it; the domes glow in the sun",
+  "camera_motion": "pans slowly along the domes",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly along the domes. Initially an elephant steps out. A moment later a keeper walks beside it. Then the domes glow in the sun. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only elephants and footsteps are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S42b",
+  "input_image": "S42b (02_image_prompts)",
+  "main_motion": "the lamp flickers; the emperor lowers his head; a curtain moves in the draft",
+  "camera_motion": "holds still on the lonely figure",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The silhouette holds still on the lonely figure. Initially the lamp flickers. A moment later the emperor lowers his head. Then a curtain moves in the draft. The figure stays a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only silence and wind in the corridor are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S43",
+  "input_image": "S43 (02_image_prompts)",
+  "main_motion": "the sky darkens; the lamp flickers; the lamp goes out",
+  "camera_motion": "holds still on the palace",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The silhouette holds still on the palace. Initially the sky darkens. A moment later the lamp flickers. Then the lamp goes out. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only evening wind and silence are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S44",
+  "input_image": "S44 (02_image_prompts)",
+  "main_motion": "courtiers bow; the boy looks around uncertainly; a curtain moves behind him",
+  "camera_motion": "pushes in slowly on the boy",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the boy. Initially courtiers bow. A moment later the boy looks around uncertainly. Then a curtain moves behind him. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S45",
+  "input_image": "S45 (02_image_prompts)",
+  "main_motion": "he narrows his eyes; the lamp flickers; he grips the hilt",
+  "camera_motion": "pushes in slowly on the regent",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up pushes in slowly on the regent. Initially he narrows his eyes. A moment later the lamp flickers. Then he grips the hilt. The figure stays an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall and a lamp are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S46",
+  "input_image": "S46 (02_image_prompts)",
+  "main_motion": "the boy turns a page; a guard shifts; shadows lengthen",
+  "camera_motion": "looks through the lattice",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The point-of-view looks through the lattice. Initially the boy turns a page. A moment later a guard shifts. Then shadows lengthen. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only silence and a distant gong are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S47",
+  "input_image": "S47 (02_image_prompts)",
+  "main_motion": "a hand moves a piece; another piece is pushed aside; the lamp shadow sways",
+  "camera_motion": "holds above the map",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down holds above the map. Initially a hand moves a piece. A moment later another piece is pushed aside. Then the lamp shadow sways. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S48",
+  "input_image": "S48 (02_image_prompts)",
+  "main_motion": "one army marches out; another marches in; banners are swapped on the wall",
+  "camera_motion": "pans slowly across the gate",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the gate. Initially one army marches out. A moment later another marches in. Then banners are swapped on the wall. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only marching and drums are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S49",
+  "input_image": "S49 (02_image_prompts)",
+  "main_motion": "an envoy turns away; a door closes behind them; dust swirls in the doorway",
+  "camera_motion": "follows the envoys out",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot follows the envoys out. Initially an envoy turns away. A moment later a door closes behind them. Then dust swirls in the doorway. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only footsteps and a closing door are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S50",
+  "input_image": "S50 (02_image_prompts)",
+  "main_motion": "the gate swings shut; a horse rears; a guard raises his hand",
+  "camera_motion": "holds on the gate",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close shot holds on the gate. Initially the gate swings shut. A moment later a horse rears. Then a guard raises his hand. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only creaking wood and horses are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S51",
+  "input_image": "S51 (02_image_prompts)",
+  "main_motion": "elephants walk in step; canopies join together; petals fall",
+  "camera_motion": "pans slowly along the procession",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly along the procession. Initially elephants walk in step. A moment later canopies join together. Then petals fall. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only drums, shehnai and a crowd are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S52",
+  "input_image": "S52 (02_image_prompts)",
+  "main_motion": "oxen pull a cannon; soldiers polish bronze barrels; smoke rises from cooking fires",
+  "camera_motion": "glides slowly over the camp",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot glides slowly over the camp. Initially oxen pull a cannon. A moment later soldiers polish bronze barrels. Then smoke rises from cooking fires. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a busy camp and oxen are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S52b",
+  "input_image": "S52b (02_image_prompts)",
+  "main_motion": "soldiers polish the bronze; a flag of plain cloth stirs above it; sunlight glints on the muzzle",
+  "camera_motion": "rises slowly along the barrel",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly along the barrel. Initially soldiers polish the bronze. A moment later a flag of plain cloth stirs above it. Then sunlight glints on the muzzle. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and murmuring soldiers are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S53",
+  "input_image": "S53 (02_image_prompts)",
+  "main_motion": "the lines begin to move; dust rises; the river glints",
+  "camera_motion": "glides slowly towards the armies",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly towards the armies. Initially the lines begin to move. A moment later dust rises. Then the river glints. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and distant drums are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S54",
+  "input_image": "S54 (02_image_prompts)",
+  "main_motion": "he raises his hand; the horns sound; the commanders ride forward",
+  "camera_motion": "rises slowly towards the regent",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly towards the regent. Initially he raises his hand. A moment later the horns sound. Then the commanders ride forward. The figure stays an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only horns and a roaring army are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S55",
+  "input_image": "S55 (02_image_prompts)",
+  "main_motion": "the cannons fire; smoke rolls forward; the ranks scatter",
+  "camera_motion": "shakes gently with each blast",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot shakes gently with each blast. Initially the cannons fire. A moment later smoke rolls forward. Then the ranks scatter. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only cannon thunder and shouts are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S56",
+  "input_image": "S56 (02_image_prompts)",
+  "main_motion": "the riders gallop; smoke closes behind them; they vanish into the haze",
+  "camera_motion": "follows the riders slowly",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The silhouette follows the riders slowly. Initially the riders gallop. A moment later smoke closes behind them. Then they vanish into the haze. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only hooves and distant battle are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S57",
+  "input_image": "S57 (02_image_prompts)",
+  "main_motion": "a hand sets down the magnifying glass; a page turns; the lamp flickers",
+  "camera_motion": "pushes in slowly on the model cannon",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the model cannon. Initially a hand sets down the magnifying glass. A moment later a page turns. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S58",
+  "input_image": "S58 (02_image_prompts)",
+  "main_motion": "dust settles on the gold; smoke drifts past; a broken banner falls nearby",
+  "camera_motion": "holds on the parasol",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close shot holds on the parasol. Initially dust settles on the gold. A moment later smoke drifts past. Then a broken banner falls nearby. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and distant cries are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S59",
+  "input_image": "S59 (02_image_prompts)",
+  "main_motion": "soldiers pour through the gate; carts roll out; dust fills the street",
+  "camera_motion": "holds on the gateway",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot holds on the gateway. Initially soldiers pour through the gate. A moment later carts roll out. Then dust fills the street. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a crowd and cart wheels are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S60",
+  "input_image": "S60 (02_image_prompts)",
+  "main_motion": "flames rise from a roof; sparks float up; a wooden beam falls",
+  "camera_motion": "drifts slowly down the street",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The high-angle drifts slowly down the street. Initially flames rise from a roof. A moment later sparks float up. Then a wooden beam falls. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only crackling fire and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S61",
+  "input_image": "S61 (02_image_prompts)",
+  "main_motion": "smoke thins away; light falls on the pillars; a bird lands on a beam",
+  "camera_motion": "pushes in slowly between the pillars",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly between the pillars. Initially smoke thins away. A moment later light falls on the pillars. Then a bird lands on a beam. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only silence and birds are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S62",
+  "input_image": "S62 (02_image_prompts)",
+  "main_motion": "grass waves in the wind; a crow lands on the platform; clouds pass over",
+  "camera_motion": "pans slowly across the enclosure",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the enclosure. Initially grass waves in the wind. A moment later a crow lands on the platform. Then clouds pass over. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and a crow are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S63",
+  "input_image": "S63 (02_image_prompts)",
+  "main_motion": "the carts climb the road; the elephants plod on; the fort gate opens",
+  "camera_motion": "follows the caravan slowly",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot follows the caravan slowly. Initially the carts climb the road. A moment later the elephants plod on. Then the fort gate opens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only carts and wind are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S64",
+  "input_image": "S64 (02_image_prompts)",
+  "main_motion": "his pen moves; he turns a page; the lamp flickers",
+  "camera_motion": "holds over his shoulder",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The over-the-shoulder holds over his shoulder. Initially his pen moves. A moment later he turns a page. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a scratching pen are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S65",
+  "input_image": "S65 (02_image_prompts)",
+  "main_motion": "the two clasp hands; officials nod; a curtain stirs",
+  "camera_motion": "pushes in slowly on the handshake",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the handshake. Initially the two clasp hands. A moment later officials nod. Then a curtain stirs. The figure stays an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet court are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S66",
+  "input_image": "S66 (02_image_prompts)",
+  "main_motion": "grass sways around it; the river glints behind; the light turns orange",
+  "camera_motion": "pulls back slowly from the cannon",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up pulls back slowly from the cannon. Initially grass sways around it. A moment later the river glints behind. Then the light turns orange. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and the river are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S67",
+  "input_image": "S67 (02_image_prompts)",
+  "main_motion": "the armies split apart; dust trails spread; the plain empties",
+  "camera_motion": "rises slowly above the plain",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot rises slowly above the plain. Initially the armies split apart. A moment later dust trails spread. Then the plain empties. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and fading drums are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S67b",
+  "input_image": "S67b (02_image_prompts)",
+  "main_motion": "an actor raises his hand; the audience leans forward; the stage light brightens",
+  "camera_motion": "pushes in slowly towards the stage",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly towards the stage. Initially an actor raises his hand. A moment later the audience leans forward. Then the stage light brightens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a hushed audience are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S68",
+  "input_image": "S68 (02_image_prompts)",
+  "main_motion": "long shadows stretch; the river shines; the sun touches the hills",
+  "camera_motion": "glides slowly over the ruins",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly over the ruins. Initially long shadows stretch. A moment later the river shines. Then the sun touches the hills. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and evening birds are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S69",
+  "input_image": "S69 (02_image_prompts)",
+  "main_motion": "the visitors look up; sunlight touches the carvings; birds fly past",
+  "camera_motion": "rises slowly towards the chariot",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly towards the chariot. Initially the visitors look up. A moment later sunlight touches the carvings. Then birds fly past. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only morning birds and quiet voices are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S70",
+  "input_image": "S70 (02_image_prompts)",
+  "main_motion": "the coracle drifts; ripples spread; the sun sinks",
+  "camera_motion": "holds steady on the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot holds steady on the river. Initially the coracle drifts. A moment later ripples spread. Then the sun sinks. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and evening birds are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S71",
+  "input_image": "S71 (02_image_prompts)",
+  "main_motion": "the light fades; stars appear; the river darkens",
+  "camera_motion": "rises slowly into the sky",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial rises slowly into the sky. Initially the light fades. A moment later stars appear. Then the river darkens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and crickets are heard. Epic historical oil painting of medieval South India with cinematic movie-poster drama."
+ }
+]

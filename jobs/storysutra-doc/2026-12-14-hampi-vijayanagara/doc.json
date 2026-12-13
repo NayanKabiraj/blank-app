@@ -1,0 +1,2440 @@
+{
+ "slug": "hampi",
+ "topic": "हम्पी का इतिहास: विजयनगर साम्राज्य का उदय और पतन (1336-1565)",
+ "lesson": "Vijayanagara rose for two centuries on trade, horses and strong walls; most historians today trace its fall at Talikota to shifting alliances and a lag in artillery, not to a war of religions.",
+ "narrator": "hin-advait-male",
+ "privacy": "private",
+ "job_size": 39,
+ "style": "Epic historical oil painting of medieval South India with cinematic movie-poster drama.",
+ "palette": "golden amber sunset, deep crimson, rich historical gold, tropical green, warm sandstone, ocean blue and dramatic dark shadows",
+ "places": {
+  "battlefield": "The place is the flat dusty plain beside the Krishna river near Talikota in the Deccan in January 1565, with low scrub, dust clouds and distant hills.",
+  "city": "The place is Vijayanagara on the Tungabhadra river in the Deccan of South India in the 1500s, with giant rounded granite boulders, stone temples with tall towers and green palm-lined fields.",
+  "river": "The place is the rocky bank of the wide Tungabhadra river in the Deccan of South India, with granite boulders, round coracle boats and palm trees.",
+  "bazaar": "The place is the long stone-pillared bazaar street of Vijayanagara in the 1500s, with stone colonnades, traders' stalls and a tall temple tower at the far end.",
+  "court": "The place is the royal enclosure of Vijayanagara in the 1500s, with a carved stone platform, silk canopies, brass lamps and courtiers in white.",
+  "walls": "The place is the massive cut-stone fortification walls of Vijayanagara, with square bastions, a stone gateway and granite hills behind.",
+  "coast": "The place is a palm-lined harbour on the west coast of India in the early 1500s, with wooden sailing ships, warehouses and a sandy shore.",
+  "camp": "The place is a Deccan sultanate army camp in the 1560s, with large white tents, plain cloth banners, war elephants and bronze cannons.",
+  "ruins": "The place is the ruins of Hampi today, with broken stone halls, temple towers and giant granite boulders under a wide sky.",
+  "anegondi": "The place is Anegondi on the north bank of the Tungabhadra river in the 1330s, with rough stone walls and boulder hills.",
+  "raichur": "The place is the stone fort of Raichur in the Deccan in 1520, with thick walls on a rocky rise and a dry plain around it.",
+  "deccanfort": "The place is a hill fort of the Deccan in the 1500s, with stone ramparts climbing a rocky hill.",
+  "study": "The place is a historian's study with old books, rolled maps, a brass lamp and a wooden desk.",
+  "vittala": "The place is the Vittala temple at Hampi, with carved granite halls, slender stone pillars and the stone chariot in the courtyard."
+ },
+ "characters": [
+  {
+   "id": "kdr",
+   "name": "कृष्णदेवराय (Krishnadevaraya)",
+   "say": "कृष्ण-देव-राय",
+   "tag": "a tall broad-shouldered South Indian emperor of about forty with a neat black moustache, a tall conical white silk cap, heavy gold necklaces and a white silk robe with a gold-bordered sash",
+   "basis": "Historically informed reconstruction; the Chandragiri Museum sculpture shows him with a tall cap. No contemporary painted portrait is used."
+  },
+  {
+   "id": "rr",
+   "name": "रामराय (Rama Raya)",
+   "say": "राम-राय",
+   "tag": "an elderly South Indian regent with a grey moustache, a white turban with a gold band, a dark red silk robe and a gold chain",
+   "basis": "Artistic reconstruction; no portrait is used."
+  },
+  {
+   "id": "paes",
+   "name": "डोमिंगो पाएस (Domingo Paes)",
+   "say": "डो-मिंगो पा-एस",
+   "tag": "a Portuguese traveller of the 1520s with a short dark beard, a black felt hat, a dark doublet with a white collar and a leather notebook",
+   "basis": "Artistic reconstruction of a 16th-century Portuguese traveller."
+  }
+ ],
+ "never_show": [
+  "modern buildings, roads, wires or clothing",
+  "firearms in scenes before 1500",
+  "readable lettering, real flags or invented coats of arms",
+  "deity images (rule 36)",
+  "gore: deaths are shown through objects (a fallen parasol, smoke)"
+ ],
+ "pronunciations": [
+  {
+   "word": "Krishnadevaraya",
+   "say": "कृष्ण-देव-राय"
+  },
+  {
+   "word": "Tungabhadra",
+   "say": "तुंग-भद्रा"
+  },
+  {
+   "word": "Amuktamalyada",
+   "say": "आ-मुक्त-माल्य-दा"
+  },
+  {
+   "word": "Rakshasi-Tangadi",
+   "say": "राक्षसी-तंगड़ी"
+  },
+  {
+   "word": "Penukonda",
+   "say": "पेनु-कोंडा"
+  },
+  {
+   "word": "Domingo Paes",
+   "say": "डोमिंगो पाएस"
+  },
+  {
+   "word": "Vidyaranya",
+   "say": "विद्या-रण्य"
+  }
+ ],
+ "sources": [
+  {
+   "id": "W1",
+   "title": "Vijayanagara Empire",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W2",
+   "title": "Hampi",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Hampi",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W3",
+   "title": "Krishnadevaraya",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Krishnadevaraya",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W4",
+   "title": "Battle of Talikota",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W5",
+   "title": "Rama Raya",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Aliya_Rama_Raya",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W6",
+   "title": "Battle of Raichur",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Raichur",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W7",
+   "title": "Domingo Paes",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Domingo_Paes",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W8",
+   "title": "Fernão Nunes",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Fern%C3%A3o_Nunes",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W9",
+   "title": "Niccolò de' Conti",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_de%27_Conti",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W10",
+   "title": "Harihara I",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Harihara_I",
+   "date": "opened 13-14 Dec 2026",
+   "opened": true
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Vijayanagara was founded in 1336 by the brothers Harihara I and Bukka Raya I (Sangama dynasty)",
+   "sources": [
+    "W1",
+    "W10"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "high"
+  },
+  {
+   "id": "C2",
+   "text": "The founders' earlier service (Hoysala officers or Kakatiya commanders) is disputed",
+   "sources": [
+    "W1",
+    "W10"
+   ],
+   "status": "DISPUTED",
+   "confidence": "high"
+  },
+  {
+   "id": "C3",
+   "text": "Sage Vidyaranya's role in the founding is a tradition with limited inscriptional support",
+   "sources": [
+    "W1",
+    "W2"
+   ],
+   "status": "LEGEND",
+   "confidence": "high"
+  },
+  {
+   "id": "C4",
+   "text": "The Kampili kingdom fell to Tughlaq forces in the 1320s; Vijayanagara arose afterwards",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C5",
+   "text": "The first capital was Anegondi on the north bank; it moved under Bukka Raya I for easier defence",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C6",
+   "text": "Vijayanagara means City of Victory",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "high"
+  },
+  {
+   "id": "C7",
+   "text": "Hampi lies on the Tungabhadra among granite boulders",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "high"
+  },
+  {
+   "id": "C8",
+   "text": "Niccolò de' Conti visited about 1420; the Hampi article cites his circumference of 60 miles",
+   "sources": [
+    "W9",
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C10",
+   "text": "The Hazara Rama temple is dated to the early 15th century and attributed to Devaraya I",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C11",
+   "text": "Krishnadevaraya of the Tuluva dynasty ruled 1509-1529",
+   "sources": [
+    "W1",
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "high"
+  },
+  {
+   "id": "C12",
+   "text": "An inscription of 1509 at the Virupaksha temple records his coronation",
+   "sources": [
+    "W1",
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C13",
+   "text": "From 1510 he had friendly relations with the Portuguese in Goa and obtained guns and Arabian horses",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C14",
+   "text": "Battle of Raichur, 19 May 1520: victory over Ismail Adil Shah; about 16,000 Vijayanagara soldiers died",
+   "sources": [
+    "W3",
+    "W6"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C15",
+   "text": "Army sizes at Raichur (700,000 foot) are said, and figures vary between accounts",
+   "sources": [
+    "W3",
+    "W6"
+   ],
+   "status": "DISPUTED",
+   "confidence": "low"
+  },
+  {
+   "id": "C16",
+   "text": "In 1513 at Pangal he was defeated by Golconda and retreated",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C17",
+   "text": "He wrote the Telugu Amuktamalyada; eight Telugu poets were the Ashtadiggajas; he knew Kannada, Sanskrit, Telugu and Tamil; Kannada was the court language",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C18",
+   "text": "Domingo Paes, about 1520, found the city comparable to Rome, with lakes, aqueducts and a market of precious stones",
+   "sources": [
+    "W7",
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C19",
+   "text": "Fernão Nunes (1535-1537) wrote of massive fortifications and watch towers",
+   "sources": [
+    "W8"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C20",
+   "text": "Babur considered Krishnadevaraya the most powerful Indian ruler",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C21",
+   "text": "The Vittala temple (early-mid 16th century) and its stone chariot",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C22",
+   "text": "The Vittala pillars sound when struck; their use for music and dance is tradition",
+   "sources": [
+    "W2"
+   ],
+   "status": "LEGEND",
+   "confidence": "medium"
+  },
+  {
+   "id": "C23",
+   "text": "Virupaksha is the oldest shrine, extended in the Vijayanagara era, with a tall gopuram",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C24",
+   "text": "Trade in horses (through ports such as Cannanore), pepper and cardamom, cotton and Kollur diamonds",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C25",
+   "text": "Modern estimates call it the world's second-largest city by 1500 and probably India's richest",
+   "sources": [
+    "W2"
+   ],
+   "status": "DISPUTED",
+   "confidence": "low"
+  },
+  {
+   "id": "C26",
+   "text": "The Mahanavami platform, the Lotus Mahal of unclear use and the elephant stables of eleven chambers",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C27",
+   "text": "Krishnadevaraya died on 17 October 1529 (the Raichur article says 1530)",
+   "sources": [
+    "W3",
+    "W6"
+   ],
+   "status": "DISPUTED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C28",
+   "text": "Eaton argues Krishna Raya underestimated military technology after Raichur",
+   "sources": [
+    "W6"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C29",
+   "text": "Achyuta Deva Raya ruled to 1542; the minor Sadasiva Raya was a puppet; Rama Raya, son-in-law of Krishnadevaraya, was regent 1542-1565",
+   "sources": [
+    "W5",
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "high"
+  },
+  {
+   "id": "C30",
+   "text": "Rama Raya kept the sultanates divided, fought for Ahmadnagar in 1549 (Kalyana) and allied with Bijapur in 1557; the strategy worked about twenty years",
+   "sources": [
+    "W5",
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C31",
+   "text": "Rama Raya made a treaty with the Portuguese to stop horses reaching Bijapur",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C32",
+   "text": "Ahmadnagar, Bijapur, Bidar and Golconda united through marriage alliances (Berar's part is argued)",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C33",
+   "text": "Battle of Talikota, 23 January 1565, near Rakshasi-Tangadi by the Krishna",
+   "sources": [
+    "W4",
+    "W5",
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "high"
+  },
+  {
+   "id": "C34",
+   "text": "The account that the Gilani brothers defected is rejected by many scholars as later speculation by Cesare de Federici",
+   "sources": [
+    "W4"
+   ],
+   "status": "DISPUTED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C35",
+   "text": "The sultanates' artillery and the gap in gunpowder technology decided the battle (the page's main explanation); its duration is debated",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C36",
+   "text": "Rama Raya was beheaded; Venkatadri was likely killed; Tirumala withdrew",
+   "sources": [
+    "W4",
+    "W5"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C37",
+   "text": "After the battle the armies plundered the city unopposed",
+   "sources": [
+    "W4",
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C50",
+   "text": "Older accounts say the city burned or was sacked for six months; the extent of destruction is contested",
+   "sources": [
+    "W4",
+    "W2"
+   ],
+   "status": "DISPUTED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C51",
+   "text": "A 1346 inscription for a grant to the Sringeri matha calls Harihara ruler of the land between the eastern and western seas and names the capital Vidya Nagara",
+   "sources": [
+    "W10"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C52",
+   "text": "Ports of the empire included Mangalore, Honavar, Bhatkal, Barkur, Cochin, Cannanore and Machilipatnam",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C53",
+   "text": "Timmarusu was his prime minister and Tenali Ramakrishna one of his advisers",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C54",
+   "text": "In 1524 he made his son Tirumala Raya crown prince; the prince died soon after, reportedly poisoned, and Krishnadevaraya had Timmarusu blinded on suspicion",
+   "sources": [
+    "W3"
+   ],
+   "status": "DISPUTED",
+   "confidence": "low"
+  },
+  {
+   "id": "C55",
+   "text": "After Raichur he occupied the palace at Bijapur and proclaimed a son of a former Bahmani king as king of the Deccan, which stiffened the sultans' hostility",
+   "sources": [
+    "W6"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C56",
+   "text": "The sultanates used the Malik-i-Maidan cannon, stated to be the largest cast bronze ordnance in the world",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C57",
+   "text": "Girish Karnad's play Crossing to Talikota is based on Eaton's analysis",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C38",
+   "text": "Federici wrote the city was not altogether destroyed; the Royal Center was never rebuilt and royal patronage ceased",
+   "sources": [
+    "W2",
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C39",
+   "text": "Tirumala stayed two years then moved to Penukonda; later capitals Chandragiri (1592) and Vellore (1604); the empire broke up by the 1640s",
+   "sources": [
+    "W1",
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C40",
+   "text": "Colonial and nationalist historians framed Talikota as a clash of civilizations; Eaton, Thapar, Stein, Subrahmanyam and others reject it",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C41",
+   "text": "Hampi: UNESCO World Heritage Site 1986, endangered 1999-2006, more than 1,600 remains over about 4,100 ha",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C43",
+   "text": "The name Hampi from Pampa is a traditional etymology",
+   "sources": [
+    "W2"
+   ],
+   "status": "LEGEND",
+   "confidence": "medium"
+  },
+  {
+   "id": "C44",
+   "text": "After the Sangama came the Saluva and then the Tuluva dynasty (the article's dates disagree)",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C45",
+   "text": "Paes and Barbosa called him an able administrator who led campaigns and tended wounded soldiers",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C46",
+   "text": "He besieged Udayagiri of the Gajapatis; the Krishna river became the boundary",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C47",
+   "text": "Portuguese accounts say Bijapur used cannons extensively at Raichur, Vijayanagara minimally",
+   "sources": [
+    "W6"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C48",
+   "text": "Aqueducts fed the city; the royal stepped tank was excavated in the 1980s",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C49",
+   "text": "The sultanates' alliance did not last long",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  }
+ ],
+ "chapters": [
+  {
+   "stage": "THE GREAT MYSTERY",
+   "title": "1565: एक शहर का आख़िरी साल",
+   "first_scene": "S01"
+  },
+  {
+   "stage": "THE LAND BEFORE THE LEGEND",
+   "title": "तुंगभद्रा के किनारे",
+   "first_scene": "S07"
+  },
+  {
+   "stage": "THE RISE OF POWER",
+   "title": "पत्थरों का शहर",
+   "first_scene": "S15"
+  },
+  {
+   "stage": "THE ARRIVAL OF NEW POWERS",
+   "title": "समुद्र से आई नई ताक़त",
+   "first_scene": "S21"
+  },
+  {
+   "stage": "THE GOLDEN AGE AND TRANSFORMATION",
+   "title": "कृष्णदेवराय का स्वर्ण युग",
+   "first_scene": "S27"
+  },
+  {
+   "stage": "THE CONFLICT",
+   "title": "रामराय की चाल",
+   "first_scene": "S44"
+  },
+  {
+   "stage": "THE HISTORICAL CLIMAX",
+   "title": "तालिकोटा, 23 जनवरी 1565",
+   "first_scene": "S53"
+  },
+  {
+   "stage": "THE LEGACY",
+   "title": "हार की असली वजह",
+   "first_scene": "S64"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "period": "January 1565",
+   "line": "23 जनवरी 1565। कृष्णा नदी के पास, तालिकोटा के मैदान में दो विशाल सेनाएँ आमने-सामने खड़ी हैं। हवा में धूल है, और हाथियों की चिंघाड़।",
+   "claims": [
+    "C33"
+   ],
+   "shot": "A wide shot",
+   "subject": "of two vast armies facing each other across a dusty plain, rows of war elephants with armour, horsemen and foot soldiers with spears, banners of plain cloth.",
+   "place": "battlefield",
+   "light": "harsh golden morning sunlight through drifting dust",
+   "camera": "pushes in slowly over the plain",
+   "motion": [
+    "dust drifts between the two lines",
+    "an elephant raises its trunk",
+    "the banners ripple in the wind"
+   ],
+   "ambience": "wind, distant drums and elephants",
+   "characters": [],
+   "label": "तालिकोटा, 23 जनवरी 1565"
+  },
+  {
+   "id": "S02",
+   "period": "January 1565",
+   "line": "एक तरफ़ हैं विजयनगर के सर्वेसर्वा, बुज़ुर्ग रामराय। दूसरी तरफ़ दक्कन की चार सल्तनतें, जो इस बार एक साथ उतरी हैं।",
+   "claims": [
+    "C29",
+    "C32",
+    "C33"
+   ],
+   "shot": "A low-angle close-up",
+   "subject": "of the regent seated on a richly decorated war elephant, looking out over his army with a steady face.",
+   "place": "battlefield",
+   "light": "warm golden light from the left",
+   "camera": "holds steady on the regent",
+   "motion": [
+    "the regent turns his head slowly",
+    "the elephant's ears move",
+    "dust passes in front of him"
+   ],
+   "ambience": "wind and the low rumble of an army",
+   "characters": [
+    "rr"
+   ]
+  },
+  {
+   "id": "S03",
+   "period": "1500s",
+   "line": "और दक्षिण में, तुंगभद्रा के किनारे, वह शहर है जिसे एक पुर्तगाली यात्री ने रोम जितना बड़ा बताया था। उसका नाम है विजयनगर।",
+   "claims": [
+    "C18"
+   ],
+   "shot": "An aerial",
+   "subject": "view of a vast city of stone temples, palaces and markets spread between rounded granite hills beside a curving river.",
+   "place": "city",
+   "light": "soft golden late-afternoon light",
+   "camera": "glides slowly forward over the city",
+   "motion": [
+    "smoke from kitchens rises",
+    "birds wheel over the temple towers",
+    "light glints on the river"
+   ],
+   "ambience": "birds and a faint city murmur",
+   "characters": []
+  },
+  {
+   "id": "S04",
+   "period": "1565",
+   "line": "कुछ ही दिनों बाद यह शहर लूटा जाएगा, और इसकी चहल-पहल भरी गलियाँ हमेशा के लिए सूनी हो जाएँगी। आज हम इसे हम्पी के खंडहरों के नाम से जानते हैं।",
+   "claims": [
+    "C37",
+    "C41"
+   ],
+   "shot": "A medium shot",
+   "subject": "of the busy stone bazaar street with traders, cloth stalls and bullock carts, dark smoke rising far behind the temple tower.",
+   "place": "bazaar",
+   "light": "dimming amber light under a darkening sky",
+   "camera": "pans slowly along the street",
+   "motion": [
+    "traders look up towards the smoke",
+    "a bullock cart stops",
+    "the smoke column grows"
+   ],
+   "ambience": "a busy street falling quiet",
+   "characters": []
+  },
+  {
+   "id": "S05",
+   "period": "today",
+   "line": "सवाल यह है कि भारत का शायद सबसे अमीर शहर, कुछ ही महीनों में खंडहर कैसे बन गया? और क्या वजह सचमुच वही थी, जो अक्सर बताई जाती है?",
+   "claims": [
+    "C25",
+    "C50"
+   ],
+   "shot": "A high-angle",
+   "subject": "view of broken stone halls and a lone temple tower among giant boulders, a lonely path winding between them.",
+   "place": "ruins",
+   "light": "soft orange sunset light",
+   "camera": "drifts slowly over the ruins",
+   "motion": [
+    "long shadows creep across the stones",
+    "a hawk circles above",
+    "the sun sinks behind a boulder hill"
+   ],
+   "ambience": "wind over empty stones",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S06",
+   "period": "1336-1565",
+   "line": "इस सवाल का जवाब पाने के लिए हमें दो सौ तीस साल पीछे चलना होगा, तुंगभद्रा नदी के किनारे, जहाँ इस साम्राज्य की नींव पड़ी।",
+   "claims": [],
+   "shot": "A top-down",
+   "subject": "view of an old hand-painted parchment map of the Deccan without lettering, a winding blue river and small painted temples and hills.",
+   "place": "study",
+   "light": "warm lamplight from the upper left",
+   "camera": "moves slowly across the map",
+   "motion": [
+    "the lamplight flickers",
+    "the parchment edge curls slightly",
+    "the river line seems to glow"
+   ],
+   "ambience": "a quiet room and paper rustling",
+   "characters": []
+  },
+  {
+   "id": "S07",
+   "period": "1300s",
+   "line": "दक्कन के इस इलाक़े में तुंगभद्रा नदी विशाल ग्रेनाइट चट्टानों के बीच से बहती है। चारों तरफ़ ऐसे पत्थर, मानो किसी ने पहाड़ तोड़कर बिखेर दिए हों।",
+   "claims": [
+    "C7"
+   ],
+   "shot": "An aerial",
+   "subject": "view of the wide river flowing between fields of enormous rounded granite boulders and green palm groves.",
+   "place": "river",
+   "light": "soft misty dawn light",
+   "camera": "glides slowly along the river",
+   "motion": [
+    "mist lifts from the water",
+    "a coracle drifts downstream",
+    "sunlight touches the boulder tops"
+   ],
+   "ambience": "flowing water and morning birds",
+   "characters": []
+  },
+  {
+   "id": "S08",
+   "period": "legend",
+   "line": "स्थानीय परंपरा कहती है कि इस नदी का पुराना नाम पंपा था। पंपा से हंपा, और हंपा से बना हम्पी। यह नाम की एक पारंपरिक कहानी है।",
+   "claims": [
+    "C43"
+   ],
+   "shot": "A close shot",
+   "subject": "of the river water flowing over smooth granite steps at a quiet riverside shrine with a small stone pavilion and oil lamps.",
+   "place": "river",
+   "light": "warm early morning light",
+   "camera": "holds close on the water",
+   "motion": [
+    "water runs over the steps",
+    "an oil lamp flickers",
+    "a leaf floats past"
+   ],
+   "ambience": "water and a temple bell far away",
+   "characters": [],
+   "framing": "legend"
+  },
+  {
+   "id": "S09",
+   "period": "1320s",
+   "line": "चौदहवीं सदी के तीसरे दशक में इस इलाक़े का कंपिली राज्य, दिल्ली के तुग़लक़ सुल्तान की सेना के हाथों गिर चुका था।",
+   "claims": [
+    "C4"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a small hill fort with rough stone walls smoking on a hilltop at dusk, horsemen with lances riding past below.",
+   "place": "deccanfort",
+   "light": "red dusk light under dark clouds",
+   "camera": "pans slowly across the hill",
+   "motion": [
+    "smoke rises from the fort",
+    "the horsemen ride on",
+    "the clouds darken"
+   ],
+   "ambience": "wind and distant hooves",
+   "characters": []
+  },
+  {
+   "id": "S10",
+   "period": "1336",
+   "line": "इसी उथल-पुथल के बीच दो भाई सामने आए, हरिहर और बुक्का। 1336 में उन्होंने तुंगभद्रा के किनारे एक नए राज्य की नींव रखी, जो आगे चलकर एक साम्राज्य बना।",
+   "claims": [
+    "C1"
+   ],
+   "shot": "A silhouette",
+   "subject": "of two brothers in simple armour standing side by side on a boulder above the river, looking at the land below.",
+   "place": "anegondi",
+   "light": "bright sunrise light behind them",
+   "camera": "holds still behind the two figures",
+   "motion": [
+    "the sun rises behind them",
+    "their capes stir in the wind",
+    "light spreads across the valley"
+   ],
+   "ambience": "wind and the river below",
+   "characters": [],
+   "label": "हरिहर और बुक्का, 1336"
+  },
+  {
+   "id": "S11",
+   "period": "1330s",
+   "line": "ये भाई पहले किसके सेनापति थे, इस पर इतिहासकार आज भी बँटे हुए हैं। कुछ उन्हें होयसल दरबार से जोड़ते हैं, कुछ वारंगल के काकतीयों से।",
+   "claims": [
+    "C2"
+   ],
+   "shot": "A top-down",
+   "subject": "view of a wooden desk with two open old books with blank pages, palm-leaf manuscripts tied with string and a brass lamp between them.",
+   "place": "study",
+   "light": "warm lamplight from the left",
+   "camera": "moves slowly between the two books",
+   "motion": [
+    "a page turns in a draft",
+    "the lamp flame dips",
+    "the palm leaves rustle"
+   ],
+   "ambience": "a quiet room and turning pages",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S12",
+   "period": "1330s",
+   "line": "एक पुरानी परंपरा कहती है कि ऋषि विद्यारण्य ने इन भाइयों को प्रेरणा दी थी। पर उस समय के शिलालेख इसकी ज़्यादा पुष्टि नहीं करते।",
+   "claims": [
+    "C3"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a calm forest hermitage on a hillside with a thatched hut, an old sage seen far away from behind sitting under a tree, two visitors approaching on a path.",
+   "place": "river",
+   "light": "soft green morning light through trees",
+   "camera": "pushes in slowly along the path",
+   "motion": [
+    "the visitors walk on",
+    "leaves drift down",
+    "smoke rises from the hut"
+   ],
+   "ambience": "forest birds and a stream",
+   "characters": [],
+   "framing": "legend"
+  },
+  {
+   "id": "S12b",
+   "period": "1346",
+   "line": "1346 का एक शिलालेख, जो शृंगेरी मठ को दिए दान का है, हरिहर को पूर्वी और पश्चिमी समुद्र के बीच की धरती का राजा बताता है, और राजधानी का नाम विद्यानगर लिखता है।",
+   "claims": [
+    "C51"
+   ],
+   "shot": "A close-up",
+   "subject": "of a weathered granite slab with long rows of carved old script lines too worn to read, a hand brushing dust off it.",
+   "place": "anegondi",
+   "light": "warm low side light",
+   "camera": "slides slowly along the carved lines",
+   "motion": [
+    "the hand brushes the dust away",
+    "light rakes across the grooves",
+    "a leaf falls on the stone"
+   ],
+   "ambience": "wind and a soft brush",
+   "characters": []
+  },
+  {
+   "id": "S13",
+   "period": "1330s-1350s",
+   "line": "पहली राजधानी नदी के उत्तरी किनारे पर, आनेगोंदी में थी। बुक्का राय के समय राजधानी दक्षिणी किनारे पर आ गई, जहाँ रक्षा करना आसान था।",
+   "claims": [
+    "C5"
+   ],
+   "shot": "A high-angle",
+   "subject": "view of a river crossing with coracle boats carrying stone blocks and workers from a walled village on one bank to boulder hills on the other.",
+   "place": "anegondi",
+   "light": "clear warm midday light",
+   "camera": "drifts slowly across the river",
+   "motion": [
+    "the coracles cross the water",
+    "workers lift stone blocks",
+    "a new wall rises on the far bank"
+   ],
+   "ambience": "water, voices far away and tapping stone",
+   "characters": []
+  },
+  {
+   "id": "S14",
+   "period": "1300s",
+   "line": "इस नए शहर का नाम रखा गया विजयनगर, यानी जीत का शहर। आने वाले दो सौ से ज़्यादा सालों तक यह दक्षिण की सबसे बड़ी ताक़त बना रहा।",
+   "claims": [
+    "C6"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of a massive stone city gateway with square bastions and guards with spears, a long road leading in.",
+   "place": "walls",
+   "light": "bright golden morning light",
+   "camera": "rises slowly up the gateway",
+   "motion": [
+    "guards change position",
+    "a cart rolls through the gate",
+    "a flag of plain cloth unfurls on top"
+   ],
+   "ambience": "wind, cart wheels and footsteps",
+   "characters": [],
+   "label": "विजयनगर = जीत का शहर"
+  },
+  {
+   "id": "S15",
+   "period": "1400s",
+   "line": "राजाओं ने शहर के चारों तरफ़ कटे हुए पत्थरों की मोटी दीवारें बनवाईं। बाद में पुर्तगाली यात्री नूनेस ने इन विशाल किलेबंदियों और निगरानी बुर्जों के बारे में लिखा।",
+   "claims": [
+    "C19"
+   ],
+   "shot": "A wide shot",
+   "subject": "of masons fitting huge cut stone blocks into a fortification wall with wooden scaffolding and ramps, watch towers on the hills.",
+   "place": "walls",
+   "light": "warm afternoon light",
+   "camera": "pans slowly along the wall",
+   "motion": [
+    "a block is lowered into place",
+    "workers pull ropes",
+    "dust rises from chisels"
+   ],
+   "ambience": "chisels, ropes and voices",
+   "characters": []
+  },
+  {
+   "id": "S16",
+   "period": "about 1420",
+   "line": "लगभग 1420 में इटली का एक व्यापारी, निकोलो दे कोंती, विजयनगर पहुँचा। हम्पी पर लिखे लेखों में उसके हवाले से शहर का घेरा साठ मील बताया जाता है।",
+   "claims": [
+    "C8"
+   ],
+   "shot": "A medium shot",
+   "subject": "of a European merchant in a long Venetian coat and cap seen from behind, looking up at the city gate among Indian traders and horses.",
+   "place": "walls",
+   "light": "soft golden morning light",
+   "camera": "follows the merchant slowly",
+   "motion": [
+    "he stops and looks up",
+    "a trader points to the gate",
+    "horses pass beside him"
+   ],
+   "ambience": "a busy gateway and hooves",
+   "characters": [],
+   "label": "निकोलो दे कोंती, ~1420"
+  },
+  {
+   "id": "S17",
+   "period": "early 1400s",
+   "line": "पंद्रहवीं सदी की शुरुआत का हज़ारा राम मंदिर, जिसकी दीवारों पर पत्थर में उकेरे जुलूस, घोड़े और नर्तक आज भी दिखते हैं। इसे देवराय प्रथम से जोड़ा जाता है।",
+   "claims": [
+    "C10"
+   ],
+   "shot": "An extreme close-up",
+   "subject": "of finely carved stone wall reliefs showing rows of processions with horses, elephants and dancers.",
+   "place": "city",
+   "light": "warm raking side light",
+   "camera": "slides slowly along the carvings",
+   "motion": [
+    "light moves across the reliefs",
+    "dust motes float",
+    "the shadow deepens in the grooves"
+   ],
+   "ambience": "a quiet courtyard and wind",
+   "characters": []
+  },
+  {
+   "id": "S18",
+   "period": "1400s-1500s",
+   "line": "शहर का सबसे पुराना मंदिर विरूपाक्ष है, जिसके कुछ हिस्से विजयनगर से भी पुराने हैं। राजाओं ने इसे बढ़ाया, और इसका ऊँचा गोपुरम दूर से दिखता है।",
+   "claims": [
+    "C23"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of a towering tiered stone temple gateway tower rising above a courtyard with pilgrims small at its base.",
+   "place": "city",
+   "light": "golden sunset light on the tower",
+   "camera": "tilts slowly up the tower",
+   "motion": [
+    "pigeons fly from the tower",
+    "pilgrims walk through the gate",
+    "the sky turns deeper orange"
+   ],
+   "ambience": "bells far away and pigeons",
+   "characters": []
+  },
+  {
+   "id": "S19",
+   "period": "late 1400s",
+   "line": "पंद्रहवीं सदी के आख़िर में राजवंश बदले। संगम वंश के बाद सालुव आए, और फिर तुलुव वंश, जिससे इस साम्राज्य का सबसे मशहूर राजा निकलने वाला था।",
+   "claims": [
+    "C44"
+   ],
+   "shot": "A wide shot",
+   "subject": "of an empty carved stone throne platform under a silk canopy in a royal hall, three royal banners of plain cloth hanging in a row.",
+   "place": "court",
+   "light": "shafts of dusty light from high windows",
+   "camera": "pushes in slowly towards the throne",
+   "motion": [
+    "the canopy stirs",
+    "dust floats in the light",
+    "a lamp is lit beside the throne"
+   ],
+   "ambience": "a quiet hall and soft wind",
+   "characters": []
+  },
+  {
+   "id": "S20",
+   "period": "1509",
+   "line": "उसका नाम था कृष्णदेवराय। 1509 में वह गद्दी पर बैठा, और विरूपाक्ष मंदिर के एक शिलालेख में उसके राज्याभिषेक का ज़िक्र आज भी मौजूद है।",
+   "claims": [
+    "C11",
+    "C12"
+   ],
+   "shot": "A medium close",
+   "subject": "shot of the emperor standing in a temple hall as priests in white pour water from brass vessels for his coronation, courtiers watching.",
+   "place": "court",
+   "light": "warm golden lamplight",
+   "camera": "pushes in slowly on the emperor",
+   "motion": [
+    "water pours from a brass vessel",
+    "the emperor bows his head",
+    "flower petals fall"
+   ],
+   "ambience": "chanting far away and temple bells",
+   "characters": [
+    "kdr"
+   ],
+   "label": "कृष्णदेवराय, 1509"
+  },
+  {
+   "id": "S21",
+   "period": "1510",
+   "line": "इसी समय पश्चिमी तट पर एक नई ताक़त पहुँच चुकी थी। पुर्तगाली जहाज़ गोवा में ठिकाना बना रहे थे, और भारत के व्यापार पर उनकी नज़र थी।",
+   "claims": [
+    "C13"
+   ],
+   "shot": "A wide shot",
+   "subject": "of tall Portuguese sailing ships with square white sails anchored in a palm-lined bay, small boats rowing to the shore.",
+   "place": "coast",
+   "light": "soft hazy morning light",
+   "camera": "holds steady on the bay",
+   "motion": [
+    "the sails are lowered",
+    "boats row towards the shore",
+    "waves lap the sand"
+   ],
+   "ambience": "gulls, oars and waves",
+   "characters": []
+  },
+  {
+   "id": "S22",
+   "period": "early 1500s",
+   "line": "विजयनगर को सबसे ज़्यादा ज़रूरत थी अच्छे घोड़ों की। युद्ध के घोड़े समुद्र पार से आते थे, और कन्नूर जैसे बंदरगाहों पर उतारे जाते थे।",
+   "claims": [
+    "C24"
+   ],
+   "shot": "A medium shot",
+   "subject": "of grooms leading tall Arabian horses down a wooden ramp from a ship onto a jetty, traders counting coins nearby.",
+   "place": "coast",
+   "light": "bright warm daylight",
+   "camera": "follows a horse down the ramp",
+   "motion": [
+    "a horse steps onto the jetty",
+    "a groom calms it",
+    "a trader writes in a ledger"
+   ],
+   "ambience": "hooves on wood and waves",
+   "characters": []
+  },
+  {
+   "id": "S22b",
+   "period": "1500s",
+   "line": "साम्राज्य के तटों पर मंगलोर, होनावर, भटकल, कोचीन और कन्नूर जैसे बंदरगाह थे, और पूर्व में मछलीपट्टनम। समुद्र से आने वाला व्यापार इन्हीं से होकर गुज़रता था।",
+   "claims": [
+    "C52"
+   ],
+   "shot": "An aerial",
+   "subject": "view of a busy palm-fringed harbour town with dozens of wooden sailing ships, warehouses and boats carrying sacks to shore.",
+   "place": "coast",
+   "light": "bright clear morning light",
+   "camera": "glides slowly along the harbour",
+   "motion": [
+    "ships raise their sails",
+    "boats ferry sacks to the shore",
+    "gulls wheel over the masts"
+   ],
+   "ambience": "gulls, waves and a busy port",
+   "characters": []
+  },
+  {
+   "id": "S23",
+   "period": "1510",
+   "line": "1510 से कृष्णदेवराय ने गोवा के पुर्तगालियों से दोस्ताना रिश्ते रखे। उनसे उसे अरबी घोड़े मिले, और बंदूकें भी।",
+   "claims": [
+    "C13"
+   ],
+   "shot": "An over-the-shoulder",
+   "subject": "view from behind the emperor seated in his court as Portuguese envoys in dark coats present muskets and lead an Arabian horse forward.",
+   "place": "court",
+   "light": "warm afternoon light",
+   "camera": "holds behind the emperor's shoulder",
+   "motion": [
+    "an envoy bows",
+    "a musket is laid on a carpet",
+    "the horse tosses its head"
+   ],
+   "ambience": "a hushed court and hooves",
+   "characters": [
+    "kdr"
+   ]
+  },
+  {
+   "id": "S24",
+   "period": "early 1500s",
+   "line": "बदले में विजयनगर के पास देने को बहुत कुछ था। पहाड़ों से काली मिर्च और इलायची, खेतों से कपास, और कोल्लूर की खदानों से हीरे।",
+   "claims": [
+    "C24"
+   ],
+   "shot": "A top-down",
+   "subject": "view of a market table heaped with black pepper, green cardamom, raw cotton and a small cloth pouch of rough diamonds beside brass scales.",
+   "place": "bazaar",
+   "light": "warm soft daylight",
+   "camera": "drifts slowly over the goods",
+   "motion": [
+    "a hand weighs pepper on the scales",
+    "diamonds glint in the pouch",
+    "cotton fluffs stir"
+   ],
+   "ambience": "a busy market and clinking scales",
+   "characters": []
+  },
+  {
+   "id": "S25",
+   "period": "about 1520",
+   "line": "लगभग 1520 में एक और पुर्तगाली, डोमिंगो पाएस, व्यापारियों के साथ इस शहर में आया। उसने जो देखा, उसे लिखकर वह अपने देश ले गया।",
+   "claims": [
+    "C18"
+   ],
+   "shot": "A medium shot",
+   "subject": "of the traveller walking with Indian merchants and loaded bullock carts towards the great city gate, looking around in wonder.",
+   "place": "walls",
+   "light": "golden morning light",
+   "camera": "tracks slowly beside the traveller",
+   "motion": [
+    "he lifts his hat",
+    "the carts roll through the gate",
+    "he opens his notebook"
+   ],
+   "ambience": "carts, hooves and voices",
+   "characters": [
+    "paes"
+   ],
+   "label": "डोमिंगो पाएस, ~1520"
+  },
+  {
+   "id": "S26",
+   "period": "about 1520",
+   "line": "पाएस ने लिखा कि यह शहर उसकी नज़र में रोम जितना बड़ा है। हरियाली, नहरें, कृत्रिम झीलें, और क़ीमती पत्थरों का बड़ा बाज़ार।",
+   "claims": [
+    "C18"
+   ],
+   "shot": "An over-the-shoulder",
+   "subject": "view from behind the traveller writing in his notebook on a terrace, the vast city with lakes, canals and temple towers spread below.",
+   "place": "city",
+   "light": "soft warm evening light",
+   "camera": "holds over his shoulder",
+   "motion": [
+    "his pen moves across the page",
+    "lamps begin to glow in the city",
+    "birds cross the lake"
+   ],
+   "ambience": "a quiet terrace and distant bells",
+   "characters": [
+    "paes"
+   ]
+  },
+  {
+   "id": "S27",
+   "period": "1500s",
+   "line": "विजयनगर के बाज़ारों में सोना और रत्न ढेरों में बिकते थे। कुछ आधुनिक अनुमान इसे 1500 के आसपास दुनिया का दूसरा सबसे बड़ा शहर मानते हैं, पर यह एक अनुमान ही है।",
+   "claims": [
+    "C25"
+   ],
+   "shot": "A close-up",
+   "subject": "of a jeweller's stall with heaps of rubies, pearls and gold coins on red cloth, a merchant holding a gem up to the light.",
+   "place": "bazaar",
+   "light": "warm golden light",
+   "camera": "pushes in slowly on the gems",
+   "motion": [
+    "the gem sparkles",
+    "pearls are poured into a bowl",
+    "coins are stacked"
+   ],
+   "ambience": "a busy bazaar and clinking coins",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S28",
+   "period": "1510s",
+   "line": "कृष्णदेवराय सिर्फ़ महलों में बैठने वाला राजा नहीं था। विदेशी यात्रियों के मुताबिक़ वह ख़ुद युद्ध में उतरता था और घायल सैनिकों की देखभाल करता था।",
+   "claims": [
+    "C45"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of the emperor on horseback in armour leading cavalry across a river ford, soldiers cheering behind him.",
+   "place": "river",
+   "light": "bright morning light with spray",
+   "camera": "follows the emperor across the ford",
+   "motion": [
+    "the horse splashes through water",
+    "soldiers raise their spears",
+    "spray catches the sun"
+   ],
+   "ambience": "hooves in water and a cheering army",
+   "characters": [
+    "kdr"
+   ]
+  },
+  {
+   "id": "S29",
+   "period": "1512-1514",
+   "line": "पूर्व में उसने ओडिशा के गजपति राजाओं के उदयगिरि किले को घेरा। लड़ाइयों के बाद कृष्णा नदी को दोनों राज्यों की सीमा माना गया।",
+   "claims": [
+    "C46"
+   ],
+   "shot": "A wide shot",
+   "subject": "of an army camp around a tall hill fort with siege ladders and tents, smoke from campfires rising.",
+   "place": "deccanfort",
+   "light": "dramatic overcast light",
+   "camera": "pans slowly around the fort",
+   "motion": [
+    "soldiers carry ladders",
+    "smoke drifts across the hill",
+    "a horn is raised on the wall"
+   ],
+   "ambience": "a war camp and wind",
+   "characters": []
+  },
+  {
+   "id": "S30",
+   "period": "1513",
+   "line": "पर हर लड़ाई जीत नहीं थी, और इतिहास यह भी याद रखता है। 1513 में पांगल के पास गोलकुंडा की सेना से उसे हार झेलनी पड़ी, और पीछे हटना पड़ा।",
+   "claims": [
+    "C16"
+   ],
+   "shot": "A profile",
+   "subject": "view of a tired column of soldiers and horses withdrawing along a dusty road at dusk, banners lowered.",
+   "place": "battlefield",
+   "light": "dim red dusk light",
+   "camera": "tracks slowly beside the column",
+   "motion": [
+    "soldiers trudge on",
+    "a horse limps",
+    "the sun sinks behind the hills"
+   ],
+   "ambience": "tired footsteps and wind",
+   "characters": []
+  },
+  {
+   "id": "S31",
+   "period": "1520",
+   "line": "फिर आया 1520। उन्नीस मई को रायचूर के किले के पास, बीजापुर के इस्माइल आदिल शाह से निर्णायक लड़ाई हुई।",
+   "claims": [
+    "C14"
+   ],
+   "shot": "An aerial",
+   "subject": "view of a stone fort on a rocky rise surrounded by a huge army with elephants and cavalry, smoke rising from the walls.",
+   "place": "raichur",
+   "light": "harsh hot noon light",
+   "camera": "circles slowly over the fort",
+   "motion": [
+    "smoke bursts from the walls",
+    "cavalry charges across the plain",
+    "dust rises high"
+   ],
+   "ambience": "cannon thunder and a roaring army",
+   "characters": [],
+   "label": "रायचूर, 1520"
+  },
+  {
+   "id": "S32",
+   "period": "1520",
+   "line": "किले की दीवारों से तोपें आग उगल रही थीं। विजयनगर की सेना पहले बिखर गई, फिर राजा ने उसे दोबारा जोड़ा और जवाबी हमला किया।",
+   "claims": [
+    "C14",
+    "C47"
+   ],
+   "shot": "A medium shot",
+   "subject": "of cannons firing from the fort walls in clouds of smoke while soldiers below take cover behind shields.",
+   "place": "raichur",
+   "light": "flashes of fire in smoky light",
+   "camera": "shakes gently with each blast",
+   "motion": [
+    "a cannon fires",
+    "smoke rolls over the wall",
+    "soldiers surge forward again"
+   ],
+   "ambience": "cannon blasts and shouting",
+   "characters": []
+  },
+  {
+   "id": "S33",
+   "period": "1520",
+   "line": "आख़िर में रायचूर का किला जीत लिया गया, और बीजापुर के सुल्तान को कृष्णा नदी के पार लौटना पड़ा। पर इस घेराबंदी में विजयनगर के क़रीब सोलह हज़ार सैनिक मारे गए।",
+   "claims": [
+    "C14"
+   ],
+   "shot": "A wide shot",
+   "subject": "of soldiers raising the royal parasol over the captured fort gate as smoke clears, broken siege ladders on the ground.",
+   "place": "raichur",
+   "light": "pale evening light through smoke",
+   "camera": "pulls back slowly from the gate",
+   "motion": [
+    "the parasol is raised",
+    "smoke thins away",
+    "a few soldiers kneel"
+   ],
+   "ambience": "a quiet battlefield and wind",
+   "characters": []
+  },
+  {
+   "id": "S34",
+   "period": "1520",
+   "line": "कहा जाता है कि इस युद्ध में सात लाख पैदल सैनिक उतरे थे। पर अलग-अलग स्रोत अलग आँकड़े देते हैं, और इतिहासकार इन्हें सावधानी से देखते हैं।",
+   "claims": [
+    "C15"
+   ],
+   "shot": "A high-angle",
+   "subject": "view of a vast column of foot soldiers stretching to the horizon across the plain, tiny in the distance.",
+   "place": "battlefield",
+   "light": "hazy golden light",
+   "camera": "drifts slowly along the column",
+   "motion": [
+    "the column moves forward",
+    "dust rises behind it",
+    "the haze softens the horizon"
+   ],
+   "ambience": "a marching army far away",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S34b",
+   "period": "1520",
+   "line": "जीत के बाद कृष्णदेवराय ने बीजापुर के महल पर क़ब्ज़ा किया, और एक पुराने बहमनी सुल्तान के बेटे को दक्कन का सुल्तान घोषित किया। इससे सुल्तानों की नाराज़गी गहरी हो गई।",
+   "claims": [
+    "C55"
+   ],
+   "shot": "A wide shot",
+   "subject": "of the victorious army marching through the gate of a domed Deccan palace, the emperor on horseback at the front and nobles watching from balconies.",
+   "place": "deccanfort",
+   "light": "hard bright noon light",
+   "camera": "follows the army through the gate",
+   "motion": [
+    "the emperor rides in",
+    "nobles step back on the balconies",
+    "dust fills the courtyard"
+   ],
+   "ambience": "marching feet and drums",
+   "characters": [
+    "kdr"
+   ]
+  },
+  {
+   "id": "S35",
+   "period": "1520",
+   "line": "इस जीत में एक बात छिपी थी। पुर्तगाली विवरणों के अनुसार बीजापुर ने तोपों का भरपूर इस्तेमाल किया, जबकि विजयनगर ने बहुत कम।",
+   "claims": [
+    "C47"
+   ],
+   "shot": "A close-up",
+   "subject": "of a large bronze cannon on a wooden carriage on the fort wall, smoke curling from its mouth after firing.",
+   "place": "raichur",
+   "light": "dramatic side light through smoke",
+   "camera": "pushes in slowly on the cannon",
+   "motion": [
+    "smoke curls from the barrel",
+    "a gunner wipes the bronze",
+    "embers glow on the ground"
+   ],
+   "ambience": "a distant blast and wind",
+   "characters": []
+  },
+  {
+   "id": "S36",
+   "period": "1510s-1520s",
+   "line": "कृष्णदेवराय कवि भी था। उसने तेलुगु में आमुक्तमाल्यदा नाम का काव्य लिखा, और उसके दरबार के आठ तेलुगु कवि अष्टदिग्गज कहलाते थे।",
+   "claims": [
+    "C17"
+   ],
+   "shot": "A medium shot",
+   "subject": "of the emperor seated on cushions in a lamp-lit pavilion reading from palm-leaf manuscripts while eight poets sit in a half circle listening.",
+   "place": "court",
+   "light": "warm golden lamplight",
+   "camera": "moves slowly around the circle",
+   "motion": [
+    "the emperor turns a palm leaf",
+    "a poet nods",
+    "a lamp flame sways"
+   ],
+   "ambience": "a quiet hall and soft voices",
+   "characters": [
+    "kdr"
+   ],
+   "label": "आमुक्तमाल्यदा"
+  },
+  {
+   "id": "S37",
+   "period": "1510s-1520s",
+   "line": "वह कन्नड़, संस्कृत, तेलुगु और तमिल जानता था, और दरबार की भाषा कन्नड़ थी। बाबर ने भी उसे भारत का सबसे ताक़तवर राजा माना।",
+   "claims": [
+    "C17",
+    "C20"
+   ],
+   "shot": "A profile",
+   "subject": "view of the emperor listening to scholars holding four different manuscripts, a window behind showing the city towers.",
+   "place": "court",
+   "light": "soft afternoon light from the window",
+   "camera": "holds on the emperor in profile",
+   "motion": [
+    "a scholar presents a manuscript",
+    "the emperor smiles slightly",
+    "a breeze stirs the curtain"
+   ],
+   "ambience": "a quiet hall and a breeze",
+   "characters": [
+    "kdr"
+   ]
+  },
+  {
+   "id": "S37b",
+   "period": "1510s-1520s",
+   "line": "उसके प्रधानमंत्री थे तिम्मरसु, और सलाहकारों में एक नाम था तेनाली रामकृष्ण, जिन्हें आज बच्चे-बच्चे तेनालीराम की चतुर कहानियों से जानते हैं।",
+   "claims": [
+    "C53"
+   ],
+   "shot": "A medium shot",
+   "subject": "of an older minister with a white turban and a smiling witty courtier in a bright turban standing before the emperor, courtiers laughing.",
+   "place": "court",
+   "light": "warm afternoon light",
+   "camera": "moves slowly across the three men",
+   "motion": [
+    "the courtier gestures playfully",
+    "the emperor laughs",
+    "the minister shakes his head with a smile"
+   ],
+   "ambience": "laughter in a hall",
+   "characters": [
+    "kdr"
+   ],
+   "label": "तिम्मरसु और तेनालीराम"
+  },
+  {
+   "id": "S38",
+   "period": "1500s",
+   "line": "इसी दौर में विट्ठल मंदिर का काम आगे बढ़ा। इसके आँगन में खड़ा पत्थर का रथ आज हम्पी की सबसे मशहूर पहचान बन चुका है।",
+   "claims": [
+    "C21"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of the carved stone chariot in the temple courtyard with its stone wheels and carved halls behind.",
+   "place": "vittala",
+   "light": "golden early morning light",
+   "camera": "rises slowly around the chariot",
+   "motion": [
+    "sunlight climbs the carvings",
+    "birds land on the halls",
+    "shadows shorten"
+   ],
+   "ambience": "morning birds and wind",
+   "characters": [],
+   "label": "विट्ठल मंदिर"
+  },
+  {
+   "id": "S39",
+   "period": "1500s",
+   "line": "इस मंदिर के पतले खंभों को थपथपाने पर संगीत जैसी आवाज़ निकलती है। परंपरा कहती है कि यहाँ संगीत और नृत्य होते थे।",
+   "claims": [
+    "C22"
+   ],
+   "shot": "An extreme close-up",
+   "subject": "of a hand gently tapping a slender carved granite pillar in a temple hall.",
+   "place": "vittala",
+   "light": "soft warm side light",
+   "camera": "holds close on the pillar",
+   "motion": [
+    "the finger taps the stone",
+    "dust trembles off the carving",
+    "light shifts on the granite"
+   ],
+   "ambience": "soft ringing stone and wind",
+   "characters": [],
+   "framing": "legend"
+  },
+  {
+   "id": "S40",
+   "period": "1500s",
+   "line": "शाही अहाते में पत्थर का एक ऊँचा चबूतरा था, जिसे आज महानवमी डिब्बा कहते हैं। माना जाता है कि यहीं से राजा बड़े उत्सव देखते थे।",
+   "claims": [
+    "C26"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a tall stepped stone platform with carved friezes, crowds and dancers below it during a festival, lamps and silk canopies above.",
+   "place": "court",
+   "light": "warm festive torchlight at dusk",
+   "camera": "pushes in slowly towards the platform",
+   "motion": [
+    "dancers whirl",
+    "torches flare",
+    "the crowd raises their hands"
+   ],
+   "ambience": "drums and a festive crowd",
+   "characters": []
+  },
+  {
+   "id": "S41",
+   "period": "1500s",
+   "line": "शहर तक पानी पहुँचाने के लिए नहरें और जलसेतु बने थे। शाही अहाते की सीढ़ीदार बावड़ी 1980 के दशक की खुदाई में सामने आई।",
+   "claims": [
+    "C48"
+   ],
+   "shot": "A high-angle",
+   "subject": "view of a square stepped stone tank with symmetrical flights of steps and a stone aqueduct channel feeding it.",
+   "place": "court",
+   "light": "clear warm afternoon light",
+   "camera": "descends slowly into the tank",
+   "motion": [
+    "water trickles from the channel",
+    "ripples spread",
+    "light glints on the steps"
+   ],
+   "ambience": "trickling water",
+   "characters": []
+  },
+  {
+   "id": "S42",
+   "period": "1500s",
+   "line": "पास ही कमल महल है, जिसका असली उपयोग आज भी साफ़ नहीं। और हाथियों के लिए ग्यारह गुंबददार कमरों वाला लंबा अस्तबल।",
+   "claims": [
+    "C26"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a long building with a row of eleven domed chambers and arched doorways, elephants standing in some of them.",
+   "place": "court",
+   "light": "soft golden evening light",
+   "camera": "pans slowly along the domes",
+   "motion": [
+    "an elephant steps out",
+    "a keeper walks beside it",
+    "the domes glow in the sun"
+   ],
+   "ambience": "elephants and footsteps",
+   "characters": []
+  },
+  {
+   "id": "S42b",
+   "period": "1524-1525",
+   "line": "आख़िरी सालों में दुख आया। 1524 में बेटे तिरुमला राय को युवराज बनाया, पर बताया जाता है कि उसे ज़हर दिया गया, और शक में राजा ने तिम्मरसु को अंधा करवा दिया।",
+   "claims": [
+    "C54"
+   ],
+   "shot": "A silhouette",
+   "subject": "of the emperor standing alone in a dark palace corridor beside a small empty royal cradle-seat, a single lamp behind him.",
+   "place": "court",
+   "light": "dim cold blue light with one warm lamp",
+   "camera": "holds still on the lonely figure",
+   "motion": [
+    "the lamp flickers",
+    "the emperor lowers his head",
+    "a curtain moves in the draft"
+   ],
+   "ambience": "silence and wind in the corridor",
+   "characters": [
+    "kdr"
+   ],
+   "framing": "disputed"
+  },
+  {
+   "id": "S43",
+   "period": "1529",
+   "line": "1529 में बीमारी के बाद कृष्णदेवराय की मौत हो गई, हालाँकि एक स्रोत 1530 बताता है। उसके साथ विजयनगर का सबसे चमकदार दौर ढलने लगा।",
+   "claims": [
+    "C27"
+   ],
+   "shot": "A silhouette",
+   "subject": "of the palace towers against a fading sunset, a single lamp burning in one high window.",
+   "place": "court",
+   "light": "deep orange fading sunset",
+   "camera": "holds still on the palace",
+   "motion": [
+    "the sky darkens",
+    "the lamp flickers",
+    "the lamp goes out"
+   ],
+   "ambience": "evening wind and silence",
+   "characters": [],
+   "label": "1529",
+   "framing": "disputed"
+  },
+  {
+   "id": "S44",
+   "period": "1529-1542",
+   "line": "कृष्णदेवराय के बाद उसके भाई अच्युत देवराय ने 1542 तक राज किया। फिर गद्दी पर एक नाबालिग राजा बैठा, सदाशिव राय, जो खुद फ़ैसले लेने की उम्र में नहीं था।",
+   "claims": [
+    "C29"
+   ],
+   "shot": "A medium shot",
+   "subject": "of a young boy king seated on a large throne that dwarfs him, courtiers bowing before him.",
+   "place": "court",
+   "light": "cool pale light",
+   "camera": "pushes in slowly on the boy",
+   "motion": [
+    "courtiers bow",
+    "the boy looks around uncertainly",
+    "a curtain moves behind him"
+   ],
+   "ambience": "a quiet hall",
+   "characters": []
+  },
+  {
+   "id": "S45",
+   "period": "1542",
+   "line": "असली ताक़त थी रामराय के हाथ में, जो कृष्णदेवराय के दामाद थे। कन्नड़ में दामाद को अलिया कहते हैं, इसलिए लोग उन्हें अलिया रामराय कहते थे।",
+   "claims": [
+    "C29"
+   ],
+   "shot": "A close-up",
+   "subject": "of the regent's face in his court, eyes calm and sharp, hand resting on a sword hilt.",
+   "place": "court",
+   "light": "dramatic warm lamplight",
+   "camera": "pushes in slowly on the regent",
+   "motion": [
+    "he narrows his eyes",
+    "the lamp flickers",
+    "he grips the hilt"
+   ],
+   "ambience": "a quiet hall and a lamp",
+   "characters": [
+    "rr"
+   ],
+   "label": "अलिया रामराय"
+  },
+  {
+   "id": "S46",
+   "period": "1542-1565",
+   "line": "इतिहास के अनुसार सदाशिव राय बस नाम का राजा था। राज के सारे फ़ैसले रामराय लेते थे, और उन्होंने राजा को लगभग नज़रबंद रखा।",
+   "claims": [
+    "C29"
+   ],
+   "shot": "A point-of-view",
+   "subject": "view through a carved stone window lattice into a quiet palace room where the young king sits alone, guards at the door.",
+   "place": "court",
+   "light": "dim cool light",
+   "camera": "looks through the lattice",
+   "motion": [
+    "the boy turns a page",
+    "a guard shifts",
+    "shadows lengthen"
+   ],
+   "ambience": "silence and a distant gong",
+   "characters": []
+  },
+  {
+   "id": "S47",
+   "period": "1540s",
+   "line": "उत्तर में दक्कन की कई सल्तनतें थीं, जो आपस में लड़ती रहती थीं। रामराय की चाल थी कि ये कभी एक न हो पाएँ।",
+   "claims": [
+    "C30"
+   ],
+   "shot": "A top-down",
+   "subject": "view of a large painted map of the Deccan without lettering on a table, coloured carved pieces for armies, the regent's hand moving one piece.",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "holds above the map",
+   "motion": [
+    "a hand moves a piece",
+    "another piece is pushed aside",
+    "the lamp shadow sways"
+   ],
+   "ambience": "a quiet room",
+   "characters": []
+  },
+  {
+   "id": "S48",
+   "period": "1549-1557",
+   "line": "1549 में वह अहमदनगर की तरफ़ से लड़ा और कल्याण का किला दिलवाया। 1557 में उसने पाला बदला, और बीजापुर का साथ दिया।",
+   "claims": [
+    "C30"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a stone fort being handed over, one army marching out and another marching in under different plain banners.",
+   "place": "deccanfort",
+   "light": "bright midday light",
+   "camera": "pans slowly across the gate",
+   "motion": [
+    "one army marches out",
+    "another marches in",
+    "banners are swapped on the wall"
+   ],
+   "ambience": "marching and drums",
+   "characters": []
+  },
+  {
+   "id": "S49",
+   "period": "1550s-1560s",
+   "line": "बीस साल तक यह चाल काम करती रही। पर बार-बार पाला बदलने और अपमान भरी कूटनीति से सुल्तानों का ग़ुस्सा बढ़ता गया।",
+   "claims": [
+    "C30"
+   ],
+   "shot": "A medium shot",
+   "subject": "of envoys in rich robes leaving a court angrily, one envoy looking back over his shoulder.",
+   "place": "court",
+   "light": "tense amber light",
+   "camera": "follows the envoys out",
+   "motion": [
+    "an envoy turns away",
+    "a door closes behind them",
+    "dust swirls in the doorway"
+   ],
+   "ambience": "footsteps and a closing door",
+   "characters": []
+  },
+  {
+   "id": "S50",
+   "period": "1550s",
+   "line": "रामराय ने पुर्तगालियों से संधि भी की, ताकि बीजापुर तक समुद्र से आने वाले घोड़े न पहुँचें। घोड़ों का व्यापार अब एक हथियार बन चुका था।",
+   "claims": [
+    "C31"
+   ],
+   "shot": "A close shot",
+   "subject": "of a harbour gate closing in front of a line of horses held back by guards, ships in the bay behind.",
+   "place": "coast",
+   "light": "hard white daylight",
+   "camera": "holds on the gate",
+   "motion": [
+    "the gate swings shut",
+    "a horse rears",
+    "a guard raises his hand"
+   ],
+   "ambience": "creaking wood and horses",
+   "characters": []
+  },
+  {
+   "id": "S51",
+   "period": "1564",
+   "line": "फिर वह हुआ जिसका डर था। शादियों के रिश्तों के ज़रिए अहमदनगर, बीजापुर, बीदर और गोलकुंडा एक हो गए।",
+   "claims": [
+    "C32"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a royal wedding procession of the Deccan with decorated elephants and horsemen under four different coloured canopies meeting at a palace gate.",
+   "place": "camp",
+   "light": "warm festive afternoon light",
+   "camera": "pans slowly along the procession",
+   "motion": [
+    "elephants walk in step",
+    "canopies join together",
+    "petals fall"
+   ],
+   "ambience": "drums, shehnai and a crowd",
+   "characters": [],
+   "label": "चार सल्तनतें एक"
+  },
+  {
+   "id": "S52",
+   "period": "1564",
+   "line": "उनके पास एक चीज़ थी जो रायचूर में भी दिखी थी, अच्छी तरह संगठित तोपख़ाना। और अब ये सेनाएँ कृष्णा नदी के उत्तर में जुट रही थीं।",
+   "claims": [
+    "C35"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a huge army camp with rows of bronze cannons being pulled by oxen, elephants and white tents to the horizon.",
+   "place": "camp",
+   "light": "hazy golden morning light",
+   "camera": "glides slowly over the camp",
+   "motion": [
+    "oxen pull a cannon",
+    "soldiers polish bronze barrels",
+    "smoke rises from cooking fires"
+   ],
+   "ambience": "a busy camp and oxen",
+   "characters": []
+  },
+  {
+   "id": "S52b",
+   "period": "1560s",
+   "line": "कहा जाता है कि सल्तनतों के पास मलिक-ए-मैदान नाम की एक विशाल तोप भी थी, जिसे दुनिया की सबसे बड़ी ढली हुई कांसे की तोपों में गिना जाता है।",
+   "claims": [
+    "C56"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of an enormous bronze cannon with a decorated muzzle on a heavy wooden carriage, soldiers tiny beside it.",
+   "place": "camp",
+   "light": "dramatic golden side light",
+   "camera": "rises slowly along the barrel",
+   "motion": [
+    "soldiers polish the bronze",
+    "a flag of plain cloth stirs above it",
+    "sunlight glints on the muzzle"
+   ],
+   "ambience": "wind and murmuring soldiers",
+   "characters": [],
+   "label": "मलिक-ए-मैदान",
+   "framing": "disputed"
+  },
+  {
+   "id": "S53",
+   "period": "January 1565",
+   "line": "और इस तरह हम लौटते हैं 23 जनवरी 1565 पर। जगह, तालिकोटा के पास राक्षसी-तंगड़ी के गाँव, कृष्णा नदी के किनारे।",
+   "claims": [
+    "C33"
+   ],
+   "shot": "An aerial",
+   "subject": "view of two armies drawn up on a plain beside a broad river, villages small at the edges, dust rising.",
+   "place": "battlefield",
+   "light": "harsh golden morning light",
+   "camera": "glides slowly towards the armies",
+   "motion": [
+    "the lines begin to move",
+    "dust rises",
+    "the river glints"
+   ],
+   "ambience": "wind and distant drums",
+   "characters": []
+  },
+  {
+   "id": "S54",
+   "period": "January 1565",
+   "line": "विजयनगर की सेना की कमान ख़ुद बुज़ुर्ग रामराय के हाथ में थी, जो हाथी पर बैठकर सेना का नेतृत्व कर रहे थे। उनके साथ थे उनके भाई, तिरुमला और वेंकटाद्रि।",
+   "claims": [
+    "C36"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of the regent on his war elephant raising his hand to signal, two commanders on horseback beside him.",
+   "place": "battlefield",
+   "light": "bright hard sunlight",
+   "camera": "rises slowly towards the regent",
+   "motion": [
+    "he raises his hand",
+    "the horns sound",
+    "the commanders ride forward"
+   ],
+   "ambience": "horns and a roaring army",
+   "characters": [
+    "rr"
+   ]
+  },
+  {
+   "id": "S55",
+   "period": "January 1565",
+   "line": "लड़ाई कितनी देर चली, इस पर स्रोत एकमत नहीं हैं। पर इतना साफ़ है कि सुल्तानों के तोपख़ाने ने विजयनगर की कतारें तोड़ दीं।",
+   "claims": [
+    "C35"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a row of bronze cannons firing across the plain in great clouds of smoke, ranks of soldiers in front breaking apart.",
+   "place": "battlefield",
+   "light": "flashes of fire in thick smoke",
+   "camera": "shakes gently with each blast",
+   "motion": [
+    "the cannons fire",
+    "smoke rolls forward",
+    "the ranks scatter"
+   ],
+   "ambience": "cannon thunder and shouts",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S56",
+   "period": "January 1565",
+   "line": "एक मशहूर कहानी कहती है कि विजयनगर के दो मुस्लिम सेनापति, गिलानी भाई, लड़ाई के बीच दुश्मन से जा मिले।",
+   "claims": [
+    "C34"
+   ],
+   "shot": "A silhouette",
+   "subject": "of two horsemen riding away from one army towards another through drifting smoke.",
+   "place": "battlefield",
+   "light": "low red light through smoke",
+   "camera": "follows the riders slowly",
+   "motion": [
+    "the riders gallop",
+    "smoke closes behind them",
+    "they vanish into the haze"
+   ],
+   "ambience": "hooves and distant battle",
+   "characters": [],
+   "label": "विवादित कहानी",
+   "framing": "disputed"
+  },
+  {
+   "id": "S57",
+   "period": "today",
+   "line": "पर कई इतिहासकार इसे एक इतालवी व्यापारी का बाद में किया गया अंदाज़ा मानते हैं। उनके मुताबिक़ हार की असली वजह थी तोपों और बारूद में पिछड़ जाना।",
+   "claims": [
+    "C34",
+    "C35"
+   ],
+   "shot": "A medium shot",
+   "subject": "of a historian's desk with an open old book with blank pages, a small model bronze cannon and a magnifying glass.",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "pushes in slowly on the model cannon",
+   "motion": [
+    "a hand sets down the magnifying glass",
+    "a page turns",
+    "the lamp flickers"
+   ],
+   "ambience": "a quiet room",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S58",
+   "period": "January 1565",
+   "line": "रामराय पकड़े गए, और उनका सिर कलम कर दिया गया। वेंकटाद्रि शायद युद्ध में मारे गए, और तिरुमला बची हुई सेना लेकर पीछे हट गए।",
+   "claims": [
+    "C36"
+   ],
+   "shot": "A close shot",
+   "subject": "of a fallen gilded royal parasol lying in the dust of the battlefield, smoke drifting over it.",
+   "place": "battlefield",
+   "light": "dim grey light through smoke",
+   "camera": "holds on the parasol",
+   "motion": [
+    "dust settles on the gold",
+    "smoke drifts past",
+    "a broken banner falls nearby"
+   ],
+   "ambience": "wind and distant cries",
+   "characters": []
+  },
+  {
+   "id": "S59",
+   "period": "1565",
+   "line": "अब शहर को बचाने वाला कोई नहीं बचा था, क्योंकि सेना बिखर चुकी थी। विजयी सेनाएँ बिना रुकावट शहर में घुसीं, और उसे लूटा।",
+   "claims": [
+    "C37"
+   ],
+   "shot": "A wide shot",
+   "subject": "of armies streaming through the great open stone gateway of the city, carts being loaded in the street.",
+   "place": "walls",
+   "light": "harsh grey afternoon light",
+   "camera": "holds on the gateway",
+   "motion": [
+    "soldiers pour through the gate",
+    "carts roll out",
+    "dust fills the street"
+   ],
+   "ambience": "a crowd and cart wheels",
+   "characters": []
+  },
+  {
+   "id": "S60",
+   "period": "1565",
+   "line": "पुराने विवरण कहते हैं कि छह महीने तक शहर जलता रहा। खुदाई में मिला कोयला और आग से चटके पत्थर इस विनाश की गवाही देते हैं।",
+   "claims": [
+    "C50"
+   ],
+   "shot": "A high-angle",
+   "subject": "view of the stone bazaar street at night with wooden roofs burning and smoke rising into a red sky, the street empty.",
+   "place": "bazaar",
+   "light": "red firelight against a dark sky",
+   "camera": "drifts slowly down the street",
+   "motion": [
+    "flames rise from a roof",
+    "sparks float up",
+    "a wooden beam falls"
+   ],
+   "ambience": "crackling fire and wind",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S61",
+   "period": "1565",
+   "line": "पर हर इतिहासकार इसे पूरी तबाही नहीं मानता। इतालवी यात्री फ़ेदेरिची ने लिखा कि शहर पूरी तरह नष्ट नहीं हुआ था।",
+   "claims": [
+    "C38"
+   ],
+   "shot": "A medium shot",
+   "subject": "of a half-burnt stone hall still standing with its pillars intact, morning light breaking through the smoke.",
+   "place": "city",
+   "light": "pale morning light through smoke",
+   "camera": "pushes in slowly between the pillars",
+   "motion": [
+    "smoke thins away",
+    "light falls on the pillars",
+    "a bird lands on a beam"
+   ],
+   "ambience": "silence and birds",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S62",
+   "period": "after 1565",
+   "line": "फिर भी एक बात तय है। शाही केंद्र दोबारा कभी नहीं बसा, और मंदिरों और इमारतों का शाही संरक्षण हमेशा के लिए रुक गया।",
+   "claims": [
+    "C38"
+   ],
+   "shot": "A wide shot",
+   "subject": "of the empty royal enclosure with the stone platform and halls overgrown with grass, no people anywhere.",
+   "place": "court",
+   "light": "flat grey light",
+   "camera": "pans slowly across the enclosure",
+   "motion": [
+    "grass waves in the wind",
+    "a crow lands on the platform",
+    "clouds pass over"
+   ],
+   "ambience": "wind and a crow",
+   "characters": []
+  },
+  {
+   "id": "S63",
+   "period": "1567-1640s",
+   "line": "तिरुमला ने दो साल बाद राजधानी पेनुकोंडा ले जाई। फिर चंद्रगिरि, फिर वेल्लोर। सत्रहवीं सदी के बीच तक यह साम्राज्य बिखर गया।",
+   "claims": [
+    "C39"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a royal caravan with carts and elephants climbing a road towards a hill fort with stone walls.",
+   "place": "deccanfort",
+   "light": "dusky orange light",
+   "camera": "follows the caravan slowly",
+   "motion": [
+    "the carts climb the road",
+    "the elephants plod on",
+    "the fort gate opens"
+   ],
+   "ambience": "carts and wind",
+   "characters": [],
+   "label": "पेनुकोंडा → चंद्रगिरि → वेल्लोर"
+  },
+  {
+   "id": "S64",
+   "period": "today",
+   "line": "अब पहले सवाल पर लौटते हैं। अंग्रेज़ी राज के दौर के और बाद के कई इतिहासकारों ने इस लड़ाई को धर्मों की टक्कर की तरह लिखा।",
+   "claims": [
+    "C40"
+   ],
+   "shot": "An over-the-shoulder",
+   "subject": "view from behind a nineteenth-century writer at a desk writing a thick book with blank pages, a framed painting of a battle on the wall.",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "holds over his shoulder",
+   "motion": [
+    "his pen moves",
+    "he turns a page",
+    "the lamp flickers"
+   ],
+   "ambience": "a scratching pen",
+   "characters": []
+  },
+  {
+   "id": "S65",
+   "period": "today",
+   "line": "पर आज के कई इतिहासकार, जैसे रिचर्ड ईटन और रोमिला थापर, इसे नहीं मानते। वे याद दिलाते हैं कि रामराय ख़ुद बार-बार इन्हीं सुल्तानों से गठबंधन करते रहे।",
+   "claims": [
+    "C40"
+   ],
+   "shot": "A medium shot",
+   "subject": "of the regent and a Deccan sultan's envoy clasping hands in a court, both courts' officials watching.",
+   "place": "court",
+   "light": "warm golden light",
+   "camera": "pushes in slowly on the handshake",
+   "motion": [
+    "the two clasp hands",
+    "officials nod",
+    "a curtain stirs"
+   ],
+   "ambience": "a quiet court",
+   "characters": [
+    "rr"
+   ]
+  },
+  {
+   "id": "S66",
+   "period": "1520-1565",
+   "line": "उनकी नज़र में असली वजह थी राजनीति और तकनीक। बदलते गठबंधन, और बारूद व तोपों में पिछड़ना, वही कमज़ोरी जो रायचूर की जीत में छिप गई थी।",
+   "claims": [
+    "C28",
+    "C35"
+   ],
+   "shot": "A close-up",
+   "subject": "of a weathered bronze cannon half buried in grass beside the river, its barrel pointing at the sky.",
+   "place": "river",
+   "light": "low golden evening light",
+   "camera": "pulls back slowly from the cannon",
+   "motion": [
+    "grass sways around it",
+    "the river glints behind",
+    "the light turns orange"
+   ],
+   "ambience": "wind and the river",
+   "characters": []
+  },
+  {
+   "id": "S67",
+   "period": "after 1565",
+   "line": "और इतिहास की विडंबना देखिए। जो सल्तनतें तालिकोटा के लिए एक हुई थीं, उनका गठबंधन भी ज़्यादा दिन नहीं चला, और वे फिर आपस में उलझ गईं।",
+   "claims": [
+    "C49"
+   ],
+   "shot": "A wide shot",
+   "subject": "of four armies marching away from each other in four directions across a plain, their dust trails parting.",
+   "place": "battlefield",
+   "light": "soft late afternoon light",
+   "camera": "rises slowly above the plain",
+   "motion": [
+    "the armies split apart",
+    "dust trails spread",
+    "the plain empties"
+   ],
+   "ambience": "wind and fading drums",
+   "characters": []
+  },
+  {
+   "id": "S67b",
+   "period": "today",
+   "line": "यह कहानी आज भी लोगों को खींचती है। गिरीश कर्नाड का नाटक, क्रॉसिंग टू तालिकोटा, इसी नई सोच पर आधारित है।",
+   "claims": [
+    "C57"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a lamp-lit traditional theatre stage with actors in sixteenth-century Deccan costume facing each other, an audience in silhouette.",
+   "place": "study",
+   "light": "warm stage lamplight in darkness",
+   "camera": "pushes in slowly towards the stage",
+   "motion": [
+    "an actor raises his hand",
+    "the audience leans forward",
+    "the stage light brightens"
+   ],
+   "ambience": "a hushed audience",
+   "characters": []
+  },
+  {
+   "id": "S68",
+   "period": "today",
+   "line": "आज हम्पी के खंडहर चार हज़ार हेक्टेयर से ज़्यादा में फैले हैं। 1986 में यूनेस्को ने इसे विश्व धरोहर स्थल घोषित किया।",
+   "claims": [
+    "C41"
+   ],
+   "shot": "An aerial",
+   "subject": "view over the ruins of Hampi at sunset, temple towers and stone halls scattered among giant boulders beside the river.",
+   "place": "ruins",
+   "light": "deep golden sunset light",
+   "camera": "glides slowly over the ruins",
+   "motion": [
+    "long shadows stretch",
+    "the river shines",
+    "the sun touches the hills"
+   ],
+   "ambience": "wind and evening birds",
+   "characters": [],
+   "label": "यूनेस्को, 1986"
+  },
+  {
+   "id": "S69",
+   "period": "today",
+   "line": "सोलह सौ से ज़्यादा बचे हुए अवशेष, एक ऐसे शहर की याद दिलाते हैं जिसका नाम ही जीत था, पर जो बदलते वक़्त के साथ नहीं बदल पाया।",
+   "claims": [
+    "C41"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of the stone chariot at dawn with a few small visitors standing quietly before it.",
+   "place": "vittala",
+   "light": "soft pink dawn light",
+   "camera": "rises slowly towards the chariot",
+   "motion": [
+    "the visitors look up",
+    "sunlight touches the carvings",
+    "birds fly past"
+   ],
+   "ambience": "morning birds and quiet voices",
+   "characters": []
+  },
+  {
+   "id": "S70",
+   "period": "today",
+   "line": "आपके हिसाब से विजयनगर की हार की सबसे बड़ी वजह क्या थी, राजनीति, तकनीक, या कुछ और? कमेंट में ज़रूर बताइए।",
+   "claims": [],
+   "shot": "A wide shot",
+   "subject": "of a coracle drifting on the river at sunset among granite boulders, temple towers small on the far bank.",
+   "place": "river",
+   "light": "warm sunset light",
+   "camera": "holds steady on the river",
+   "motion": [
+    "the coracle drifts",
+    "ripples spread",
+    "the sun sinks"
+   ],
+   "ambience": "water and evening birds",
+   "characters": [],
+   "label": "आपकी राय?"
+  },
+  {
+   "id": "S71",
+   "period": "today",
+   "line": "वीडियो देखने के लिए धन्यवाद! अच्छा लगे तो लाइक, शेयर और सब्सक्राइब ज़रूर करें, ऐसी ही और ऐतिहासिक कहानियों के लिए।",
+   "claims": [],
+   "shot": "An aerial",
+   "subject": "view rising over the river and the boulder hills at dusk, the first stars appearing above the ruins.",
+   "place": "ruins",
+   "light": "deep blue dusk light",
+   "camera": "rises slowly into the sky",
+   "motion": [
+    "the light fades",
+    "stars appear",
+    "the river darkens"
+   ],
+   "ambience": "wind and crickets",
+   "characters": []
+  }
+ ],
+ "thumbnails": [
+  {
+   "id": "T1",
+   "pick": true,
+   "concept": "The emperor and his golden city",
+   "characters": [
+    "kdr"
+   ],
+   "text_side": "right",
+   "background": "on the left third a large regal portrait of the emperor from the chest up, looking towards the right, and behind and to the right the stone chariot, a towering temple gateway tower, the Tungabhadra river with coracles, giant granite boulders and war elephants on a ridge under a golden amber sunset sky.",
+   "title_space": "upper right two-thirds of the sky",
+   "main": "हम्पी",
+   "small": "का इतिहास",
+   "promise": "भारत का सबसे अमीर शहर कैसे उजड़ा?"
+  },
+  {
+   "id": "T2",
+   "concept": "The last battle",
+   "characters": [
+    "rr"
+   ],
+   "text_side": "left",
+   "background": "on the right third the regent on a war elephant from the waist up raising a sword, and to the left a battlefield with bronze cannons firing smoke, cavalry charging, and far behind the burning towers of a stone city under a crimson sky.",
+   "title_space": "upper left two-thirds of the sky",
+   "main": "विजयनगर",
+   "small": "का अंत",
+   "promise": "1565: एक जंग, एक साम्राज्य"
+  },
+  {
+   "id": "T3",
+   "concept": "The traveller's Rome",
+   "characters": [
+    "paes"
+   ],
+   "text_side": "right",
+   "background": "on the left third the Portuguese traveller in a black hat holding his notebook, looking at a vast stone city of temples, lakes and bazaars spread below him, the stone chariot and boulder hills in golden light, a plain parchment map shape of South India faintly in the sky.",
+   "title_space": "upper right two-thirds of the sky",
+   "main": "विजयनगर",
+   "small": "रोम जितना बड़ा शहर",
+   "promise": "जो खंडहर बन गया"
+  }
+ ],
+ "packaging": {
+  "titles": [
+   "हम्पी का इतिहास: भारत का सबसे अमीर शहर कैसे उजड़ा?",
+   "विजयनगर साम्राज्य की पूरी कहानी | History of Hampi #hampi #vijayanagara",
+   "1565 तालिकोटा: विजयनगर एक जंग में कैसे हारा?",
+   "कृष्णदेवराय से तालिकोटा तक: विजयनगर का उदय और पतन",
+   "रोम जितना बड़ा शहर, जो खंडहर बन गया | हम्पी"
+  ],
+  "recommended": 1,
+  "description": "हम्पी, यानी विजयनगर साम्राज्य की राजधानी: 1336 में तुंगभद्रा के किनारे बना एक राज्य, जो कृष्णदेवराय के दौर में दक्षिण भारत की सबसे बड़ी ताक़त बना, और 1565 में तालिकोटा की एक लड़ाई के बाद खंडहर में बदल गया। इस डॉक्यूमेंट्री में देखिए विजयनगर का उदय, पुर्तगाली यात्रियों की आँखों से उसकी दौलत, रामराय की राजनीति, तालिकोटा की लड़ाई, और इतिहासकार हार की असली वजह क्या मानते हैं।\n\nआपके हिसाब से विजयनगर की हार की सबसे बड़ी वजह क्या थी? कमेंट में बताइए।",
+  "tags": [
+   "hampi history in hindi",
+   "vijayanagara empire",
+   "vijaynagar samrajya ka patan",
+   "krishnadevaraya history in hindi",
+   "battle of talikota in hindi",
+   "history of hampi in hindi",
+   "indian history",
+   "history documentary"
+  ],
+  "keywords": [
+   "हम्पी का इतिहास",
+   "विजयनगर साम्राज्य",
+   "कृष्णदेवराय",
+   "तालिकोटा का युद्ध",
+   "रामराय",
+   "history of hampi",
+   "vijayanagara empire",
+   "battle of talikota"
+  ],
+  "hashtags": [
+   "#hampi",
+   "#vijayanagaraempire",
+   "#krishnadevaraya",
+   "#battleoftalikota",
+   "#indianhistory"
+  ],
+  "question": "आपके हिसाब से विजयनगर की हार की सबसे बड़ी वजह क्या थी: राजनीति, तकनीक या कुछ और?",
+  "pinned_comment": "इस वीडियो के सभी तथ्य स्रोतों से जाँचे गए हैं; जहाँ इतिहासकार एकमत नहीं, वहाँ हमने दोनों पक्ष बताए हैं। आप हम्पी गए हैं? अपना अनुभव लिखिए, और बताइए अगली डॉक्यूमेंट्री किस राज्य या राजा पर हो!"
+ },
+ "end": {
+  "scene": "S68",
+  "channel": "StorySutra",
+  "line": "ऐसी ही ऐतिहासिक कहानियों के लिए सब्सक्राइब करें"
+ },
+ "title_card": "हम्पी का इतिहास"
+}
