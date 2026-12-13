@@ -27,7 +27,7 @@ Reference film: `jobs/rupkotha-doc/2026-12-13-biryani-aloo/` (Kolkata biryani: w
 5. **Film job:**
    - Write `jobs/rupkotha-doc/<date>-<slug>/film.json` (see `shorts/docfilm.py`) and `thumbnail.jpg` (1280x720, under 2 MB).
    - Run `seo-research.yml` (hl=bn, gl=IN, Banglish seeds) and pick 5-8 tags and 2 title hashtags from it (rule 12).
-   - Run `python -m shorts.docfilm check`, push the folder to `main`, and dispatch `docfilm.yml` with `film` = its film.json.
+   - Run `python -m shorts.docfilm check`, push the folder to the run's branch `docs/<date>-<slug>` (never to `main`: rule 7), and dispatch `docfilm.yml` on `main` with `film` = its film.json and `film_ref` = that branch.
    - The workflow builds, checks for freezes, uploads (long video, chapters, thumbnail, AI label) and takes the next free release slot.
 6. **Record:** read `video_id` and `release` from the log; report the link, the release time, the hook and the loops. Clean up scratch MP4s.
 
