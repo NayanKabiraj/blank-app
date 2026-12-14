@@ -25,3 +25,11 @@ def test_ass_has_stage_boxes_top_left_and_card():
     assert "ফুলকপি ৫০০ গ্রাম  •  আলু ২টি" in a and "০:00:09.10" not in a
     card = [line for line in a.splitlines() if line.startswith("Dialogue: 2,")]
     assert len(card) == 2 and card[0].split(",")[1] == "0:00:09.10"   # the card starts with the last segment
+
+
+def test_card_has_like_share_subscribe_after_the_recipe():
+    a = recipecard.ass(_job(), 1088, 1920)
+    cta = [line for line in a.splitlines() if line.startswith("Dialogue: 3,")]
+    assert len(cta) == 1
+    assert "লাইক" in cta[0] and "শেয়ার" in cta[0] and "সাবস্ক্রাইব" in cta[0]
+    assert cta[0].split(",")[1] == "0:00:11.60"            # the card starts at 9.10 s, the ask 2.5 s later
