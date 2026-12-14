@@ -212,7 +212,7 @@ def qa(video: Path) -> dict:
 def publish(film: dict, video: Path, channel: str = "account2", film_dir: Path | None = None) -> dict:
     from . import schedule, upload
     privacy = film.get("privacy", "public")
-    slot = schedule.publish_at(privacy, channel)
+    slot = schedule.publish_at(privacy, channel, short=False)
     script = SimpleNamespace(title=film["title"], description=film["description"], tags=list(film["tags"]))
     thumb = (film_dir / film["thumbnail"]) if film_dir and film.get("thumbnail") else None
     vid = upload.upload(Path(video), script, film.get("lang", "bn"), short=False, description=description(film),
