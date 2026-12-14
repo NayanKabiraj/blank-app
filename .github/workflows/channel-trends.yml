@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "30 23 * * *"
   workflow_dispatch:
+    inputs:
+      status:
+        description: "only print these channels' verification flags (e.g. 'storybook' or 'main storybook account2'); empty = the normal refresh"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -30,9 +35,16 @@ jobs:
           cache: pip
           cache-dependency-path: shorts/requirements.txt
       - run: pip install -q -r shorts/requirements.txt
+      - name: Channel verification flags (read-only)
+        if: ${{ inputs.status != '' && inputs.status != null }}
+        env:
+          IN_STATUS: ${{ inputs.status }}
+        run: python -m shorts.channel_trends status $IN_STATUS
       - name: Fetch the channel numbers
+        if: ${{ inputs.status == '' || inputs.status == null }}
         run: python -m shorts.channel_trends fetch
       - name: Save
+        if: ${{ inputs.status == '' || inputs.status == null }}
         run: |
           if [ -n "$(git status --porcelain data/)" ]; then
             git config user.name "github-actions[bot]"
