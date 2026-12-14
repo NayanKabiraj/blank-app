@@ -1,11 +1,11 @@
 {
  "available": true,
- "generated": "2026-12-14T05:49:27+00:00",
+ "generated": "2026-12-14T10:57:01+00:00",
  "days": 28,
  "channel": {
   "viewCount": 13033,
   "subscriberCount": 48,
-  "videoCount": 269
+  "videoCount": 270
  },
  "channel_status": {
   "privacyStatus": "public",
@@ -14,6 +14,16 @@
   "isChannelMonetizationEnabled": false
  },
  "videos": [
+  {
+   "id": "b4Gpwbnss78",
+   "title": "What Is Occam's Razor? The Simplest Answer Rule Explained #occamsrazor #criticalthinking",
+   "published": "2026-12-14T08:30:06Z",
+   "duration": "PT1M34S",
+   "privacy": "public",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "hnpgTC3vKnY",
    "title": "Why Is English Spelling So Weird? The Great Vowel Shift #englishspelling #greatvowelshift",
@@ -35,22 +45,12 @@
    "comments": 0
   },
   {
-   "id": "b4Gpwbnss78",
-   "title": "What Is Occam's Razor? The Simplest Answer Rule Explained #occamsrazor #criticalthinking",
-   "published": "2026-12-14T01:31:26Z",
-   "duration": "PT1M34S",
-   "privacy": "private",
-   "views": 1,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "GD7kG14Ozn8",
    "title": "How Does a Plot Twist Work? Clues Hidden in Plain Sight #plottwist #writingtips",
    "published": "2026-12-13T14:30:10Z",
    "duration": "PT1M31S",
    "privacy": "public",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 0
   },
@@ -60,7 +60,7 @@
    "published": "2026-12-13T11:30:31Z",
    "duration": "PT1M37S",
    "privacy": "public",
-   "views": 7,
+   "views": 9,
    "likes": 1,
    "comments": 0
   },
@@ -70,7 +70,7 @@
    "published": "2026-12-13T08:30:12Z",
    "duration": "PT1M13S",
    "privacy": "public",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0
   },
@@ -170,7 +170,7 @@
    "published": "2026-12-09T08:30:10Z",
    "duration": "PT53S",
    "privacy": "public",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "comments": 0
   },
@@ -1400,7 +1400,7 @@
    "published": "2026-11-19T15:55:16Z",
    "duration": "PT54S",
    "privacy": "public",
-   "views": 91,
+   "views": 93,
    "likes": 0,
    "comments": 0
   },
