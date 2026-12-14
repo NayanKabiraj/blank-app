@@ -83,7 +83,7 @@ def upload(video: Path, script, lang: str, short: bool = True, description: str 
             "containsSyntheticMedia": config.YT_AI_DISCLOSURE if synthetic is None else synthetic,
         },
     }
-    slot = schedule.publish_at(body["status"]["privacyStatus"], channel)      # a public upload is released at its slot (owner request 5 Dec 2026); private ones are never scheduled
+    slot = schedule.publish_at(body["status"]["privacyStatus"], channel, short=short)      # a public upload is released at its slot (owner request 5 Dec 2026); private ones are never scheduled
     if slot:
         body["status"]["privacyStatus"] = "private"
         body["status"]["publishAt"] = schedule.rfc3339(slot)

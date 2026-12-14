@@ -46,3 +46,26 @@ def test_channels_are_independent_and_reserve_persists(monkeypatch, tmp_path):
     assert schedule.next_slot("main", _at(7), st).astimezone(IST).strftime("%H:%M") == "11:00"
     assert schedule.next_slot("scary", _at(7), st).astimezone(IST).strftime("%H:%M") == "08:00"
     assert schedule.rfc3339(slot).endswith("Z")
+
+
+def test_storysutra_and_rupkothar_have_their_own_peak_slots(monkeypatch):
+    monkeypatch.setenv("YT_SCHEDULE", "waking")
+    def seq(channel, short, n):
+        st, got = {}, []
+        for _ in range(n):
+            s = schedule.next_slot(channel, _at(7), st, short=short)
+            got.append(s.astimezone(IST).strftime("%d %H:%M"))
+            st.setdefault(channel, []).append(s.astimezone(dt.timezone.utc).isoformat())
+        return got
+    assert seq("storybook", True, 3) == ["06 12:30", "06 19:30", "07 12:30"]
+    assert seq("account2", True, 3) == ["06 13:00", "06 18:30", "07 13:00"]
+    assert seq("storybook", False, 2) == ["06 21:00", "07 21:00"]      # a long documentary goes in the evening prime
+    assert seq("account2", False, 1) == ["06 21:00"]
+    assert seq("main", True, 1) == ["06 08:00"]                          # other channels keep the YT_SCHEDULE plan
+
+
+def test_peak_slots_respect_private_and_off(monkeypatch):
+    monkeypatch.setenv("YT_SCHEDULE", "off")
+    assert schedule.next_slot("storybook", _at(7)) is None
+    monkeypatch.setenv("YT_SCHEDULE", "waking")
+    assert schedule.publish_at("private", "storybook") is None
