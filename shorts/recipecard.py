@@ -59,9 +59,9 @@ def ass(job: dict, w: int, h: int) -> str:
     end = sum(d) + HOLD
     s = round(w / 1080, 3)
     styles = [
-        f"Style: stage,{SANS},{int(36 * s)},&H00FFFFFF,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,{int(14 * s)},0,7,{int(36 * s)},{int(300 * s)},{int(70 * s)},1",
-        f"Style: ctitle,{SERIF},{int(58 * s)},&H0000D7FF,&H00FFFFFF,&H00101010,&H00000000,1,0,0,0,100,100,0,0,1,{int(4 * s)},0,8,{int(60 * s)},{int(60 * s)},{int(120 * s)},1",
-        f"Style: cbody,{SANS},{int(33 * s)},&H00FFFFFF,&H00FFFFFF,&H00101010,&H00000000,0,0,0,0,100,100,0,0,1,{int(2 * s)},0,7,{int(70 * s)},{int(70 * s)},{int(230 * s)},1",
+        f"Style: stage,{SANS},{int(40 * s)},&H00FFFFFF,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,{int(14 * s)},0,7,{int(36 * s)},{int(300 * s)},{int(70 * s)},1",
+        f"Style: ctitle,{SERIF},{int(66 * s)},&H0000D7FF,&H00FFFFFF,&H00101010,&H00000000,1,0,0,0,100,100,0,0,1,{int(4 * s)},0,8,{int(60 * s)},{int(60 * s)},{int(120 * s)},1",
+        f"Style: cbody,{SANS},{int(43 * s)},&H00FFFFFF,&H00FFFFFF,&H00101010,&H00000000,0,0,0,0,100,100,0,0,1,{int(2 * s)},0,7,{int(56 * s)},{int(56 * s)},{int(220 * s)},1",
     ]
     ev = []
     for i, sc in enumerate(job["scenes"]):
