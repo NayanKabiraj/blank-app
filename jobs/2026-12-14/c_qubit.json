@@ -1,0 +1,171 @@
+{
+ "title": "What Is a Qubit 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "explainer",
+ "channel": "main",
+ "image_type": "2d",
+ "clips_only": true,
+ "outro": false,
+ "notes": "Educational slot 3 (experimental): Future Technologies and Emerging Discoveries, Future predictions vs established facts, intermediate. Seed 'what a quantum bit is' (fusion was made 9 Dec). Never made before. Channel check: 48 subscribers, Shorts 42.4 % viewed; tech family 0.82x but highest retention 59 %. Learning applied: rule 6 (the phone's switches as the bit analogy) and the format's ESTABLISHED / EXPERIMENTAL / PREDICTION labels spoken in the narration. Gap: a qubit sorted into fact vs forecast. Growth: 'What is a qubit' autocomplete phrase in the title. Viral: question title. Pages opened 14 Dec 2026: Qubit, Quantum_computing.",
+ "upload": {
+  "title": "What Is a Qubit? Quantum Computers: Fact vs Prediction #quantumcomputing #qubit",
+  "description": "A qubit can be in a mix of 0 and 1 until it is measured. That is established. Fragile, noisy qubits are experimental. Breaking encryption is a prediction. Lesson: sort every tech claim the same way. The pictures and voice are AI-generated.\n\n#quantumcomputing #qubit #quantumcomputer #superposition",
+  "tags": [
+   "how does a qubit work",
+   "quantum computers for dummies",
+   "what is a qubit",
+   "quantum computing qubit",
+   "quantum computer for dummies",
+   "simple explanation of quantum computing",
+   "quantum computer explained simple",
+   "what is quantum computers"
+  ],
+  "hashtags": [
+   "#quantumcomputing",
+   "#qubit",
+   "#quantumcomputer",
+   "#superposition"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Zed",
+   "tag": "Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes"
+  },
+  {
+   "name": "Ivy",
+   "tag": "Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes"
+  }
+ ],
+ "domain": "Future Technologies and Emerging Discoveries",
+ "topic": "what a qubit is: established, experimental and predicted",
+ "research": {
+  "lesson": "A qubit is the quantum version of a bit: in superposition until measured, when it gives 0 or 1 (established); today's qubits are noisy and machines largely experimental; breaking encryption is a prediction; sort tech claims by these three labels.",
+  "claims": [
+   {
+    "text": "A qubit is a basic unit of quantum information, the quantum version of the classic binary bit.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Qubit"
+    ]
+   },
+   {
+    "text": "A qubit can be in a coherent superposition of states; measurement gives 0 or 1.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Qubit"
+    ]
+   },
+   {
+    "text": "Noise and decoherence limit qubits; current hardware is largely experimental and not yet practical; error correction is the focus.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Qubit",
+     "https://en.wikipedia.org/wiki/Quantum_computing"
+    ]
+   },
+   {
+    "text": "A large-scale quantum computer could break widely used encryption (Shor, 1994); none exists yet.",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Quantum_computing"
+    ],
+    "note": "the 'could break' is VERIFIED from the page; 'none that big exists' follows from 'not yet practical'"
+   },
+   {
+    "text": "Quantum computers may be exponentially faster only for some calculations, not necessarily useful ones.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Quantum_computing"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a simple lab with a big boxy machine, in flat even drawing light. At the left, Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes points at the machine. At the right, Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes holds three blank cards. A big boxy machine with tubes and three blank cards. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes points at the machine excitedly. A moment later Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes fans out three blank cards. Then she sorts them into three piles The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "People say quantum computers will crack every password and solve everything. Some of that is real, and some is hope. Let's sort fact from forecast.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a simple wall light switch, in flat even drawing light. At the side, the hand of Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes flips the switch. A plain light switch and a small bulb that turns on and off. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially the switch flips down and the bulb goes dark. A moment later it flips up and the bulb glows. Then it flips again, while Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes keeps watching closely The camera holds steady. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Start with a normal bit. It's like a light switch: off or on, zero or one. Your phone uses billions of these tiny switches.",
+   "transition": "camera_move_bridge",
+   "solo": "Ivy"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a simple table, in flat even drawing light. In the centre, Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes watches a glowing sphere. A small glowing sphere that shimmers half blue and half orange. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes leans toward the glowing sphere. A moment later the sphere shimmers between blue and orange. Then she smiles in wonder The camera drifts slowly to the right. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "A qubit is the quantum version of a bit. Before you check it, it can be in a mix of zero and one at once. That's called superposition.",
+   "transition": "time_or_place_jump",
+   "solo": "Zed"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an extreme close-up of a coin spinning on a table, in flat even drawing light. At the edge, the finger of Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes has just flicked the coin. A plain round coin with no markings, spinning fast. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The extreme close-up holds on that framing. Initially the blank coin spins in a blur. A moment later it slows and wobbles. Then it lands flat, while Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes keeps watching closely The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Picture a coin spinning on a table. While it spins, it isn't simply heads or tails. When it lands, you get one clear answer.",
+   "transition": "match_on_action",
+   "solo": "Ivy"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at the glowing sphere on the table, in flat even drawing light. At the side, Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes looks down through a magnifying glass. The sphere settling into one solid blue colour. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially the sphere shimmers. A moment later Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes looks at it through the magnifying glass. Then the sphere turns solid blue The camera tilts down slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "That's measurement. When you check a qubit, you always get a zero or a one. This part is established physics, not a guess.",
+   "transition": "camera_move_bridge",
+   "solo": "Zed"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of the glowing sphere with small wavy lines around it, in flat even drawing light. At the side, Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes shields the sphere with his hands. Small grey wavy lines of noise and a tiny heat flame drawn near the sphere. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially grey wavy lines drift toward the sphere. A moment later the sphere flickers and fades. Then Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes tries to shield it with his hands The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Now the experimental part. Real qubits are fragile. Heat and tiny disturbances add noise, and the qubit loses its delicate state. That's decoherence.",
+   "transition": "match_on_action",
+   "solo": "Ivy"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a lab with many small spheres in a grid, in flat even drawing light. At the left, Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes adjusts a dial. At the right, Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes watches a row of spheres. A grid of many small glowing spheres protecting one bigger sphere in the middle. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes turns a dial. A moment later the small spheres light up around the big one. Then the big sphere glows steadily, while Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes keeps watching closely The camera pulls back slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "That's why today's quantum computers are still largely experimental. Engineers are working on error correction, using many qubits to protect the information.",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind of a big locked padlock drawn on a wall, in flat even drawing light. In the foreground, seen from behind, Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes looks at the padlock. A huge padlock with no markings and a small dotted outline of an unbuilt machine. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes studies the padlock. A moment later a dotted outline of a giant machine sketches itself in. Then the outline stays dotted and unfinished The camera drifts slowly to the left. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Now the prediction. A large, reliable quantum computer could one day break some of today's encryption. Nobody has built one that big yet.",
+   "transition": "time_or_place_jump",
+   "solo": "Ivy"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of two simple race lanes, in flat even drawing light. In one lane, Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes races ahead on a short path. In the other lane, Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes walks at an ordinary pace. Two plain lanes, one short special track and one normal track. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes zooms along the special track. A moment later Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes walks along the normal track. Then they both arrive and shrug The camera holds steady. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "And quantum computers aren't faster at everything. For some special problems they could be hugely faster. For many everyday jobs, they won't help at all.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up at three tall signposts, in flat even drawing light. At the left, Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes reads the first signpost. At the right, Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes points at the third. Three tall blank signposts in green, yellow and blue. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially Zed, the simple stick figure with a round white head, thick black line limbs, round silver goggles and two dot eyes looks up at the green signpost. A moment later Ivy, the simple stick figure with a round white head, thick black line limbs, a teal lab coat and two dot eyes points at the blue one. Then they both give a thumbs up The camera tilts up slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Lesson: when you hear a big tech claim, ask one question. Is it established, experimental, or a prediction? That habit protects you from hype."
+  }
+ ],
+ "context": [
+  "what is a qubit",
+  "qubit",
+  "how does a qubit work",
+  "quantum computing qubit",
+  "quantum computers for dummies",
+  "quantum computer",
+  "quantum computing",
+  "superposition",
+  "simple explanation of quantum computing",
+  "quantum computer explained simply"
+ ],
+ "series_hashtag": "#quantumcomputing",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/s/462806774021/scratchpad/d1214/seo_en.json"
+  ]
+ }
+}

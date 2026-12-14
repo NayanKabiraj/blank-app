@@ -1,0 +1,128 @@
+{
+ "title": "The North Wind and the Sun 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "story",
+ "channel": "storybook",
+ "image_type": "2d",
+ "clips_only": true,
+ "outro": false,
+ "notes": "StorySutra story (rule 42): Aesop's 'The North Wind and the Sun' (Perry Index 46), public domain, retold (FICTIONAL story, labelled as a fable); new characters Gusto and Sunny; the traveller is an unnamed background figure. Never used before (history.json, 13 Dec jobs). Plot and moral VERIFIED from en.wikipedia.org/wiki/The_North_Wind_and_the_Sun (opened 14 Dec 2026): 'the superiority of persuasion over force'. Channel check: story family 1.24x (best family). Learning applied: open loop (who wins?) and a reversal (the strong one fails). Growth: SEO phrase 'the north wind and the sun story'. Videosly route, StorySutra post 1, voice Clara.",
+ "upload": {
+  "title": "The North Wind and the Sun | A Bedtime Story About Kindness #bedtimestory #aesopfables",
+  "description": "The North Wind and the Sun compete to make a traveller take off his coat. The wind blows hard and fails; the warm sun succeeds. Moral: persuasion is better than force. A retelling of Aesop's fable (Perry Index 46). The pictures and voice are AI-generated.\n\n#bedtimestory #aesopfables #northwindandthesun #moralstory",
+  "tags": [
+   "the sun and the north wind story",
+   "the north wind and the sun",
+   "the north wind and the sun story in english",
+   "aesop fables",
+   "bedtime story",
+   "moral story",
+   "story for kids",
+   "kindness story"
+  ],
+  "hashtags": [
+   "#bedtimestory",
+   "#aesopfables",
+   "#northwindandthesun",
+   "#moralstory"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Gusto",
+   "tag": "Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes"
+  },
+  {
+   "name": "Sunny",
+   "tag": "Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes"
+  }
+ ],
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a sky above a green valley, in flat even drawing light. At the left, on a cloud, Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes puffs out his chest. At the right, Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes smiles calmly. A few puffy clouds and a green valley far below. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes flexes his arms on the cloud. A moment later Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes smiles and shakes her head. Then they shake hands to agree on a contest The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "One morning, the North Wind and the Sun had a big argument. Who is stronger? They decided to settle it once and for all, with a contest.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at a dusty road winding through the valley, in flat even drawing light. At the top, Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes points down from the sky. a small traveller stick figure in a long brown coat walking along the road. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially the traveller walks along the dusty road. A moment later Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes points down at him from above. Then she grins The camera tilts down slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Below them, a traveller walked along a dusty road in a long brown coat. The Sun said, whoever gets that coat off him wins.",
+   "transition": "camera_move_bridge",
+   "solo": "Gusto"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a cloud in a windy sky, in flat even drawing light. In the centre, Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes puffs his cheeks and blows. Swirling blue wind lines and a few leaves flying. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes takes a deep breath. A moment later he blows a huge swirling gust. Then leaves and a small hat fly past The camera drifts slowly to the right. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Gusto the Wind went first. He puffed up his cheeks and blew a cold, wild gust down the road. Leaves spun, and hats flew away.",
+   "transition": "time_or_place_jump",
+   "solo": "Sunny"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a small traveller stick figure in a long brown coat on a windy road, in flat even drawing light. Behind him in the sky, Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes blows harder. Strong blue wind lines and a bending tree. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially the traveller grips his coat tight. A moment later the wind lines grow stronger and the tree bends. Then the coat stays firmly closed, while Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes keeps watching closely The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "But the traveller only pulled his coat tighter. Gusto blew harder and harder, howling until the trees bent low. Still, the coat stayed on.",
+   "transition": "match_on_action",
+   "solo": "Sunny"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up at a drooping cloud, in flat even drawing light. On the cloud, Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes slumps down, out of breath. A small tired cloud sinking low. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes gasps for breath. A moment later he sinks onto the cloud. Then he waves a tired hand The camera tilts up slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "At last Gusto ran out of breath. He flopped onto a cloud, tired and grumpy. Your turn, he puffed. Let's see you try.",
+   "transition": "camera_move_bridge",
+   "solo": "Sunny"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of the whole valley in soft light, in flat even drawing light. At the top, Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes steps out from behind a cloud and glows. Warm yellow light spreading over the road and a small traveller stick figure in a long brown coat. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes steps out from behind the cloud. A moment later warm yellow light spreads over the valley. Then the shadows grow soft The camera pulls back slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Sunny didn't shout or push. She simply stepped out from behind the clouds and shone, soft and warm, over the whole dusty road.",
+   "transition": "match_on_action",
+   "solo": "Gusto"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a small traveller stick figure in a long brown coat in warm light, in flat even drawing light. Above, Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes keeps shining gently. Soft yellow light and a small loosened scarf. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially the traveller slows down. A moment later he loosens his scarf. Then he opens the front of his coat, while Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes keeps watching closely The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "The traveller slowed down. He loosened his scarf. Then he unbuttoned his coat. And the warm light kept shining, gently and patiently.",
+   "transition": "camera_move_bridge",
+   "solo": "Gusto"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind of a small traveller stick figure in a long brown coat sitting under a shady tree, in flat even drawing light. In the foreground, seen from behind, Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes looks down at the road. A shady tree and a neatly folded brown coat on the grass. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially the traveller takes off his coat. A moment later he folds it neatly on the grass. Then he sits under the tree and rests, while Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes keeps watching closely The camera drifts slowly to the left. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Soon he felt so warm that he took off the long brown coat, folded it neatly, and sat down to rest under a shady tree.",
+   "transition": "time_or_place_jump",
+   "solo": "Gusto"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a sky with two clouds, in flat even drawing light. At the left, Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes stares with his mouth open. At the right, Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes smiles kindly. Two small clouds side by side. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes stares in surprise. A moment later Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes smiles and shrugs gently. Then Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes slowly smiles back The camera holds steady. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Gusto stared. All my strength, and nothing! Sunny smiled. You tried to force him. I helped him want to do it himself.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of the valley at golden evening, in flat even drawing light. At the left, Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes blows a soft gentle breeze. At the right, Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes glows low near the hills. Gentle breeze lines and a golden sunset over the hills. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Gusto, the simple stick figure with a round white head, thick black line limbs, a flowing blue cloud cape with swirling wind lines and two dot eyes blows a soft breeze. A moment later Sunny, the simple stick figure with a round white head, thick black line limbs, a round yellow sun hat with short rays around its brim and two dot eyes glows warmly over the hills. Then they wave goodbye to each other The camera pulls back slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Moral: warmth and gentle persuasion can win where force fails. Next time you want someone to change, try sunshine before wind."
+  }
+ ],
+ "context": [
+  "the north wind and the sun story",
+  "the north wind and the sun",
+  "the north wind and the sun story in english",
+  "north wind and the sun",
+  "aesop fables",
+  "bedtime story",
+  "moral story",
+  "story for kids",
+  "kindness story",
+  "persuasion"
+ ],
+ "series_hashtag": "#bedtimestory",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/s/462806774021/scratchpad/d1214/seo_en.json"
+  ]
+ }
+}

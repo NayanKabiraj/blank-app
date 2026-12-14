@@ -1,0 +1,164 @@
+{
+ "title": "Why English Spelling Is Weird 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "explainer",
+ "channel": "main",
+ "image_type": "2d",
+ "clips_only": true,
+ "outro": false,
+ "notes": "Educational slot 1 (trending stand-in, least-covered domain): Language and Communication, Explained in 60 seconds format stretched to the 100 s stick-figure film, enthusiast. Seed 'why spelling in English is odd'. Never made before (history.json, niches recent). Channel check: 48 subscribers, Shorts 42.4 % viewed; why-question titles lead. Learning applied: rule 2 (the viewer's own words as the hook: bite, meet), payoff by scene 4. Gap: the vowel shift plus printing told as one picture (an old photo). Growth: question title with the top autocomplete phrase 'why is english spelling so weird' and 'great vowel shift'. Viral: 'Why does ...' question opener (86 % of EN viral titles are questions). Pages opened 14 Dec 2026: Great_Vowel_Shift, English_orthography (Caxton and silent-k claims NOT used: not found on the page).",
+ "upload": {
+  "title": "Why Is English Spelling So Weird? The Great Vowel Shift #englishspelling #greatvowelshift",
+  "description": "Why does English spelling look so odd? Between about 1400 and 1700 the long vowels changed sound, while printing began to fix spellings. Lesson: ask what a strange rule used to be. The pictures and voice are AI-generated.\n\n#englishspelling #greatvowelshift #linguistics #englishlanguage",
+  "tags": [
+   "why is english spelling so weird",
+   "what is great vowel shift",
+   "great english vowel shift",
+   "great vowel shift pronunciation",
+   "the great vowel shift",
+   "english spelling",
+   "english pronunciation",
+   "spelling"
+  ],
+  "hashtags": [
+   "#englishspelling",
+   "#greatvowelshift",
+   "#linguistics",
+   "#englishlanguage"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Pip",
+   "tag": "Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes"
+  },
+  {
+   "name": "Lumi",
+   "tag": "Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes"
+  }
+ ],
+ "domain": "Language and Communication",
+ "topic": "why English spelling is odd (Great Vowel Shift and printing)",
+ "research": {
+  "lesson": "English spelling looks odd because the long vowels changed sound in the Great Vowel Shift while printing and standardisation were fixing spellings; strange rules often make sense as records of an older world.",
+  "claims": [
+   {
+    "text": "The Great Vowel Shift took place primarily between 1400 and 1700.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Great_Vowel_Shift"
+    ]
+   },
+   {
+    "text": "Middle English mite sounded similar to Modern English meet; long e in meet was pronounced /eː/.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Great_Vowel_Shift"
+    ]
+   },
+   {
+    "text": "Standardisation of spelling began to develop when movable type spread to England in the late 15th century; spellings do not reflect sound changes since then such as the Great Vowel Shift.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/English_orthography",
+     "https://en.wikipedia.org/wiki/Great_Vowel_Shift"
+    ]
+   },
+   {
+    "text": "English has loaned a large number of words from other languages, without successful complete spelling reforms.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/English_orthography"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a big open book drawn on the floor of a plain room, in flat even drawing light. At the left, Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes scratches his head over the book. At the right, Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes holds up two blank cards. Two blank cards and a giant open book with blank pages. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes frowns at the book. A moment later Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes holds up two blank cards side by side. Then they both shrug at each other The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Why does bite rhyme with kite, but meet sounds nothing like mite? English spelling can feel broken. The real reason began about six hundred years ago.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of an old village scene drawn in simple lines, in flat even drawing light. In the centre, Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes talks to a stick-figure villager in an old hooded cloak. A simple speech bubble that is empty and a small cottage. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes waves hello to the villager. A moment later the empty speech bubble grows above them. Then the bubble floats gently upward The camera drifts slowly to the right. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Long ago, words were mostly spelled close to how they sounded. Then, roughly between 1400 and 1700, people slowly changed how they said their long vowels.",
+   "transition": "camera_move_bridge",
+   "solo": "Lumi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at a long wooden bench drawn on paper, in flat even drawing light. At the left end, Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes sits on the bench beside five small round vowel blobs in a row. Five round coloured blobs sitting in a row on the bench. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially the five coloured blobs sit still in a row. A moment later each blob shuffles one seat along the bench. Then Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes laughs and points at the moving row The camera tilts down slightly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Experts call this the Great Vowel Shift. The long vowels slid to new places in the mouth, one after another, like people shuffling along a bench.",
+   "transition": "time_or_place_jump",
+   "solo": "Pip"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a blank card held up close, in flat even drawing light. In the centre, Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes holds a blank card next to his open mouth. One blank card and a small sound wave drawn in blue. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes opens his mouth wide. A moment later a blue sound wave bends and stretches. Then the wave changes shape while the card stays the same The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Take the word mite. In the Middle Ages it sounded much like the way we say meet today. The letters stayed put, but the sound moved.",
+   "transition": "match_on_action",
+   "solo": "Lumi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind of two blank cards pinned on a board, in flat even drawing light. In the foreground, seen from behind, Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes looks at two blank cards on the board. Two blank cards pinned on a plain board with a curved arrow between them. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes points at the first card. A moment later a curved arrow draws itself between the two cards. Then she taps the second card and nods The camera drifts slowly to the left. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "And meet itself once sounded longer and lower, a little like mate. Both words moved to new sounds, but their old spellings never changed with them.",
+   "transition": "camera_move_bridge",
+   "solo": "Pip"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a simple wooden printing press in an old workshop, in flat even drawing light. At the left, Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes pulls the handle of the press. At the right, Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes carries a stack of blank paper. A wooden printing press and a stack of blank pages. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes pulls the press handle down. A moment later Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes lifts a freshly pressed blank page. Then a small pile of blank books grows on the table The camera pulls back slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Here is the twist. In the late 1400s, printing presses spread to England. Printed books began to set spellings in place, just as the sounds were moving.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an extreme close-up of a small blank photo frame, in flat even drawing light. At the edge of the frame, the hand of Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes holds the photo frame. A small photo frame with a simple smiling stick face inside. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The extreme close-up holds on that framing. Initially the photo frame sits still. A moment later a real stick face beside it grows a beard and grey hair. Then the face in the frame stays the same, while Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes keeps watching closely The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "So the letters froze while the sounds kept moving. It's like an old photo of a friend. The photo stays the same, but the face changes.",
+   "transition": "camera_move_bridge",
+   "solo": "Pip"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at a big world map drawn simply with no words, in flat even drawing light. At the bottom, Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes catches flying blank cards in a basket. A simple world map outline and many small blank cards flying in from all sides. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially blank cards fly in from every side of the map. A moment later Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes catches them in a basket. Then the basket overflows with blank cards The camera tilts down slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "English also borrowed huge numbers of words from other languages, and no big spelling reform ever succeeded. So the pile of odd spellings kept growing.",
+   "transition": "time_or_place_jump",
+   "solo": "Lumi"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a museum shelf drawn on paper, in flat even drawing light. At the left, Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes looks through a magnifying glass. At the right, Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes points at a blank card in a glass case. A glass case with a blank card inside and a small magnifying glass. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes raises the magnifying glass. A moment later Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes points at the card in the glass case. Then they both smile as if they found a clue The camera drifts slowly to the right. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "That's why English spelling is like a museum. Every odd word is a clue to how people really spoke hundreds of years ago.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up at a tall pile of books, in flat even drawing light. At the top, Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes stands on the pile of books. Beside him, Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes waves up at the sky. A tall stack of plain books and one small bright sun. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially Pip, the simple stick figure with a round white head, thick black line limbs, a small red cap and two dot eyes climbs onto the top book. A moment later Lumi, the simple stick figure with a round white head, thick black line limbs, a bright green backpack and two dot eyes waves happily. Then they both look out over the paper world The camera tilts up slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Lesson: when something looks wrong, ask what it used to be. Many strange rules today were once sensible answers to an older world."
+  }
+ ],
+ "context": [
+  "why is english spelling so weird",
+  "english spelling",
+  "great vowel shift",
+  "what is great vowel shift",
+  "great vowel shift english",
+  "english pronunciation",
+  "spelling",
+  "vowel shift",
+  "english language history",
+  "linguistics",
+  "printing press english"
+ ],
+ "series_hashtag": "#englishspelling",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/s/462806774021/scratchpad/d1214/seo_en.json"
+  ]
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "kind": "drama",
+ "ambient": true,
+ "clips_only": true,
+ "outro": false,
+ "music": false,
+ "channel": "storybook",
+ "ratio": "9:16",
+ "length": 100,
+ "language": "hi",
+ "series": "CookingHacks",
+ "playlist": "CookingHacks",
+ "style": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Dida",
+   "tag": "DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none"
+  },
+  {
+   "name": "Tuktuk",
+   "tag": "TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none"
+  },
+  {
+   "name": "Dadu",
+   "tag": "DADU — 74, thin and tall, short white beard, round wire glasses, white kurta and a checked green gamchha over one shoulder; voice: none"
+  }
+ ],
+ "title": "Dadi Ke Rasoi Galti Sudhar Nuskhe",
+ "notes": "Cooking Hacks Short in Hindi, 14 Dec 2026 (rule 47). Theme: fixing kitchen mistakes (rescue hacks). Weather: clear golden winter afternoon (no rain). Story beat: Tuktuk spreads the wet rice himself, far from the fire. Hacks (none used before; checked both 'used' tables and the 13 Dec jobs): 2 TECHNIQUE: rest kneaded atta covered about 20 min before rolling; why: the flour absorbs the water and the gluten relaxes, so the roti rolls thin and stays soft: PARTIALLY VERIFIED (search results: Tasting Table 'key dough technique for super soft roti', America's Test Kitchen 'how to make roti', Whisk Affair roti; sources give 15-30 min, the line says twenty minutes); Gluten page opened 14 Dec 2026: water and kneading form gluten, which gives dough its elasticity: VERIFIED (en.wikipedia.org/wiki/Gluten); the resting step itself is not on that page.. Saves: effort, softer rotis. Commonness: not on the too-common list. 3 RESCUE: lumpy besan batter strained through a sieve (or whisked a little at a time); why: dry flour stays trapped inside a lump: PARTIALLY VERIFIED (search results: Whisk Affair besan chilla 'sift if lumps', petitchef on lumpy batter, The Daily Meal on straining batter); Starch gelatinization page opened 14 Dec 2026: heated starch absorbs water and swells: VERIFIED (en.wikipedia.org/wiki/Starch_gelatinization); lumps are not on that page.. Saves: wasted batter. 4 RESCUE: wet rice spread thin on a wide plate so the steam escapes and the grains separate: PARTIALLY VERIFIED (search results: Success Rice and Instacart 'how to fix mushy rice', Food Network sticky-rice recipe 'spread out to release steam'); Cooked rice page opened 14 Dec 2026 describes steaming with residual heat (en.wikipedia.org/wiki/Cooked_rice); the mushy-rice fix itself is not on that page.. Saves: food waste. 5 RESCUE: burnt dal: do not scrape, pour the top into a clean pot, the burnt taste stays at the bottom: PARTIALLY VERIFIED (search results: Slurrp 'burnt dal or sabzi', BHG 'how to fix burnt food', Reluctant Gourmet; one source notes a trace can remain, so the line does not promise perfection). Saves: the whole pot of dal. 1 CLEANING (the one familiar warm-up hack): burnt pot: fill with water, boil, leave a while, the burnt layer softens and comes off; no chemicals: PARTIALLY VERIFIED (search results: Bob Vila, Betty Crocker 'soak 30 minutes', HexClad 'heat loosens burnt bits'). Saves: effort. Kinds: cleaning (1), technique (2), rescue (3, 4, 5). Commonness check (seo-research.yml hl=hi 14 Dec 2026; vidIQ search not available, out of credits): 'jale bartan kaise saaf kare' is a very common search with many top videos (they mostly use baking soda or other products), so it is the ONE familiar hack and is placed first as the warm-up; dough resting, lumpy besan, wet rice and burnt dal show no direct how-to among the top results for their phrases. No health claims, no chemicals; the child never touches the fire. Channel check: 48 subscribers, Shorts 42.4 % viewed. Learning applied: rescue hacks (shared most, per VILLAGE_HACKS_TASK) and the viewer's own mistake as the hook. Gap: rescues with a reason. Growth: comment question + next-topic ask. Viral: problem-as-question openers.",
+ "scenes": [
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Wide shot, vertical 9:16 composition. a thatched mud house with a front veranda, a swept mud courtyard with a tulsi platform, banana trees and a coconut palm, a bamboo fence, a pond with a stone ghat and green paddy fields beyond, on a clear golden winter afternoon with low warm sunlight and long soft shadows: DADU — 74, thin and tall, short white beard, round wire glasses, white kurta and a checked green gamchha over one shoulder; voice: none sitting on the veranda wrapped in a shawl, kitchen smoke curling up from the thatch, ducks on the bright pond. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Golden winter afternoon in the village. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The camera drifts gently toward the house as the smoke curls up, Dadu turns a page of a newspaper and the ducks glide on the pond. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: birds, ducks far away and a soft breeze in the palm leaves. No music. No subtitles. No on-screen text.",
+   "narration": "सर्दी की सुनहरी दोपहर, और दादी की रसोई में आज कुछ गड़बड़ हो गई। देखिए, रसोई की पाँच आम ग़लतियाँ सुधारने के दादी के नुस्खे।",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium shot, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none rushing into the kitchen with a worried face, pointing at a steaming brass pot of dal and a pot of soft wet rice, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none smiles calmly beside the clay chulha holding a ladle, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner. Indoors only: the brown mud wall and the small wooden window with warm golden afternoon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Trouble in the kitchen. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk hurries in and points at the pots; Dida raises a calm hand and smiles. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a crackling fire and a pot bubbling softly. No music. No subtitles. No on-screen text.",
+   "narration": "टुकटुक घबराकर आया, दादी, दाल जल गई और चावल गीले हो गए! दादी हँसीं, बोलीं, घबराओ मत, हर ग़लती का एक इलाज होता है।",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none holding a scrubber over a brass pot filled with steaming water, the dark burnt layer at the bottom lifting away in soft flakes and the brass starting to shine, a second already shining brass pot beside it, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner. Indoors only: the brown mud wall and the small wooden window with warm golden afternoon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hack one: the burnt pot cleaned. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Steam rises from the pot, the scrubber moves in slow circles, and the burnt flakes lift away to show shining brass. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: water simmering and soft scrubbing. No music. No subtitles. No on-screen text.",
+   "narration": "पहला नुस्खा। जले बर्तन को घिसने में इतनी मेहनत क्यों? उसमें पानी भरकर उबालिए, थोड़ी देर छोड़ दीजिए। जली परत नरम होकर आसानी से छूट जाती है।",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none covering a smooth ball of kneaded wheat dough in a brass plate with a damp white cotton cloth, a second rough freshly kneaded dough ball beside it and a small brass bowl of water, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner. Indoors only: the brown mud wall and the small wooden window with warm golden afternoon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hack two: rest the dough. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Dida's hands lay the damp cloth over the dough ball and smooth it gently, then press the rested dough, which springs back soft and smooth. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: the soft rustle of cloth and a crackling fire. No music. No subtitles. No on-screen text.",
+   "narration": "दूसरा नुस्खा। आटा गूँधते ही बेलेंगे, तो रोटी सख़्त बनती है। गूँधकर बीस मिनट ढककर रखिए, आटा पानी सोख लेता है, और रोटी नरम बनती है।",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Extreme close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none pouring a lumpy yellow gram-flour batter through a round steel sieve into a brass bowl, smooth glossy batter flowing out below and small dry lumps left behind in the sieve, a whisk resting on the bowl, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner. Indoors only: the brown mud wall and the small wooden window with warm golden afternoon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Hack three: lumpy besan batter. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The lumpy batter pours into the sieve, a spoon presses it through, and smooth batter streams down into the bowl. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a spoon scraping a sieve and a crackling fire. No music. No subtitles. No on-screen text.",
+   "narration": "तीसरा नुस्खा। बेसन के घोल में गाँठें पड़ गईं? गाँठ के अंदर सूखा बेसन बंद रह जाता है। घोल को छलनी से छान लीजिए, घोल एकदम चिकना।",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. High-angle shot looking down, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none spreading soft steaming cooked white rice in a thin layer across a wide brass plate with a wooden spatula, curls of steam rising off the rice, a pot of rice beside the plate, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner. Indoors only: the brown mud wall and the small wooden window with warm golden afternoon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Hack four: wet rice spread out. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The spatula spreads the rice thin across the plate and steam rises off it in soft curls; the grains begin to look separate. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a wooden spatula on brass and a crackling fire. No music. No subtitles. No on-screen text.",
+   "narration": "चौथा नुस्खा। चावल गीले हो गए? उन्हें चौड़ी थाली में पतला फैला दीजिए। ऊपर की भाप उड़ जाती है, दाने अलग हो जाते हैं, फेंकना नहीं पड़ता।",
+   "seconds": 10,
+   "transition": "slide"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none gently pouring yellow dal from a brass pot into a clean steel pot, a thin dark scorched layer left stuck at the bottom of the brass pot, a ladle resting aside, the clay chulha glowing behind, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner. Indoors only: the brown mud wall and the small wooden window with warm golden afternoon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Hack five: burnt dal saved. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Dida tilts the brass pot slowly and the top dal flows into the clean pot without stirring, leaving the dark layer at the bottom. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: dal pouring softly and a crackling fire. No music. No subtitles. No on-screen text.",
+   "narration": "पाँचवाँ नुस्खा। दाल नीचे से जल गई? खुरचिए मत। ऊपर की दाल धीरे से दूसरे बर्तन में डाल दीजिए, जलने का स्वाद नीचे ही रह जाता है।",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium shot, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting on a low wooden stool far from the fire, spreading rice on a wide brass plate with a small spoon and grinning, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none watches proudly with her hand on his shoulder, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, a black iron karahi, brass and steel pots on a wooden shelf, a bundle of firewood in the corner. Indoors only: the brown mud wall and the small wooden window with warm golden afternoon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Tuktuk tries it. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk spreads the rice carefully and lifts a spoonful of separate grains, beaming; Dida pats his shoulder. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a spoon on brass and a crackling fire far away. No music. No subtitles. No on-screen text.",
+   "narration": "टुकटुक ने ख़ुद गीले चावल थाली में फैलाए, और दाने खिल उठे! दादी बोलीं, ग़लती से डरो मत, उसका कारण समझो, इलाज अपने आप मिल जाएगा।",
+   "seconds": 10,
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. High-angle shot looking down, vertical 9:16 composition. a brass plate with soft round rotis, fluffy white rice, a bowl of yellow dal and golden gram-flour fritters on a banana leaf, on a woven mat on the veranda in warm golden afternoon light. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — The rescued meal. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Steam rises gently from the dal and the rice as the camera glides slowly over the plate. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: birds outside and a soft breeze. No music. No subtitles. No on-screen text.",
+   "narration": "शाम की थाली तैयार है: नरम रोटी, खिले चावल, बचाई हुई दाल, और गरम पकौड़े। आपको इनमें से कौन सा नुस्खा सबसे काम का लगा?",
+   "seconds": 10,
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Wide shot, vertical 9:16 composition. the village at golden sunset, the pond glowing orange, paddy fields beyond, DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none and TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting together on the veranda steps looking at the sky, kitchen smoke curling from the thatch. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Calm ending. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The camera pulls slowly back as the sun sinks and birds fly home across the sky. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: evening birds and crickets starting. No music. No subtitles. No on-screen text.",
+   "narration": "अगला नुस्खा किस चीज़ का हो? कमेंट में ज़रूर बताइए। कल फिर मिलेंगे, दादी की रसोई में।",
+   "seconds": 10
+  }
+ ],
+ "context": [
+  "jale bartan",
+  "jale bartan kaise saaf kare",
+  "jala bartan",
+  "atta",
+  "aata gundne ka sahi tarika",
+  "atta kaise gunde",
+  "besan",
+  "besan ka ghol",
+  "chawal gila ho jaye to kya kare",
+  "chawal",
+  "dal jal jaye to kya kare",
+  "dal",
+  "kitchen tips in hindi",
+  "kitchen tips",
+  "kitchen tricks",
+  "dadi ke nuskhe"
+ ],
+ "series_hashtag": "#dadikenuskhe",
+ "upload": {
+  "title": "रसोई की 5 ग़लतियाँ ऐसे सुधारें | Kitchen Tips in Hindi #dadikenuskhe #kitchentips",
+  "description": "दादी के 5 नुस्खे, रसोई की आम ग़लतियाँ सुधारने के, हर एक का कारण सहित: 1. जला बर्तन: पानी भरकर उबालिए, जली परत नरम होकर छूट जाती है। 2. आटा गूँधकर बीस मिनट ढककर रखिए, रोटी नरम बनती है। 3. बेसन के घोल में गाँठें? छलनी से छान लीजिए। 4. गीले चावल चौड़ी थाली में फैलाइए, भाप उड़ जाती है। 5. दाल जल गई? खुरचिए मत, ऊपर की दाल दूसरे बर्तन में डालिए। आपको कौन सा नुस्खा सबसे काम का लगा? This video is AI-generated (pictures and voice).\n\n#dadikenuskhe #kitchentips #kitchentipsinhindi #jalebartan",
+  "tags": [
+   "atta kaise gunde",
+   "kitchen tips in hindi",
+   "chawal gila ho jaye to kya kare",
+   "dal jal jaye to kya karen",
+   "jala bartan kaise saaf kare",
+   "kitchen tips",
+   "aata gundne ka sahi tarika",
+   "jale bartan kaise saaf karen"
+  ],
+  "hashtags": [
+   "#dadikenuskhe",
+   "#kitchentips",
+   "#kitchentipsinhindi",
+   "#jalebartan"
+  ]
+ },
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/s/462806774021/scratchpad/d1214/seo_hi.json"
+  ]
+ }
+}

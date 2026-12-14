@@ -1,0 +1,155 @@
+{
+ "title": "Occams Razor 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "explainer",
+ "channel": "main",
+ "image_type": "2d",
+ "clips_only": true,
+ "outro": false,
+ "notes": "Educational slot 2 (WISDOM): Philosophy and Critical Thinking, Complex concepts explained simply, beginner. The seeds 'ship of Theseus' (8 Dec) and 'false dilemma' (13 Dec) were made, so Occam's razor is used; never made before. Channel check: 48 subscribers, Shorts 42.4 % viewed. Learning applied: rule 2 and 6 (the viewer's own dead phone in the first line). Gap: the razor shown as a heuristic, with its limit (not proof). Growth: 'What is ...' title with the autocomplete phrase 'what is occam's razor' / 'occam's razor explained'; wisdom takeaway for shares. Viral: everyday-object hook. Page opened 14 Dec 2026: Occam's_razor (one section carries an original-research tag; the lead quotes are used).",
+ "upload": {
+  "title": "What Is Occam's Razor? The Simplest Answer Rule Explained #occamsrazor #criticalthinking",
+  "description": "Occam's razor: when two explanations fit the facts, prefer the one with the fewest extra guesses. It is a rule of thumb, not proof. Lesson: start simple, stay ready to change your mind. The pictures and voice are AI-generated.\n\n#occamsrazor #criticalthinking #philosophy #logic",
+  "tags": [
+   "occam's razor explained",
+   "what is occam's razor",
+   "occam's razor",
+   "occam razor principle",
+   "critical thinking",
+   "simplest explanation",
+   "philosophy for beginners",
+   "william of ockham"
+  ],
+  "hashtags": [
+   "#occamsrazor",
+   "#criticalthinking",
+   "#philosophy",
+   "#logic"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Nilo",
+   "tag": "Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes"
+  },
+  {
+   "name": "Sana",
+   "tag": "Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes"
+  }
+ ],
+ "domain": "Philosophy and Critical Thinking",
+ "topic": "what Occam's razor is and how to use it",
+ "research": {
+  "lesson": "Occam's razor: among explanations that fit the facts, prefer the one with the fewest assumptions; it is a heuristic for what to test first, not proof, so stay ready to change your mind.",
+  "claims": [
+   {
+    "text": "Occam's razor recommends preferring the hypothesis that requires the fewest assumptions.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Occam%27s_razor"
+    ]
+   },
+   {
+    "text": "It is attributed to William of Ockham (c. 1287-1347), an English Franciscan friar and theologian.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Occam%27s_razor"
+    ]
+   },
+   {
+    "text": "It is used as a heuristic rather than a rigorous arbiter; a more complex theory might still be true.",
+    "status": "VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Occam%27s_razor"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a simple room with a table, in flat even drawing light. At the left, Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes holds up a dark phone with a worried face. At the right, Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes raises one eyebrow. A plain phone with a blank dark screen and a charging cable lying unplugged on the table. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes shakes the dark phone. A moment later Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes points at the unplugged cable. Then Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes slaps his forehead The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Your phone is dead. Was it a hacker, a secret signal, or did you just forget to charge it? You already know the answer. But why?",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a stone monastery drawn in simple lines, in flat even drawing light. At the right, Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes looks up at the building. A simple stone building with one arched window and a small blank scroll. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially the blank scroll unrolls slowly. A moment later Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes looks up at the building. Then she nods thoughtfully The camera drifts slowly to the left. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "That quick guess uses a thinking tool around seven hundred years old. It's called Occam's razor, and it's easier to use than it sounds.",
+   "transition": "camera_move_bridge",
+   "solo": "Nilo"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a stick-figure friar with a simple hooded robe, in flat even drawing light. At the side, Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes listens closely. A stick-figure friar in a brown hooded robe holding a blank scroll. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially the friar holds up the blank scroll. A moment later Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes leans in to listen. Then the friar smiles The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "It's named after William of Ockham, an English friar and thinker who lived in the thirteen hundreds. His big idea fits in one sentence.",
+   "transition": "time_or_place_jump",
+   "solo": "Sana"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at two paths drawn on the floor, in flat even drawing light. At the fork, Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes stands between the two paths. One short straight path and one long twisting path full of bumps. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes looks down the long twisting path. A moment later she looks down the short straight path. Then she steps onto the short path The camera tilts down slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "When two explanations both fit the facts, prefer the one that needs the fewest extra guesses. Fewer guesses mean fewer places to be wrong.",
+   "transition": "match_on_action",
+   "solo": "Nilo"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an extreme close-up of a tall wobbly tower of blocks, in flat even drawing light. At the edge, the hand of Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes adds one more block. A tall tower of plain coloured blocks, each block blank. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The extreme close-up holds on that framing. Initially the tower stands tall. A moment later one more block is added on top. Then the tower wobbles from side to side, while Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes keeps watching closely The camera tilts up slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Think of an explanation as a tower of blocks. Every extra assumption is another block. The taller the tower, the more easily it wobbles.",
+   "transition": "camera_move_bridge",
+   "solo": "Sana"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind of a dark bedroom at night, in flat even drawing light. In the foreground, seen from behind, Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes holds a torch toward a shelf. A bookshelf with one plain book lying on the floor below it and a soft round torch beam. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially the torch beam sweeps across the room. A moment later it lands on the book lying on the floor. Then Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes relaxes his shoulders The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "You hear a thump at night. A ghost needs lots of new ideas. A book sliding off a shelf needs none. So check the shelf first.",
+   "transition": "match_on_action",
+   "solo": "Sana"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a simple room, in flat even drawing light. At the left, Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes raises one finger. At the right, Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes holds a magnifying glass. A small blank card on the floor and a magnifying glass. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes raises a finger. A moment later Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes looks at a blank card through the magnifying glass. Then they look at each other, surprised The camera drifts slowly to the right. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "But here's the catch. Occam's razor is a rule of thumb, not proof. Sometimes the more complicated answer really is the true one.",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a simple science bench, in flat even drawing light. At the left, Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes pours liquid into a flask. At the right, Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes holds a blank clipboard. Two plain flasks and a blank clipboard. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes pours blue liquid into a flask. A moment later Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes ticks the blank clipboard. Then the flask bubbles gently The camera pulls back slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Scientists use it to decide what to test first, not what to believe forever. If new evidence turns up, the simple answer can lose.",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a simple pair of scissors, in flat even drawing light. At the side, Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes snips with the scissors. A pair of scissors cutting a long string of extra blank cards. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially the scissors open. A moment later they snip away a string of extra blank cards. Then the cards flutter away, while Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes keeps watching closely The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "So the razor does not cut away the truth. It cuts away guesses you don't need yet, so you can look at the evidence clearly.",
+   "transition": "match_on_action",
+   "solo": "Nilo"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a low-angle shot looking up at a hilltop with a wide sky, in flat even drawing light. At the left, Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes looks out ahead. At the right, Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes points forward. One small sun and a winding road below. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The low-angle shot holds on that framing. Initially Sana, the simple stick figure with a round white head, thick black line limbs, a purple headband and two dot eyes points toward the road. A moment later Nilo, the simple stick figure with a round white head, thick black line limbs, an orange hoodie and two dot eyes nods and steps forward. Then they walk together toward the horizon The camera tilts up slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Lesson: start with the simplest answer that fits all the facts. Then stay ready to change your mind when the facts change."
+  }
+ ],
+ "context": [
+  "occam's razor",
+  "occam's razor explained",
+  "what is occam's razor",
+  "occam razor principle",
+  "critical thinking",
+  "simplest explanation",
+  "philosophy for beginners",
+  "william of ockham",
+  "thinking tools",
+  "logic"
+ ],
+ "series_hashtag": "#occamsrazor",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/s/462806774021/scratchpad/d1214/seo_en.json"
+  ]
+ }
+}
