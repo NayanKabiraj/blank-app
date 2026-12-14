@@ -21,6 +21,10 @@ from pathlib import Path
 
 HOLD = 6.0                 # extra seconds the end card stays on screen after the narration ends
 SANS, SERIF = "Noto Sans Bengali", "Noto Serif Bengali"
+CTA_DELAY = 2.5            # the like/share/subscribe box appears after the viewer has seen the recipe card
+CTA = [("রেসিপিটা কাজে লাগলে ", "লাইক", " করুন"),            # (before, action word in gold, after); card["cta"] overrides it
+       ("যিনি রাঁধতে ভালোবাসেন, তাঁকে ", "শেয়ার", " করুন"),
+       ("রোজ নতুন রান্না পেতে ", "সাবস্ক্রাইব", " করুন")]
 
 
 def check(job: dict) -> list[str]:
@@ -61,6 +65,7 @@ def ass(job: dict, w: int, h: int) -> str:
     styles = [
         f"Style: stage,{SANS},{int(40 * s)},&H00FFFFFF,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,{int(14 * s)},0,7,{int(36 * s)},{int(300 * s)},{int(70 * s)},1",
         f"Style: ctitle,{SERIF},{int(66 * s)},&H0000D7FF,&H00FFFFFF,&H00101010,&H00000000,1,0,0,0,100,100,0,0,1,{int(4 * s)},0,8,{int(60 * s)},{int(60 * s)},{int(120 * s)},1",
+        f"Style: cta,{SANS},{int(48 * s)},&H00FFFFFF,&H00FFFFFF,&H30201A8C,&H00000000,0,0,0,0,100,100,0,0,3,{int(22 * s)},0,2,{int(60 * s)},{int(60 * s)},{int(500 * s)},1",
         f"Style: cbody,{SANS},{int(43 * s)},&H00FFFFFF,&H00FFFFFF,&H00101010,&H00000000,0,0,0,0,100,100,0,0,1,{int(2 * s)},0,7,{int(56 * s)},{int(56 * s)},{int(220 * s)},1",
     ]
     ev = []
@@ -77,6 +82,11 @@ def ass(job: dict, w: int, h: int) -> str:
             f"{{\\b1\\c&H0000D7FF&}}{_esc(c.get('steps_head', 'প্রণালী'))}{{\\b0\\c&H00FFFFFF&}}\\N{steps}")
     ev.append(f"Dialogue: 2,{_ts(a)},{_ts(end)},ctitle,,0,0,0,,{{\\fad(400,0)}}{_esc(c['title'])}")
     ev.append(f"Dialogue: 2,{_ts(a)},{_ts(end)},cbody,,0,0,0,,{{\\fad(400,0)}}{body}")
+    # Owner, 14 Dec 2026: like/share/subscribe on the last recipe page, each with a reason for the viewer; it fades in after the recipe has been seen,
+    # in the empty space between the steps and Videosly's captions (80 %), so it never covers the recipe or the captions.
+    cta = c.get("cta") or CTA
+    lines = "\\N".join(f"{_esc(pre)}{{\\b1\\c&H0000D7FF&}}{_esc(word)}{{\\b0\\c&H00FFFFFF&}}{_esc(post)}" for pre, word, post in cta)
+    ev.append(f"Dialogue: 3,{_ts(a + CTA_DELAY)},{_ts(end)},cta,,0,0,0,,{{\\fad(600,0)}}{lines}")
     return "\n".join(["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {w}", f"PlayResY: {h}", "WrapStyle: 0", "", "[V4+ Styles]",
                       "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
                       *styles, "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text", *ev]) + "\n"
