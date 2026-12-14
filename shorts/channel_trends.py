@@ -236,9 +236,32 @@ def _load(path: Path):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
+STATUS_KEYS = ("longUploadsStatus", "isLinked", "privacyStatus", "madeForKids", "isChannelMonetizationEnabled")
+
+
+def channel_status(channel: str) -> dict:
+    """One channel's own flags from the Data API, read with that channel's stored sign-in. `longUploadsStatus` "allowed" means the channel is
+    phone-verified (the same step that unlocks custom thumbnails); "eligible" means it is not verified yet. Read-only, nothing is written."""
+    from googleapiclient.discovery import build
+    from . import ytauth
+    out = {"channel_key": channel}
+    try:
+        yt = build("youtube", "v3", credentials=ytauth.credentials("en", None, channel), cache_discovery=False)
+        item = yt.channels().list(part="snippet,status", mine=True).execute()["items"][0]
+        out.update(title=item["snippet"]["title"], id=item["id"], **{k: v for k, v in (item.get("status") or {}).items() if k in STATUS_KEYS})
+        out["verified"] = out.get("longUploadsStatus") == "allowed"
+    except Exception as e:  # report, never fail the run: an unreadable flag is NOT PUBLICLY VERIFIABLE, not "unverified"
+        out["error"] = f"{type(e).__name__}: {str(e)[:300]}"
+    return out
+
+
 def main() -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     cmd = sys.argv[1] if len(sys.argv) > 1 else "summary"
+    if cmd == "status":
+        for ch in (sys.argv[2:] or ["main", "storybook", "account2"]):
+            print(json.dumps(channel_status(ch), ensure_ascii=False))
+        return 0
     if cmd == "fetch":
         data = fetch()
         FILE.parent.mkdir(parents=True, exist_ok=True)
