@@ -1,10 +1,11 @@
 """Upload a finished video from a link (owner request, 12 Dec 2026): the Rupkothar Rannaghor Shorts are assembled in Videosly, but Videosly cannot post to
 that channel, so the runner downloads the Videosly MP4 and uploads it with the channel's own sign-in. No video file is ever committed (rule 41).
 
-    python -m shorts.urlupload <channel> <video_url> meta.json
+    python -m shorts.urlupload <channel> <video_url> meta.json [recipe_job.json]
     meta.json: {"title": ..., "description": ..., "tags": [...], "lang": "bn", "privacy": "public", "topic": "..."}
 
-A public upload is released at the channel's next free slot (YouTube's own publishAt, shorts/schedule.py); the AI label is on. The result is remembered
+With a recipe job (owner, 14 Dec 2026) the video is finished by shorts/recipecard.py first: the stage ingredient lists top-left, the full recipe card at
+the end and levelled sound. A public upload is released at the channel's next free slot (YouTube's own publishAt, shorts/schedule.py); the AI label is on. The result is remembered
 in data/urlupload/history.json (date, channel, topic, title, video id, release time) so topics are never repeated.
 """
 from __future__ import annotations
@@ -47,7 +48,7 @@ def remember(entry: dict, path: Path = HISTORY) -> None:
     path.write_text(json.dumps(hist, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def run(channel: str, url: str, meta: dict) -> dict:
+def run(channel: str, url: str, meta: dict, recipe_job: dict | None = None) -> dict:
     import requests
     from . import schedule, upload
     check_url(url)
@@ -61,6 +62,9 @@ def run(channel: str, url: str, meta: dict) -> dict:
                     out.write(chunk)
         if f.stat().st_size < 100_000:
             raise ValueError("the downloaded file is too small to be a video")
+        if recipe_job:
+            from . import recipecard
+            f = recipecard.build(recipe_job, f, Path(tmp) / "finished.mp4")
         slot = schedule.publish_at(meta.get("privacy", "public"), channel)      # the same slot upload() is about to take
         script = SimpleNamespace(title=meta["title"], description=meta["description"], tags=list(meta["tags"]))
         vid = upload.upload(f, script, meta.get("lang", "en"), short=True, description=meta["description"],
@@ -71,11 +75,12 @@ def run(channel: str, url: str, meta: dict) -> dict:
 
 
 def main() -> int:
-    if len(sys.argv) != 4:
+    if len(sys.argv) not in (4, 5):
         print(__doc__)
         return 2
     meta = json.loads(Path(sys.argv[3]).read_text(encoding="utf-8"))
-    print(json.dumps(run(sys.argv[1], sys.argv[2], meta), ensure_ascii=False))
+    job = json.loads(Path(sys.argv[4]).read_text(encoding="utf-8")) if len(sys.argv) == 5 else None
+    print(json.dumps(run(sys.argv[1], sys.argv[2], meta, job), ensure_ascii=False))
     return 0
 
 
