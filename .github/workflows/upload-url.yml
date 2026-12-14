@@ -16,6 +16,14 @@ on:
         description: 'JSON {"title": "...", "description": "...", "tags": ["5-8"], "lang": "bn", "privacy": "public", "topic": "..."}'
         type: string
         required: true
+      recipe_job:
+        description: "optional: path of a recipe job (shorts/recipecard.py) whose stage lists and recipe card are drawn on the video before upload"
+        type: string
+        default: ""
+      job_ref:
+        description: "branch that holds the recipe job (empty = main); the upload record is still committed to main"
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -34,16 +42,27 @@ jobs:
       IN_CHANNEL: ${{ inputs.yt_channel }}
       IN_URL: ${{ inputs.video_url }}
       IN_META: ${{ inputs.meta_json }}
+      IN_JOB: ${{ inputs.recipe_job }}
+      IN_JOB_REF: ${{ inputs.job_ref }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install -q -r shorts/requirements.txt
+      - name: Fonts and ffmpeg for the recipe card
+        if: ${{ inputs.recipe_job != '' }}
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
       - name: Upload
         run: |
           printf '%s' "$IN_META" > "$RUNNER_TEMP/meta.json"
-          python -m shorts.urlupload "${IN_CHANNEL:-account2}" "$IN_URL" "$RUNNER_TEMP/meta.json"
+          if [ -n "$IN_JOB" ]; then
+            if [ -n "$IN_JOB_REF" ]; then git fetch -q origin "$IN_JOB_REF" && git show "FETCH_HEAD:$IN_JOB" > "$RUNNER_TEMP/job.json"; else cp "$IN_JOB" "$RUNNER_TEMP/job.json"; fi
+            python -m shorts.recipecard check "$RUNNER_TEMP/job.json"
+            python -m shorts.urlupload "${IN_CHANNEL:-account2}" "$IN_URL" "$RUNNER_TEMP/meta.json" "$RUNNER_TEMP/job.json"
+          else
+            python -m shorts.urlupload "${IN_CHANNEL:-account2}" "$IN_URL" "$RUNNER_TEMP/meta.json"
+          fi
       - name: Commit the upload record (release slots, history)
         if: always()
         run: |

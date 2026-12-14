@@ -33,7 +33,7 @@ The owner asked for this on 12 Dec 2026: a second YouTube account, posting Benga
 | Language | Hindi, voice Aurora | **Bengali**, voice `ben-arfa-female` (Arfa, Bengali (IN)) |
 | Look | Anime-film watercolour, pastel, Dida (grandmother) in a kitchen | **Warm sunlit semi-realistic painting**, golden light, an outdoor courtyard kitchen, **Maa** (45) and **Minu the cat** |
 | Length | About 75-100 s, 5 hacks | **About 40-55 s: ONE hack per Short, or one quick recipe** |
-| Sound | Village ambience, no music | **No music** (owner, 12 Dec 2026). Only the clips' own cooking and village sounds, kept LOW under the narration (owner, 12 Dec 2026: they were overpowering it): clip volume **0.15**, at most one looping Videosly sound at **0.1** |
+| Sound | Village ambience, no music | **No music** (owner, 12 Dec 2026). Only the clips' own cooking and village sounds, kept LOW under the narration (owner, 12 Dec 2026: they were overpowering it): clip volume **0.03**, **no** looping Videosly sound and `soundEffects` false (owner, 14 Dec 2026: at 0.15 and 0.1 the sound still overpowered the narration) |
 
 **Style tag** (word for word, at the start of every image and video prompt):
 > Warm sunlit semi-realistic painting, golden-hour light, rich saturated colours, soft bokeh greenery, rustic Bengal village courtyard kitchen, nostalgic 1990s, vertical 9:16.
@@ -86,7 +86,7 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 3. Assemble in Videosly:
    - language bn, voice as above, captions `whirl` at 80;
    - music `none` (owner, 12 Dec 2026: the music did not match);
-   - each clip as `{media: "lib:<id>", volume: 0.15}` (upload the clip from the public `videoexpress-out` raw link with `videosly_upload_media`, because `ve:` links can fail with a 404), plus at most one looping sound at 0.1 (fire-crackle at the chulha, forest-morning or garden-day in the courtyard), so nothing covers the narration.
+   - each clip as `{media: "lib:<id>", volume: 0.03}` (upload the clip from the public `videoexpress-out` raw link with `videosly_upload_media`, because `ve:` links can fail with a 404), no looping sound and look `soundEffects` false, so nothing covers the narration (owner, 14 Dec 2026).
    - Check the mp4's frames and loudness.
 4. Post with `videosly_post_video` to the Rupkothar Rannaghor channel straight away, with NO scheduledAt, privacy private and `aiGenerated` true. Then set YouTube's `publishAt` at a free release slot with `video-meta.yml` (channel `rupkotha`), and add the video to the playlist "RupkotharRannaghor" with `playlist.yml`.
 5. Add the hack or recipe to the "Used" table below.
@@ -105,10 +105,11 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 3. **Clips:** add both jobs to the day's ONE `videoexpress.yml` batch (`clips_only`). QA one frame per clip and remake bad clips with `keep_clips`.
 4. **Assemble in Videosly:**
    - Upload every clip with `videosly_upload_media` from its public `videoexpress-out` raw link.
-   - Settings: `ben-arfa-female`, `whirl` captions at 80, music `none`, look `transition` "soft", clips at volume 0.15, at most one looping sound at 0.1.
+   - Settings: `ben-arfa-female`, `whirl` captions at 80, music `none`, look `transition` "soft" and `soundEffects` false, clips at volume 0.03, no looping sound (owner, 14 Dec 2026: the sound overpowered the narration at 0.15/0.1).
+   - **Recipe Short format (owner, 14 Dec 2026):** the first clip's narration ends with "পুরো রেসিপি আর সব ধাপ জানতে, ভিডিওটা শেষ পর্যন্ত দেখুন।"; every scene carries `overlay` (a head line such as "ধাপ ১: …" and up to 6 lines of that stage's ingredients with quantities, heat and minutes), drawn in a box in the TOP-LEFT corner; the job carries `card` {title, ingredients, steps} in Bengali and `end_narration`; the Videosly composition gets one extra last segment with `end_narration` over the serving clip, where the full recipe card is shown and held 6 s longer. After the Videosly render, copy the scene lengths from `videosly_open_video` into the job's `durations` (scenes + 1) and check with `python -m shorts.recipecard check job.json`.
    - Download the MP4 and check it: `freezedetect` finds no freeze of 0.5 s or more, and the frames show the right step under each line.
 5. **Publish:**
-   - Dispatch `upload-url.yml` on main with `yt_channel` account2, `video_url` set to the Videosly downloadUrl, and `meta_json` {title, description, tags, lang "bn", privacy "public", topic}.
+   - Dispatch `upload-url.yml` on main with `yt_channel` account2, `video_url` set to the Videosly downloadUrl, and `meta_json` {title, description, tags, lang "bn", privacy "public", topic}. For a recipe Short also pass `recipe_job` (the job path) and `job_ref` (its branch): the runner draws the stage lists and the recipe card and levels the sound (`shorts/recipecard.py`, loudnorm -14 LUFS) before uploading.
    - YouTube schedules it at the channel's next free slot, with the AI label.
    - Read the `video_id` and the `release` time from the log.
    - Dispatch the second Short only after the first upload run has finished: a dispatched run uses the commit that was on main when it was dispatched, so two runs dispatched together pick the same slot (this happened on 13 Dec 2026).

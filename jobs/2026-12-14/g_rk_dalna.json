@@ -1,0 +1,398 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "characters": [
+  {
+   "name": "Hands",
+   "tag": "HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown"
+  }
+ ],
+ "title": "Rupkothar recipe - phulkopir dalna",
+ "length": 90,
+ "notes": "Rupkothar Rannaghor recipe Short, 14 Dec 2026 (rule 48): Aloo Phulkopir Dalna (potato and cauliflower curry), a winter dish, never made before on either channel (history.json, RUPKOTHA_TASK.md used table, 13 Dec jobs). Method and ingredients PARTIALLY VERIFIED from search-result snippets: Kitchen of Debjani 'Aloo Phulkopir Dalna' (cauliflower, potatoes, cumin powder, Bengali garam masala, turmeric, ghee added at the end), Tarla Dalal 'Phulkopir Dalna' (cauliflower, green peas, tomato, garam masala), Bong Eats 'Phulkopi'r Dalna' (ginger, ghee and gorom moshla). Exact quantities and minutes are a home-scale ESTIMATE within the range those recipes give (sources disagree on amounts); no onion or garlic. Cauliflower 'is grown worldwide as a cool-season crop': VERIFIED (en.wikipedia.org/wiki/Cauliflower opened 14 Dec 2026).. Narration at most 18 words per clip. 14 Dec 2026 owner fix: narration voice on top (clips at volume 0.03, no looping sounds, no sound effects, loudnorm), stage lists top-left, full recipe card at the end, 'watch till the end' hook (shorts/recipecard.py).",
+ "scenes": [
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, a brass bowl of golden-yellow Bengali potato and cauliflower curry with green peas, steam rising, a ladle lifting a cauliflower floret on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Hook, the finished dalna. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The ladle lifts a glossy floret and steam curls up from the bowl. One continuous action. Sound: a soft clink, birds. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আলু ফুলকপির ডালনা! পুরো রেসিপি আর সব ধাপ জানতে, ভিডিওটা শেষ পর্যন্ত দেখুন।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ফুলকপির ডালনা",
+   "overlay": [
+    "আলু ফুলকপির ডালনা",
+    "৪ জনের জন্য",
+    "শেষে পুরো রেসিপি"
+   ]
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Top-down shot, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown arranging on a big banana leaf: white cauliflower florets, two peeled potatoes cut in halves, a small bowl of green peas, a red tomato, ginger paste, cumin seeds, two bay leaves, small brass bowls of turmeric, chilli and cumin powder, a bottle of mustard oil and a small bowl of ghee on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Ingredients. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The hands place the last bowl on the leaf and slide the cauliflower florets into a neat heap. One continuous action. Sound: birds, a soft breeze. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "উপকরণ: একটা মাঝারি ফুলকপি, দুটো আলু, আধ কাপ মটরশুঁটি, একটা টমেটো, এক চামচ আদা বাটা।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "উপকরণ",
+   "overlay": [
+    "উপকরণ",
+    "ফুলকপি ৫০০ গ্রাম",
+    "আলু ২টি",
+    "মটরশুঁটি আধ কাপ",
+    "টমেটো ১টি",
+    "আদা বাটা ১ চা-চামচ",
+    "সর্ষের তেল ৩ টেবিল-চামচ"
+   ]
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown turning turmeric-and-salt-rubbed cauliflower florets in hot mustard oil in a black iron kadai, the florets getting golden-brown spots on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Step one, fry the cauliflower. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. A spatula turns the florets in the bubbling oil and golden spots appear. One continuous action. Sound: oil sizzling, a crackling fire. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ এক। তিন চামচ সর্ষের তেলে নুন হলুদ মাখানো ফুলকপি মাঝারি আঁচে পাঁচ মিনিট ভাজুন।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ধাপ ১: ফুলকপি ভাজা",
+   "overlay": [
+    "ধাপ ১: ফুলকপি ভাজা",
+    "ফুলকপি ৫০০ গ্রাম",
+    "নুন, এক চিমটে হলুদ",
+    "সর্ষের তেল ৩ টেবিল-চামচ",
+    "মাঝারি আঁচ, ৫ মিনিট"
+   ]
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown turning halved potatoes in hot mustard oil in the same black iron kadai until golden, the fried cauliflower resting on a brass plate beside it on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Step two, fry the potatoes. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The spatula rolls the potatoes over and their sides turn golden in the sizzling oil. One continuous action. Sound: oil sizzling, a crackling fire. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ দুই। একই তেলে আলুর টুকরো পাঁচ মিনিট সোনালি করে ভেজে তুলে নিন।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "ধাপ ২: আলু ভাজা",
+   "overlay": [
+    "ধাপ ২: আলু ভাজা",
+    "আলু ২টি, আধখানা",
+    "একই তেলে",
+    "মাঝারি আঁচ, ৫ মিনিট"
+   ]
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Extreme close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown dropping cumin seeds and two bay leaves into hot oil in the kadai, the seeds crackling, then adding ginger paste and chopped tomato on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Step three, the tempering. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The cumin seeds crackle and dance, the bay leaves darken, and the chopped tomato slides in. One continuous action. Sound: seeds crackling, a hiss. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ তিন। আধ চামচ গোটা জিরে আর দুটো তেজপাতা ফোড়ন দিন, তারপর আদা বাটা আর টমেটো।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ধাপ ৩: ফোড়ন",
+   "overlay": [
+    "ধাপ ৩: ফোড়ন",
+    "গোটা জিরে আধ চা-চামচ",
+    "তেজপাতা ২টি",
+    "আদা বাটা ১ চা-চামচ",
+    "টমেটো ১টি, কুচি",
+    "৩ মিনিট"
+   ]
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown stirring cumin powder, turmeric and red chilli powder into the tomato and ginger in the kadai with a little water, the oil starting to separate at the edges on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Step four, cook the spices. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The spatula stirs the masala in slow circles until it turns glossy and the oil shows at the edges. One continuous action. Sound: soft sizzling, a crackling fire. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ চার। এক চামচ জিরে গুঁড়ো, আধ চামচ হলুদ আর লঙ্কা গুঁড়ো দিয়ে দু মিনিট কষান।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "ধাপ ৪: কষানো",
+   "overlay": [
+    "ধাপ ৪: কষানো",
+    "জিরে গুঁড়ো ১ চা-চামচ",
+    "হলুদ আধ চা-চামচ",
+    "লঙ্কা গুঁড়ো আধ চা-চামচ",
+    "মাঝারি আঁচ, ২ মিনিট"
+   ]
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown adding the fried potatoes, cauliflower and green peas, a pinch of sugar and a cup of water into the masala in the kadai, then lowering a lid over it on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Step five, simmer. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The vegetables tumble into the masala, water pours in, and the lid slides on as steam escapes. One continuous action. Sound: water bubbling, a crackling fire. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ পাঁচ। আলু, ফুলকপি, মটর, নুন, আধ চামচ চিনি আর এক কাপ জল দিন। ঢেকে দশ মিনিট।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ধাপ ৫: ঢেকে রান্না",
+   "overlay": [
+    "ধাপ ৫: ঢেকে রান্না",
+    "ভাজা আলু ও ফুলকপি",
+    "মটরশুঁটি আধ কাপ",
+    "নুন ১ চা-চামচ, চিনি আধ চা-চামচ",
+    "জল ১ কাপ",
+    "ঢেকে, কম আঁচে ১০ মিনিট"
+   ]
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Extreme close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown dropping a spoon of melting ghee and a pinch of garam masala over the simmering golden dalna in the kadai on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Step six, ghee and garam masala. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The ghee melts and spreads in a glossy ring and the garam masala falls in a fine shower. One continuous action. Sound: a gentle simmer, birds. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ ছয়। শেষে এক চামচ ঘি আর আধ চামচ গরম মশলা ছড়িয়ে নামিয়ে নিন।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "ধাপ ৬: ঘি গরম মশলা",
+   "overlay": [
+    "ধাপ ৬: শেষ ছোঁয়া",
+    "ঘি ১ চা-চামচ",
+    "গরম মশলা আধ চা-চামচ",
+    "কম আঁচ, ১ মিনিট"
+   ]
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown serving the potato and cauliflower dalna beside steaming white rice and two puffed luchis on a brass plate on a banana leaf on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — Serve. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The hands ladle the dalna onto the plate beside the rice and steam rises. One continuous action. Sound: birds, a soft breeze. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম ভাত বা লুচির সঙ্গে আলু ফুলকপির ডালনা। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "পরিবেশন",
+   "overlay": [
+    "পরিবেশন",
+    "গরম ভাত বা লুচির সঙ্গে"
+   ]
+  }
+ ],
+ "context": [
+  "phulkopir dalna recipe",
+  "phulkopir dalna",
+  "aloo phulkopir dalna",
+  "aloo phulkopir dalna recipe",
+  "aloo phulkopir dalna niramish",
+  "niramish phulkopir dalna recipe",
+  "phulkopir dalna recipe in bengali",
+  "fulkopi recipe",
+  "fulkopi recipe in bengali",
+  "bengali recipe",
+  "niramish recipe",
+  "winter recipe"
+ ],
+ "recipe": {
+  "title": "Aloo Phulkopir Dalna",
+  "description": "Bengali potato and cauliflower curry with green peas, ginger, cumin, ghee and garam masala, a winter favourite.",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 15,
+  "cook_min": 30,
+  "ingredients": [
+   {
+    "name": "cauliflower",
+    "qty": 500,
+    "unit": "g",
+    "note": "1 medium, cut into florets"
+   },
+   {
+    "name": "potatoes",
+    "qty": 2,
+    "unit": "pieces",
+    "note": "medium, halved"
+   },
+   {
+    "name": "green peas",
+    "qty": 0.5,
+    "unit": "cup"
+   },
+   {
+    "name": "tomato",
+    "qty": 1,
+    "unit": "pieces",
+    "note": "chopped"
+   },
+   {
+    "name": "ginger paste",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "mustard oil",
+    "qty": 3,
+    "unit": "tbsp"
+   },
+   {
+    "name": "cumin seeds",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "bay leaves",
+    "qty": 2,
+    "unit": "pieces"
+   },
+   {
+    "name": "cumin powder",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "note": "plus a pinch for the florets"
+   },
+   {
+    "name": "red chilli powder",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "salt",
+    "qty": 1,
+    "unit": "tsp",
+    "note": "to taste"
+   },
+   {
+    "name": "sugar",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "water",
+    "qty": 1,
+    "unit": "cup"
+   },
+   {
+    "name": "ghee",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "garam masala",
+    "qty": 0.5,
+    "unit": "tsp",
+    "note": "Bengali gorom moshla"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Rub the florets with salt and a pinch of turmeric and fry them in the mustard oil until golden spots appear; lift them out.",
+    "heat": "medium",
+    "minutes": 5,
+    "ingredients": [
+     "cauliflower",
+     "mustard oil",
+     "salt",
+     "turmeric"
+    ]
+   },
+   {
+    "text": "Fry the potatoes in the same oil until golden on the sides; lift them out.",
+    "heat": "medium",
+    "minutes": 5,
+    "ingredients": [
+     "potatoes"
+    ]
+   },
+   {
+    "text": "Add the cumin seeds and bay leaves; when they crackle add the ginger paste and tomato and cook until soft.",
+    "heat": "medium",
+    "minutes": 3,
+    "ingredients": [
+     "cumin seeds",
+     "bay leaves",
+     "ginger paste",
+     "tomato"
+    ]
+   },
+   {
+    "text": "Stir in the cumin powder, turmeric and chilli powder with a splash of water and cook until the oil separates.",
+    "heat": "medium",
+    "minutes": 2,
+    "ingredients": [
+     "cumin powder",
+     "turmeric",
+     "red chilli powder"
+    ]
+   },
+   {
+    "text": "Add the potatoes, cauliflower, peas, salt, sugar and water; cover and cook until the potatoes are soft.",
+    "heat": "low",
+    "minutes": 10,
+    "ingredients": [
+     "green peas",
+     "salt",
+     "sugar",
+     "water"
+    ]
+   },
+   {
+    "text": "Finish with the ghee and garam masala, stir once and take it off the heat.",
+    "heat": "low",
+    "minutes": 1,
+    "ingredients": [
+     "ghee",
+     "garam masala"
+    ]
+   }
+  ],
+  "serving": "Serve hot with steamed rice or luchi.",
+  "storage": "Keeps 1 day in the fridge; reheat until hot."
+ },
+ "upload": {
+  "title": "আলু ফুলকপির ডালনা, মাপ সহ | Phulkopir Dalna Recipe #rupkotharrannaghor #phulkopirdalna",
+  "description": "শীতের সেরা নিরামিষ, আলু ফুলকপির ডালনা, ধাপে ধাপে, মাপ সহ (৪ জনের জন্য):\nউপকরণ: ফুলকপি ৫০০ গ্রাম, আলু ২টি, মটরশুঁটি আধ কাপ, টমেটো ১টি, আদা বাটা ১ চামচ, সর্ষের তেল ৩ চামচ, গোটা জিরে আধ চামচ, তেজপাতা ২টি, জিরে গুঁড়ো ১ চামচ, হলুদ আধ চামচ, লঙ্কা গুঁড়ো আধ চামচ, নুন, চিনি আধ চামচ, জল ১ কাপ, ঘি ১ চামচ, গরম মশলা আধ চামচ।\nগরম ভাত বা লুচির সঙ্গে পরিবেশন করুন। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #phulkopirdalna #fulkopirecipe #niramishranna",
+  "tags": [
+   "fulkopi recipe in bengali",
+   "aloo phulkopir dalna niramish",
+   "fulkopi recipe",
+   "aloo phulkopir dalna recipe",
+   "phulkopir dalna recipe in bengali",
+   "bengali phulkopir aloo dalna",
+   "niramish phulkopir dalna recipe",
+   "phulkopir dalna recipe"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#phulkopirdalna",
+   "#fulkopirecipe",
+   "#niramishranna"
+  ]
+ },
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/s/462806774021/scratchpad/d1214/seo_bn.json"
+  ]
+ },
+ "end_narration": "পুরো রেসিপি আর সব ধাপ স্ক্রিনে রইল। স্ক্রিনশট নিয়ে রাখুন, আর সাবস্ক্রাইব করুন।",
+ "card": {
+  "title": "আলু ফুলকপির ডালনা (৪ জনের জন্য)",
+  "ingredients": [
+   "ফুলকপি ৫০০ গ্রাম",
+   "আলু ২টি",
+   "মটরশুঁটি আধ কাপ",
+   "টমেটো ১টি",
+   "আদা বাটা ১ চা-চামচ",
+   "সর্ষের তেল ৩ টেবিল-চামচ",
+   "গোটা জিরে আধ চা-চামচ",
+   "তেজপাতা ২টি",
+   "জিরে গুঁড়ো ১ চা-চামচ",
+   "হলুদ আধ চা-চামচ",
+   "লঙ্কা গুঁড়ো আধ চা-চামচ",
+   "নুন ১ চা-চামচ",
+   "চিনি আধ চা-চামচ",
+   "জল ১ কাপ",
+   "ঘি ১ চা-চামচ",
+   "গরম মশলা আধ চা-চামচ"
+  ],
+  "steps": [
+   "১. নুন-হলুদ মাখানো ফুলকপি তেলে মাঝারি আঁচে ৫ মিনিট ভেজে তুলুন।",
+   "২. একই তেলে আলু ৫ মিনিট সোনালি করে ভেজে তুলুন।",
+   "৩. জিরে-তেজপাতা ফোড়ন, তারপর আদা বাটা আর টমেটো, ৩ মিনিট।",
+   "৪. জিরে গুঁড়ো, হলুদ, লঙ্কা গুঁড়ো আর একটু জল, ২ মিনিট কষান।",
+   "৫. আলু, ফুলকপি, মটর, নুন, চিনি, ১ কাপ জল; ঢেকে কম আঁচে ১০ মিনিট।",
+   "৬. ঘি আর গরম মশলা ছড়িয়ে নামান। ভাত বা লুচির সঙ্গে পরিবেশন।"
+  ]
+ },
+ "durations": [
+  6.7,
+  8.2,
+  7.4,
+  5.7,
+  7.2,
+  7.1,
+  7.7,
+  6.3,
+  7.4,
+  7.4
+ ],
+ "videosly_video": "O9majdvceCdU"
+}
