@@ -1,1441 +1,1330 @@
 {
- "generated": "2026-12-14T00:12:55+00:00",
+ "generated": "2026-12-14T00:16:41+00:00",
  "queries": {
-  "atta gundne ke baad kitni der rakhe": {
+  "phulkopir dalna recipe": {
    "suggest": [
     {
-     "phrase": "aata guth ke rakhne se kya hota hai",
-     "score": 8.0
-    },
-    {
-     "phrase": "atta kaise gunde",
-     "score": 4.0
-    },
-    {
-     "phrase": "aata gundne ka sahi tarika",
-     "score": 1.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 459,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 97,
-    "recurring_words": [
-     "atta",
-     "recipe",
-     "aate",
-     "flour",
-     "poori",
-     "bhature"
-    ],
-    "common_tags": [
-     "gehu ke aate ke biscuit",
-     "gehun ke aate ka nashta",
-     "atte ka nashta",
-     "nashta recipe",
-     "easy nashta recipe",
-     "easy breakfast recipe",
-     "healthy breakfast"
-    ],
-    "outliers": [
-     {
-      "title": "कितनी रोटी बनाने के लिए कितना आटा लगाना है  | Flour Measurement for Sufficient Chapati",
-      "channel": "anita navin",
-      "views": 15183,
-      "subs": 3120,
-      "ratio": 4.9,
-      "age_days": 2419,
-      "seconds": 121,
-      "tags": [
-       "कितनी रोटी बनाने के लिए कितना आटा लगाना है",
-       "Flour Measurement for Sufficient Chapati",
-       "roti recipe",
-       "chapati recipe",
-       "roti recipe in hindi",
-       "how to take flour measurement for sufficient chapati"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Poori Recipe  | एकदम फूली फूली पूरियां कैसे बनायें ।  Indian Poori recipe",
-      "channel": "NishaMadhulika",
-      "views": 9463534,
-      "subs": 15200000,
-      "ratio": 0.6,
-      "age_days": 3717,
-      "seconds": 394,
-      "tags": [
-       "soft poori",
-       "puffy poori",
-       "round poori",
-       "Perfect round puri",
-       "Perfect round and puffy puri",
-       "Poori recipe in Hindi"
-      ]
-     },
-     {
-      "title": "7 Tips and Tricks for making a perfect Samosa | खस्ता समोसा  के लिये खास 7 टिप्स",
-      "channel": "NishaMadhulika",
-      "views": 8685598,
-      "subs": 15200000,
-      "ratio": 0.6,
-      "age_days": 2828,
-      "seconds": 877,
-      "tags": [
-       "samosa banane ka",
-       "samosa banane ka video",
-       "samosa banane ki technique",
-       "aloo samosa banane ki vidhi",
-       "halwai jaise samosa banane",
-       "samosa banane ka asan tarika"
-      ]
-     },
-     {
-      "title": "रोजाना जान बूझकर आटा बचाओगे जब एक बार यह टेस्टी नाश्ता बनाओगे | Gehu ke Aate ka HEALTHY BREAKFAST",
-      "channel": "bharatzkitchen HINDI",
-      "views": 5341978,
-      "subs": 15000000,
-      "ratio": 0.4,
-      "age_days": 535,
-      "seconds": 392,
-      "tags": [
-       "gehun ke aate ka nashta",
-       "atte ka nashta",
-       "nashta recipe",
-       "easy nashta recipe",
-       "easy breakfast recipe",
-       "healthy breakfast"
-      ]
-     },
-     {
-      "title": "रोजाना जान बूझकर आटा बचाओगे जब एक बार यह टेस्टी नाश्ता बनाओगे | Gehu ke Aate ka HEALTHY BREAKFAST",
-      "channel": "bharatzkitchen HINDI",
-      "views": 4784230,
-      "subs": 15000000,
-      "ratio": 0.3,
-      "age_days": 906,
-      "seconds": 459,
-      "tags": [
-       "gehun ke aate ka nashta",
-       "atte ka nashta",
-       "nashta recipe",
-       "easy nashta recipe",
-       "easy breakfast recipe",
-       "healthy breakfast"
-      ]
-     },
-     {
-      "title": "आटे में ये चीज़ मिलाएं, आटा ही दवा बन जायेगा | Best Flour For Health | Best Atta",
-      "channel": "Healthy Hamesha",
-      "views": 3700006,
-      "subs": 10900000,
-      "ratio": 0.3,
-      "age_days": 961,
-      "seconds": 641,
-      "tags": [
-       "Healthy Hamesha",
-       "Dr Saleem Zaidi"
-      ]
-     }
-    ]
-   }
-  },
-  "besan ke ghol me gathe": {
-   "suggest": [
-    {
-     "phrase": "besan ke gatte kaise banate hain",
+     "phrase": "fulkopi recipe in bengali",
      "score": 16.0
     },
     {
-     "phrase": "besan ke gatte kaise banate",
-     "score": 12.5
+     "phrase": "fulkopi recipe",
+     "score": 10.13
     },
     {
-     "phrase": "besan ki ganth wali sabji",
-     "score": 1.67
-    },
-    {
-     "phrase": "besan ke ghol ka kya banaen",
-     "score": 1.33
-    },
-    {
-     "phrase": "besan ke dane",
-     "score": 1.0
-    },
-    {
-     "phrase": "besan ka nal kholne ka tarika",
-     "score": 1.0
-    },
-    {
-     "phrase": "besan ke gatte dry",
-     "score": 0.5
-    },
-    {
-     "phrase": "besan ke gatte recipe",
-     "score": 0.33
-    },
-    {
-     "phrase": "besan ka gatta kaise banate hain",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 570,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 99,
-    "recurring_words": [
-     "besan",
-     "recipe",
-     "sabji",
-     "gatta",
-     "sabzi",
-     "gatte",
-     "curry",
-     "gathiya",
-     "papdi"
-    ],
-    "common_tags": [
-     "gatte ki sabzi",
-     "gatta curry",
-     "besan gatta curry recipe",
-     "besan ke gatte",
-     "besan recipes",
-     "gatte ki sabzi recipe",
-     "gatte ki sabji",
-     "gatte ki sabji recipe"
-    ],
-    "outliers": [
-     {
-      "title": "Papdi gathiya recipe | बेसन पापडी बनाने की विधि | Besan papdi |Gujarati Papdi Recipe#recipe #gathiya",
-      "channel": "Quick recipes ",
-      "views": 1006134,
-      "subs": 3320,
-      "ratio": 303.1,
-      "age_days": 1893,
-      "seconds": 181,
-      "tags": [
-       "ફરસાણ ની દુકાન માં મળે એવા પાપડી ગાંઠિયા અને પપૈયા નો સંભારો | papdi Gathiya | Gathiya sambharo",
-       "ફરસાણ ની દુકાન માં મળે એવી પાપડી|પાપડી ગાંઠિયા|Papdi Gathiya|Besan Papdi|Papdi Recipe",
-       "बेसन पापडी बनाने की विधि | Besan papdi | Papdi Gathiya | Gujarati Papdi Recipe",
-       "Papdi gathiya machine video",
-       "गुजराती बेसन पापड़ी बनाने की आसान विधि - बेसन पापड़ी - besan papdi gathiya recipe papdi Jara",
-       "besan papdi"
-      ]
-     },
-     {
-      "title": "BESAN GATHIYA Namkeen recipe | gathiya recipe video | गाठिया | namkeen video|#renukitchen",
-      "channel": "Renu Kitchen",
-      "views": 272240,
-      "subs": 1260,
-      "ratio": 216.1,
-      "age_days": 1143,
-      "seconds": 186,
-      "tags": []
-     },
-     {
-      "title": "😃 बेसन की बहुत ही स्वादिष्ट और आसान सब्जी | Besan Katli Recipe | Besan Ki Sabzi Recipe | Besan sabji",
-      "channel": "Indian style cooking with Neetu",
-      "views": 5896646,
-      "subs": 142000,
-      "ratio": 41.5,
-      "age_days": 1229,
-      "seconds": 730,
-      "tags": [
-       "बेसन की बहुत ही स्वादिष्ट और आसान सब्जी",
-       "indian style cooking with neetu",
-       "besan ki sabji",
-       "besan ki sabzi bihari style",
-       "besan ki sabji recipe",
-       "besan ki sabji kaise banate hai"
-      ]
-     },
-     {
-      "title": "राजस्थान की प्रसिद्ध बेसन गट्टे की सब्जी बनाने का आसान और सही तरीका। Gatte Ki Sabji | Besan Ki Sabji",
-      "channel": "COOK WITH SUMAN RATHORE",
-      "views": 6856424,
-      "subs": 644000,
-      "ratio": 10.6,
-      "age_days": 1267,
-      "seconds": 582,
-      "tags": [
-       "gatte ki sabji by cook with suman rathore",
-       "gatte ki sabji",
-       "gatte ki sabji recipe",
-       "gatte ki sabji kaise banate hain",
-       "Gatte ki sabzi rajasthani style",
-       "Gatte ki sabji kaise banai jaati hai"
-      ]
-     },
-     {
-      "title": "गारंटी वाली रेसिपी- बेसन के गट्टे हमेशा सॉफ्ट बनेंगे ,रामबाण तरीका | Gatta Curry Recipe |",
-      "channel": "Chef Bhupi's kitchen",
-      "views": 11570485,
-      "subs": 2830000,
-      "ratio": 4.1,
-      "age_days": 1709,
-      "seconds": 672,
-      "tags": [
-       "indian recipes",
-       "indian recipes video",
-       "indian recipes video in hindi",
-       "honest kitchen by chef bhupi",
-       "chef bhupi recipes",
-       "gatta curry"
-      ]
-     },
-     {
-      "title": "राजस्थानी बेसन के गट्टे की सब्जी। टेस्टी नरम गट्टे मुंह में घुल जाए😋 Rajasthani Besan Gatta Curry l",
-      "channel": "Shyam Rasoi",
-      "views": 5953802,
-      "subs": 2630000,
-      "ratio": 2.3,
-      "age_days": 2155,
-      "seconds": 434,
-      "tags": [
-       "gatte ki sabzi",
-       "gatte ki sabji",
-       "gatte ki sabji recipe",
-       "gatte ki sabji banane ki recipe",
-       "gatte ki sabji dahi wali",
-       "gatte ki sabji rajasthani"
-      ]
-     },
-     {
-      "title": "इतनी स्वादिष्ट बेसन गट्टे की सब्जी जो मुँह में जाते ही घुल जाये और स्वाद भूल न पायें| Gatta ki Sabji",
-      "channel": "bharatzkitchen HINDI",
-      "views": 32399249,
-      "subs": 15000000,
-      "ratio": 2.2,
-      "age_days": 3176,
-      "seconds": 601,
-      "tags": [
-       "gatte ki sabzi",
-       "gatte",
-       "besan recipes",
-       "gatte ki sabzi recipe",
-       "besan ke gatte",
-       "gatta curry"
-      ]
-     },
-     {
-      "title": "इतनी टेस्टी बेसन के गट्टे की सब्जी जो मुँह में जाते ही घुल जाए | Gatte ki Sabzi | Besan ki Sabji",
-      "channel": "zaika mazedaar",
-      "views": 582435,
-      "subs": 289000,
-      "ratio": 2.0,
-      "age_days": 1255,
-      "seconds": 570,
-      "tags": [
-       "gatte ki sabzi",
-       "gatte ki sabzi recipe",
-       "besan ke gatte ki sabji",
-       "besan ke gatte ki recipe",
-       "besan ke gatte ki sabji kaise banate hain",
-       "besan gatta curry recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "इतनी स्वादिष्ट बेसन गट्टे की सब्जी जो मुँह में जाते ही घुल जाये और स्वाद भूल न पायें| Gatta ki Sabji",
-      "channel": "bharatzkitchen HINDI",
-      "views": 32399249,
-      "subs": 15000000,
-      "ratio": 2.2,
-      "age_days": 3176,
-      "seconds": 601,
-      "tags": [
-       "gatte ki sabzi",
-       "gatte",
-       "besan recipes",
-       "gatte ki sabzi recipe",
-       "besan ke gatte",
-       "gatta curry"
-      ]
-     },
-     {
-      "title": "Besan Gatte Ki Sabzi | बेसन गट्टे की सब्जी । Besan Gatta Curry Recipe",
-      "channel": "NishaMadhulika",
-      "views": 14898220,
-      "subs": 15200000,
-      "ratio": 1.0,
-      "age_days": 3855,
-      "seconds": 611,
-      "tags": [
-       "besan ke gatte",
-       "gatta curry",
-       "gatte ki sabzi",
-       "Besan Ke Gatte Ki Sabji",
-       "gatte",
-       "Besan gatta curry recipe"
-      ]
-     },
-     {
-      "title": "गारंटी वाली रेसिपी- बेसन के गट्टे हमेशा सॉफ्ट बनेंगे ,रामबाण तरीका | Gatta Curry Recipe |",
-      "channel": "Chef Bhupi's kitchen",
-      "views": 11570485,
-      "subs": 2830000,
-      "ratio": 4.1,
-      "age_days": 1709,
-      "seconds": 672,
-      "tags": [
-       "indian recipes",
-       "indian recipes video",
-       "indian recipes video in hindi",
-       "honest kitchen by chef bhupi",
-       "chef bhupi recipes",
-       "gatta curry"
-      ]
-     },
-     {
-      "title": "राजस्थान की प्रसिद्ध बेसन गट्टे की सब्जी बनाने का आसान और सही तरीका। Gatte Ki Sabji | Besan Ki Sabji",
-      "channel": "COOK WITH SUMAN RATHORE",
-      "views": 6856424,
-      "subs": 644000,
-      "ratio": 10.6,
-      "age_days": 1267,
-      "seconds": 582,
-      "tags": [
-       "gatte ki sabji by cook with suman rathore",
-       "gatte ki sabji",
-       "gatte ki sabji recipe",
-       "gatte ki sabji kaise banate hain",
-       "Gatte ki sabzi rajasthani style",
-       "Gatte ki sabji kaise banai jaati hai"
-      ]
-     },
-     {
-      "title": "राजस्थानी बेसन के गट्टे की सब्जी। टेस्टी नरम गट्टे मुंह में घुल जाए😋 Rajasthani Besan Gatta Curry l",
-      "channel": "Shyam Rasoi",
-      "views": 5953802,
-      "subs": 2630000,
-      "ratio": 2.3,
-      "age_days": 2155,
-      "seconds": 434,
-      "tags": [
-       "gatte ki sabzi",
-       "gatte ki sabji",
-       "gatte ki sabji recipe",
-       "gatte ki sabji banane ki recipe",
-       "gatte ki sabji dahi wali",
-       "gatte ki sabji rajasthani"
-      ]
-     }
-    ]
-   }
-  },
-  "chawal gile ho jaye to kya kare": {
-   "suggest": [
-    {
-     "phrase": "chawal gila ho jaye to kya kare",
-     "score": 7.0
-    },
-    {
-     "phrase": "chawal agar gile ho jaye to kya kare",
-     "score": 1.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 210,
-    "share_shorts": 0.07,
-    "share_questions": 0.27,
-    "median_title_chars": 82,
-    "recurring_words": [
-     "rice",
-     "chawal",
-     "cook",
-     "perfect"
-    ],
-    "common_tags": [
-     "kitchen tips",
-     "chawal kaise banaye"
-    ],
-    "outliers": [
-     {
-      "title": "How to make New rice/नये चावल कैसे पकाये",
-      "channel": "DiyMosmi",
-      "views": 175349,
-      "subs": 2360,
-      "ratio": 74.3,
-      "age_days": 2082,
-      "seconds": 335,
-      "tags": []
-     },
-     {
-      "title": "How to safe soak rice | Bheegy chawal mehfooz krny ka tariqa | how to reuse rice | store wet rice",
-      "channel": "Start with Quran",
-      "views": 24740,
-      "subs": 773,
-      "ratio": 24.7,
-      "age_days": 1524,
-      "seconds": 194,
-      "tags": [
-       "how to store rice",
-       "how to protect rice from insects",
-       "how to store rice at home",
-       "how to save soaked rice",
-       "how to save watery rice",
-       "how to save wet rice"
-      ]
-     },
-     {
-      "title": "गिला चावल से क्या बनाये? Gila Chawal Ki Recipe | Chawal K Parathe | गिले चावल का पराठा बनाने का विधि",
-      "channel": "cooking passion with sudha",
-      "views": 27643,
-      "subs": 2270,
-      "ratio": 12.2,
-      "age_days": 1547,
-      "seconds": 357,
-      "tags": [
-       "गिला चावल से क्या बनाये? Gila Chawal Ki Recipe | Chawal K Parathe | गिले चावल का पराठा बनाने का विधि",
-       "गिले चावल का क्या करे",
-       "गिले चावल का क्या बनाये",
-       "गिले चावल से क्या बनाया जा सकता हैं",
-       "चावल के पराठे बनाना सिखाइये",
-       "चावल की रोटी कैसे बनाये जाते है"
-      ]
-     },
-     {
-      "title": "मिनटों में बिना भिगोए खिले खिले चावल बनाने का सबसे सरल तरीका | how to make rice perfectly",
-      "channel": "Yummy Food HINDI",
-      "views": 213940,
-      "subs": 28700,
-      "ratio": 7.5,
-      "age_days": 2271,
-      "seconds": 215,
-      "tags": [
-       "how to make rice",
-       "rice recipes",
-       "rice kaise banate hain",
-       "yummy food hindi",
-       "rice kaise banaye",
-       "rice kaise banta hai"
-      ]
-     },
-     {
-      "title": "गिले फोन‌ को चावल में रखने से, क्या चावल पानी सोख लेता है?",
-      "channel": "Zip of Knowledge",
-      "views": 76672,
-      "subs": 30300,
-      "ratio": 2.5,
-      "age_days": 1837,
-      "seconds": 210,
-      "tags": [
-       "wet smartphone in rice",
-       "wet mobilephone in rice",
-       "Gila mobile phone rice soak",
-       "Bhiga huva phone rice soak",
-       "knowledge",
-       "facts"
-      ]
-     },
-     {
-      "title": "अगर आपका चावल गिला हो गया है तो इस तरीके से करें ठीक  | kitchen tip",
-      "channel": "Madhumita",
-      "views": 352946,
-      "subs": 159000,
-      "ratio": 2.2,
-      "age_days": 2445,
-      "seconds": 167,
-      "tags": [
-       "hacks",
-       "health",
-       "kitchen tips",
-       "DIY",
-       "cleaning",
-       "gile chawal ko theek karne ka tareka"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "How to Cook Rice खिले खिले चावल बनाने के सबसे आसान पर्फेक्ट ३ तरीके बिना चिपके Perfect Rice - Rice",
-      "channel": "CookwithParul",
-      "views": 2684738,
-      "subs": 11000000,
-      "ratio": 0.2,
-      "age_days": 2590,
-      "seconds": 747,
-      "tags": [
-       "खिले खिले चावल कैसे बनाये",
-       "How to cook rice perfectly",
-       "Useful Tips To Make Perfect White Rice",
-       "कुकर में खिले खिले चावल बनाने के बेस्ट टिप्स",
-       "Best Tips for Cooking Rice in Cooker",
-       "परफेक्ट खिले खिले चावल बनाये आसानी"
-      ]
-     },
-     {
-      "title": "परफेक्ट व खिले खिले चावल बनाने का आसान तरीका | Maa, Chawal Kaise Banaun? | How To Cook Perfect Rice?",
-      "channel": "Maa, yeh kaise karun?",
-      "views": 1948109,
-      "subs": 8330000,
-      "ratio": 0.2,
-      "age_days": 2361,
-      "seconds": 172,
-      "tags": [
-       "masala kitchen",
-       "poonam devnani",
-       "maa yeh kaise karun",
-       "how to cook",
-       "maa kaise banega",
-       "khaana banana"
-      ]
-     },
-     {
-      "title": "अगर आपका चावल गिला हो गया है तो इस तरीके से करें ठीक  | kitchen tip",
-      "channel": "Madhumita",
-      "views": 352946,
-      "subs": 159000,
-      "ratio": 2.2,
-      "age_days": 2445,
-      "seconds": 167,
-      "tags": [
-       "hacks",
-       "health",
-       "kitchen tips",
-       "DIY",
-       "cleaning",
-       "gile chawal ko theek karne ka tareka"
-      ]
-     },
-     {
-      "title": "How to cook rice in a pressure cooker - How to cook Perfect Basmati Rice in cooker",
-      "channel": "NishaMadhulika",
-      "views": 290574,
-      "subs": 15200000,
-      "ratio": 0.0,
-      "age_days": 3782,
-      "seconds": 141,
-      "tags": [
-       "rice in cooker how much water",
-       "rice cooker online",
-       "how to cook brown rice in cooker",
-       "panasonic rice cooker india",
-       "rice in pressure cooker rice in pressure cooker recipe",
-       "rice in pressure cooker indian"
-      ]
-     },
-     {
-      "title": "मिनटों में बिना भिगोए खिले खिले चावल बनाने का सबसे सरल तरीका | how to make rice perfectly",
-      "channel": "Yummy Food HINDI",
-      "views": 213940,
-      "subs": 28700,
-      "ratio": 7.5,
-      "age_days": 2271,
-      "seconds": 215,
-      "tags": [
-       "how to make rice",
-       "rice recipes",
-       "rice kaise banate hain",
-       "yummy food hindi",
-       "rice kaise banaye",
-       "rice kaise banta hai"
-      ]
-     }
-    ]
-   }
-  },
-  "dal jal jaye to kya kare": {
-   "suggest": [
-    {
-     "phrase": "dal jal jaye to kya karen",
-     "score": 11.83
-    },
-    {
-     "phrase": "agar dal jal jaye to kya kare",
-     "score": 3.0
-    },
-    {
-     "phrase": "dal makhani jal jaye to kya kare",
-     "score": 2.7
-    },
-    {
-     "phrase": "jab dal jal jaye to kya kare",
-     "score": 1.83
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 201,
-    "share_shorts": 0.0,
-    "share_questions": 0.2,
-    "median_title_chars": 99,
-    "recurring_words": [
-     "jaye",
-     "jali",
-     "smell",
-     "burnt",
-     "kare",
-     "kaise",
-     "karen",
-     "recipe",
-     "daal",
-     "ghee"
-    ],
-    "common_tags": [
-     "jala hua salan"
-    ],
-    "outliers": [
-     {
-      "title": "How to fix burnt curry | سالن میں سے جلے کی بو دور کرنے کا طریقہ | Remedies for burnt food",
-      "channel": "Cook with Maha",
-      "views": 174485,
-      "subs": 6720,
-      "ratio": 26.0,
-      "age_days": 1839,
-      "seconds": 137,
-      "tags": [
-       "How to fix burnt smell from food",
-       "How to remove burnt smell from curry",
-       "How to remove burnt smell from gravy",
-       "Salan m se jalne ki smell door karne ka tareka",
-       "Salan main se jale ki smell khatm karne ka tareka",
-       "Agar salan jul jaye tu kya kiya jaye"
-      ]
-     },
-     {
-      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen, Dal Recipe, Jali Hui Dal Ko Kaise Thik Karen Dal Tadka Recipe",
-      "channel": "Aarohi cooking Recipe",
-      "views": 133121,
-      "subs": 9850,
-      "ratio": 13.5,
-      "age_days": 1926,
-      "seconds": 352,
-      "tags": [
-       "Jali hui daal ki smell kaise dur karen, jali hui chane dal ko kaise thik karen, tur dal recipe, udad ki daal recipe, masuri dal recipe, masoor ki dal, chana dal, toor da, l sbhi dal ki jale ka smell theek kare, jali hui dal ko thik karne ka tarika, jali hui daal, jali hui dal ko kaise thik karen, How to remove burnt smell from food, dal makhni jal gai ho to lgaye ye chonk,dal makhni, dal tadka lgane ke bad jal jaye to bhi ap ye tadka lga skte hai"
-      ]
-     },
-     {
-      "title": "1मिनिट में जले हुए घी की स्मेल दूर करे/ghee jal jaye to kya kare/How To Remove Burnt Smell From Ghee",
-      "channel": "loving moms kitchen n more",
-      "views": 416907,
-      "subs": 31100,
-      "ratio": 13.4,
-      "age_days": 2043,
-      "seconds": 231,
-      "tags": [
-       "घी जल जाये तो क्या करना चाहिए",
-       "जले हुए घी को कैसे ठीक करें",
-       "jale hue ghee ki smell kaise dur karen",
-       "how to remove burnt smell from ghee",
-       "how to remove burnt smell from ghee in hindi",
-       "khushbudar ghee banane ka tarika"
-      ]
-     },
-     {
-      "title": "Patakhe Se Haath Jal Jaye To Kya Kare? | Burn First Aid in Hindi | Dr Cheena Langer |",
-      "channel": "aastha skin centre",
-      "views": 11950,
-      "subs": 525,
-      "ratio": 11.9,
-      "age_days": 37,
-      "seconds": 67,
-      "tags": [
-       "patakhe se haath jal jaye to kya kare",
-       "haath jalne par kya kare",
-       "hand burn first aid",
-       "patakhe se jalne ka ilaj",
-       "burn treatment hindi",
-       "Diwali burn Treatment"
-      ]
-     },
-     {
-      "title": "जली हुई सब्जी का स्वाद कैसे ठीक करें/Sabji,Curry,Salan jal jaye to kya kare/remove burnt curry smell",
-      "channel": "loving moms kitchen n more",
-      "views": 324232,
-      "subs": 31100,
-      "ratio": 10.4,
-      "age_days": 2009,
-      "seconds": 170,
-      "tags": [
-       "sabji jalne par kya kare",
-       "burnt curry smell",
-       "how to remove burnt smell from food",
-       "how to remove burnt smell from sabji",
-       "daal jalne par kya kare",
-       "loving moms kitchen n more"
-      ]
-     },
-     {
-      "title": "Desi ghee jal jaye to kya karain? desi ghee ki smell or color kesy theek karain?",
-      "channel": "Aamna Riaz",
-      "views": 17294,
-      "subs": 2020,
-      "ratio": 8.6,
-      "age_days": 984,
-      "seconds": 229,
-      "tags": [
-       "desi ghee",
-       "desi ghee jal jaye to kya karain?",
-       "jaly hue desi ghee ki smell kesy theek karain?",
-       "desi ghee bnany ka tareeqa",
-       "how to make desi ghee",
-       "how to remove burnt smell from desi ghee"
-      ]
-     },
-     {
-      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe,jali hui dal ko thik karne ka tarika dal tadka",
-      "channel": "Aarohi cooking Recipe",
-      "views": 51368,
-      "subs": 9850,
-      "ratio": 5.2,
-      "age_days": 933,
-      "seconds": 617,
-      "tags": [
-       "jali hui dal ka swad kaise theek Karen",
-       "jali hui dal ko kaise sahi karen",
-       "jali hui dal ki smell kaise dur kare",
-       "jali hui dal ka theek Karen ka tarika",
-       "Aarohi cooking recipe"
-      ]
-     },
-     {
-      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe, jali hui dal ko thik karne ka tarika l dal tadka",
-      "channel": "Aarohi cooking Recipe",
-      "views": 37778,
-      "subs": 9850,
-      "ratio": 3.8,
-      "age_days": 1097,
-      "seconds": 421,
-      "tags": [
-       "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe, jali hui dal ko thik karne ka tarika l dal tadka",
-       "jali hui sabji ko kaise theek kare"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "सिर्फ एक बार मूंग दाल हलवा मेरी इस ट्रिक से बनाएंगे तो न कभी गलती होगी एक दम perfect बनेगा MOONG DAL",
-      "channel": "bharatzkitchen HINDI",
-      "views": 4835893,
-      "subs": 15000000,
-      "ratio": 0.3,
-      "age_days": 1441,
-      "seconds": 531,
-      "tags": [
-       "moong dal halwa recipe in hindi",
-       "moong dal ka halwa recipe in hindi",
-       "moong dal ka halwa in hindi",
-       "moong ki dal ka halwa",
-       "recipe of moong dal ka halwa",
-       "recipe of moong dal ka halwa in hindi"
-      ]
-     },
-     {
-      "title": "1मिनिट में जले हुए घी की स्मेल दूर करे/ghee jal jaye to kya kare/How To Remove Burnt Smell From Ghee",
-      "channel": "loving moms kitchen n more",
-      "views": 416907,
-      "subs": 31100,
-      "ratio": 13.4,
-      "age_days": 2043,
-      "seconds": 231,
-      "tags": [
-       "घी जल जाये तो क्या करना चाहिए",
-       "जले हुए घी को कैसे ठीक करें",
-       "jale hue ghee ki smell kaise dur karen",
-       "how to remove burnt smell from ghee",
-       "how to remove burnt smell from ghee in hindi",
-       "khushbudar ghee banane ka tarika"
-      ]
-     },
-     {
-      "title": "जली हुई सब्जी का स्वाद कैसे ठीक करें/Sabji,Curry,Salan jal jaye to kya kare/remove burnt curry smell",
-      "channel": "loving moms kitchen n more",
-      "views": 324232,
-      "subs": 31100,
-      "ratio": 10.4,
-      "age_days": 2009,
-      "seconds": 170,
-      "tags": [
-       "sabji jalne par kya kare",
-       "burnt curry smell",
-       "how to remove burnt smell from food",
-       "how to remove burnt smell from sabji",
-       "daal jalne par kya kare",
-       "loving moms kitchen n more"
-      ]
-     },
-     {
-      "title": "How to fix burnt curry | سالن میں سے جلے کی بو دور کرنے کا طریقہ | Remedies for burnt food",
-      "channel": "Cook with Maha",
-      "views": 174485,
-      "subs": 6720,
-      "ratio": 26.0,
-      "age_days": 1839,
-      "seconds": 137,
-      "tags": [
-       "How to fix burnt smell from food",
-       "How to remove burnt smell from curry",
-       "How to remove burnt smell from gravy",
-       "Salan m se jalne ki smell door karne ka tareka",
-       "Salan main se jale ki smell khatm karne ka tareka",
-       "Agar salan jul jaye tu kya kiya jaye"
-      ]
-     },
-     {
-      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen, Dal Recipe, Jali Hui Dal Ko Kaise Thik Karen Dal Tadka Recipe",
-      "channel": "Aarohi cooking Recipe",
-      "views": 133121,
-      "subs": 9850,
-      "ratio": 13.5,
-      "age_days": 1926,
-      "seconds": 352,
-      "tags": [
-       "Jali hui daal ki smell kaise dur karen, jali hui chane dal ko kaise thik karen, tur dal recipe, udad ki daal recipe, masuri dal recipe, masoor ki dal, chana dal, toor da, l sbhi dal ki jale ka smell theek kare, jali hui dal ko thik karne ka tarika, jali hui daal, jali hui dal ko kaise thik karen, How to remove burnt smell from food, dal makhni jal gai ho to lgaye ye chonk,dal makhni, dal tadka lgane ke bad jal jaye to bhi ap ye tadka lga skte hai"
-      ]
-     }
-    ]
-   }
-  },
-  "jale bartan kaise saaf kare": {
-   "suggest": [
-    {
-     "phrase": "jale bartan saaf karne ka tarika",
-     "score": 10.64
-    },
-    {
-     "phrase": "jale hue bartan ko kaise saaf kare",
-     "score": 10.43
-    },
-    {
-     "phrase": "jale hue bartan ko kaise saaf karen",
-     "score": 6.13
-    },
-    {
-     "phrase": "jala bartan kaise saaf kare",
-     "score": 5.13
-    },
-    {
-     "phrase": "kale jale bartan kaise saaf karen",
-     "score": 3.2
-    },
-    {
-     "phrase": "jale hue bartan ko kaise saaf kare without baking soda",
-     "score": 2.5
-    },
-    {
-     "phrase": "jala hua bartan kaise clean kare",
-     "score": 2.48
-    },
-    {
-     "phrase": "jale bartan kaise saaf karen",
-     "score": 2.0
-    },
-    {
-     "phrase": "jale hue steel ke bartan kaise saaf kare",
-     "score": 1.67
-    },
-    {
-     "phrase": "jale doodh ka bartan kaise saaf kare",
+     "phrase": "phulkopir dalna recipe in bengali",
      "score": 1.5
     },
     {
-     "phrase": "jale bartan ko kaise saaf kare",
-     "score": 1.42
-    },
-    {
-     "phrase": "aluminium ke jale hue bartan kaise saaf kare",
-     "score": 1.33
-    },
-    {
-     "phrase": "chai ke jale bartan ko kaise saaf kare",
+     "phrase": "aloo phulkopir dalna recipe",
      "score": 1.25
     },
     {
-     "phrase": "jale hue bartan ko kaise saaf kare gharelu upay",
-     "score": 1.25
+     "phrase": "niramish phulkopir dalna recipe",
+     "score": 1.2
     },
     {
-     "phrase": "jale hue bartan kaise saaf kare",
-     "score": 1.14
-    },
-    {
-     "phrase": "jale hue bartan kaise saaf kare jaaye",
-     "score": 0.5
-    },
-    {
-     "phrase": "jale hue bartan ko jaldi saaf kaise kare",
-     "score": 0.4
-    },
-    {
-     "phrase": "bartan jal jaye to kaise saaf kare",
-     "score": 0.27
-    },
-    {
-     "phrase": "jale hue bartan kaise saaf karen",
-     "score": 0.25
-    },
-    {
-     "phrase": "steel ke jale bartan kaise saaf karen",
-     "score": 0.12
-    },
-    {
-     "phrase": "aluminium ke jale bartan kaise saaf karen",
-     "score": 0.11
-    },
-    {
-     "phrase": "lohe ke jale bartan kaise saaf karen",
-     "score": 0.1
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 285,
-    "share_shorts": 0.07,
-    "share_questions": 0.13,
-    "median_title_chars": 91,
-    "recurring_words": [
-     "clean",
-     "burnt",
-     "saaf",
-     "jale",
-     "bartan",
-     "utensils",
-     "kaise",
-     "easy"
-    ],
-    "common_tags": [
-     "jale huye bartan kaise saaf kare",
-     "बर्तन कैसे साफ करें",
-     "how to clean a burnt stainless steel pot",
-     "how to clean burnt pots",
-     "maa yeh kaise karun",
-     "steel ke jale huye bartan kaise saaf kare",
-     "how to clean burnt steel utensils",
-     "how to clean utensils"
-    ],
-    "outliers": [
-     {
-      "title": "Jala Hua Bartan Sheeshy Ki Tarha Saaf Sirf 2 minute mn | Clean Burnt Utensils Easy Way",
-      "channel": "Kitchen With Shamim",
-      "views": 95250,
-      "subs": 795,
-      "ratio": 95.2,
-      "age_days": 1026,
-      "seconds": 196,
-      "tags": [
-       "jale huye bartan kaise saaf kare",
-       "steel ke jale huye bartan kaise saaf kare",
-       "how to clean burnt steel utensils",
-       "how to clean utensils",
-       "how to clean stainless steel products",
-       "jale bartan kaise saaf kare"
-      ]
-     },
-     {
-      "title": "Jale Hue Bartan Saaf Karne Ka Tarika | Kitchen Tips By Rizwan",
-      "channel": "Sajna Jee Cooking Time",
-      "views": 162120,
-      "subs": 8050,
-      "ratio": 20.1,
-      "age_days": 2281,
-      "seconds": 58,
-      "tags": [
-       "jale hue bartan",
-       "jale hue bartan saaf karne ka tarika",
-       "jale hue bartan ki safai",
-       "جلے ہوہے برتن کیسے صاف کریں",
-       "dudh ke jale hue bartan",
-       "steel ke jale hue bartan"
-      ]
-     },
-     {
-      "title": "काले, जले  हुए स्टील के बर्तन को चमकाए सिर्फ एक ट्रिक से। How to clean burnt utensils | Easy Hacks",
-      "channel": "Ashu's Cooking Magic",
-      "views": 5296967,
-      "subs": 384000,
-      "ratio": 13.8,
-      "age_days": 1838,
-      "seconds": 384,
-      "tags": [
-       "jale huye bartan kaise saaf kare",
-       "steel ke jale huye bartan kaise saaf kare",
-       "how to clean burnt steel utensils",
-       "how to clean utensils",
-       "how to clean stainless steel products",
-       "jale bartan kaise saaf kare"
-      ]
-     },
-     {
-      "title": "ना रगड़ना ना घिसना ना कोई मेहनत बल्कि फटाफट मिनटों में चमकाएं कोयले जैसे जले हुए काले बर्तन",
-      "channel": "Cleaning with Manvi . 1M views",
-      "views": 1152119,
-      "subs": 159000,
-      "ratio": 7.2,
-      "age_days": 1191,
-      "seconds": 278,
-      "tags": [
-       "how to clean Burnt pots and pans",
-       "how to clean burnt stainless steel pots",
-       "how to clean burnt non sticky pen",
-       "how to clean aluminium kadai",
-       "how to clean Steel utilises",
-       "kadhai"
-      ]
-     },
-     {
-      "title": "बिना रगड़े बिना मेहनत किए दूध चाय सब्जी के जले हुए बर्तन को साफ करें एकदम नये तरीके से",
-      "channel": "Tech Raksha ",
-      "views": 1853211,
-      "subs": 417000,
-      "ratio": 4.4,
-      "age_days": 2460,
-      "seconds": 267,
-      "tags": [
-       "jale bartan kaise saf kare",
-       "how to clean burnt pots",
-       "jale bartan saf karne ka tarika",
-       "cleaning tips",
-       "jala tawa saf karne ka tarika",
-       "jali kadai saf kaise kare"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "काले, जले  हुए स्टील के बर्तन को चमकाए सिर्फ एक ट्रिक से। How to clean burnt utensils | Easy Hacks",
-      "channel": "Ashu's Cooking Magic",
-      "views": 5296967,
-      "subs": 384000,
-      "ratio": 13.8,
-      "age_days": 1838,
-      "seconds": 384,
-      "tags": [
-       "jale huye bartan kaise saaf kare",
-       "steel ke jale huye bartan kaise saaf kare",
-       "how to clean burnt steel utensils",
-       "how to clean utensils",
-       "how to clean stainless steel products",
-       "jale bartan kaise saaf kare"
-      ]
-     },
-     {
-      "title": "बिना रगड़े बिना मेहनत किए दूध चाय सब्जी के जले हुए बर्तन को साफ करें एकदम नये तरीके से",
-      "channel": "Tech Raksha ",
-      "views": 1853211,
-      "subs": 417000,
-      "ratio": 4.4,
-      "age_days": 2460,
-      "seconds": 267,
-      "tags": [
-       "jale bartan kaise saf kare",
-       "how to clean burnt pots",
-       "jale bartan saf karne ka tarika",
-       "cleaning tips",
-       "jala tawa saf karne ka tarika",
-       "jali kadai saf kaise kare"
-      ]
-     },
-     {
-      "title": "ना रगड़ना ना घिसना ना कोई मेहनत बल्कि फटाफट मिनटों में चमकाएं कोयले जैसे जले हुए काले बर्तन",
-      "channel": "Cleaning with Manvi . 1M views",
-      "views": 1152119,
-      "subs": 159000,
-      "ratio": 7.2,
-      "age_days": 1191,
-      "seconds": 278,
-      "tags": [
-       "how to clean Burnt pots and pans",
-       "how to clean burnt stainless steel pots",
-       "how to clean burnt non sticky pen",
-       "how to clean aluminium kadai",
-       "how to clean Steel utilises",
-       "kadhai"
-      ]
-     },
-     {
-      "title": "गंदे,काले,जले हुए बर्तन को नए जैसे चमकाये इन 2 ट्रिक से | How to clean burnt utensils? | Easy Hacks",
-      "channel": "Maa, yeh kaise karun?",
-      "views": 1132559,
-      "subs": 8330000,
-      "ratio": 0.1,
-      "age_days": 2154,
-      "seconds": 209,
-      "tags": [
-       "masala kitchen",
-       "poonam devnani",
-       "maa yeh kaise karun",
-       "how to cook",
-       "maa kaise banega",
-       "khaana banana"
-      ]
-     },
-     {
-      "title": "काले जले हुए स्टील के बर्तन को चमकाए 1 सीक्रेट ट्रिक से | How to Clean Burnt Utensil | Cleaning Hack",
-      "channel": "Maa, yeh kaise karun?",
-      "views": 991785,
-      "subs": 8330000,
-      "ratio": 0.1,
-      "age_days": 1352,
-      "seconds": 285,
-      "tags": [
-       "burned milk removal from pan",
-       "how to clean burnt pots",
-       "maa yeh kaise karun",
-       "बर्तन कैसे साफ करें",
-       "how to clean a burnt stainless steel pot",
-       "how to clean a burnt pan"
-      ]
-     }
-    ]
-   }
-  },
-  "kitchen tips in hindi": {
-   "suggest": [
-    {
-     "phrase": "kitchen टिप्स",
-     "score": 10.42
-    },
-    {
-     "phrase": "kitchen tips",
-     "score": 7.75
-    },
-    {
-     "phrase": "kitchen tricks",
-     "score": 5.82
-    },
-    {
-     "phrase": "kitchen tips in hindi useful information",
-     "score": 4.5
-    },
-    {
-     "phrase": "kitchen ke tips",
-     "score": 3.83
-    },
-    {
-     "phrase": "kitchen tips and tricks in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "kitchen tips shorts",
-     "score": 1.87
-    },
-    {
-     "phrase": "kitchen deep cleaning tips in hindi",
-     "score": 1.67
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks in hindi",
-     "score": 1.48
-    },
-    {
-     "phrase": "kitchen cleaning tips in hindi",
-     "score": 1.33
-    },
-    {
-     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "phrase": "phulkopir dalna bengali recipe",
      "score": 1.0
-    },
-    {
-     "phrase": "kitchen tips and tricks",
-     "score": 0.53
-    },
-    {
-     "phrase": "new kitchen tips",
-     "score": 0.33
-    },
-    {
-     "phrase": "kitchen vastu tips in hindi",
-     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 867,
+    "median_seconds": 320,
     "share_shorts": 0.0,
     "share_questions": 0.0,
     "median_title_chars": 97,
     "recurring_words": [
-     "kitchen",
-     "tips",
-     "hindi",
-     "hacks",
-     "amazing",
-     "best",
-     "smart",
-     "cooking"
+     "dalna",
+     "bengali",
+     "cauliflower",
+     "recipe",
+     "phulkopir",
+     "fulkopir",
+     "aloo",
+     "niramish",
+     "fulkopi",
+     "curry"
     ],
     "common_tags": [
-     "kitchen hacks",
-     "kitchen tips and tricks",
-     "zaika4u",
-     "health tips",
-     "kitchen tips",
-     "beauty tips",
-     "#kitchentips",
-     "#kitchenhacks"
+     "phulkopir dalna",
+     "aloo phulkopir dalna",
+     "fulkopi recipe",
+     "phulkopir dalna recipe",
+     "aloo phulkopir dalna recipe",
+     "bengali recipe",
+     "niramish fulkopi recipe"
     ],
     "outliers": [
      {
-      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
-      "channel": "kitchen Tips and tricks",
-      "views": 2116915,
-      "subs": 39300,
-      "ratio": 53.9,
-      "age_days": 728,
-      "seconds": 1439,
+      "title": "আলু ফুলকপি ডালনা সবথেকে সহজ পদ্ধতিতে| Aloo Fulkopir Dalna Recipe In Bengali ",
+      "channel": "Monisha ranna ghor.401",
+      "views": 271197,
+      "subs": 28500,
+      "ratio": 9.5,
+      "age_days": 57,
+      "seconds": 654,
       "tags": [
-       "Kitchen tips and tricks",
-       "Kitchen tips in Hindi",
-       "कीचन टिप्स",
-       "Kitchen hacks cleaning",
-       "Kitchen storage hacks",
-       "Kitchen hacks in Hindi"
+       "fulkopi Recipe",
+       "niramish fulkopi recipe",
+       "aloo fulkopi recipe",
+       "aloo ki sabji",
+       "badhakopi recipe",
+       "Tiffin Recipe"
       ]
      },
      {
-      "title": "Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1286294,
-      "subs": 39600,
-      "ratio": 32.5,
-      "age_days": 628,
-      "seconds": 1078,
+      "title": "ফুলকপির রোস্ট - সম্পূর্ণ নিরামিষ এই রেসিপি স্বাদে অসাধারণ হয় | Niramish Fulkopi / Cauliflower Roast",
+      "channel": "Lipi's Kitchen",
+      "views": 7167266,
+      "subs": 921000,
+      "ratio": 7.8,
+      "age_days": 1544,
+      "seconds": 471,
       "tags": [
-       "Zaika4u",
-       "Zaika",
-       "4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips"
+       "ফুলকপি রেসিপি",
+       "ফুলকপির নিরামিষ রেসিপি",
+       "ফুলকপির রোস্ট",
+       "fulkopi recipe",
+       "niramish fulkopir recipe",
+       "fulkopi roast recipe"
       ]
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212461,
-      "subs": 39600,
-      "ratio": 30.6,
-      "age_days": 559,
-      "seconds": 764,
+      "title": "Phulkopir Chechki | Aloo Phulkopir Tarkari Recipe | Bengali Cauliflower Recipes",
+      "channel": "Priyanka's Probashi Cookbook",
+      "views": 10623,
+      "subs": 3100,
+      "ratio": 3.4,
+      "age_days": 2158,
+      "seconds": 72,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
+       "aloo phulkopir chorchori",
+       "aloo phulkopir tarkari",
+       "phulkopir tarkari bengali",
+       "phulkopir tarkari",
+       "niramish phulkopir tarkari",
+       "fulkopi recipe in bengali niramish"
       ]
      },
      {
-      "title": "24 Amazing Kitchen Tips & Hacks | Useful Cleaning #Kitchen #Hacks #Hetalsart",
-      "channel": "Hetal's Art",
-      "views": 18830012,
-      "subs": 8650000,
-      "ratio": 2.2,
-      "age_days": 1832,
-      "seconds": 743,
-      "tags": []
+      "title": "রাজকীয় স্বাদে ফুলকপির কোরমা -আঙ্গুল চেটে খেতে বাধ্য হবেন | Fulkopir Korma | Cauliflower Korma Recipe",
+      "channel": "Lipi's Kitchen",
+      "views": 2802356,
+      "subs": 921000,
+      "ratio": 3.0,
+      "age_days": 2224,
+      "seconds": 335,
+      "tags": [
+       "fulkopir korma",
+       "phulkopir korma",
+       "cauliflower korma recipe",
+       "fulkopir tasty recipe",
+       "fulkopi korma bangla recipe",
+       "phulkopi bangla recipe"
+      ]
      },
      {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi/ Useful Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 551895,
-      "subs": 250000,
-      "ratio": 2.2,
-      "age_days": 674,
-      "seconds": 988,
+      "title": "Aloo Phulkopir Dalna Bengali Style | Authentic Indian Cauliflower and Potato Curry with Green peas",
+      "channel": "Mother's Own Kitchen",
+      "views": 29299,
+      "subs": 9900,
+      "ratio": 3.0,
+      "age_days": 2264,
+      "seconds": 320,
       "tags": [
-       "11 बहुत काम आने वाले किचन के टिप्स",
-       "amazing kitchen tips",
-       "11 amazing kitchen tips in hindi",
-       "best kitchen tips",
-       "useful kitchen tips",
-       "new kitchen tips"
+       "aloo phulkopir dalna",
+       "phulkopir dalna",
+       "fulkopi recipe",
+       "bengali cooking",
+       "bangali racipi",
+       "indian cooking"
+      ]
+     },
+     {
+      "title": "পুজো স্পেশাল নিরামিষ ফুলকপির কালিয়া এইভাবে বানালে মাংস কেও হার মানাবে | Niramis Fulkopir Kaliya |",
+      "channel": "My Home's Kitchen",
+      "views": 2196483,
+      "subs": 805000,
+      "ratio": 2.7,
+      "age_days": 1152,
+      "seconds": 272,
+      "tags": [
+       "fulkopi recipe in bengali",
+       "cauliflour recipe",
+       "fulkopir kaliya",
+       "niramis recipe",
+       "pure veg bengali recipe"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "24 Amazing Kitchen Tips & Hacks | Useful Cleaning #Kitchen #Hacks #Hetalsart",
-      "channel": "Hetal's Art",
-      "views": 18830012,
-      "subs": 8650000,
-      "ratio": 2.2,
-      "age_days": 1832,
-      "seconds": 743,
+      "title": "ফুলকপির রোস্ট - সম্পূর্ণ নিরামিষ এই রেসিপি স্বাদে অসাধারণ হয় | Niramish Fulkopi / Cauliflower Roast",
+      "channel": "Lipi's Kitchen",
+      "views": 7167266,
+      "subs": 921000,
+      "ratio": 7.8,
+      "age_days": 1544,
+      "seconds": 471,
+      "tags": [
+       "ফুলকপি রেসিপি",
+       "ফুলকপির নিরামিষ রেসিপি",
+       "ফুলকপির রোস্ট",
+       "fulkopi recipe",
+       "niramish fulkopir recipe",
+       "fulkopi roast recipe"
+      ]
+     },
+     {
+      "title": "রাজকীয় স্বাদে ফুলকপির কোরমা -আঙ্গুল চেটে খেতে বাধ্য হবেন | Fulkopir Korma | Cauliflower Korma Recipe",
+      "channel": "Lipi's Kitchen",
+      "views": 2802356,
+      "subs": 921000,
+      "ratio": 3.0,
+      "age_days": 2224,
+      "seconds": 335,
+      "tags": [
+       "fulkopir korma",
+       "phulkopir korma",
+       "cauliflower korma recipe",
+       "fulkopir tasty recipe",
+       "fulkopi korma bangla recipe",
+       "phulkopi bangla recipe"
+      ]
+     },
+     {
+      "title": "পুজো স্পেশাল নিরামিষ ফুলকপির কালিয়া এইভাবে বানালে মাংস কেও হার মানাবে | Niramis Fulkopir Kaliya |",
+      "channel": "My Home's Kitchen",
+      "views": 2196483,
+      "subs": 805000,
+      "ratio": 2.7,
+      "age_days": 1152,
+      "seconds": 272,
+      "tags": [
+       "fulkopi recipe in bengali",
+       "cauliflour recipe",
+       "fulkopir kaliya",
+       "niramis recipe",
+       "pure veg bengali recipe"
+      ]
+     },
+     {
+      "title": "নিরামিষ আলু ফুলকপি রেসিপি একদম অনুষ্ঠান বাড়ির মতো | Niramish aloo fulkopi recipe in bengali",
+      "channel": "Atanur Rannaghar",
+      "views": 1229797,
+      "subs": 3960000,
+      "ratio": 0.3,
+      "age_days": 816,
+      "seconds": 585,
+      "tags": [
+       "niramish aloo phulkopir dalna",
+       "নিরামিষ আলু ফুলকপি",
+       "aloo phulkopir dalna",
+       "bengali niramish recipe",
+       "bengali recipe",
+       "phulkopir dalna"
+      ]
+     },
+     {
+      "title": "Phulkopi'r Dalna | A Bengali Cauliflower and Peas Curry",
+      "channel": "Bong Eats",
+      "views": 1147993,
+      "subs": 1650000,
+      "ratio": 0.7,
+      "age_days": 3693,
+      "seconds": 265,
+      "tags": [
+       "phulkopi",
+       "dalna",
+       "Phulkopir Dalna Recipe",
+       "Phulkopir Dalna",
+       "Aloo Phulkopir Dalna Recipe",
+       "Aloo Phulkopir Dalna"
+      ]
+     }
+    ]
+   }
+  },
+  "aloo phulkopir dalna": {
+   "suggest": [
+    {
+     "phrase": "aloo phulkopir dalna niramish",
+     "score": 2.0
+    },
+    {
+     "phrase": "aloo phulkopir dalna recipe",
+     "score": 1.33
+    },
+    {
+     "phrase": "bengali phulkopir aloo dalna",
+     "score": 1.17
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 395,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 93,
+    "recurring_words": [
+     "dalna",
+     "recipe",
+     "aloo",
+     "bengali",
+     "phulkopir",
+     "cauliflower",
+     "fulkopir",
+     "niramish",
+     "fulkopi",
+     "curry"
+    ],
+    "common_tags": [
+     "phulkopir dalna",
+     "aloo phulkopir dalna",
+     "bengali recipe",
+     "fulkopi recipe",
+     "নিরামিষ আলু ফুলকপি",
+     "aloo phulkopir dalna recipe",
+     "phulkopir dalna recipe",
+     "bengali niramish recipe"
+    ],
+    "outliers": [
+     {
+      "title": "আলু ফুলকপি ডালনা সবথেকে সহজ পদ্ধতিতে| Aloo Fulkopir Dalna Recipe In Bengali ",
+      "channel": "Monisha ranna ghor.401",
+      "views": 271197,
+      "subs": 28500,
+      "ratio": 9.5,
+      "age_days": 57,
+      "seconds": 654,
+      "tags": [
+       "fulkopi Recipe",
+       "niramish fulkopi recipe",
+       "aloo fulkopi recipe",
+       "aloo ki sabji",
+       "badhakopi recipe",
+       "Tiffin Recipe"
+      ]
+     },
+     {
+      "title": "Aloo Phulkopir Dalna Bengali Style | Authentic Indian Cauliflower and Potato Curry with Green peas",
+      "channel": "Mother's Own Kitchen",
+      "views": 29299,
+      "subs": 9900,
+      "ratio": 3.0,
+      "age_days": 2264,
+      "seconds": 320,
+      "tags": [
+       "aloo phulkopir dalna",
+       "phulkopir dalna",
+       "fulkopi recipe",
+       "bengali cooking",
+       "bangali racipi",
+       "indian cooking"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "আলু ফুলকপির ডালনা সবথেকে সহজ পদ্ধতিতে  | Aloo Fulkopir Dalna Recipe In Bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 1910285,
+      "subs": 3960000,
+      "ratio": 0.5,
+      "age_days": 762,
+      "seconds": 575,
+      "tags": [
+       "aloo phulkopir dalna",
+       "নিরামিষ আলু ফুলকপি",
+       "bengali niramish recipe",
+       "bengali recipe",
+       "phulkopir dalna",
+       "bengali veg recipe"
+      ]
+     },
+     {
+      "title": "নিরামিষ আলু ফুলকপি রেসিপি একদম অনুষ্ঠান বাড়ির মতো | Niramish aloo fulkopi recipe in bengali",
+      "channel": "Atanur Rannaghar",
+      "views": 1229835,
+      "subs": 3960000,
+      "ratio": 0.3,
+      "age_days": 816,
+      "seconds": 585,
+      "tags": [
+       "niramish aloo phulkopir dalna",
+       "নিরামিষ আলু ফুলকপি",
+       "aloo phulkopir dalna",
+       "bengali niramish recipe",
+       "bengali recipe",
+       "phulkopir dalna"
+      ]
+     },
+     {
+      "title": "Phulkopi'r Dalna | A Bengali Cauliflower and Peas Curry",
+      "channel": "Bong Eats",
+      "views": 1147995,
+      "subs": 1650000,
+      "ratio": 0.7,
+      "age_days": 3693,
+      "seconds": 265,
+      "tags": [
+       "phulkopi",
+       "dalna",
+       "Phulkopir Dalna Recipe",
+       "Phulkopir Dalna",
+       "Aloo Phulkopir Dalna Recipe",
+       "Aloo Phulkopir Dalna"
+      ]
+     },
+     {
+      "title": "ফুলকপি আলুর নিরামিষ দম || Phulkopi Alu'r Niramish Dum Recipe || Aloo Fulkopi Dalna Recipe",
+      "channel": "Lipi's Kitchen",
+      "views": 603486,
+      "subs": 921000,
+      "ratio": 0.7,
+      "age_days": 1554,
+      "seconds": 395,
+      "tags": [
+       "ফুলকপি আলুর নিরামিষ দম",
+       "ফুলকপি আলুর ডালনা",
+       "পুজোর ভোগের ফুলকপি আলু",
+       "pkulkopi alu'r niramish dum",
+       "fulkopi alur niramish dalna",
+       "fulkopi aloo torkari"
+      ]
+     },
+     {
+      "title": "Niramish PhulKopir Dalna | Fulkopi Recipe In Bengali | Aloo Phulkopir Dalna Recipe Shampa's Kitchen",
+      "channel": "Shampa's Kitchen",
+      "views": 470110,
+      "subs": 1270000,
+      "ratio": 0.4,
+      "age_days": 3498,
+      "seconds": 467,
+      "tags": [
+       "Phoolkopir Dalna Recipe",
+       "Bengali Veg Recipe",
+       "Bengali Recipe",
+       "Phulkopir Recipe",
+       "Fulkopi Recipe",
+       "Aloo Phulkopir Dalna"
+      ]
+     }
+    ]
+   }
+  },
+  "bhat gole gele ki korbo": {
+   "suggest": [
+    {
+     "phrase": "gola betha hole ki korbo",
+     "score": 0.25
+    },
+    {
+     "phrase": "gola betha hole ki koronio",
+     "score": 0.14
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 283,
+    "share_shorts": 0.07,
+    "share_questions": 0.27,
+    "median_title_chars": 97,
+    "recurring_words": [],
+    "common_tags": [
+     "khichuri recipe",
+     "আদা খাওয়ার উপকারিতা"
+    ],
+    "outliers": [
+     {
+      "title": "গলায় ব্যথা, ঢোঁক গিলতে পারছেন না?  এই ঘরোয়া টোটকাটি ব্যবহার করুন ! throat infection home remedies",
+      "channel": "Secret Flavour",
+      "views": 1508761,
+      "subs": 63800,
+      "ratio": 23.6,
+      "age_days": 2003,
+      "seconds": 283,
+      "tags": [
+       "আদা খাওয়ার উপকারিতা",
+       "আদা খেলে কি উপকার হয়",
+       "আদা খেলে কী হয়",
+       "ginger benefits",
+       "ginger honey for cough",
+       "ginger honey lemon tea"
+      ]
+     },
+     {
+      "title": "ভাত বেশি নরম হয়ে গেলে করণীয় || vat norom hole ki korbo || ভাত ঝরঝরে করার উপায়",
+      "channel": "MH cooking",
+      "views": 17630,
+      "subs": 58,
+      "ratio": 17.6,
+      "age_days": 1058,
+      "seconds": 45,
+      "tags": [
+       "ভাত বেশি নরম হয়ে গেলে করণীয়",
+       "vat norom hole ki korbo",
+       "ভাত ঝরঝরে করার উপায়",
+       "ঝরঝরে সাদা ভাত পাওয়ার উপায়।",
+       "rice",
+       "Recipe"
+      ]
+     },
+     {
+      "title": "Kaala Asla - MC SQUARE | Simran Choudhary | Nikhil - Swapnil (Official Music Video)",
+      "channel": "MC SQUARE",
+      "views": 8149436,
+      "subs": 707000,
+      "ratio": 11.5,
+      "age_days": 95,
+      "seconds": 161,
       "tags": []
      },
      {
-      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 16810116,
-      "subs": 14600000,
-      "ratio": 1.2,
-      "age_days": 2466,
-      "seconds": 674,
+      "title": "গলে যাওয়া পোলাও বা বিরিয়ানি ঝরঝরে করার টিপস 🥰😱",
+      "channel": "2 Minutes health & kitchen tips",
+      "views": 10835,
+      "subs": 80,
+      "ratio": 10.8,
+      "age_days": 1411,
+      "seconds": 159,
       "tags": [
-       "kitchen tips and tricks",
-       "cooking hacks",
-       "cooking tips by kabita",
-       "kabitaskitchen",
-       "cooking tips",
-       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
+       "#বিরিয়ানি ঝরঝরে রান্না",
+       "#পোলাও ঝরঝরে রান্না"
       ]
      },
      {
-      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
-      "channel": "Masala Kitchen",
-      "views": 2582559,
-      "subs": 8960000,
+      "title": "অবশিষ্ট ভাত দিয়ে ৫ মিনিটে তৈরি এই নাস্তা একবার খেলে বারবার খেতে চাইবেন | Leftover Rice Snacks/Nasta",
+      "channel": "Taste Blast",
+      "views": 335593,
+      "subs": 46900,
+      "ratio": 7.2,
+      "age_days": 1189,
+      "seconds": 347,
+      "tags": [
+       "Leftover Rice Snacks",
+       "Nasta Recipe",
+       "How to Make Leftover Rice Roll Recipe",
+       "bengali recipes",
+       "snack recipes",
+       "বাসি ভাতের রেসিপি"
+      ]
+     },
+     {
+      "title": "আসুন জেনে নেই বমি বমি ভাব দূর করার উপায় || Bomi Bomi Vab Dur Korar Upay",
+      "channel": "Tips Barta",
+      "views": 699771,
+      "subs": 159000,
+      "ratio": 4.4,
+      "age_days": 3047,
+      "seconds": 107,
+      "tags": [
+       "আসুন জেনে নেই বমি বমি ভাব দূর করার উপায়",
+       "আদা",
+       "Ginger",
+       "Syzygium aromaticum",
+       "জেনে নিন লবঙ্গ খাওয়ার উপকারিতাm",
+       "আদা খাওয়ার উপকারিতা"
+      ]
+     },
+     {
+      "title": "বেচে যাওয়া ভাত দিয়ে এই নাস্তাটি তৈরি করুন 🥰 দেখলেই সবাই খেতে চাইবে",
+      "channel": "Payel’s Cook",
+      "views": 577125,
+      "subs": 145000,
+      "ratio": 4.0,
+      "age_days": 1644,
+      "seconds": 279,
+      "tags": []
+     },
+     {
+      "title": "নরম ভাতের খিচুড়ি | বেঁচে যাওয়া ভাতের নরম খিচুড়ি | leftover rice khicuri recipe | নরম খিচুড়ি রেসিপি.",
+      "channel": "Tani's Kingdom",
+      "views": 32503,
+      "subs": 9610,
+      "ratio": 3.4,
+      "age_days": 2295,
+      "seconds": 402,
+      "tags": [
+       "নরম ভাতের খিচুড়ি",
+       "বেঁচে যাওয়া ভাতের নরম খিচুড়ি",
+       "leftover rice khicuri recipe",
+       "নরম খিচুড়ি রেসিপি",
+       "khichuri recipe",
+       "khichuri"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Kaala Asla - MC SQUARE | Simran Choudhary | Nikhil - Swapnil (Official Music Video)",
+      "channel": "MC SQUARE",
+      "views": 8149436,
+      "subs": 707000,
+      "ratio": 11.5,
+      "age_days": 95,
+      "seconds": 161,
+      "tags": []
+     },
+     {
+      "title": "গলায় ব্যথা, ঢোঁক গিলতে পারছেন না?  এই ঘরোয়া টোটকাটি ব্যবহার করুন ! throat infection home remedies",
+      "channel": "Secret Flavour",
+      "views": 1508761,
+      "subs": 63800,
+      "ratio": 23.6,
+      "age_days": 2003,
+      "seconds": 283,
+      "tags": [
+       "আদা খাওয়ার উপকারিতা",
+       "আদা খেলে কি উপকার হয়",
+       "আদা খেলে কী হয়",
+       "ginger benefits",
+       "ginger honey for cough",
+       "ginger honey lemon tea"
+      ]
+     },
+     {
+      "title": "গলা ব্যথা দূর করার উপায়-গলা ব্যথার ঘরোয়া উপায়-What to do if sore throat-Gola betha dur korar upay",
+      "channel": "Nantir Care",
+      "views": 731920,
+      "subs": 320000,
+      "ratio": 2.3,
+      "age_days": 1779,
+      "seconds": 349,
+      "tags": [
+       "health tips",
+       "Nantir care",
+       "গলা ব্যথা হলে করণীয়",
+       "ঠান্ডায় গলা ব্যথা হলে করণীয়",
+       "গলা ব্যথা কেন হয়",
+       "ঢোক গিলতে গলায় ব্যাথা"
+      ]
+     },
+     {
+      "title": "আসুন জেনে নেই বমি বমি ভাব দূর করার উপায় || Bomi Bomi Vab Dur Korar Upay",
+      "channel": "Tips Barta",
+      "views": 699771,
+      "subs": 159000,
+      "ratio": 4.4,
+      "age_days": 3047,
+      "seconds": 107,
+      "tags": [
+       "আসুন জেনে নেই বমি বমি ভাব দূর করার উপায়",
+       "আদা",
+       "Ginger",
+       "Syzygium aromaticum",
+       "জেনে নিন লবঙ্গ খাওয়ার উপকারিতাm",
+       "আদা খাওয়ার উপকারিতা"
+      ]
+     },
+     {
+      "title": "বেঁচে যাওয়া ভাত কি ফেলে দিচ্ছেন ? তৈরি করুন ভাত দিয়ে স্পেশাল পিঠা। বছরজুড়ে সংরক্ষণ করুন।",
+      "channel": "jayanti's Cooking world ",
+      "views": 584624,
+      "subs": 179000,
+      "ratio": 3.3,
+      "age_days": 813,
+      "seconds": 484,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "dal pure gele ki korbo": {
+   "suggest": [
+    {
+     "phrase": "moong dal pure gele ki korbo",
+     "score": 3.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 188,
+    "share_shorts": 0.07,
+    "share_questions": 0.07,
+    "median_title_chars": 79,
+    "recurring_words": [
+     "tips",
+     "puri"
+    ],
+    "common_tags": [
+     "খাবার পুড়ে গেলে",
+     "তরকারির পোড়া গন্ধ দূর করার উপায়"
+    ],
+    "outliers": [
+     {
+      "title": "ডালপুরি | ছোলার ডালের কচুরি | Dal Puri | Cholar Daler Kochuri | Bengali Style Puri",
+      "channel": "Ranna Banna with Silva",
+      "views": 588516,
+      "subs": 10100,
+      "ratio": 58.3,
+      "age_days": 967,
+      "seconds": 544,
+      "tags": [
+       "ডাল পুরি",
+       "ডাল পুরি রেসিপি",
+       "ডাল পুরি তৈরির সহজ রেসিপি",
+       "বাংলা ডাল পুরি",
+       "ডাল পুরি বানানো",
+       "মজাদার ডাল পুরি"
+      ]
+     },
+     {
+      "title": "খাবার পুড়ে গেলে ‘সুস্বাদু’ করে তোলার ৬টি যাদুকরী টিপস  | BANGLA",
+      "channel": "Bangla Recipe Plus",
+      "views": 37617,
+      "subs": 595,
+      "ratio": 37.6,
+      "age_days": 3403,
+      "seconds": 188,
+      "tags": [
+       "খাবার পুড়ে গেলে",
+       "পুড়ে যাওয়া খাবার",
+       "মাংসের পোড়া গন্ধ দূর করার উপায়",
+       "তরকারির পোড়া গন্ধ দূর করার উপায়",
+       "মাংস পুড়ে গেলে করণীয়",
+       "পোড়া গন্ধ দূর করার উপায়"
+      ]
+     },
+     {
+      "title": "যে কোন খাবারের পোড়া গন্ধ দূর করার উপায়/অসাধারণ ৬টি টিপস্/Best kitchen tips/Tips and tricks",
+      "channel": "Tips with Akhi",
+      "views": 76517,
+      "subs": 13700,
+      "ratio": 5.6,
+      "age_days": 1401,
+      "seconds": 266,
+      "tags": [
+       "যে কোন খাবারের পোড়া গন্ধ দূর করার উপায়/অসাধারণ ৬টি টিপস্/Best kitchen tips/Tips and tricks",
+       "খাবারের পোড়া গন্ধ দূর করার উপায়",
+       "ভাতের পোড়া গন্ধ দূর করার উপায়",
+       "দুধের পোড়া গন্ধ দূর করার উপায়",
+       "তরকারির পোড়া গন্ধ দূর করার উপায়",
+       "কিচেন টিপস্"
+      ]
+     },
+     {
+      "title": "হোটেলের মতো খাস্তা ডালপুরি রেসিপি | Dal puri | ডালের পুর বের না হবার কৌশলসহ ডালপুরির ফ্রোজেন রেসিপি",
+      "channel": "Recipes by Sheza's Mom",
+      "views": 7428226,
+      "subs": 1380000,
+      "ratio": 5.4,
+      "age_days": 2430,
+      "seconds": 624,
+      "tags": [
+       "puri recipe",
+       "dal puri recipe",
+       "dal puri recipe bengali",
+       "bangladeshi puri recipe",
+       "hotel style dal puri recipe",
+       "daal poori"
+      ]
+     },
+     {
+      "title": "ডালের পোড়া গন্ধ দূর করার উপায়| ডাল পুড়ে গেলে সেই পোড়া গন্ধ দূর করার টিপস|",
+      "channel": "deb beber rup",
+      "views": 4555,
+      "subs": 1900,
+      "ratio": 2.4,
+      "age_days": 1109,
+      "seconds": 194,
+      "tags": [
+       "pora gondho dur korar upay",
+       "pora gondho dur korar tips",
+       "pora gondho dur korar totka",
+       "pora gondho dur korar ghoroa upay"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "হোটেলের মতো খাস্তা ডালপুরি রেসিপি | Dal puri | ডালের পুর বের না হবার কৌশলসহ ডালপুরির ফ্রোজেন রেসিপি",
+      "channel": "Recipes by Sheza's Mom",
+      "views": 7428226,
+      "subs": 1380000,
+      "ratio": 5.4,
+      "age_days": 2430,
+      "seconds": 624,
+      "tags": [
+       "puri recipe",
+       "dal puri recipe",
+       "dal puri recipe bengali",
+       "bangladeshi puri recipe",
+       "hotel style dal puri recipe",
+       "daal poori"
+      ]
+     },
+     {
+      "title": "DON'T do this when your Phone goes in Water !",
+      "channel": "Tech Burner",
+      "views": 4241194,
+      "subs": 12500000,
       "ratio": 0.3,
-      "age_days": 1076,
-      "seconds": 1022,
+      "age_days": 1880,
+      "seconds": 302,
       "tags": [
+       "how to",
+       "how to weave short hair",
+       "water damaged phone",
+       "water damage to cell phone",
+       "green way to save cell phone",
+       "water damage"
+      ]
+     },
+     {
+      "title": "होटल जैसी असली दाल तड़का बनाने का ये है सही तरीका | Hotel Dal Tadka Recipe | Restaurant Style Dal Fry",
+      "channel": "CookwithParul",
+      "views": 1657937,
+      "subs": 11000000,
+      "ratio": 0.2,
+      "age_days": 837,
+      "seconds": 703,
+      "tags": [
+       "dal tadka",
+       "dal tadka recipe",
+       "dal tadka at home",
+       "dal fry recipe",
+       "dal fry",
+       "dal fry dhaba style"
+      ]
+     },
+     {
+      "title": "রোদে পোড়া কালচে ভাব দূর করে পান উজ্জ্বল ত্বক || Remove Sun Tan Instantly At Home 💁‍♀️ Elma Nur ✨",
+      "channel": "Elma Nur",
+      "views": 623967,
+      "subs": 858000,
+      "ratio": 0.7,
+      "age_days": 604,
+      "seconds": 472,
+      "tags": []
+     },
+     {
+      "title": "ডালপুরি | ছোলার ডালের কচুরি | Dal Puri | Cholar Daler Kochuri | Bengali Style Puri",
+      "channel": "Ranna Banna with Silva",
+      "views": 588516,
+      "subs": 10100,
+      "ratio": 58.3,
+      "age_days": 967,
+      "seconds": 544,
+      "tags": [
+       "ডাল পুরি",
+       "ডাল পুরি রেসিপি",
+       "ডাল পুরি তৈরির সহজ রেসিপি",
+       "বাংলা ডাল পুরি",
+       "ডাল পুরি বানানো",
+       "মজাদার ডাল পুরি"
+      ]
+     }
+    ]
+   }
+  },
+  "pora bason poriskar": {
+   "suggest": [
+    {
+     "phrase": "korai poriskar korar tips",
+     "score": 15.25
+    },
+    {
+     "phrase": "pitoler bason poriskar",
+     "score": 14.42
+    },
+    {
+     "phrase": "kalo korai poriskar korar upay",
+     "score": 7.23
+    },
+    {
+     "phrase": "pora bason poriskar korar upay",
+     "score": 2.0
+    },
+    {
+     "phrase": "korai poriskar",
+     "score": 1.37
+    },
+    {
+     "phrase": "pa poriskar korar upay",
+     "score": 1.0
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 251,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 96,
+    "recurring_words": [
+     "clean",
+     "burnt",
+     "tips",
+     "korai",
+     "cleaning"
+    ],
+    "common_tags": [
+     "kitchen tips",
+     "পাতিল পরিষ্কার",
+     "পোড়া পাতিল পরিষ্কার",
+     "how to clean a burnt pan",
+     "how to clean a burnt stainless steel pot",
+     "korai poriskar",
+     "কড়াই পরিষ্কার",
+     "কালো কুচকুচে কড়াই পরিষ্কার"
+    ],
+    "outliers": [
+     {
+      "title": "দুধে পোড়া বাটি সহজেই পরিষ্কার করুন।   পোড়া পাতিল বাসন চকচকে করার পদ্ধতি। ঘরোয়া আমি।",
+      "channel": "ঘরোয়া আমি",
+      "views": 66707,
+      "subs": 4300,
+      "ratio": 15.5,
+      "age_days": 2083,
+      "seconds": 251,
+      "tags": [
+       "পোড়া বাটি",
+       "পাতিল",
+       "পরিষ্কার",
+       "দুদে পোড়া",
+       "চকচকে",
+       "বাটি পরিষ্কার"
+      ]
+     },
+     {
+      "title": "কোনো প্রকার ঘসামাজা ছাড়াই পাতিলের পোড়া দাগ মাত্র ১০ মিনিটে উঠানোর উপায় / পোড়া হাঁড়ি পরিষ্কার পদ্ধতি",
+      "channel": "HABIBA'S HESEL",
+      "views": 116254,
+      "subs": 14300,
+      "ratio": 8.1,
+      "age_days": 1883,
+      "seconds": 183,
+      "tags": [
+       "পোড়া পাতিল পরিষ্কার পদ্ধতি",
+       "পোড়া হাঁড়ি পরিষ্কার পদ্ধতি",
+       "পুড়ে যাওয়া পাতিল পরিষ্কার পদ্ধতি",
+       "pure jaowa patil poriskar"
+      ]
+     },
+     {
+      "title": "দুধ পোড়া পাতিল পরিষ্কার করার সহজ পদ্ধতি।ঘষামাজা ছাড়া ৫ মিনিটেই পোড়া হাড়ি পাতিল ও কড়াই চকচকে পরিষ্কার",
+      "channel": "Miss and Misses",
+      "views": 118362,
+      "subs": 17500,
+      "ratio": 6.8,
+      "age_days": 2249,
+      "seconds": 225,
+      "tags": [
+       "দুধ পোড়া পাতিল পরিষ্কার করার সহজ পদ্ধতি",
+       "দুধ পোড়া পাতিল পরিষ্কার",
+       "দুধে পোড়া ডেগচি পরিষ্কার",
+       "পোড়া পেন পরিষ্কার",
+       "দুধ পুড়া পাতিল পরিষ্কার করার পদ্ধতি",
+       "পোড়া পাতিল পরিষ্কার করার পদ্ধতি"
+      ]
+     },
+     {
+      "title": "বিনা পরিশ্রমে পোড়া কালো কড়াই পরিষ্কার করার এক অভিনব কৌশল // Korai cleaning tips",
+      "channel": "Debjani's Vlog",
+      "views": 3961447,
+      "subs": 656000,
+      "ratio": 6.0,
+      "age_days": 947,
+      "seconds": 534,
+      "tags": [
+       "cleaning tips",
+       "korai cleaning",
+       "Debjani vlog",
+       "কড়াই পরিষ্কার",
+       "কিচেন টিপস",
+       "কিচেনের টিপস"
+      ]
+     },
+     {
+      "title": "ঘন্টার পর ঘন্টা কড়াই ঘষতে হবেনা শুধু পাঁচ মিনিটের মধ্যেই কড়াই নতূনের মতো  How to clean burnt pan",
+      "channel": "Debjani's Vlog",
+      "views": 3762255,
+      "subs": 656000,
+      "ratio": 5.7,
+      "age_days": 1665,
+      "seconds": 401,
+      "tags": [
+       "কড়াই পরিষ্কার",
+       "পোড়া দাগ পরিষ্কার",
+       "dostar korai clean Korar upay",
+       "tips and tricks",
+       "tips",
+       "kitchen tips"
+      ]
+     },
+     {
+      "title": "১টি উপকরণে ঘষামাজা ছাড়াই স্টিলের থালাবাসনের পোড়া,লালচেদাগ পরিষ্কার করে নতুনের মত ঝকঝকে।Kitchen Tips",
+      "channel": "Shima Arshad",
+      "views": 80915,
+      "subs": 22600,
+      "ratio": 3.6,
+      "age_days": 2050,
+      "seconds": 247,
+      "tags": [
+       "স্টিলের থালা বাসন পরিষ্কার",
+       "পোড়া পাতিল পরিষ্কার করার সহজ পদ্ধতি |",
+       "কিভাবে স্টেইনলেছ স্টিলের হাড়ি পাতিল ব্যবহার করবেন",
+       "রান্নাঘর পরিষ্কারের অতুলনীয় উপায়",
+       "How To Use Stainless Steel Pots and Pans",
+       "প্লাস্টিকের মগ/বালতি পরিষ্কার করার সহজ পদ্ধতি |"
+      ]
+     },
+     {
+      "title": "কালো কড়াই পরিষ্কার || যত পুরোনো আর কালো দাগই থাক সব উঠে যাবে || Burnt Pan Cleaning Tips",
+      "channel": "Rondhon Porichoy",
+      "views": 2559023,
+      "subs": 1060000,
+      "ratio": 2.4,
+      "age_days": 1739,
+      "seconds": 655,
+      "tags": [
+       "কালো কড়াই পরিষ্কার",
+       "কালো কড়াই পরিষ্কার সহজ পদ্ধতিতে",
+       "কালো কুচকুচে কড়াই পরিষ্কার",
+       "পৃথিবীর সবথেকে সহজ পদ্ধতিতে কড়াই পরিষ্কার",
+       "সহজ পদ্ধতিতে কড়াই পরিষ্কার",
+       "how to clean burnt pan"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "DIY How to Clean Burnt Pan Easily-Useful Kitchen Tip-Easiest Way to Clean a Burnt Pan or Pot",
+      "channel": "Kabita's Kitchen",
+      "views": 10530371,
+      "subs": 14600000,
+      "ratio": 0.7,
+      "age_days": 4145,
+      "seconds": 154,
+      "tags": [
+       "how to clean a burnt stainless steel pot",
+       "how to clean a burnt pan",
+       "pan cleaning idea",
+       "how to clean the bottom of a pan",
+       "how to clean steen pan",
+       "cleaning ideas of burns pan and pot"
+      ]
+     },
+     {
+      "title": "বিনা পরিশ্রমে পোড়া কালো কড়াই পরিষ্কার করার এক অভিনব কৌশল // Korai cleaning tips",
+      "channel": "Debjani's Vlog",
+      "views": 3961447,
+      "subs": 656000,
+      "ratio": 6.0,
+      "age_days": 947,
+      "seconds": 534,
+      "tags": [
+       "cleaning tips",
+       "korai cleaning",
+       "Debjani vlog",
+       "কড়াই পরিষ্কার",
+       "কিচেন টিপস",
+       "কিচেনের টিপস"
+      ]
+     },
+     {
+      "title": "ঘন্টার পর ঘন্টা কড়াই ঘষতে হবেনা শুধু পাঁচ মিনিটের মধ্যেই কড়াই নতূনের মতো  How to clean burnt pan",
+      "channel": "Debjani's Vlog",
+      "views": 3762255,
+      "subs": 656000,
+      "ratio": 5.7,
+      "age_days": 1665,
+      "seconds": 401,
+      "tags": [
+       "কড়াই পরিষ্কার",
+       "পোড়া দাগ পরিষ্কার",
+       "dostar korai clean Korar upay",
+       "tips and tricks",
+       "tips",
+       "kitchen tips"
+      ]
+     },
+     {
+      "title": "কালো কড়াই পরিষ্কার || যত পুরোনো আর কালো দাগই থাক সব উঠে যাবে || Burnt Pan Cleaning Tips",
+      "channel": "Rondhon Porichoy",
+      "views": 2559023,
+      "subs": 1060000,
+      "ratio": 2.4,
+      "age_days": 1739,
+      "seconds": 655,
+      "tags": [
+       "কালো কড়াই পরিষ্কার",
+       "কালো কড়াই পরিষ্কার সহজ পদ্ধতিতে",
+       "কালো কুচকুচে কড়াই পরিষ্কার",
+       "পৃথিবীর সবথেকে সহজ পদ্ধতিতে কড়াই পরিষ্কার",
+       "সহজ পদ্ধতিতে কড়াই পরিষ্কার",
+       "how to clean burnt pan"
+      ]
+     },
+     {
+      "title": "মাজা ঘসা ছাড়া সবচেয়ে সহজে আগুনে পুড়া কালো কড়াই পরিস্কার টিপস। Korai Clean, Korai Poriskar Korar Tips",
+      "channel": "Elisa's Cooking Recipes",
+      "views": 1163896,
+      "subs": 2570000,
+      "ratio": 0.5,
+      "age_days": 1825,
+      "seconds": 181,
+      "tags": [
+       "মাজা ঘসা ছাড়া সবচেয়ে সহজে আগুনে পুড়া কালো কড়াই পরিস্কার টিপস",
+       "Korai Clean",
+       "Korai Poriskar Korar Tips",
+       "korai poriskar",
+       "kitchen tips",
+       "korai clean korar upay"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips bangla": {
+   "suggest": [
+    {
+     "phrase": "kitchen tips and tricks bangla",
+     "score": 2.5
+    },
+    {
+     "phrase": "kitchen tips in bangla",
+     "score": 1.0
+    },
+    {
+     "phrase": "kitchen tips",
+     "score": 0.83
+    },
+    {
+     "phrase": "kitchen cleaning tips and tricks bangla",
+     "score": 0.5
+    },
+    {
+     "phrase": "freeze cleaning tips in bengali",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 734,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 98,
+    "recurring_words": [
+     "tips",
+     "kitchen",
+     "tricks",
+     "amazing",
+     "bengali",
+     "cooking",
+     "bangla"
+    ],
+    "common_tags": [
+     "kitchen tips",
+     "kitchen hacks",
+     "tips",
+     "কিচেন টিপস",
+     "kitchen tips and tricks",
+     "tricks",
+     "15 kitchen tips",
+     "amazing kitchen tips and tricks"
+    ],
+    "outliers": [
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325136,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1201,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
        "kitchen hacks",
-       "small kitchen hacks",
-       "top 10 kitchen hacks",
-       "best kitchen hacks",
-       "kitchen hacks and tips",
-       "kitchen hacks and tricks"
+       "amazing kitchen tips and tricks"
       ]
      },
      {
-      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
-      "channel": "kitchen Tips and tricks",
-      "views": 2116915,
-      "subs": 39300,
-      "ratio": 53.9,
-      "age_days": 728,
-      "seconds": 1439,
+      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 120181,
+      "subs": 7750,
+      "ratio": 15.5,
+      "age_days": 1216,
+      "seconds": 1338,
       "tags": [
-       "Kitchen tips and tricks",
-       "Kitchen tips in Hindi",
-       "कीचन टिप्स",
-       "Kitchen hacks cleaning",
-       "Kitchen storage hacks",
-       "Kitchen hacks in Hindi"
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
       ]
      },
      {
-      "title": "Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1286294,
-      "subs": 39600,
-      "ratio": 32.5,
-      "age_days": 628,
-      "seconds": 1078,
+      "title": "✨স্মার্ট গৃহিণীদের জন্য অসাধারণ ১২ টি কিচেন টিপস্ যা দেখলে আপনার উপকারে আসবেই😱Kitchen Tips & Tricks ",
+      "channel": "Faria's family vlog ",
+      "views": 61825,
+      "subs": 4190,
+      "ratio": 14.8,
+      "age_days": 211,
+      "seconds": 734,
+      "tags": []
+     },
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526286,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2339,
+      "seconds": 841,
       "tags": [
-       "Zaika4u",
-       "Zaika",
-       "4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips"
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
       ]
+     },
+     {
+      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 196292,
+      "subs": 16500,
+      "ratio": 11.9,
+      "age_days": 1941,
+      "seconds": 490,
+      "tags": [
+       "৫০ টি কিচেন টিপস",
+       "50 clever kitchen tips",
+       "kitchen tips for the home",
+       "50 kitchen tips",
+       "new kitchen tips",
+       "কিচেন টিপস"
+      ]
+     },
+     {
+      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 206009,
+      "subs": 19300,
+      "ratio": 10.7,
+      "age_days": 77,
+      "seconds": 1004,
+      "tags": []
+     },
+     {
+      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 138598,
+      "subs": 19300,
+      "ratio": 7.2,
+      "age_days": 485,
+      "seconds": 871,
+      "tags": []
+     },
+     {
+      "title": "দ্রুত রান্না শেষ করার কিছু টিপস রান্নার গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 101510,
+      "subs": 16500,
+      "ratio": 6.2,
+      "age_days": 1762,
+      "seconds": 163,
+      "tags": [
+       "clever kitchen tips",
+       "new kitchen tips",
+       "কিচেন টিপস",
+       "টিপস",
+       "tips",
+       "tips bangla"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526286,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2339,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
+      "channel": "MA MASI KITCHEN",
+      "views": 649916,
+      "subs": 421000,
+      "ratio": 1.5,
+      "age_days": 2215,
+      "seconds": 368,
+      "tags": [
+       "কিচেন টিপস",
+       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
+       "kitchen tips and tricks in Bengali",
+       "bengali kitchen tips",
+       "kitchen hacks",
+       "useful kitchen hacks in bengali"
+      ]
+     },
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325136,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1201,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "রান্নাঘরের কাজ অনেকটাই সহজ করবে এই ১০টি কিচেন টিপস | 10 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Rondhon Porichoy",
+      "views": 302973,
+      "subs": 1060000,
+      "ratio": 0.3,
+      "age_days": 1995,
+      "seconds": 404,
+      "tags": [
+       "kitchen tips bangla",
+       "kitchen tips bengali",
+       "কিচেন টিপস বাংলা",
+       "সহজ কিচেন টিপস",
+       "rondhon porichoy"
+      ]
+     },
+     {
+      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 206009,
+      "subs": 19300,
+      "ratio": 10.7,
+      "age_days": 77,
+      "seconds": 1004,
+      "tags": []
      }
     ]
    }
