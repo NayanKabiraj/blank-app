@@ -1,5 +1,7 @@
 # Daily run guide (token-lean; the scheduled task points here)
 
+> **From 15 Dec 2026 (owner, CLAUDE.md rule 50) nothing is made or posted for CuriousLoop.** Sections 1 and 3-4 below that describe the 3 educational explainers are on hold; the day's videos are the StorySutra story, the Hindi Cooking Hacks Short and the two Rupkothar Rannaghor Shorts only.
+
 Every video is made in VideoExpress (CLAUDE.md rule 43); English only (rule 40). Goal of everything: subscribers and watch time toward monetization, safely (rules 17-19, `strategy/monetization.md`).
 Open the files named below only when you need them, by line range, never whole.
 

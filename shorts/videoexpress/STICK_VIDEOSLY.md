@@ -1,5 +1,7 @@
 # 2D stick-figure explainers, clips from VideoExpress, voice + music + captions from Videosly (owner decision, 10 Dec 2026; in force from 11 Dec 2026)
 
+> **From 15 Dec 2026 (owner, CLAUDE.md rule 50) no explainer is made or posted to CuriousLoop.** This playbook now applies to the StorySutra stories only (voice Clara, channel `storybook`); the explainer parts are kept for a future restart.
+
 Every explainer (CuriousLoop) and story (StorySutra) is a **2D stick-figure film** in plain, easy words, **about 100 seconds** (10 scenes). The pictures always come from VideoExpress; Videosly adds the narrator, the music and the captions and posts the video.
 The earlier pipeline (own narrator, `publish` true in `videoexpress.yml`) stays as the **fallback** whenever Videosly is not connected or refuses (skip nothing: finish the video the old way and say so).
 
