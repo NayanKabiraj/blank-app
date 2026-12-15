@@ -20,6 +20,10 @@ on:
         description: "optional: path of a recipe job (shorts/recipecard.py) whose stage lists and recipe card are drawn on the video before upload"
         type: string
         default: ""
+      dry_run:
+        description: "true = build the finished video on the runner and report it, upload nothing (a check of fonts, ffmpeg and the opening picture)"
+        type: boolean
+        default: false
       job_ref:
         description: "branch that holds the recipe job (empty = main); the upload record is still committed to main"
         type: string
@@ -44,6 +48,7 @@ jobs:
       IN_META: ${{ inputs.meta_json }}
       IN_JOB: ${{ inputs.recipe_job }}
       IN_JOB_REF: ${{ inputs.job_ref }}
+      URLUPLOAD_DRY: ${{ inputs.dry_run && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,7 +56,7 @@ jobs:
           python-version: "3.11"
       - run: pip install -q -r shorts/requirements.txt
       - name: ffmpeg (levels the sound) and fonts for the recipe card
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji libraqm0 libfribidi0 >/dev/null
       - name: Upload
         run: |
           printf '%s' "$IN_META" > "$RUNNER_TEMP/meta.json"

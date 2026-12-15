@@ -72,6 +72,9 @@ def _steam(layer: Image.Image, x: int, y: int, scale: float = 1.0) -> None:
 
 
 def render(text: str, out: str | Path, label: str = "সেরা স্বাদে", banner: str | None = None) -> Path:
+    from PIL import features
+    if not features.check("raqm"):
+        raise RuntimeError("Pillow has no raqm: Bengali letters would not join. Install libraqm0 and libfribidi0 (apt) and pillow>=10")
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     size = 250

@@ -68,8 +68,9 @@ def fast_problems(job: dict) -> list[str]:
             if d and len(d) == len(seg) + 1 and m.get("at", 0.3) + m.get("dur", 1.6) > d[i - 1] + 0.05:
                 p.append(f"segment {i}: measure '{m.get('text', '')}' runs past the end of its {d[i - 1]:.1f} s segment")
     meas = [m for sg in seg for m in sg.get("measure") or []]
-    if len(meas) < 3:
-        p.append("at least 3 on-screen measures (each as 'বাংলা / English', for example '১ কাপ / 1 cup')")
+    need = 1 if job.get("short") == "hacks" else 3          # a hack Short ("short": "hacks") has fewer quantities than a recipe
+    if len(meas) < need:
+        p.append(f"at least {need} on-screen measures (each as 'বাংলা / English', for example '১ কাপ / 1 cup')")
     for m in meas:
         t = m.get("text", "")
         if "/" not in t or not re.search(r"[0-9\u09e6-\u09ef\u00bc\u00bd\u00be]", t) or not re.search(r"[A-Za-z]", t):
@@ -88,10 +89,10 @@ def fast_problems(job: dict) -> list[str]:
 
 
 def compose(job: dict, ids: list) -> dict:
-    """The videosly_generate_video composition of a fast job: every segment's cuts are slices of the VideoExpress clips (media ids in clip order), clips almost muted."""
+    """The videosly_generate_video composition of a fast job: every segment's cuts are slices of the VideoExpress clips (media ids in clip order), clips muted (volume 0)."""
     segs = []
     for i, sg in enumerate(stages(job), 1):
-        imgs = [{"media": ids[c["clip"] - 1], "start": c["start"], "end": c["end"], "volume": 0.03} for c in sg["cuts"]]
+        imgs = [{"media": ids[c["clip"] - 1], "start": c["start"], "end": c["end"], "volume": 0} for c in sg["cuts"]]
         segs.append({"passage": i, "narration": sg["narration"], "images": imgs})
     segs.append({"passage": len(segs) + 1, "narration": job["end_narration"], "images": []})
     return {"language": "bn", "segments": segs}

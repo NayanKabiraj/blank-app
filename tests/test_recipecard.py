@@ -64,7 +64,7 @@ def test_fast_job_passes_and_composes_cuts():
     j = _fast_job()
     assert recipecard.check(j) == []
     c = recipecard.compose(j, ["lib:9"])
-    assert len(c["segments"]) == 4 and c["segments"][0]["images"][1] == {"media": "lib:9", "start": 1.5, "end": 3, "volume": 0.03} and c["segments"][-1]["images"] == []
+    assert len(c["segments"]) == 4 and c["segments"][0]["images"][1] == {"media": "lib:9", "start": 1.5, "end": 3, "volume": 0} and c["segments"][-1]["images"] == []
 
 
 def test_fast_rules_are_enforced():
