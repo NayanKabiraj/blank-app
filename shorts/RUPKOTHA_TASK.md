@@ -116,6 +116,21 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
    - Never commit an MP4.
 6. **Record:** add the day's 5 hacks ("same as Hindi <date>") and the recipe to the "Used" table in the run summary.
 
+## 8. FAST FORMAT (owner, 15 Dec 2026; wins over the 65-75 s recipe format above; job `"format": "fast"`, checked by `python3 -m shorts.recipecard check`)
+
+The owner's brief for every Rupkothar Short (the topic always comes from the daily research):
+1. **Length and pacing:** the script is 30-45 s with fast 1-2 s visual cuts and no slow pauses.
+2. **Hook, first 2 seconds:** open at once on a close-up of the finished dish (or the exact cooking problem being solved) with a bold 3-5 word on-screen text (`hook.text`, drawn big for 2 s).
+3. **Measurements on screen:** centered text for every exact measurement as its step happens, bilingual, e.g. "১ কাপ / 1 cup" (`segments[i].measure`: `{text, at, dur}`, at = seconds into the segment).
+4. **Closing question:** the last segment ends as the dish is plated or served, with a short question in the last 2 s to make viewers comment.
+5. **Title and description:** a short, clean bilingual title (Bengali + English) with NO hashtags; every relevant hashtag goes in the description.
+The recipe card with the like/share/subscribe box (owner choice, 15 Dec 2026) still follows the plated shot as the final segment (`end_narration`), and recipe Shorts keep the top-left stage lists only if `overlay` is given.
+
+How it is made:
+- VideoExpress still makes 10 s clips (`clips_only`, rule 48). The job's `segments` (not `scenes`) are the Videosly segments, each about 4-5 s of narration (at most 12 Bengali words) cut from 2-3 slices of 1-2 s of the clips: `cuts: [{clip, start, end}]`. Make 5-7 clips so every step has its own.
+- `python3 -m shorts.recipecard compose job.json ids.json` prints the `videosly_generate_video` composition (clips at 0.03, nothing else); run `python3 -m shorts.mixcheck` on it.
+- After the render copy the segment lengths from `videosly_open_video` into `durations` (segments + 1), run `recipecard check` (it enforces 30-45 s, the hook, the cuts, the measures, the question, the title and the hashtags in the description), push the job to the daily branch, and publish with `upload-url.yml` (`recipe_job`, `job_ref`) as before. Hack Shorts use the same rules with `format` fast and no recipe card: leave `card` out only if you also drop `recipe_job` (then the Short is a plain upload, levelled to -14 LUFS).
+
 ## Used (never repeat)
 | Date | Video | Hack or recipe |
 |---|---|---|

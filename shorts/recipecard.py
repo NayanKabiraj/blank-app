@@ -9,6 +9,11 @@ Videosly assembles the narrated Short (clips nearly muted, no extra sounds); thi
     python -m shorts.recipecard check job.json
     python -m shorts.recipecard build job.json in.mp4 out.mp4
 
+FAST FORMAT (owner, 15 Dec 2026; job "format": "fast"; shorts/RUPKOTHA_TASK.md "Fast format"): the Short is 30-45 s of 1-2 s cuts. The job's `segments` (instead of
+`scenes`) are the Videosly segments: {narration, cuts: [{clip, start, end}], measure: [{text, at, dur}], overlay?}. `hook` {text} (3-5 words) is drawn big for the first 2 s,
+each `measure` text ("১ কাপ / 1 cup") is drawn CENTERED while its step happens, the last segment's narration ends with the closing question, and the recipe card still follows.
+    python -m shorts.recipecard compose job.json ids.json     # the videosly_generate_video composition (ids.json: the Videosly media id of each VideoExpress clip, in order)
+
 The job carries `durations`: the Videosly segment lengths in seconds (videosly_open_video), one per segment = len(scenes) + 1 (the end-card segment).
 """
 from __future__ import annotations
@@ -27,16 +32,83 @@ CTA = [("রেসিপিটা কাজে লাগলে ", "লাইক"
        ("রোজ নতুন রান্না পেতে ", "সাবস্ক্রাইব", " করুন")]
 
 
+def stages(job: dict) -> list[dict]:
+    """The Videosly segments: `segments` in the fast format, else the VideoExpress `scenes` (one clip = one segment)."""
+    return job.get("segments") or job.get("scenes") or []
+
+
+def fast_problems(job: dict) -> list[str]:
+    """The owner's fast-format rules (15 Dec 2026): 30-45 s, 1-2 s cuts, 3-5 word hook, centered bilingual measures, a closing question, a clean bilingual title."""
+    import re
+    p = []
+    seg, d = job.get("segments") or [], job.get("durations") or []
+    if not seg:
+        return ["fast format needs `segments`"]
+    words = (job.get("hook") or {}).get("text", "").split()
+    if not 3 <= len(words) <= 5:
+        p.append("hook.text must be 3-5 words (the bold on-screen text of the first 2 seconds)")
+    if d and len(d) == len(seg) + 1 and not 30 <= sum(d[:-1]) <= 45:
+        p.append(f"the script lasts {sum(d[:-1]):.1f} s; the fast format is 30-45 s")
+    for i, sg in enumerate(seg, 1):
+        if not sg.get("narration"):
+            p.append(f"segment {i}: no narration")
+        for c in sg.get("cuts") or []:
+            n = c.get("end", 0) - c.get("start", 0)
+            if not 0.8 <= n <= 2.2:
+                p.append(f"segment {i}: a cut of {n:.1f} s (cuts are 1-2 s)")
+        if not sg.get("cuts"):
+            p.append(f"segment {i}: no cuts")
+        elif d and len(d) == len(seg) + 1:       # Videosly spreads a segment evenly over its pictures: the real cut length is length / number of cuts
+            real = d[i - 1] / len(sg["cuts"])
+            if not 0.8 <= real <= 2.2:
+                p.append(f"segment {i}: {len(sg['cuts'])} cuts over {d[i - 1]:.1f} s is {real:.1f} s each (cuts are 1-2 s: add or remove a cut)")
+        for m in sg.get("measure") or []:
+            if d and len(d) == len(seg) + 1 and m.get("at", 0.3) + m.get("dur", 1.6) > d[i - 1] + 0.05:
+                p.append(f"segment {i}: measure '{m.get('text', '')}' runs past the end of its {d[i - 1]:.1f} s segment")
+    meas = [m for sg in seg for m in sg.get("measure") or []]
+    if len(meas) < 3:
+        p.append("at least 3 on-screen measures (each as 'বাংলা / English', for example '১ কাপ / 1 cup')")
+    for m in meas:
+        t = m.get("text", "")
+        if "/" not in t or not re.search(r"[0-9\u09e6-\u09ef]", t) or not re.search(r"[A-Za-z]", t):
+            p.append(f"measure '{t}' must be Bengali / English with the number, like '১ কাপ / 1 cup'")
+    if "?" not in seg[-1].get("narration", "") and "\u061f" not in seg[-1].get("narration", ""):
+        p.append("the last segment's narration must end with a short question for the viewers")
+    up = job.get("upload") or {}
+    t = up.get("title", "")
+    if "#" in t:
+        p.append("the title must have no hashtags (they go in the description)")
+    if t and not (re.search(r"[\u0980-\u09ff]", t) and re.search(r"[A-Za-z]", t)):
+        p.append("the title must be bilingual: Bengali + English")
+    if len(re.findall(r"#\w+", up.get("description", ""))) < 3:
+        p.append("the description must carry the hashtags (at least 3)")
+    return p
+
+
+def compose(job: dict, ids: list) -> dict:
+    """The videosly_generate_video composition of a fast job: every segment's cuts are slices of the VideoExpress clips (media ids in clip order), clips almost muted."""
+    segs = []
+    for i, sg in enumerate(stages(job), 1):
+        imgs = [{"media": ids[c["clip"] - 1], "start": c["start"], "end": c["end"], "volume": 0.03} for c in sg["cuts"]]
+        segs.append({"passage": i, "narration": sg["narration"], "images": imgs})
+    segs.append({"passage": len(segs) + 1, "narration": job["end_narration"], "images": []})
+    return {"language": "bn", "segments": segs}
+
+
 def check(job: dict) -> list[str]:
     p = []
-    sc, card, d = job.get("scenes") or [], job.get("card") or {}, job.get("durations") or []
+    fast = job.get("format") == "fast"
+    sc, card, d = stages(job), job.get("card") or {}, job.get("durations") or []
     if not sc:
         p.append("no scenes")
     for i, s in enumerate(sc):
         if not s.get("overlay"):
-            p.append(f"scene {i + 1}: no overlay lines (the top-left stage list)")
+            if not fast:
+                p.append(f"scene {i + 1}: no overlay lines (the top-left stage list)")
         elif len(s["overlay"]) > 7:
             p.append(f"scene {i + 1}: {len(s['overlay'])} overlay lines, at most 7 fit")
+    if fast:
+        p += fast_problems(job)
     for k in ("title", "ingredients", "steps"):
         if not card.get(k):
             p.append(f"card needs {k}")
@@ -66,14 +138,22 @@ def ass(job: dict, w: int, h: int) -> str:
         f"Style: stage,{SANS},{int(40 * s)},&H00FFFFFF,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,{int(14 * s)},0,7,{int(36 * s)},{int(300 * s)},{int(70 * s)},1",
         f"Style: ctitle,{SERIF},{int(66 * s)},&H0000D7FF,&H00FFFFFF,&H00101010,&H00000000,1,0,0,0,100,100,0,0,1,{int(4 * s)},0,8,{int(60 * s)},{int(60 * s)},{int(120 * s)},1",
         f"Style: cta,{SANS},{int(48 * s)},&H00FFFFFF,&H00FFFFFF,&H30201A8C,&H00000000,0,0,0,0,100,100,0,0,3,{int(22 * s)},0,2,{int(60 * s)},{int(60 * s)},{int(500 * s)},1",
+        f"Style: hook,{SERIF},{int(96 * s)},&H0000D7FF,&H00FFFFFF,&H00101010,&H00000000,1,0,0,0,100,100,0,0,1,{int(6 * s)},0,8,{int(50 * s)},{int(50 * s)},{int(330 * s)},1",
+        f"Style: measure,{SANS},{int(78 * s)},&H00FFFFFF,&H00FFFFFF,&H70000000,&H00000000,1,0,0,0,100,100,0,0,3,{int(16 * s)},0,5,{int(50 * s)},{int(50 * s)},{int(0 * s)},1",
         f"Style: cbody,{SANS},{int(43 * s)},&H00FFFFFF,&H00FFFFFF,&H00101010,&H00000000,0,0,0,0,100,100,0,0,1,{int(2 * s)},0,7,{int(56 * s)},{int(56 * s)},{int(220 * s)},1",
     ]
     ev = []
-    for i, sc in enumerate(job["scenes"]):
+    for i, sc in enumerate(stages(job)):
         a, b = starts[i] + 0.15, starts[i] + d[i] - 0.1
-        head, *rest = sc["overlay"]
-        text = f"{{\\fad(250,200)\\b1\\c&H0000D7FF&}}{_esc(head)}{{\\b0\\c&H00FFFFFF&}}" + "".join(f"\\N{_esc(x)}" for x in rest)
-        ev.append(f"Dialogue: 1,{_ts(a)},{_ts(b)},stage,,0,0,0,,{text}")
+        if sc.get("overlay"):
+            head, *rest = sc["overlay"]
+            text = f"{{\\fad(250,200)\\b1\\c&H0000D7FF&}}{_esc(head)}{{\\b0\\c&H00FFFFFF&}}" + "".join(f"\\N{_esc(x)}" for x in rest)
+            ev.append(f"Dialogue: 1,{_ts(a)},{_ts(b)},stage,,0,0,0,,{text}")
+        for m in sc.get("measure") or []:          # centered quantity, on screen while its step happens
+            ma = starts[i] + m.get("at", 0.3)
+            ev.append(f"Dialogue: 4,{_ts(ma)},{_ts(min(ma + m.get('dur', 1.6), starts[i] + d[i]))},measure,,0,0,0,,{{\\fad(120,120)}}{_esc(m['text'])}")
+    if (job.get("hook") or {}).get("text"):         # the bold hook of the first 2 seconds
+        ev.append(f"Dialogue: 5,{_ts(0.0)},{_ts(2.0)},hook,,0,0,0,,{{\\fad(0,200)}}{_esc(job['hook']['text'])}")
     c = job["card"]
     a = starts[-1] + 0.1
     ing = "  •  ".join(_esc(x) for x in c["ingredients"])
@@ -115,7 +195,7 @@ def build(job: dict, src: str | Path, out: str | Path) -> Path:
 
 
 def main(argv: list[str]) -> int:
-    if len(argv) < 2 or argv[0] not in ("check", "build"):
+    if len(argv) < 2 or argv[0] not in ("check", "build", "compose"):
         print(__doc__)
         return 2
     job = json.loads(Path(argv[1]).read_text(encoding="utf-8"))
@@ -123,6 +203,9 @@ def main(argv: list[str]) -> int:
         p = check(job)
         print("\n".join(f"PROBLEM: {x}" for x in p) or "RECIPE CARD OK")
         return 1 if p else 0
+    if argv[0] == "compose":
+        print(json.dumps(compose(job, json.loads(Path(argv[2]).read_text(encoding="utf-8"))), ensure_ascii=False))
+        return 0
     print(build(job, argv[2], argv[3]))
     return 0
 

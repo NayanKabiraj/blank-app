@@ -48,3 +48,40 @@ def test_level_sound_brings_a_quiet_video_to_about_minus_14(tmp_path):
     out = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(dst), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     lufs = float([l for l in out.splitlines() if l.strip().startswith("I:")][-1].split()[1])
     assert -17 < lufs < -11
+
+
+def _fast_job():
+    cuts = [{"clip": 1, "start": i * 1.5, "end": (i + 1) * 1.5} for i in range(6)]
+    seg = lambda n, m=(): {"narration": n, "cuts": cuts, "measure": list(m)}
+    return {"format": "fast", "hook": {"text": "গরম ভোগের খিচুড়ি!"}, "card": {"title": "t", "ingredients": ["a"], "steps": ["b"]}, "end_narration": "x",
+            "segments": [seg("এক"), seg("দুই", [{"text": "১ কাপ ডাল / 1 cup dal"}, {"text": "২ মিনিট / 2 min"}, {"text": "১ চামচ / 1 tbsp"}]), seg("শেষ, কীভাবে হয়?")],
+            "durations": [10.0, 12.0, 10.0, 5.0],
+            "upload": {"title": "ভোগের খিচুড়ি | Bhoger Khichuri", "description": "রেসিপি #a #b #c"}}
+
+
+def test_fast_job_passes_and_composes_cuts():
+    from shorts import recipecard
+    j = _fast_job()
+    assert recipecard.check(j) == []
+    c = recipecard.compose(j, ["lib:9"])
+    assert len(c["segments"]) == 4 and c["segments"][0]["images"][1] == {"media": "lib:9", "start": 1.5, "end": 3, "volume": 0.03} and c["segments"][-1]["images"] == []
+
+
+def test_fast_rules_are_enforced():
+    from shorts import recipecard
+    j = _fast_job()
+    j["durations"] = [30.0, 30.0, 10.0, 6.0]
+    j["segments"][1]["measure"] = [{"text": "১ কাপ / 1 cup", "at": 29.0, "dur": 3.0}] * 3
+    j["hook"] = {"text": "এক দুই তিন চার পাঁচ ছয়"}
+    j["segments"][0]["cuts"] = [{"clip": 1, "start": 0, "end": 6}]
+    j["segments"][2]["narration"] = "শেষ।"
+    j["upload"] = {"title": "Khichuri #recipe", "description": "no tags"}
+    p = " | ".join(recipecard.check(j))
+    for k in ("30-45 s", "3-5 words", "cuts are 1-2 s", "question", "no hashtags", "description must carry", "runs past the end"):
+        assert k in p, k
+
+
+def test_ass_draws_hook_and_centered_measures():
+    from shorts import recipecard
+    a = recipecard.ass(_fast_job(), 1080, 1920)
+    assert "hook,,0,0,0,,{\\fad(0,200)}গরম ভোগের খিচুড়ি!" in a and "measure,,0,0,0," in a and "1 cup dal" in a
