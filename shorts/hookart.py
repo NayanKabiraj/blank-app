@@ -102,13 +102,13 @@ def render(text: str, out: str | Path, label: str = "সেরা স্বা�
     for ln, x, y in ys:
         d.text((x, y), ln, font=f, fill=(90, 30, 0, 255), stroke_width=30, stroke_fill=(90, 30, 0, 255))
         d.text((x, y), ln, font=f, fill=(238, 118, 14, 255), stroke_width=21, stroke_fill=(238, 118, 14, 255))
-        d.text((x, y), ln, font=f, fill=(255, 236, 140, 255), stroke_width=8, stroke_fill=(255, 236, 140, 255))
+        d.text((x, y), ln, font=f, fill=(247, 196, 52, 255), stroke_width=8, stroke_fill=(247, 196, 52, 255))
     grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     gd = ImageDraw.Draw(grad)
     y0, y1 = top, top + block_h
     for yy in range(max(0, y0 - 20), min(H, y1 + 40)):
         t = min(1.0, max(0.0, (yy - y0) / max(1, block_h)))
-        gd.line([(0, yy), (W, yy)], fill=(255, int(246 - 96 * t), int(90 - 70 * t), 255))
+        gd.line([(0, yy), (W, yy)], fill=(250, int(200 - 62 * t), int(20 - 20 * t), 255))      # owner, 15 Dec 2026: a darker shade of yellow
     fill = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     fill.paste(grad, (0, 0), mask)
     img.alpha_composite(fill)
@@ -148,8 +148,8 @@ def render(text: str, out: str | Path, label: str = "সেরা স্বা�
     while tw > 760 and bf.size > 50:
         bf = _font(bf.size - 4, bt)
         tw = d.textlength(bt, font=bf)
-    bw, bh = int(max(tw + 130, 520)), 150
-    bx, by = (W - bw) // 2, 1320
+    bw, bh = int(max(tw + 130, 520)), 124
+    bx, by = (W - bw) // 2, 1610      # low in the frame (below the captions at 80 %) so the dish stays visible; owner, 15 Dec 2026
     d.polygon([(bx - 70, by + 30), (bx + 20, by + 30), (bx + 20, by + bh - 10), (bx - 70, by + bh - 10), (bx - 30, by + 70)], fill=(150, 20, 24, 255), outline=(226, 170, 80, 255))
     d.polygon([(bx + bw + 70, by + 30), (bx + bw - 20, by + 30), (bx + bw - 20, by + bh - 10), (bx + bw + 70, by + bh - 10), (bx + bw + 30, by + 70)], fill=(150, 20, 24, 255), outline=(226, 170, 80, 255))
     d.rounded_rectangle([bx, by, bx + bw, by + bh], radius=14, fill=(196, 30, 36, 255), outline=(240, 190, 90, 255), width=7)
