@@ -13,7 +13,7 @@ def test_hook_art_is_a_transparent_full_frame_picture(tmp_path):
     assert im.size == (1080, 1920) and im.mode == "RGBA"
     a = im.getchannel("A")
     assert a.getpixel((5, 5)) == 0                      # transparent corner: the video shows through
-    assert a.getbbox()[1] < 500 and a.getbbox()[3] > 1400   # label/title at the top, ribbon low in the frame
+    assert a.getbbox()[1] < 500 and a.getbbox()[3] > 1650   # label/title at the top, ribbon low in the frame
 
 
 def test_build_puts_the_hook_on_the_first_frame(tmp_path):
@@ -29,6 +29,6 @@ def test_build_puts_the_hook_on_the_first_frame(tmp_path):
     f0, f5 = tmp_path / "f0.png", tmp_path / "f5.png"
     for t, f in ((0.0, f0), (4.0, f5)):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", str(out), "-frames:v", "1", str(f)], check=True)
-    pix0 = Image.open(f0).convert("RGB").getpixel((540, 1400))     # inside the red ribbon at the start
+    pix0 = Image.open(f0).convert("RGB").getpixel((540, 1625))     # inside the red ribbon at the start
     assert pix0[0] > 150 and pix0[1] < 90 and pix0[2] < 90
-    assert Image.open(f5).convert("RGB").getpixel((540, 1400))[0] < 90   # gone by 4 s
+    assert Image.open(f5).convert("RGB").getpixel((540, 1625))[0] < 90   # gone by 4 s
