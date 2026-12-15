@@ -22,13 +22,24 @@ EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 W, H = 1080, 1920
 
 
-def _font(size: int) -> ImageFont.FreeTypeFont:
+LATIN = ("/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf")
+
+
+def _is_latin(text: str) -> bool:
+    return all(ord(c) < 0x0980 or ord(c) > 0x09FF for c in text)       # no Bengali letters: the Bengali font has no Latin glyphs (they would show as boxes)
+
+
+def _font(size: int, text: str = "") -> ImageFont.FreeTypeFont:
+    if text and _is_latin(text):
+        for path in LATIN:
+            if Path(path).exists():
+                return ImageFont.truetype(path, size, layout_engine=ImageFont.Layout.RAQM)
     return ImageFont.truetype(BOLD, size, layout_engine=ImageFont.Layout.RAQM)
 
 
 def _lines(text: str, max_w: int, size: int, draw: ImageDraw.ImageDraw) -> list[str]:
     """Wrap the title on spaces so every line fits max_w; two lines when it is long."""
-    f = _font(size)
+    f = _font(size, text)
     words, lines, cur = text.split(), [], ""
     for w in words:
         t = (cur + " " + w).strip()
@@ -68,7 +79,7 @@ def render(text: str, out: str | Path, label: str = "সেরা স্বা�
     while (len(lines) > 2 or max(d.textlength(l, font=_font(size)) for l in lines) > 940) and size > 120:
         size -= 10
         lines = _lines(text, 940, size, d)
-    f = _font(size)
+    f = _font(size, text)
     line_h = int(size * 1.22)
     top = 330 if label else 250
     block_h = line_h * len(lines)
@@ -85,8 +96,8 @@ def render(text: str, out: str | Path, label: str = "সেরা স্বা�
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
     for ln, x, y in ys:
-        sd.text((x + 8, y + 16), ln, font=f, fill=(40, 10, 0, 200), stroke_width=30, stroke_fill=(40, 10, 0, 200))
-    img.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(10)))
+        sd.text((x + 4, y + 8), ln, font=f, fill=(255, 255, 255, 255), stroke_width=40, stroke_fill=(255, 255, 255, 255))      # owner, 15 Dec 2026: the shadow of the title is white
+    img.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(6)))
     d = ImageDraw.Draw(img)
     for ln, x, y in ys:
         d.text((x, y), ln, font=f, fill=(90, 30, 0, 255), stroke_width=30, stroke_fill=(90, 30, 0, 255))
@@ -108,7 +119,7 @@ def render(text: str, out: str | Path, label: str = "সেরা স্বা�
 
     # --- the label pill with a flame
     if label:
-        lf = _font(64)
+        lf = _font(64, label)
         tw = d.textlength(label, font=lf)
         pw, ph = int(tw + 150), 112
         px, py = (W - pw) // 2 + 20, 190
@@ -132,10 +143,10 @@ def render(text: str, out: str | Path, label: str = "সেরা স্বা�
 
     # --- the red ribbon banner (above the captions at 80 %)
     bt = banner or text
-    bf = _font(88)
+    bf = _font(88, bt)
     tw = d.textlength(bt, font=bf)
     while tw > 760 and bf.size > 50:
-        bf = _font(bf.size - 4)
+        bf = _font(bf.size - 4, bt)
         tw = d.textlength(bt, font=bf)
     bw, bh = int(max(tw + 130, 520)), 150
     bx, by = (W - bw) // 2, 1320
