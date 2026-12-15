@@ -1,1178 +1,1553 @@
 {
- "generated": "2026-12-15T00:12:45+00:00",
+ "generated": "2026-12-15T00:15:04+00:00",
  "queries": {
-  "aloo pyaz alag kyu rakhe": {
+  "bhoger khichuri recipe bangla": {
    "suggest": [
     {
-     "phrase": "aloo pyaz recipe",
-     "score": 1.5
+     "phrase": "niramish khichuri recipe bengali",
+     "score": 8.85
     },
     {
-     "phrase": "roze kyu rakhe jaate hain",
-     "score": 1.0
+     "phrase": "bhoger khichuri recipe banglar rannaghor",
+     "score": 7.5
     },
     {
-     "phrase": "aloo pyaz ki sabji",
-     "score": 0.33
+     "phrase": "khichuri recipe bengali",
+     "score": 7.23
+    },
+    {
+     "phrase": "bhoger khichuri bengali recipe",
+     "score": 3.0
+    },
+    {
+     "phrase": "niramish khichuri",
+     "score": 2.53
+    },
+    {
+     "phrase": "khichuri recipe",
+     "score": 1.88
+    },
+    {
+     "phrase": "bhuna khichuri recipe",
+     "score": 0.17
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 468,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 92,
-    "recurring_words": [
-     "aloo",
-     "paratha",
-     "recipe"
-    ],
-    "common_tags": [
-     "aloo paratha recipe",
-     "aloo paratha",
-     "aloo ka paratha"
-    ],
-    "outliers": [
-     {
-      "title": "Gabbar Nache gi amlasansun pyaj bhi Khande KonaHam lahsun pyaj bhi Khande konHam",
-      "channel": "Uk_17_Haridwar ",
-      "views": 240477,
-      "subs": 661,
-      "ratio": 240.5,
-      "age_days": 1169,
-      "seconds": 219,
-      "tags": []
-     },
-     {
-      "title": "How to get rid of cracked,dirty,peeled fingers || हाथों को बनाए बिलकुल ही मुलायम और बेबी सॉफ़्ट",
-      "channel": "Urban Body care",
-      "views": 369687,
-      "subs": 5130,
-      "ratio": 72.1,
-      "age_days": 2224,
-      "seconds": 465,
-      "tags": [
-       "Body care",
-       "urban body care",
-       "How to get baby soft hand",
-       "How to get rid of Dry",
-       "Rough",
-       "Cracked"
-      ]
-     },
-     {
-      "title": "🥔 Aloo Bana Furniture Factory Ka Malik 😱🪑 | Baingan Seth Ka Hosh Udd Gaya | #vegetablestory",
-      "channel": "Sabzi Story Tv",
-      "views": 503743,
-      "subs": 68700,
-      "ratio": 7.3,
-      "age_days": 82,
-      "seconds": 803,
-      "tags": [
-       "aloo story",
-       "vegetable story",
-       "emotional vegetable story",
-       "ai vegetable story",
-       "ai aloo story",
-       "ai story"
-      ]
-     },
-     {
-      "title": "बिना लहसुन प्याज की ऐसी ग्रेवी जिससे 50 से ज्यादा सब्जियां बन सकती हैं | All Purpose Gravy |",
-      "channel": "Chef Bhupi's kitchen",
-      "views": 11777484,
-      "subs": 2830000,
-      "ratio": 4.2,
-      "age_days": 1586,
-      "seconds": 760,
-      "tags": [
-       "indian recipes",
-       "indian recipes video",
-       "indian recipes video in hindi",
-       "honest kitchen by chef bhupi",
-       "chef bhupi recipes",
-       "all purpose gravy"
-      ]
-     },
-     {
-      "title": "Ande Aloo ke Kabab Recipe |How to make Perfect Aloo Ke Kabab | کباب | Aloo ki Tikki Banane ka Tarika",
-      "channel": "Cooking With Fakhira Sajjad",
-      "views": 1137451,
-      "subs": 419000,
-      "ratio": 2.7,
-      "age_days": 478,
-      "seconds": 205,
-      "tags": [
-       "kabab recipe",
-       "aloo kabab",
-       "aloo chatkhara kabab",
-       "aloo kabab recipe",
-       "kachay aloo ke kabab recipe",
-       "sabzi ke kabab recipe"
-      ]
-     },
-     {
-      "title": "इस सीक्रेट को जान कर आपके आलू के पराठे कभी नहीं फटेंगे | Perfect Aloo Paratha No fail Paratha",
-      "channel": "bharatzkitchen HINDI",
-      "views": 38238567,
-      "subs": 15000000,
-      "ratio": 2.5,
-      "age_days": 2951,
-      "seconds": 601,
-      "tags": [
-       "आलू पराठा बनाने के 3 आसान तरीके",
-       "झटपट बनने वाला आलू पराठा",
-       "potato stuffed paratha recipe",
-       "aloo paratha recipe",
-       "aloo paratha",
-       "aloo ka paratha"
-      ]
-     },
-     {
-      "title": "Onion Juice for Hair Growth | Dr. Zee | डॉक्टर ज़ी",
-      "channel": "Dr. Zee",
-      "views": 2426328,
-      "subs": 998000,
-      "ratio": 2.4,
-      "age_days": 559,
-      "seconds": 362,
-      "tags": [
-       "dr zee",
-       "dr zee on onion juice",
-       "hair",
-       "onion juice",
-       "onion juice health benefits",
-       "onion juice for hair"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "इस सीक्रेट को जान कर आपके आलू के पराठे कभी नहीं फटेंगे | Perfect Aloo Paratha No fail Paratha",
-      "channel": "bharatzkitchen HINDI",
-      "views": 38238567,
-      "subs": 15000000,
-      "ratio": 2.5,
-      "age_days": 2951,
-      "seconds": 601,
-      "tags": [
-       "आलू पराठा बनाने के 3 आसान तरीके",
-       "झटपट बनने वाला आलू पराठा",
-       "potato stuffed paratha recipe",
-       "aloo paratha recipe",
-       "aloo paratha",
-       "aloo ka paratha"
-      ]
-     },
-     {
-      "title": "बिना लहसुन प्याज की ऐसी ग्रेवी जिससे 50 से ज्यादा सब्जियां बन सकती हैं | All Purpose Gravy |",
-      "channel": "Chef Bhupi's kitchen",
-      "views": 11777484,
-      "subs": 2830000,
-      "ratio": 4.2,
-      "age_days": 1586,
-      "seconds": 760,
-      "tags": [
-       "indian recipes",
-       "indian recipes video",
-       "indian recipes video in hindi",
-       "honest kitchen by chef bhupi",
-       "chef bhupi recipes",
-       "all purpose gravy"
-      ]
-     },
-     {
-      "title": "ये 1 चीज उबाल कर पी लो, उम्र दोगुनी हो जाएगी - हाथ-पैर दर्द, नसों की ब्लॉकेज बिलकुल ठीक!",
-      "channel": "Healthy Hamesha",
-      "views": 6654761,
-      "subs": 10900000,
-      "ratio": 0.6,
-      "age_days": 411,
-      "seconds": 468,
-      "tags": [
-       "health tips",
-       "ayurveda",
-       "home remedies",
-       "knee pain",
-       "remedies",
-       "कमर दर्द"
-      ]
-     },
-     {
-      "title": "खिले खिले नर्म पोहा बनाने के लिये खास 3 टिप्स । 3 Tips for moist & fluffy Poha | Batata Poha Recipe",
-      "channel": "NishaMadhulika",
-      "views": 2683560,
-      "subs": 15200000,
-      "ratio": 0.2,
-      "age_days": 2380,
-      "seconds": 493,
-      "tags": [
-       "Aloo Pohe",
-       "Gujarati Aloo Poha Recipe",
-       "How to make Potato Poha",
-       "poha ingredients",
-       "poha recipe easy",
-       "poha recipe video"
-      ]
-     },
-     {
-      "title": "नाम जप करते हैं पर घर पर प्याज-लहसुन बनता है तो क्या करें ? Bhajan Marg",
-      "channel": "Bhajan Marg",
-      "views": 2456946,
-      "subs": 17700000,
-      "ratio": 0.1,
-      "age_days": 891,
-      "seconds": 501,
-      "tags": [
-       "#trending",
-       "#sadhanpath",
-       "#gurukripakevalam",
-       "#ram",
-       "#motivation",
-       "bhajan marg"
-      ]
-     }
-    ]
-   }
-  },
-  "dal bhigone ka time": {
-   "suggest": [
-    {
-     "phrase": "dal ko kitni der bhigoye",
-     "score": 14.33
-    },
-    {
-     "phrase": "dal kon konsi hoti h",
-     "score": 13.33
-    },
-    {
-     "phrase": "dal ubalne ka tarika",
-     "score": 8.7
-    },
-    {
-     "phrase": "dal recipe in hindi",
-     "score": 3.7
-    },
-    {
-     "phrase": "dal ko jaldi kaise galaye",
-     "score": 2.25
-    },
-    {
-     "phrase": "dal banana kaise sikhe",
-     "score": 0.9
-    },
-    {
-     "phrase": "dal ko ankurit kaise karen",
-     "score": 0.53
-    },
-    {
-     "phrase": "dal fry recipe mix dal",
-     "score": 0.5
-    },
-    {
-     "phrase": "dal bhat ki dal kaise banaye",
-     "score": 0.45
-    },
-    {
-     "phrase": "is dal healthy",
-     "score": 0.33
-    },
-    {
-     "phrase": "dal tadka me konsi dal hoti hai",
-     "score": 0.33
-    },
-    {
-     "phrase": "dal तड़का रेसिपी",
-     "score": 0.33
-    },
-    {
-     "phrase": "dal ko kaise fry kare",
-     "score": 0.25
-    },
-    {
-     "phrase": "dal kaise banaye",
-     "score": 0.25
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 250,
-    "share_shorts": 0.07,
-    "share_questions": 0.2,
-    "median_title_chars": 86,
-    "recurring_words": [
-     "recipe",
-     "chana",
-     "time",
-     "perfect",
-     "banane",
-     "chane"
-    ],
-    "common_tags": [],
-    "outliers": [
-     {
-      "title": "Chef's tips on how to soak chana dal quickly - Without overnight soaking",
-      "channel": "Supathya: Cook with us ",
-      "views": 43581,
-      "subs": 5540,
-      "ratio": 7.9,
-      "age_days": 1174,
-      "seconds": 50,
-      "tags": [
-       "how to soak chana dal quickly",
-       "how to soak chana dal fast",
-       "how to soak chana fast"
-      ]
-     },
-     {
-      "title": "Sakht Daal Or Chane Jaldi Galane Ka Tarika Chane Jald Banane Ki Recipe In URDU",
-      "channel": "Kitchen Food Secrets",
-      "views": 135405,
-      "subs": 56400,
-      "ratio": 2.4,
-      "age_days": 2963,
-      "seconds": 123,
-      "tags": [
-       "Health Spot",
-       "Health",
-       "Sakht Daal Or Chane Jaldi Galane Ka Tarika Chane Jald Banane Ki Recipe In URDU",
-       "Chane Jaldi Galane Ka Tarika",
-       "Daal Jaldi Galane Ka Tarika",
-       "Daal Galane Ka Tarika"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "बनायें मार्केट जैसी चना दाल नमकीन घर बहुत आसानी से | Chana Dal Namkeen Recipe in Hindi",
-      "channel": "bharatzkitchen HINDI",
-      "views": 5708537,
-      "subs": 15000000,
-      "ratio": 0.4,
-      "age_days": 2253,
-      "seconds": 402,
-      "tags": [
-       "chana dal namkeen",
-       "namkeen recipe",
-       "चना दाल नमकीन बनाने की विधि",
-       "chana dal namkeen recipe in hindi",
-       "chana dal namkeen banane ki vidhi",
-       "घर पर बनाएं बाजार जैसी चटपटी चना दाल नमकीन"
-      ]
-     },
-     {
-      "title": "सिर्फ एक बार मूंग दाल हलवा मेरी इस ट्रिक से बनाएंगे तो न कभी गलती होगी एक दम perfect बनेगा MOONG DAL",
-      "channel": "bharatzkitchen HINDI",
-      "views": 4839504,
-      "subs": 15000000,
-      "ratio": 0.3,
-      "age_days": 1442,
-      "seconds": 531,
-      "tags": [
-       "moong dal halwa recipe in hindi",
-       "moong dal ka halwa recipe in hindi",
-       "moong dal ka halwa in hindi",
-       "moong ki dal ka halwa",
-       "recipe of moong dal ka halwa",
-       "recipe of moong dal ka halwa in hindi"
-      ]
-     },
-     {
-      "title": "3 दिन भीगे मूंग को इस तरह खा कर देखो | कमज़ोरी, थकान, मोटापा, कोलेस्ट्रॉल कभी पास नहीं आएगा",
-      "channel": "Healthy Hamesha",
-      "views": 1817366,
-      "subs": 10900000,
-      "ratio": 0.2,
-      "age_days": 852,
-      "seconds": 352,
-      "tags": [
-       "Healthy Hamesha",
-       "Dr Saleem Zaidi"
-      ]
-     },
-     {
-      "title": "मूँग दाल और चना को अंकुरित करने का सही और आसान तरीका।दालें अंकुरित कैसे करें?😳How to Sprout Pulses",
-      "channel": "Tips Theater",
-      "views": 396137,
-      "subs": 4770000,
-      "ratio": 0.1,
-      "age_days": 2889,
-      "seconds": 250,
-      "tags": [
-       "चने अंकुरित करने की विधि",
-       "मूंग अंकुरित करने की विधि",
-       "how to make moong sprouts at home",
-       "mung sprouts recipe in hindi",
-       "how to make kala chana sprouts",
-       "दालें अंकुरित कैसे करें"
-      ]
-     },
-     {
-      "title": "Perfectly Soaked Sabudana Every Time! | Chef Rida | Kitchen Hack | Masala TV",
-      "channel": "Masala TV Recipes",
-      "views": 315726,
-      "subs": 1400000,
-      "ratio": 0.2,
-      "age_days": 585,
-      "seconds": 114,
-      "tags": [
-       "soaked sabudana",
-       "sabudana tips",
-       "kitchen hack",
-       "Chef Rida",
-       "Masala TV",
-       "perfect sabudana"
-      ]
-     }
-    ]
-   }
-  },
-  "tel me sabji dalne se pehle": {
-   "suggest": [
-    {
-     "phrase": "tel kab lagana chahiye",
-     "score": 1.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 483,
+    "median_seconds": 507,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 99,
+    "median_title_chars": 98,
     "recurring_words": [
+     "khichuri",
      "recipe",
-     "kabitaskitchen",
-     "curry",
-     "sabzi",
-     "masala",
-     "lunch"
+     "bhoger",
+     "bengali",
+     "khichdi",
+     "bhog"
     ],
-    "common_tags": [],
-    "outliers": [],
-    "top_by_views": [
-     {
-      "title": "Wash Your Hands | अच्छी आदतें | Hindi Rhymes For Kids - Zappy Toons",
-      "channel": "ZappyToons - Hindi Nursery Rhymes and Stories",
-      "views": 25488611,
-      "subs": 34100000,
-      "ratio": 0.7,
-      "age_days": 404,
-      "seconds": 118,
-      "tags": [
-       "hindi rhymes",
-       "hindi rhymes for kids",
-       "baby songs",
-       "hindi kavita",
-       "bacho ke songs",
-       "bacho ki rhymes"
-      ]
-     },
-     {
-      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 16810946,
-      "subs": 14600000,
-      "ratio": 1.2,
-      "age_days": 2467,
-      "seconds": 674,
-      "tags": [
-       "kitchen tips and tricks",
-       "cooking hacks",
-       "cooking tips by kabita",
-       "kabitaskitchen",
-       "cooking tips",
-       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
-      ]
-     },
-     {
-      "title": "६ आसान और झटपट सब्ज़ी टिफिन के लिए | 6 Quick Sabzi for Lunch Box | Lunch Box Recipe | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 10038094,
-      "subs": 14600000,
-      "ratio": 0.7,
-      "age_days": 2800,
-      "seconds": 839,
-      "tags": [
-       "lunch box recipes",
-       "indian lunch box recipes",
-       "indian lunch box ideas",
-       "tiffin recipes",
-       "kids tiffin recipes",
-       "easy lunch box ideas"
-      ]
-     },
-     {
-      "title": "दुनिया का सबसे आसान SHAHI PANEER अब घंटो का काम मिंटो में ,मुश्किलें होंगी आसान |COOKER SHAHI PANEER",
-      "channel": "bharatzkitchen HINDI",
-      "views": 6082188,
-      "subs": 15000000,
-      "ratio": 0.4,
-      "age_days": 1278,
-      "seconds": 483,
-      "tags": [
-       "paneer recipe",
-       "shahi paneer",
-       "shahi paneer recipe",
-       "how to make shahi paneer",
-       "easy shahi paneer recipe",
-       "shahi paneer punjabi style"
-      ]
-     },
-     {
-      "title": "कटहल की सब्ज़ी बनाने का ऐसा स्वादिष्ट तरीका जो हेल्थी भी हो और टेस्टी भी - Kathal Ki Sabji Jackfruit",
-      "channel": "bharatzkitchen HINDI",
-      "views": 4865024,
-      "subs": 15000000,
-      "ratio": 0.3,
-      "age_days": 609,
-      "seconds": 426,
-      "tags": [
-       "कटहल की सब्जी",
-       "kathal ki sabzi banane ki vidhi",
-       "kathal ki sabji kaise banaen",
-       "Kathal ki sabzi",
-       "kathal masala",
-       "kathal masala recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "sabji patli ho gayi to kya kare": {
-   "suggest": [],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 292,
-    "share_shorts": 0.0,
-    "share_questions": 0.13,
-    "median_title_chars": 91,
-    "recurring_words": [
-     "recipe",
-     "kaun"
+    "common_tags": [
+     "bhoger khichuri recipe",
+     "bengali khichuri recipe",
+     "khichuri recipe",
+     "bhoger khichuri",
+     "khichuri recipe in bengali",
+     "khichuri",
+     "bengali recipes",
+     "bengali bhoger khichuri recipe"
     ],
-    "common_tags": [],
     "outliers": [
      {
-      "title": "पतली ग्रेवी को गाढ़ा करने के 7 टिप्स/ सब्जी के पतली ग्रेवी को गाढ़ा करने के उपाय",
-      "channel": "Amulya Vichar  ",
-      "views": 50333,
-      "subs": 5610,
-      "ratio": 9.0,
-      "age_days": 1291,
-      "seconds": 178,
+      "title": "ভোগের খিচুড়ি রেসিপি| Bhoger Khichuri Recipe in Bengali| Bengali Khichri",
+      "channel": "DIGITONG COUPLE",
+      "views": 171281,
+      "subs": 2520,
+      "ratio": 68.0,
+      "age_days": 1311,
+      "seconds": 838,
       "tags": [
-       "पतली ग्रेवी को गाढ़ा करने के 7 टिप्स",
-       "पतली ग्रेवी को गाढ़ा करने के टिप्स"
+       "#bhoger khichuri",
+       "#bhoger khichuri recipe",
+       "#pujor bhog",
+       "#bengali khichuri recipe",
+       "#khichuri recipe video",
+       "#voger khichuri"
       ]
      },
      {
-      "title": "Zyada Namak, Mirch या Jali Sabzi? 😱 10 Rescue Tricks | अब कुछ नहीं फेंकना! | Chef Ismile Tips #core ",
-      "channel": "Chef Ismile Tips",
-      "views": 89999,
-      "subs": 19900,
-      "ratio": 4.5,
-      "age_days": 3,
-      "seconds": 593,
+      "title": "ভোগের খিচুড়ি রেসিপি || অমৃত স্বাদের ভোগের খিচুড়ি কিভাবে করবেন থাকল সমস্ত টিপস || Bhoger Khichuri ",
+      "channel": "Basanti Rannaghar",
+      "views": 426357,
+      "subs": 8800,
+      "ratio": 48.4,
+      "age_days": 437,
+      "seconds": 782,
       "tags": [
-       "zyada namak kaise kam kare",
-       "sabzi mein namak zyada ho jaye to kya kare",
-       "mirch zyada ho jaye to kya kare",
-       "jali hui sabzi kaise thik kare",
-       "Chef Ismile Tips",
-       "Chef Ismile recipes"
+       "bhoger khichuri recipe",
+       "bhoger Niramish khichuri recipe",
+       "bhoger khichuri ranna",
+       "bhoger Niramish Recipe",
+       "bhog recipe in Bengali",
+       "bhog recipe in hindi"
+      ]
+     },
+     {
+      "title": "Durgapuja Bhog Wali Khichdi Recipe | Bengali Bhoger Khichuri Recipe | Bengali Moong Dal Khichdi",
+      "channel": "Tulika's",
+      "views": 2501655,
+      "subs": 78400,
+      "ratio": 31.9,
+      "age_days": 3366,
+      "seconds": 377,
+      "tags": [
+       "durgapuja bhog ki khichdi recipe",
+       "bengali bhoger khichuri recipe",
+       "bengali bhoger khichudi recipe",
+       "bengali moong dal khichdi recipe",
+       "durgapuja pandal bhog ki khichdi recipe",
+       "traditional bengali bhoger khichuri recipe"
+      ]
+     },
+     {
+      "title": "ভোগের খিচুড়ি|অপূর্ব স্বাদের ভোগের খিচুড়ি রেসিপি|Bhoger khichuri recipe in bengali| khichuri recipe",
+      "channel": "SuperTastyRecipes",
+      "views": 27756,
+      "subs": 5570,
+      "ratio": 5.0,
+      "age_days": 1180,
+      "seconds": 355,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri",
+       "khichuri recipe in bengali"
+      ]
+     },
+     {
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10696112,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1198,
+      "seconds": 485,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
+      ]
+     },
+     {
+      "title": "ভোগের খিচুড়ি | Bengali Niramish Bhoger Khichuri Recipe | Authentic Bhoger Khichuri | Pujor Bhog",
+      "channel": "Simple and Sizzling Recipes",
+      "views": 2167669,
+      "subs": 856000,
+      "ratio": 2.5,
+      "age_days": 3423,
+      "seconds": 376,
+      "tags": [
+       "bengali recipes",
+       "bengali recipes in bangla",
+       "bhoger khichuri recipe",
+       "bhoger khichuri recipe in bangla",
+       "bhoger khichuri recipe video",
+       "bengali khichuri recipe"
+      ]
+     },
+     {
+      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
+      "channel": "Bong Eats",
+      "views": 3639020,
+      "subs": 1650000,
+      "ratio": 2.2,
+      "age_days": 3448,
+      "seconds": 414,
+      "tags": [
+       "atop chaler",
+       "gobindo bhog chaler",
+       "kichuri",
+       "khicuri",
+       "bhoger khichuri",
+       "easy khichdi"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "चिकन बनाते वक़्त करें ये एक तरीका फिर कभी आपका चिकन नहीं बनेगा फीका - UP Style Spicy Chicken Curry",
-      "channel": "bharatzkitchen HINDI",
-      "views": 2781362,
-      "subs": 15000000,
-      "ratio": 0.2,
-      "age_days": 648,
-      "seconds": 448,
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10696112,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1198,
+      "seconds": 485,
       "tags": [
-       "non veg recipes",
-       "masala chicken",
-       "bihari style cooking"
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
       ]
      },
      {
-      "title": "ढाबे जैसा दाल खिचड़ी हेल्दी तरीके से | Masala Moong Dal Khichdi | Dal Khichdi Recipe | Kabitaskitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 2564529,
-      "subs": 14600000,
-      "ratio": 0.2,
-      "age_days": 1802,
-      "seconds": 375,
+      "title": "শীতের সবজি দিয়ে নিরামিষ খিচুড়ি অসাধারণ স্বাদের | vegetable khichdi recipe bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 5326837,
+      "subs": 3970000,
+      "ratio": 1.3,
+      "age_days": 1036,
+      "seconds": 571,
       "tags": [
-       "dal khichdi",
-       "how to make khichdi",
-       "comfort food",
-       "dal khichdi recipe",
-       "moong dal khichdi recipe",
+       "khichuri recipe in bengali",
+       "bengali khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri",
+       "bengali style khichdi",
        "khichdi recipe"
       ]
      },
      {
-      "title": "How to Gain Weight in Winter  | Best Indian Diet and tips for Healthy Weight Gain",
-      "channel": "Healthy zone",
-      "views": 1881242,
-      "subs": 2950000,
-      "ratio": 0.6,
-      "age_days": 49,
-      "seconds": 211,
-      "tags": []
+      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
+      "channel": "Bong Eats",
+      "views": 3639020,
+      "subs": 1650000,
+      "ratio": 2.2,
+      "age_days": 3448,
+      "seconds": 414,
+      "tags": [
+       "atop chaler",
+       "gobindo bhog chaler",
+       "kichuri",
+       "khicuri",
+       "bhoger khichuri",
+       "easy khichdi"
+      ]
      },
      {
-      "title": "नींबू को इस तरीके से खाने से👉मेरे मोटे पेट की चर्बी Belly Fat खत्म हो गया #weightloss #bellyfat ",
-      "channel": "Bandna Bhardwaj",
-      "views": 1807033,
-      "subs": 1270000,
-      "ratio": 1.4,
-      "age_days": 280,
-      "seconds": 1008,
-      "tags": []
+      "title": "Durgapuja Bhog Wali Khichdi Recipe | Bengali Bhoger Khichuri Recipe | Bengali Moong Dal Khichdi",
+      "channel": "Tulika's",
+      "views": 2501655,
+      "subs": 78400,
+      "ratio": 31.9,
+      "age_days": 3366,
+      "seconds": 377,
+      "tags": [
+       "durgapuja bhog ki khichdi recipe",
+       "bengali bhoger khichuri recipe",
+       "bengali bhoger khichudi recipe",
+       "bengali moong dal khichdi recipe",
+       "durgapuja pandal bhog ki khichdi recipe",
+       "traditional bengali bhoger khichuri recipe"
+      ]
      },
      {
-      "title": "जब बढ़ गए टमाटर के भाओ तो बिना टमाटर के आलू की टेस्टी सब्ज़ी बना कर खाओ | Halwai Style Aloo Recipe",
-      "channel": "bharatzkitchen HINDI",
-      "views": 1354204,
-      "subs": 15000000,
-      "ratio": 0.1,
-      "age_days": 1242,
-      "seconds": 441,
-      "tags": []
+      "title": "ভোগের খিচুড়ি | Bengali Niramish Bhoger Khichuri Recipe | Authentic Bhoger Khichuri | Pujor Bhog",
+      "channel": "Simple and Sizzling Recipes",
+      "views": 2167669,
+      "subs": 856000,
+      "ratio": 2.5,
+      "age_days": 3423,
+      "seconds": 376,
+      "tags": [
+       "bengali recipes",
+       "bengali recipes in bangla",
+       "bhoger khichuri recipe",
+       "bhoger khichuri recipe in bangla",
+       "bhoger khichuri recipe video",
+       "bengali khichuri recipe"
+      ]
      }
     ]
    }
   },
-  "dal kitni der bhigoye": {
+  "moong dal khichuri recipe bengali": {
    "suggest": [
     {
-     "phrase": "dal ko kitni der bhigoye",
-     "score": 19.17
+     "phrase": "mug daler khichuri",
+     "score": 17.25
     },
     {
-     "phrase": "dal ubalne ka tarika",
-     "score": 8.08
+     "phrase": "niramish khichuri recipe bengali",
+     "score": 5.42
     },
     {
-     "phrase": "dal me kitna pani dale",
-     "score": 4.54
+     "phrase": "khichuri recipe bengali",
+     "score": 4.0
     },
     {
-     "phrase": "dal banana kaise sikhe",
-     "score": 4.43
+     "phrase": "khichuri recipe",
+     "score": 0.67
     },
     {
-     "phrase": "moong dal kitni der bhigoye",
-     "score": 2.0
+     "phrase": "moong dal vuna khichuri recipe bengali",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 409,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 85,
+    "recurring_words": [
+     "khichuri",
+     "recipe",
+     "bengali",
+     "bhuna",
+     "daler",
+     "moong"
+    ],
+    "common_tags": [
+     "khichuri recipe",
+     "recipes",
+     "moong dal khichdi",
+     "ভুনা খিচুড়ি রেসিপি",
+     "bhoger khichuri",
+     "bengali khichuri recipe",
+     "khichuri recipe in bengali",
+     "khichuri"
+    ],
+    "outliers": [
+     {
+      "title": "পোলাওয়ের চাল ও মুগ ডালের ঝরঝরে ভুনা খিচুড়ি | Mug Daler Bhuna Kichuri Recipe Bengali",
+      "channel": "প্রতিদিনের হেঁশেলঘর (Everydays Kitchen)",
+      "views": 99708,
+      "subs": 12400,
+      "ratio": 8.0,
+      "age_days": 1482,
+      "seconds": 384,
+      "tags": [
+       "ভুনা খিচুড়ি রেসিপি",
+       "Vuna Khichuri",
+       "Vuna Khichuri Recipe",
+       "Vuna Khichuri Ranna",
+       "Vuna Khichuri Recipe Bengali Restaurant Style",
+       "Bhuna Khichuri"
+      ]
+     },
+     {
+      "title": "Moong Dal khichuri |মুগ ডাল দিয়ে পোলাও /সাদা খিচুড়ি রেসিপি | Vuna khichuri | Instant khichuri Recipe",
+      "channel": "Mukta khan star",
+      "views": 71826,
+      "subs": 13900,
+      "ratio": 5.2,
+      "age_days": 2732,
+      "seconds": 302,
+      "tags": [
+       "yellow moong dal pulao recipe",
+       "moong dal pulao",
+       "pulao",
+       "polao recipe",
+       "recipe",
+       "moong dal pulao recipe"
+      ]
+     },
+     {
+      "title": "মুগ ডালের ভূনা খিচুড়ী || অল্প সময়ে মুগ ডাল দিয়ে শীতকালে ভূনা খিচুড়ি রান্না করুন || Khichuri",
+      "channel": "Jesi Kitchen",
+      "views": 28180,
+      "subs": 6220,
+      "ratio": 4.5,
+      "age_days": 1491,
+      "seconds": 552,
+      "tags": []
+     },
+     {
+      "title": "মুগ ডালের ভুনা খিচুড়ি রেসিপি.ইফতারিতে জটফট বানিয়ে নিতে পারবেন.mug daler Bhuna khicuri recipe.",
+      "channel": "Cooking gallery & Travel vlog ",
+      "views": 44587,
+      "subs": 11800,
+      "ratio": 3.8,
+      "age_days": 2050,
+      "seconds": 552,
+      "tags": [
+       "মুগ ডালের ভুনা খিচুড়ি রেসিপি.ইফতারিতে জটফট বানিয়ে নিতে পারবেন.mug daler Bhuna khicuri recipe",
+       "ডাল ভুনা রেসিপি",
+       "ভুনা খিচুড়ি",
+       "ভুনা খিচুড়ি রেসিপি",
+       "#bhunakhicurirecipe",
+       "#bhunakhicurirecipebangla"
+      ]
+     },
+     {
+      "title": "হাকিম বাবুর্চির ঈদ স্পেশাল মুগ ডালের ঝরঝরা ভুনা খিচুড়ি রেসিপি",
+      "channel": "Nepa Cooking House",
+      "views": 1338689,
+      "subs": 366000,
+      "ratio": 3.7,
+      "age_days": 2697,
+      "seconds": 817,
+      "tags": [
+       "রান্না",
+       "রেসিপি",
+       "cooking",
+       "recipes",
+       "nepa",
+       "house"
+      ]
+     },
+     {
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10696115,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1198,
+      "seconds": 485,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
+      ]
+     },
+     {
+      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
+      "channel": "Bong Eats",
+      "views": 3639019,
+      "subs": 1650000,
+      "ratio": 2.2,
+      "age_days": 3448,
+      "seconds": 414,
+      "tags": [
+       "atop chaler",
+       "gobindo bhog chaler",
+       "kichuri",
+       "khicuri",
+       "bhoger khichuri",
+       "easy khichdi"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10696115,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1198,
+      "seconds": 485,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
+      ]
+     },
+     {
+      "title": "শীতের সবজি দিয়ে নিরামিষ খিচুড়ি অসাধারণ স্বাদের | vegetable khichdi recipe bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 5326837,
+      "subs": 3970000,
+      "ratio": 1.3,
+      "age_days": 1036,
+      "seconds": 571,
+      "tags": [
+       "khichuri recipe in bengali",
+       "bengali khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri",
+       "bengali style khichdi",
+       "khichdi recipe"
+      ]
+     },
+     {
+      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
+      "channel": "Bong Eats",
+      "views": 3639019,
+      "subs": 1650000,
+      "ratio": 2.2,
+      "age_days": 3448,
+      "seconds": 414,
+      "tags": [
+       "atop chaler",
+       "gobindo bhog chaler",
+       "kichuri",
+       "khicuri",
+       "bhoger khichuri",
+       "easy khichdi"
+      ]
+     },
+     {
+      "title": "হাকিম বাবুর্চির ঈদ স্পেশাল মুগ ডালের ঝরঝরা ভুনা খিচুড়ি রেসিপি",
+      "channel": "Nepa Cooking House",
+      "views": 1338689,
+      "subs": 366000,
+      "ratio": 3.7,
+      "age_days": 2697,
+      "seconds": 817,
+      "tags": [
+       "রান্না",
+       "রেসিপি",
+       "cooking",
+       "recipes",
+       "nepa",
+       "house"
+      ]
+     },
+     {
+      "title": "বৃষ্টির দিনে খুব সহজে এইভাবে খিচুড়ি তৈরি করে নিন | Khichuri Recipe In Bengali | Shampa's Kitchen",
+      "channel": "Shampa's Kitchen",
+      "views": 594353,
+      "subs": 1270000,
+      "ratio": 0.5,
+      "age_days": 1576,
+      "seconds": 266,
+      "tags": [
+       "khichuri",
+       "khichdi",
+       "bengali recipe",
+       "khichuri recipe",
+       "khichdi recipe",
+       "bengali khichdi"
+      ]
+     }
+    ]
+   }
+  },
+  "niramish khichuri recipe": {
+   "suggest": [
+    {
+     "phrase": "niramish khichuri",
+     "score": 9.54
     },
     {
-     "phrase": "chana dal kitni der bhigoye",
+     "phrase": "niramish khichuri recipe bengali",
+     "score": 9.38
+    },
+    {
+     "phrase": "niramish khichuri recipe bengali pressure cooker",
+     "score": 2.83
+    },
+    {
+     "phrase": "niramish khichuri recipe bengali gobindobhog chaler",
+     "score": 1.64
+    },
+    {
+     "phrase": "niramish khichuri recipe bengali atanur rannaghar",
+     "score": 1.42
+    },
+    {
+     "phrase": "niramish khichuri recipe bengali popi kitchen",
+     "score": 1.35
+    },
+    {
+     "phrase": "mug daler niramish khichuri recipe bengali",
      "score": 1.33
     },
     {
-     "phrase": "moong dal chilla kitni der bhigoye",
+     "phrase": "niramish khichuri recipe bengali tonnir pakshala",
+     "score": 1.31
+    },
+    {
+     "phrase": "niramish khichuri recipe dikhao",
      "score": 1.2
     },
     {
-     "phrase": "urad dal ko kitni der bhigoye",
-     "score": 0.75
+     "phrase": "niramish khichuri recipe in pressure cooker",
+     "score": 1.17
     },
     {
-     "phrase": "dal ko jaldi kaise galaye",
-     "score": 0.73
+     "phrase": "niramish khichuri recipe bengali normal chal",
+     "score": 1.14
     },
     {
-     "phrase": "dal me kitni siti lagti hai",
-     "score": 0.14
+     "phrase": "niramish khichuri recipe simple",
+     "score": 1.12
+    },
+    {
+     "phrase": "holud chara niramish khichuri recipe bengali",
+     "score": 1.11
+    },
+    {
+     "phrase": "niramish khichuri recipe assamese",
+     "score": 1.1
+    },
+    {
+     "phrase": "niramish khichuri recipe bengali masoor dal",
+     "score": 1.03
+    },
+    {
+     "phrase": "easy niramish khichuri recipe bengali",
+     "score": 1.0
+    },
+    {
+     "phrase": "niramish khichuri recipe in bengali",
+     "score": 1.0
+    },
+    {
+     "phrase": "niramish khichuri labra recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "ots khichuri recipe niramish",
+     "score": 1.0
+    },
+    {
+     "phrase": "niramish khichuri ranna recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "niramish khichuri recipe dekhte chai",
+     "score": 0.67
+    },
+    {
+     "phrase": "niramish khichuri recipe bengali ganguly",
+     "score": 0.62
+    },
+    {
+     "phrase": "niramish khichuri recipe bengali style",
+     "score": 0.59
+    },
+    {
+     "phrase": "niramish khichuri recipe bengali simple",
+     "score": 0.58
+    },
+    {
+     "phrase": "siddho chaler niramish khichuri recipe bengali",
+     "score": 0.58
+    },
+    {
+     "phrase": "atop chaler niramish khichuri recipe bengali",
+     "score": 0.53
+    },
+    {
+     "phrase": "atanur rannaghar niramish khichuri recipe",
+     "score": 0.53
+    },
+    {
+     "phrase": "niramish khichuri recipe in bangla",
+     "score": 0.5
+    },
+    {
+     "phrase": "niramish ka khichuri recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "niramish letka khichuri recipe",
+     "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 386,
-    "share_shorts": 0.07,
-    "share_questions": 0.07,
-    "median_title_chars": 97,
+    "median_seconds": 414,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 94,
     "recurring_words": [
      "recipe",
-     "moong",
-     "pulses",
-     "style",
-     "makhni",
-     "makhani"
+     "khichuri",
+     "bengali",
+     "niramish",
+     "khichdi",
+     "bhoger",
+     "bhuna"
     ],
     "common_tags": [
-     "dal makhani recipe",
-     "dal pakane se phele pani me bhigona chahiye ya nahi",
-     "dal pakane se phele pani me bhigona se kya hoga",
-     "dal pakane se phele pani me kyu bigona chahiye",
-     "dal ko bhigo kar khane ke fayde",
-     "dal ko bhigone ka tareeka",
-     "daal makhni recipe",
-     "moong dal ka halwa"
+     "khichuri recipe",
+     "bengali khichuri recipe",
+     "khichuri recipe in bengali",
+     "khichdi recipe",
+     "bhoger khichuri",
+     "bhoger khichuri recipe",
+     "niramish khichuri",
+     "khichuri recipe bengali"
     ],
     "outliers": [
      {
-      "title": "इस तरह बनाए झटपट सबसे टेस्टी दाल | मूंग दाल रेसिपी | Moong Dal Recipe | Yellow Dal Recipe",
-      "channel": "aboywithwok",
-      "views": 5312139,
-      "subs": 100000,
-      "ratio": 53.1,
-      "age_days": 2382,
-      "seconds": 193,
+      "title": "ঝরঝরে নিরামিষ ভুনা খিচুড়ি। Bengali Style perfect bhuna khichuri recipe । Pure veg ।Bhog Special",
+      "channel": "Aahar Rasik",
+      "views": 751104,
+      "subs": 9050,
+      "ratio": 83.0,
+      "age_days": 1778,
+      "seconds": 301,
       "tags": [
-       "मूंग दाल रेसिपी",
-       "Moong Dal Recipe",
-       "Yellow Dal Recipe",
-       "Moong Ki Dal Recipe",
-       "Moong Dal Ki kachori",
-       "Moong Dal Ka Halwa"
+       "aahar rasik",
+       "aaharrasik"
       ]
      },
      {
-      "title": "Chef's tips on how to soak chana dal quickly - Without overnight soaking",
-      "channel": "Supathya: Cook with us ",
-      "views": 43581,
-      "subs": 5540,
-      "ratio": 7.9,
-      "age_days": 1174,
-      "seconds": 50,
+      "title": "নিরামিষ ভুনা খিচুড়ি বানানোর সবথেকে সহজ পদ্ধতি | Bhuna Khichuri Recipe | Khichuri Recipe Bengali",
+      "channel": "Cuisine Lovers",
+      "views": 147883,
+      "subs": 4030,
+      "ratio": 36.7,
+      "age_days": 1145,
+      "seconds": 727,
       "tags": [
-       "how to soak chana dal quickly",
-       "how to soak chana dal fast",
-       "how to soak chana fast"
+       "bhuna khichuri recipe",
+       "bhuna khichuri",
+       "how to make bhuna khichuri",
+       "recipe of bhuna khichuri",
+       "bengali style khichuri",
+       "khichuri recipe in bengali"
       ]
      },
      {
-      "title": "Restaurant Style Dal Makhni Recipe in Hindi | Winter Special दाल मखनी रेस्टौरंट जैसी | Kunal Kapur",
-      "channel": "Kunal Kapur",
-      "views": 17066709,
-      "subs": 6240000,
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10696112,
+      "subs": 3970000,
       "ratio": 2.7,
-      "age_days": 2640,
-      "seconds": 475,
+      "age_days": 1198,
+      "seconds": 485,
       "tags": [
-       "dal makhni",
-       "dal makhani recipe",
-       "daal makhni recipe",
-       "makhni dal",
-       "how to make dal makhni",
-       "makhni dal recipe"
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
       ]
      },
      {
-      "title": "न मावा/खोया, न भिगोने का झंझट शादियों वाला मूंग दाल हलवा बनेगा 1 दम झटपट | Moong Dal Halwa Recipe",
-      "channel": "Masala Kitchen",
-      "views": 22186351,
-      "subs": 8960000,
-      "ratio": 2.5,
-      "age_days": 2205,
-      "seconds": 556,
+      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
+      "channel": "Bong Eats",
+      "views": 3639020,
+      "subs": 1650000,
+      "ratio": 2.2,
+      "age_days": 3448,
+      "seconds": 414,
       "tags": [
-       "moong dal halwa recipe",
-       "मूंग दाल का हलवा",
-       "instant moong dal halwa recipe",
-       "moong dal sheera",
-       "शादी वाला मूँग दाल हलवा",
-       "moong dal ka halwa"
-      ]
-     },
-     {
-      "title": "ਲੰਗਰ ਵਰਗੀ ਦਾਲ਼❤️लंगर दाल | Langar Wali Dal | How To Make Langar Style Dal At Home",
-      "channel": "Yum Tadka Punjabi Cooking",
-      "views": 1930329,
-      "subs": 802000,
-      "ratio": 2.4,
-      "age_days": 1192,
-      "seconds": 661,
-      "tags": [
-       "langar wali dal",
-       "langar wali dal recipe",
-       "langar wali dal yum tadka punjabi cooking",
-       "yum tadka punjabi cooking",
-       "cooking",
-       "recipes"
+       "atop chaler",
+       "gobindo bhog chaler",
+       "kichuri",
+       "khicuri",
+       "bhoger khichuri",
+       "easy khichdi"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "न मावा/खोया, न भिगोने का झंझट शादियों वाला मूंग दाल हलवा बनेगा 1 दम झटपट | Moong Dal Halwa Recipe",
-      "channel": "Masala Kitchen",
-      "views": 22186351,
-      "subs": 8960000,
-      "ratio": 2.5,
-      "age_days": 2205,
-      "seconds": 556,
-      "tags": [
-       "moong dal halwa recipe",
-       "मूंग दाल का हलवा",
-       "instant moong dal halwa recipe",
-       "moong dal sheera",
-       "शादी वाला मूँग दाल हलवा",
-       "moong dal ka halwa"
-      ]
-     },
-     {
-      "title": "Restaurant Style Dal Makhni Recipe in Hindi | Winter Special दाल मखनी रेस्टौरंट जैसी | Kunal Kapur",
-      "channel": "Kunal Kapur",
-      "views": 17066709,
-      "subs": 6240000,
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10696112,
+      "subs": 3970000,
       "ratio": 2.7,
-      "age_days": 2640,
-      "seconds": 475,
+      "age_days": 1198,
+      "seconds": 485,
       "tags": [
-       "dal makhni",
-       "dal makhani recipe",
-       "daal makhni recipe",
-       "makhni dal",
-       "how to make dal makhni",
-       "makhni dal recipe"
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
       ]
      },
      {
-      "title": "Dal Makhani Dhaba Style | ढाबे जैसे दाल मखनी | Punjabi Dal Makhani | Chef Ranveer Brar",
-      "channel": "Chef Ranveer Brar",
-      "views": 5314802,
-      "subs": 9080000,
+      "title": "শীতের সবজি দিয়ে নিরামিষ খিচুড়ি অসাধারণ স্বাদের | vegetable khichdi recipe bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 5326837,
+      "subs": 3970000,
+      "ratio": 1.3,
+      "age_days": 1036,
+      "seconds": 571,
+      "tags": [
+       "khichuri recipe in bengali",
+       "bengali khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri",
+       "bengali style khichdi",
+       "khichdi recipe"
+      ]
+     },
+     {
+      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
+      "channel": "Bong Eats",
+      "views": 3639020,
+      "subs": 1650000,
+      "ratio": 2.2,
+      "age_days": 3448,
+      "seconds": 414,
+      "tags": [
+       "atop chaler",
+       "gobindo bhog chaler",
+       "kichuri",
+       "khicuri",
+       "bhoger khichuri",
+       "easy khichdi"
+      ]
+     },
+     {
+      "title": "নিরামিষ খিচুড়ির এই স্বাদ একেবারে মুখে লেগে থাকবে || Niramish Khichuri / Khichdi Recipe",
+      "channel": "Lipi's Kitchen",
+      "views": 1039411,
+      "subs": 921000,
+      "ratio": 1.1,
+      "age_days": 843,
+      "seconds": 455,
+      "tags": [
+       "Khichuri recipe",
+       "niramish recipe",
+       "niramish khichuri",
+       "niramish khichuri recipe",
+       "khichdi recipe",
+       "khichdi without onion garlic"
+      ]
+     },
+     {
+      "title": "Bhuna Khichuri Recipe—A very special niramish dry khichuri for Lokkhi pujo",
+      "channel": "Bong Eats",
+      "views": 996269,
+      "subs": 1650000,
       "ratio": 0.6,
-      "age_days": 1533,
-      "seconds": 729,
+      "age_days": 1884,
+      "seconds": 381,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "khichuri recipe in bengali": {
+   "suggest": [
+    {
+     "phrase": "khichuri recipe in bengali style",
+     "score": 4.5
+    },
+    {
+     "phrase": "khichuri recipe",
+     "score": 1.97
+    },
+    {
+     "phrase": "khichuri recipe bengali in pressure cooker",
+     "score": 1.67
+    },
+    {
+     "phrase": "khichuri recipe bengali in rice cooker",
+     "score": 1.5
+    },
+    {
+     "phrase": "khichuri recipe bengali popi kitchen",
+     "score": 1.33
+    },
+    {
+     "phrase": "khichuri recipe bengali masoor dal",
+     "score": 1.25
+    },
+    {
+     "phrase": "khichuri recipe bengali gorur mangsho",
+     "score": 1.17
+    },
+    {
+     "phrase": "khichuri recipe bengali",
+     "score": 1.04
+    },
+    {
+     "phrase": "khichuri recipe bengali amish",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali beef",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali chicken",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali dim diye",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali easy",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali for baby",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali hostel",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali iskcon",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali lekha",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali niramish",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali onion",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali tonnir pakshala",
+     "score": 1.0
+    },
+    {
+     "phrase": "khichuri recipe bengali with normal rice",
+     "score": 1.0
+    },
+    {
+     "phrase": "chicken keema khichuri recipe bengali",
+     "score": 0.83
+    },
+    {
+     "phrase": "khichuri recipe bengali rb kitchen",
+     "score": 0.83
+    },
+    {
+     "phrase": "khichuri recipe bengali atanur rannaghar",
+     "score": 0.7
+    },
+    {
+     "phrase": "khichuri recipe bengali for hostel students",
+     "score": 0.64
+    },
+    {
+     "phrase": "khichuri recipe bengali radhuni masala",
+     "score": 0.64
+    },
+    {
+     "phrase": "ots khichuri recipe in bengali",
+     "score": 0.61
+    },
+    {
+     "phrase": "khichuri recipe bengali moong dal",
+     "score": 0.53
+    },
+    {
+     "phrase": "khichuri labra recipe in bengali",
+     "score": 0.5
+    },
+    {
+     "phrase": "khichuri recipe bengali bhog",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 390,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 93,
+    "recurring_words": [
+     "khichuri",
+     "recipe",
+     "bhuna",
+     "bengali",
+     "bangla"
+    ],
+    "common_tags": [
+     "khichuri recipe",
+     "khichuri",
+     "bengali khichuri recipe",
+     "cooking",
+     "bangladeshi bhuna khichuri recipe",
+     "bhoger khichuri",
+     "khichuri recipe in bengali",
+     "spice bangla"
+    ],
+    "outliers": [
+     {
+      "title": "ভুনা খিচুড়ি রেসিপি ∣∣ Bhuna khichuri recipe",
+      "channel": "Yellow Foods",
+      "views": 479896,
+      "subs": 1850,
+      "ratio": 259.4,
+      "age_days": 897,
+      "seconds": 195,
       "tags": [
-       "Dal Makhani recipe",
-       "dal makhani",
-       "dhaba style",
-       "dhaba style dal makhani",
-       "dal makhani ranveer brar",
-       "dal makhani kaise banate hain"
+       "bhuna khichuri recipe",
+       "khichuri recipe",
+       "vuna khichuri recipe",
+       "bhuna khichuri",
+       "bengali khichuri recipe",
+       "bangladeshi bhuna khichuri recipe"
       ]
      },
      {
-      "title": "इस तरह बनाए झटपट सबसे टेस्टी दाल | मूंग दाल रेसिपी | Moong Dal Recipe | Yellow Dal Recipe",
-      "channel": "aboywithwok",
-      "views": 5312139,
-      "subs": 100000,
-      "ratio": 53.1,
-      "age_days": 2382,
-      "seconds": 193,
+      "title": "সহজভাবে ঝরঝরে ভুনা খিচুড়ি রান্না | vuna khichuri recipe | recipe by saida",
+      "channel": "Kitchen Time With SAIDA",
+      "views": 5148020,
+      "subs": 393000,
+      "ratio": 13.1,
+      "age_days": 2748,
+      "seconds": 412,
       "tags": [
-       "मूंग दाल रेसिपी",
-       "Moong Dal Recipe",
-       "Yellow Dal Recipe",
-       "Moong Ki Dal Recipe",
-       "Moong Dal Ki kachori",
-       "Moong Dal Ka Halwa"
+       "খিচুড়ি",
+       "ভুনা খিচুড়ি",
+       "khichuri",
+       "vuna khichuri",
+       "kitchen time with saida",
+       "khichuri recipe bengali"
       ]
      },
      {
-      "title": "सिर्फ एक बार मूंग दाल हलवा मेरी इस ट्रिक से बनाएंगे तो न कभी गलती होगी एक दम perfect बनेगा MOONG DAL",
-      "channel": "bharatzkitchen HINDI",
-      "views": 4839504,
-      "subs": 15000000,
-      "ratio": 0.3,
-      "age_days": 1442,
-      "seconds": 531,
+      "title": "রেস্টুরেন্ট স্টাইলে ভুনা খিচুড়ি বানানোর সহজ ট্রিক্স গুলো এই ভিডিওতে দেখানো হয়েছে | bhuna khichuri.",
+      "channel": "Chef Mamun",
+      "views": 4429450,
+      "subs": 549000,
+      "ratio": 8.1,
+      "age_days": 951,
+      "seconds": 940,
       "tags": [
-       "moong dal halwa recipe in hindi",
-       "moong dal ka halwa recipe in hindi",
-       "moong dal ka halwa in hindi",
-       "moong ki dal ka halwa",
-       "recipe of moong dal ka halwa",
-       "recipe of moong dal ka halwa in hindi"
+       "chef mamun",
+       "bhuna khichuri",
+       "bhuna khichuri recipe",
+       "ভুনা খিচুড়ি",
+       "bangali bhuna khichuri",
+       "bangladeshi bhuna khichuri"
+      ]
+     },
+     {
+      "title": "সহজে সবজি খিচুড়ি রান্না যার স্বাদ ভোলার না | Vegetable Khichuri | Khichuri Recipe Bengali Style",
+      "channel": "নীলা মজুমদার রান্নাঘর",
+      "views": 4350508,
+      "subs": 553000,
+      "ratio": 7.9,
+      "age_days": 1453,
+      "seconds": 390,
+      "tags": [
+       "সহজে সবজি খিচুড়ি রান্না যার স্বাদ ভোলার না",
+       "Vegetable Khichuri",
+       "Khichuri Recipe Bengali Style",
+       "khichuri recipe",
+       "bangali bhuna khichuri",
+       "bangladeshi bhuna khichuri recipe"
+      ]
+     },
+     {
+      "title": "খুব সহজে ঝরঝরে ভুনা খিচুড়ি রেসিপি | Vuna Khichuri Recipe Bengali | Bhuna Khichuri Recipe Bangla",
+      "channel": "Mum Hira's Kitchen",
+      "views": 1194339,
+      "subs": 410000,
+      "ratio": 2.9,
+      "age_days": 755,
+      "seconds": 292,
+      "tags": [
+       "cooking",
+       "recipe",
+       "food",
+       "cooking recipe",
+       "khichuri"
+      ]
+     },
+     {
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10696112,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1198,
+      "seconds": 485,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
+      ]
+     },
+     {
+      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
+      "channel": "Bong Eats",
+      "views": 3639020,
+      "subs": 1650000,
+      "ratio": 2.2,
+      "age_days": 3448,
+      "seconds": 414,
+      "tags": [
+       "atop chaler",
+       "gobindo bhog chaler",
+       "kichuri",
+       "khicuri",
+       "bhoger khichuri",
+       "easy khichdi"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10696112,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1198,
+      "seconds": 485,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
+      ]
+     },
+     {
+      "title": "শীতের সবজি দিয়ে নিরামিষ খিচুড়ি অসাধারণ স্বাদের | vegetable khichdi recipe bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 5326837,
+      "subs": 3970000,
+      "ratio": 1.3,
+      "age_days": 1036,
+      "seconds": 571,
+      "tags": [
+       "khichuri recipe in bengali",
+       "bengali khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri",
+       "bengali style khichdi",
+       "khichdi recipe"
+      ]
+     },
+     {
+      "title": "সহজভাবে ঝরঝরে ভুনা খিচুড়ি রান্না | vuna khichuri recipe | recipe by saida",
+      "channel": "Kitchen Time With SAIDA",
+      "views": 5148020,
+      "subs": 393000,
+      "ratio": 13.1,
+      "age_days": 2748,
+      "seconds": 412,
+      "tags": [
+       "খিচুড়ি",
+       "ভুনা খিচুড়ি",
+       "khichuri",
+       "vuna khichuri",
+       "kitchen time with saida",
+       "khichuri recipe bengali"
+      ]
+     },
+     {
+      "title": "রেস্টুরেন্ট স্টাইলে ভুনা খিচুড়ি বানানোর সহজ ট্রিক্স গুলো এই ভিডিওতে দেখানো হয়েছে | bhuna khichuri.",
+      "channel": "Chef Mamun",
+      "views": 4429450,
+      "subs": 549000,
+      "ratio": 8.1,
+      "age_days": 951,
+      "seconds": 940,
+      "tags": [
+       "chef mamun",
+       "bhuna khichuri",
+       "bhuna khichuri recipe",
+       "ভুনা খিচুড়ি",
+       "bangali bhuna khichuri",
+       "bangladeshi bhuna khichuri"
+      ]
+     },
+     {
+      "title": "সহজে সবজি খিচুড়ি রান্না যার স্বাদ ভোলার না | Vegetable Khichuri | Khichuri Recipe Bengali Style",
+      "channel": "নীলা মজুমদার রান্নাঘর",
+      "views": 4350508,
+      "subs": 553000,
+      "ratio": 7.9,
+      "age_days": 1453,
+      "seconds": 390,
+      "tags": [
+       "সহজে সবজি খিচুড়ি রান্না যার স্বাদ ভোলার না",
+       "Vegetable Khichuri",
+       "Khichuri Recipe Bengali Style",
+       "khichuri recipe",
+       "bangali bhuna khichuri",
+       "bangladeshi bhuna khichuri recipe"
       ]
      }
     ]
    }
   },
-  "kitchen tips in hindi": {
-   "suggest": [
-    {
-     "phrase": "kitchen tips",
-     "score": 11.83
-    },
-    {
-     "phrase": "kitchen टिप्स",
-     "score": 5.8
-    },
-    {
-     "phrase": "kitchen tricks",
-     "score": 4.53
-    },
-    {
-     "phrase": "kitchen tips in hindi useful information",
-     "score": 4.5
-    },
-    {
-     "phrase": "kitchen tips and tricks in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "kitchen deep cleaning tips in hindi",
-     "score": 1.67
-    },
-    {
-     "phrase": "kitchen tips shorts",
-     "score": 1.59
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks in hindi",
-     "score": 1.48
-    },
-    {
-     "phrase": "kitchen cleaning tips in hindi",
-     "score": 1.33
-    },
-    {
-     "phrase": "kitchen tips and tricks",
-     "score": 1.08
-    },
-    {
-     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
-     "score": 1.0
-    },
-    {
-     "phrase": "kitchen ke tips",
-     "score": 0.44
-    },
-    {
-     "phrase": "new kitchen tips",
-     "score": 0.33
-    },
-    {
-     "phrase": "kitchen vastu tips in hindi",
-     "score": 0.25
-    }
-   ],
+  "sabji patla hole ki korbo": {
+   "suggest": [],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 759,
+    "median_seconds": 508,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 97,
+    "median_title_chars": 82,
     "recurring_words": [
-     "tips",
-     "kitchen",
-     "hacks",
-     "best",
-     "amazing",
-     "hindi",
-     "suvichar",
-     "viral",
-     "cooking",
-     "tricks"
+     "recipe",
+     "loss",
+     "weight",
+     "chicken",
+     "stew"
     ],
     "common_tags": [
-     "kitchen tips",
-     "kitchen hacks",
-     "kitchen tips and tricks",
-     "best kitchen tips",
-     "simple kitchen tips",
-     "new kitchen tips",
-     "latest kitchen tips",
-     "kitchen tips in hindi"
+     "fat loss diet",
+     "healthy hamesha",
+     "dr saleem zaidi",
+     "chicken stew",
+     "how to make chicken stew",
+     "fatty liver diet",
+     "veg manchurian recipe"
     ],
     "outliers": [
      {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2784112,
-      "subs": 18800,
-      "ratio": 148.1,
-      "age_days": 604,
-      "seconds": 289,
+      "title": "যে খাবার প্রচুর খেয়েও মোটা হবেন না। Foods that support weight loss | Sabbir Ahmed",
+      "channel": "Sabbir Ahmed",
+      "views": 2743355,
+      "subs": 1210000,
+      "ratio": 2.3,
+      "age_days": 1120,
+      "seconds": 607,
       "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
-       "kitchen tips",
-       "viral kitchen tips"
-      ]
-     },
-     {
-      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
-      "channel": "Anaya Education Channel",
-      "views": 2502496,
-      "subs": 47700,
-      "ratio": 52.5,
-      "age_days": 464,
-      "seconds": 645,
-      "tags": []
-     },
-     {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212516,
-      "subs": 39600,
-      "ratio": 30.6,
-      "age_days": 560,
-      "seconds": 764,
-      "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
-      ]
-     },
-     {
-      "title": "61 best tips and hacks #kitchentips #quotes #viral #cookinghacks #suvichar #usefultips #trending ",
-      "channel": "Anaya Education Channel",
-      "views": 999198,
-      "subs": 47700,
-      "ratio": 20.9,
-      "age_days": 419,
-      "seconds": 629,
-      "tags": []
-     },
-     {
-      "title": "8 बहुत कम आने वाले किचन के टिप्स / 8 Amazing Kitchen Tips and Tricks In Hindi /Best Kitchen Tips",
-      "channel": "Chhaya Rasoi",
-      "views": 1911769,
-      "subs": 92700,
-      "ratio": 20.6,
-      "age_days": 926,
-      "seconds": 1232,
-      "tags": [
-       "Chhaya Rasoi",
-       "best kitchen tips",
-       "simple kitchen tips",
-       "new kitchen tips",
-       "latest kitchen tips",
-       "11 kitchen tips"
-      ]
-     },
-     {
-      "title": "10 kitchen tips & hacks you should Know!! #cleaningtips ‪@ArtkalaAngan",
-      "channel": "Artkala Angan",
-      "views": 7492537,
-      "subs": 368000,
-      "ratio": 20.4,
-      "age_days": 482,
-      "seconds": 200,
-      "tags": [
-       "artkala",
-       "artkala4u",
-       "artkala angan",
-       "hacks",
-       "tips",
-       "kitchen hacks"
-      ]
-     },
-     {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips and Tricks in Hindi/Best Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 1419966,
-      "subs": 250000,
-      "ratio": 5.7,
-      "age_days": 907,
-      "seconds": 1037,
-      "tags": [
-       "11amazing kitchen tips",
-       "new kitchen tips",
-       "best kitchen tips",
-       "latest kitchen tips",
-       "simple kitchen tips",
-       "unique kitchen tips"
+       "belly fat",
+       "abdominal fat",
+       "ভুরি",
+       "ভুড়ি কমানোর উপায়",
+       "পেট কমানোর উপায়",
+       "ওজন কমানো"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "१० बहुत काम के किचन टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Kitchen Tips | KabitasKitchen",
+      "title": "मधुमेह के रोगियों के लिए सबसे खराब 10 सब्ज़ियां | Worst 10 Vegetables For Diabetics",
+      "channel": "Healthy Hamesha",
+      "views": 11925045,
+      "subs": 10900000,
+      "ratio": 1.1,
+      "age_days": 1342,
+      "seconds": 571,
+      "tags": [
+       "worst vegetables for diabetics",
+       "worst vegetables for diabetes",
+       "dr saleem zaidi"
+      ]
+     },
+     {
+      "title": "होटल जैसा वेज मंचूरियन का सबसे आसान तरीका | Veg Manchurian Recipe | Manchurian Recipe|Kabitaskitchen",
       "channel": "Kabita's Kitchen",
-      "views": 23015248,
+      "views": 6357713,
       "subs": 14600000,
-      "ratio": 1.6,
-      "age_days": 2492,
-      "seconds": 765,
+      "ratio": 0.4,
+      "age_days": 1522,
+      "seconds": 508,
+      "tags": [
+       "होटल जैसा वेज मंचूरियन का सबसे आसान तरीका",
+       "Veg Manchurian Recipe",
+       "veg manchurian recipe",
+       "manchurian recipe",
+       "वेज मंचूरियन रेसिपी",
+       "मंचूरियन बनाने का तरीका"
+      ]
+     },
+     {
+      "title": "Super Tasty, Healthy Chicken Stew | चिकन स्टू रेसिपी | Chicken Stew | Chef Ashok",
+      "channel": "Cooking With Chef Ashok",
+      "views": 3927319,
+      "subs": 4070000,
+      "ratio": 1.0,
+      "age_days": 1770,
+      "seconds": 387,
+      "tags": [
+       "chicken stew",
+       "chicken stew recipe in hindi",
+       "how to make chicken stew",
+       "healthy chicken stew recipe",
+       "tasty chicken stew recipe",
+       "nonveg recipe"
+      ]
+     },
+     {
+      "title": "চিকেন স্ট্যু রেসিপি সুস্বাদু ও সাস্থ্যকর দুই হবে | Chicken stew recipe bangla | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 3403621,
+      "subs": 3970000,
+      "ratio": 0.9,
+      "age_days": 1172,
+      "seconds": 406,
+      "tags": [
+       "chicken stew recipe",
+       "chicken stew recipe in bengali",
+       "chicken recipe",
+       "chicken stew",
+       "how to make chicken stew",
+       "chicken stew recipe bangla"
+      ]
+     },
+     {
+      "title": "যে খাবার প্রচুর খেয়েও মোটা হবেন না। Foods that support weight loss | Sabbir Ahmed",
+      "channel": "Sabbir Ahmed",
+      "views": 2743355,
+      "subs": 1210000,
+      "ratio": 2.3,
+      "age_days": 1120,
+      "seconds": 607,
+      "tags": [
+       "belly fat",
+       "abdominal fat",
+       "ভুরি",
+       "ভুড়ি কমানোর উপায়",
+       "পেট কমানোর উপায়",
+       "ওজন কমানো"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips bangla": {
+   "suggest": [
+    {
+     "phrase": "kitchen tips",
+     "score": 9.08
+    },
+    {
+     "phrase": "kitchen tips and tricks bangla",
+     "score": 2.5
+    },
+    {
+     "phrase": "kitchen tips in bangla",
+     "score": 1.0
+    },
+    {
+     "phrase": "kitchen cleaning tips and tricks bangla",
+     "score": 0.5
+    },
+    {
+     "phrase": "tips bengali",
+     "score": 0.2
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 841,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 98,
+    "recurring_words": [
+     "tips",
+     "kitchen",
+     "tricks",
+     "bengali",
+     "amazing"
+    ],
+    "common_tags": [
+     "kitchen tips",
+     "tips",
+     "tricks",
+     "kitchen hacks",
+     "কিচেন টিপস",
+     "15 kitchen tips",
+     "amazing kitchen tips and tricks",
+     "kitchen tips and tricks"
+    ],
+    "outliers": [
+     {
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 464891,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 872,
+      "seconds": 722,
+      "tags": [
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
+     },
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325163,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1202,
+      "seconds": 1166,
       "tags": [
        "kitchen tips",
-       "kitchen cleaning",
-       "kitchen tips and tricks",
-       "किचन टिप्स इन हिंदी वीडियो",
-       "kitchen cleaning life hacks",
-       "easy kitchen tips"
-      ]
-     },
-     {
-      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 16810946,
-      "subs": 14600000,
-      "ratio": 1.2,
-      "age_days": 2467,
-      "seconds": 674,
-      "tags": [
-       "kitchen tips and tricks",
-       "cooking hacks",
-       "cooking tips by kabita",
-       "kabitaskitchen",
-       "cooking tips",
-       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
-      ]
-     },
-     {
-      "title": "10 kitchen tips & hacks you should Know!! #cleaningtips ‪@ArtkalaAngan",
-      "channel": "Artkala Angan",
-      "views": 7492537,
-      "subs": 368000,
-      "ratio": 20.4,
-      "age_days": 482,
-      "seconds": 200,
-      "tags": [
-       "artkala",
-       "artkala4u",
-       "artkala angan",
-       "hacks",
        "tips",
-       "kitchen hacks"
-      ]
-     },
-     {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2784112,
-      "subs": 18800,
-      "ratio": 148.1,
-      "age_days": 604,
-      "seconds": 289,
-      "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
-       "kitchen tips",
-       "viral kitchen tips"
-      ]
-     },
-     {
-      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
-      "channel": "Masala Kitchen",
-      "views": 2583394,
-      "subs": 8960000,
-      "ratio": 0.3,
-      "age_days": 1077,
-      "seconds": 1022,
-      "tags": [
+       "tricks",
+       "15 Kitchen tips",
        "kitchen hacks",
-       "small kitchen hacks",
-       "top 10 kitchen hacks",
-       "best kitchen hacks",
-       "kitchen hacks and tips",
-       "kitchen hacks and tricks"
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 120195,
+      "subs": 7750,
+      "ratio": 15.5,
+      "age_days": 1217,
+      "seconds": 1338,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526308,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2340,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 196331,
+      "subs": 16500,
+      "ratio": 11.9,
+      "age_days": 1942,
+      "seconds": 490,
+      "tags": [
+       "৫০ টি কিচেন টিপস",
+       "50 clever kitchen tips",
+       "kitchen tips for the home",
+       "50 kitchen tips",
+       "new kitchen tips",
+       "কিচেন টিপস"
+      ]
+     },
+     {
+      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 207173,
+      "subs": 19400,
+      "ratio": 10.7,
+      "age_days": 78,
+      "seconds": 1004,
+      "tags": []
+     },
+     {
+      "title": "স্মার্ট গৃহিণীদের জন্য কিচেন টিপস। নতুন জিনিস দিয়ে ঘরটা মনেরমত সাজিয়ে নিলাম#kitchentips #viralvlog",
+      "channel": "Bangladeshi vlogger mum Ruma",
+      "views": 196487,
+      "subs": 23000,
+      "ratio": 8.5,
+      "age_days": 530,
+      "seconds": 1072,
+      "tags": []
+     },
+     {
+      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 138702,
+      "subs": 19400,
+      "ratio": 7.1,
+      "age_days": 486,
+      "seconds": 871,
+      "tags": []
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "39 Awesome Kitchen Tips and Tricks | Thaitrick",
+      "channel": "Thaitrick",
+      "views": 34649008,
+      "subs": 5140000,
+      "ratio": 6.7,
+      "age_days": 3440,
+      "seconds": 689,
+      "tags": [
+       "thaitrick",
+       "Kitchen Tips and Tricks",
+       "Kitchen",
+       "Kitchen Tips",
+       "Tips and Tricks"
+      ]
+     },
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526308,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2340,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
+      "channel": "MA MASI KITCHEN",
+      "views": 649927,
+      "subs": 421000,
+      "ratio": 1.5,
+      "age_days": 2216,
+      "seconds": 368,
+      "tags": [
+       "কিচেন টিপস",
+       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
+       "kitchen tips and tricks in Bengali",
+       "bengali kitchen tips",
+       "kitchen hacks",
+       "useful kitchen hacks in bengali"
+      ]
+     },
+     {
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 464891,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 872,
+      "seconds": 722,
+      "tags": [
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
+     },
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325163,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1202,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
       ]
      }
     ]
