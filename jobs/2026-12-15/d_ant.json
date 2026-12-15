@@ -1,0 +1,126 @@
+{
+ "title": "The Ant and the Grasshopper 100s",
+ "ratio": "9:16",
+ "length": 100,
+ "kind": "story",
+ "channel": "storybook",
+ "image_type": "2d",
+ "clips_only": false,
+ "outro": true,
+ "notes": "StorySutra story (rule 42), FALLBACK route because the Videosly connector refused (sign-in expired) on 15 Dec 2026: own narrator, publish true. Aesop's 'The Ant and the Grasshopper' (Perry Index 373), public domain, retold (FICTIONAL story, labelled as a fable); new stick-figure characters Anu and Hoppy. Never used before (history.json, the 9-14 Dec stories). Opened 15 Dec 2026: en.wikipedia.org/wiki/The_Ant_and_the_Grasshopper (VERIFIED): 'one of Aesop's Fables, numbered 373 in the Perry Index'; the grasshopper 'has spent the summer singing and dancing', the ant 'worked to store up food for winter'; moral 'the virtues of hard work and planning for the future'. In the older versions the ant refuses; this retelling is kinder (the ant shares a little), which is our own change and is labelled a retelling. Channel check: 48 subscribers, Shorts 42.2 % viewed; story family 1.24x (best family). Learning applied: open loop (will the ant help?) and a reversal of kindness. Growth: SEO phrase 'the ant and the grasshopper story'. Viral: simple everyday moral.",
+ "upload": {
+  "title": "The Ant and the Grasshopper | A Story About Planning Ahead #bedtimestory #aesopfables",
+  "description": "A grasshopper sings all summer while an ant stores food. When winter comes, the ant shares a little and the grasshopper learns to plan ahead. A kinder retelling of Aesop's fable (Perry Index 373). The pictures and voice are AI-generated.\n\n#bedtimestory #aesopfables #antandthegrasshopper #moralstory",
+  "tags": [
+   "story of ant and the grasshopper",
+   "aesop fables the ant and the grasshopper",
+   "bedtime story for kids with moral",
+   "ant and the grasshopper bedtime story",
+   "ant and grasshopper story for kids",
+   "the ant and the grasshopper moral story",
+   "aesop the ant and the grasshopper",
+   "the ant and the grasshopper story"
+  ],
+  "hashtags": [
+   "#bedtimestory",
+   "#aesopfables",
+   "#antandthegrasshopper",
+   "#moralstory"
+  ]
+ },
+ "characters": [
+  {
+   "name": "Anu",
+   "tag": "Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes"
+  },
+  {
+   "name": "Hoppy",
+   "tag": "Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes"
+  }
+ ],
+ "scenes": [
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a sunny green meadow with tall grass and wildflowers, in flat even drawing light. At the left, Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes plays his guitar and dances. Tall blades of grass, a few round flowers and a bright sun. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes strums the guitar. A moment later he hops in a happy dance across the meadow. Then the flowers sway in time The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "One sunny summer, Hoppy the grasshopper sang and danced all day in the green meadow.",
+   "transition": "match_on_action",
+   "solo": "Anu"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a dusty path through the grass, in flat even drawing light. On the right, Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes walks carrying one big golden grain of wheat on her back. One large golden grain drawn like a heavy sack and a small curved path. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes struggles slightly under the heavy grain. A moment later she steps carefully along the path. Then she pauses and wipes her brow The camera drifts slowly to the left. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Anu the ant hurried past, carrying a heavy grain of wheat on her little back.",
+   "transition": "camera_move_bridge",
+   "solo": "Hoppy"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, an over-the-shoulder shot from behind of a grassy slope, in flat even drawing light. At the left, Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes waves his arms cheerfully. At the right, Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes stops and looks back. A round yellow sun and a few tall flowers. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The over-the-shoulder shot holds on that framing. Initially Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes calls out and waves. A moment later Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes turns toward him. Then he points happily at the sun The camera holds steady. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Why work so hard? Hoppy laughed. Come and sing with me! The sun is warm today.",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a small tidy ant hill, in flat even drawing light. In the centre, Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes smiles kindly and shakes her head. A small round ant hill with a tiny door. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes smiles at him. A moment later she lifts the grain a little higher. Then she nods firmly and walks on The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Anu smiled kindly and said, Winter will come. I must store food while I can.",
+   "transition": "match_on_action",
+   "solo": "Hoppy"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a field with an ant hill on one side and a meadow on the other, in flat even drawing light. At the right, Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes carries grains to her nest. At the left, Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes naps under a flower. A neat growing pile of golden grains inside the ant hill and a floppy flower shading the napping grasshopper. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes adds another grain to her pile. A moment later Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes strums sleepily and dozes off. Then the pile of grains grows taller The camera pulls back slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Day after day, Anu carried grains to her cosy nest, while Hoppy played and napped.",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a high-angle shot looking down at a wide field turning white, in flat even drawing light. At the bottom, Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes stands alone hugging his guitar. Falling round snowflakes, bare brown stalks and a pale grey sky. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The high-angle shot holds on that framing. Initially snowflakes begin to fall. A moment later the meadow turns white around him. Then Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes shivers The camera tilts down slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Then the leaves fell, the wind turned cold, and the meadow became white with snow.",
+   "transition": "match_on_action",
+   "solo": "Anu"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a close-up of a small round door in a snowy ant hill, in flat even drawing light. At the side, Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes knocks gently, shivering. A small round door with a tiny knocker and a little snow on top. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The close-up holds on that framing. Initially Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes knocks softly. A moment later his springs droop in the cold. Then he waits hopefully The camera pushes in slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Hoppy shivered, hungry and cold, with nothing to eat. He knocked softly at Anu's door.",
+   "transition": "camera_move_bridge",
+   "solo": "Anu"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a warm little room with a glowing lantern, in flat even drawing light. On the right, Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes opens the door and holds out a small bowl of grains. On the left, Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes stands in the doorway, shivering. A glowing lantern, a small bowl of grains and a tiny stool. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes opens the door with a sigh. A moment later she offers him the small bowl. Then Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes steps in gratefully The camera drifts slowly to the right. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Anu opened the door and sighed. She shared a small warm meal with him.",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a medium shot of a cosy ant hill room, in flat even drawing light. On the left, Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes bows his head thankfully. On the right, Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes smiles gently. A glowing lantern and a pile of golden grains. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The medium shot holds on that framing. Initially Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes bows politely. A moment later Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes smiles and points at the grain pile. Then they sit down together by the lantern The camera holds steady. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Thank you, said Hoppy. Next summer I will gather food first, and sing after work.",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "A simple 2D stick-figure explainer drawing on a clean off-white paper background, thick black marker lines, flat accent colours, hand-drawn and cartoon-like, a wide shot of a spring meadow with new green grass, in flat even drawing light. At the right, Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes carries a grain happily. At the left, Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes carries a grain and his guitar on his back. Fresh green grass, a bright sun and small pink flowers. Plain off-white paper fills the rest of the frame, with a faint soft shadow under every figure and object and a few light pencil texture strokes near the edges. All characters and props stay inside the central area of the frame.",
+   "video_prompt": "The wide shot holds on that framing. Initially Anu, the simple stick figure with a round white head, thick black line limbs, a small orange backpack and two tiny antennae on a headband and two dot eyes and Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes walk side by side carrying grains. A moment later Hoppy, the simple stick figure with a round white head, thick black line limbs, a green cap with two long bouncy springs and a little blue guitar and two dot eyes strums a tune while walking. Then they walk together into the sunshine The camera pulls back slowly. Soft paper rustle, a light pencil-scratch sound and quiet ambient room sound. The figures keep moving gently and smoothly until the very last frame. The whole film keeps the same simple 2D stick-figure marker drawing look on off-white paper.",
+   "narration": "Lesson: work and plan today, so tomorrow is safe. And a little kindness warms any winter."
+  }
+ ],
+ "context": [
+  "the ant and the grasshopper story",
+  "the ant and the grasshopper",
+  "the ant and the grasshopper moral",
+  "ant and grasshopper story for kids",
+  "aesop fables",
+  "aesop fables ant and the grasshopper",
+  "bedtime story for kids",
+  "moral story",
+  "story for kids",
+  "kindness story"
+ ],
+ "series_hashtag": "#bedtimestory",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/s/462806774021/scratchpad/d1215/seo_en.json"
+  ]
+ }
+}
