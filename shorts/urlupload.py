@@ -48,6 +48,13 @@ def remember(entry: dict, path: Path = HISTORY) -> None:
     path.write_text(json.dumps(hist, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def level_sound(src: Path, dst: Path) -> Path:
+    """Every upload gets the narration at a normal level (loudnorm to -14 LUFS, picture untouched): the 15 Dec 2026 Bengali hacks Short came out at -24.9 LUFS, too quiet to hear."""
+    import subprocess
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", str(dst)], check=True)
+    return dst
+
+
 def run(channel: str, url: str, meta: dict, recipe_job: dict | None = None) -> dict:
     import requests
     from . import schedule, upload
@@ -64,7 +71,9 @@ def run(channel: str, url: str, meta: dict, recipe_job: dict | None = None) -> d
             raise ValueError("the downloaded file is too small to be a video")
         if recipe_job:
             from . import recipecard
-            f = recipecard.build(recipe_job, f, Path(tmp) / "finished.mp4")
+            f = recipecard.build(recipe_job, f, Path(tmp) / "finished.mp4")      # also levels the sound
+        else:
+            f = level_sound(f, Path(tmp) / "leveled.mp4")
         slot = schedule.publish_at(meta.get("privacy", "public"), channel)      # the same slot upload() is about to take
         script = SimpleNamespace(title=meta["title"], description=meta["description"], tags=list(meta["tags"]))
         vid = upload.upload(f, script, meta.get("lang", "en"), short=True, description=meta["description"],
