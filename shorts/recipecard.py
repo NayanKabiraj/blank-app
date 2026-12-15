@@ -26,6 +26,8 @@ from pathlib import Path
 
 HOLD = 6.0                 # extra seconds the end card stays on screen after the narration ends
 SANS, SERIF = "Noto Sans Bengali", "Noto Serif Bengali"
+MUSIC_VOLUME = 0.16         # the synthesized tabla under the narration
+HOOK_SECONDS = 2.4         # the opening picture (shorts/hookart.py) stays on screen this long
 CTA_DELAY = 2.5            # the like/share/subscribe box appears after the viewer has seen the recipe card
 CTA = [("রেসিপিটা কাজে লাগলে ", "লাইক", " করুন"),            # (before, action word in gold, after); card["cta"] overrides it
        ("যিনি রাঁধতে ভালোবাসেন, তাঁকে ", "শেয়ার", " করুন"),
@@ -47,30 +49,31 @@ def fast_problems(job: dict) -> list[str]:
     words = (job.get("hook") or {}).get("text", "").split()
     if not 3 <= len(words) <= 5:
         p.append("hook.text must be 3-5 words (the bold on-screen text of the first 2 seconds)")
-    if d and len(d) == len(seg) + 1 and not 30 <= sum(d[:-1]) <= 45:
-        p.append(f"the script lasts {sum(d[:-1]):.1f} s; the fast format is 30-45 s")
+    if d and len(d) == len(seg) + 1 and not 30 <= sum(d[:-1]) <= 80:
+        p.append(f"the script lasts {sum(d[:-1]):.1f} s; the fast format is 30-80 s: long enough to say every ingredient and step")
     for i, sg in enumerate(seg, 1):
         if not sg.get("narration"):
             p.append(f"segment {i}: no narration")
         for c in sg.get("cuts") or []:
             n = c.get("end", 0) - c.get("start", 0)
-            if not 0.8 <= n <= 2.2:
-                p.append(f"segment {i}: a cut of {n:.1f} s (cuts are 1-2 s)")
+            if not 0.8 <= n <= 4.0:
+                p.append(f"segment {i}: a cut of {n:.1f} s (cuts are 1-4 s)")
         if not sg.get("cuts"):
             p.append(f"segment {i}: no cuts")
         elif d and len(d) == len(seg) + 1:       # Videosly spreads a segment evenly over its pictures: the real cut length is length / number of cuts
             real = d[i - 1] / len(sg["cuts"])
-            if not 0.8 <= real <= 2.2:
-                p.append(f"segment {i}: {len(sg['cuts'])} cuts over {d[i - 1]:.1f} s is {real:.1f} s each (cuts are 1-2 s: add or remove a cut)")
+            if not 1.2 <= real <= 4.0:
+                p.append(f"segment {i}: {len(sg['cuts'])} cuts over {d[i - 1]:.1f} s is {real:.1f} s each (cuts are 1.5-4 s: add or remove a cut)")
         for m in sg.get("measure") or []:
             if d and len(d) == len(seg) + 1 and m.get("at", 0.3) + m.get("dur", 1.6) > d[i - 1] + 0.05:
                 p.append(f"segment {i}: measure '{m.get('text', '')}' runs past the end of its {d[i - 1]:.1f} s segment")
     meas = [m for sg in seg for m in sg.get("measure") or []]
-    if len(meas) < 3:
-        p.append("at least 3 on-screen measures (each as 'বাংলা / English', for example '১ কাপ / 1 cup')")
+    need = 1 if job.get("short") == "hacks" else 3          # a hack Short ("short": "hacks") has fewer quantities than a recipe
+    if len(meas) < need:
+        p.append(f"at least {need} on-screen measures (each as 'বাংলা / English', for example '১ কাপ / 1 cup')")
     for m in meas:
         t = m.get("text", "")
-        if "/" not in t or not re.search(r"[0-9\u09e6-\u09ef]", t) or not re.search(r"[A-Za-z]", t):
+        if "/" not in t or not re.search(r"[0-9\u09e6-\u09ef\u00bc\u00bd\u00be]", t) or not re.search(r"[A-Za-z]", t):
             p.append(f"measure '{t}' must be Bengali / English with the number, like '১ কাপ / 1 cup'")
     if "?" not in seg[-1].get("narration", "") and "\u061f" not in seg[-1].get("narration", ""):
         p.append("the last segment's narration must end with a short question for the viewers")
@@ -86,10 +89,10 @@ def fast_problems(job: dict) -> list[str]:
 
 
 def compose(job: dict, ids: list) -> dict:
-    """The videosly_generate_video composition of a fast job: every segment's cuts are slices of the VideoExpress clips (media ids in clip order), clips almost muted."""
+    """The videosly_generate_video composition of a fast job: every segment's cuts are slices of the VideoExpress clips (media ids in clip order), clips muted (volume 0)."""
     segs = []
     for i, sg in enumerate(stages(job), 1):
-        imgs = [{"media": ids[c["clip"] - 1], "start": c["start"], "end": c["end"], "volume": 0.03} for c in sg["cuts"]]
+        imgs = [{"media": ids[c["clip"] - 1], "start": c["start"], "end": c["end"], "volume": 0} for c in sg["cuts"]]
         segs.append({"passage": i, "narration": sg["narration"], "images": imgs})
     segs.append({"passage": len(segs) + 1, "narration": job["end_narration"], "images": []})
     return {"language": "bn", "segments": segs}
@@ -152,7 +155,7 @@ def ass(job: dict, w: int, h: int) -> str:
         for m in sc.get("measure") or []:          # centered quantity, on screen while its step happens
             ma = starts[i] + m.get("at", 0.3)
             ev.append(f"Dialogue: 4,{_ts(ma)},{_ts(min(ma + m.get('dur', 1.6), starts[i] + d[i]))},measure,,0,0,0,,{{\\fad(120,120)}}{_esc(m['text'])}")
-    if (job.get("hook") or {}).get("text"):         # the bold hook of the first 2 seconds
+    if (job.get("hook") or {}).get("text") and (job["hook"].get("art") is False):         # plain text hook; by default the hook is the picture of shorts/hookart.py
         ev.append(f"Dialogue: 5,{_ts(0.0)},{_ts(2.0)},hook,,0,0,0,,{{\\fad(0,200)}}{_esc(job['hook']['text'])}")
     c = job["card"]
     a = starts[-1] + 0.1
@@ -187,10 +190,35 @@ def build(job: dict, src: str | Path, out: str | Path) -> Path:
         card_from = sum(job["durations"][:-1])
         vf = (f"tpad=stop_mode=clone:stop_duration={HOLD},"
               f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.72:t=fill:enable='gte(t,{card_from:.2f})',"
-              f"ass={sub},format=yuv420p")
-        af = f"apad=pad_dur={HOLD},loudnorm=I=-14:TP=-1.5:LRA=11"
-        subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", vf, "-af", af, "-c:v", "libx264", "-preset", "medium", "-crf", "19",
-                               "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{dur + HOLD:.2f}", str(out)])
+              f"ass={sub}")
+        hook = job.get("hook") or {}
+        music = job.get("music") or {}
+        cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(src)]
+        vchain = f"[0:v]{vf}[v0]"
+        vout = "[v0]"
+        nxt = 1
+        if hook.get("text") and hook.get("art") is not False:       # the scroll-stopping opening picture, on from the very first frame
+            from . import hookart
+            png = hookart.render(hook["text"], Path(tmp) / "hook.png", hook.get("label", "সেরা স্বাদে"), hook.get("banner"))
+            hs = float(hook.get("seconds", HOOK_SECONDS))
+            cmd += ["-loop", "1", "-t", f"{hs + 1:.2f}", "-i", str(png)]
+            vchain += f";[{nxt}:v]format=rgba,fade=t=out:st={hs - 0.3:.2f}:d=0.3:alpha=1[h];[v0][h]overlay=0:0:enable='lt(t,{hs:.2f})'[v1]"
+            vout = "[v1]"
+            nxt += 1
+        vchain += f";{vout}format=yuv420p[v]"
+        if music.get("track") in ("tabla", "bengali"):             # a synthesized bed under the narration (shorts/tabla.py), levelled together with it
+            from . import tabla
+            if music["track"] == "bengali":                         # tanpura drone + bansuri (raga Khamaj) + soft kaharwa
+                wav = tabla.make_bengali(Path(tmp) / "bed.wav", dur + HOLD + 1)
+            else:
+                wav = tabla.make(Path(tmp) / "bed.wav", dur + HOLD + 1, float(music.get("bpm", 104)))
+            cmd += ["-i", str(wav)]
+            achain = (f"[0:a]apad=pad_dur={HOLD}[n];[{nxt}:a]lowpass=f=6500,volume={music.get('volume', MUSIC_VOLUME)}[m];"
+                      f"[n][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        else:
+            achain = f"[0:a]apad=pad_dur={HOLD},loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+        subprocess.check_call(cmd + ["-filter_complex", f"{vchain};{achain}", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+                                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{dur + HOLD:.2f}", str(out)])
     return Path(out)
 
 

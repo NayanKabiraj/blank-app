@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import sys
 import tempfile
 from pathlib import Path
@@ -74,6 +75,10 @@ def run(channel: str, url: str, meta: dict, recipe_job: dict | None = None) -> d
             f = recipecard.build(recipe_job, f, Path(tmp) / "finished.mp4")      # also levels the sound
         else:
             f = level_sound(f, Path(tmp) / "leveled.mp4")
+        if os.environ.get("URLUPLOAD_DRY") == "1":          # a check run: build the finished video and report it, upload nothing
+            import subprocess
+            dur = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], text=True).strip()
+            return {"dry_run": True, "built": bool(recipe_job), "duration_s": float(dur), "bytes": f.stat().st_size}
         slot = schedule.publish_at(meta.get("privacy", "public"), channel)      # the same slot upload() is about to take
         script = SimpleNamespace(title=meta["title"], description=meta["description"], tags=list(meta["tags"]))
         vid = upload.upload(f, script, meta.get("lang", "en"), short=True, description=meta["description"],

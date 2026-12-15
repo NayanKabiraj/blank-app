@@ -30,7 +30,7 @@ The owner asked for this on 12 Dec 2026: a second YouTube account, posting Benga
 
 | | StorySutra Cooking Hacks (rule 47) | Rupkothar Rannaghor |
 |---|---|---|
-| Language | Hindi, voice Aurora | **Bengali**, voice `ben-arfa-female` (Arfa, Bengali (IN)) |
+| Language | Hindi, voice Aurora | **Bengali**, voice `Rituparna Ghosh` (owner choice, 15 Dec 2026; was Arfa) |
 | Look | Anime-film watercolour, pastel, Dida (grandmother) in a kitchen | **Warm sunlit semi-realistic painting**, golden light, an outdoor courtyard kitchen, **Maa** (45) and **Minu the cat** |
 | Length | About 75-100 s, 5 hacks | **About 40-55 s: ONE hack per Short, or one quick recipe** |
 | Sound | Village ambience, no music | **No music** (owner, 12 Dec 2026). Only the clips' own cooking and village sounds, kept LOW under the narration (owner, 12 Dec 2026: they were overpowering it): clip volume **0.03**, **no** looping Videosly sound and `soundEffects` false (owner, 14 Dec 2026: at 0.15 and 0.1 the sound still overpowered the narration) |
@@ -105,7 +105,7 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 3. **Clips:** add both jobs to the day's ONE `videoexpress.yml` batch (`clips_only`). QA one frame per clip and remake bad clips with `keep_clips`.
 4. **Assemble in Videosly:**
    - Upload every clip with `videosly_upload_media` from its public `videoexpress-out` raw link.
-   - Settings: `ben-arfa-female`, `whirl` captions at 80, music `none`, look `transition` "soft" and `soundEffects` false, clips at volume 0.03, no looping sound (owner, 14 Dec 2026: the sound overpowered the narration at 0.15/0.1).
+   - Settings: voice `Rituparna Ghosh`, `whirl` captions at 80, Videosly music `none` (the Bengali music bed is added in the build), look `transition` "soft" and `soundEffects` false, clips at volume 0.03, no looping sound (owner, 14 Dec 2026: the sound overpowered the narration at 0.15/0.1).
    - **Recipe Short format (owner, 14 Dec 2026):** the first clip's narration ends with "পুরো রেসিপি আর সব ধাপ জানতে, ভিডিওটা শেষ পর্যন্ত দেখুন।"; every scene carries `overlay` (a head line such as "ধাপ ১: …" and up to 6 lines of that stage's ingredients with quantities, heat and minutes), drawn in a box in the TOP-LEFT corner; the job carries `card` {title, ingredients, steps} in Bengali and `end_narration`; the Videosly composition gets one extra last segment with `end_narration` over the serving clip, where the full recipe card is shown and held 6 s longer; 2.5 s into the card a red box asks for like, share and subscribe, each with a reason ("রেসিপিটা কাজে লাগলে লাইক করুন / যিনি রাঁধতে ভালোবাসেন, তাঁকে শেয়ার করুন / রোজ নতুন রান্না পেতে সাবস্ক্রাইব করুন"; owner, 14 Dec 2026; `card.cta` can change the words). After the Videosly render, copy the scene lengths from `videosly_open_video` into the job's `durations` (scenes + 1) and check with `python -m shorts.recipecard check job.json`.
    - Download the MP4 and check it: `freezedetect` finds no freeze of 0.5 s or more, and the frames show the right step under each line.
 5. **Publish:**
@@ -116,20 +116,22 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
    - Never commit an MP4.
 6. **Record:** add the day's 5 hacks ("same as Hindi <date>") and the recipe to the "Used" table in the run summary.
 
-## 8. FAST FORMAT (owner, 15 Dec 2026; wins over the 65-75 s recipe format above; job `"format": "fast"`, checked by `python3 -m shorts.recipecard check`)
+## 8. FAST FORMAT: the format of EVERY Rupkothar Short from 16 Dec 2026 (owner, 15 Dec 2026; wins over every older format in this file; job `"format": "fast"`, checked by `python3 -m shorts.recipecard check`)
 
-The owner's brief for every Rupkothar Short (the topic always comes from the daily research):
-1. **Length and pacing:** the script is 30-45 s with fast 1-2 s visual cuts and no slow pauses.
-2. **Hook, first 2 seconds:** open at once on a close-up of the finished dish (or the exact cooking problem being solved) with a bold 3-5 word on-screen text (`hook.text`, drawn big for 2 s).
-3. **Measurements on screen:** centered text for every exact measurement as its step happens, bilingual, e.g. "১ কাপ / 1 cup" (`segments[i].measure`: `{text, at, dur}`, at = seconds into the segment).
-4. **Closing question:** the last segment ends as the dish is plated or served, with a short question in the last 2 s to make viewers comment.
-5. **Title and description:** a short, clean bilingual title (Bengali + English) with NO hashtags; every relevant hashtag goes in the description.
-The recipe card with the like/share/subscribe box (owner choice, 15 Dec 2026) still follows the plated shot as the final segment (`end_narration`), and recipe Shorts keep the top-left stage lists only if `overlay` is given.
+What the viewer sees and hears:
+1. **Hook, first 2.4 s:** the scroll-stopper picture of `shorts/hookart.py` on the first frame (so it is also the frame Shorts shows first): a brown label with a flame (`hook.label`, default "সেরা স্বাদে"), the dish name very big in WHITE with a black shadow and edge (`hook.text`, 3-5 words), marigolds and steam, and a red ribbon banner low in the frame (below the captions, so the dish stays visible) with an ENGLISH name (`hook.banner`, e.g. "Hot Bhoger Khichuri"). Under it the first clip is a close-up of the finished dish (or the exact cooking problem).
+2. **Pace:** 55-75 s of script, every segment 5-8 s with 2 cuts of about 3-4 s (a 10 s clip is cut into slices; the owner said 1-2 s cuts were too fast). Nothing is left out: every ingredient is spoken (two segments) and every step is its own segment with its quantity, heat and minutes (owner: "ingredients and cooking process were missing").
+3. **Measurements on screen:** centered bilingual text as each step happens, e.g. "১ কাপ / 1 cup", "৪ মিনিট / 4 min" (`segments[i].measure`: `{text, at, dur}`, seconds into the segment; the check refuses a text that runs past its segment).
+4. **Closing question** in the last cooking segment as the dish is plated ("আপনার বাড়িতে কীভাবে হয়?"), then the last Videosly segment (`end_narration`): "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।" over the recipe card; the card also shows the like/share/subscribe box.
+5. **Sound:** the clips' own sound is muted (volume 0, no extra sounds); the narrator is Rituparna Ghosh; the build adds the synthesized Bengali-style bed `music: {"track": "bengali", "volume": 0.14}` (tanpura drone, bansuri in raga Khamaj, soft kaharwa; `shorts/tabla.py`, no music file is used) and levels everything to -14 LUFS.
+6. **Title and description:** a short, clean bilingual title (Bengali + English) with NO hashtags; every relevant hashtag goes in the description.
 
 How it is made:
-- VideoExpress still makes 10 s clips (`clips_only`, rule 48). The job's `segments` (not `scenes`) are the Videosly segments, each about 4-5 s of narration (at most 12 Bengali words) cut from 2-3 slices of 1-2 s of the clips: `cuts: [{clip, start, end}]`. Make 5-7 clips so every step has its own.
-- `python3 -m shorts.recipecard compose job.json ids.json` prints the `videosly_generate_video` composition (clips at 0.03, nothing else); run `python3 -m shorts.mixcheck` on it.
-- After the render copy the segment lengths from `videosly_open_video` into `durations` (segments + 1), run `recipecard check` (it enforces 30-45 s, the hook, the cuts, the measures, the question, the title and the hashtags in the description), push the job to the daily branch, and publish with `upload-url.yml` (`recipe_job`, `job_ref`) as before. Hack Shorts use the same rules with `format` fast and no recipe card: leave `card` out only if you also drop `recipe_job` (then the Short is a plain upload, levelled to -14 LUFS).
+- VideoExpress makes the 10 s clips (`clips_only`, `publish` false, rule 48): 9 for a recipe (dish, ingredients, 6 steps, serve), 7 for a hack Short (hook, 5 hacks, end). The job's `segments` (not `scenes`) are the Videosly segments: `{narration (at most 16 Bengali words), cuts: [{clip, start, end}], measure}`. Cut slices are 4 s (`0-4`, `4-8`), so a 7 s segment never freezes. Examples: `jobs/rupkotha/fast_khichuri_example.json` (recipe) and `jobs/rupkotha/fast_hacks_example.json` (hacks, `"short": "hacks"`: at least 1 measure, the card lists the 5 hacks).
+- Upload every clip to Videosly, then `python3 -m shorts.recipecard compose job.json ids.json > comp.json` (ids.json: the `lib:` ids in clip order) and `python3 -m shorts.mixcheck comp.json`; `videosly_generate_video` with voice `Rituparna Ghosh`, captions `whirl` at 80, Videosly music `none`, `soundEffects` false, transition `soft`.
+- After the render copy the segment lengths from `videosly_open_video` into `durations` (segments + 1), run `python3 -m shorts.recipecard check job.json` (it enforces 30-80 s, the 3-5 word hook, cut lengths, measures inside their segment, the question, the clean title and hashtags in the description) and fix what it says; push the job to the daily branch.
+- Optional dry run on the runner (fonts, ffmpeg, hook picture): `upload-url.yml` with `dry_run` true builds the finished video and uploads nothing.
+- Publish with `upload-url.yml` (`recipe_job` = the job, `job_ref` = the daily branch) as in section 7, the hack Short first (13:00), the recipe Short second (18:30). Hack Shorts also pass `recipe_job` now, because the build draws the hook, the measures and the card.
 
 ## Used (never repeat)
 | Date | Video | Hack or recipe |

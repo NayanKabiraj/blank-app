@@ -64,7 +64,7 @@ def test_fast_job_passes_and_composes_cuts():
     j = _fast_job()
     assert recipecard.check(j) == []
     c = recipecard.compose(j, ["lib:9"])
-    assert len(c["segments"]) == 4 and c["segments"][0]["images"][1] == {"media": "lib:9", "start": 1.5, "end": 3, "volume": 0.03} and c["segments"][-1]["images"] == []
+    assert len(c["segments"]) == 4 and c["segments"][0]["images"][1] == {"media": "lib:9", "start": 1.5, "end": 3, "volume": 0} and c["segments"][-1]["images"] == []
 
 
 def test_fast_rules_are_enforced():
@@ -74,14 +74,19 @@ def test_fast_rules_are_enforced():
     j["segments"][1]["measure"] = [{"text": "১ কাপ / 1 cup", "at": 29.0, "dur": 3.0}] * 3
     j["hook"] = {"text": "এক দুই তিন চার পাঁচ ছয়"}
     j["segments"][0]["cuts"] = [{"clip": 1, "start": 0, "end": 6}]
+    j["durations"] = [30.0, 50.0, 10.0, 6.0]
+    j["segments"][1]["measure"] = [{"text": "১ কাপ / 1 cup", "at": 49.0, "dur": 3.0}] * 3
     j["segments"][2]["narration"] = "শেষ।"
     j["upload"] = {"title": "Khichuri #recipe", "description": "no tags"}
     p = " | ".join(recipecard.check(j))
-    for k in ("30-45 s", "3-5 words", "cuts are 1-2 s", "question", "no hashtags", "description must carry", "runs past the end"):
+    for k in ("30-80 s", "3-5 words", "cuts are 1-4 s", "question", "no hashtags", "description must carry", "runs past the end"):
         assert k in p, k
 
 
 def test_ass_draws_hook_and_centered_measures():
     from shorts import recipecard
-    a = recipecard.ass(_fast_job(), 1080, 1920)
+    j = _fast_job()
+    assert "hook,,0,0,0," not in recipecard.ass(j, 1080, 1920)      # by default the hook is the picture of shorts/hookart.py
+    j["hook"]["art"] = False
+    a = recipecard.ass(j, 1080, 1920)
     assert "hook,,0,0,0,,{\\fad(0,200)}গরম ভোগের খিচুড়ি!" in a and "measure,,0,0,0," in a and "1 cup dal" in a
