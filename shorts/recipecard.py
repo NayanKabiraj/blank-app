@@ -72,7 +72,7 @@ def fast_problems(job: dict) -> list[str]:
         p.append("at least 3 on-screen measures (each as 'বাংলা / English', for example '১ কাপ / 1 cup')")
     for m in meas:
         t = m.get("text", "")
-        if "/" not in t or not re.search(r"[0-9\u09e6-\u09ef]", t) or not re.search(r"[A-Za-z]", t):
+        if "/" not in t or not re.search(r"[0-9\u09e6-\u09ef\u00bc\u00bd\u00be]", t) or not re.search(r"[A-Za-z]", t):
             p.append(f"measure '{t}' must be Bengali / English with the number, like '১ কাপ / 1 cup'")
     if "?" not in seg[-1].get("narration", "") and "\u061f" not in seg[-1].get("narration", ""):
         p.append("the last segment's narration must end with a short question for the viewers")
