@@ -74,10 +74,12 @@ def test_fast_rules_are_enforced():
     j["segments"][1]["measure"] = [{"text": "১ কাপ / 1 cup", "at": 29.0, "dur": 3.0}] * 3
     j["hook"] = {"text": "এক দুই তিন চার পাঁচ ছয়"}
     j["segments"][0]["cuts"] = [{"clip": 1, "start": 0, "end": 6}]
+    j["durations"] = [30.0, 50.0, 10.0, 6.0]
+    j["segments"][1]["measure"] = [{"text": "১ কাপ / 1 cup", "at": 49.0, "dur": 3.0}] * 3
     j["segments"][2]["narration"] = "শেষ।"
     j["upload"] = {"title": "Khichuri #recipe", "description": "no tags"}
     p = " | ".join(recipecard.check(j))
-    for k in ("30-45 s", "3-5 words", "cuts are 1-2 s", "question", "no hashtags", "description must carry", "runs past the end"):
+    for k in ("30-80 s", "3-5 words", "cuts are 1-4 s", "question", "no hashtags", "description must carry", "runs past the end"):
         assert k in p, k
 
 

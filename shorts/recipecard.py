@@ -26,6 +26,7 @@ from pathlib import Path
 
 HOLD = 6.0                 # extra seconds the end card stays on screen after the narration ends
 SANS, SERIF = "Noto Sans Bengali", "Noto Serif Bengali"
+MUSIC_VOLUME = 0.16         # the synthesized tabla under the narration
 HOOK_SECONDS = 2.4         # the opening picture (shorts/hookart.py) stays on screen this long
 CTA_DELAY = 2.5            # the like/share/subscribe box appears after the viewer has seen the recipe card
 CTA = [("রেসিপিটা কাজে লাগলে ", "লাইক", " করুন"),            # (before, action word in gold, after); card["cta"] overrides it
@@ -48,21 +49,21 @@ def fast_problems(job: dict) -> list[str]:
     words = (job.get("hook") or {}).get("text", "").split()
     if not 3 <= len(words) <= 5:
         p.append("hook.text must be 3-5 words (the bold on-screen text of the first 2 seconds)")
-    if d and len(d) == len(seg) + 1 and not 30 <= sum(d[:-1]) <= 45:
-        p.append(f"the script lasts {sum(d[:-1]):.1f} s; the fast format is 30-45 s")
+    if d and len(d) == len(seg) + 1 and not 30 <= sum(d[:-1]) <= 80:
+        p.append(f"the script lasts {sum(d[:-1]):.1f} s; the fast format is 30-80 s: long enough to say every ingredient and step")
     for i, sg in enumerate(seg, 1):
         if not sg.get("narration"):
             p.append(f"segment {i}: no narration")
         for c in sg.get("cuts") or []:
             n = c.get("end", 0) - c.get("start", 0)
-            if not 0.8 <= n <= 2.2:
-                p.append(f"segment {i}: a cut of {n:.1f} s (cuts are 1-2 s)")
+            if not 0.8 <= n <= 4.0:
+                p.append(f"segment {i}: a cut of {n:.1f} s (cuts are 1-4 s)")
         if not sg.get("cuts"):
             p.append(f"segment {i}: no cuts")
         elif d and len(d) == len(seg) + 1:       # Videosly spreads a segment evenly over its pictures: the real cut length is length / number of cuts
             real = d[i - 1] / len(sg["cuts"])
-            if not 0.8 <= real <= 2.2:
-                p.append(f"segment {i}: {len(sg['cuts'])} cuts over {d[i - 1]:.1f} s is {real:.1f} s each (cuts are 1-2 s: add or remove a cut)")
+            if not 1.2 <= real <= 4.0:
+                p.append(f"segment {i}: {len(sg['cuts'])} cuts over {d[i - 1]:.1f} s is {real:.1f} s each (cuts are 1.5-4 s: add or remove a cut)")
         for m in sg.get("measure") or []:
             if d and len(d) == len(seg) + 1 and m.get("at", 0.3) + m.get("dur", 1.6) > d[i - 1] + 0.05:
                 p.append(f"segment {i}: measure '{m.get('text', '')}' runs past the end of its {d[i - 1]:.1f} s segment")
@@ -189,18 +190,30 @@ def build(job: dict, src: str | Path, out: str | Path) -> Path:
         vf = (f"tpad=stop_mode=clone:stop_duration={HOLD},"
               f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.72:t=fill:enable='gte(t,{card_from:.2f})',"
               f"ass={sub}")
-        af = f"apad=pad_dur={HOLD},loudnorm=I=-14:TP=-1.5:LRA=11"
         hook = job.get("hook") or {}
+        music = job.get("music") or {}
         cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(src)]
+        vchain = f"[0:v]{vf}[v0]"
+        vout = "[v0]"
+        nxt = 1
         if hook.get("text") and hook.get("art") is not False:       # the scroll-stopping opening picture, on from the very first frame
             from . import hookart
             png = hookart.render(hook["text"], Path(tmp) / "hook.png", hook.get("label", "সেরা স্বাদে"), hook.get("banner"))
             hs = float(hook.get("seconds", HOOK_SECONDS))
-            cmd += ["-loop", "1", "-t", f"{hs + 1:.2f}", "-i", str(png), "-filter_complex",
-                    f"[0:v]{vf}[v0];[1:v]format=rgba,fade=t=out:st={hs - 0.3:.2f}:d=0.3:alpha=1[h];[v0][h]overlay=0:0:enable='lt(t,{hs:.2f})',format=yuv420p[v]", "-map", "[v]", "-map", "0:a"]
+            cmd += ["-loop", "1", "-t", f"{hs + 1:.2f}", "-i", str(png)]
+            vchain += f";[{nxt}:v]format=rgba,fade=t=out:st={hs - 0.3:.2f}:d=0.3:alpha=1[h];[v0][h]overlay=0:0:enable='lt(t,{hs:.2f})'[v1]"
+            vout = "[v1]"
+            nxt += 1
+        vchain += f";{vout}format=yuv420p[v]"
+        if music.get("track") == "tabla":                           # a synthesized tabla loop under the narration (shorts/tabla.py), levelled together with it
+            from . import tabla
+            wav = tabla.make(Path(tmp) / "tabla.wav", dur + HOLD + 1, float(music.get("bpm", 104)))
+            cmd += ["-i", str(wav)]
+            achain = (f"[0:a]apad=pad_dur={HOLD}[n];[{nxt}:a]volume={music.get('volume', MUSIC_VOLUME)}[m];"
+                      f"[n][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         else:
-            cmd += ["-vf", vf + ",format=yuv420p"]
-        subprocess.check_call(cmd + ["-af", af, "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+            achain = f"[0:a]apad=pad_dur={HOLD},loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+        subprocess.check_call(cmd + ["-filter_complex", f"{vchain};{achain}", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
                                      "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{dur + HOLD:.2f}", str(out)])
     return Path(out)
 
