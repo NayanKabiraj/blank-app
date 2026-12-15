@@ -26,6 +26,7 @@ from pathlib import Path
 
 HOLD = 6.0                 # extra seconds the end card stays on screen after the narration ends
 SANS, SERIF = "Noto Sans Bengali", "Noto Serif Bengali"
+HOOK_SECONDS = 2.4         # the opening picture (shorts/hookart.py) stays on screen this long
 CTA_DELAY = 2.5            # the like/share/subscribe box appears after the viewer has seen the recipe card
 CTA = [("রেসিপিটা কাজে লাগলে ", "লাইক", " করুন"),            # (before, action word in gold, after); card["cta"] overrides it
        ("যিনি রাঁধতে ভালোবাসেন, তাঁকে ", "শেয়ার", " করুন"),
@@ -152,7 +153,7 @@ def ass(job: dict, w: int, h: int) -> str:
         for m in sc.get("measure") or []:          # centered quantity, on screen while its step happens
             ma = starts[i] + m.get("at", 0.3)
             ev.append(f"Dialogue: 4,{_ts(ma)},{_ts(min(ma + m.get('dur', 1.6), starts[i] + d[i]))},measure,,0,0,0,,{{\\fad(120,120)}}{_esc(m['text'])}")
-    if (job.get("hook") or {}).get("text"):         # the bold hook of the first 2 seconds
+    if (job.get("hook") or {}).get("text") and (job["hook"].get("art") is False):         # plain text hook; by default the hook is the picture of shorts/hookart.py
         ev.append(f"Dialogue: 5,{_ts(0.0)},{_ts(2.0)},hook,,0,0,0,,{{\\fad(0,200)}}{_esc(job['hook']['text'])}")
     c = job["card"]
     a = starts[-1] + 0.1
@@ -187,10 +188,20 @@ def build(job: dict, src: str | Path, out: str | Path) -> Path:
         card_from = sum(job["durations"][:-1])
         vf = (f"tpad=stop_mode=clone:stop_duration={HOLD},"
               f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.72:t=fill:enable='gte(t,{card_from:.2f})',"
-              f"ass={sub},format=yuv420p")
+              f"ass={sub}")
         af = f"apad=pad_dur={HOLD},loudnorm=I=-14:TP=-1.5:LRA=11"
-        subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", vf, "-af", af, "-c:v", "libx264", "-preset", "medium", "-crf", "19",
-                               "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{dur + HOLD:.2f}", str(out)])
+        hook = job.get("hook") or {}
+        cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(src)]
+        if hook.get("text") and hook.get("art") is not False:       # the scroll-stopping opening picture, on from the very first frame
+            from . import hookart
+            png = hookart.render(hook["text"], Path(tmp) / "hook.png", hook.get("label", "সেরা স্বাদে"), hook.get("banner"))
+            hs = float(hook.get("seconds", HOOK_SECONDS))
+            cmd += ["-loop", "1", "-t", f"{hs + 1:.2f}", "-i", str(png), "-filter_complex",
+                    f"[0:v]{vf}[v0];[1:v]format=rgba,fade=t=out:st={hs - 0.3:.2f}:d=0.3:alpha=1[h];[v0][h]overlay=0:0:enable='lt(t,{hs:.2f})',format=yuv420p[v]", "-map", "[v]", "-map", "0:a"]
+        else:
+            cmd += ["-vf", vf + ",format=yuv420p"]
+        subprocess.check_call(cmd + ["-af", af, "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+                                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{dur + HOLD:.2f}", str(out)])
     return Path(out)
 
 

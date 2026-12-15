@@ -83,5 +83,8 @@ def test_fast_rules_are_enforced():
 
 def test_ass_draws_hook_and_centered_measures():
     from shorts import recipecard
-    a = recipecard.ass(_fast_job(), 1080, 1920)
+    j = _fast_job()
+    assert "hook,,0,0,0," not in recipecard.ass(j, 1080, 1920)      # by default the hook is the picture of shorts/hookart.py
+    j["hook"]["art"] = False
+    a = recipecard.ass(j, 1080, 1920)
     assert "hook,,0,0,0,,{\\fad(0,200)}গরম ভোগের খিচুড়ি!" in a and "measure,,0,0,0," in a and "1 cup dal" in a

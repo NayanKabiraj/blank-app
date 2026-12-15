@@ -120,7 +120,7 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 
 The owner's brief for every Rupkothar Short (the topic always comes from the daily research):
 1. **Length and pacing:** the script is 30-45 s with fast 1-2 s visual cuts and no slow pauses.
-2. **Hook, first 2 seconds:** open at once on a close-up of the finished dish (or the exact cooking problem being solved) with a bold 3-5 word on-screen text (`hook.text`, drawn big for 2 s).
+2. **Hook, first 2 seconds:** open at once on a close-up of the finished dish (or the exact cooking problem being solved) with a bold 3-5 word on-screen text (`hook.text`, drawn big for 2 s). The hook is the scroll-stopper picture of `shorts/hookart.py` (owner, 15 Dec 2026, from his screenshot): a brown label with a flame (`hook.label`, default "সেরা স্বাদে"), the dish name huge in glossy gold with an orange outline, marigolds and steam, and a red ribbon banner with the name in white (`hook.banner`, default the same text). It is on from the very first frame for 2.4 s, so it is also the first frame Shorts shows. `hook.art: false` falls back to plain text.
 3. **Measurements on screen:** centered text for every exact measurement as its step happens, bilingual, e.g. "১ কাপ / 1 cup" (`segments[i].measure`: `{text, at, dur}`, at = seconds into the segment).
 4. **Closing question:** the last segment ends as the dish is plated or served, with a short question in the last 2 s to make viewers comment.
 5. **Title and description:** a short, clean bilingual title (Bengali + English) with NO hashtags; every relevant hashtag goes in the description.
