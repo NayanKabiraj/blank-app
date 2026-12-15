@@ -96,22 +96,12 @@ def render(text: str, out: str | Path, label: str = "সেরা স্বা�
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
     for ln, x, y in ys:
-        sd.text((x + 4, y + 8), ln, font=f, fill=(255, 255, 255, 255), stroke_width=40, stroke_fill=(255, 255, 255, 255))      # owner, 15 Dec 2026: the shadow of the title is white
-    img.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(6)))
+        sd.text((x + 8, y + 16), ln, font=f, fill=(0, 0, 0, 230), stroke_width=34, stroke_fill=(0, 0, 0, 230))      # owner, 15 Dec 2026: white title, black shadow
+    img.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(9)))
     d = ImageDraw.Draw(img)
     for ln, x, y in ys:
-        d.text((x, y), ln, font=f, fill=(90, 30, 0, 255), stroke_width=30, stroke_fill=(90, 30, 0, 255))
-        d.text((x, y), ln, font=f, fill=(238, 118, 14, 255), stroke_width=21, stroke_fill=(238, 118, 14, 255))
-        d.text((x, y), ln, font=f, fill=(247, 196, 52, 255), stroke_width=8, stroke_fill=(247, 196, 52, 255))
-    grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    gd = ImageDraw.Draw(grad)
-    y0, y1 = top, top + block_h
-    for yy in range(max(0, y0 - 20), min(H, y1 + 40)):
-        t = min(1.0, max(0.0, (yy - y0) / max(1, block_h)))
-        gd.line([(0, yy), (W, yy)], fill=(250, int(200 - 62 * t), int(20 - 20 * t), 255))      # owner, 15 Dec 2026: a darker shade of yellow
-    fill = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    fill.paste(grad, (0, 0), mask)
-    img.alpha_composite(fill)
+        d.text((x, y), ln, font=f, fill=(0, 0, 0, 255), stroke_width=26, stroke_fill=(0, 0, 0, 255))
+        d.text((x, y), ln, font=f, fill=(255, 255, 255, 255))
     # a soft highlight on the upper edge of the letters
     hi = Image.new("L", (W, H), 0)
     ImageDraw.Draw(hi).text((0, -6), "", font=f)

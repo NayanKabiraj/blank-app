@@ -205,11 +205,14 @@ def build(job: dict, src: str | Path, out: str | Path) -> Path:
             vout = "[v1]"
             nxt += 1
         vchain += f";{vout}format=yuv420p[v]"
-        if music.get("track") == "tabla":                           # a synthesized tabla loop under the narration (shorts/tabla.py), levelled together with it
+        if music.get("track") in ("tabla", "bengali"):             # a synthesized bed under the narration (shorts/tabla.py), levelled together with it
             from . import tabla
-            wav = tabla.make(Path(tmp) / "tabla.wav", dur + HOLD + 1, float(music.get("bpm", 104)))
+            if music["track"] == "bengali":                         # tanpura drone + bansuri (raga Khamaj) + soft kaharwa
+                wav = tabla.make_bengali(Path(tmp) / "bed.wav", dur + HOLD + 1)
+            else:
+                wav = tabla.make(Path(tmp) / "bed.wav", dur + HOLD + 1, float(music.get("bpm", 104)))
             cmd += ["-i", str(wav)]
-            achain = (f"[0:a]apad=pad_dur={HOLD}[n];[{nxt}:a]volume={music.get('volume', MUSIC_VOLUME)}[m];"
+            achain = (f"[0:a]apad=pad_dur={HOLD}[n];[{nxt}:a]lowpass=f=6500,volume={music.get('volume', MUSIC_VOLUME)}[m];"
                       f"[n][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         else:
             achain = f"[0:a]apad=pad_dur={HOLD},loudnorm=I=-14:TP=-1.5:LRA=11[a]"
