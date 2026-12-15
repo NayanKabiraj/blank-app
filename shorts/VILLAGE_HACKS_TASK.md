@@ -55,12 +55,12 @@ Write each hack's `notes` entry as: hack, why, what it saves, two sources with s
 3. Check one frame per clip from branch `videoexpress-out`. Remake bad clips with `keep_clips`.
 4. Assemble in Videosly:
    - `videosly_find_media` (source videoexpress, query "hand-drawn") so the clips can be used
-   - `videosly_generate_video` with language `hi`, one segment per clip (`{media: "ve:<id>", volume: 0.6}` so the clips' own fire, kitchen and bird sounds stay under the voice), and NO closing-line segment (the owner cut it as repetitive on 11 Dec 2026; the 10th clip's ask for the next hack topic is the ending)
+   - `videosly_generate_video` with language `hi`, one segment per clip (`{media: "lib:<id>", volume: 0.05}`: the clips' own fire, pan and bird sounds stay far under the voice; owner, 15 Dec 2026: at 0.6 they covered the narration), and NO closing-line segment (the owner cut it as repetitive on 11 Dec 2026; the 10th clip's ask for the next hack topic is the ending)
    - look: voice `Aurora` (Hindi, warm female), captions `whirl` at 80, **music `none`**. The background is village ambience, like the Village Kitchen videos (owner, 11 Dec 2026). Give every segment one looping Videosly sound that matches its picture:
      - outdoor village: `night-crickets` (crickets) or `forest-morning` (birds)
      - courtyard in the sun: `garden-day`
      - at the clay stove: `fire-crackle`
-     - volume: 0.4-0.6 under the voice
+     - volume: 0.08-0.12 (ALWAYS set it, the default is loud), at most two sounds per segment; `python3 -m shorts.mixcheck comp.json` must say MIX OK before `videosly_generate_video`
 5. Post (pre-approved for the daily run). From 12 Dec 2026 post with no `scheduledAt` and privacy private, then set YouTube's own scheduled release with `video-meta.yml` (`publishAt`), as `shorts/videoexpress/STICK_VIDEOSLY.md` section 4 says:
    - `videosly_post_video` to StorySutra with `aiGenerated` true, at a free release slot
    - then add the video to the playlist **CookingHacks** (`shorts/playlist.py`, which needs the StorySutra "manage" permission; until then the owner adds it by hand)
