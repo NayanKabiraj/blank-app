@@ -50,8 +50,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -q -r shorts/requirements.txt
-      - name: Fonts and ffmpeg for the recipe card
-        if: ${{ inputs.recipe_job != '' }}
+      - name: ffmpeg (levels the sound) and fonts for the recipe card
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
       - name: Upload
         run: |
