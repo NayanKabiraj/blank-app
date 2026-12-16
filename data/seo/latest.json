@@ -1,1553 +1,1236 @@
 {
- "generated": "2026-12-15T00:15:04+00:00",
+ "generated": "2026-12-16T00:09:58+00:00",
  "queries": {
-  "bhoger khichuri recipe bangla": {
+  "goose that laid the golden eggs story": {
    "suggest": [
     {
-     "phrase": "niramish khichuri recipe bengali",
-     "score": 8.85
+     "phrase": "goose that laid the golden eggs",
+     "score": 11.84
     },
     {
-     "phrase": "bhoger khichuri recipe banglar rannaghor",
-     "score": 7.5
+     "phrase": "goose that laid the golden egg story",
+     "score": 10.28
     },
     {
-     "phrase": "khichuri recipe bengali",
-     "score": 7.23
+     "phrase": "goose that laid golden eggs story in hindi",
+     "score": 6.5
     },
     {
-     "phrase": "bhoger khichuri bengali recipe",
-     "score": 3.0
+     "phrase": "the goose that laid golden eggs story in telugu",
+     "score": 3.42
     },
     {
-     "phrase": "niramish khichuri",
+     "phrase": "the goose that laid the golden egg animated story",
+     "score": 2.62
+    },
+    {
+     "phrase": "the goose that laid golden eggs story in tamil",
      "score": 2.53
     },
     {
-     "phrase": "khichuri recipe",
-     "score": 1.88
+     "phrase": "the goose that laid the golden eggs story",
+     "score": 2.31
     },
     {
-     "phrase": "bhuna khichuri recipe",
-     "score": 0.17
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 507,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 98,
-    "recurring_words": [
-     "khichuri",
-     "recipe",
-     "bhoger",
-     "bengali",
-     "khichdi",
-     "bhog"
-    ],
-    "common_tags": [
-     "bhoger khichuri recipe",
-     "bengali khichuri recipe",
-     "khichuri recipe",
-     "bhoger khichuri",
-     "khichuri recipe in bengali",
-     "khichuri",
-     "bengali recipes",
-     "bengali bhoger khichuri recipe"
-    ],
-    "outliers": [
-     {
-      "title": "ভোগের খিচুড়ি রেসিপি| Bhoger Khichuri Recipe in Bengali| Bengali Khichri",
-      "channel": "DIGITONG COUPLE",
-      "views": 171281,
-      "subs": 2520,
-      "ratio": 68.0,
-      "age_days": 1311,
-      "seconds": 838,
-      "tags": [
-       "#bhoger khichuri",
-       "#bhoger khichuri recipe",
-       "#pujor bhog",
-       "#bengali khichuri recipe",
-       "#khichuri recipe video",
-       "#voger khichuri"
-      ]
-     },
-     {
-      "title": "ভোগের খিচুড়ি রেসিপি || অমৃত স্বাদের ভোগের খিচুড়ি কিভাবে করবেন থাকল সমস্ত টিপস || Bhoger Khichuri ",
-      "channel": "Basanti Rannaghar",
-      "views": 426357,
-      "subs": 8800,
-      "ratio": 48.4,
-      "age_days": 437,
-      "seconds": 782,
-      "tags": [
-       "bhoger khichuri recipe",
-       "bhoger Niramish khichuri recipe",
-       "bhoger khichuri ranna",
-       "bhoger Niramish Recipe",
-       "bhog recipe in Bengali",
-       "bhog recipe in hindi"
-      ]
-     },
-     {
-      "title": "Durgapuja Bhog Wali Khichdi Recipe | Bengali Bhoger Khichuri Recipe | Bengali Moong Dal Khichdi",
-      "channel": "Tulika's",
-      "views": 2501655,
-      "subs": 78400,
-      "ratio": 31.9,
-      "age_days": 3366,
-      "seconds": 377,
-      "tags": [
-       "durgapuja bhog ki khichdi recipe",
-       "bengali bhoger khichuri recipe",
-       "bengali bhoger khichudi recipe",
-       "bengali moong dal khichdi recipe",
-       "durgapuja pandal bhog ki khichdi recipe",
-       "traditional bengali bhoger khichuri recipe"
-      ]
-     },
-     {
-      "title": "ভোগের খিচুড়ি|অপূর্ব স্বাদের ভোগের খিচুড়ি রেসিপি|Bhoger khichuri recipe in bengali| khichuri recipe",
-      "channel": "SuperTastyRecipes",
-      "views": 27756,
-      "subs": 5570,
-      "ratio": 5.0,
-      "age_days": 1180,
-      "seconds": 355,
-      "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri",
-       "khichuri recipe in bengali"
-      ]
-     },
-     {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10696112,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1198,
-      "seconds": 485,
-      "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
-      ]
-     },
-     {
-      "title": "ভোগের খিচুড়ি | Bengali Niramish Bhoger Khichuri Recipe | Authentic Bhoger Khichuri | Pujor Bhog",
-      "channel": "Simple and Sizzling Recipes",
-      "views": 2167669,
-      "subs": 856000,
-      "ratio": 2.5,
-      "age_days": 3423,
-      "seconds": 376,
-      "tags": [
-       "bengali recipes",
-       "bengali recipes in bangla",
-       "bhoger khichuri recipe",
-       "bhoger khichuri recipe in bangla",
-       "bhoger khichuri recipe video",
-       "bengali khichuri recipe"
-      ]
-     },
-     {
-      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
-      "channel": "Bong Eats",
-      "views": 3639020,
-      "subs": 1650000,
-      "ratio": 2.2,
-      "age_days": 3448,
-      "seconds": 414,
-      "tags": [
-       "atop chaler",
-       "gobindo bhog chaler",
-       "kichuri",
-       "khicuri",
-       "bhoger khichuri",
-       "easy khichdi"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10696112,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1198,
-      "seconds": 485,
-      "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
-      ]
-     },
-     {
-      "title": "শীতের সবজি দিয়ে নিরামিষ খিচুড়ি অসাধারণ স্বাদের | vegetable khichdi recipe bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 5326837,
-      "subs": 3970000,
-      "ratio": 1.3,
-      "age_days": 1036,
-      "seconds": 571,
-      "tags": [
-       "khichuri recipe in bengali",
-       "bengali khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri",
-       "bengali style khichdi",
-       "khichdi recipe"
-      ]
-     },
-     {
-      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
-      "channel": "Bong Eats",
-      "views": 3639020,
-      "subs": 1650000,
-      "ratio": 2.2,
-      "age_days": 3448,
-      "seconds": 414,
-      "tags": [
-       "atop chaler",
-       "gobindo bhog chaler",
-       "kichuri",
-       "khicuri",
-       "bhoger khichuri",
-       "easy khichdi"
-      ]
-     },
-     {
-      "title": "Durgapuja Bhog Wali Khichdi Recipe | Bengali Bhoger Khichuri Recipe | Bengali Moong Dal Khichdi",
-      "channel": "Tulika's",
-      "views": 2501655,
-      "subs": 78400,
-      "ratio": 31.9,
-      "age_days": 3366,
-      "seconds": 377,
-      "tags": [
-       "durgapuja bhog ki khichdi recipe",
-       "bengali bhoger khichuri recipe",
-       "bengali bhoger khichudi recipe",
-       "bengali moong dal khichdi recipe",
-       "durgapuja pandal bhog ki khichdi recipe",
-       "traditional bengali bhoger khichuri recipe"
-      ]
-     },
-     {
-      "title": "ভোগের খিচুড়ি | Bengali Niramish Bhoger Khichuri Recipe | Authentic Bhoger Khichuri | Pujor Bhog",
-      "channel": "Simple and Sizzling Recipes",
-      "views": 2167669,
-      "subs": 856000,
-      "ratio": 2.5,
-      "age_days": 3423,
-      "seconds": 376,
-      "tags": [
-       "bengali recipes",
-       "bengali recipes in bangla",
-       "bhoger khichuri recipe",
-       "bhoger khichuri recipe in bangla",
-       "bhoger khichuri recipe video",
-       "bengali khichuri recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "moong dal khichuri recipe bengali": {
-   "suggest": [
-    {
-     "phrase": "mug daler khichuri",
-     "score": 17.25
+     "phrase": "the goose that laid golden eggs story in english",
+     "score": 2.0
     },
     {
-     "phrase": "niramish khichuri recipe bengali",
-     "score": 5.42
+     "phrase": "the goose that laid the golden egg completing story",
+     "score": 1.68
     },
     {
-     "phrase": "khichuri recipe bengali",
-     "score": 4.0
+     "phrase": "the goose that laid the golden egg short story",
+     "score": 1.58
     },
     {
-     "phrase": "khichuri recipe",
-     "score": 0.67
-    },
-    {
-     "phrase": "moong dal vuna khichuri recipe bengali",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 409,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 85,
-    "recurring_words": [
-     "khichuri",
-     "recipe",
-     "bengali",
-     "bhuna",
-     "daler",
-     "moong"
-    ],
-    "common_tags": [
-     "khichuri recipe",
-     "recipes",
-     "moong dal khichdi",
-     "ভুনা খিচুড়ি রেসিপি",
-     "bhoger khichuri",
-     "bengali khichuri recipe",
-     "khichuri recipe in bengali",
-     "khichuri"
-    ],
-    "outliers": [
-     {
-      "title": "পোলাওয়ের চাল ও মুগ ডালের ঝরঝরে ভুনা খিচুড়ি | Mug Daler Bhuna Kichuri Recipe Bengali",
-      "channel": "প্রতিদিনের হেঁশেলঘর (Everydays Kitchen)",
-      "views": 99708,
-      "subs": 12400,
-      "ratio": 8.0,
-      "age_days": 1482,
-      "seconds": 384,
-      "tags": [
-       "ভুনা খিচুড়ি রেসিপি",
-       "Vuna Khichuri",
-       "Vuna Khichuri Recipe",
-       "Vuna Khichuri Ranna",
-       "Vuna Khichuri Recipe Bengali Restaurant Style",
-       "Bhuna Khichuri"
-      ]
-     },
-     {
-      "title": "Moong Dal khichuri |মুগ ডাল দিয়ে পোলাও /সাদা খিচুড়ি রেসিপি | Vuna khichuri | Instant khichuri Recipe",
-      "channel": "Mukta khan star",
-      "views": 71826,
-      "subs": 13900,
-      "ratio": 5.2,
-      "age_days": 2732,
-      "seconds": 302,
-      "tags": [
-       "yellow moong dal pulao recipe",
-       "moong dal pulao",
-       "pulao",
-       "polao recipe",
-       "recipe",
-       "moong dal pulao recipe"
-      ]
-     },
-     {
-      "title": "মুগ ডালের ভূনা খিচুড়ী || অল্প সময়ে মুগ ডাল দিয়ে শীতকালে ভূনা খিচুড়ি রান্না করুন || Khichuri",
-      "channel": "Jesi Kitchen",
-      "views": 28180,
-      "subs": 6220,
-      "ratio": 4.5,
-      "age_days": 1491,
-      "seconds": 552,
-      "tags": []
-     },
-     {
-      "title": "মুগ ডালের ভুনা খিচুড়ি রেসিপি.ইফতারিতে জটফট বানিয়ে নিতে পারবেন.mug daler Bhuna khicuri recipe.",
-      "channel": "Cooking gallery & Travel vlog ",
-      "views": 44587,
-      "subs": 11800,
-      "ratio": 3.8,
-      "age_days": 2050,
-      "seconds": 552,
-      "tags": [
-       "মুগ ডালের ভুনা খিচুড়ি রেসিপি.ইফতারিতে জটফট বানিয়ে নিতে পারবেন.mug daler Bhuna khicuri recipe",
-       "ডাল ভুনা রেসিপি",
-       "ভুনা খিচুড়ি",
-       "ভুনা খিচুড়ি রেসিপি",
-       "#bhunakhicurirecipe",
-       "#bhunakhicurirecipebangla"
-      ]
-     },
-     {
-      "title": "হাকিম বাবুর্চির ঈদ স্পেশাল মুগ ডালের ঝরঝরা ভুনা খিচুড়ি রেসিপি",
-      "channel": "Nepa Cooking House",
-      "views": 1338689,
-      "subs": 366000,
-      "ratio": 3.7,
-      "age_days": 2697,
-      "seconds": 817,
-      "tags": [
-       "রান্না",
-       "রেসিপি",
-       "cooking",
-       "recipes",
-       "nepa",
-       "house"
-      ]
-     },
-     {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10696115,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1198,
-      "seconds": 485,
-      "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
-      ]
-     },
-     {
-      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
-      "channel": "Bong Eats",
-      "views": 3639019,
-      "subs": 1650000,
-      "ratio": 2.2,
-      "age_days": 3448,
-      "seconds": 414,
-      "tags": [
-       "atop chaler",
-       "gobindo bhog chaler",
-       "kichuri",
-       "khicuri",
-       "bhoger khichuri",
-       "easy khichdi"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10696115,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1198,
-      "seconds": 485,
-      "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
-      ]
-     },
-     {
-      "title": "শীতের সবজি দিয়ে নিরামিষ খিচুড়ি অসাধারণ স্বাদের | vegetable khichdi recipe bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 5326837,
-      "subs": 3970000,
-      "ratio": 1.3,
-      "age_days": 1036,
-      "seconds": 571,
-      "tags": [
-       "khichuri recipe in bengali",
-       "bengali khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri",
-       "bengali style khichdi",
-       "khichdi recipe"
-      ]
-     },
-     {
-      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
-      "channel": "Bong Eats",
-      "views": 3639019,
-      "subs": 1650000,
-      "ratio": 2.2,
-      "age_days": 3448,
-      "seconds": 414,
-      "tags": [
-       "atop chaler",
-       "gobindo bhog chaler",
-       "kichuri",
-       "khicuri",
-       "bhoger khichuri",
-       "easy khichdi"
-      ]
-     },
-     {
-      "title": "হাকিম বাবুর্চির ঈদ স্পেশাল মুগ ডালের ঝরঝরা ভুনা খিচুড়ি রেসিপি",
-      "channel": "Nepa Cooking House",
-      "views": 1338689,
-      "subs": 366000,
-      "ratio": 3.7,
-      "age_days": 2697,
-      "seconds": 817,
-      "tags": [
-       "রান্না",
-       "রেসিপি",
-       "cooking",
-       "recipes",
-       "nepa",
-       "house"
-      ]
-     },
-     {
-      "title": "বৃষ্টির দিনে খুব সহজে এইভাবে খিচুড়ি তৈরি করে নিন | Khichuri Recipe In Bengali | Shampa's Kitchen",
-      "channel": "Shampa's Kitchen",
-      "views": 594353,
-      "subs": 1270000,
-      "ratio": 0.5,
-      "age_days": 1576,
-      "seconds": 266,
-      "tags": [
-       "khichuri",
-       "khichdi",
-       "bengali recipe",
-       "khichuri recipe",
-       "khichdi recipe",
-       "bengali khichdi"
-      ]
-     }
-    ]
-   }
-  },
-  "niramish khichuri recipe": {
-   "suggest": [
-    {
-     "phrase": "niramish khichuri",
-     "score": 9.54
-    },
-    {
-     "phrase": "niramish khichuri recipe bengali",
-     "score": 9.38
-    },
-    {
-     "phrase": "niramish khichuri recipe bengali pressure cooker",
-     "score": 2.83
-    },
-    {
-     "phrase": "niramish khichuri recipe bengali gobindobhog chaler",
-     "score": 1.64
-    },
-    {
-     "phrase": "niramish khichuri recipe bengali atanur rannaghar",
-     "score": 1.42
-    },
-    {
-     "phrase": "niramish khichuri recipe bengali popi kitchen",
-     "score": 1.35
-    },
-    {
-     "phrase": "mug daler niramish khichuri recipe bengali",
+     "phrase": "a hen that laid golden eggs story for 1st year",
      "score": 1.33
     },
     {
-     "phrase": "niramish khichuri recipe bengali tonnir pakshala",
-     "score": 1.31
+     "phrase": "the hen that laid golden eggs story in english",
+     "score": 1.01
     },
     {
-     "phrase": "niramish khichuri recipe dikhao",
-     "score": 1.2
-    },
-    {
-     "phrase": "niramish khichuri recipe in pressure cooker",
-     "score": 1.17
-    },
-    {
-     "phrase": "niramish khichuri recipe bengali normal chal",
-     "score": 1.14
-    },
-    {
-     "phrase": "niramish khichuri recipe simple",
-     "score": 1.12
-    },
-    {
-     "phrase": "holud chara niramish khichuri recipe bengali",
-     "score": 1.11
-    },
-    {
-     "phrase": "niramish khichuri recipe assamese",
-     "score": 1.1
-    },
-    {
-     "phrase": "niramish khichuri recipe bengali masoor dal",
-     "score": 1.03
-    },
-    {
-     "phrase": "easy niramish khichuri recipe bengali",
+     "phrase": "story of the goose that laid the golden egg",
      "score": 1.0
     },
     {
-     "phrase": "niramish khichuri recipe in bengali",
+     "phrase": "the goose that laid the golden egg story telling",
      "score": 1.0
     },
     {
-     "phrase": "niramish khichuri labra recipe",
+     "phrase": "the hen that laid golden eggs story writing",
      "score": 1.0
     },
     {
-     "phrase": "ots khichuri recipe niramish",
-     "score": 1.0
+     "phrase": "the hen that laid golden eggs story in hindi",
+     "score": 0.93
     },
     {
-     "phrase": "niramish khichuri ranna recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "niramish khichuri recipe dekhte chai",
-     "score": 0.67
-    },
-    {
-     "phrase": "niramish khichuri recipe bengali ganguly",
+     "phrase": "the hen that laid golden eggs story in english quotations",
      "score": 0.62
     },
     {
-     "phrase": "niramish khichuri recipe bengali style",
-     "score": 0.59
-    },
-    {
-     "phrase": "niramish khichuri recipe bengali simple",
-     "score": 0.58
-    },
-    {
-     "phrase": "siddho chaler niramish khichuri recipe bengali",
-     "score": 0.58
-    },
-    {
-     "phrase": "atop chaler niramish khichuri recipe bengali",
-     "score": 0.53
-    },
-    {
-     "phrase": "atanur rannaghar niramish khichuri recipe",
-     "score": 0.53
-    },
-    {
-     "phrase": "niramish khichuri recipe in bangla",
+     "phrase": "a hen that laid golden eggs story",
      "score": 0.5
     },
     {
-     "phrase": "niramish ka khichuri recipe",
+     "phrase": "the hen that laid golden eggs story in english short",
      "score": 0.5
     },
     {
-     "phrase": "niramish letka khichuri recipe",
+     "phrase": "hen laid golden eggs short story",
      "score": 0.5
+    },
+    {
+     "phrase": "the goose laying golden eggs story writing",
+     "score": 0.5
+    },
+    {
+     "phrase": "the hen that laid golden eggs story in english for 1st year",
+     "score": 0.42
+    },
+    {
+     "phrase": "the hen that laid golden eggs story in tamil",
+     "score": 0.34
+    },
+    {
+     "phrase": "hen that laid golden eggs story",
+     "score": 0.33
+    },
+    {
+     "phrase": "the goose who laid the golden egg story",
+     "score": 0.33
+    },
+    {
+     "phrase": "the hen that laid golden eggs story in english 11th class",
+     "score": 0.17
+    },
+    {
+     "phrase": "the hen that laid golden eggs story in telugu",
+     "score": 0.12
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 414,
-    "share_shorts": 0.0,
+    "median_seconds": 257,
+    "share_shorts": 0.13,
     "share_questions": 0.0,
-    "median_title_chars": 94,
+    "median_title_chars": 70,
     "recurring_words": [
-     "recipe",
-     "khichuri",
-     "bengali",
-     "niramish",
-     "khichdi",
-     "bhoger",
-     "bhuna"
+     "goose",
+     "golden",
+     "that",
+     "laid",
+     "eggs",
+     "stories",
+     "story",
+     "kids",
+     "moral",
+     "bedtime"
     ],
     "common_tags": [
-     "khichuri recipe",
-     "bengali khichuri recipe",
-     "khichuri recipe in bengali",
-     "khichdi recipe",
-     "bhoger khichuri",
-     "bhoger khichuri recipe",
-     "niramish khichuri",
-     "khichuri recipe bengali"
+     "the goose that laid the golden eggs",
+     "golden egg story",
+     "goose that laid golden eggs story",
+     "moral stories",
+     "bedtime stories"
     ],
     "outliers": [
      {
-      "title": "ঝরঝরে নিরামিষ ভুনা খিচুড়ি। Bengali Style perfect bhuna khichuri recipe । Pure veg ।Bhog Special",
-      "channel": "Aahar Rasik",
-      "views": 751104,
-      "subs": 9050,
-      "ratio": 83.0,
-      "age_days": 1778,
-      "seconds": 301,
-      "tags": [
-       "aahar rasik",
-       "aaharrasik"
-      ]
+      "title": "The Goose that laid the Golden Eggs ~ Read Aloud ~ Read Along With Me!",
+      "channel": "Short Stories for Kids",
+      "views": 10926,
+      "subs": 762,
+      "ratio": 10.9,
+      "age_days": 1823,
+      "seconds": 237,
+      "tags": []
      },
      {
-      "title": "নিরামিষ ভুনা খিচুড়ি বানানোর সবথেকে সহজ পদ্ধতি | Bhuna Khichuri Recipe | Khichuri Recipe Bengali",
-      "channel": "Cuisine Lovers",
-      "views": 147883,
-      "subs": 4030,
-      "ratio": 36.7,
-      "age_days": 1145,
-      "seconds": 727,
+      "title": "Aesop’s Fables The Goose and the Golden Egg",
+      "channel": "FunniCuzItsTru",
+      "views": 9570,
+      "subs": 820,
+      "ratio": 9.6,
+      "age_days": 2326,
+      "seconds": 69,
       "tags": [
-       "bhuna khichuri recipe",
-       "bhuna khichuri",
-       "how to make bhuna khichuri",
-       "recipe of bhuna khichuri",
-       "bengali style khichuri",
-       "khichuri recipe in bengali"
-      ]
-     },
-     {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10696112,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1198,
-      "seconds": 485,
-      "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
-      ]
-     },
-     {
-      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
-      "channel": "Bong Eats",
-      "views": 3639020,
-      "subs": 1650000,
-      "ratio": 2.2,
-      "age_days": 3448,
-      "seconds": 414,
-      "tags": [
-       "atop chaler",
-       "gobindo bhog chaler",
-       "kichuri",
-       "khicuri",
-       "bhoger khichuri",
-       "easy khichdi"
+       "Aespo",
+       "Aespop's Fables",
+       "Fable",
+       "Moral",
+       "Voiceover",
+       "Aespo's Fables"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10696112,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1198,
-      "seconds": 485,
-      "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
-      ]
-     },
-     {
-      "title": "শীতের সবজি দিয়ে নিরামিষ খিচুড়ি অসাধারণ স্বাদের | vegetable khichdi recipe bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 5326837,
-      "subs": 3970000,
+      "title": "The Goose That Laid The Golden Egg | Short Stories | Aesop's fables in English",
+      "channel": "Animated Stories",
+      "views": 1021630,
+      "subs": 806000,
       "ratio": 1.3,
-      "age_days": 1036,
-      "seconds": 571,
+      "age_days": 3136,
+      "seconds": 204,
       "tags": [
-       "khichuri recipe in bengali",
-       "bengali khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri",
-       "bengali style khichdi",
-       "khichdi recipe"
+       "golden egg",
+       "goose that laid golden eggs story",
+       "golden egg story",
+       "golden egg story in english",
+       "moral stories",
+       "goose and egg story"
       ]
      },
      {
-      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
-      "channel": "Bong Eats",
-      "views": 3639020,
-      "subs": 1650000,
-      "ratio": 2.2,
-      "age_days": 3448,
-      "seconds": 414,
+      "title": "Goose that Laid the Golden Eggs Story | Kids Short Story",
+      "channel": "T-Series Kids Hut",
+      "views": 696560,
+      "subs": 3730000,
+      "ratio": 0.2,
+      "age_days": 4485,
+      "seconds": 257,
       "tags": [
-       "atop chaler",
-       "gobindo bhog chaler",
-       "kichuri",
-       "khicuri",
-       "bhoger khichuri",
-       "easy khichdi"
+       "The Goose That Laid The Golden Eggs",
+       "goose that laid golden eggs",
+       "goose that laid golden eggs story",
+       "the goose that laid the golden egg story",
+       "the goose that laid the golden egg cartoon",
+       "the goose that laid the golden egg story in eglish"
       ]
      },
      {
-      "title": "নিরামিষ খিচুড়ির এই স্বাদ একেবারে মুখে লেগে থাকবে || Niramish Khichuri / Khichdi Recipe",
-      "channel": "Lipi's Kitchen",
-      "views": 1039411,
-      "subs": 921000,
-      "ratio": 1.1,
-      "age_days": 843,
-      "seconds": 455,
+      "title": "The Goose That Laid the Golden Eggs |The North Wind and the Sun |The Merchant and the Donkey",
+      "channel": "Little Fox - Kids Stories and Songs",
+      "views": 455958,
+      "subs": 3030000,
+      "ratio": 0.2,
+      "age_days": 894,
+      "seconds": 694,
       "tags": [
-       "Khichuri recipe",
-       "niramish recipe",
-       "niramish khichuri",
-       "niramish khichuri recipe",
-       "khichdi recipe",
-       "khichdi without onion garlic"
+       "littlefox",
+       "kids",
+       "english",
+       "stories",
+       "animation",
+       "children"
       ]
      },
      {
-      "title": "Bhuna Khichuri Recipe—A very special niramish dry khichuri for Lokkhi pujo",
-      "channel": "Bong Eats",
-      "views": 996269,
-      "subs": 1650000,
-      "ratio": 0.6,
-      "age_days": 1884,
-      "seconds": 381,
-      "tags": []
+      "title": "The Goose that laid the Golden Eggs - Fairy tale - English Stories",
+      "channel": "English Singsing",
+      "views": 411624,
+      "subs": 5730000,
+      "ratio": 0.1,
+      "age_days": 2249,
+      "seconds": 779,
+      "tags": [
+       "english singsing",
+       "english kids song",
+       "english song",
+       "english children song",
+       "esl song",
+       "esl english"
+      ]
+     },
+     {
+      "title": "THE GOOSE THAT LAID GOLDEN EGGS - Fairy Tales In English | Bedtime Stories | English Cartoons",
+      "channel": "Kids Planet English",
+      "views": 209772,
+      "subs": 181000,
+      "ratio": 1.2,
+      "age_days": 2565,
+      "seconds": 261,
+      "tags": [
+       "kids movies",
+       "kids movies in english",
+       "english animated full movies",
+       "english movie",
+       "animated movies",
+       "cartoon movie"
+      ]
      }
     ]
    }
   },
-  "khichuri recipe in bengali": {
+  "the goose and the golden eggs moral": {
    "suggest": [
     {
-     "phrase": "khichuri recipe in bengali style",
-     "score": 4.5
+     "phrase": "the goose and the golden eggs",
+     "score": 24.5
     },
     {
-     "phrase": "khichuri recipe",
-     "score": 1.97
+     "phrase": "the goose that laid the golden eggs",
+     "score": 5.58
     },
     {
-     "phrase": "khichuri recipe bengali in pressure cooker",
-     "score": 1.67
+     "phrase": "the goose with the golden egg moral story",
+     "score": 3.0
     },
     {
-     "phrase": "khichuri recipe bengali in rice cooker",
-     "score": 1.5
+     "phrase": "the goose with the golden eggs story",
+     "score": 2.67
     },
     {
-     "phrase": "khichuri recipe bengali popi kitchen",
-     "score": 1.33
+     "phrase": "the goose that laid the golden eggs story",
+     "score": 2.33
     },
     {
-     "phrase": "khichuri recipe bengali masoor dal",
-     "score": 1.25
+     "phrase": "the story of the goose that laid golden eggs",
+     "score": 2.0
     },
     {
-     "phrase": "khichuri recipe bengali gorur mangsho",
-     "score": 1.17
+     "phrase": "the goose and the golden egg story",
+     "score": 1.92
     },
     {
-     "phrase": "khichuri recipe bengali",
-     "score": 1.04
-    },
-    {
-     "phrase": "khichuri recipe bengali amish",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali beef",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali chicken",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali dim diye",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali easy",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali for baby",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali hostel",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali iskcon",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali lekha",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali niramish",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali onion",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali tonnir pakshala",
-     "score": 1.0
-    },
-    {
-     "phrase": "khichuri recipe bengali with normal rice",
-     "score": 1.0
-    },
-    {
-     "phrase": "chicken keema khichuri recipe bengali",
+     "phrase": "story of the goose and the golden egg",
      "score": 0.83
     },
     {
-     "phrase": "khichuri recipe bengali rb kitchen",
-     "score": 0.83
-    },
-    {
-     "phrase": "khichuri recipe bengali atanur rannaghar",
-     "score": 0.7
-    },
-    {
-     "phrase": "khichuri recipe bengali for hostel students",
-     "score": 0.64
-    },
-    {
-     "phrase": "khichuri recipe bengali radhuni masala",
-     "score": 0.64
-    },
-    {
-     "phrase": "ots khichuri recipe in bengali",
-     "score": 0.61
-    },
-    {
-     "phrase": "khichuri recipe bengali moong dal",
-     "score": 0.53
-    },
-    {
-     "phrase": "khichuri labra recipe in bengali",
-     "score": 0.5
-    },
-    {
-     "phrase": "khichuri recipe bengali bhog",
+     "phrase": "story of goose that laid golden eggs",
      "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 390,
-    "share_shorts": 0.0,
+    "median_seconds": 149,
+    "share_shorts": 0.07,
     "share_questions": 0.0,
-    "median_title_chars": 93,
+    "median_title_chars": 68,
     "recurring_words": [
-     "khichuri",
-     "recipe",
-     "bhuna",
-     "bengali",
-     "bangla"
+     "golden",
+     "goose",
+     "that",
+     "laid",
+     "stories",
+     "eggs",
+     "story",
+     "moral",
+     "kids",
+     "fables"
     ],
     "common_tags": [
-     "khichuri recipe",
-     "khichuri",
-     "bengali khichuri recipe",
-     "cooking",
-     "bangladeshi bhuna khichuri recipe",
-     "bhoger khichuri",
-     "khichuri recipe in bengali",
-     "spice bangla"
+     "the goose that laid the golden eggs",
+     "golden egg story",
+     "moral stories",
+     "moral stories for kids",
+     "golden egg",
+     "goose that laid golden eggs story",
+     "bedtime stories",
+     "goose and the golden egg"
     ],
     "outliers": [
      {
-      "title": "ভুনা খিচুড়ি রেসিপি ∣∣ Bhuna khichuri recipe",
-      "channel": "Yellow Foods",
-      "views": 479896,
-      "subs": 1850,
-      "ratio": 259.4,
-      "age_days": 897,
-      "seconds": 195,
+      "title": "Short Stories for Kids | The Goose and The Golden Egg | Aesop fables in English  by Anon Kids",
+      "channel": "Anon Animation Rhymes for Kids",
+      "views": 12250744,
+      "subs": 68700,
+      "ratio": 178.3,
+      "age_days": 3602,
+      "seconds": 148,
       "tags": [
-       "bhuna khichuri recipe",
-       "khichuri recipe",
-       "vuna khichuri recipe",
-       "bhuna khichuri",
-       "bengali khichuri recipe",
-       "bangladeshi bhuna khichuri recipe"
+       "anon kids",
+       "aesop fable",
+       "kids story",
+       "kids stories",
+       "goose and the golden egg",
+       "story for kids"
       ]
      },
      {
-      "title": "সহজভাবে ঝরঝরে ভুনা খিচুড়ি রান্না | vuna khichuri recipe | recipe by saida",
-      "channel": "Kitchen Time With SAIDA",
-      "views": 5148020,
-      "subs": 393000,
-      "ratio": 13.1,
-      "age_days": 2748,
-      "seconds": 412,
+      "title": "Aesop’s Fables The Goose and the Golden Egg",
+      "channel": "FunniCuzItsTru",
+      "views": 9570,
+      "subs": 820,
+      "ratio": 9.6,
+      "age_days": 2326,
+      "seconds": 69,
       "tags": [
-       "খিচুড়ি",
-       "ভুনা খিচুড়ি",
-       "khichuri",
-       "vuna khichuri",
-       "kitchen time with saida",
-       "khichuri recipe bengali"
-      ]
-     },
-     {
-      "title": "রেস্টুরেন্ট স্টাইলে ভুনা খিচুড়ি বানানোর সহজ ট্রিক্স গুলো এই ভিডিওতে দেখানো হয়েছে | bhuna khichuri.",
-      "channel": "Chef Mamun",
-      "views": 4429450,
-      "subs": 549000,
-      "ratio": 8.1,
-      "age_days": 951,
-      "seconds": 940,
-      "tags": [
-       "chef mamun",
-       "bhuna khichuri",
-       "bhuna khichuri recipe",
-       "ভুনা খিচুড়ি",
-       "bangali bhuna khichuri",
-       "bangladeshi bhuna khichuri"
-      ]
-     },
-     {
-      "title": "সহজে সবজি খিচুড়ি রান্না যার স্বাদ ভোলার না | Vegetable Khichuri | Khichuri Recipe Bengali Style",
-      "channel": "নীলা মজুমদার রান্নাঘর",
-      "views": 4350508,
-      "subs": 553000,
-      "ratio": 7.9,
-      "age_days": 1453,
-      "seconds": 390,
-      "tags": [
-       "সহজে সবজি খিচুড়ি রান্না যার স্বাদ ভোলার না",
-       "Vegetable Khichuri",
-       "Khichuri Recipe Bengali Style",
-       "khichuri recipe",
-       "bangali bhuna khichuri",
-       "bangladeshi bhuna khichuri recipe"
-      ]
-     },
-     {
-      "title": "খুব সহজে ঝরঝরে ভুনা খিচুড়ি রেসিপি | Vuna Khichuri Recipe Bengali | Bhuna Khichuri Recipe Bangla",
-      "channel": "Mum Hira's Kitchen",
-      "views": 1194339,
-      "subs": 410000,
-      "ratio": 2.9,
-      "age_days": 755,
-      "seconds": 292,
-      "tags": [
-       "cooking",
-       "recipe",
-       "food",
-       "cooking recipe",
-       "khichuri"
-      ]
-     },
-     {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10696112,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1198,
-      "seconds": 485,
-      "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
-      ]
-     },
-     {
-      "title": "Khichuri | Bhoger Khichuri | Bengali Khichuri or Khichri Recipe",
-      "channel": "Bong Eats",
-      "views": 3639020,
-      "subs": 1650000,
-      "ratio": 2.2,
-      "age_days": 3448,
-      "seconds": 414,
-      "tags": [
-       "atop chaler",
-       "gobindo bhog chaler",
-       "kichuri",
-       "khicuri",
-       "bhoger khichuri",
-       "easy khichdi"
+       "Aespo",
+       "Aespop's Fables",
+       "Fable",
+       "Moral",
+       "Voiceover",
+       "Aespo's Fables"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10696112,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1198,
-      "seconds": 485,
+      "title": "Short Stories for Kids | The Goose and The Golden Egg | Aesop fables in English  by Anon Kids",
+      "channel": "Anon Animation Rhymes for Kids",
+      "views": 12250744,
+      "subs": 68700,
+      "ratio": 178.3,
+      "age_days": 3602,
+      "seconds": 148,
       "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
+       "anon kids",
+       "aesop fable",
+       "kids story",
+       "kids stories",
+       "goose and the golden egg",
+       "story for kids"
       ]
      },
      {
-      "title": "শীতের সবজি দিয়ে নিরামিষ খিচুড়ি অসাধারণ স্বাদের | vegetable khichdi recipe bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 5326837,
-      "subs": 3970000,
+      "title": "The Goose That Laid The Golden Egg | Short Stories | Aesop's fables in English",
+      "channel": "Animated Stories",
+      "views": 1021630,
+      "subs": 806000,
       "ratio": 1.3,
-      "age_days": 1036,
-      "seconds": 571,
+      "age_days": 3136,
+      "seconds": 204,
       "tags": [
-       "khichuri recipe in bengali",
-       "bengali khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri",
-       "bengali style khichdi",
-       "khichdi recipe"
+       "golden egg",
+       "goose that laid golden eggs story",
+       "golden egg story",
+       "golden egg story in english",
+       "moral stories",
+       "goose and egg story"
       ]
      },
      {
-      "title": "সহজভাবে ঝরঝরে ভুনা খিচুড়ি রান্না | vuna khichuri recipe | recipe by saida",
-      "channel": "Kitchen Time With SAIDA",
-      "views": 5148020,
-      "subs": 393000,
-      "ratio": 13.1,
-      "age_days": 2748,
-      "seconds": 412,
+      "title": "Goose that Laid the Golden Eggs Story | Kids Short Story",
+      "channel": "T-Series Kids Hut",
+      "views": 696572,
+      "subs": 3730000,
+      "ratio": 0.2,
+      "age_days": 4485,
+      "seconds": 257,
       "tags": [
-       "খিচুড়ি",
-       "ভুনা খিচুড়ি",
-       "khichuri",
-       "vuna khichuri",
-       "kitchen time with saida",
-       "khichuri recipe bengali"
+       "The Goose That Laid The Golden Eggs",
+       "goose that laid golden eggs",
+       "goose that laid golden eggs story",
+       "the goose that laid the golden egg story",
+       "the goose that laid the golden egg cartoon",
+       "the goose that laid the golden egg story in eglish"
       ]
      },
      {
-      "title": "রেস্টুরেন্ট স্টাইলে ভুনা খিচুড়ি বানানোর সহজ ট্রিক্স গুলো এই ভিডিওতে দেখানো হয়েছে | bhuna khichuri.",
-      "channel": "Chef Mamun",
-      "views": 4429450,
-      "subs": 549000,
-      "ratio": 8.1,
-      "age_days": 951,
-      "seconds": 940,
+      "title": "The Goose that laid the Golden Eggs - Fairy tale - English Stories",
+      "channel": "English Singsing",
+      "views": 411624,
+      "subs": 5730000,
+      "ratio": 0.1,
+      "age_days": 2249,
+      "seconds": 779,
       "tags": [
-       "chef mamun",
-       "bhuna khichuri",
-       "bhuna khichuri recipe",
-       "ভুনা খিচুড়ি",
-       "bangali bhuna khichuri",
-       "bangladeshi bhuna khichuri"
+       "english singsing",
+       "english kids song",
+       "english song",
+       "english children song",
+       "esl song",
+       "esl english"
       ]
      },
      {
-      "title": "সহজে সবজি খিচুড়ি রান্না যার স্বাদ ভোলার না | Vegetable Khichuri | Khichuri Recipe Bengali Style",
-      "channel": "নীলা মজুমদার রান্নাঘর",
-      "views": 4350508,
-      "subs": 553000,
-      "ratio": 7.9,
-      "age_days": 1453,
-      "seconds": 390,
+      "title": "The Goose and Its Golden Egg | Moral Stories | Animated Stories",
+      "channel": "Kids Rhymes",
+      "views": 171022,
+      "subs": 589000,
+      "ratio": 0.3,
+      "age_days": 2397,
+      "seconds": 42,
       "tags": [
-       "সহজে সবজি খিচুড়ি রান্না যার স্বাদ ভোলার না",
-       "Vegetable Khichuri",
-       "Khichuri Recipe Bengali Style",
-       "khichuri recipe",
-       "bangali bhuna khichuri",
-       "bangladeshi bhuna khichuri recipe"
+       "the goose",
+       "the goose and its golden egg",
+       "goose and the golden egg",
+       "moral stories",
+       "bed time stories",
+       "stories in english"
       ]
      }
     ]
    }
   },
-  "sabji patla hole ki korbo": {
+  "golden egg goose story for kids": {
    "suggest": [],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 508,
+    "median_seconds": 204,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 82,
+    "median_title_chars": 88,
     "recurring_words": [
-     "recipe",
-     "loss",
-     "weight",
-     "chicken",
-     "stew"
+     "golden",
+     "goose",
+     "that",
+     "laid",
+     "eggs",
+     "story",
+     "kids",
+     "stories",
+     "english",
+     "moral"
     ],
     "common_tags": [
-     "fat loss diet",
-     "healthy hamesha",
-     "dr saleem zaidi",
-     "chicken stew",
-     "how to make chicken stew",
-     "fatty liver diet",
-     "veg manchurian recipe"
+     "the goose that laid the golden eggs",
+     "goose that laid golden eggs",
+     "goose that laid golden eggs story",
+     "golden egg story",
+     "golden egg story in english",
+     "moral stories",
+     "goose",
+     "kids"
     ],
     "outliers": [
      {
-      "title": "যে খাবার প্রচুর খেয়েও মোটা হবেন না। Foods that support weight loss | Sabbir Ahmed",
-      "channel": "Sabbir Ahmed",
-      "views": 2743355,
-      "subs": 1210000,
-      "ratio": 2.3,
-      "age_days": 1120,
-      "seconds": 607,
+      "title": "The Greedy Farmer & the Golden Egg | Golden Goose Fairy Tale | Fairy Tale Story | Moral Story Kids",
+      "channel": "Kids Nursery Hub ",
+      "views": 892219,
+      "subs": 5010,
+      "ratio": 178.1,
+      "age_days": 69,
+      "seconds": 181,
       "tags": [
-       "belly fat",
-       "abdominal fat",
-       "ভুরি",
-       "ভুড়ি কমানোর উপায়",
-       "পেট কমানোর উপায়",
-       "ওজন কমানো"
+       "golden goose",
+       "golden goose story",
+       "goose that laid golden eggs",
+       "greedy farmer",
+       "greedy farmer story",
+       "greedy farmer and golden goose"
+      ]
+     },
+     {
+      "title": "The Goose That Laid Golden Eggs | Baby Shark | Pinkfong Story Time | Kids Videos For Kids",
+      "channel": "Kids Videos For Kids",
+      "views": 14364,
+      "subs": 797,
+      "ratio": 14.4,
+      "age_days": 2314,
+      "seconds": 126,
+      "tags": [
+       "baby shark",
+       "baby shark original",
+       "baby shark dance",
+       "baby shark song",
+       "baby shark pinkfong",
+       "pinkfong baby shark"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "मधुमेह के रोगियों के लिए सबसे खराब 10 सब्ज़ियां | Worst 10 Vegetables For Diabetics",
-      "channel": "Healthy Hamesha",
-      "views": 11925045,
-      "subs": 10900000,
-      "ratio": 1.1,
-      "age_days": 1342,
-      "seconds": 571,
+      "title": "The Goose That Laid The Golden Egg | Short Stories | Aesop's fables in English",
+      "channel": "Animated Stories",
+      "views": 1021630,
+      "subs": 806000,
+      "ratio": 1.3,
+      "age_days": 3136,
+      "seconds": 204,
       "tags": [
-       "worst vegetables for diabetics",
-       "worst vegetables for diabetes",
-       "dr saleem zaidi"
+       "golden egg",
+       "goose that laid golden eggs story",
+       "golden egg story",
+       "golden egg story in english",
+       "moral stories",
+       "goose and egg story"
       ]
      },
      {
-      "title": "होटल जैसा वेज मंचूरियन का सबसे आसान तरीका | Veg Manchurian Recipe | Manchurian Recipe|Kabitaskitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 6357713,
-      "subs": 14600000,
-      "ratio": 0.4,
-      "age_days": 1522,
-      "seconds": 508,
+      "title": "The Greedy Farmer & the Golden Egg | Golden Goose Fairy Tale | Fairy Tale Story | Moral Story Kids",
+      "channel": "Kids Nursery Hub ",
+      "views": 892219,
+      "subs": 5010,
+      "ratio": 178.1,
+      "age_days": 69,
+      "seconds": 181,
       "tags": [
-       "होटल जैसा वेज मंचूरियन का सबसे आसान तरीका",
-       "Veg Manchurian Recipe",
-       "veg manchurian recipe",
-       "manchurian recipe",
-       "वेज मंचूरियन रेसिपी",
-       "मंचूरियन बनाने का तरीका"
+       "golden goose",
+       "golden goose story",
+       "goose that laid golden eggs",
+       "greedy farmer",
+       "greedy farmer story",
+       "greedy farmer and golden goose"
       ]
      },
      {
-      "title": "Super Tasty, Healthy Chicken Stew | चिकन स्टू रेसिपी | Chicken Stew | Chef Ashok",
-      "channel": "Cooking With Chef Ashok",
-      "views": 3927319,
-      "subs": 4070000,
-      "ratio": 1.0,
-      "age_days": 1770,
-      "seconds": 387,
+      "title": "Goose that Laid the Golden Eggs Story | Kids Short Story",
+      "channel": "T-Series Kids Hut",
+      "views": 696572,
+      "subs": 3730000,
+      "ratio": 0.2,
+      "age_days": 4485,
+      "seconds": 257,
       "tags": [
-       "chicken stew",
-       "chicken stew recipe in hindi",
-       "how to make chicken stew",
-       "healthy chicken stew recipe",
-       "tasty chicken stew recipe",
-       "nonveg recipe"
+       "The Goose That Laid The Golden Eggs",
+       "goose that laid golden eggs",
+       "goose that laid golden eggs story",
+       "the goose that laid the golden egg story",
+       "the goose that laid the golden egg cartoon",
+       "the goose that laid the golden egg story in eglish"
       ]
      },
      {
-      "title": "চিকেন স্ট্যু রেসিপি সুস্বাদু ও সাস্থ্যকর দুই হবে | Chicken stew recipe bangla | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 3403621,
-      "subs": 3970000,
-      "ratio": 0.9,
-      "age_days": 1172,
-      "seconds": 406,
+      "title": "Aesops Fables | Goose That Laid The Golden Egg | HooplaKidz",
+      "channel": "HooplaKidz - Official Nursery Rhymes Channel",
+      "views": 682869,
+      "subs": 11600000,
+      "ratio": 0.1,
+      "age_days": 5927,
+      "seconds": 152,
       "tags": [
-       "chicken stew recipe",
-       "chicken stew recipe in bengali",
-       "chicken recipe",
-       "chicken stew",
-       "how to make chicken stew",
-       "chicken stew recipe bangla"
+       "Goose",
+       "Golden",
+       "Eggs",
+       "kids",
+       "Eosops",
+       "Fables"
       ]
      },
      {
-      "title": "যে খাবার প্রচুর খেয়েও মোটা হবেন না। Foods that support weight loss | Sabbir Ahmed",
-      "channel": "Sabbir Ahmed",
-      "views": 2743355,
-      "subs": 1210000,
-      "ratio": 2.3,
-      "age_days": 1120,
-      "seconds": 607,
+      "title": "The Goose That Laid the Golden Eggs |The North Wind and the Sun |The Merchant and the Donkey",
+      "channel": "Little Fox - Kids Stories and Songs",
+      "views": 455958,
+      "subs": 3030000,
+      "ratio": 0.2,
+      "age_days": 894,
+      "seconds": 694,
       "tags": [
-       "belly fat",
-       "abdominal fat",
-       "ভুরি",
-       "ভুড়ি কমানোর উপায়",
-       "পেট কমানোর উপায়",
-       "ওজন কমানো"
+       "littlefox",
+       "kids",
+       "english",
+       "stories",
+       "animation",
+       "children"
       ]
      }
     ]
    }
   },
-  "kitchen tips bangla": {
+  "aesop fables goose and golden eggs": {
    "suggest": [
     {
-     "phrase": "kitchen tips",
-     "score": 9.08
+     "phrase": "aesop's fables the goose and the golden egg",
+     "score": 24.0
     },
     {
-     "phrase": "kitchen tips and tricks bangla",
-     "score": 2.5
+     "phrase": "aesop's fables goose laid golden eggs",
+     "score": 10.0
     },
     {
-     "phrase": "kitchen tips in bangla",
-     "score": 1.0
+     "phrase": "aesop fables golden egg",
+     "score": 3.67
     },
     {
-     "phrase": "kitchen cleaning tips and tricks bangla",
+     "phrase": "goose and the golden eggs",
+     "score": 2.0
+    },
+    {
+     "phrase": "story of the goose that laid the golden egg",
      "score": 0.5
     },
     {
-     "phrase": "tips bengali",
+     "phrase": "goose that laid the golden eggs",
+     "score": 0.33
+    },
+    {
+     "phrase": "story of goose that laid golden eggs",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 204,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 68,
+    "recurring_words": [
+     "golden",
+     "goose",
+     "that",
+     "laid",
+     "fables",
+     "eggs",
+     "aesop's",
+     "kids",
+     "story",
+     "stories"
+    ],
+    "common_tags": [
+     "golden egg story",
+     "the goose that laid the golden eggs",
+     "kids",
+     "kids stories in english",
+     "bedtime stories",
+     "kids stories",
+     "littlefox",
+     "english"
+    ],
+    "outliers": [
+     {
+      "title": "Short Stories for Kids | The Goose and The Golden Egg | Aesop fables in English  by Anon Kids",
+      "channel": "Anon Animation Rhymes for Kids",
+      "views": 12250744,
+      "subs": 68700,
+      "ratio": 178.3,
+      "age_days": 3602,
+      "seconds": 148,
+      "tags": [
+       "anon kids",
+       "aesop fable",
+       "kids story",
+       "kids stories",
+       "goose and the golden egg",
+       "story for kids"
+      ]
+     },
+     {
+      "title": "Aesop’s Fables The Goose and the Golden Egg",
+      "channel": "FunniCuzItsTru",
+      "views": 9570,
+      "subs": 820,
+      "ratio": 9.6,
+      "age_days": 2326,
+      "seconds": 69,
+      "tags": [
+       "Aespo",
+       "Aespop's Fables",
+       "Fable",
+       "Moral",
+       "Voiceover",
+       "Aespo's Fables"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Short Stories for Kids | The Goose and The Golden Egg | Aesop fables in English  by Anon Kids",
+      "channel": "Anon Animation Rhymes for Kids",
+      "views": 12250744,
+      "subs": 68700,
+      "ratio": 178.3,
+      "age_days": 3602,
+      "seconds": 148,
+      "tags": [
+       "anon kids",
+       "aesop fable",
+       "kids story",
+       "kids stories",
+       "goose and the golden egg",
+       "story for kids"
+      ]
+     },
+     {
+      "title": "The Goose That Laid The Golden Egg | Short Stories | Aesop's fables in English",
+      "channel": "Animated Stories",
+      "views": 1021630,
+      "subs": 806000,
+      "ratio": 1.3,
+      "age_days": 3136,
+      "seconds": 204,
+      "tags": [
+       "golden egg",
+       "goose that laid golden eggs story",
+       "golden egg story",
+       "golden egg story in english",
+       "moral stories",
+       "goose and egg story"
+      ]
+     },
+     {
+      "title": "Aesops Fables | Goose That Laid The Golden Egg | HooplaKidz",
+      "channel": "HooplaKidz - Official Nursery Rhymes Channel",
+      "views": 682869,
+      "subs": 11600000,
+      "ratio": 0.1,
+      "age_days": 5927,
+      "seconds": 152,
+      "tags": [
+       "Goose",
+       "Golden",
+       "Eggs",
+       "kids",
+       "Eosops",
+       "Fables"
+      ]
+     },
+     {
+      "title": "The Goose That Laid the Golden Eggs |The North Wind and the Sun |The Merchant and the Donkey",
+      "channel": "Little Fox - Kids Stories and Songs",
+      "views": 455958,
+      "subs": 3030000,
+      "ratio": 0.2,
+      "age_days": 894,
+      "seconds": 694,
+      "tags": [
+       "littlefox",
+       "kids",
+       "english",
+       "stories",
+       "animation",
+       "children"
+      ]
+     },
+     {
+      "title": "The Goose that laid the Golden Eggs - Fairy tale - English Stories",
+      "channel": "English Singsing",
+      "views": 411624,
+      "subs": 5730000,
+      "ratio": 0.1,
+      "age_days": 2249,
+      "seconds": 779,
+      "tags": [
+       "english singsing",
+       "english kids song",
+       "english song",
+       "english children song",
+       "esl song",
+       "esl english"
+      ]
+     }
+    ]
+   }
+  },
+  "bedtime story for kids with moral": {
+   "suggest": [
+    {
+     "phrase": "bedtime story for kids free",
+     "score": 1.0
+    },
+    {
+     "phrase": "bedtime story for kids in english",
+     "score": 1.0
+    },
+    {
+     "phrase": "bedtime story for toddlers with music",
+     "score": 1.0
+    },
+    {
+     "phrase": "bedtime stories for kids with pictures",
+     "score": 1.0
+    },
+    {
+     "phrase": "bedtime story for kids short",
+     "score": 1.0
+    },
+    {
+     "phrase": "bedtime stories for toddlers with words",
+     "score": 1.0
+    },
+    {
+     "phrase": "bedtime story for kids in hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "bedtime story for kids in tamil",
+     "score": 0.33
+    },
+    {
+     "phrase": "bedtime story for kids in urdu",
+     "score": 0.25
+    },
+    {
+     "phrase": "bedtime story for kids in marathi",
      "score": 0.2
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 841,
+    "median_seconds": 561,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 98,
+    "median_title_chars": 80,
     "recurring_words": [
-     "tips",
-     "kitchen",
-     "tricks",
-     "bengali",
-     "amazing"
+     "stories",
+     "bedtime",
+     "kids",
+     "moral",
+     "story",
+     "little",
+     "english"
     ],
     "common_tags": [
-     "kitchen tips",
-     "tips",
-     "tricks",
-     "kitchen hacks",
-     "কিচেন টিপস",
-     "15 kitchen tips",
-     "amazing kitchen tips and tricks",
-     "kitchen tips and tricks"
+     "bedtime stories for kids",
+     "bedtime stories",
+     "koala moon",
+     "moral stories for kids",
+     "koko moon",
+     "youtube kids",
+     "children's sleep stories",
+     "bedtime stories for children"
     ],
     "outliers": [
      {
-      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
-      "channel": "Monalisaa Lifestyle ",
-      "views": 464891,
-      "subs": 6640,
-      "ratio": 70.0,
-      "age_days": 872,
-      "seconds": 722,
-      "tags": [
-       "no cost kitchen organiser",
-       "kitchen organization",
-       "kitchen cleaning tips",
-       "new tips and tricks",
-       "home management",
-       "housewife vlog"
-      ]
-     },
-     {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325163,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1202,
-      "seconds": 1166,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 120195,
-      "subs": 7750,
-      "ratio": 15.5,
-      "age_days": 1217,
-      "seconds": 1338,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526308,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2340,
-      "seconds": 841,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
-      ]
-     },
-     {
-      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
-      "channel": "Raiha Raisa Vlog ",
-      "views": 196331,
-      "subs": 16500,
-      "ratio": 11.9,
-      "age_days": 1942,
-      "seconds": 490,
-      "tags": [
-       "৫০ টি কিচেন টিপস",
-       "50 clever kitchen tips",
-       "kitchen tips for the home",
-       "50 kitchen tips",
-       "new kitchen tips",
-       "কিচেন টিপস"
-      ]
-     },
-     {
-      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 207173,
-      "subs": 19400,
-      "ratio": 10.7,
-      "age_days": 78,
-      "seconds": 1004,
+      "title": "The Little Lost Kitten 🐱🐾🌧️ | English Moral Stories for Kids | Bedtime Stories",
+      "channel": "Toto Mini World",
+      "views": 352542,
+      "subs": 4820,
+      "ratio": 73.1,
+      "age_days": 113,
+      "seconds": 485,
       "tags": []
      },
      {
-      "title": "স্মার্ট গৃহিণীদের জন্য কিচেন টিপস। নতুন জিনিস দিয়ে ঘরটা মনেরমত সাজিয়ে নিলাম#kitchentips #viralvlog",
-      "channel": "Bangladeshi vlogger mum Ruma",
-      "views": 196487,
-      "subs": 23000,
-      "ratio": 8.5,
-      "age_days": 530,
-      "seconds": 1072,
+      "title": "The Ant and the Grasshopper 🐜🎻 Bedtime Stories for Kids | 3D Fairy Tale",
+      "channel": "Zgapariko English",
+      "views": 1681727,
+      "subs": 45200,
+      "ratio": 37.2,
+      "age_days": 271,
+      "seconds": 639,
+      "tags": [
+       "the ant and the grasshopper",
+       "ant and grasshopper story",
+       "bedtime stories for kids",
+       "fairy tales in english",
+       "3d animation fairy tale",
+       "aesops fables for kids"
+      ]
+     },
+     {
+      "title": "The Tiger’s Kind Daughter 🐯💕 | English Moral Stories | Bedtime Stories",
+      "channel": "MORAL ZOO H.Z ",
+      "views": 47127,
+      "subs": 1570,
+      "ratio": 30.0,
+      "age_days": 66,
+      "seconds": 461,
+      "tags": [
+       "tiger story for kids",
+       "tiger moral story",
+       "kind tiger story",
+       "tiger daughter story",
+       "animal stories for kids",
+       "moral stories for kids"
+      ]
+     },
+     {
+      "title": "The Squirrel and the Magic Marble Jar 🐿️✨ | English Moral Stories for Kids | Bedtime Stories 🌙✨",
+      "channel": "Toto Mini World",
+      "views": 102678,
+      "subs": 4820,
+      "ratio": 21.3,
+      "age_days": 44,
+      "seconds": 747,
       "tags": []
      },
      {
-      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 138702,
-      "subs": 19400,
-      "ratio": 7.1,
-      "age_days": 486,
-      "seconds": 871,
-      "tags": []
+      "title": "Tilly the Little Chick & the Falling Sky🐥🍎 | Funny Moral Story for Kids | #bedtimestories",
+      "channel": "TiniTale Land",
+      "views": 11083,
+      "subs": 717,
+      "ratio": 11.1,
+      "age_days": 4,
+      "seconds": 231,
+      "tags": [
+       "bedtime stories for kids",
+       "moral stories for kids",
+       "english stories for kids",
+       "animal stories for kids",
+       "fairy tales for kids",
+       "short stories for kids"
+      ]
+     },
+     {
+      "title": "The Donkey in the Lion’s Skin 🐴🦁 | Classic Moral Story for Kids | Bedtime Stories",
+      "channel": "Mr Book and Me Stories",
+      "views": 773638,
+      "subs": 71000,
+      "ratio": 10.9,
+      "age_days": 473,
+      "seconds": 590,
+      "tags": [
+       "the donkey in the lions skin",
+       "donkey story for kids",
+       "classic fables for children",
+       "moral stories for kids",
+       "bedtime stories for children",
+       "aesop fables"
+      ]
+     },
+     {
+      "title": "The Hardworking Mother - Good Habits Bedtime Stories & Moral Stories for Kids - ChuChu TV",
+      "channel": "ChuChuTV Storytime for Kids",
+      "views": 32922214,
+      "subs": 5590000,
+      "ratio": 5.9,
+      "age_days": 2841,
+      "seconds": 209,
+      "tags": [
+       "The Hardworking Mother",
+       "school",
+       "friends",
+       "good habits",
+       "good habits story",
+       "bedtime stories"
+      ]
+     },
+     {
+      "title": "The Brave Little Donkey 🐴🦁 | Panchatantra Moral Story for Kids | Bedtime Stories",
+      "channel": "Mr Book and Me Stories",
+      "views": 344169,
+      "subs": 71000,
+      "ratio": 4.8,
+      "age_days": 193,
+      "seconds": 538,
+      "tags": [
+       "the brave little donkey",
+       "the brave donkey story",
+       "donkey and lion story",
+       "panchatantra stories for kids",
+       "moral stories for kids",
+       "bedtime stories for children"
+      ]
      }
     ],
     "top_by_views": [
      {
-      "title": "39 Awesome Kitchen Tips and Tricks | Thaitrick",
-      "channel": "Thaitrick",
-      "views": 34649008,
-      "subs": 5140000,
-      "ratio": 6.7,
-      "age_days": 3440,
-      "seconds": 689,
+      "title": "The Hardworking Mother - Good Habits Bedtime Stories & Moral Stories for Kids - ChuChu TV",
+      "channel": "ChuChuTV Storytime for Kids",
+      "views": 32922214,
+      "subs": 5590000,
+      "ratio": 5.9,
+      "age_days": 2841,
+      "seconds": 209,
       "tags": [
-       "thaitrick",
-       "Kitchen Tips and Tricks",
-       "Kitchen",
-       "Kitchen Tips",
-       "Tips and Tricks"
+       "The Hardworking Mother",
+       "school",
+       "friends",
+       "good habits",
+       "good habits story",
+       "bedtime stories"
       ]
      },
      {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526308,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2340,
-      "seconds": 841,
+      "title": "The Ant and the Grasshopper 🐜🎻 Bedtime Stories for Kids | 3D Fairy Tale",
+      "channel": "Zgapariko English",
+      "views": 1681727,
+      "subs": 45200,
+      "ratio": 37.2,
+      "age_days": 271,
+      "seconds": 639,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
+       "the ant and the grasshopper",
+       "ant and grasshopper story",
+       "bedtime stories for kids",
+       "fairy tales in english",
+       "3d animation fairy tale",
+       "aesops fables for kids"
       ]
      },
      {
-      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
-      "channel": "MA MASI KITCHEN",
-      "views": 649927,
-      "subs": 421000,
-      "ratio": 1.5,
-      "age_days": 2216,
-      "seconds": 368,
+      "title": "The Donkey in the Lion’s Skin 🐴🦁 | Classic Moral Story for Kids | Bedtime Stories",
+      "channel": "Mr Book and Me Stories",
+      "views": 773638,
+      "subs": 71000,
+      "ratio": 10.9,
+      "age_days": 473,
+      "seconds": 590,
       "tags": [
-       "কিচেন টিপস",
-       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
-       "kitchen tips and tricks in Bengali",
-       "bengali kitchen tips",
-       "kitchen hacks",
-       "useful kitchen hacks in bengali"
+       "the donkey in the lions skin",
+       "donkey story for kids",
+       "classic fables for children",
+       "moral stories for kids",
+       "bedtime stories for children",
+       "aesop fables"
       ]
      },
      {
-      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
-      "channel": "Monalisaa Lifestyle ",
-      "views": 464891,
-      "subs": 6640,
-      "ratio": 70.0,
-      "age_days": 872,
-      "seconds": 722,
+      "title": "The Sleepy Gingerbread Man 💤 Cozy Bedtime Story for Kids 🌙",
+      "channel": "Koala Moon - Kids Bedtime Stories",
+      "views": 563962,
+      "subs": 285000,
+      "ratio": 2.0,
+      "age_days": 339,
+      "seconds": 9023,
       "tags": [
-       "no cost kitchen organiser",
-       "kitchen organization",
-       "kitchen cleaning tips",
-       "new tips and tricks",
-       "home management",
-       "housewife vlog"
+       "Koala Moon",
+       "Koko Moon",
+       "bedtime stories",
+       "youtube kids",
+       "bedtime stories for kids",
+       "children's sleep stories"
       ]
      },
      {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325163,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1202,
-      "seconds": 1166,
+      "title": "Mobile Phone Addiction | Moral Stories | Value Of Time | Bedtime Stories | Cartoon | English Stories",
+      "channel": "Animated Stories",
+      "views": 493993,
+      "subs": 806000,
+      "ratio": 0.6,
+      "age_days": 584,
+      "seconds": 395,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
+       "my daughter",
+       "mother-in-law hates me",
+       "hard working husband",
+       "mother in law",
+       "umbrella",
+       "english story for listening"
+      ]
+     }
+    ]
+   }
+  },
+  "story of the goose that laid golden eggs in english": {
+   "suggest": [
+    {
+     "phrase": "story of goose that laid golden eggs",
+     "score": 25.5
+    },
+    {
+     "phrase": "the goose that laid golden eggs story in english",
+     "score": 1.0
+    },
+    {
+     "phrase": "the goose that laid golden eggs",
+     "score": 0.5
+    },
+    {
+     "phrase": "goose that laid golden eggs",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 316,
+    "share_shorts": 0.07,
+    "share_questions": 0.0,
+    "median_title_chars": 71,
+    "recurring_words": [
+     "goose",
+     "golden",
+     "that",
+     "laid",
+     "eggs",
+     "stories",
+     "story",
+     "english",
+     "bedtime",
+     "moral"
+    ],
+    "common_tags": [
+     "moral stories",
+     "the goose that laid the golden eggs",
+     "goose that laid golden eggs story",
+     "golden egg story",
+     "stories",
+     "bedtime stories"
+    ],
+    "outliers": [
+     {
+      "title": "STORY TELLING (1st prize) COMPETITION (THE GOOSE THAT LAID GOLDEN EGGS)",
+      "channel": "Krisshiv Artworld",
+      "views": 16438,
+      "subs": 437,
+      "ratio": 16.4,
+      "age_days": 1381,
+      "seconds": 90,
+      "tags": []
+     },
+     {
+      "title": "The Goose That Laid the Golden Eggs | Bedtime Stories | Fabulous Fables",
+      "channel": "Fabulous Fables",
+      "views": 7674,
+      "subs": 395,
+      "ratio": 7.7,
+      "age_days": 461,
+      "seconds": 256,
+      "tags": [
+       "The Goose That Laid the Golden Eggs",
+       "kids' stories",
+       "children's stories",
+       "bedtime stories",
+       "short stories for kids",
+       "read-aloud kids' stories"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "The Goose That Laid The Golden Egg | Short Stories | Aesop's fables in English",
+      "channel": "Animated Stories",
+      "views": 1021630,
+      "subs": 806000,
+      "ratio": 1.3,
+      "age_days": 3136,
+      "seconds": 204,
+      "tags": [
+       "golden egg",
+       "goose that laid golden eggs story",
+       "golden egg story",
+       "golden egg story in english",
+       "moral stories",
+       "goose and egg story"
+      ]
+     },
+     {
+      "title": "Goose that Laid the Golden Eggs Story | Kids Short Story",
+      "channel": "T-Series Kids Hut",
+      "views": 696572,
+      "subs": 3730000,
+      "ratio": 0.2,
+      "age_days": 4485,
+      "seconds": 257,
+      "tags": [
+       "The Goose That Laid The Golden Eggs",
+       "goose that laid golden eggs",
+       "goose that laid golden eggs story",
+       "the goose that laid the golden egg story",
+       "the goose that laid the golden egg cartoon",
+       "the goose that laid the golden egg story in eglish"
+      ]
+     },
+     {
+      "title": "The Goose That Laid the Golden Eggs |The North Wind and the Sun |The Merchant and the Donkey",
+      "channel": "Little Fox - Kids Stories and Songs",
+      "views": 455958,
+      "subs": 3030000,
+      "ratio": 0.2,
+      "age_days": 894,
+      "seconds": 694,
+      "tags": [
+       "littlefox",
+       "kids",
+       "english",
+       "stories",
+       "animation",
+       "children"
+      ]
+     },
+     {
+      "title": "The Goose that laid the Golden Eggs - Fairy tale - English Stories",
+      "channel": "English Singsing",
+      "views": 411624,
+      "subs": 5730000,
+      "ratio": 0.1,
+      "age_days": 2249,
+      "seconds": 779,
+      "tags": [
+       "english singsing",
+       "english kids song",
+       "english song",
+       "english children song",
+       "esl song",
+       "esl english"
+      ]
+     },
+     {
+      "title": "THE GOOSE THAT LAID GOLDEN EGGS - Fairy Tales In English | Bedtime Stories | English Cartoons",
+      "channel": "Kids Planet English",
+      "views": 209772,
+      "subs": 181000,
+      "ratio": 1.2,
+      "age_days": 2565,
+      "seconds": 261,
+      "tags": [
+       "kids movies",
+       "kids movies in english",
+       "english animated full movies",
+       "english movie",
+       "animated movies",
+       "cartoon movie"
       ]
      }
     ]
