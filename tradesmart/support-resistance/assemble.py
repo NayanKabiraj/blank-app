@@ -144,7 +144,7 @@ def main(dur_json: str, va: str, vb: str, clips: str, out: str) -> None:
         add("gold", start[S(3, 4)], start[S(3, 5)] + d[S(3, 5)], "Zone = क्षेत्र, एक सटीक कीमत नहीं")
         add("green", start[S(4, 2)], start[S(4, 3)], "BREAKOUT: close ऊपर + volume ↑")
         add("red", start[S(4, 3)], start[S(4, 4)], "REJECTION: wick ऊपर, close अंदर")
-        add("navy", start[S(5, 0)], e(5), "Nifty 50 | 24 Mar - 30 Sep 2025 | HISTORICAL DATA")
+        # scene 5: the chart carries its own title, source, dates and the historical-data note, so no extra label covers the zones
         for k, t in enumerate(["1. बहुत सारे levels", "2. Zone = सटीक कीमत नहीं", "3. हर breakout पर खरीद", "4. Stop loss / position sizing की अनदेखी"], 1):
             add("red", start[S(6, k)], start[S(6, k)] + d[S(6, k)], t)
         for k, t in enumerate(["1 संभावित क्षेत्र", "2 Zone, सटीक कीमत नहीं", "3 Close + volume", "4 कम levels", "5 Stop loss + position size"], 1):
@@ -154,7 +154,7 @@ def main(dur_json: str, va: str, vb: str, clips: str, out: str) -> None:
                "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding"] + styles + \
               ["", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text"] + ev
         (tmp_p / "s.ass").write_text("\n".join(ass), encoding="utf-8")
-        run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp_p / "video.mp4"), "-i", str(tmp_p / "mix.wav"), "-vf", f"ass={tmp_p / 's.ass'}", "-c:v", "libx264", "-crf", "21",
+        run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp_p / "video.mp4"), "-i", str(tmp_p / "mix.wav"), "-vf", f"ass={tmp_p / 's.ass'}", "-c:v", "libx264", "-crf", "23",
              "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-s", f"{W}x{H}", "-shortest", "-movflags", "+faststart", out])
     print("wrote", out, f"{total:.1f} s of voice")
 
