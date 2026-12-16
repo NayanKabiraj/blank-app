@@ -1,0 +1,58 @@
+{
+ "title": "TradeSmart presenter sample",
+ "ratio": "16:9",
+ "length": 40,
+ "clips_only": true,
+ "outro": false,
+ "language": "hi",
+ "music": false,
+ "ambient": true,
+ "notes": "TradeSmart India sample (owner, 16 Dec 2026): silent presenter clips for Support and Resistance Explained. The Hindi voice is added in the edit. No real person's likeness.",
+ "characters": [
+  {
+   "name": "Arav",
+   "tag": "Arav, an Indian man in his mid-thirties with short black hair, a trimmed beard, a navy blazer over a light shirt and a calm confident expression"
+  }
+ ],
+ "scenes": [
+  {
+   "image_prompt": "Photorealistic cinematic look, dark navy financial studio with clean professional graphics, gold highlights, soft cool key light with a warm gold rim light, shallow depth of field, crisp modern detail. A wide shot of a dark navy financial studio where Arav, an Indian man in his mid-thirties with short black hair, a trimmed beard, a navy blazer over a light shirt and a calm confident expression stands beside a large blank translucent glass panel, gold rim light from the left, the whole studio visible. Every screen, panel and card in the picture is plain and blank, with no readable text, numbers or logos, and no real person's likeness.",
+   "video_prompt": "The wide shot pushes in slowly. Initially Arav, an Indian man in his mid-thirties with short black hair, a trimmed beard, a navy blazer over a light shirt and a calm confident expression stands calmly facing the camera. A moment later he gestures once toward the blank glass panel. Then he returns his hand and looks back to the camera. The movement stays slow and gentle. No one speaks; only a quiet studio room tone is heard. Photorealistic cinematic look, dark navy financial studio with clean professional graphics, gold highlights, soft cool key light with a warm gold rim light, shallow depth of field, crisp modern detail.",
+   "narration": "नमस्कार! TradeSmart India में आपका स्वागत है। बाज़ार को समझें, समझदारी से ट्रेड करें। चार्ट पर दो ज़रूरी चीज़ें हैं, Support और Resistance।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic look, dark navy financial studio with clean professional graphics, gold highlights, soft cool key light with a warm gold rim light, shallow depth of field, crisp modern detail. An over-the-shoulder shot from behind Arav, an Indian man in his mid-thirties with short black hair, a trimmed beard, a navy blazer over a light shirt and a calm confident expression, who faces a wall of large blank dark monitors in the navy studio, gold highlights on the desk, cool blue screen glow. Every screen, panel and card in the picture is plain and blank, with no readable text, numbers or logos, and no real person's likeness.",
+   "video_prompt": "The camera pans slowly across the monitor wall past Arav, an Indian man in his mid-thirties with short black hair, a trimmed beard, a navy blazer over a light shirt and a calm confident expression. Initially he studies the screens. A moment later he nods slightly. Then he turns his head a little toward the camera. The movement stays slow and gentle. No one speaks; only a quiet studio room tone is heard. Photorealistic cinematic look, dark navy financial studio with clean professional graphics, gold highlights, soft cool key light with a warm gold rim light, shallow depth of field, crisp modern detail.",
+   "narration": "आइए पहले Support को एक साफ़ सिमुलेटेड चार्ट पर देखते हैं। यह चार्ट समझाने के लिए बना है, असली बाज़ार का भाव नहीं, और इसे हम zone की तरह देखेंगे।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic look, dark navy financial studio with clean professional graphics, gold highlights, soft cool key light with a warm gold rim light, shallow depth of field, crisp modern detail. A close-up of Arav, an Indian man in his mid-thirties with short black hair, a trimmed beard, a navy blazer over a light shirt and a calm confident expression, with a serious expression, blank red-edged card shapes softly floating out of focus behind him in the navy studio, warm gold rim light on his cheek. Every screen, panel and card in the picture is plain and blank, with no readable text, numbers or logos, and no real person's likeness.",
+   "video_prompt": "The camera drifts slowly closer. Initially Arav, an Indian man in his mid-thirties with short black hair, a trimmed beard, a navy blazer over a light shirt and a calm confident expression looks at the camera seriously. A moment later he raises one finger. Then he lowers it and nods once. The movement stays slow and gentle. No one speaks; only a quiet studio room tone is heard. Photorealistic cinematic look, dark navy financial studio with clean professional graphics, gold highlights, soft cool key light with a warm gold rim light, shallow depth of field, crisp modern detail.",
+   "narration": "अब चार आम ग़लतियाँ। बहुत सारे levels बनाना, zone को सटीक कीमत मानना, हर breakout पर खरीद लेना, और stop loss व position sizing को नज़रअंदाज़ करना।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic look, dark navy financial studio with clean professional graphics, gold highlights, soft cool key light with a warm gold rim light, shallow depth of field, crisp modern detail. A medium shot of Arav, an Indian man in his mid-thirties with short black hair, a trimmed beard, a navy blazer over a light shirt and a calm confident expression, smiling slightly, a row of blank gold-edged cards and a blank gold button shape behind him in the navy studio, soft cool light. Every screen, panel and card in the picture is plain and blank, with no readable text, numbers or logos, and no real person's likeness.",
+   "video_prompt": "The camera pulls out slowly. Initially Arav, an Indian man in his mid-thirties with short black hair, a trimmed beard, a navy blazer over a light shirt and a calm confident expression smiles slightly at the camera. A moment later he opens his palm in a friendly gesture. Then he gives a small nod. The movement stays slow and gentle. No one speaks; only a quiet studio room tone is heard. Photorealistic cinematic look, dark navy financial studio with clean professional graphics, gold highlights, soft cool key light with a warm gold rim light, shallow depth of field, crisp modern detail.",
+   "narration": "ऐसे ही Trading Concepts को आसान हिंदी में सीखने के लिए TradeSmart India को Subscribe करें। अगले विषय के लिए कमेंट में बताइए, आप कौन सा concept सीखना चाहते हैं?",
+   "seconds": 10,
+   "transition": null
+  }
+ ],
+ "upload": {
+  "title": "TradeSmart presenter sample",
+  "description": "Sample presenter clips (AI generated).",
+  "tags": [
+   "tradesmart india",
+   "support resistance",
+   "hindi",
+   "trading education",
+   "sample"
+  ]
+ }
+}
