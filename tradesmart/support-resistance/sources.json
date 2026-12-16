@@ -1,0 +1,93 @@
+{
+ "video": "Support and Resistance Explained",
+ "generated": "2026-12-16",
+ "retrieval_status": "NO SOURCE PAGE WAS OPENED: the hosts were blocked in the session",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Zerodha Varsity: Technical Analysis, support and resistance chapter",
+   "url": "https://zerodha.com/varsity/chapter/support-resistance/",
+   "publication_date": "unknown",
+   "retrieved": null,
+   "status": "NOT OPENED (host zerodha.com not allowed); URL is a guess to confirm",
+   "use": "definitions, zones, role reversal"
+  },
+  {
+   "id": "S2",
+   "title": "Investopedia: Support and Resistance Basics",
+   "url": "https://www.investopedia.com/trading/support-and-resistance-basics/",
+   "publication_date": "unknown",
+   "retrieved": null,
+   "status": "NOT OPENED (fetch refused)",
+   "use": "second source for definitions and breakout confirmation"
+  },
+  {
+   "id": "S3",
+   "title": "NSE / niftyindices.com historical index data (OHLC)",
+   "url": "https://www.nseindia.com/",
+   "publication_date": "n/a",
+   "retrieved": null,
+   "status": "NOT OPENED (host nseindia.com not allowed)",
+   "use": "scene 5 real historical chart"
+  },
+  {
+   "id": "S4",
+   "title": "SEBI investor-education material on risk and position sizing",
+   "url": null,
+   "publication_date": "unknown",
+   "retrieved": null,
+   "status": "NOT SEARCHED",
+   "use": "stop loss and position sizing teaching points"
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Support and resistance are price areas where price has repeatedly paused or reversed",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "status": "UNVERIFIED"
+  },
+  {
+   "id": "C2",
+   "text": "They are better treated as zones than exact prices",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "status": "UNVERIFIED"
+  },
+  {
+   "id": "C3",
+   "text": "A broken support can become resistance (role reversal)",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "status": "UNVERIFIED"
+  },
+  {
+   "id": "C4",
+   "text": "A breakout is commonly judged by a close beyond the zone with supporting volume; a wick alone is not a breakout",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "status": "UNVERIFIED"
+  },
+  {
+   "id": "C5",
+   "text": "Stop loss and position sizing limit the loss of a wrong idea",
+   "sources": [
+    "S4"
+   ],
+   "status": "UNVERIFIED"
+  }
+ ],
+ "chart_data": {
+  "c1_hook, c3_support, c4_resistance_breakout, c4_resistance_reject, c6_mistakes": "SIMULATED (seeded, make_charts.py); numbered candles, no real dates or tickers",
+  "scene_5": "NOT AVAILABLE: needs verified NSE/BSE OHLCV"
+ }
+}
