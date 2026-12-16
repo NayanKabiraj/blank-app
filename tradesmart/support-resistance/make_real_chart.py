@@ -76,9 +76,16 @@ def find(rows: list[tuple]):
 def main() -> None:
     src = sys.argv[1] if len(sys.argv) > 1 else None
     rows = load(src)
-    _, s, nh, zh, nl, zl = find(rows)
-    win = rows[s:s + W]
-    CSV.parent.mkdir(exist_ok=True)
+    zones = CSV.with_name("c5_zones.json")
+    if src:
+        _, s, nh, zh, nl, zl = find(rows)
+        win = rows[s:s + W]
+        zones.parent.mkdir(exist_ok=True)
+        zones.write_text(json.dumps({"pivot_highs": nh, "resistance": list(zh), "pivot_lows": nl, "support": list(zl)}))
+    else:                                             # later runs: the saved window and the saved zones (the data is only 130 candles)
+        z = json.loads(zones.read_text())
+        nh, zh, nl, zl = z["pivot_highs"], tuple(z["resistance"]), z["pivot_lows"], tuple(z["support"])
+        win, s = rows, 0
     if src:                                           # keep only the shown window (small, reproducible)
         with CSV.open("w", newline="") as f:
             w = csv.writer(f)
