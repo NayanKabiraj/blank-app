@@ -1,1238 +1,1494 @@
 {
- "generated": "2026-12-16T00:12:38+00:00",
+ "generated": "2026-12-16T00:15:22+00:00",
  "queries": {
-  "sabji katne ki patti ke neeche gila kapda": {
-   "suggest": [],
+  "aloo posto recipe bangla": {
+   "suggest": [
+    {
+     "phrase": "aloo posto recipe in bengali",
+     "score": 19.0
+    },
+    {
+     "phrase": "alu posto recipe in bengali",
+     "score": 10.83
+    },
+    {
+     "phrase": "aloo posto recipe bengali",
+     "score": 7.0
+    },
+    {
+     "phrase": "aloo posto",
+     "score": 1.05
+    },
+    {
+     "phrase": "jhinge aloo posto bengali recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "alu posto recipe",
+     "score": 0.45
+    }
+   ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 553,
+    "median_seconds": 281,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 86,
+    "recurring_words": [
+     "posto",
+     "recipe",
+     "aloo",
+     "bengali",
+     "potato",
+     "with",
+     "poppy",
+     "seeds"
+    ],
+    "common_tags": [
+     "aloo posto recipe",
+     "aloo posto",
+     "aloo posto recipe in bengali",
+     "bengali aloo posto recipe",
+     "aloo posto ki sabji",
+     "posto recipe",
+     "aloo posto bengali recipe",
+     "traditional bengali aloo posto"
+    ],
+    "outliers": [
+     {
+      "title": "Niramish Jhinge Alu Posto Recipe | ঝিঙে আলু পোস্ত | Jhinge Aloo Posto Recipe Bengali | Turai Recipe",
+      "channel": "Freshly Cooked⬆",
+      "views": 269790,
+      "subs": 3810,
+      "ratio": 70.8,
+      "age_days": 1703,
+      "seconds": 169,
+      "tags": [
+       "Freshly Cooked",
+       "ঝিঙে আলু পোস্ত",
+       "posto jhinge recipe",
+       "posto recipe bengali",
+       "posto recipe",
+       "jhinge alu posto recipe in bengali"
+      ]
+     },
+     {
+      "title": "Perfect Aloo Posto Recipe | Aloo Posto Bengali Recipe | Potato with Poppy Seeds",
+      "channel": "The Spice Pan",
+      "views": 15287,
+      "subs": 3220,
+      "ratio": 4.7,
+      "age_days": 2066,
+      "seconds": 281,
+      "tags": [
+       "aloo posta",
+       "aloo posta dana ki sabji",
+       "aloo posto",
+       "aloo posto recipe",
+       "aloo posto sabji",
+       "aaloo posta"
+      ]
+     },
+     {
+      "title": "দুর্দান্ত স্বাদের আলু পোস্ত রেসিপি | Aloo Posto Recipe in Bengali | Niramish Alu Posto Recipe",
+      "channel": "Yum Eats Bangla",
+      "views": 89285,
+      "subs": 33200,
+      "ratio": 2.7,
+      "age_days": 1210,
+      "seconds": 312,
+      "tags": [
+       "aloo posto",
+       "aloo posto recipe",
+       "bengali aloo posto recipe",
+       "aloo posto recipe in bengali",
+       "aloo posto ki sabji",
+       "aloo posto bengali recipe"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "আলুপোস্ত এইভাবে বানালে স্বাদ হবে অন্যরকম|মিক্সার এ কিভাবে বাটবেন পোস্ত|Aloo Posto Pure Bengali Style",
+      "channel": "Tanhir Paakshala",
+      "views": 2743050,
+      "subs": 2160000,
+      "ratio": 1.3,
+      "age_days": 2457,
+      "seconds": 495,
+      "tags": []
+     },
+     {
+      "title": "Aloo Posto Recipe—Tips and Tricks—Easy and Quick Bengali Vegetarian Recipe",
+      "channel": "Bong Eats",
+      "views": 1726321,
+      "subs": 1650000,
+      "ratio": 1.0,
+      "age_days": 2847,
+      "seconds": 231,
+      "tags": [
+       "aloo posto bhaja",
+       "aloo posto ranna",
+       "aloo posto bengali",
+       "aloo posto ki sabji",
+       "aloo posto curry",
+       "aloo posto fry"
+      ]
+     },
+     {
+      "title": "Aloo Posto Recipe | Bengali Aloo Posto | Potato with Poppy Seeds | Bengali Recipe by kabitaskitchen",
+      "channel": "Kabita's Kitchen",
+      "views": 1210867,
+      "subs": 14600000,
+      "ratio": 0.1,
+      "age_days": 3743,
+      "seconds": 334,
+      "tags": [
+       "authentic bengali aloo posto recipe",
+       "traditional bengali aloo posto",
+       "alu posto recipe",
+       "how to make aloo posto recipe",
+       "bengali potato recipe with poppy seeds",
+       "bengali potato recipe"
+      ]
+     },
+     {
+      "title": "৩ ধরণের আলু পোস্ত বানানোর সঠিক ও সহজ পদ্ধতি | Aloo Posto Recipe Bangla | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 1082393,
+      "subs": 3970000,
+      "ratio": 0.3,
+      "age_days": 510,
+      "seconds": 940,
+      "tags": [
+       "aloo posto",
+       "aloo posto recipe",
+       "bengali aloo posto recipe",
+       "aloo posto recipe in bengali",
+       "aloo posto ki sabji",
+       "aloo posto bengali recipe"
+      ]
+     },
+     {
+      "title": "Niramish Jhinge Alu Posto Recipe | ঝিঙে আলু পোস্ত | Jhinge Aloo Posto Recipe Bengali | Turai Recipe",
+      "channel": "Freshly Cooked⬆",
+      "views": 269790,
+      "subs": 3810,
+      "ratio": 70.8,
+      "age_days": 1703,
+      "seconds": 169,
+      "tags": [
+       "Freshly Cooked",
+       "ঝিঙে আলু পোস্ত",
+       "posto jhinge recipe",
+       "posto recipe bengali",
+       "posto recipe",
+       "jhinge alu posto recipe in bengali"
+      ]
+     }
+    ]
+   }
+  },
+  "aloo posto recipe bengali": {
+   "suggest": [
+    {
+     "phrase": "aloo posto recipe in bengali",
+     "score": 8.98
+    },
+    {
+     "phrase": "alu posto recipe in bengali",
+     "score": 5.98
+    },
+    {
+     "phrase": "aloo posto recipe bengali style",
+     "score": 4.5
+    },
+    {
+     "phrase": "aloo posto bengali recipe atanur rannaghar",
+     "score": 2.14
+    },
+    {
+     "phrase": "aloo posto bengali recipe with onion",
+     "score": 2.12
+    },
+    {
+     "phrase": "bengali recipe aloo posto kaise banate hain",
+     "score": 1.83
+    },
+    {
+     "phrase": "aloo posto bengali recipe in hindi",
+     "score": 1.37
+    },
+    {
+     "phrase": "lau aloo posto bengali recipe",
+     "score": 1.25
+    },
+    {
+     "phrase": "aloo fulkopi posto recipe in bengali",
+     "score": 1.14
+    },
+    {
+     "phrase": "aloo posto bengali recipe without onion",
+     "score": 1.11
+    },
+    {
+     "phrase": "aloo potol posto recipe bengali",
+     "score": 1.1
+    },
+    {
+     "phrase": "bhindi aloo posto bengali recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "chichinga aloo posto recipe bengali",
+     "score": 1.0
+    },
+    {
+     "phrase": "data aloo posto recipe bengali",
+     "score": 1.0
+    },
+    {
+     "phrase": "aloo posto bengali recipe niramish",
+     "score": 1.0
+    },
+    {
+     "phrase": "aloo tomato posto bengali recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "potol aloo posto bengali recipe niramish",
+     "score": 0.83
+    },
+    {
+     "phrase": "aloo posto jhol recipe in bengali",
+     "score": 0.7
+    },
+    {
+     "phrase": "aloo posto bhaja recipe in bengali",
+     "score": 0.61
+    },
+    {
+     "phrase": "bengali style aloo posto ki recipe",
+     "score": 0.58
+    },
+    {
+     "phrase": "authentic bengali aloo posto recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "posto aloo dum recipe bengali",
+     "score": 0.5
+    },
+    {
+     "phrase": "aloo posto fry recipe in bengali",
+     "score": 0.5
+    },
+    {
+     "phrase": "bengali aloo posto ki recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "aloo pyaz posto bengali recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "jhinge aloo posto recipe bengali style",
+     "score": 0.5
+    },
+    {
+     "phrase": "niramish jhinge aloo posto recipe in bengali",
+     "score": 0.43
+    },
+    {
+     "phrase": "jhinge aloo posto recipe bengali",
+     "score": 0.33
+    },
+    {
+     "phrase": "dim aloo posto bengali recipe",
+     "score": 0.33
+    },
+    {
+     "phrase": "lau aloo posto recipe in bengali",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 248,
     "share_shorts": 0.0,
     "share_questions": 0.0,
     "median_title_chars": 89,
     "recurring_words": [
-     "patti",
-     "cutting",
-     "stitching",
-     "easy",
-     "neck",
-     "design",
-     "gala",
-     "perfect",
-     "tarika",
-     "lace"
+     "posto",
+     "recipe",
+     "aloo",
+     "bengali",
+     "poppy",
+     "seeds",
+     "jhinge",
+     "potato",
+     "with",
+     "niramish"
     ],
     "common_tags": [
-     "stych studio",
-     "easy neck design",
-     "neck design tutorial"
+     "aloo posto",
+     "aloo posto recipe",
+     "aloo posto ki sabji",
+     "aloo posto recipe in bengali",
+     "bengali aloo posto recipe",
+     "aloo posto bengali recipe",
+     "posto recipe",
+     "posto recipe bengali"
     ],
     "outliers": [
      {
-      "title": "Perfect Back Neck Cutting & Stitching | Kameez Ka Pichla Gala Banane Ka Tarika",
-      "channel": "Beauty Compared",
-      "views": 502945,
-      "subs": 3420,
-      "ratio": 147.1,
-      "age_days": 1233,
-      "seconds": 270,
+      "title": "Niramish Jhinge Alu Posto Recipe | ঝিঙে আলু পোস্ত | Jhinge Aloo Posto Recipe Bengali | Turai Recipe",
+      "channel": "Freshly Cooked⬆",
+      "views": 269790,
+      "subs": 3810,
+      "ratio": 70.8,
+      "age_days": 1703,
+      "seconds": 169,
       "tags": [
-       "StitchingWay",
-       "Stitching Way",
-       "Perfect Back Neck Cutting & Stitching",
-       "Kameez Ka Pichla Gala Banane Ka Tarika",
-       "how to make back neck of kameez",
-       "back neck design cutting and stitching"
+       "Freshly Cooked",
+       "ঝিঙে আলু পোস্ত",
+       "posto jhinge recipe",
+       "posto recipe bengali",
+       "posto recipe",
+       "jhinge alu posto recipe in bengali"
       ]
      },
      {
-      "title": "Round V Neck Design | V placket Patti Neck Design cutting and Stitching | Stitching Ideas with Sono",
-      "channel": "Stitching Ideas with Sono",
-      "views": 2428580,
-      "subs": 61900,
-      "ratio": 39.2,
-      "age_days": 1572,
-      "seconds": 474,
+      "title": "ঝিঙে পোস্ত |Traditional Bengali Jhinge Posto|most popular jhinge aloo posto recipe | niramish ranna",
+      "channel": "Cook With Mahuya",
+      "views": 611553,
+      "subs": 10500,
+      "ratio": 58.2,
+      "age_days": 1954,
+      "seconds": 185,
       "tags": [
-       "Stitching Ideas with Sono",
-       "Stitching Ideas",
-       "Stitching Ideas Sono",
-       "Sono",
-       "Sewing tips for Biggners",
-       "V placket Neck Design cutting and Stitching"
+       "jhinge posto",
+       "ridged gourd recipe",
+       "ঝিঙে পোস্ত",
+       "ridge gourd recipes",
+       "aloo posto",
+       "jhinge aloo posto"
       ]
      },
      {
-      "title": "Easy Ban Patti Gala Cutting and Stitching | Perfect Ban Gala Design Step by Step",
-      "channel": "Qamar Stitches",
-      "views": 282798,
-      "subs": 9750,
-      "ratio": 29.0,
-      "age_days": 400,
-      "seconds": 794,
+      "title": "Perfect Aloo Posto Recipe | Aloo Posto Bengali Recipe | Potato with Poppy Seeds",
+      "channel": "The Spice Pan",
+      "views": 15287,
+      "subs": 3220,
+      "ratio": 4.7,
+      "age_days": 2066,
+      "seconds": 281,
       "tags": [
-       "ban patti gala cutting and stitching",
-       "ban gala design",
-       "ban patti cutting ka tarika",
-       "ban neck design cutting",
-       "ban patti stitching step by step",
-       "neck patti cutting"
+       "aloo posta",
+       "aloo posta dana ki sabji",
+       "aloo posto",
+       "aloo posto recipe",
+       "aloo posto sabji",
+       "aaloo posta"
       ]
      },
      {
-      "title": "Chinese Collar Without Cutting || V Shape Overlap Easy Cutting & Stitching ",
-      "channel": "Short stitching",
-      "views": 104359,
-      "subs": 6530,
-      "ratio": 16.0,
-      "age_days": 290,
-      "seconds": 497,
+      "title": "নিরামিষ দিনের জন্য পারফেক্ট আলু পোস্ত /aloo posto recipe/poppy seeds recipe/ perfect aloo posto..",
+      "channel": "Khai khai anu rannaghor",
+      "views": 287111,
+      "subs": 65900,
+      "ratio": 4.4,
+      "age_days": 1416,
+      "seconds": 248,
       "tags": [
-       "chinese collar without cut",
-       "bina cut collar design",
-       "chinese collar cutting",
-       "stylish neck design",
-       "ready made neck design",
-       "neck design tutorial"
+       "https://youtu.be/Pk4LeBpGTyI",
+       "https://youtu.be/pDG-CiKtR9w",
+       "https://youtu.be/SXETZBBtlw8",
+       "https://youtu.be/hmRqeFNU5PE",
+       "https://youtu.be/moGxLKyNmSQ",
+       "https://youtu.be/IFfUdbky4m8"
       ]
      },
      {
-      "title": "🙂Easy Gate Parda Ki Patti👌Beautiful💗Toran Patti | Gate Parda Ki Patti Kaise Bune Hindi Men | Crochet",
-      "channel": "Creative Noorjahan",
-      "views": 1097122,
-      "subs": 146000,
-      "ratio": 7.5,
-      "age_days": 2380,
-      "seconds": 660,
+      "title": "দুর্দান্ত স্বাদের আলু পোস্ত রেসিপি | Aloo Posto Recipe in Bengali | Niramish Alu Posto Recipe",
+      "channel": "Yum Eats Bangla",
+      "views": 89285,
+      "subs": 33200,
+      "ratio": 2.7,
+      "age_days": 1210,
+      "seconds": 312,
       "tags": [
-       "Beautiful Get Patti",
-       "How To Make By N G",
-       "Toran Kaise Bnayen",
-       "Crochet Get Parda Border",
-       "Lace Crochet",
-       "Simple & Easy Toran Patti"
+       "aloo posto",
+       "aloo posto recipe",
+       "bengali aloo posto recipe",
+       "aloo posto recipe in bengali",
+       "aloo posto ki sabji",
+       "aloo posto bengali recipe"
       ]
-     },
-     {
-      "title": "कुर्ती के चाक में गुम गोटा लेस ऐसे लगायें | Invisible gotta patti lace in kurti chaak. Samosa lace.",
-      "channel": "Noor fashion studio",
-      "views": 190733,
-      "subs": 50000,
-      "ratio": 3.8,
-      "age_days": 1760,
-      "seconds": 361,
-      "tags": [
-       "noor fashion studio",
-       "kurti side slit",
-       "kurti chaak",
-       "kurti chalk",
-       "lace in kurti side slit",
-       "how to make kurti side slit with lace"
-      ]
-     },
-     {
-      "title": "Easy & Beautiful Lace Neck Design Cutting and Stitching",
-      "channel": "Shree Boutique",
-      "views": 4074372,
-      "subs": 1480000,
-      "ratio": 2.8,
-      "age_days": 1543,
-      "seconds": 507,
-      "tags": [
-       "Lace Neck Design",
-       "Beautiful Lace Neck Design",
-       "Easy Neck Design",
-       "Neck Design Cutting and Stitching",
-       "Trendy Neck Design",
-       "Trendy Neck Design Cutting and Stitching"
-      ]
-     },
-     {
-      "title": "Brand style 😍 Neck patti bnane ka Asan tarika | Neck design",
-      "channel": "Nisa Libas maker",
-      "views": 782380,
-      "subs": 347000,
-      "ratio": 2.3,
-      "age_days": 296,
-      "seconds": 564,
-      "tags": []
      }
     ],
     "top_by_views": [
      {
-      "title": "Easy & Beautiful Lace Neck Design Cutting and Stitching",
-      "channel": "Shree Boutique",
-      "views": 4074372,
-      "subs": 1480000,
-      "ratio": 2.8,
-      "age_days": 1543,
-      "seconds": 507,
+      "title": "আলুপোস্ত এইভাবে বানালে স্বাদ হবে অন্যরকম|মিক্সার এ কিভাবে বাটবেন পোস্ত|Aloo Posto Pure Bengali Style",
+      "channel": "Tanhir Paakshala",
+      "views": 2743050,
+      "subs": 2160000,
+      "ratio": 1.3,
+      "age_days": 2457,
+      "seconds": 495,
+      "tags": []
+     },
+     {
+      "title": "Aloo Posto Recipe—Tips and Tricks—Easy and Quick Bengali Vegetarian Recipe",
+      "channel": "Bong Eats",
+      "views": 1726331,
+      "subs": 1650000,
+      "ratio": 1.0,
+      "age_days": 2847,
+      "seconds": 231,
       "tags": [
-       "Lace Neck Design",
-       "Beautiful Lace Neck Design",
-       "Easy Neck Design",
-       "Neck Design Cutting and Stitching",
-       "Trendy Neck Design",
-       "Trendy Neck Design Cutting and Stitching"
+       "aloo posto bhaja",
+       "aloo posto ranna",
+       "aloo posto bengali",
+       "aloo posto ki sabji",
+       "aloo posto curry",
+       "aloo posto fry"
       ]
      },
      {
-      "title": "Round V Neck Design | V placket Patti Neck Design cutting and Stitching | Stitching Ideas with Sono",
-      "channel": "Stitching Ideas with Sono",
-      "views": 2428580,
-      "subs": 61900,
-      "ratio": 39.2,
-      "age_days": 1572,
-      "seconds": 474,
-      "tags": [
-       "Stitching Ideas with Sono",
-       "Stitching Ideas",
-       "Stitching Ideas Sono",
-       "Sono",
-       "Sewing tips for Biggners",
-       "V placket Neck Design cutting and Stitching"
-      ]
-     },
-     {
-      "title": "बेसन की ऐसी सब्ज़ी जिसकी सब तारीफ करेंगे | Besan Katli Recipe | Besan ki Sabzi Recipe |KabitasKitchen",
+      "title": "Aloo Posto Recipe | Bengali Aloo Posto | Potato with Poppy Seeds | Bengali Recipe by kabitaskitchen",
       "channel": "Kabita's Kitchen",
-      "views": 1814330,
+      "views": 1210867,
       "subs": 14600000,
       "ratio": 0.1,
-      "age_days": 1336,
-      "seconds": 553,
+      "age_days": 3743,
+      "seconds": 334,
       "tags": [
-       "बेसन की ऐसी सब्ज़ी जिसकी सब तारीफ करेंगे",
-       "besan ki sabji",
-       "besan ki sabzi bihari style",
-       "besan ki sabji recipe",
-       "besan ki sabji kaise banate hain",
-       "gatte ki sabji"
+       "authentic bengali aloo posto recipe",
+       "traditional bengali aloo posto",
+       "alu posto recipe",
+       "how to make aloo posto recipe",
+       "bengali potato recipe with poppy seeds",
+       "bengali potato recipe"
       ]
      },
      {
-      "title": "नए लोग सबसे ज्यादा करते है ये गलती Perfect Blouse Cutting in Hindi | Simple Blouse Tutorial",
-      "channel": "Tailoring in Hindi",
-      "views": 1272894,
-      "subs": 2110000,
-      "ratio": 0.6,
-      "age_days": 1576,
-      "seconds": 594,
+      "title": "৩ ধরণের আলু পোস্ত বানানোর সঠিক ও সহজ পদ্ধতি | Aloo Posto Recipe Bangla | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 1082393,
+      "subs": 3970000,
+      "ratio": 0.3,
+      "age_days": 510,
+      "seconds": 940,
       "tags": [
-       "Blouse Cutting",
-       "Simple Blouse Cutting",
-       "Blouse Cutting in Hindi",
-       "Blouse Cutting Kaise Kare",
-       "How to Cutting Blouse",
-       "Blouse Cutting Easy Method"
+       "aloo posto",
+       "aloo posto recipe",
+       "bengali aloo posto recipe",
+       "aloo posto recipe in bengali",
+       "aloo posto ki sabji",
+       "aloo posto bengali recipe"
       ]
      },
      {
-      "title": "🙂Easy Gate Parda Ki Patti👌Beautiful💗Toran Patti | Gate Parda Ki Patti Kaise Bune Hindi Men | Crochet",
-      "channel": "Creative Noorjahan",
-      "views": 1097122,
-      "subs": 146000,
-      "ratio": 7.5,
-      "age_days": 2380,
-      "seconds": 660,
+      "title": "ঝিঙে পোস্ত |Traditional Bengali Jhinge Posto|most popular jhinge aloo posto recipe | niramish ranna",
+      "channel": "Cook With Mahuya",
+      "views": 611553,
+      "subs": 10500,
+      "ratio": 58.2,
+      "age_days": 1954,
+      "seconds": 185,
       "tags": [
-       "Beautiful Get Patti",
-       "How To Make By N G",
-       "Toran Kaise Bnayen",
-       "Crochet Get Parda Border",
-       "Lace Crochet",
-       "Simple & Easy Toran Patti"
+       "jhinge posto",
+       "ridged gourd recipe",
+       "ঝিঙে পোস্ত",
+       "ridge gourd recipes",
+       "aloo posto",
+       "jhinge aloo posto"
       ]
      }
     ]
    }
   },
-  "sabji ek size me kaatne ke fayde": {
+  "posto recipe": {
    "suggest": [
     {
-     "phrase": "sabji katne ka tarika",
-     "score": 17.5
+     "phrase": "posto recipe bengali",
+     "score": 1.5
     },
     {
-     "phrase": "sabji katne ka chaku",
-     "score": 1.0
-    },
-    {
-     "phrase": "sabji cut karne ka tarika",
-     "score": 1.0
-    },
-    {
-     "phrase": "chaku se sabji katne ka tarika",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 591,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 97,
-    "recurring_words": [
-     "cutting",
-     "blouse",
-     "size"
-    ],
-    "common_tags": [],
-    "outliers": [
-     {
-      "title": "38 Size 4 Tucks blouse cutting करने का सही तरीका /Belt blouse cutting /Deep neck blouse cutting",
-      "channel": "Stylo Boutique",
-      "views": 2539313,
-      "subs": 495000,
-      "ratio": 5.1,
-      "age_days": 1766,
-      "seconds": 750,
-      "tags": [
-       "38 Size 4 Tucks blouse cutting करने का सही तरीका",
-       "Belt blouse cutting",
-       "Stylo Boutique",
-       "Blouse designs",
-       "4 dot blouse cutting",
-       "Deep neck blouse cutting"
-      ]
-     },
-     {
-      "title": "अब किसी भी साइज में लेडीज स्वेटर और कार्डिगन आसानी से बनाएं,S,M,L,XL,XXL, Full Measurement.",
-      "channel": "Pushpa Creation",
-      "views": 207880,
-      "subs": 41600,
-      "ratio": 5.0,
-      "age_days": 1187,
-      "seconds": 561,
-      "tags": []
-     },
-     {
-      "title": "गला ऊपर चढ़ने का क्या कारण होता है, सोल्डर कटिंग करने का सही तरीका || 41 Size Kurti Cutting",
-      "channel": "Kriti The Creation",
-      "views": 2114643,
-      "subs": 560000,
-      "ratio": 3.8,
-      "age_days": 1888,
-      "seconds": 830,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "कटहल की सब्ज़ी बनाने का ऐसा स्वादिष्ट तरीका जो हेल्थी भी हो और टेस्टी भी - Kathal Ki Sabji Jackfruit",
-      "channel": "bharatzkitchen HINDI",
-      "views": 24336333,
-      "subs": 15000000,
-      "ratio": 1.6,
-      "age_days": 1701,
-      "seconds": 462,
-      "tags": []
-     },
-     {
-      "title": "38 Size 4 Tucks blouse cutting करने का सही तरीका /Belt blouse cutting /Deep neck blouse cutting",
-      "channel": "Stylo Boutique",
-      "views": 2539313,
-      "subs": 495000,
-      "ratio": 5.1,
-      "age_days": 1766,
-      "seconds": 750,
-      "tags": [
-       "38 Size 4 Tucks blouse cutting करने का सही तरीका",
-       "Belt blouse cutting",
-       "Stylo Boutique",
-       "Blouse designs",
-       "4 dot blouse cutting",
-       "Deep neck blouse cutting"
-      ]
-     },
-     {
-      "title": "गला ऊपर चढ़ने का क्या कारण होता है, सोल्डर कटिंग करने का सही तरीका || 41 Size Kurti Cutting",
-      "channel": "Kriti The Creation",
-      "views": 2114643,
-      "subs": 560000,
-      "ratio": 3.8,
-      "age_days": 1888,
-      "seconds": 830,
-      "tags": []
-     },
-     {
-      "title": "बीन्स की सब्जी ऐसे बनाएँगे तो बिना भूख के भी 4 रोटी खाएँगे Green Beans Curry Recipe | Beans Curry",
-      "channel": "Shaluzlovebook Kitchen. ",
-      "views": 1634285,
-      "subs": 3710000,
-      "ratio": 0.4,
-      "age_days": 2142,
-      "seconds": 263,
-      "tags": [
-       "green beans ki sukhi sabzi",
-       "green beans recipe",
-       "green beans ki sabzi in hindi",
-       "beans ki sabzi",
-       "aloo beans ki sabzi",
-       "aloo beans ki sabji"
-      ]
-     },
-     {
-      "title": "How to Choose Right Pressure Cooker - Shape, Size, Material | कौनसा प्रेशर कुकर खरीदें  | UrbanRasoi",
-      "channel": "Urban Rasoi",
-      "views": 875876,
-      "subs": 890000,
-      "ratio": 1.0,
-      "age_days": 1831,
-      "seconds": 386,
-      "tags": [
-       "pressure cooker",
-       "how to select a pressure cooker",
-       "pressure cooker reviews",
-       "pressure cooker reviews 2021",
-       "handi shape pressure cooker",
-       "कौनसा प्रेशर कुकर खरीदें"
-      ]
-     }
-    ]
-   }
-  },
-  "kadhai me bhid na kare": {
-   "suggest": [],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 205,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 92,
-    "recurring_words": [
-     "song",
-     "punjabi",
-     "haryanvi",
-     "official",
-     "video",
-     "songs",
-     "raghav",
-     "embroidery"
-    ],
-    "common_tags": [],
-    "outliers": [
-     {
-      "title": "Jaane Maan Ja Mere Aage Tej Naa Bane No SNITCHING - Vin WRLD Ft. Harshit Rao | | VIRAL HARYANVI SONG",
-      "channel": "Sonora Sphere",
-      "views": 254320,
-      "subs": 872,
-      "ratio": 254.3,
-      "age_days": 96,
-      "seconds": 232,
-      "tags": []
-     },
-     {
-      "title": "Khadi Matke (Official Video) Punit Chaudhary ,Sapna Chaudhary Ashu Twinkle | | New Haryanvi song",
-      "channel": "Black White Music",
-      "views": 126848383,
-      "subs": 935000,
-      "ratio": 135.7,
-      "age_days": 1029,
-      "seconds": 152,
-      "tags": [
-       "sapna chaudhary",
-       "khadi matke",
-       "sapna chaudhary new song",
-       "sapna chaudhary khadi matke",
-       "sapna chaudhary khadi matke new song",
-       "sapna choudhary"
-      ]
-     },
-     {
-      "title": "Kadhi On Madhi Dislo Tar Kulti Maar | Rap Mashup | Marathi x Hindi Rap | Sambata | Dj Akki",
-      "channel": "Dj Akki ReMix",
-      "views": 3327697,
-      "subs": 145000,
-      "ratio": 22.9,
-      "age_days": 507,
-      "seconds": 205,
-      "tags": []
-     },
-     {
-      "title": "PEKE (OFFICIAL VIDEO ) SIMUZIK | FEAT AMAR NOORI & AMMU I NEW PUNJABI SONG 2026",
-      "channel": "SIMUZIK",
-      "views": 791181,
-      "subs": 43700,
-      "ratio": 18.1,
-      "age_days": 188,
-      "seconds": 172,
-      "tags": [
-       "Peke",
-       "Peke song",
-       "peke new song",
-       "peke song punjabi",
-       "simuzik peke",
-       "simran peke"
-      ]
-     },
-     {
-      "title": "Goli Bhatkan Lagi | Masoom Sharma & Shiva Choudhary | Kay D & Aarohi Raghav | New Haryanvi Song 2025",
-      "channel": "Kay D",
-      "views": 17641020,
-      "subs": 1410000,
-      "ratio": 12.5,
-      "age_days": 669,
-      "seconds": 165,
-      "tags": [
-       "haryanvi song",
-       "haryanvi new song",
-       "latest haryanvi song",
-       "kay d new song",
-       "haryanvi",
-       "dj song"
-      ]
-     },
-     {
-      "title": "New Punjabi Songs 2021 | Sun Fer | Khan Bhaini (Official Video)  Latest Punjabi Songs 2021",
-      "channel": "Single Track Studio",
-      "views": 116300733,
-      "subs": 13300000,
-      "ratio": 8.7,
-      "age_days": 2211,
-      "seconds": 211,
-      "tags": [
-       "New punjabi songs 2021",
-       "Latest punjabi songs 2020",
-       "Latest punjabi songs 2021",
-       "New punjabi songs",
-       "New songs",
-       "Latest songs"
-      ]
-     },
-     {
-      "title": "Bheede Bheede Suit : Raj Mawar | Kay D | Anjali Raghav | Ashu Twinkle | New Haryanvi Song 2025",
-      "channel": "RJ DESI RECORDS",
-      "views": 1059582,
-      "subs": 259000,
-      "ratio": 4.1,
-      "age_days": 430,
-      "seconds": 179,
-      "tags": [
-       "Bheede Bheede Suit",
-       "Bheede Bheede Suit song",
-       "Bheede Bheede Suit haryanvi",
-       "Bheede Bheede Suit Raj Mawar",
-       "Ashu Twinkle song",
-       "haryanvi dj song"
-      ]
-     },
-     {
-      "title": "Bheed Mein Tanhaai Mein - Audio | Tumsa Nahin Dekha, Emraan Hashmi, Dia M, Udit Narayan, Shreya G",
-      "channel": "Saregama Music",
-      "views": 190805409,
-      "subs": 65900000,
-      "ratio": 2.9,
-      "age_days": 4530,
-      "seconds": 360,
-      "tags": [
-       "bheed mein tanhai mein",
-       "bheed mein tanhai mein mujhe tum yaad aate ho",
-       "bheed mein tanhai mein female version",
-       "emraan hashmi song",
-       "emraan hashmi",
-       "diya mirza"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Bheed Mein Tanhaai Mein - Audio | Tumsa Nahin Dekha, Emraan Hashmi, Dia M, Udit Narayan, Shreya G",
-      "channel": "Saregama Music",
-      "views": 190805409,
-      "subs": 65900000,
-      "ratio": 2.9,
-      "age_days": 4530,
-      "seconds": 360,
-      "tags": [
-       "bheed mein tanhai mein",
-       "bheed mein tanhai mein mujhe tum yaad aate ho",
-       "bheed mein tanhai mein female version",
-       "emraan hashmi song",
-       "emraan hashmi",
-       "diya mirza"
-      ]
-     },
-     {
-      "title": "Khadi Matke (Official Video) Punit Chaudhary ,Sapna Chaudhary Ashu Twinkle | | New Haryanvi song",
-      "channel": "Black White Music",
-      "views": 126848383,
-      "subs": 935000,
-      "ratio": 135.7,
-      "age_days": 1029,
-      "seconds": 152,
-      "tags": [
-       "sapna chaudhary",
-       "khadi matke",
-       "sapna chaudhary new song",
-       "sapna chaudhary khadi matke",
-       "sapna chaudhary khadi matke new song",
-       "sapna choudhary"
-      ]
-     },
-     {
-      "title": "New Punjabi Songs 2021 | Sun Fer | Khan Bhaini (Official Video)  Latest Punjabi Songs 2021",
-      "channel": "Single Track Studio",
-      "views": 116300733,
-      "subs": 13300000,
-      "ratio": 8.7,
-      "age_days": 2211,
-      "seconds": 211,
-      "tags": [
-       "New punjabi songs 2021",
-       "Latest punjabi songs 2020",
-       "Latest punjabi songs 2021",
-       "New punjabi songs",
-       "New songs",
-       "Latest songs"
-      ]
-     },
-     {
-      "title": "Goli Bhatkan Lagi | Masoom Sharma & Shiva Choudhary | Kay D & Aarohi Raghav | New Haryanvi Song 2025",
-      "channel": "Kay D",
-      "views": 17641020,
-      "subs": 1410000,
-      "ratio": 12.5,
-      "age_days": 669,
-      "seconds": 165,
-      "tags": [
-       "haryanvi song",
-       "haryanvi new song",
-       "latest haryanvi song",
-       "kay d new song",
-       "haryanvi",
-       "dj song"
-      ]
-     },
-     {
-      "title": "Pramod Premi New Song | झुलनिया ए गोरी | Jhulaniya Ae Gori | Shivani Singh | New Bhojpuri Song 2026",
-      "channel": "Saregama Hum Bhojpuri",
-      "views": 14902500,
-      "subs": 19900000,
-      "ratio": 0.7,
-      "age_days": 47,
-      "seconds": 228,
-      "tags": [
-       "Jhulaniya Ae Gori",
-       "Jhulaniya Ye Gori",
-       "Jhulaniya Ae Gori Song",
-       "Jhulaniya Ye Gori Song",
-       "झुलनिया ए गोरी",
-       "Pramod Premi Yadav"
-      ]
-     }
-    ]
-   }
-  },
-  "masale bhunkar pisne ka tarika": {
-   "suggest": [],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 337,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 96,
-    "recurring_words": [
-     "masala",
-     "powder",
-     "recipe",
-     "homemade",
-     "garam",
-     "kitchen"
-    ],
-    "common_tags": [
-     "sabji masala recipe",
-     "masala",
-     "sabji masala powder",
-     "garam masala recipe"
-    ],
-    "outliers": [
-     {
-      "title": "Achar Ka Masala/ आचारी सब्जी हो या आचार- सबके लिए सिर्फ एक मसाला/पारम्परिक आचार मसाला/pickle masala.",
-      "channel": "Archana's village kitchen",
-      "views": 1833766,
-      "subs": 12700,
-      "ratio": 144.4,
-      "age_days": 2142,
-      "seconds": 222,
-      "tags": [
-       "आचार मसाला रेसिपी",
-       "आचार मसाला",
-       "आचार मसाला कैसे बनायें घर पर",
-       "आचार मसाला कैसे बनायें",
-       "आचार मसाला रेसिपी हिंदी",
-       "Indian achar masala recipe"
-      ]
-     },
-     {
-      "title": "Homemade Garam Masala/घर पे अच्छा और खुशबूदार गरम मसाला कैसे बनाये/Garam Masala By Nk Recipe",
-      "channel": "Nilu's kitchen vlogs",
-      "views": 1080386,
-      "subs": 28500,
-      "ratio": 37.9,
-      "age_days": 2073,
-      "seconds": 214,
-      "tags": [
-       "Nk recipe",
-       "nilu's kitchen recipe",
-       "garam masala recipe, garam masala powder recipe, garam masala Ranveer brar, garam masala seivathu eppadi, garam masala banane ki vidhi, garam masala at home, garam masala banane ka tarika, गरम मसाला, garam masala powder, garam masala ingredients, garam masala spices, गरम मसाला सामग्री, गरम मसाला बनाने की विधि, गरम मसाला रेसिपी, how to make garam masala, garam masala recipe Hindi, garam masala, easy garam masala recipe, homemade garam masala"
-      ]
-     },
-     {
-      "title": "Achar ka masala recipe/50 से भी ज्यादा अचार और अचारी सब्जी के लिए सिर्फ एक मसाला घर में बनाए",
-      "channel": "Nutriveggies",
-      "views": 499989,
-      "subs": 147000,
-      "ratio": 3.4,
-      "age_days": 2392,
-      "seconds": 291,
-      "tags": [
-       "अचार का मसाला",
-       "Achar ka masala recipe at home",
-       "Aam ke achar ka masala kaise banate hai",
-       "Aam ka achar recipe",
-       "Nimbu ke achar ka masala",
-       "Home made achar ka masala recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "सिर्फ1चम्मच ये मसाला किसीभी सब्ज़ी में डाल दो उंगलियां न चाटने लगो तोकहना| Kitchen King Sabji Masala",
-      "channel": "CookwithParul",
-      "views": 10289421,
-      "subs": 11000000,
-      "ratio": 0.9,
-      "age_days": 1783,
-      "seconds": 507,
-      "tags": [
-       "sabji masala recipe",
-       "sabji masala",
-       "how to make sabji masala at home",
-       "sabzi masala",
-       "masala",
-       "sabji masala powder"
-      ]
-     },
-     {
-      "title": "Tasty Garam Masala | ख़ुशबूदार और बेस्ट गरम मसाला रेसिपी ।Homemade Garam Masala | Chef Ranveer Brar",
-      "channel": "Chef Ranveer Brar",
-      "views": 4332189,
-      "subs": 9080000,
-      "ratio": 0.5,
-      "age_days": 2378,
-      "seconds": 551,
-      "tags": [
-       "garam masala recipe",
-       "garam masala powder recipe",
-       "garam masala Ranveer brar",
-       "garam masala seivathu eppadi",
-       "garam masala banane ki vidhi",
-       "garam masala at home"
-      ]
-     },
-     {
-      "title": "Achar Ka Masala/ आचारी सब्जी हो या आचार- सबके लिए सिर्फ एक मसाला/पारम्परिक आचार मसाला/pickle masala.",
-      "channel": "Archana's village kitchen",
-      "views": 1833766,
-      "subs": 12700,
-      "ratio": 144.4,
-      "age_days": 2142,
-      "seconds": 222,
-      "tags": [
-       "आचार मसाला रेसिपी",
-       "आचार मसाला",
-       "आचार मसाला कैसे बनायें घर पर",
-       "आचार मसाला कैसे बनायें",
-       "आचार मसाला रेसिपी हिंदी",
-       "Indian achar masala recipe"
-      ]
-     },
-     {
-      "title": "Homemade Garam Masala/घर पे अच्छा और खुशबूदार गरम मसाला कैसे बनाये/Garam Masala By Nk Recipe",
-      "channel": "Nilu's kitchen vlogs",
-      "views": 1080386,
-      "subs": 28500,
-      "ratio": 37.9,
-      "age_days": 2073,
-      "seconds": 214,
-      "tags": [
-       "Nk recipe",
-       "nilu's kitchen recipe",
-       "garam masala recipe, garam masala powder recipe, garam masala Ranveer brar, garam masala seivathu eppadi, garam masala banane ki vidhi, garam masala at home, garam masala banane ka tarika, गरम मसाला, garam masala powder, garam masala ingredients, garam masala spices, गरम मसाला सामग्री, गरम मसाला बनाने की विधि, गरम मसाला रेसिपी, how to make garam masala, garam masala recipe Hindi, garam masala, easy garam masala recipe, homemade garam masala"
-      ]
-     },
-     {
-      "title": "सिर्फ1चम्मच ये मसाला किसीभी सब्ज़ी में डाल दो उंगलिया न चाटने लगो तोकहना | SABJI MASALA KITCHEN KING",
-      "channel": "CookwithParul",
-      "views": 892047,
-      "subs": 11000000,
-      "ratio": 0.1,
-      "age_days": 379,
-      "seconds": 808,
-      "tags": [
-       "SABJI MASALA RECPE",
-       "KITCHEN KING",
-       "sabji masala recipe",
-       "sabji masala powder",
-       "sabji masala kaise banaen",
-       "kitchen king masala kaise banaen"
-      ]
-     }
-    ]
-   }
-  },
-  "sabji me namak zyada ho gaya to kya kare": {
-   "suggest": [
-    {
-     "phrase": "sabji me namak jyada ho gaya to kya karen",
-     "score": 3.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 112,
-    "share_shorts": 0.13,
-    "share_questions": 0.13,
-    "median_title_chars": 86,
-    "recurring_words": [
-     "namak",
-     "tips",
-     "sabji",
-     "kitchen",
-     "salt",
-     "jyada",
-     "jaye",
-     "much",
-     "kare"
-    ],
-    "common_tags": [
-     "kitchen tips",
-     "excessive salt in sabji",
-     "sukhi sabji me namak jyada ho to kya karna chahiye"
-    ],
-    "outliers": [
-     {
-      "title": "Namak Tez Ho jaye to kya kare-Daal,Sabji,Sukhi sabji,Biriyani me /How To Reduce Excess salt in curry",
-      "channel": "loving moms kitchen n more",
-      "views": 222403,
-      "subs": 31100,
-      "ratio": 7.2,
-      "age_days": 2085,
-      "seconds": 295,
-      "tags": [
-       "How To Balance Excess Salt in Food",
-       "khane me namak jyda ho jaye to kya karna chahiye",
-       "खाने में नमक कम करने का तरीका",
-       "remedy for excess salt in food",
-       "excess salt in food how to get rid",
-       "daal mein namak tej ho jaye to kya kare"
-      ]
-     },
-     {
-      "title": "जब किसी भी सब्जी में नमक ज्यादा हो जाए तो अपनाइए ये 10 तरीके । Smart Kitchen Tips",
-      "channel": "Pista's Kitchen",
-      "views": 173092,
-      "subs": 39200,
-      "ratio": 4.4,
-      "age_days": 2272,
-      "seconds": 77,
-      "tags": [
-       "10 kitchentips",
-       "Kitchen tips",
-       "sabji me namak jyada ho jaye to kam kaise kare",
-       "sabji me namak jyada ho jaye to kya karna chahiye",
-       "jab sabji me namak jyada ho jaye to kya kare",
-       "dal me namak jyada ho jaye to kya kare"
-      ]
-     },
-     {
-      "title": "sabji me namak jyada ho to kya karna chahiye? सब्ज़ी में नमक कैसे कम करें।",
-      "channel": "Shahida Easy Recipes ",
-      "views": 58600,
-      "subs": 16200,
-      "ratio": 3.6,
-      "age_days": 1525,
-      "seconds": 108,
-      "tags": [
-       "sabji me namak jyada hone par kya kare",
-       "sabji me namak kaise kam kare",
-       "sabji me namak tej ho jaye toh kya karna chahiye",
-       "sabji me namak kam karne ka tarika",
-       "sabji me namak tej hone pr kya kare",
-       "how to remove extra salt from food"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "सब्जी में नमक कम करने के तरीके | How to fix too much salt in food | Kitchen Tips | Boldsky",
-      "channel": "Boldsky",
-      "views": 1291338,
-      "subs": 7210000,
-      "ratio": 0.2,
-      "age_days": 3284,
-      "seconds": 112,
-      "tags": [
-       "Excessive Salt in Sabji",
-       "Excessive Salt in pulse/ lentil",
-       "How to reduce salt from food",
-       "More salt in food",
-       "Tips to reduce salt from daal and sabji",
-       "Remedy for excessive salt in food"
-      ]
-     },
-     {
-      "title": "Namak Tez Ho jaye to kya kare-Daal,Sabji,Sukhi sabji,Biriyani me /How To Reduce Excess salt in curry",
-      "channel": "loving moms kitchen n more",
-      "views": 222403,
-      "subs": 31100,
-      "ratio": 7.2,
-      "age_days": 2085,
-      "seconds": 295,
-      "tags": [
-       "How To Balance Excess Salt in Food",
-       "khane me namak jyda ho jaye to kya karna chahiye",
-       "खाने में नमक कम करने का तरीका",
-       "remedy for excess salt in food",
-       "excess salt in food how to get rid",
-       "daal mein namak tej ho jaye to kya kare"
-      ]
-     },
-     {
-      "title": "Khane Mein Namak ( Salt ) Zyada Ho Jaye to Kya Karen || Beauty Conscious #kitchen",
-      "channel": "Beauty Conscious",
-      "views": 210488,
-      "subs": 172000,
-      "ratio": 1.2,
-      "age_days": 1790,
-      "seconds": 52,
-      "tags": [
-       "Khane mein namak kam kerne ka tarika",
-       "khane mein namak zyada ho jaye to",
-       "khane mein namak tej ho jaaye to kya karen",
-       "khane mein namak jyada ho jaye to kya karen",
-       "salan main namak tez ho jaye to kya Karna chahiye",
-       "salan main namak kam kerne ka tareeqa"
-      ]
-     },
-     {
-      "title": "जब किसी भी सब्जी में नमक ज्यादा हो जाए तो अपनाइए ये 10 तरीके । Smart Kitchen Tips",
-      "channel": "Pista's Kitchen",
-      "views": 173092,
-      "subs": 39200,
-      "ratio": 4.4,
-      "age_days": 2272,
-      "seconds": 77,
-      "tags": [
-       "10 kitchentips",
-       "Kitchen tips",
-       "sabji me namak jyada ho jaye to kam kaise kare",
-       "sabji me namak jyada ho jaye to kya karna chahiye",
-       "jab sabji me namak jyada ho jaye to kya kare",
-       "dal me namak jyada ho jaye to kya kare"
-      ]
-     },
-     {
-      "title": "Kitchen Hack : खाने में नमक ज्यादा हो जाए तो क्या करें, अपनाएं ये Easy Tips । Boldsky *Health",
-      "channel": "Boldsky",
-      "views": 93366,
-      "subs": 7210000,
-      "ratio": 0.0,
-      "age_days": 1437,
-      "seconds": 162,
-      "tags": [
-       "khane me namak jyada ho jaye to kya kare",
-       "khane me namak jyada ho to kya kare",
-       "khane me namak kam karne ke liye kya karna chahiye",
-       "kitchen easy tips",
-       "kitchen hacks",
-       "किचन हैक्स"
-      ]
-     }
-    ]
-   }
-  },
-  "kitchen tips in hindi": {
-   "suggest": [
-    {
-     "phrase": "kitchen tips",
-     "score": 10.62
-    },
-    {
-     "phrase": "kitchen टिप्स",
-     "score": 9.29
-    },
-    {
-     "phrase": "kitchen tricks",
-     "score": 5.85
-    },
-    {
-     "phrase": "kitchen tips in hindi useful information",
-     "score": 4.5
-    },
-    {
-     "phrase": "kitchen tips and tricks in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "kitchen deep cleaning tips in hindi",
-     "score": 1.67
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks in hindi",
-     "score": 1.48
-    },
-    {
-     "phrase": "kitchen cleaning tips in hindi",
+     "phrase": "posto recipe odia",
      "score": 1.33
     },
     {
-     "phrase": "kitchen tips shorts",
-     "score": 1.27
+     "phrase": "alu posto recipe with tomato",
+     "score": 1.25
     },
     {
-     "phrase": "kitchen tips and tricks",
-     "score": 1.03
+     "phrase": "posto recipe niramish",
+     "score": 1.2
     },
     {
-     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "phrase": "lao posto recipe in bengali",
+     "score": 1.14
+    },
+    {
+     "phrase": "posto recipe atanur rannaghar",
+     "score": 1.11
+    },
+    {
+     "phrase": "how to make aloo posto recipe",
      "score": 1.0
     },
     {
-     "phrase": "kitchen ke tips",
+     "phrase": "posto chingri recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto dim recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto egg recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto fish recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "jhinge posto recipe ganguly",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto recipe hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto recipe in bengali",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto katla recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto macher recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto paneer recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto rui recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto sorse recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "tomato posto recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "posto recipe bengali style",
      "score": 0.75
     },
     {
-     "phrase": "new kitchen tips",
-     "score": 0.33
+     "phrase": "posto recipe in hindi",
+     "score": 0.67
     },
     {
-     "phrase": "kitchen vastu tips in hindi",
-     "score": 0.25
+     "phrase": "egg posto recipe in bengali",
+     "score": 0.62
+    },
+    {
+     "phrase": "jhinge posto recipe atanur rannaghar",
+     "score": 0.58
+    },
+    {
+     "phrase": "rui posto recipe in bengali",
+     "score": 0.53
+    },
+    {
+     "phrase": "posto aloo recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "posto chicken recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "posto dharosh recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "posto fulkopi recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "posto gobi recipe",
+     "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 765,
+    "median_seconds": 256,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 96,
+    "median_title_chars": 77,
     "recurring_words": [
-     "kitchen",
-     "tips",
-     "hacks",
-     "hindi",
-     "tricks",
-     "amazing",
-     "cooking",
-     "best",
-     "suvichar",
-     "healthtips"
+     "posto",
+     "aloo",
+     "recipe",
+     "bengali",
+     "poppy",
+     "with",
+     "seeds",
+     "potato",
+     "tomato"
     ],
     "common_tags": [
-     "kitchen tips",
-     "kitchen tips and tricks",
-     "kitchen hacks",
-     "kitchen tips in hindi",
-     "zaika4u",
-     "health tips",
-     "beauty tips",
-     "kitchen tips and tricks in hindi"
+     "aloo posto recipe",
+     "aloo posto",
+     "posto recipe",
+     "aloo posto ki sabji",
+     "traditional bengali aloo posto",
+     "how to make aloo posto recipe",
+     "bengali potato recipe with poppy seeds",
+     "aloo posta"
     ],
     "outliers": [
      {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2784379,
-      "subs": 18800,
-      "ratio": 148.1,
-      "age_days": 605,
-      "seconds": 289,
+      "title": "Aloo Posto Recipe | How to make Aloo Posto | आलू पोस्ता सब्जी | Posta Aloo |",
+      "channel": "Flavour cook",
+      "views": 114468,
+      "subs": 302,
+      "ratio": 114.5,
+      "age_days": 2160,
+      "seconds": 256,
       "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
-       "kitchen tips",
-       "viral kitchen tips"
+       "aloo posta",
+       "aloo posta dana ki sabji",
+       "aloo posto",
+       "aloo posto recipe",
+       "aloo posto sabji",
+       "aaloo posta"
       ]
      },
      {
-      "title": "Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1286382,
-      "subs": 39600,
-      "ratio": 32.5,
-      "age_days": 630,
-      "seconds": 1078,
+      "title": "Perfect Aloo Posto Recipe | Aloo Posto Bengali Recipe | Potato with Poppy Seeds",
+      "channel": "The Spice Pan",
+      "views": 15287,
+      "subs": 3220,
+      "ratio": 4.7,
+      "age_days": 2066,
+      "seconds": 281,
       "tags": [
-       "Zaika4u",
-       "Zaika",
-       "4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips"
+       "aloo posta",
+       "aloo posta dana ki sabji",
+       "aloo posto",
+       "aloo posto recipe",
+       "aloo posto sabji",
+       "aaloo posta"
       ]
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212547,
-      "subs": 39600,
-      "ratio": 30.6,
-      "age_days": 561,
-      "seconds": 764,
+      "title": "Peyaj Posto | Caramelized Onions in Mustard Paste | Pyaz Posto Recipe | Bengali Posto Recipe | Posto",
+      "channel": "Freshly Cooked⬆",
+      "views": 11787,
+      "subs": 3810,
+      "ratio": 3.1,
+      "age_days": 532,
+      "seconds": 101,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
-      ]
-     },
-     {
-      "title": "दादी माँ के 26 देसी किचन जुगाड़ | घर के मास्टरशेफ बनें इन टिप्स के साथ | Hindi Kitchen Hacks",
-      "channel": "Picante Curry",
-      "views": 1096490,
-      "subs": 38300,
-      "ratio": 28.6,
-      "age_days": 601,
-      "seconds": 348,
-      "tags": [
-       "picante curry",
-       "time saving breakfast",
-       "desi kitchen tips",
-       "किचन टिप्स",
-       "healthy tips and tricks",
-       "healthy tips"
-      ]
-     },
-     {
-      "title": "बहुत काम के वायरल किचन टिप्स |पल -पल काम आने वाले टिप्स | यूजफुल किचन टिप्स |kitchen tips and tricks",
-      "channel": "Chhaya Rasoi",
-      "views": 747241,
-      "subs": 92700,
-      "ratio": 8.1,
-      "age_days": 752,
-      "seconds": 1405,
-      "tags": [
-       "Chhaya Rasoi",
-       "kitchen tips",
-       "useful kitchen tips",
-       "kitchen tips in hindi",
-       "kitchen tips and tricks",
-       "kitchen"
-      ]
-     },
-     {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi /11 Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 711938,
-      "subs": 250000,
-      "ratio": 2.8,
-      "age_days": 748,
-      "seconds": 895,
-      "tags": [
-       "amazing kitchen tips and tricks in hindi",
-       "11 बहुत काम आने वाले किचन के टिप्स",
-       "11 kitchen tips",
-       "best kitchen tips",
-       "new kitchen tips",
-       "latest kitchen tips"
+       "Freshly Cooked",
+       "peyaj posto recipe",
+       "bengali peyaj posto",
+       "posto recipe",
+       "onion posto recipe",
+       "bengali veg recipes"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "१० बहुत काम के किचन टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Kitchen Tips | KabitasKitchen",
+      "title": "Aloo Posto Recipe—Tips and Tricks—Easy and Quick Bengali Vegetarian Recipe",
+      "channel": "Bong Eats",
+      "views": 1726330,
+      "subs": 1650000,
+      "ratio": 1.0,
+      "age_days": 2847,
+      "seconds": 231,
+      "tags": [
+       "aloo posto bhaja",
+       "aloo posto ranna",
+       "aloo posto bengali",
+       "aloo posto ki sabji",
+       "aloo posto curry",
+       "aloo posto fry"
+      ]
+     },
+     {
+      "title": "Aloo Posto Recipe | Bengali Aloo Posto | Potato with Poppy Seeds | Bengali Recipe by kabitaskitchen",
       "channel": "Kabita's Kitchen",
-      "views": 23015338,
+      "views": 1210867,
       "subs": 14600000,
-      "ratio": 1.6,
-      "age_days": 2493,
-      "seconds": 765,
+      "ratio": 0.1,
+      "age_days": 3743,
+      "seconds": 334,
       "tags": [
-       "kitchen tips",
-       "kitchen cleaning",
-       "kitchen tips and tricks",
-       "किचन टिप्स इन हिंदी वीडियो",
-       "kitchen cleaning life hacks",
-       "easy kitchen tips"
+       "authentic bengali aloo posto recipe",
+       "traditional bengali aloo posto",
+       "alu posto recipe",
+       "how to make aloo posto recipe",
+       "bengali potato recipe with poppy seeds",
+       "bengali potato recipe"
       ]
      },
      {
-      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 16811801,
-      "subs": 14600000,
-      "ratio": 1.2,
-      "age_days": 2468,
-      "seconds": 674,
-      "tags": [
-       "kitchen tips and tricks",
-       "cooking hacks",
-       "cooking tips by kabita",
-       "kabitaskitchen",
-       "cooking tips",
-       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
-      ]
-     },
-     {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2784379,
-      "subs": 18800,
-      "ratio": 148.1,
-      "age_days": 605,
-      "seconds": 289,
-      "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
-       "kitchen tips",
-       "viral kitchen tips"
-      ]
-     },
-     {
-      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
-      "channel": "Masala Kitchen",
-      "views": 2584133,
-      "subs": 8960000,
+      "title": "৩ ধরণের আলু পোস্ত বানানোর সঠিক ও সহজ পদ্ধতি | Aloo Posto Recipe Bangla | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 1082388,
+      "subs": 3970000,
       "ratio": 0.3,
-      "age_days": 1078,
-      "seconds": 1022,
+      "age_days": 510,
+      "seconds": 940,
       "tags": [
-       "kitchen hacks",
-       "small kitchen hacks",
-       "top 10 kitchen hacks",
-       "best kitchen hacks",
-       "kitchen hacks and tips",
-       "kitchen hacks and tricks"
+       "aloo posto",
+       "aloo posto recipe",
+       "bengali aloo posto recipe",
+       "aloo posto recipe in bengali",
+       "aloo posto ki sabji",
+       "aloo posto bengali recipe"
       ]
      },
      {
-      "title": "20+ Kitchen Tips & Tricks - Useful Cooking Tips & Beginner Hacks | Small Kitchen Organisation Tips",
-      "channel": "Hebbars Kitchen",
-      "views": 1477281,
-      "subs": 8040000,
+      "title": "Potol posto—a creamy, nutty Bengali vegetarian delicacy with poppy seeds and pointed gourd",
+      "channel": "Bong Eats",
+      "views": 313635,
+      "subs": 1650000,
       "ratio": 0.2,
-      "age_days": 1524,
-      "seconds": 1003,
+      "age_days": 1293,
+      "seconds": 281,
+      "tags": [
+       "patal",
+       "potol",
+       "potol resipi",
+       "parwal recipe",
+       "parwal",
+       "posto recipe"
+      ]
+     },
+     {
+      "title": "Bengali Aloo Posto Recipe",
+      "channel": "Banglar Rannaghor",
+      "views": 223087,
+      "subs": 1990000,
+      "ratio": 0.1,
+      "age_days": 2015,
+      "seconds": 188,
+      "tags": [
+       "recipes"
+      ]
+     }
+    ]
+   }
+  },
+  "aloo posto kivabe banate hoy": {
+   "suggest": [
+    {
+     "phrase": "aloo posto recipe in bengali",
+     "score": 17.62
+    },
+    {
+     "phrase": "alu posto recipe",
+     "score": 12.7
+    },
+    {
+     "phrase": "alu posto recipe in bengali",
+     "score": 5.75
+    },
+    {
+     "phrase": "aloo posto",
+     "score": 1.0
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 290,
+    "share_shorts": 0.07,
+    "share_questions": 0.0,
+    "median_title_chars": 89,
+    "recurring_words": [
+     "posto",
+     "recipe",
+     "aloo",
+     "bengali",
+     "niramish",
+     "jhinge",
+     "poppy",
+     "chichinga"
+    ],
+    "common_tags": [
+     "aloo posto",
+     "posto recipe",
+     "aloo posto recipe",
+     "bengali aloo posto recipe",
+     "aloo posto ki sabji",
+     "aloo posto bengali recipe"
+    ],
+    "outliers": [
+     {
+      "title": "আলু টমেটো পোস্ত রেসিপি।alu tomato posto recipe.😋",
+      "channel": "Shibalay",
+      "views": 131493,
+      "subs": 864,
+      "ratio": 131.5,
+      "age_days": 1990,
+      "seconds": 128,
+      "tags": []
+     },
+     {
+      "title": "Aloo posto | নিরামিষ আলু পোস্ত | tomato diye niramish alu posto | আলু পোস্ত রেসিপি",
+      "channel": "Bong Ahar",
+      "views": 125493,
+      "subs": 446,
+      "ratio": 125.5,
+      "age_days": 810,
+      "seconds": 297,
+      "tags": [
+       "Aloo posto",
+       "niramish alu posto",
+       "টমেটো দিয়ে নিরামিষ আলু পোস্ত",
+       "alu posto Bengali style",
+       "আলু পোস্তর তরকারি",
+       "tomato diye niramish aloo posto"
+      ]
+     },
+     {
+      "title": "Niramish Jhinge Alu Posto Recipe | ঝিঙে আলু পোস্ত | Jhinge Aloo Posto Recipe Bengali | Turai Recipe",
+      "channel": "Freshly Cooked⬆",
+      "views": 269786,
+      "subs": 3810,
+      "ratio": 70.8,
+      "age_days": 1703,
+      "seconds": 169,
+      "tags": [
+       "Freshly Cooked",
+       "ঝিঙে আলু পোস্ত",
+       "posto jhinge recipe",
+       "posto recipe bengali",
+       "posto recipe",
+       "jhinge alu posto recipe in bengali"
+      ]
+     },
+     {
+      "title": "ঝিঙে পোস্ত |Traditional Bengali Jhinge Posto|most popular jhinge aloo posto recipe | niramish ranna",
+      "channel": "Cook With Mahuya",
+      "views": 611552,
+      "subs": 10500,
+      "ratio": 58.2,
+      "age_days": 1954,
+      "seconds": 185,
+      "tags": [
+       "jhinge posto",
+       "ridged gourd recipe",
+       "ঝিঙে পোস্ত",
+       "ridge gourd recipes",
+       "aloo posto",
+       "jhinge aloo posto"
+      ]
+     },
+     {
+      "title": "Chichinga Recipe Bengali_Chichinga Aloo Recipe Bengali_Chichinga Aloo Tarkari_Chichinda Ki Sabji",
+      "channel": "Gourir Kitchen",
+      "views": 305822,
+      "subs": 14300,
+      "ratio": 21.4,
+      "age_days": 1628,
+      "seconds": 434,
+      "tags": [
+       "Chichinga Recipe Bengali",
+       "Chichinga Recipe",
+       "Chichinda Ki Sabji",
+       "Chichinda Ki Sabji Kaise Banti hai",
+       "Chichinda Sabji",
+       "Chichinga Aloo Recipe Bengali"
+      ]
+     },
+     {
+      "title": "কুন্দরি আলু পোস্ত || Kundru Aloo Posto Recipe || Bengali Style || By Homestyle Cooking",
+      "channel": "Kolkata Eats",
+      "views": 18558,
+      "subs": 495,
+      "ratio": 18.6,
+      "age_days": 1281,
+      "seconds": 49,
+      "tags": [
+       "viral",
+       "reach",
+       "growth",
+       "subscribers",
+       "watchtime",
+       "viewers"
+      ]
+     },
+     {
+      "title": "পোস্ত আলু ভাজা॥Posto aloo bhaja bengali recipe॥এইভাবে পোস্ত দিয়ে আলু ভাজা কম সময়ে কম উপকরণে বানান॥",
+      "channel": "Panchmishali Rannaghar",
+      "views": 44332,
+      "subs": 4590,
+      "ratio": 9.7,
+      "age_days": 1909,
+      "seconds": 356,
+      "tags": [
+       "Posto aloo bhaja bengali recipe",
+       "Posto aloo bhaja recipe"
+      ]
+     },
+     {
+      "title": "আলু পোস্ত এইভাবে বানিয়ে দেখুন খেতে অসাধারণ লাগবে|Bengali Aloo Posto Recipe| Simple &Tasty| Niramish",
+      "channel": "Banglar ranna",
+      "views": 579568,
+      "subs": 114000,
+      "ratio": 5.1,
+      "age_days": 2013,
+      "seconds": 310,
+      "tags": [
+       "আলু পোস্ত",
+       "Bengali Aloo Posto recipe",
+       "easy and quick Bengali vegetarian dish",
+       "aloo posto torkari",
+       "simple and tasty recipe",
+       "potato posto"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "আলুপোস্ত এইভাবে বানালে স্বাদ হবে অন্যরকম|মিক্সার এ কিভাবে বাটবেন পোস্ত|Aloo Posto Pure Bengali Style",
+      "channel": "Tanhir Paakshala",
+      "views": 2743048,
+      "subs": 2160000,
+      "ratio": 1.3,
+      "age_days": 2457,
+      "seconds": 495,
+      "tags": []
+     },
+     {
+      "title": "৩ ধরণের আলু পোস্ত বানানোর সঠিক ও সহজ পদ্ধতি | Aloo Posto Recipe Bangla | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 1082393,
+      "subs": 3970000,
+      "ratio": 0.3,
+      "age_days": 510,
+      "seconds": 940,
+      "tags": [
+       "aloo posto",
+       "aloo posto recipe",
+       "bengali aloo posto recipe",
+       "aloo posto recipe in bengali",
+       "aloo posto ki sabji",
+       "aloo posto bengali recipe"
+      ]
+     },
+     {
+      "title": "ঝিঙে পোস্ত |Traditional Bengali Jhinge Posto|most popular jhinge aloo posto recipe | niramish ranna",
+      "channel": "Cook With Mahuya",
+      "views": 611552,
+      "subs": 10500,
+      "ratio": 58.2,
+      "age_days": 1954,
+      "seconds": 185,
+      "tags": [
+       "jhinge posto",
+       "ridged gourd recipe",
+       "ঝিঙে পোস্ত",
+       "ridge gourd recipes",
+       "aloo posto",
+       "jhinge aloo posto"
+      ]
+     },
+     {
+      "title": "আলু পোস্ত এইভাবে বানিয়ে দেখুন খেতে অসাধারণ লাগবে|Bengali Aloo Posto Recipe| Simple &Tasty| Niramish",
+      "channel": "Banglar ranna",
+      "views": 579568,
+      "subs": 114000,
+      "ratio": 5.1,
+      "age_days": 2013,
+      "seconds": 310,
+      "tags": [
+       "আলু পোস্ত",
+       "Bengali Aloo Posto recipe",
+       "easy and quick Bengali vegetarian dish",
+       "aloo posto torkari",
+       "simple and tasty recipe",
+       "potato posto"
+      ]
+     },
+     {
+      "title": "Chichinga Recipe Bengali_Chichinga Aloo Recipe Bengali_Chichinga Aloo Tarkari_Chichinda Ki Sabji",
+      "channel": "Gourir Kitchen",
+      "views": 305822,
+      "subs": 14300,
+      "ratio": 21.4,
+      "age_days": 1628,
+      "seconds": 434,
+      "tags": [
+       "Chichinga Recipe Bengali",
+       "Chichinga Recipe",
+       "Chichinda Ki Sabji",
+       "Chichinda Ki Sabji Kaise Banti hai",
+       "Chichinda Sabji",
+       "Chichinga Aloo Recipe Bengali"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips bangla": {
+   "suggest": [
+    {
+     "phrase": "kitchen tips and tricks bangla",
+     "score": 2.5
+    },
+    {
+     "phrase": "kitchen tips",
+     "score": 2.33
+    },
+    {
+     "phrase": "kitchen tips in bangla",
+     "score": 1.0
+    },
+    {
+     "phrase": "kitchen cleaning tips and tricks bangla",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 14,
+    "median_seconds": 534,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 98,
+    "recurring_words": [
+     "tips",
+     "kitchen",
+     "tricks",
+     "amazing",
+     "bengali"
+    ],
+    "common_tags": [
+     "kitchen tips",
+     "kitchen hacks",
+     "kitchen tips and tricks",
+     "tips",
+     "tricks",
+     "15 kitchen tips",
+     "amazing kitchen tips and tricks",
+     "কিচেন টিপস"
+    ],
+    "outliers": [
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325187,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1203,
+      "seconds": 1166,
       "tags": [
        "kitchen tips",
-       "kitchen tips and tricks",
-       "kitchen tips online",
-       "kitchen tips for kids",
-       "tiny kitchen tips",
-       "kitchen tips in hindi"
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 120219,
+      "subs": 7750,
+      "ratio": 15.5,
+      "age_days": 1218,
+      "seconds": 1338,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526333,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2341,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 196392,
+      "subs": 16500,
+      "ratio": 11.9,
+      "age_days": 1943,
+      "seconds": 490,
+      "tags": [
+       "৫০ টি কিচেন টিপস",
+       "50 clever kitchen tips",
+       "kitchen tips for the home",
+       "50 kitchen tips",
+       "new kitchen tips",
+       "কিচেন টিপস"
+      ]
+     },
+     {
+      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 208609,
+      "subs": 19400,
+      "ratio": 10.8,
+      "age_days": 79,
+      "seconds": 1004,
+      "tags": []
+     },
+     {
+      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 138777,
+      "subs": 19400,
+      "ratio": 7.2,
+      "age_days": 487,
+      "seconds": 871,
+      "tags": []
+     },
+     {
+      "title": "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
+      "channel": "Cooking Art BD.",
+      "views": 125926,
+      "subs": 29600,
+      "ratio": 4.3,
+      "age_days": 2564,
+      "seconds": 262,
+      "tags": [
+       "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
+       "রান্না ঘরের সেরা টিপস",
+       "Kitchen Tips and Tricks",
+       "ranna",
+       "rannaghorer tips",
+       "ranna ghorer tips"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526333,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2341,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
+      "channel": "MA MASI KITCHEN",
+      "views": 649929,
+      "subs": 422000,
+      "ratio": 1.5,
+      "age_days": 2217,
+      "seconds": 368,
+      "tags": [
+       "কিচেন টিপস",
+       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
+       "kitchen tips and tricks in Bengali",
+       "bengali kitchen tips",
+       "kitchen hacks",
+       "useful kitchen hacks in bengali"
+      ]
+     },
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325187,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1203,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "রান্নাঘরের কাজ অনেকটাই সহজ করবে এই ১০টি কিচেন টিপস | 10 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Rondhon Porichoy",
+      "views": 303012,
+      "subs": 1060000,
+      "ratio": 0.3,
+      "age_days": 1997,
+      "seconds": 404,
+      "tags": [
+       "kitchen tips bangla",
+       "kitchen tips bengali",
+       "কিচেন টিপস বাংলা",
+       "সহজ কিচেন টিপস",
+       "rondhon porichoy"
+      ]
+     },
+     {
+      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 208609,
+      "subs": 19400,
+      "ratio": 10.8,
+      "age_days": 79,
+      "seconds": 1004,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "rannaghor tips bangla": {
+   "suggest": [
+    {
+     "phrase": "rannaghor",
+     "score": 17.5
+    },
+    {
+     "phrase": "ranna recipe bangla",
+     "score": 1.12
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 818,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 88,
+    "recurring_words": [
+     "kitchen",
+     "tips",
+     "bangla",
+     "rannaghar",
+     "full",
+     "tricks",
+     "recipe"
+    ],
+    "common_tags": [
+     "zee bangla",
+     "জী বাংলা",
+     "rannaghar",
+     "rannaghar zee bangla",
+     "rannaghar full episode",
+     "rannaghar today episode",
+     "kitchen",
+     "kitchen hacks"
+    ],
+    "outliers": [
+     {
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 464996,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 873,
+      "seconds": 722,
+      "tags": [
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
+     },
+     {
+      "title": "যে ৯ টি ক্লিনিং টিপস জানা থাকলে রান্নাঘর গোছানো ও দুর্গন্ধমুক্ত রাখা হবে অনেক সহজ|kitchen clean tips",
+      "channel": "Mahir Galib world ",
+      "views": 391359,
+      "subs": 29700,
+      "ratio": 13.2,
+      "age_days": 943,
+      "seconds": 818,
+      "tags": [
+       "Cleaning tips",
+       "Tips & tricks",
+       "Kitchen",
+       "Kitchen hacks",
+       "Tips"
+      ]
+     },
+     {
+      "title": "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
+      "channel": "Cooking Art BD.",
+      "views": 125926,
+      "subs": 29600,
+      "ratio": 4.3,
+      "age_days": 2564,
+      "seconds": 262,
+      "tags": [
+       "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
+       "রান্না ঘরের সেরা টিপস",
+       "Kitchen Tips and Tricks",
+       "ranna",
+       "rannaghorer tips",
+       "ranna ghorer tips"
+      ]
+     },
+     {
+      "title": "১৫টি কিচেন ক্লিনিং টিপস রান্নাঘরের লাইফ ইজি করতে সব গৃহিনীদের জেনে রাখা ভালো/15 Kitchen CleaningTips",
+      "channel": "Gulsan's Cooking House",
+      "views": 608599,
+      "subs": 193000,
+      "ratio": 3.2,
+      "age_days": 2374,
+      "seconds": 1162,
+      "tags": [
+       "15 Kitchen cleaning tips and tricks",
+       "kitchen",
+       "tips",
+       "tricks",
+       "15 kitchen tips",
+       "kitchen hacks"
+      ]
+     },
+     {
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10698878,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1199,
+      "seconds": 485,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10698878,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1199,
+      "seconds": 485,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
+      ]
+     },
+     {
+      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
+      "channel": "MA MASI KITCHEN",
+      "views": 649929,
+      "subs": 422000,
+      "ratio": 1.5,
+      "age_days": 2217,
+      "seconds": 368,
+      "tags": [
+       "কিচেন টিপস",
+       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
+       "kitchen tips and tricks in Bengali",
+       "bengali kitchen tips",
+       "kitchen hacks",
+       "useful kitchen hacks in bengali"
+      ]
+     },
+     {
+      "title": "১৫টি কিচেন ক্লিনিং টিপস রান্নাঘরের লাইফ ইজি করতে সব গৃহিনীদের জেনে রাখা ভালো/15 Kitchen CleaningTips",
+      "channel": "Gulsan's Cooking House",
+      "views": 608599,
+      "subs": 193000,
+      "ratio": 3.2,
+      "age_days": 2374,
+      "seconds": 1162,
+      "tags": [
+       "15 Kitchen cleaning tips and tricks",
+       "kitchen",
+       "tips",
+       "tricks",
+       "15 kitchen tips",
+       "kitchen hacks"
+      ]
+     },
+     {
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 464996,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 873,
+      "seconds": 722,
+      "tags": [
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
+     },
+     {
+      "title": "যে ৯ টি ক্লিনিং টিপস জানা থাকলে রান্নাঘর গোছানো ও দুর্গন্ধমুক্ত রাখা হবে অনেক সহজ|kitchen clean tips",
+      "channel": "Mahir Galib world ",
+      "views": 391359,
+      "subs": 29700,
+      "ratio": 13.2,
+      "age_days": 943,
+      "seconds": 818,
+      "tags": [
+       "Cleaning tips",
+       "Tips & tricks",
+       "Kitchen",
+       "Kitchen hacks",
+       "Tips"
       ]
      }
     ]
