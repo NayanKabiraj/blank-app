@@ -1,1494 +1,887 @@
 {
- "generated": "2026-12-16T00:15:22+00:00",
+ "generated": "2026-12-16T03:49:06+00:00",
  "queries": {
-  "aloo posto recipe bangla": {
+  "rosogolla history": {
    "suggest": [
     {
-     "phrase": "aloo posto recipe in bengali",
+     "phrase": "rosogolla recipe bengali",
      "score": 19.0
     },
     {
-     "phrase": "alu posto recipe in bengali",
-     "score": 10.83
+     "phrase": "rosogolla full movie bengali 2018",
+     "score": 6.67
     },
     {
-     "phrase": "aloo posto recipe bengali",
-     "score": 7.0
-    },
-    {
-     "phrase": "aloo posto",
-     "score": 1.05
-    },
-    {
-     "phrase": "jhinge aloo posto bengali recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "alu posto recipe",
-     "score": 0.45
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 281,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 86,
-    "recurring_words": [
-     "posto",
-     "recipe",
-     "aloo",
-     "bengali",
-     "potato",
-     "with",
-     "poppy",
-     "seeds"
-    ],
-    "common_tags": [
-     "aloo posto recipe",
-     "aloo posto",
-     "aloo posto recipe in bengali",
-     "bengali aloo posto recipe",
-     "aloo posto ki sabji",
-     "posto recipe",
-     "aloo posto bengali recipe",
-     "traditional bengali aloo posto"
-    ],
-    "outliers": [
-     {
-      "title": "Niramish Jhinge Alu Posto Recipe | ঝিঙে আলু পোস্ত | Jhinge Aloo Posto Recipe Bengali | Turai Recipe",
-      "channel": "Freshly Cooked⬆",
-      "views": 269790,
-      "subs": 3810,
-      "ratio": 70.8,
-      "age_days": 1703,
-      "seconds": 169,
-      "tags": [
-       "Freshly Cooked",
-       "ঝিঙে আলু পোস্ত",
-       "posto jhinge recipe",
-       "posto recipe bengali",
-       "posto recipe",
-       "jhinge alu posto recipe in bengali"
-      ]
-     },
-     {
-      "title": "Perfect Aloo Posto Recipe | Aloo Posto Bengali Recipe | Potato with Poppy Seeds",
-      "channel": "The Spice Pan",
-      "views": 15287,
-      "subs": 3220,
-      "ratio": 4.7,
-      "age_days": 2066,
-      "seconds": 281,
-      "tags": [
-       "aloo posta",
-       "aloo posta dana ki sabji",
-       "aloo posto",
-       "aloo posto recipe",
-       "aloo posto sabji",
-       "aaloo posta"
-      ]
-     },
-     {
-      "title": "দুর্দান্ত স্বাদের আলু পোস্ত রেসিপি | Aloo Posto Recipe in Bengali | Niramish Alu Posto Recipe",
-      "channel": "Yum Eats Bangla",
-      "views": 89285,
-      "subs": 33200,
-      "ratio": 2.7,
-      "age_days": 1210,
-      "seconds": 312,
-      "tags": [
-       "aloo posto",
-       "aloo posto recipe",
-       "bengali aloo posto recipe",
-       "aloo posto recipe in bengali",
-       "aloo posto ki sabji",
-       "aloo posto bengali recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "আলুপোস্ত এইভাবে বানালে স্বাদ হবে অন্যরকম|মিক্সার এ কিভাবে বাটবেন পোস্ত|Aloo Posto Pure Bengali Style",
-      "channel": "Tanhir Paakshala",
-      "views": 2743050,
-      "subs": 2160000,
-      "ratio": 1.3,
-      "age_days": 2457,
-      "seconds": 495,
-      "tags": []
-     },
-     {
-      "title": "Aloo Posto Recipe—Tips and Tricks—Easy and Quick Bengali Vegetarian Recipe",
-      "channel": "Bong Eats",
-      "views": 1726321,
-      "subs": 1650000,
-      "ratio": 1.0,
-      "age_days": 2847,
-      "seconds": 231,
-      "tags": [
-       "aloo posto bhaja",
-       "aloo posto ranna",
-       "aloo posto bengali",
-       "aloo posto ki sabji",
-       "aloo posto curry",
-       "aloo posto fry"
-      ]
-     },
-     {
-      "title": "Aloo Posto Recipe | Bengali Aloo Posto | Potato with Poppy Seeds | Bengali Recipe by kabitaskitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 1210867,
-      "subs": 14600000,
-      "ratio": 0.1,
-      "age_days": 3743,
-      "seconds": 334,
-      "tags": [
-       "authentic bengali aloo posto recipe",
-       "traditional bengali aloo posto",
-       "alu posto recipe",
-       "how to make aloo posto recipe",
-       "bengali potato recipe with poppy seeds",
-       "bengali potato recipe"
-      ]
-     },
-     {
-      "title": "৩ ধরণের আলু পোস্ত বানানোর সঠিক ও সহজ পদ্ধতি | Aloo Posto Recipe Bangla | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 1082393,
-      "subs": 3970000,
-      "ratio": 0.3,
-      "age_days": 510,
-      "seconds": 940,
-      "tags": [
-       "aloo posto",
-       "aloo posto recipe",
-       "bengali aloo posto recipe",
-       "aloo posto recipe in bengali",
-       "aloo posto ki sabji",
-       "aloo posto bengali recipe"
-      ]
-     },
-     {
-      "title": "Niramish Jhinge Alu Posto Recipe | ঝিঙে আলু পোস্ত | Jhinge Aloo Posto Recipe Bengali | Turai Recipe",
-      "channel": "Freshly Cooked⬆",
-      "views": 269790,
-      "subs": 3810,
-      "ratio": 70.8,
-      "age_days": 1703,
-      "seconds": 169,
-      "tags": [
-       "Freshly Cooked",
-       "ঝিঙে আলু পোস্ত",
-       "posto jhinge recipe",
-       "posto recipe bengali",
-       "posto recipe",
-       "jhinge alu posto recipe in bengali"
-      ]
-     }
-    ]
-   }
-  },
-  "aloo posto recipe bengali": {
-   "suggest": [
-    {
-     "phrase": "aloo posto recipe in bengali",
-     "score": 8.98
-    },
-    {
-     "phrase": "alu posto recipe in bengali",
-     "score": 5.98
-    },
-    {
-     "phrase": "aloo posto recipe bengali style",
-     "score": 4.5
-    },
-    {
-     "phrase": "aloo posto bengali recipe atanur rannaghar",
-     "score": 2.14
-    },
-    {
-     "phrase": "aloo posto bengali recipe with onion",
-     "score": 2.12
-    },
-    {
-     "phrase": "bengali recipe aloo posto kaise banate hain",
-     "score": 1.83
-    },
-    {
-     "phrase": "aloo posto bengali recipe in hindi",
-     "score": 1.37
-    },
-    {
-     "phrase": "lau aloo posto bengali recipe",
-     "score": 1.25
-    },
-    {
-     "phrase": "aloo fulkopi posto recipe in bengali",
-     "score": 1.14
-    },
-    {
-     "phrase": "aloo posto bengali recipe without onion",
-     "score": 1.11
-    },
-    {
-     "phrase": "aloo potol posto recipe bengali",
-     "score": 1.1
-    },
-    {
-     "phrase": "bhindi aloo posto bengali recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "chichinga aloo posto recipe bengali",
-     "score": 1.0
-    },
-    {
-     "phrase": "data aloo posto recipe bengali",
-     "score": 1.0
-    },
-    {
-     "phrase": "aloo posto bengali recipe niramish",
-     "score": 1.0
-    },
-    {
-     "phrase": "aloo tomato posto bengali recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "potol aloo posto bengali recipe niramish",
-     "score": 0.83
-    },
-    {
-     "phrase": "aloo posto jhol recipe in bengali",
-     "score": 0.7
-    },
-    {
-     "phrase": "aloo posto bhaja recipe in bengali",
-     "score": 0.61
-    },
-    {
-     "phrase": "bengali style aloo posto ki recipe",
-     "score": 0.58
-    },
-    {
-     "phrase": "authentic bengali aloo posto recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "posto aloo dum recipe bengali",
-     "score": 0.5
-    },
-    {
-     "phrase": "aloo posto fry recipe in bengali",
-     "score": 0.5
-    },
-    {
-     "phrase": "bengali aloo posto ki recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "aloo pyaz posto bengali recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "jhinge aloo posto recipe bengali style",
-     "score": 0.5
-    },
-    {
-     "phrase": "niramish jhinge aloo posto recipe in bengali",
-     "score": 0.43
-    },
-    {
-     "phrase": "jhinge aloo posto recipe bengali",
-     "score": 0.33
-    },
-    {
-     "phrase": "dim aloo posto bengali recipe",
-     "score": 0.33
-    },
-    {
-     "phrase": "lau aloo posto recipe in bengali",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 248,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 89,
-    "recurring_words": [
-     "posto",
-     "recipe",
-     "aloo",
-     "bengali",
-     "poppy",
-     "seeds",
-     "jhinge",
-     "potato",
-     "with",
-     "niramish"
-    ],
-    "common_tags": [
-     "aloo posto",
-     "aloo posto recipe",
-     "aloo posto ki sabji",
-     "aloo posto recipe in bengali",
-     "bengali aloo posto recipe",
-     "aloo posto bengali recipe",
-     "posto recipe",
-     "posto recipe bengali"
-    ],
-    "outliers": [
-     {
-      "title": "Niramish Jhinge Alu Posto Recipe | ঝিঙে আলু পোস্ত | Jhinge Aloo Posto Recipe Bengali | Turai Recipe",
-      "channel": "Freshly Cooked⬆",
-      "views": 269790,
-      "subs": 3810,
-      "ratio": 70.8,
-      "age_days": 1703,
-      "seconds": 169,
-      "tags": [
-       "Freshly Cooked",
-       "ঝিঙে আলু পোস্ত",
-       "posto jhinge recipe",
-       "posto recipe bengali",
-       "posto recipe",
-       "jhinge alu posto recipe in bengali"
-      ]
-     },
-     {
-      "title": "ঝিঙে পোস্ত |Traditional Bengali Jhinge Posto|most popular jhinge aloo posto recipe | niramish ranna",
-      "channel": "Cook With Mahuya",
-      "views": 611553,
-      "subs": 10500,
-      "ratio": 58.2,
-      "age_days": 1954,
-      "seconds": 185,
-      "tags": [
-       "jhinge posto",
-       "ridged gourd recipe",
-       "ঝিঙে পোস্ত",
-       "ridge gourd recipes",
-       "aloo posto",
-       "jhinge aloo posto"
-      ]
-     },
-     {
-      "title": "Perfect Aloo Posto Recipe | Aloo Posto Bengali Recipe | Potato with Poppy Seeds",
-      "channel": "The Spice Pan",
-      "views": 15287,
-      "subs": 3220,
-      "ratio": 4.7,
-      "age_days": 2066,
-      "seconds": 281,
-      "tags": [
-       "aloo posta",
-       "aloo posta dana ki sabji",
-       "aloo posto",
-       "aloo posto recipe",
-       "aloo posto sabji",
-       "aaloo posta"
-      ]
-     },
-     {
-      "title": "নিরামিষ দিনের জন্য পারফেক্ট আলু পোস্ত /aloo posto recipe/poppy seeds recipe/ perfect aloo posto..",
-      "channel": "Khai khai anu rannaghor",
-      "views": 287111,
-      "subs": 65900,
-      "ratio": 4.4,
-      "age_days": 1416,
-      "seconds": 248,
-      "tags": [
-       "https://youtu.be/Pk4LeBpGTyI",
-       "https://youtu.be/pDG-CiKtR9w",
-       "https://youtu.be/SXETZBBtlw8",
-       "https://youtu.be/hmRqeFNU5PE",
-       "https://youtu.be/moGxLKyNmSQ",
-       "https://youtu.be/IFfUdbky4m8"
-      ]
-     },
-     {
-      "title": "দুর্দান্ত স্বাদের আলু পোস্ত রেসিপি | Aloo Posto Recipe in Bengali | Niramish Alu Posto Recipe",
-      "channel": "Yum Eats Bangla",
-      "views": 89285,
-      "subs": 33200,
-      "ratio": 2.7,
-      "age_days": 1210,
-      "seconds": 312,
-      "tags": [
-       "aloo posto",
-       "aloo posto recipe",
-       "bengali aloo posto recipe",
-       "aloo posto recipe in bengali",
-       "aloo posto ki sabji",
-       "aloo posto bengali recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "আলুপোস্ত এইভাবে বানালে স্বাদ হবে অন্যরকম|মিক্সার এ কিভাবে বাটবেন পোস্ত|Aloo Posto Pure Bengali Style",
-      "channel": "Tanhir Paakshala",
-      "views": 2743050,
-      "subs": 2160000,
-      "ratio": 1.3,
-      "age_days": 2457,
-      "seconds": 495,
-      "tags": []
-     },
-     {
-      "title": "Aloo Posto Recipe—Tips and Tricks—Easy and Quick Bengali Vegetarian Recipe",
-      "channel": "Bong Eats",
-      "views": 1726331,
-      "subs": 1650000,
-      "ratio": 1.0,
-      "age_days": 2847,
-      "seconds": 231,
-      "tags": [
-       "aloo posto bhaja",
-       "aloo posto ranna",
-       "aloo posto bengali",
-       "aloo posto ki sabji",
-       "aloo posto curry",
-       "aloo posto fry"
-      ]
-     },
-     {
-      "title": "Aloo Posto Recipe | Bengali Aloo Posto | Potato with Poppy Seeds | Bengali Recipe by kabitaskitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 1210867,
-      "subs": 14600000,
-      "ratio": 0.1,
-      "age_days": 3743,
-      "seconds": 334,
-      "tags": [
-       "authentic bengali aloo posto recipe",
-       "traditional bengali aloo posto",
-       "alu posto recipe",
-       "how to make aloo posto recipe",
-       "bengali potato recipe with poppy seeds",
-       "bengali potato recipe"
-      ]
-     },
-     {
-      "title": "৩ ধরণের আলু পোস্ত বানানোর সঠিক ও সহজ পদ্ধতি | Aloo Posto Recipe Bangla | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 1082393,
-      "subs": 3970000,
-      "ratio": 0.3,
-      "age_days": 510,
-      "seconds": 940,
-      "tags": [
-       "aloo posto",
-       "aloo posto recipe",
-       "bengali aloo posto recipe",
-       "aloo posto recipe in bengali",
-       "aloo posto ki sabji",
-       "aloo posto bengali recipe"
-      ]
-     },
-     {
-      "title": "ঝিঙে পোস্ত |Traditional Bengali Jhinge Posto|most popular jhinge aloo posto recipe | niramish ranna",
-      "channel": "Cook With Mahuya",
-      "views": 611553,
-      "subs": 10500,
-      "ratio": 58.2,
-      "age_days": 1954,
-      "seconds": 185,
-      "tags": [
-       "jhinge posto",
-       "ridged gourd recipe",
-       "ঝিঙে পোস্ত",
-       "ridge gourd recipes",
-       "aloo posto",
-       "jhinge aloo posto"
-      ]
-     }
-    ]
-   }
-  },
-  "posto recipe": {
-   "suggest": [
-    {
-     "phrase": "posto recipe bengali",
+     "phrase": "rosogolla",
      "score": 1.5
     },
     {
-     "phrase": "posto recipe odia",
-     "score": 1.33
-    },
-    {
-     "phrase": "alu posto recipe with tomato",
-     "score": 1.25
-    },
-    {
-     "phrase": "posto recipe niramish",
-     "score": 1.2
-    },
-    {
-     "phrase": "lao posto recipe in bengali",
-     "score": 1.14
-    },
-    {
-     "phrase": "posto recipe atanur rannaghar",
-     "score": 1.11
-    },
-    {
-     "phrase": "how to make aloo posto recipe",
+     "phrase": "history of rasgulla",
      "score": 1.0
-    },
-    {
-     "phrase": "posto chingri recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto dim recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto egg recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto fish recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "jhinge posto recipe ganguly",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto recipe hindi",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto recipe in bengali",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto katla recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto macher recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto paneer recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto rui recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto sorse recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "tomato posto recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "posto recipe bengali style",
-     "score": 0.75
-    },
-    {
-     "phrase": "posto recipe in hindi",
-     "score": 0.67
-    },
-    {
-     "phrase": "egg posto recipe in bengali",
-     "score": 0.62
-    },
-    {
-     "phrase": "jhinge posto recipe atanur rannaghar",
-     "score": 0.58
-    },
-    {
-     "phrase": "rui posto recipe in bengali",
-     "score": 0.53
-    },
-    {
-     "phrase": "posto aloo recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "posto chicken recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "posto dharosh recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "posto fulkopi recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "posto gobi recipe",
-     "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 256,
+    "median_seconds": 481,
     "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 77,
+    "share_questions": 0.47,
+    "median_title_chars": 95,
     "recurring_words": [
-     "posto",
-     "aloo",
-     "recipe",
+     "rosogolla",
+     "history",
+     "bengal",
+     "sweet",
+     "food",
+     "rasgulla",
      "bengali",
-     "poppy",
-     "with",
-     "seeds",
-     "potato",
-     "tomato"
+     "odisha",
+     "story"
     ],
     "common_tags": [
-     "aloo posto recipe",
-     "aloo posto",
-     "posto recipe",
-     "aloo posto ki sabji",
-     "traditional bengali aloo posto",
-     "how to make aloo posto recipe",
-     "bengali potato recipe with poppy seeds",
-     "aloo posta"
+     "rosogolla",
+     "rasgulla history",
+     "rasagola",
+     "rosogolla history",
+     "rasgulla",
+     "bengali rasgulla"
     ],
     "outliers": [
      {
-      "title": "Aloo Posto Recipe | How to make Aloo Posto | आलू पोस्ता सब्जी | Posta Aloo |",
-      "channel": "Flavour cook",
-      "views": 114468,
-      "subs": 302,
-      "ratio": 114.5,
-      "age_days": 2160,
-      "seconds": 256,
+      "title": "এ কি মিষ্টান্ন না ফল? Rosogolla || Movie Scene|| Windows Drama",
+      "channel": "Windows Drama",
+      "views": 219775,
+      "subs": 9640,
+      "ratio": 22.8,
+      "age_days": 1091,
+      "seconds": 174,
+      "tags": []
+     },
+     {
+      "title": "বাংলা না ওড়িশা — রসগোল্লার আসল জন্ম কোথায়? শতবর্ষের বিতর্ক ও অজানা ইতিহাস | History of Rasgolla |",
+      "channel": "গল্প হলেও সত্যি",
+      "views": 72044,
+      "subs": 5750,
+      "ratio": 12.5,
+      "age_days": 81,
+      "seconds": 957,
       "tags": [
-       "aloo posta",
-       "aloo posta dana ki sabji",
-       "aloo posto",
-       "aloo posto recipe",
-       "aloo posto sabji",
-       "aaloo posta"
+       "Rosogollar jonmer itihas",
+       "Rosogolla history",
+       "Rasgulla history",
+       "history of rasgulla",
+       "history of rasogolla",
+       "story of rasgolla"
       ]
      },
      {
-      "title": "Perfect Aloo Posto Recipe | Aloo Posto Bengali Recipe | Potato with Poppy Seeds",
-      "channel": "The Spice Pan",
-      "views": 15287,
-      "subs": 3220,
-      "ratio": 4.7,
-      "age_days": 2066,
-      "seconds": 281,
+      "title": "রসগোল্লা আবিস্কারের ইতিহাস | History of Rosogolla | Nabin Chandra Das | Rosogolla History in Bengali",
+      "channel": "Bay of Bengal",
+      "views": 24012,
+      "subs": 12000,
+      "ratio": 2.0,
+      "age_days": 1949,
+      "seconds": 333,
       "tags": [
-       "aloo posta",
-       "aloo posta dana ki sabji",
-       "aloo posto",
-       "aloo posto recipe",
-       "aloo posto sabji",
-       "aaloo posta"
-      ]
-     },
-     {
-      "title": "Peyaj Posto | Caramelized Onions in Mustard Paste | Pyaz Posto Recipe | Bengali Posto Recipe | Posto",
-      "channel": "Freshly Cooked⬆",
-      "views": 11787,
-      "subs": 3810,
-      "ratio": 3.1,
-      "age_days": 532,
-      "seconds": 101,
-      "tags": [
-       "Freshly Cooked",
-       "peyaj posto recipe",
-       "bengali peyaj posto",
-       "posto recipe",
-       "onion posto recipe",
-       "bengali veg recipes"
+       "rosogolla",
+       "Rasgulla",
+       "Rasagola",
+       "Discovery of Rosogolla in Bengal",
+       "Nabin Chandra Das",
+       "sponge rosogolla"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Aloo Posto Recipe—Tips and Tricks—Easy and Quick Bengali Vegetarian Recipe",
-      "channel": "Bong Eats",
-      "views": 1726330,
-      "subs": 1650000,
-      "ratio": 1.0,
-      "age_days": 2847,
-      "seconds": 231,
+      "title": "প্রাচীন বাংলার মিষ্টির ইতিহাস ৷ History of Sweets of Bengal #bengalisweets #rosogolla #bengalifood",
+      "channel": "Anirban Das",
+      "views": 305947,
+      "subs": 461000,
+      "ratio": 0.7,
+      "age_days": 1257,
+      "seconds": 450,
       "tags": [
-       "aloo posto bhaja",
-       "aloo posto ranna",
-       "aloo posto bengali",
-       "aloo posto ki sabji",
-       "aloo posto curry",
-       "aloo posto fry"
+       "বাংলা",
+       "অনির্বাণ",
+       "history of sweets of bengal",
+       "history of sweets",
+       "kolkata mishti",
+       "best sweets of kolkata"
       ]
      },
      {
-      "title": "Aloo Posto Recipe | Bengali Aloo Posto | Potato with Poppy Seeds | Bengali Recipe by kabitaskitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 1210867,
-      "subs": 14600000,
+      "title": "এ কি মিষ্টান্ন না ফল? Rosogolla || Movie Scene|| Windows Drama",
+      "channel": "Windows Drama",
+      "views": 219775,
+      "subs": 9640,
+      "ratio": 22.8,
+      "age_days": 1091,
+      "seconds": 174,
+      "tags": []
+     },
+     {
+      "title": "Rasgulla -  Itihaas Ki Thaali Se | Episode 4 | Food Diaries | Food Culture | Food History",
+      "channel": "EPIC TV",
+      "views": 96607,
+      "subs": 1730000,
       "ratio": 0.1,
-      "age_days": 3743,
-      "seconds": 334,
+      "age_days": 1933,
+      "seconds": 315,
       "tags": [
-       "authentic bengali aloo posto recipe",
-       "traditional bengali aloo posto",
-       "alu posto recipe",
-       "how to make aloo posto recipe",
-       "bengali potato recipe with poppy seeds",
-       "bengali potato recipe"
+       "epic",
+       "itihaas ki thali se",
+       "itihaas ki thali se epic",
+       "rasgulla",
+       "rasgulla origin",
+       "bengali rasgulla"
       ]
      },
      {
-      "title": "৩ ধরণের আলু পোস্ত বানানোর সঠিক ও সহজ পদ্ধতি | Aloo Posto Recipe Bangla | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 1082388,
-      "subs": 3970000,
-      "ratio": 0.3,
-      "age_days": 510,
-      "seconds": 940,
+      "title": "বাংলা না ওড়িশা — রসগোল্লার আসল জন্ম কোথায়? শতবর্ষের বিতর্ক ও অজানা ইতিহাস | History of Rasgolla |",
+      "channel": "গল্প হলেও সত্যি",
+      "views": 72044,
+      "subs": 5750,
+      "ratio": 12.5,
+      "age_days": 81,
+      "seconds": 957,
       "tags": [
-       "aloo posto",
-       "aloo posto recipe",
-       "bengali aloo posto recipe",
-       "aloo posto recipe in bengali",
-       "aloo posto ki sabji",
-       "aloo posto bengali recipe"
+       "Rosogollar jonmer itihas",
+       "Rosogolla history",
+       "Rasgulla history",
+       "history of rasgulla",
+       "history of rasogolla",
+       "story of rasgolla"
       ]
      },
      {
-      "title": "Potol posto—a creamy, nutty Bengali vegetarian delicacy with poppy seeds and pointed gourd",
-      "channel": "Bong Eats",
-      "views": 313635,
-      "subs": 1650000,
-      "ratio": 0.2,
-      "age_days": 1293,
-      "seconds": 281,
-      "tags": [
-       "patal",
-       "potol",
-       "potol resipi",
-       "parwal recipe",
-       "parwal",
-       "posto recipe"
-      ]
-     },
-     {
-      "title": "Bengali Aloo Posto Recipe",
-      "channel": "Banglar Rannaghor",
-      "views": 223087,
-      "subs": 1990000,
+      "title": "রসগোল্লা বাংলার নাকি ওড়িশার? রসগোল্লার ইতিহাস । History of Rosogolla #rosogolla #bengali #sweet",
+      "channel": "Anirban Das",
+      "views": 44936,
+      "subs": 461000,
       "ratio": 0.1,
-      "age_days": 2015,
-      "seconds": 188,
+      "age_days": 871,
+      "seconds": 984,
       "tags": [
-       "recipes"
+       "Bengal",
+       "Bengali",
+       "Bangla",
+       "sweet",
+       "sweets of Bengal",
+       "rosogolla"
       ]
      }
     ]
    }
   },
-  "aloo posto kivabe banate hoy": {
+  "rosogolla kar abishkar": {
    "suggest": [
     {
-     "phrase": "aloo posto recipe in bengali",
-     "score": 17.62
+     "phrase": "rosogolla",
+     "score": 19.0
     },
     {
-     "phrase": "alu posto recipe",
-     "score": 12.7
+     "phrase": "rosogolla rosogolla",
+     "score": 6.5
     },
     {
-     "phrase": "alu posto recipe in bengali",
-     "score": 5.75
+     "phrase": "rosogolla song",
+     "score": 0.7
     },
     {
-     "phrase": "aloo posto",
-     "score": 1.0
+     "phrase": "rosogolla full movie bengali 2018",
+     "score": 0.5
+    },
+    {
+     "phrase": "kolkata rosogolla",
+     "score": 0.25
+    },
+    {
+     "phrase": "rosogolla recipe bengali",
+     "score": 0.2
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 290,
-    "share_shorts": 0.07,
+    "median_seconds": 225,
+    "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 89,
+    "median_title_chars": 68,
     "recurring_words": [
-     "posto",
-     "recipe",
-     "aloo",
-     "bengali",
-     "niramish",
-     "jhinge",
-     "poppy",
-     "chichinga"
+     "chakraborty",
+     "live",
+     "song",
+     "cover"
     ],
-    "common_tags": [
-     "aloo posto",
-     "posto recipe",
-     "aloo posto recipe",
-     "bengali aloo posto recipe",
-     "aloo posto ki sabji",
-     "aloo posto bengali recipe"
-    ],
+    "common_tags": [],
     "outliers": [
      {
-      "title": "আলু টমেটো পোস্ত রেসিপি।alu tomato posto recipe.😋",
-      "channel": "Shibalay",
-      "views": 131493,
-      "subs": 864,
-      "ratio": 131.5,
-      "age_days": 1990,
-      "seconds": 128,
-      "tags": []
+      "title": "অভিষেক | মাইকেল মধুসূদন দত্ত | Class 10 | কার্টুন @edutoons_bangla ",
+      "channel": "edutoons bangla",
+      "views": 48900,
+      "subs": 4390,
+      "ratio": 11.1,
+      "age_days": 150,
+      "seconds": 205,
+      "tags": [
+       "অভিষেক কার্টুন",
+       "অভিষেক কবিতার সম্পূর্ণ আলোচনা",
+       "অভিষেক কবিতার বিষয়বস্ত",
+       "অভিষেক class 10 cartoon",
+       "অভিষেক কবিতা মাইকেল মধুসূদন দত্ত class 10",
+       "class 10 bengali অভিষেক"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Amar Moneri Angone | আমার মনেরই অঙ্গনে | Shabnur & Riaz | Runa & Andrew | Bostir Meye | Anupam",
+      "channel": "Anupam Movie Songs",
+      "views": 20903177,
+      "subs": 16800000,
+      "ratio": 1.2,
+      "age_days": 2973,
+      "seconds": 254,
+      "tags": [
+       "Amar Moner Ei Angone bangla movie song",
+       "Shabnur & Riaz",
+       "Runa & Andrew",
+       "Amar Moneri Angone bostir meye movie song",
+       "bostir meye movie song",
+       "shabnur movie song"
+      ]
      },
      {
-      "title": "Aloo posto | নিরামিষ আলু পোস্ত | tomato diye niramish alu posto | আলু পোস্ত রেসিপি",
-      "channel": "Bong Ahar",
-      "views": 125493,
-      "subs": 446,
-      "ratio": 125.5,
-      "age_days": 810,
+      "title": "Khushir Sagare Aami | Bourani | Bengali Movie Song | Lata Mangeshkar",
+      "channel": "Angel Bengali Songs",
+      "views": 4588859,
+      "subs": 5290000,
+      "ratio": 0.9,
+      "age_days": 5448,
+      "seconds": 250,
+      "tags": [
+       "Bengali Movie Song",
+       "Bengali movie songs",
+       "Bangla Movie Song",
+       "Bangla Cinemar Gan",
+       "Bengali Cinema Song",
+       "Bengali Film Song"
+      ]
+     },
+     {
+      "title": "A Chitar Agoone | Kumar Sanu | Lyrical Video | Tapasya  |Tapas Paul, Indrani Haldar",
+      "channel": "Sony Music Bangla",
+      "views": 377037,
+      "subs": 1920000,
+      "ratio": 0.2,
+      "age_days": 672,
       "seconds": 297,
       "tags": [
-       "Aloo posto",
-       "niramish alu posto",
-       "টমেটো দিয়ে নিরামিষ আলু পোস্ত",
-       "alu posto Bengali style",
-       "আলু পোস্তর তরকারি",
-       "tomato diye niramish aloo posto"
+       "a chitar agoone",
+       "kumar sanu songs",
+       "tapasya movie songs",
+       "tapas paul songs",
+       "indrani haldar songs",
+       "bengali lyrical video"
       ]
      },
      {
-      "title": "Niramish Jhinge Alu Posto Recipe | ঝিঙে আলু পোস্ত | Jhinge Aloo Posto Recipe Bengali | Turai Recipe",
-      "channel": "Freshly Cooked⬆",
-      "views": 269786,
-      "subs": 3810,
-      "ratio": 70.8,
-      "age_days": 1703,
-      "seconds": 169,
+      "title": "আবিষ্কার ও আবিষ্কারক || Invention & Inventor || Science GK In Bengali",
+      "channel": "PRITAM Explained",
+      "views": 114082,
+      "subs": 121000,
+      "ratio": 0.9,
+      "age_days": 1325,
+      "seconds": 484,
       "tags": [
-       "Freshly Cooked",
-       "ঝিঙে আলু পোস্ত",
-       "posto jhinge recipe",
-       "posto recipe bengali",
-       "posto recipe",
-       "jhinge alu posto recipe in bengali"
+       "আবিষ্কার ও আবিষ্কারক",
+       "Invention & Inventor",
+       "invention and inventors name list",
+       "invention and discovery",
+       "invention and discovery gk in bengali",
+       "invention and their inventors"
       ]
      },
      {
-      "title": "ঝিঙে পোস্ত |Traditional Bengali Jhinge Posto|most popular jhinge aloo posto recipe | niramish ranna",
-      "channel": "Cook With Mahuya",
-      "views": 611552,
-      "subs": 10500,
-      "ratio": 58.2,
-      "age_days": 1954,
-      "seconds": 185,
+      "title": "অভিষেক | মাইকেল মধুসূদন দত্ত | Class 10 | কার্টুন @edutoons_bangla ",
+      "channel": "edutoons bangla",
+      "views": 48900,
+      "subs": 4390,
+      "ratio": 11.1,
+      "age_days": 150,
+      "seconds": 205,
       "tags": [
-       "jhinge posto",
-       "ridged gourd recipe",
-       "ঝিঙে পোস্ত",
-       "ridge gourd recipes",
-       "aloo posto",
-       "jhinge aloo posto"
-      ]
-     },
-     {
-      "title": "Chichinga Recipe Bengali_Chichinga Aloo Recipe Bengali_Chichinga Aloo Tarkari_Chichinda Ki Sabji",
-      "channel": "Gourir Kitchen",
-      "views": 305822,
-      "subs": 14300,
-      "ratio": 21.4,
-      "age_days": 1628,
-      "seconds": 434,
-      "tags": [
-       "Chichinga Recipe Bengali",
-       "Chichinga Recipe",
-       "Chichinda Ki Sabji",
-       "Chichinda Ki Sabji Kaise Banti hai",
-       "Chichinda Sabji",
-       "Chichinga Aloo Recipe Bengali"
-      ]
-     },
-     {
-      "title": "কুন্দরি আলু পোস্ত || Kundru Aloo Posto Recipe || Bengali Style || By Homestyle Cooking",
-      "channel": "Kolkata Eats",
-      "views": 18558,
-      "subs": 495,
-      "ratio": 18.6,
-      "age_days": 1281,
-      "seconds": 49,
-      "tags": [
-       "viral",
-       "reach",
-       "growth",
-       "subscribers",
-       "watchtime",
-       "viewers"
-      ]
-     },
-     {
-      "title": "পোস্ত আলু ভাজা॥Posto aloo bhaja bengali recipe॥এইভাবে পোস্ত দিয়ে আলু ভাজা কম সময়ে কম উপকরণে বানান॥",
-      "channel": "Panchmishali Rannaghar",
-      "views": 44332,
-      "subs": 4590,
-      "ratio": 9.7,
-      "age_days": 1909,
-      "seconds": 356,
-      "tags": [
-       "Posto aloo bhaja bengali recipe",
-       "Posto aloo bhaja recipe"
-      ]
-     },
-     {
-      "title": "আলু পোস্ত এইভাবে বানিয়ে দেখুন খেতে অসাধারণ লাগবে|Bengali Aloo Posto Recipe| Simple &Tasty| Niramish",
-      "channel": "Banglar ranna",
-      "views": 579568,
-      "subs": 114000,
-      "ratio": 5.1,
-      "age_days": 2013,
-      "seconds": 310,
-      "tags": [
-       "আলু পোস্ত",
-       "Bengali Aloo Posto recipe",
-       "easy and quick Bengali vegetarian dish",
-       "aloo posto torkari",
-       "simple and tasty recipe",
-       "potato posto"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "আলুপোস্ত এইভাবে বানালে স্বাদ হবে অন্যরকম|মিক্সার এ কিভাবে বাটবেন পোস্ত|Aloo Posto Pure Bengali Style",
-      "channel": "Tanhir Paakshala",
-      "views": 2743048,
-      "subs": 2160000,
-      "ratio": 1.3,
-      "age_days": 2457,
-      "seconds": 495,
-      "tags": []
-     },
-     {
-      "title": "৩ ধরণের আলু পোস্ত বানানোর সঠিক ও সহজ পদ্ধতি | Aloo Posto Recipe Bangla | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 1082393,
-      "subs": 3970000,
-      "ratio": 0.3,
-      "age_days": 510,
-      "seconds": 940,
-      "tags": [
-       "aloo posto",
-       "aloo posto recipe",
-       "bengali aloo posto recipe",
-       "aloo posto recipe in bengali",
-       "aloo posto ki sabji",
-       "aloo posto bengali recipe"
-      ]
-     },
-     {
-      "title": "ঝিঙে পোস্ত |Traditional Bengali Jhinge Posto|most popular jhinge aloo posto recipe | niramish ranna",
-      "channel": "Cook With Mahuya",
-      "views": 611552,
-      "subs": 10500,
-      "ratio": 58.2,
-      "age_days": 1954,
-      "seconds": 185,
-      "tags": [
-       "jhinge posto",
-       "ridged gourd recipe",
-       "ঝিঙে পোস্ত",
-       "ridge gourd recipes",
-       "aloo posto",
-       "jhinge aloo posto"
-      ]
-     },
-     {
-      "title": "আলু পোস্ত এইভাবে বানিয়ে দেখুন খেতে অসাধারণ লাগবে|Bengali Aloo Posto Recipe| Simple &Tasty| Niramish",
-      "channel": "Banglar ranna",
-      "views": 579568,
-      "subs": 114000,
-      "ratio": 5.1,
-      "age_days": 2013,
-      "seconds": 310,
-      "tags": [
-       "আলু পোস্ত",
-       "Bengali Aloo Posto recipe",
-       "easy and quick Bengali vegetarian dish",
-       "aloo posto torkari",
-       "simple and tasty recipe",
-       "potato posto"
-      ]
-     },
-     {
-      "title": "Chichinga Recipe Bengali_Chichinga Aloo Recipe Bengali_Chichinga Aloo Tarkari_Chichinda Ki Sabji",
-      "channel": "Gourir Kitchen",
-      "views": 305822,
-      "subs": 14300,
-      "ratio": 21.4,
-      "age_days": 1628,
-      "seconds": 434,
-      "tags": [
-       "Chichinga Recipe Bengali",
-       "Chichinga Recipe",
-       "Chichinda Ki Sabji",
-       "Chichinda Ki Sabji Kaise Banti hai",
-       "Chichinda Sabji",
-       "Chichinga Aloo Recipe Bengali"
+       "অভিষেক কার্টুন",
+       "অভিষেক কবিতার সম্পূর্ণ আলোচনা",
+       "অভিষেক কবিতার বিষয়বস্ত",
+       "অভিষেক class 10 cartoon",
+       "অভিষেক কবিতা মাইকেল মধুসূদন দত্ত class 10",
+       "class 10 bengali অভিষেক"
       ]
      }
     ]
    }
   },
-  "kitchen tips bangla": {
+  "rosogolla origin bengal odisha": {
    "suggest": [
     {
-     "phrase": "kitchen tips and tricks bangla",
-     "score": 2.5
+     "phrase": "rosogolla recipe bengali",
+     "score": 19.0
     },
     {
-     "phrase": "kitchen tips",
-     "score": 2.33
+     "phrase": "rosogolla",
+     "score": 9.33
     },
     {
-     "phrase": "kitchen tips in bangla",
-     "score": 1.0
+     "phrase": "kolkata rosogolla",
+     "score": 2.58
     },
     {
-     "phrase": "kitchen cleaning tips and tricks bangla",
-     "score": 0.5
+     "phrase": "rosogolla rosogolla",
+     "score": 2.25
     }
    ],
    "outliers": {
     "available": true,
-    "videos": 14,
-    "median_seconds": 534,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 98,
+    "videos": 15,
+    "median_seconds": 185,
+    "share_shorts": 0.2,
+    "share_questions": 0.47,
+    "median_title_chars": 89,
     "recurring_words": [
-     "tips",
-     "kitchen",
-     "tricks",
-     "amazing",
+     "odisha",
+     "bengal",
+     "rosogolla",
+     "rasgulla",
+     "origin",
+     "history",
+     "west",
+     "story",
+     "sweet",
+     "over"
+    ],
+    "common_tags": [
+     "rasagola",
+     "rasgulla",
+     "rosogolla",
+     "bengal",
+     "rasgulla history",
+     "odisha",
+     "orissa",
+     "latest news"
+    ],
+    "outliers": [
+     {
+      "title": "What Sourav Ganguly Said About Rasagola Origin in 2011 & 2022  | Dadagiri | #Rasgulla #Puri #Odisha",
+      "channel": "Odita Trust",
+      "views": 63378,
+      "subs": 194,
+      "ratio": 63.4,
+      "age_days": 1594,
+      "seconds": 168,
+      "tags": []
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "What Sourav Ganguly Said About Rasagola Origin in 2011 & 2022  | Dadagiri | #Rasgulla #Puri #Odisha",
+      "channel": "Odita Trust",
+      "views": 63378,
+      "subs": 194,
+      "ratio": 63.4,
+      "age_days": 1594,
+      "seconds": 168,
+      "tags": []
+     },
+     {
+      "title": "রসগোল্লা বাংলার নাকি ওড়িশার? রসগোল্লার ইতিহাস । History of Rosogolla #rosogolla #bengali #sweet",
+      "channel": "Anirban Das",
+      "views": 44936,
+      "subs": 461000,
+      "ratio": 0.1,
+      "age_days": 871,
+      "seconds": 984,
+      "tags": [
+       "Bengal",
+       "Bengali",
+       "Bangla",
+       "sweet",
+       "sweets of Bengal",
+       "rosogolla"
+      ]
+     },
+     {
+      "title": "What is Geographical Indications- Rasgulla History- Rosogola battle between Odisha and West Bengal",
+      "channel": "StudyIQ IAS",
+      "views": 5946,
+      "subs": 20600000,
+      "ratio": 0.0,
+      "age_days": 3307,
+      "seconds": 693,
+      "tags": [
+       "rasagola",
+       "rasgoola",
+       "jagannath",
+       "puri",
+       "salipur",
+       "bangla raasgoola"
+      ]
+     },
+     {
+      "title": "Sorry, Odisha! ‘Banglar Rosogolla’ Wins GI Tag | The Quint",
+      "channel": "The Quint",
+      "views": 4822,
+      "subs": 4160000,
+      "ratio": 0.0,
+      "age_days": 3318,
+      "seconds": 185,
+      "tags": [
+       "quint news",
+       "the quint",
+       "latest news",
+       "current news",
+       "quint videos",
+       "news in india"
+      ]
+     },
+     {
+      "title": "Bengal Wins The Fight With Odisha Over Origin Of Rosogolla, Gets GI Tag, Watch, reaction o",
+      "channel": "ABP ANANDA",
+      "views": 3406,
+      "subs": 14600000,
+      "ratio": 0.0,
+      "age_days": 3319,
+      "seconds": 49,
+      "tags": [
+       "Bengal Wins",
+       "Fight With Odisha Over Origin Of Rosogolla",
+       "Gets GI Tag",
+       "Partha Chatterjee",
+       "ABP Ananda Videos"
+      ]
+     }
+    ]
+   }
+  },
+  "rosogolla gi tag": {
+   "suggest": [
+    {
+     "phrase": "rosogolla recipe bengali",
+     "score": 23.5
+    },
+    {
+     "phrase": "rosogolla",
+     "score": 10.5
+    },
+    {
+     "phrase": "rosogolla song",
+     "score": 3.67
+    },
+    {
+     "phrase": "rosogolla rosogolla",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 311,
+    "share_shorts": 0.07,
+    "share_questions": 0.0,
+    "median_title_chars": 67,
+    "recurring_words": [
+     "rasgulla",
+     "odisha",
+     "recipe",
+     "rosogolla",
+     "rasagola",
+     "wins"
+    ],
+    "common_tags": [
+     "rasgulla",
+     "gi tag",
+     "how to make rasgulla",
+     "bengali rasgulla recipe"
+    ],
+    "outliers": [
+     {
+      "title": "Lal Rosogolla | Red Rasgulla | Authentic Odisha Rasagola Recipe |  Smart Cooking By Atithi",
+      "channel": "Smart Cooking By Atithi",
+      "views": 2875,
+      "subs": 1190,
+      "ratio": 2.4,
+      "age_days": 2304,
+      "seconds": 396,
+      "tags": [
+       "lal rasgulla",
+       "rasgulla",
+       "lal rasgulle",
+       "bengali rasgulla recipe",
+       "how to make rasgulla",
+       "Lal Rosogolla"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Rasgulla Recipe | Tips for Soft Roshogullas | पर्फ़ेक्ट नरम रसगुल्ला की रेसिपी | Chef Sanjyot Keer",
+      "channel": "Your Food Lab",
+      "views": 3295982,
+      "subs": 7450000,
+      "ratio": 0.4,
+      "age_days": 1652,
+      "seconds": 779,
+      "tags": [
+       "Recipes",
+       "Comfort food",
+       "Street food",
+       "Indiancuisine"
+      ]
+     },
+     {
+      "title": "GI TAG TO RASGULLA",
+      "channel": "Bala Latha Madam",
+      "views": 7181,
+      "subs": 1390000,
+      "ratio": 0.0,
+      "age_days": 2690,
+      "seconds": 311,
+      "tags": [
+       "సమాచార హక్కు చట్టం లో సవరణలు",
+       "CSB",
+       "IAS",
+       "ACADEMY",
+       "CSB IAS ACADEMY",
+       "MALLAVARAPU"
+      ]
+     },
+     {
+      "title": "Sorry, Odisha! ‘Banglar Rosogolla’ Wins GI Tag | The Quint",
+      "channel": "The Quint",
+      "views": 4822,
+      "subs": 4160000,
+      "ratio": 0.0,
+      "age_days": 3318,
+      "seconds": 185,
+      "tags": [
+       "quint news",
+       "the quint",
+       "latest news",
+       "current news",
+       "quint videos",
+       "news in india"
+      ]
+     },
+     {
+      "title": "Bengal Wins The Fight With Odisha Over Origin Of Rosogolla, Gets GI Tag, Watch, reaction o",
+      "channel": "ABP ANANDA",
+      "views": 3406,
+      "subs": 14600000,
+      "ratio": 0.0,
+      "age_days": 3319,
+      "seconds": 49,
+      "tags": [
+       "Bengal Wins",
+       "Fight With Odisha Over Origin Of Rosogolla",
+       "Gets GI Tag",
+       "Partha Chatterjee",
+       "ABP Ananda Videos"
+      ]
+     },
+     {
+      "title": "GI Tag and the Rasgulla Debate",
+      "channel": "GKToday",
+      "views": 2899,
+      "subs": 944000,
+      "ratio": 0.0,
+      "age_days": 2690,
+      "seconds": 186,
+      "tags": [
+       "gktoday",
+       "trivia",
+       "upsc gk",
+       "ssc gk",
+       "cgl gk",
+       "government exam gk"
+      ]
+     }
+    ]
+   }
+  },
+  "nobin chandra das rosogolla": {
+   "suggest": [
+    {
+     "phrase": "rosogolla recipe bengali",
+     "score": 19.25
+    },
+    {
+     "phrase": "kolkata rosogolla",
+     "score": 5.17
+    },
+    {
+     "phrase": "rosogolla full movie bengali 2018",
+     "score": 3.5
+    },
+    {
+     "phrase": "rosogolla",
+     "score": 2.0
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 160,
+    "share_shorts": 0.13,
+    "share_questions": 0.07,
+    "median_title_chars": 87,
+    "recurring_words": [
+     "chandra",
+     "rosogolla",
+     "nabin",
+     "inventor",
+     "vlog",
+     "nobin",
+     "sweet",
+     "kolkata",
+     "rossogolla",
      "bengali"
     ],
     "common_tags": [
-     "kitchen tips",
-     "kitchen hacks",
-     "kitchen tips and tricks",
-     "tips",
-     "tricks",
-     "15 kitchen tips",
-     "amazing kitchen tips and tricks",
-     "কিচেন টিপস"
+     "nabin chandra das",
+     "rosogolla"
     ],
     "outliers": [
      {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325187,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1203,
-      "seconds": 1166,
+      "title": "Nobin Chandra Das Inventor of Rossogolla",
+      "channel": "Dhiman Das",
+      "views": 41656,
+      "subs": 343,
+      "ratio": 41.7,
+      "age_days": 5540,
+      "seconds": 270,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
+       "Nobin",
+       "Chandra",
+       "Das",
+       "Inventor",
+       "of",
+       "Rossogolla"
       ]
      },
      {
-      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 120219,
-      "subs": 7750,
-      "ratio": 15.5,
-      "age_days": 1218,
-      "seconds": 1338,
+      "title": "HISTORY OF ROSOGOLLA | NABIN CHANDRA DAS | K C DAS | BENGALI SWEETS | WALK WITH BONG BOYS | KOLKATA",
+      "channel": "SB VLOGS",
+      "views": 16707,
+      "subs": 1690,
+      "ratio": 9.9,
+      "age_days": 1893,
+      "seconds": 473,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526333,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2341,
-      "seconds": 841,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
-      ]
-     },
-     {
-      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
-      "channel": "Raiha Raisa Vlog ",
-      "views": 196392,
-      "subs": 16500,
-      "ratio": 11.9,
-      "age_days": 1943,
-      "seconds": 490,
-      "tags": [
-       "৫০ টি কিচেন টিপস",
-       "50 clever kitchen tips",
-       "kitchen tips for the home",
-       "50 kitchen tips",
-       "new kitchen tips",
-       "কিচেন টিপস"
-      ]
-     },
-     {
-      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 208609,
-      "subs": 19400,
-      "ratio": 10.8,
-      "age_days": 79,
-      "seconds": 1004,
-      "tags": []
-     },
-     {
-      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 138777,
-      "subs": 19400,
-      "ratio": 7.2,
-      "age_days": 487,
-      "seconds": 871,
-      "tags": []
-     },
-     {
-      "title": "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
-      "channel": "Cooking Art BD.",
-      "views": 125926,
-      "subs": 29600,
-      "ratio": 4.3,
-      "age_days": 2564,
-      "seconds": 262,
-      "tags": [
-       "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
-       "রান্না ঘরের সেরা টিপস",
-       "Kitchen Tips and Tricks",
-       "ranna",
-       "rannaghorer tips",
-       "ranna ghorer tips"
+       "history of rasgulla",
+       "nobin chandra das",
+       "vola moira",
+       "রসগোল্লা'র ইতিহাস",
+       "history of rosogolla",
+       "nabin chandra das"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526333,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2341,
-      "seconds": 841,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
-      ]
-     },
-     {
-      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
-      "channel": "MA MASI KITCHEN",
-      "views": 649929,
-      "subs": 422000,
-      "ratio": 1.5,
-      "age_days": 2217,
-      "seconds": 368,
-      "tags": [
-       "কিচেন টিপস",
-       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
-       "kitchen tips and tricks in Bengali",
-       "bengali kitchen tips",
-       "kitchen hacks",
-       "useful kitchen hacks in bengali"
-      ]
-     },
-     {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325187,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1203,
-      "seconds": 1166,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "রান্নাঘরের কাজ অনেকটাই সহজ করবে এই ১০টি কিচেন টিপস | 10 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Rondhon Porichoy",
-      "views": 303012,
-      "subs": 1060000,
-      "ratio": 0.3,
-      "age_days": 1997,
-      "seconds": 404,
-      "tags": [
-       "kitchen tips bangla",
-       "kitchen tips bengali",
-       "কিচেন টিপস বাংলা",
-       "সহজ কিচেন টিপস",
-       "rondhon porichoy"
-      ]
-     },
-     {
-      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 208609,
-      "subs": 19400,
-      "ratio": 10.8,
-      "age_days": 79,
-      "seconds": 1004,
+      "title": "Rosogolla || Movie Scene || Ujaan Gangully || Kharaj Mukherjee || @windowsdramaofficial",
+      "channel": "WINDOWS",
+      "views": 55928,
+      "subs": 926000,
+      "ratio": 0.1,
+      "age_days": 1218,
+      "seconds": 67,
       "tags": []
+     },
+     {
+      "title": "Nobin Chandra Das Inventor of Rossogolla",
+      "channel": "Dhiman Das",
+      "views": 41656,
+      "subs": 343,
+      "ratio": 41.7,
+      "age_days": 5540,
+      "seconds": 270,
+      "tags": [
+       "Nobin",
+       "Chandra",
+       "Das",
+       "Inventor",
+       "of",
+       "Rossogolla"
+      ]
+     },
+     {
+      "title": "HISTORY OF ROSOGOLLA | NABIN CHANDRA DAS | K C DAS | BENGALI SWEETS | WALK WITH BONG BOYS | KOLKATA",
+      "channel": "SB VLOGS",
+      "views": 16707,
+      "subs": 1690,
+      "ratio": 9.9,
+      "age_days": 1893,
+      "seconds": 473,
+      "tags": [
+       "history of rasgulla",
+       "nobin chandra das",
+       "vola moira",
+       "রসগোল্লা'র ইতিহাস",
+       "history of rosogolla",
+       "nabin chandra das"
+      ]
+     },
+     {
+      "title": "রসগোল্লার জন্মস্থান!! নবীন চন্দ্র দাশ, রসগোল্লার সৃষ্টিকর্তা। কোথায় এই মিষ্টি পাওয়া যায়??",
+      "channel": "Snehashis Kingdom",
+      "views": 2525,
+      "subs": 4500,
+      "ratio": 0.6,
+      "age_days": 1779,
+      "seconds": 418,
+      "tags": [
+       "#food"
+      ]
+     },
+     {
+      "title": "Reaction of NabinChandra Sas's family, who is the inventor of Rasogolla",
+      "channel": "Zee 24 Ghanta",
+      "views": 1490,
+      "subs": 7560000,
+      "ratio": 0.0,
+      "age_days": 3319,
+      "seconds": 151,
+      "tags": [
+       "Zee 24 ghanta",
+       "bangla news",
+       "zee bangla news",
+       "24 ghanta",
+       "bengal news",
+       "bengali news"
+      ]
      }
     ]
    }
   },
-  "rannaghor tips bangla": {
-   "suggest": [
-    {
-     "phrase": "rannaghor",
-     "score": 17.5
-    },
-    {
-     "phrase": "ranna recipe bangla",
-     "score": 1.12
-    }
-   ],
+  "odisha rasagola history": {
+   "suggest": [],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 818,
+    "median_seconds": 480,
     "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 88,
+    "share_questions": 0.33,
+    "median_title_chars": 75,
     "recurring_words": [
-     "kitchen",
-     "tips",
-     "bangla",
-     "rannaghar",
-     "full",
-     "tricks",
-     "recipe"
+     "rasgulla",
+     "odisha",
+     "history",
+     "bengal",
+     "rasagola",
+     "sweet",
+     "story",
+     "west"
     ],
     "common_tags": [
-     "zee bangla",
-     "জী বাংলা",
-     "rannaghar",
-     "rannaghar zee bangla",
-     "rannaghar full episode",
-     "rannaghar today episode",
-     "kitchen",
-     "kitchen hacks"
+     "odisha rasagola",
+     "rasagola",
+     "rasgulla history",
+     "rasagola history",
+     "history of rasgulla",
+     "rasgulla",
+     "kunal vijaykar",
+     "kunal vijayakar"
     ],
     "outliers": [
      {
-      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
-      "channel": "Monalisaa Lifestyle ",
-      "views": 464996,
-      "subs": 6640,
-      "ratio": 70.0,
-      "age_days": 873,
-      "seconds": 722,
-      "tags": [
-       "no cost kitchen organiser",
-       "kitchen organization",
-       "kitchen cleaning tips",
-       "new tips and tricks",
-       "home management",
-       "housewife vlog"
-      ]
-     },
-     {
-      "title": "যে ৯ টি ক্লিনিং টিপস জানা থাকলে রান্নাঘর গোছানো ও দুর্গন্ধমুক্ত রাখা হবে অনেক সহজ|kitchen clean tips",
-      "channel": "Mahir Galib world ",
-      "views": 391359,
-      "subs": 29700,
-      "ratio": 13.2,
-      "age_days": 943,
-      "seconds": 818,
-      "tags": [
-       "Cleaning tips",
-       "Tips & tricks",
-       "Kitchen",
-       "Kitchen hacks",
-       "Tips"
-      ]
-     },
-     {
-      "title": "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
-      "channel": "Cooking Art BD.",
-      "views": 125926,
-      "subs": 29600,
-      "ratio": 4.3,
-      "age_days": 2564,
-      "seconds": 262,
-      "tags": [
-       "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
-       "রান্না ঘরের সেরা টিপস",
-       "Kitchen Tips and Tricks",
-       "ranna",
-       "rannaghorer tips",
-       "ranna ghorer tips"
-      ]
-     },
-     {
-      "title": "১৫টি কিচেন ক্লিনিং টিপস রান্নাঘরের লাইফ ইজি করতে সব গৃহিনীদের জেনে রাখা ভালো/15 Kitchen CleaningTips",
-      "channel": "Gulsan's Cooking House",
-      "views": 608599,
-      "subs": 193000,
-      "ratio": 3.2,
-      "age_days": 2374,
-      "seconds": 1162,
-      "tags": [
-       "15 Kitchen cleaning tips and tricks",
-       "kitchen",
-       "tips",
-       "tricks",
-       "15 kitchen tips",
-       "kitchen hacks"
-      ]
-     },
-     {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10698878,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1199,
-      "seconds": 485,
-      "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
-      ]
+      "title": "What Sourav Ganguly Said About Rasagola Origin in 2011 & 2022  | Dadagiri | #Rasgulla #Puri #Odisha",
+      "channel": "Odita Trust",
+      "views": 63378,
+      "subs": 194,
+      "ratio": 63.4,
+      "age_days": 1594,
+      "seconds": 168,
+      "tags": []
      }
     ],
     "top_by_views": [
      {
-      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 10698878,
-      "subs": 3970000,
-      "ratio": 2.7,
-      "age_days": 1199,
-      "seconds": 485,
+      "title": "Odisha: Temple Kitchens & Rasgulla’s Legacy | Raja Rasoi Aur Anya Kahaniyaan S02 Ep 2",
+      "channel": "EPIC TV",
+      "views": 403078,
+      "subs": 1730000,
+      "ratio": 0.2,
+      "age_days": 472,
+      "seconds": 1359,
       "tags": [
-       "bhoger khichuri",
-       "bhoger khichuri recipe",
-       "khichuri recipe",
-       "bengali khichuri recipe",
-       "khichuri recipe in bengali",
-       "khichuri"
+       "epic",
+       "the epic channel",
+       "epic channel shows",
+       "epic channel",
+       "epic channel episodes",
+       "Odisha food culture"
       ]
      },
      {
-      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
-      "channel": "MA MASI KITCHEN",
-      "views": 649929,
-      "subs": 422000,
-      "ratio": 1.5,
-      "age_days": 2217,
-      "seconds": 368,
+      "title": "What Sourav Ganguly Said About Rasagola Origin in 2011 & 2022  | Dadagiri | #Rasgulla #Puri #Odisha",
+      "channel": "Odita Trust",
+      "views": 63378,
+      "subs": 194,
+      "ratio": 63.4,
+      "age_days": 1594,
+      "seconds": 168,
+      "tags": []
+     },
+     {
+      "title": "Who Won the Rasgulla War? Bengal vs. Odisha | A Century of Stories | 10",
+      "channel": "A Century Of Stories ",
+      "views": 8944,
+      "subs": 45000,
+      "ratio": 0.2,
+      "age_days": 1157,
+      "seconds": 603,
       "tags": [
-       "কিচেন টিপস",
-       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
-       "kitchen tips and tricks in Bengali",
-       "bengali kitchen tips",
-       "kitchen hacks",
-       "useful kitchen hacks in bengali"
+       "kunal vijaykar",
+       "kunal vijayakar",
+       "indian history in english",
+       "the history of india",
+       "rasgulla war",
+       "bengali rasgulla"
       ]
      },
      {
-      "title": "১৫টি কিচেন ক্লিনিং টিপস রান্নাঘরের লাইফ ইজি করতে সব গৃহিনীদের জেনে রাখা ভালো/15 Kitchen CleaningTips",
-      "channel": "Gulsan's Cooking House",
-      "views": 608599,
-      "subs": 193000,
-      "ratio": 3.2,
-      "age_days": 2374,
-      "seconds": 1162,
+      "title": "What is Geographical Indications- Rasgulla History- Rosogola battle between Odisha and West Bengal",
+      "channel": "StudyIQ IAS",
+      "views": 5946,
+      "subs": 20600000,
+      "ratio": 0.0,
+      "age_days": 3307,
+      "seconds": 693,
       "tags": [
-       "15 Kitchen cleaning tips and tricks",
-       "kitchen",
-       "tips",
-       "tricks",
-       "15 kitchen tips",
-       "kitchen hacks"
+       "rasagola",
+       "rasgoola",
+       "jagannath",
+       "puri",
+       "salipur",
+       "bangla raasgoola"
       ]
      },
      {
-      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
-      "channel": "Monalisaa Lifestyle ",
-      "views": 464996,
-      "subs": 6640,
-      "ratio": 70.0,
-      "age_days": 873,
-      "seconds": 722,
+      "title": "THE HISTORY OF RASGULLA WAR - WEST BENGAL VS ODISHA | A Century Of Stories #shorts",
+      "channel": "A Century Of Stories ",
+      "views": 1708,
+      "subs": 45000,
+      "ratio": 0.0,
+      "age_days": 1155,
+      "seconds": 68,
       "tags": [
-       "no cost kitchen organiser",
-       "kitchen organization",
-       "kitchen cleaning tips",
-       "new tips and tricks",
-       "home management",
-       "housewife vlog"
-      ]
-     },
-     {
-      "title": "যে ৯ টি ক্লিনিং টিপস জানা থাকলে রান্নাঘর গোছানো ও দুর্গন্ধমুক্ত রাখা হবে অনেক সহজ|kitchen clean tips",
-      "channel": "Mahir Galib world ",
-      "views": 391359,
-      "subs": 29700,
-      "ratio": 13.2,
-      "age_days": 943,
-      "seconds": 818,
-      "tags": [
-       "Cleaning tips",
-       "Tips & tricks",
-       "Kitchen",
-       "Kitchen hacks",
-       "Tips"
+       "kunal vijaykar sudha murthy",
+       "kunal vijaykar",
+       "kunal vijaykar rahul gandhi",
+       "kunal vijayakar",
+       "indian history in english",
+       "the history of india"
       ]
      }
     ]
