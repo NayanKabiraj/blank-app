@@ -6,10 +6,6 @@
   "label": "সেরা স্বাদে",
   "banner": "Hot Bhoger Khichuri"
  },
- "music": {
-  "track": "bengali",
-  "volume": 0.14
- },
  "segments": [
   {
    "narration": "ভোগের খিচুড়ি, শীতের সবজি দিয়ে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
@@ -321,5 +317,9 @@
   5.3,
   5.4,
   6.0
- ]
+ ],
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ }
 }
