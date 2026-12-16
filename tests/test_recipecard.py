@@ -54,7 +54,7 @@ def _fast_job():
     cuts = [{"clip": 1, "start": i * 1.5, "end": (i + 1) * 1.5} for i in range(6)]
     seg = lambda n, m=(): {"narration": n, "cuts": cuts, "measure": list(m)}
     return {"format": "fast", "hook": {"text": "গরম ভোগের খিচুড়ি!"}, "card": {"title": "t", "ingredients": ["a"], "steps": ["b"]}, "end_narration": "x",
-            "segments": [seg("এক"), seg("দুই", [{"text": "১ কাপ ডাল / 1 cup dal"}, {"text": "২ মিনিট / 2 min"}, {"text": "১ চামচ / 1 tbsp"}]), seg("শেষ, কীভাবে হয়?")],
+            "segments": [seg("গরম খিচুড়ি, ঠিক মাপে!"), seg("দুই", [{"text": "১ কাপ ডাল / 1 cup dal"}, {"text": "২ মিনিট / 2 min"}, {"text": "১ চামচ / 1 tbsp"}]), seg("শেষ, কীভাবে হয়?")],
             "durations": [10.0, 12.0, 10.0, 5.0],
             "upload": {"title": "ভোগের খিচুড়ি | Bhoger Khichuri", "description": "রেসিপি #a #b #c"}}
 
@@ -90,3 +90,12 @@ def test_ass_draws_hook_and_centered_measures():
     j["hook"]["art"] = False
     a = recipecard.ass(j, 1080, 1920)
     assert "hook,,0,0,0,,{\\fad(0,200)}গরম ভোগের খিচুড়ি!" in a and "measure,,0,0,0," in a and "1 cup dal" in a
+
+
+def test_fast_first_segment_opens_with_a_promise_not_a_greeting():
+    import json
+    from shorts import recipecard
+    job = json.load(open("jobs/rupkotha/fast_khichuri_example.json"))
+    assert not [q for q in recipecard.fast_problems(job) if "first segment" in q]
+    job["segments"][0]["narration"] = "আজ আমরা খিচুড়ি বানাব। শেষ পর্যন্ত দেখুন।"
+    assert len([q for q in recipecard.fast_problems(job) if "first segment" in q]) == 2

@@ -75,6 +75,11 @@ def fast_problems(job: dict) -> list[str]:
         t = m.get("text", "")
         if "/" not in t or not re.search(r"[0-9\u09e6-\u09ef\u00bc\u00bd\u00be]", t) or not re.search(r"[A-Za-z]", t):
             p.append(f"measure '{t}' must be Bengali / English with the number, like '১ কাপ / 1 cup'")
+    first = seg[0].get("narration", "")
+    if re.match(r"\s*(আজ|আজকে|আসুন|আমরা|নমস্কার|হ্যালো|স্বাগতম)", first):
+        p.append("the first segment must open with the promise or the finished dish, not 'Today we make...' or a greeting (YouTube Studio advice, 16 Dec 2026)")
+    if "!" not in first and "?" not in first:
+        p.append("the first segment must open with a promise or a problem that ends in ! or ? (for example 'নরম পাটিসাপটা, ঠিক মাপে!')")
     if "?" not in seg[-1].get("narration", "") and "\u061f" not in seg[-1].get("narration", ""):
         p.append("the last segment's narration must end with a short question for the viewers")
     up = job.get("upload") or {}
