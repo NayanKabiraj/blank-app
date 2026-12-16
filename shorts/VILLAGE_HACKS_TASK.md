@@ -6,6 +6,7 @@ The owner asked for this on 11 Dec 2026: "5 amazing kitchen and cooking hacks wh
 
 **Reference:** `shorts/videoexpress/examples/dadi_5_hacks_job.json`, Videosly video `znXJocoybzrA`.
 
+**Title and opening (owner, 16 Dec 2026, rule 51):** the title names THIS video's own hook hack, never the generic "रसोई के 5 ... नुस्खे" alone (two Shorts shared that title); run `python3 -m shorts.titles check job.json --also titles.txt` before posting. The first narration line is a promise, problem or surprise with a ? or ! in its first words (for example "लहसुन चुटकी में छिलता है, जानते हैं कैसे?"), never a greeting or "आज..."; the validator checks it.
 **Language:** Hindi narration and captions. The owner asked for Hindi, which overrides the English-only rule 40 for this series only. Titles are Hindi plus English for search.
 
 ## The world and look

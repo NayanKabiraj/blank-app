@@ -1,6 +1,8 @@
 # Daily run guide (token-lean; the scheduled task points here)
 
-> **From 15 Dec 2026 (owner, CLAUDE.md rule 50) nothing is made or posted for CuriousLoop.** Sections 1 and 3-4 below that describe the 3 educational explainers are on hold; the day's videos are the StorySutra story, the Hindi Cooking Hacks Short and the two Rupkothar Rannaghor Shorts only.
+> **From 17 Dec 2026 (owner, CLAUDE.md rule 51) the English StorySutra story is STOPPED; StorySutra is Hindi-first. Before every upload run `python3 -m shorts.titles check job.json --also titles.txt` (titles.txt: the channel's recent titles from `vidiq_channel_videos`), and write a promise-first opening line (a ? or ! in the first words).**
+>
+> **From 15 Dec 2026 (owner, CLAUDE.md rule 50) nothing is made or posted for CuriousLoop.** Sections 1 and 3-4 below that describe the 3 educational explainers are on hold; the day's videos are the Hindi Cooking Hacks Short and the two Rupkothar Rannaghor Shorts only.
 
 Every video is made in VideoExpress (CLAUDE.md rule 43); English only (rule 40). Goal of everything: subscribers and watch time toward monetization, safely (rules 17-19, `strategy/monetization.md`).
 Open the files named below only when you need them, by line range, never whole.
@@ -11,7 +13,7 @@ EDUCATION FIRST mix, recent topics and the learnings rules. Do not re-run the in
 
 ## 1. Topics (rule 38, EDUCATION FIRST)
 The 3 educational topics come from `python3 -m shorts.edu plan --slots 3` (domain, format, level; one slot is WISDOM with a lesson to carry into life; sensitive domains get `"privacy": "private"`). The patterns digest, viral digest and SEO data
-choose the ANGLE, title and hook, never replace the lesson. A fourth video is the StorySutra story (rule 42). **A fifth is the Hindi Cooking Hacks Short (rule 47): follow `shorts/VILLAGE_HACKS_TASK.md`, StorySutra's second upload, playlist "CookingHacks".** The Village Kitchen Short (rule 46) is STOPPED (owner, 12 Dec 2026): do not make it. Never repeat a topic (`python3 -m shorts.niches recent`, `data/videoexpress/history.json`). Cooking topics are recipe videos (rule 44).
+choose the ANGLE, title and hook, never replace the lesson. The StorySutra story (rule 42) is STOPPED (rule 51). **The Hindi Cooking Hacks Short is the Hindi Cooking Hacks Short (rule 47): follow `shorts/VILLAGE_HACKS_TASK.md`, StorySutra's second upload, playlist "CookingHacks".** The Village Kitchen Short (rule 46) is STOPPED (owner, 12 Dec 2026): do not make it. Never repeat a topic (`python3 -m shorts.niches recent`, `data/videoexpress/history.json`). Cooking topics are recipe videos (rule 44).
 
 ## 2. Research (only what the dossier lacks)
 Viral Shorts first (rule 34): choose title shape, hook type and share trigger with the brief's viral block and record a `Viral:` line. Web-search the facts: two independent sources per fact, VERIFIED only from pages you opened (the page reader is blocked on most hosts:

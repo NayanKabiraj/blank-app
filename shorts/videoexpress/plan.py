@@ -79,6 +79,19 @@ PACE_WORDS = re.compile(r"\b(slowly|gradually|lingers?|pauses?|takes a moment|co
 DRAMA_PROMPT_WORDS = {"image": (80, 240), "video": (60, 190)}
 
 
+def opening_problems(job: dict) -> list[str]:
+    """StorySutra openings (owner, 16 Dec 2026, YouTube Studio: viewers swipe away in the first 2 s): the first narration line is the promise, the problem or the surprise."""
+    first = ((job.get("scenes") or [{}])[0].get("narration") or "").strip()
+    if job.get("channel") != "storybook" or job.get("kind") == "documentary" or not first:
+        return []
+    out = []
+    if re.match(r"\s*(नमस्ते|नमस्कार|आज|आइए|आईये|स्वागत|एक बार|once upon|welcome|today|hello|hi\b)", first, re.I):
+        out.append("the first narration line must open with the promise, the problem or the surprise, not a greeting, 'today we...' or 'once upon a time'")
+    if "?" not in first[:140] and "!" not in first[:140]:
+        out.append("the first narration line must be a question or a surprise (a ? or ! in its first words): the first 2 seconds decide whether Shorts viewers stay")
+    return out
+
+
 def validate_drama(job: dict) -> list[str]:
     """Mini drama (kind drama): 8-30 short shots of 4 s (no dialogue) or 5 s (one short line), 9:16, native sound from the site, no narrator and no music (the closing line aside).
     Rules follow the owner's Mini Drama playbook: hook first, one action per shot, at most one speaker and 8 words a line, a third of the shots silent, fixed character lines."""
@@ -176,6 +189,7 @@ def validate_drama(job: dict) -> list[str]:
             out.append("upload.tags needs 5-8 tags")
         if not (up.get("description") or "").strip():
             out.append("upload.description is required (the story is fiction made with AI)")
+    out += opening_problems(job)
     return out
 
 
@@ -320,6 +334,7 @@ def validate(job: dict) -> list[str]:
             out.append("upload.tags needs 5-8 tags")
         if not (up.get("description") or "").strip():
             out.append("upload.description is required (the lesson, and that it is a fictional story made with AI)")
+    out += opening_problems(job)
     if job.get("music") not in (None, False, "") and job.get("music") not in ("calm", "upbeat", "dramatic", "inspiring", "mysterious"):
         out.append("music must be false (no background music) or a mood: calm, upbeat, dramatic, inspiring or mysterious (default: calm for stories, inspiring for explainers)")
     return out
