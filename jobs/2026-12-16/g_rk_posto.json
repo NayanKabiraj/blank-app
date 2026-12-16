@@ -1,0 +1,515 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "characters": [
+  {
+   "name": "Hands",
+   "tag": "HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown"
+  }
+ ],
+ "title": "Rupkothar recipe - aloo posto",
+ "length": 90,
+ "notes": "Rupkothar Rannaghor recipe Short, 16 Dec 2026 (rule 48, FAST FORMAT): aloo posto (Bengali potatoes in poppy seed paste), never made before on either channel (history.json, the used tables, the 12-15 Dec jobs). Wikipedia 'Aloo posto' returned HTTP 404 on 16 Dec 2026 and was NOT opened. Search results 16 Dec 2026 (PARTIALLY VERIFIED): Veg Recipes of India (300 g potatoes, 3 tbsp poppy seeds, 2 tbsp mustard oil, 1/2 tsp nigella, 1-2 green chillies), Whisk Affair (50 g poppy seeds soaked in hot water about 2 hours), PBS Food, Tarla Dalal, Cooking and Me (3 medium potatoes, 1 tbsp mustard oil), Holy Cow Vegan (6 tbsp poppy seeds); sources disagree on quantities, so the amounts here (400 g potatoes, 3 tbsp poppy seeds, 2 tbsp mustard oil, 1/2 tsp nigella, 1/4 tsp turmeric, 1 tsp salt, 1/2 cup water, soak 30 min, minutes) are a home-scale ESTIMATE within those ranges, and some sources finish with a drizzle of raw mustard oil (Whisk Affair, another). Origin stories (a farmer's wife, British opium policy) are anecdotal in the sources and are NOT told. Poppy seeds are legal culinary seeds in India. No health claims.",
+ "scenes": [
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, a brass bowl of creamy pale poppy-seed coated potato cubes with a split green chilli and a glossy sheen of mustard oil, steam rising, a spoon lifting a piece on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Hook, the finished aloo posto. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. A spoon lifts a potato piece coated in poppy seed paste and steam curls up from the bowl. One continuous action. Sound: a soft clink, birds. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আলু পোস্ত, সহজ বাঙালি স্বাদ! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "আলু পোস্ত"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Top-down shot, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown arranging on a big banana leaf: three medium potatoes, a small brass bowl of white poppy seeds, two green chillies, a small bowl of mustard oil, nigella seeds in a tiny dish, turmeric powder, salt in a small bowl and a jug of water on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Ingredients. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The hands place the last bowl on the leaf and nudge the potatoes into a neat group. One continuous action. Sound: birds, a soft breeze. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "উপকরণ: চারশো গ্রাম আলু, তিন টেবিল-চামচ সাদা পোস্ত, দুটো কাঁচালঙ্কা।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "উপকরণ"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown grinding soaked white poppy seeds with one green chilli on a stone grinding slab (shil nora) into a smooth pale paste, a small bowl of the soaking water beside it on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Step one, soak and grind the poppy seeds. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The roller grinds the soaked poppy seeds and the green chilli into a smooth pale paste on the stone. One continuous action. Sound: a stone roller grinding, a soft breeze. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ এক। তিন চামচ পোস্ত আধ ঘণ্টা ভিজিয়ে, একটা কাঁচালঙ্কা দিয়ে মিহি করে বাটুন।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ধাপ ১: পোস্ত বাটা"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown peeling three medium potatoes and cutting them into small cubes on a wooden board over a bowl of water, the cubes tumbling into the bowl on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Step two, peel and cube the potatoes. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The hands cut the potato into small cubes that drop into the bowl of water and the water ripples. One continuous action. Sound: a soft knife tapping on wood, water. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ দুই। চারশো গ্রাম আলু খোসা ছাড়িয়ে ছোট টুকরো করে কেটে ধুয়ে নিন।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "ধাপ ২: আলু কাটা"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Extreme close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown dropping nigella seeds and a slit green chilli into hot mustard oil in a black iron kadai, the seeds crackling, a thin curl of smoke from the oil on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Step three, the tempering in mustard oil. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The nigella seeds crackle in the hot mustard oil and the green chilli sizzles. One continuous action. Sound: seeds crackling, a hiss. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ তিন। দুই চামচ সর্ষের তেল গরম করে আধ চামচ কালোজিরে আর একটা কাঁচালঙ্কা ফোড়ন দিন।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ধাপ ৩: ফোড়ন"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown stirring potato cubes in the mustard oil in a black iron kadai with a pinch of turmeric and salt until they turn light golden at the edges on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Step four, fry the potatoes with turmeric and salt. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. A spatula turns the potato cubes in the oil and they turn light golden as turmeric colours them. One continuous action. Sound: potatoes sizzling, a crackling fire. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ চার। আলু, সিকি চামচ হলুদ আর এক চামচ নুন দিয়ে পাঁচ মিনিট ভাজুন।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "ধাপ ৪: আলু ভাজা"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown stirring pale poppy seed paste into the fried potato cubes in the kadai, pouring half a cup of water from a brass cup and lowering a lid, steam escaping from the edges on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Step five, the poppy paste and water. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The pale paste coats the potatoes, water is poured in, and the lid slides on as steam escapes. One continuous action. Sound: water bubbling, a crackling fire. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ পাঁচ। পোস্তবাটা আর আধ কাপ জল দিয়ে, ঢেকে কম আঁচে বারো মিনিট রাঁধুন।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ধাপ ৫: পোস্ত ও জল"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Extreme close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown lifting the lid from the kadai of creamy poppy-coated potatoes, stirring until the water dries, then drizzling a thin line of raw mustard oil over the top on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Step six, dry it down and finish with raw mustard oil. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The lid lifts, steam rolls out, the paste thickens around the potatoes and a thin line of mustard oil is drizzled over. One continuous action. Sound: a gentle simmer, birds. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ ছয়। ঢাকনা খুলে জল শুকিয়ে নিন, ওপরে এক চামচ কাঁচা সর্ষের তেল ছড়ান।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "ধাপ ৬: শেষ ছোঁয়া"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown serving creamy poppy seed coated potatoes beside a mound of steaming white rice on a banana leaf with a split green chilli and a wedge of lemon on a brass plate on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — Serve. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The hands set the potatoes beside the rice and steam rises. One continuous action. Sound: birds, a soft breeze. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম ভাতের সঙ্গে আলু পোস্ত। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "পরিবেশন"
+  }
+ ],
+ "context": [
+  "aloo posto",
+  "alu posto",
+  "aloo posto recipe in bengali",
+  "posto recipe bengali",
+  "aloo posto recipe bengali",
+  "potato",
+  "poppy seeds",
+  "mustard oil",
+  "bengali recipe"
+ ],
+ "format": "fast",
+ "recipe": {
+  "title": "Aloo posto (Bengali potatoes in poppy seed paste)",
+  "description": "Potato cubes fried in mustard oil with nigella seeds and green chilli, cooked in a poppy seed paste and finished with a drizzle of raw mustard oil.",
+  "cuisine": "Bengali",
+  "servings": 3,
+  "prep_min": 40,
+  "cook_min": 20,
+  "ingredients": [
+   {
+    "name": "potatoes",
+    "qty": 400,
+    "unit": "g",
+    "note": "peeled, small cubes"
+   },
+   {
+    "name": "white poppy seeds",
+    "qty": 3,
+    "unit": "tbsp",
+    "note": "soaked 30 minutes"
+   },
+   {
+    "name": "green chillies",
+    "qty": 2,
+    "unit": "pieces",
+    "note": "one ground, one slit"
+   },
+   {
+    "name": "mustard oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "note": "plus 1 tsp raw to finish"
+   },
+   {
+    "name": "nigella seeds",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "turmeric",
+    "qty": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "name": "salt",
+    "qty": 1,
+    "unit": "tsp",
+    "note": "to taste"
+   },
+   {
+    "name": "water",
+    "qty": 0.5,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Soak the poppy seeds for 30 minutes and grind them with one green chilli to a smooth paste.",
+    "heat": "none",
+    "minutes": 30,
+    "ingredients": [
+     "white poppy seeds",
+     "green chillies"
+    ]
+   },
+   {
+    "text": "Peel and cube the potatoes and rinse them in water.",
+    "heat": "none",
+    "minutes": 5,
+    "ingredients": [
+     "potatoes"
+    ]
+   },
+   {
+    "text": "Heat the mustard oil and add the nigella seeds and the slit green chilli until they crackle.",
+    "heat": "medium",
+    "minutes": 1,
+    "ingredients": [
+     "mustard oil",
+     "nigella seeds",
+     "green chillies"
+    ]
+   },
+   {
+    "text": "Add the potatoes, turmeric and salt and fry until lightly golden at the edges.",
+    "heat": "medium",
+    "minutes": 5,
+    "ingredients": [
+     "potatoes",
+     "turmeric",
+     "salt"
+    ]
+   },
+   {
+    "text": "Stir in the poppy paste and the water, cover and cook on low until the potatoes are soft.",
+    "heat": "low",
+    "minutes": 12,
+    "ingredients": [
+     "water"
+    ]
+   },
+   {
+    "text": "Uncover, dry off the extra water and drizzle a teaspoon of raw mustard oil on top.",
+    "heat": "low",
+    "minutes": 2,
+    "ingredients": [
+     "mustard oil"
+    ]
+   }
+  ],
+  "serving": "Serve hot with steamed rice.",
+  "storage": "Best eaten the same day."
+ },
+ "segments": [
+  {
+   "narration": "আলু পোস্ত, সহজ বাঙালি স্বাদ! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "উপকরণ: চারশো গ্রাম আলু, তিন টেবিল-চামচ সাদা পোস্ত, দুটো কাঁচালঙ্কা।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৪০০ গ্রাম আলু / 400 g potatoes",
+     "at": 0.3,
+     "dur": 1.8
+    },
+    {
+     "text": "৩ চামচ পোস্ত / 3 tbsp poppy seeds",
+     "at": 2.0,
+     "dur": 1.8
+    },
+    {
+     "text": "২টি কাঁচালঙ্কা / 2 green chillies",
+     "at": 3.7,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "narration": "আরও লাগবে দুই চামচ সর্ষের তেল, আধ চা-চামচ কালোজিরে, সিকি চা-চামচ হলুদ, নুন আর জল।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 2,
+     "end": 6
+    },
+    {
+     "clip": 2,
+     "start": 6,
+     "end": 10
+    }
+   ],
+   "measure": [
+    {
+     "text": "২ চামচ সর্ষের তেল / 2 tbsp mustard oil",
+     "at": 0.3,
+     "dur": 1.8
+    },
+    {
+     "text": "½ চা-চামচ কালোজিরে / ½ tsp nigella seeds",
+     "at": 1.9,
+     "dur": 1.8
+    },
+    {
+     "text": "¼ চা-চামচ হলুদ / ¼ tsp turmeric",
+     "at": 3.5,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ এক। তিন চামচ পোস্ত আধ ঘণ্টা ভিজিয়ে, একটা কাঁচালঙ্কা দিয়ে মিহি করে বাটুন।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "আধ ঘণ্টা ভেজানো / soak 30 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ দুই। চারশো গ্রাম আলু খোসা ছাড়িয়ে ছোট টুকরো করে কেটে ধুয়ে নিন।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৪০০ গ্রাম আলু / 400 g potatoes",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ তিন। দুই চামচ সর্ষের তেল গরম করে আধ চামচ কালোজিরে আর একটা কাঁচালঙ্কা ফোড়ন দিন।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "২ চামচ তেল / 2 tbsp oil",
+     "at": 0.6,
+     "dur": 2.0
+    },
+    {
+     "text": "½ চামচ কালোজিরে / ½ tsp nigella",
+     "at": 2.8,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ চার। আলু, সিকি চামচ হলুদ আর এক চামচ নুন দিয়ে পাঁচ মিনিট ভাজুন।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ চামচ নুন / 1 tsp salt",
+     "at": 1.0,
+     "dur": 1.8
+    },
+    {
+     "text": "৫ মিনিট / 5 min",
+     "at": 3.0,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ পাঁচ। পোস্তবাটা আর আধ কাপ জল দিয়ে, ঢেকে কম আঁচে বারো মিনিট রাঁধুন।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "½ কাপ জল / ½ cup water",
+     "at": 0.8,
+     "dur": 1.8
+    },
+    {
+     "text": "১২ মিনিট / 12 min",
+     "at": 2.8,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ ছয়। ঢাকনা খুলে জল শুকিয়ে নিন, ওপরে এক চামচ কাঁচা সর্ষের তেল ছড়ান।",
+   "cuts": [
+    {
+     "clip": 8,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 8,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ চামচ কাঁচা তেল / 1 tsp raw oil",
+     "at": 2.0,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "গরম ভাতের সঙ্গে আলু পোস্ত। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "cuts": [
+    {
+     "clip": 9,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 9,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "end_narration": "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "সহজ আলু পোস্ত রেসিপি!",
+  "label": "সেরা স্বাদে",
+  "banner": "Bengali Aloo Posto"
+ },
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "card": {
+  "title": "আলু পোস্ত (৩ জনের জন্য)",
+  "ingredients": [
+   "আলু ৪০০ গ্রাম",
+   "সাদা পোস্ত ৩ টেবিল-চামচ",
+   "কাঁচালঙ্কা ২টি",
+   "সর্ষের তেল ২ টেবিল-চামচ",
+   "কালোজিরে আধ চা-চামচ",
+   "হলুদ সিকি চা-চামচ",
+   "নুন ১ চা-চামচ",
+   "জল আধ কাপ",
+   "কাঁচা সর্ষের তেল ১ চা-চামচ"
+  ],
+  "steps": [
+   "১. ৩ চামচ পোস্ত আধ ঘণ্টা ভিজিয়ে ১টি কাঁচালঙ্কা দিয়ে মিহি বাটুন।",
+   "২. আলু খোসা ছাড়িয়ে ছোট টুকরো করে ধুয়ে নিন।",
+   "৩. ২ চামচ সর্ষের তেলে আধ চামচ কালোজিরে আর ১টি লঙ্কা ফোড়ন।",
+   "৪. আলু, হলুদ, নুন দিয়ে ৫ মিনিট ভাজুন।",
+   "৫. পোস্তবাটা আর আধ কাপ জল দিয়ে ঢেকে কম আঁচে ১২ মিনিট।",
+   "৬. ঢাকনা খুলে জল শুকিয়ে ১ চামচ কাঁচা তেল ছড়ান। ভাতের সঙ্গে পরিবেশন।"
+  ]
+ },
+ "upload": {
+  "title": "আলু পোস্ত রেসিপি | Aloo Posto Recipe",
+  "description": "সহজ আলু পোস্ত, ধাপে ধাপে, মাপ সহ (৩ জনের জন্য):\nউপকরণ: আলু ৪০০ গ্রাম, সাদা পোস্ত ৩ টেবিল-চামচ, কাঁচালঙ্কা ২টি, সর্ষের তেল ২ টেবিল-চামচ, কালোজিরে আধ চা-চামচ, হলুদ সিকি চা-চামচ, নুন ১ চা-চামচ, জল আধ কাপ, ওপরে ১ চা-চামচ কাঁচা সর্ষের তেল।\nগরম ভাতের সঙ্গে পরিবেশন করুন। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #alooposto #postorecipe #bengalirecipe",
+  "tags": [
+   "aloo posto recipe in bengali",
+   "alu posto recipe",
+   "aloo posto recipe bengali",
+   "aloo posto",
+   "posto recipe bengali",
+   "alu posto recipe in bengali",
+   "aloo posto bengali recipe"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#alooposto",
+   "#postorecipe",
+   "#bengalirecipe"
+  ]
+ }
+}
