@@ -1,0 +1,309 @@
+{
+ "title": "Rupkotha doc rosogolla part B",
+ "kind": "documentary",
+ "channel": "rupkotha",
+ "ratio": "16:9",
+ "length": 300,
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "music": false,
+ "ambient": true,
+ "style": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain.",
+ "notes": "Rosogolla origin dispute documentary (owner request 16 Dec 2026). Facts from Wikipedia 'Rasgulla' opened 16 Dec 2026 (it cites Samsad Bangla Charitabhidhan, Mint, Oxford Companion to Sugar and Sweets, Sweet Invention, Times of India, Indian Express, New Indian Express) and from search-result summaries of the GI news (Business Standard, Scroll, ThePrint, Tribune): PARTIALLY VERIFIED, one opened page each. Every origin claim told as a claim; no verdict on origin. No deity or temple-interior imagery, no real person's face. Ritual legends left out.",
+ "upload": {
+  "title": "রসগোল্লা আসলে কার? বাংলা না ওড়িশা | Rosogolla History",
+  "description": "Rosogolla origin documentary in Bengali.",
+  "tags": [
+   "rosogolla history",
+   "rosogolla origin",
+   "banglar rosogolla",
+   "odisha rasagola",
+   "rosogolla gi tag",
+   "nobin chandra das"
+  ]
+ },
+ "research": {
+  "lesson": "Rosogolla's origin is disputed between Bengal and Odisha; the GI tags of 2017 and 2019 do not decide it and the evidence for each account is thin.",
+  "claims": [
+   {
+    "text": "Nobin Chandra Das of Sutanuti (Bagbazar) is credited with introducing the rosogolla in 1868 (Samsad Bangla Charitabhidhan; Mint)",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rasgulla"
+    ]
+   },
+   {
+    "text": "Rival Bengal accounts name Braja Moira (1866, Pranab Ray) and Haradhan Mondal of Phulia (Panchana Bandopadhyay, 1906)",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rasgulla"
+    ]
+   },
+   {
+    "text": "His son Krishna Chandra Das introduced vacuum packing in 1930; K C Das Pvt Ltd founded 1946",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rasgulla"
+    ]
+   },
+   {
+    "text": "Odisha claims a Puri/Pahala origin (khira mohana, 12th-century tradition, Balaram Das's 15th-century Ramayana); Achaya and Banerji say no cheese references before the 17th century",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rasgulla"
+    ]
+   },
+   {
+    "text": "West Bengal GI for Banglar Rosogolla 14 Nov 2017; Odisha Rasagola GI 29 Jul 2019; the registry said the Bengal tag is not about origin",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rasgulla",
+     "https://www.business-standard.com/article/pti-stories/west-bengal-s-banglar-rasogolla-gets-gi-tag-117111400813_1.html"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot from behind of a government clerk at an old wooden desk in a Kolkata office stacking a file with a blank cover, ceiling fan, tall windows with shutters, morning light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pushes in slowly over the clerk's shoulder. Initially he squares the file. A moment later the ceiling fan turns. Then morning light shifts across the desk. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": "জিআই ট্যাগের লড়াই",
+   "label": "২০১৫: জিআই-এর আবেদন",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. An overhead view of a wooden table with a certificate-like blank paper, a brass stamp and a bowl of rosogolla, a map-like blank sheet beside it, soft office light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The overhead view lowers slowly. Initially the paper edge lifts slightly. A moment later the brass stamp glints. Then the light warms across the table. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide view of a festive Odisha town square with colourful banners without text, people in the distance serving sweets from large trays under a shamiana, warm afternoon light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot drifts slowly forward. Initially banners flutter. A moment later people far away pass trays. Then the afternoon light warms the colours. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": "রসগোলা দিবস",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot of a pile of thick bound dossiers with blank covers on a table in an Odisha office, a person seen from behind writing, a fan and a window with palm trees outside, warm light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pushes in slowly over the person's shoulder. Initially a pen moves on paper. A moment later the fan turns. Then window light brightens on the dossiers. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A low-angle close-up of a document with a plain blank seal being stamped by a hand, a brass stamp pressing down, a green desk lamp, dramatic warm light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The low-angle close-up pushes in slowly. Initially the stamp hovers. A moment later it presses down on the paper. Then the lamp light glows on the seal. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": "১৪ নভেম্বর, ২০১৭",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide view of a joyful crowd of people seen from behind and from far away in a Kolkata sweet shop lane, sweets being handed out from trays, string lights, evening light, no close faces. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot pushes in slowly through the lane. Initially people reach for sweets. A moment later string lights twinkle. Then the evening glow brightens. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": "উল্টে যাওয়া খবর",
+   "label": "তর্ক কি শেষ?",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A close-up of a sheet of blank paper with a large unmarked blank space on a dark desk, a single brass paperweight, a pen lying aside, cool grey window light, dramatic mood. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The close-up pushes in very slowly. Initially a cool light lies on the paper. A moment later the pen rolls slightly. Then a shadow passes over the page. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide view of two roads forking away from a village crossroads at dusk, one toward a Bengal village and one toward Odisha palms, a signpost with no writing, golden dusk light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot rises slowly above the crossroads. Initially dust drifts across the paths. A moment later birds cross the sky. Then the dusk glow deepens. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot of several sweet-makers and officials seen from behind sitting around a long table in an Odisha office with a bowl of rasagola in the middle, ceiling fan, green plants outside the window, warm light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pushes in slowly over the group. Initially a hand slides papers forward. A moment later the fan turns. Then window light warms the bowl. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": "২০১৮: ওড়িশার আবেদন",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. An extreme close-up of a brass stamp pressing a blank seal onto a document, with a bowl of reddish-brown rasagola blurred behind, warm dramatic light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The macro close-up pushes in slowly. Initially the stamp hovers. A moment later it presses down. Then the warm light glows on the seal. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide overhead view of a long table with a white banana-leaf plate of white Bengal rosogolla on one side and a clay plate of reddish Odisha rasagola on the other, equal warm light on both. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide overhead view lowers slowly toward the centre. Initially syrup glints on both plates. A moment later a spoon is placed at each side. Then the light warms evenly. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": "কে জিতল?",
+   "label": "দুজনেই জিতল?",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot from behind of two sweet-makers, one from Bengal in a dhoti and one from Odisha in a lungi, standing side by side facing an empty sunlit courtyard, each holding a tray of sweets. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pushes in slowly from behind them. Initially their sleeves flutter. A moment later a crow lands on the far wall. Then the sunlight warms the courtyard. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A low-angle close-up of a battered old wooden chest slightly open with yellowed blank papers and a worn account book inside, dust motes in a shaft of attic light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The low-angle close-up pushes in slowly. Initially dust floats in the light. A moment later the lid creaks slightly. Then the light brightens on the papers. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": "ইতিহাসের প্রমাণ",
+   "label": "কী প্রমাণ লাগত?",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot of a palm-leaf manuscript on a wooden reading stand in a dim old Odisha study room, an oil lamp, a scholar seen only from behind, wooden shelves, warm lamp light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pushes in slowly over the scholar's shoulder. Initially the lamp flame sways. A moment later a leaf is turned. Then the lamp light warms the shelves. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot of a wall of old sepia-toned blank-framed portraits and shop photographs in a Kolkata sweet shop back room, a shelf of old brass pots, warm dust light, no faces visible. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pans slowly across the wall. Initially dust floats in the light. A moment later a frame glints. Then the warm light brightens on the brass. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot from behind of a cook in a plain sari working at a clay stove in an 18th-century Bengali household kitchen, brass pots, banana leaves, a window with soft morning light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pushes in slowly over her shoulder. Initially smoke curls from the stove. A moment later she lifts a lid. Then the light warms the brass pots. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A close-up of a plain blank paper tag tied with thread to the neck of a clay pot of rosogolla on a wooden counter, window light, a few sweets in the background. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The close-up pushes in very slowly. Initially the thread stirs slightly. A moment later syrup glints in the pot. Then the window light warms the tag. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide view of a quiet Bengali riverside ghat at sunrise with a boat far away and a sweetmaker seen only from behind carrying a basket along the steps, mist on the water. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot pushes in slowly toward the ghat. Initially mist drifts on the water. A moment later the boat glides far away. Then the sunrise glows on the steps. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": "সৎ উত্তর",
+   "label": "আগেও ছিল?",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium close-up of two hands passing a bowl of rosogolla from one to the other across a wooden counter, a shop in the background, warm morning light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium close-up pushes in slowly. Initially the bowl is lifted. A moment later it passes across. Then the light glows on the syrup. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A low-angle close-up of a single white rosogolla alone on a plain clay plate in a dark quiet room, a lit lamp behind it, deep shadows, still mood. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The low-angle close-up pushes in very slowly. Initially the lamp flame sways. A moment later syrup glistens. Then the glow softens around the plate. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide view of an old Indian dairy courtyard with cows and clay pots of milk, a milkman seen from behind pouring milk, morning haze, tiled roofs. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot drifts slowly forward. Initially haze drifts across the courtyard. A moment later a cow shifts. Then the morning light brightens. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot of a half-open wooden door of an old house with warm light spilling from inside onto a stone floor, a clay lamp on the threshold, quiet village lane. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pushes in slowly toward the doorway. Initially the light flickers on the floor. A moment later the door shifts slightly. Then the warm glow widens. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. An overhead view of two spoons tasting from two bowls, a white Bengal rosogolla and a reddish Odisha rasagola, a banana leaf table, warm soft light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The overhead view lowers slowly. Initially the spoons hover. A moment later each lifts a piece. Then the light warms the syrup. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. An extreme close-up of a white spongy rosogolla being pulled apart gently showing its airy inside with syrup, a reddish thick rasagola softly blurred beside it. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The macro close-up holds with a slow push-in. Initially syrup drips. A moment later the piece is pulled apart. Then the light glows on the soft inside. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide view of a quiet Kolkata lane at blue dusk with a lit sweet-shop window glowing warm at the far end, an empty tram track and a lone lamp post, no people. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot pushes in slowly toward the glowing window. Initially the lamp flickers. A moment later a bicycle bell rings far away. Then the window light warms the lane. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A medium shot from behind of an elderly narrator-like grandmother seated on a charpai in a lantern-lit courtyard at night, a plate of rosogolla beside her, tulsi platform, soft glow. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The medium shot pushes in slowly over her shoulder. Initially lantern light flickers. A moment later a moth circles the lamp. Then the glow warms the courtyard. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A low-angle close-up of a stack of old books and newspapers tied with string on a wooden desk with a brass lamp and a bowl of rosogolla, warm night light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The low-angle close-up pushes in slowly. Initially the lamp flame flickers. A moment later a page stirs. Then the glow warms the books. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A close-up of a hand lifting a white rosogolla on a spoon toward the camera, syrup dripping, a warm blurred sweet shop behind, golden light. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The close-up pushes in slowly. Initially syrup drips from the spoon. A moment later the spoon lifts higher. Then the golden light glows on the sweet. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": "শেষ কথা",
+   "label": "এক কামড়ে কত তর্ক",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A wide view of a Kolkata sweet shop counter at golden evening with white and reddish sweets side by side on two trays, customers seen only from behind, string lights glowing. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The wide shot pushes in slowly toward the counter. Initially the string lights twinkle. A moment later a customer's hand picks up a sweet. Then the evening glow warms the trays. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. A warm close-up of a banana leaf plate with three white rosogolla and one reddish rasagola in the centre of a family table at dusk, steel glasses, soft glow, no people. Every corner of the frame is filled with finely hand-painted detail, rich textures of brick, cloth, brass and leaves, gentle depth between the foreground and the background, and a calm, nostalgic mood like an illustrated page from an old Bengali history book. Faces of real historical people stay turned away or far in the distance, and every sign, paper and page in the picture is plain and blank.",
+   "video_prompt": "The close-up pulls back very slowly. Initially steam rises from the sweets. A moment later the glow deepens. Then the warm light settles evenly on the plate. The movement stays slow and gentle, like a camera drifting over a painted page. No one speaks; only quiet ambient sounds are heard. Vintage hand-painted Bengali storybook illustration with bold dark ink outlines, warm gouache and watercolour washes, golden ochre and terracotta colours and aged paper grain. The painted textures stay steady and the room tone stays quiet throughout the shot.",
+   "seconds": 10,
+   "chapter": null,
+   "label": null,
+   "transition": "match_on_action"
+  }
+ ]
+}
