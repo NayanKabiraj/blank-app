@@ -359,5 +359,19 @@
   "video_id": null,
   "queued": null,
   "route": "videosly clips-only"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "TradeSmart presenter sample",
+  "topic": "TradeSmart presenter sample",
+  "kind": "story",
+  "domain": "",
+  "channel": "storybook",
+  "characters": [
+   "Arav"
+  ],
+  "video_id": null,
+  "queued": null,
+  "route": "videosly clips-only"
  }
 ]
