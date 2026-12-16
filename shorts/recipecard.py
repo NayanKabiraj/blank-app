@@ -192,7 +192,7 @@ def build(job: dict, src: str | Path, out: str | Path) -> Path:
               f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.72:t=fill:enable='gte(t,{card_from:.2f})',"
               f"ass={sub}")
         hook = job.get("hook") or {}
-        music = job.get("music") or {}
+        music = job.get("bed") or (job.get("music") if isinstance(job.get("music"), dict) else {})          # `bed`: the VideoExpress validator wants `music` false or a mood word
         cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(src)]
         vchain = f"[0:v]{vf}[v0]"
         vout = "[v0]"

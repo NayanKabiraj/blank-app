@@ -7,10 +7,6 @@
   "label": "জেনে রাখুন",
   "banner": "5 Smart Kitchen Hacks"
  },
- "music": {
-  "track": "bengali",
-  "volume": 0.14
- },
  "segments": [
   {
    "narration": "খাবার, জ্বালানি আর সময় বাঁচানোর পাঁচটা কৌশল। শেষ পর্যন্ত দেখুন!",
@@ -177,5 +173,9 @@
    "moong dal",
    "mug dal"
   ]
+ },
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
  }
 }
