@@ -13,5 +13,5 @@ Charts are NOT drawn by the image model: the charts in `charts/` (matplotlib, SI
 | 7 Summary | Medium shot of [presenter tag] smiling slightly, five blank gold-edged cards in an arc behind him. | He turns his palm up in an open gesture; a slow pull-out. No one speaks. |
 | 8 CTA | Medium shot of [presenter tag] facing the camera, a blank gold subscribe-button shape beside him. | A small friendly nod; a slow push-in. No one speaks. |
 
-Scenes 1, 3, 4, 5 and 6 are chart scenes: full-screen charts from `charts/` (scene 5: the verified historical chart), animated by the build (candle reveal, zone fade-in, zoom to each reaction).
+Scenes 1, 3, 4, 5 and 6 are chart scenes: full-screen charts from `charts/` (scene 5: `c5_real_nifty.png`, real Nifty 50 daily data), animated by the build (candle reveal, zone fade-in, zoom to each reaction).
 Never in any prompt: a real person's likeness, a broker or app logo, a real account screenshot, profit numbers.

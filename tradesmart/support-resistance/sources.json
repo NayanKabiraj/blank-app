@@ -1,15 +1,15 @@
 {
  "video": "Support and Resistance Explained",
  "generated": "2026-12-16",
- "retrieval_status": "NO SOURCE PAGE WAS OPENED: the hosts were blocked in the session",
+ "retrieval_status": "Zerodha Varsity chapter OPENED 16 Dec 2026 (downloaded with curl once zerodha.com was allowed); Yahoo Finance ^NSEI data downloaded 16 Dec 2026; the other sources are not opened",
  "sources": [
   {
    "id": "S1",
-   "title": "Zerodha Varsity: Technical Analysis, support and resistance chapter",
+   "title": "Zerodha Varsity, Module 2 Technical Analysis, chapter 11 'The Support and Resistance' (page title: 'Support and resistance in stock market: Simple guide')",
    "url": "https://zerodha.com/varsity/chapter/support-resistance/",
-   "publication_date": "unknown",
-   "retrieved": null,
-   "status": "NOT OPENED (host zerodha.com not allowed); URL is a guess to confirm",
+   "publication_date": "© 2015 notice on the page; chapter dated by its comments from June 2015",
+   "retrieved": "2026-12-16",
+   "status": "OPENED (full text read)",
    "use": "definitions, zones, role reversal"
   },
   {
@@ -27,7 +27,7 @@
    "url": "https://www.nseindia.com/",
    "publication_date": "n/a",
    "retrieved": null,
-   "status": "NOT OPENED (host nseindia.com not allowed)",
+   "status": "NOT OPENED (nseindia.com returned no data to curl in this session); NOT used",
    "use": "scene 5 real historical chart"
   },
   {
@@ -38,6 +38,15 @@
    "retrieved": null,
    "status": "NOT SEARCHED",
    "use": "stop loss and position sizing teaching points"
+  },
+  {
+   "id": "S5",
+   "title": "Yahoo Finance chart API, ^NSEI (Nifty 50) daily OHLCV, range 3y",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=3y&interval=1d",
+   "publication_date": "data to 2026-12-15",
+   "retrieved": "2026-12-16",
+   "status": "DOWNLOADED (third-party copy of NSE index data; NOT cross-checked against the official NSE/niftyindices file)",
+   "use": "scene 5 real chart, window 2025-03-24 to 2025-09-30, saved as chart_data/c5_nifty50_daily.csv"
   }
  ],
  "claims": [
@@ -45,28 +54,28 @@
    "id": "C1",
    "text": "Support and resistance are price areas where price has repeatedly paused or reversed",
    "sources": [
-    "S1",
-    "S2"
+    "S1"
    ],
-   "status": "UNVERIFIED"
+   "status": "PARTIALLY VERIFIED",
+   "note": "S1: S&R are price points expected to attract buying/selling; support has more buyers than sellers, resistance more sellers. One source opened."
   },
   {
    "id": "C2",
    "text": "They are better treated as zones than exact prices",
    "sources": [
-    "S1",
-    "S2"
+    "S1"
    ],
-   "status": "UNVERIFIED"
+   "status": "PARTIALLY VERIFIED",
+   "note": "S1's main text draws horizontal LINES at price points and calls them 'price action zones' (sticky points); its author replied in the comments that S&R is best thought of in percentage terms around a level, and a commenter calls it a band. The 'zone' framing is therefore supported only weakly and indirectly: say 'zone' as a teaching choice."
   },
   {
    "id": "C3",
    "text": "A broken support can become resistance (role reversal)",
    "sources": [
-    "S1",
-    "S2"
+    "S1"
    ],
-   "status": "UNVERIFIED"
+   "status": "PARTIALLY VERIFIED",
+   "note": "S1: a line is support or resistance depending on whether it lies below or above the current price."
   },
   {
    "id": "C4",
@@ -75,19 +84,21 @@
     "S1",
     "S2"
    ],
-   "status": "UNVERIFIED"
+   "status": "UNVERIFIED",
+   "note": "Varsity chapter 12 (Volumes) not read."
   },
   {
    "id": "C5",
    "text": "Stop loss and position sizing limit the loss of a wrong idea",
    "sources": [
-    "S4"
+    "S1"
    ],
-   "status": "UNVERIFIED"
+   "status": "PARTIALLY VERIFIED",
+   "note": "S1 designs each example trade with entry, stop loss and target. It does not teach position sizing; that point stays UNVERIFIED."
   }
  ],
  "chart_data": {
   "c1_hook, c3_support, c4_resistance_breakout, c4_resistance_reject, c6_mistakes": "SIMULATED (seeded, make_charts.py); numbered candles, no real dates or tickers",
-  "scene_5": "NOT AVAILABLE: needs verified NSE/BSE OHLCV"
+  "scene_5": "REAL: Nifty 50 daily candles, 130 candles, 2025-03-24 to 2025-09-30 (S5); zones by the rule in make_real_chart.py: resistance 25,079.2-25,246.25 (5 pivot highs), support 24,337.5-24,587.7 (6 pivot lows)"
  }
 }

@@ -1,7 +1,7 @@
 """TradeSmart India - Support and Resistance: writes script.md, storyboard.json and captions.srt from ONE scene table, so the three never disagree.
 
 Caption times are ESTIMATED (words share their scene's time window); they must be re-synced to the real voiceover (durations from Videosly)
-before publishing. Scene 5 needs a verified historical chart and is NOT captioned until that data exists (its lines are templates).
+before publishing. Scene 5 uses the real Nifty 50 chart in charts/c5_real_nifty.png (make_real_chart.py).
 
     python3 tradesmart/support-resistance/build_package.py
 """
@@ -47,11 +47,11 @@ SCENES = [
                "ध्यान दीजिए, सिर्फ़ wick का ऊपर जाना breakout नहीं है। ज़्यादातर ट्रेडर close को देखते हैं।",
                "और volume? ऊँचा volume अक्सर इस बात का संकेत माना जाता है कि ज़्यादा लोग उस चाल में शामिल हैं। पर यह पक्का नियम नहीं, सिर्फ़ एक सहायक संकेत है।",
                "ये दोनों उदाहरण सिमुलेटेड हैं, ताकि फ़र्क साफ़ दिखे।"]},
-    {"id": 5, "name": "PRACTICAL EXAMPLE", "start": 300, "end": 420, "chart": None, "status": "BLOCKED: needs a verified historical chart (NSE data host not allowed in this session)",
-     "visual": "A real historical OHLC chart from an official NSE/BSE data file (index or stock, date range and retrieval date on screen), support and resistance ZONES drawn step by step.",
-     "labels": ["[INDEX/STOCK], [START DATE] - [END DATE]", "Source: [SOURCE], retrieved [DATE]", "HISTORICAL DATA - not a recommendation"], "sound": "soft tick per step",
-     "template": True,
-     "lines": ["अब एक असली ऐतिहासिक चार्ट पर देखते हैं। यह चार्ट [INDEX/STOCK] का है, तारीख़ [START DATE] से [END DATE] तक, और डेटा का स्रोत [SOURCE], [RETRIEVAL DATE] को लिया गया, है।",
+    {"id": 5, "name": "PRACTICAL EXAMPLE", "start": 300, "end": 420, "chart": "charts/c5_real_nifty.png", "status": "chart made from REAL Nifty 50 daily data (third-party copy, not cross-checked with the NSE file)",
+     "visual": "The real Nifty 50 daily chart, 24 Mar to 30 Sep 2025 (a completed period), with the resistance zone (25,079-25,246) and the support zone (24,338-24,588) drawn step by step; the source, dates and 'historical, not a recommendation' stay on screen.",
+     "labels": ["Nifty 50, 24 Mar 2025 - 30 Sep 2025", "Source: Yahoo Finance ^NSEI, retrieved 16 Dec 2026", "HISTORICAL DATA - not a recommendation"], "sound": "soft tick per step",
+     "lines": ["अब एक असली ऐतिहासिक चार्ट पर देखते हैं। यह निफ्टी 50 का डेली चार्ट है, चौबीस मार्च दो हज़ार पच्चीस से तीस सितंबर दो हज़ार पच्चीस तक, और डेटा Yahoo Finance से सोलह दिसंबर को लिया गया है।",
+               "इस दौर में कीमत ने लगभग पच्चीस हज़ार के ऊपरी क्षेत्र पर पाँच बार स्विंग हाई बनाया, और लगभग चौबीस हज़ार पाँच सौ के निचले क्षेत्र के आसपास छह बार स्विंग लो बनाया। यहाँ ज़ोन एक तय नियम से निकाले गए हैं, हाथ से नहीं।",
                "ध्यान दीजिए, यह पुराना डेटा है, आज का भाव नहीं, और यह कोई सलाह नहीं है।",
                "पहला कदम: बड़े time frame पर सबसे साफ़ swing high और swing low ढूँढिए।",
                "दूसरा कदम: जहाँ कीमत बार-बार पलटी हो, वहाँ एक पतली पट्टी बनाइए, रेखा नहीं।",
@@ -99,11 +99,9 @@ def main() -> None:
     total_words = sum(words(l) for s in SCENES for l in s["lines"])
     md = ["# TradeSmart India: Support and Resistance Explained, Hindi script", "",
           "Language: Hindi with English trading terms. Presenter: a calm male Indian financial educator (assumption: the brief names no gender; Hindi verbs are written neutral where possible, confirm before the voice is chosen).",
-          "All chart prices are SIMULATED and labelled. Scene 5 is a TEMPLATE until a verified historical chart exists (nothing is invented).", ""]
+          "All chart prices are SIMULATED and labelled. Scene 5 uses a REAL historical chart (Nifty 50 daily, a completed period, third-party data copy); every other chart is SIMULATED and labelled.", ""]
     for s in SCENES:
         md.append(f"## Scene {s['id']}: {s['name']} ({s['start'] // 60}:{s['start'] % 60:02d}-{s['end'] // 60}:{s['end'] % 60:02d})")
-        if s.get("template"):
-            md.append("> TEMPLATE: the [bracketed] items are filled only from a verified data file; this scene is not final.")
         md.append("")
         md += [f"- {l}" for l in s["lines"]]
         md.append("")
@@ -118,8 +116,6 @@ def main() -> None:
 
     srt, n = [], 1
     for s in SCENES:
-        if s.get("template"):
-            continue
         span = s["end"] - s["start"] - 1.0
         durs = [words(l) / 2.2 for l in s["lines"]]            # Hindi speech at about 2.2 words a second
         gap = max(0.0, (span - sum(durs)) / len(durs))          # the rest of the scene is pauses and chart animation

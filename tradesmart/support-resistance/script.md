@@ -1,7 +1,7 @@
 # TradeSmart India: Support and Resistance Explained, Hindi script
 
 Language: Hindi with English trading terms. Presenter: a calm male Indian financial educator (assumption: the brief names no gender; Hindi verbs are written neutral where possible, confirm before the voice is chosen).
-All chart prices are SIMULATED and labelled. Scene 5 is a TEMPLATE until a verified historical chart exists (nothing is invented).
+All chart prices are SIMULATED and labelled. Scene 5 uses a REAL historical chart (Nifty 50 daily, a completed period, third-party data copy); every other chart is SIMULATED and labelled.
 
 ## Scene 1: HOOK (0:00-0:20)
 
@@ -38,9 +38,9 @@ All chart prices are SIMULATED and labelled. Scene 5 is a TEMPLATE until a verif
 - ये दोनों उदाहरण सिमुलेटेड हैं, ताकि फ़र्क साफ़ दिखे।
 
 ## Scene 5: PRACTICAL EXAMPLE (5:00-7:00)
-> TEMPLATE: the [bracketed] items are filled only from a verified data file; this scene is not final.
 
-- अब एक असली ऐतिहासिक चार्ट पर देखते हैं। यह चार्ट [INDEX/STOCK] का है, तारीख़ [START DATE] से [END DATE] तक, और डेटा का स्रोत [SOURCE], [RETRIEVAL DATE] को लिया गया, है।
+- अब एक असली ऐतिहासिक चार्ट पर देखते हैं। यह निफ्टी 50 का डेली चार्ट है, चौबीस मार्च दो हज़ार पच्चीस से तीस सितंबर दो हज़ार पच्चीस तक, और डेटा Yahoo Finance से सोलह दिसंबर को लिया गया है।
+- इस दौर में कीमत ने लगभग पच्चीस हज़ार के ऊपरी क्षेत्र पर पाँच बार स्विंग हाई बनाया, और लगभग चौबीस हज़ार पाँच सौ के निचले क्षेत्र के आसपास छह बार स्विंग लो बनाया। यहाँ ज़ोन एक तय नियम से निकाले गए हैं, हाथ से नहीं।
 - ध्यान दीजिए, यह पुराना डेटा है, आज का भाव नहीं, और यह कोई सलाह नहीं है।
 - पहला कदम: बड़े time frame पर सबसे साफ़ swing high और swing low ढूँढिए।
 - दूसरा कदम: जहाँ कीमत बार-बार पलटी हो, वहाँ एक पतली पट्टी बनाइए, रेखा नहीं।
@@ -73,4 +73,4 @@ All chart prices are SIMULATED and labelled. Scene 5 is a TEMPLATE until a verif
 - अगले विषय के लिए कमेंट में बताइए, आप कौन सा concept सीखना चाहते हैं?
 - यह वीडियो केवल शैक्षणिक उद्देश्य के लिए है। यह किसी प्रकार की निवेश या ट्रेडिंग सलाह नहीं है।
 
-Narration length: 836 Hindi words (about 6.3 min of speech at ~2.2 words/s; the rest of the 10 minutes is chart animation and pauses).
+Narration length: 888 Hindi words (about 6.7 min of speech at ~2.2 words/s; the rest of the 10 minutes is chart animation and pauses).
