@@ -120,6 +120,13 @@ Narration is 14-24 Bengali words per clip, in simple spoken Kolkata Bengali. The
 
 What the viewer sees and hears:
 1. **Hook, first 2.4 s:** the scroll-stopper picture of `shorts/hookart.py` on the first frame (so it is also the frame Shorts shows first): a brown label with a flame (`hook.label`, default "সেরা স্বাদে"), the dish name very big in WHITE with a black shadow and edge (`hook.text`, 3-5 words), marigolds and steam, and a red ribbon banner low in the frame (below the captions, so the dish stays visible) with an ENGLISH name (`hook.banner`, e.g. "Hot Bhoger Khichuri"). Under it the first clip is a close-up of the finished dish (or the exact cooking problem).
+1b. **Retention rules** (YouTube Studio advice on the Patishapta Short, 47.9% stayed to watch; 16 Dec 2026, checked where marked):
+   - clip 1 is the FINISHED, plated dish doing something (cutting into it, pouring syrup, a steaming close-up), never the prep; the hook picture sits over it.
+   - the first narration line is a promise or a problem that ends in ! or ?, for example "নরম পাটিসাপটা, ঠিক মাপে!" or "ভাঙে না এমন পাটিসাপটার ঠিক অনুপাত!", never "আজ আমরা ... বানাব" or a greeting (checked).
+   - no slow beat: no stirring, waiting or pouring shot without a quantity, heat or texture on it; the key moments are batter consistency, pan heat and folding or shaping.
+   - every ingredient appears as a bold centered measure the moment it goes in (checked, rule 3 below).
+   - the last cooking segment is a close-up bite, a pull or a texture shot of the dish, so viewers watch to the end and rewatch.
+   - the advice said 1-2 s cuts; the owner already found 1-2 s too fast (15 Dec 2026), so cuts stay 3-4 s: the tightness comes from the missing slow beats, not from shorter slices.
 2. **Pace:** 55-75 s of script, every segment 5-8 s with 2 cuts of about 3-4 s (a 10 s clip is cut into slices; the owner said 1-2 s cuts were too fast). Nothing is left out: every ingredient is spoken (two segments) and every step is its own segment with its quantity, heat and minutes (owner: "ingredients and cooking process were missing").
 3. **Measurements on screen:** centered bilingual text as each step happens, e.g. "১ কাপ / 1 cup", "৪ মিনিট / 4 min" (`segments[i].measure`: `{text, at, dur}`, seconds into the segment; the check refuses a text that runs past its segment).
 4. **Closing question** in the last cooking segment as the dish is plated ("আপনার বাড়িতে কীভাবে হয়?"), then the last Videosly segment (`end_narration`): "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।" over the recipe card; the card also shows the like/share/subscribe box.
