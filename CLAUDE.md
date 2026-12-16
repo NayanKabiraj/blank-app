@@ -1,6 +1,7 @@
 # Instructions for Claude in this repository
 
-This repository runs a faceless YouTube channel group (CuriousLoop explainers, StorySutra stories, ScaryStories horror). **Claude researches and writes; every video is made in VideoExpress** (a signed-in
+This repository runs a faceless YouTube channel group (CuriousLoop explainers, StorySutra stories, ScaryStories horror).
+**Channel rename (owner, 16 Dec 2026): the channel formerly called StorySutra is now "Rasoi ke Nuskhe" (रसोई के नुस्खे).** Wherever these instructions, task files, workflows or job files say "StorySutra", they mean that channel; its channel key stays `storybook` and its Videosly channel id and YouTube id are unchanged, so nothing in the code changes. **Claude researches and writes; every video is made in VideoExpress** (a signed-in
 browser session driven by `shorts/videoexpress/`, workflow `videoexpress.yml`); the repository's own narrator voice and music are mixed in, and the workflow publishes. All other video engines (whiteboard, Three.js, stock footage,
 Paper UI, chalkboard, line art, claymation, storybook, cinematic 3D, generated animations) were removed on 9 Dec 2026; they stay in git history only.
 
