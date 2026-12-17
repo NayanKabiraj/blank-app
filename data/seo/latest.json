@@ -1,1419 +1,1276 @@
 {
- "generated": "2026-12-17T00:09:54+00:00",
+ "generated": "2026-12-17T00:12:41+00:00",
  "queries": {
-  "aloo kaise ubale": {
+  "nolen gurer payesh recipe": {
    "suggest": [
     {
-     "phrase": "aalu ko kaise ubale",
-     "score": 3.49
+     "phrase": "nolen gurer payesh recipe bengali",
+     "score": 8.0
     },
     {
-     "phrase": "aloo kaise ubale bina cooker ke",
+     "phrase": "nolen gurer payesh recipe bengali atanur rannaghar",
+     "score": 4.83
+    },
+    {
+     "phrase": "nolen gurer chanar payesh recipe",
+     "score": 1.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 307,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 83,
+    "recurring_words": [
+     "payesh",
+     "gurer",
+     "recipe",
+     "nolen",
+     "bengali",
+     "jaggery",
+     "with",
+     "khejur",
+     "sweet",
+     "kheer"
+    ],
+    "common_tags": [
+     "nolen gurer payesh",
+     "khejur gurer payesh",
+     "gurer payesh",
+     "gurer payesh recipe",
+     "bengali sweet recipe",
+     "payesh recipe bengali",
+     "payesh recipe"
+    ],
+    "outliers": [
+     {
+      "title": "Patali Gurer Payesh - Payesh Recipe with Jaggery Bengali Sweet Recipe",
+      "channel": "Anwesha Kitchen",
+      "views": 46597,
+      "subs": 6240,
+      "ratio": 7.5,
+      "age_days": 1797,
+      "seconds": 223,
+      "tags": [
+       "paresh",
+       "gurer payesh",
+       "jaggery paresh",
+       "Bengali Food",
+       "bengali kheer",
+       "bengali rahna"
+      ]
+     },
+     {
+      "title": "Khejur gurer payesh recipe | nolen gurer payesh | how to make kheer with jaggery",
+      "channel": "Ranna Ghorer Rani",
+      "views": 25837,
+      "subs": 11600,
+      "ratio": 2.2,
+      "age_days": 1447,
+      "seconds": 269,
+      "tags": [
+       "khejur gurer payesh recipe",
+       "nolen gurer payesh",
+       "how to make kheer with jaggery",
+       "nolen gurer payesh recipe bengali",
+       "khejurer gurer payesh recipe",
+       "gurer payesh recipe"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Nolen Gurer Payesh Recipe—Khejur Patali Gurer Payesh—Payesh Recipe with Jaggery—Bengali Sweet Recipe",
+      "channel": "Bong Eats",
+      "views": 1165802,
+      "subs": 1650000,
+      "ratio": 0.7,
+      "age_days": 3261,
+      "seconds": 298,
+      "tags": [
+       "gurer payesh recipe bengali",
+       "payesh recipe with jaggery",
+       "chaler payesh recipe",
+       "recipe of payesh in bengali language",
+       "bengali payesh recipe video",
+       "khejur gurer payesh"
+      ]
+     },
+     {
+      "title": "খেজুর গুড়ের পায়েস | Notun Khejur Gurer Payesh | Nolen Gurer Payesh | Date palm Jaggery Recipe",
+      "channel": "Aysha Siddika",
+      "views": 942427,
+      "subs": 2410000,
+      "ratio": 0.4,
+      "age_days": 3270,
+      "seconds": 405,
+      "tags": [
+       "gurer payesh",
+       "khejur gurer payesh",
+       "nolen gurer payesh",
+       "notun gurer payesh",
+       "bengali gurer payesh recipe",
+       "traditional gurer payesh recipe"
+      ]
+     },
+     {
+      "title": "গুড়ের পায়েস | Gurer Payesh | Notun Gurer Payesh Recipe | Bangla Payesh Recipe| Payesh with Jaggery",
+      "channel": "Spice Bangla",
+      "views": 723775,
+      "subs": 2420000,
+      "ratio": 0.3,
+      "age_days": 3247,
+      "seconds": 290,
+      "tags": [
+       "Spice Bangla",
+       "Bangla Recipes",
+       "গুড়ের পায়েস",
+       "Gurer Payesh",
+       "Notun Gurer Payesh Recipe",
+       "Bangla Payesh Recipe"
+      ]
+     },
+     {
+      "title": "স্পেশাল খেজুরে গুুঁড়ের পায়েস || khejur Gurer Payesh | Nolen Gurer Payesh | Bengali Sweet Recipe",
+      "channel": "RB Kitchen",
+      "views": 417860,
+      "subs": 2490000,
+      "ratio": 0.2,
+      "age_days": 2211,
+      "seconds": 359,
+      "tags": [
+       "স্পেশাল খেজুরে গুুঁড়ের পায়েস",
+       "Khejur gurer payesh",
+       "Nolen gurer payesh",
+       "Date palm jaggery recipe",
+       "Khejur gurer payesh by RB kitchen",
+       "Bengali sweet recipe"
+      ]
+     },
+     {
+      "title": "Easy Gurer Payesh Recipe",
+      "channel": "Banglar Rannaghor",
+      "views": 119366,
+      "subs": 1990000,
+      "ratio": 0.1,
+      "age_days": 2455,
+      "seconds": 196,
+      "tags": [
+       "banglar",
+       "rannaghor",
+       "bengali",
+       "kitchen"
+      ]
+     }
+    ]
+   }
+  },
+  "payesh recipe bengali": {
+   "suggest": [
+    {
+     "phrase": "payesh recipe bengali 1 liter milk",
      "score": 2.0
     },
     {
-     "phrase": "aloo kaise ubale in cooker",
-     "score": 1.83
+     "phrase": "payesh recipe bengali atanur rannaghar",
+     "score": 1.62
     },
     {
-     "phrase": "aloo kaise ubale without cooker",
-     "score": 1.83
-    },
-    {
-     "phrase": "aloo kaise ubale kitni seeti mein",
-     "score": 1.7
-    },
-    {
-     "phrase": "aalu kaise ubale cooker mein",
-     "score": 1.64
-    },
-    {
-     "phrase": "air fryer mein aloo kaise ubale",
-     "score": 1.61
-    },
-    {
-     "phrase": "ifb oven me aloo kaise ubale",
-     "score": 1.6
-    },
-    {
-     "phrase": "aalu kaise ubale jaate hain",
-     "score": 1.12
-    },
-    {
-     "phrase": "aalu kaise ubale bina cooker ke",
-     "score": 1.11
-    },
-    {
-     "phrase": "bina pani ke aloo kaise ubale",
-     "score": 1.11
-    },
-    {
-     "phrase": "aalu kaise ubale microwave mein",
-     "score": 1.1
-    },
-    {
-     "phrase": "anda aloo kaise ubale",
-     "score": 1.0
-    },
-    {
-     "phrase": "dal me aloo kaise ubale",
-     "score": 1.0
-    },
-    {
-     "phrase": "electric kettle mein aloo kaise ubale",
-     "score": 1.0
-    },
-    {
-     "phrase": "bina gas ke aloo kaise ubale",
-     "score": 1.0
-    },
-    {
-     "phrase": "lg microwave me aloo kaise ubale",
-     "score": 1.0
-    },
-    {
-     "phrase": "bina aloo ubale samosa kaise banaye",
-     "score": 1.0
-    },
-    {
-     "phrase": "induction par aloo kaise ubale",
-     "score": 0.83
-    },
-    {
-     "phrase": "daal ke saath aloo kaise ubale",
-     "score": 0.75
-    },
-    {
-     "phrase": "aloo ko kaise ubale cooker mein",
-     "score": 0.7
-    },
-    {
-     "phrase": "aloo ko kaise ubale bina cooker ke",
-     "score": 0.64
-    },
-    {
-     "phrase": "aalu kaise ubale without cooker",
-     "score": 0.64
-    },
-    {
-     "phrase": "bina pani aloo kaise ubale",
-     "score": 0.5
-    },
-    {
-     "phrase": "otg oven me aloo kaise ubale",
-     "score": 0.5
-    },
-    {
-     "phrase": "bhagone me aloo kaise ubale",
-     "score": 0.38
-    },
-    {
-     "phrase": "oven me aloo kaise ubale",
-     "score": 0.33
-    },
-    {
-     "phrase": "chawal ke saath aloo kaise ubale",
-     "score": 0.33
-    },
-    {
-     "phrase": "aalu ko kaise ubale without cooker",
-     "score": 0.33
-    },
-    {
-     "phrase": "aloo cooker mein kaise ubale",
-     "score": 0.3
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 141,
-    "share_shorts": 0.07,
-    "share_questions": 0.0,
-    "median_title_chars": 89,
-    "recurring_words": [
-     "boil",
-     "potatoes",
-     "cooker",
-     "kaise",
-     "pressure",
-     "potato",
-     "aalu",
-     "ubale",
-     "without"
-    ],
-    "common_tags": [
-     "how to",
-     "how to boil potatoes",
-     "tips",
-     "wikihow",
-     "diy",
-     "easy",
-     "simple",
-     "how to boil potato"
-    ],
-    "outliers": [
-     {
-      "title": "How To Use A Pressure Cooker To Boil Potatoes | Veena Gidwani | IFN Sindhi",
-      "channel": "IFN Sindhi",
-      "views": 889348,
-      "subs": 8940,
-      "ratio": 99.5,
-      "age_days": 3956,
-      "seconds": 148,
-      "tags": [
-       "Kitchen Basics",
-       "I've no time to cook",
-       "quick cooking",
-       "fast cooking",
-       "2 minute recipes",
-       "How to boil potatoes in a pressure cooker"
-      ]
-     },
-     {
-      "title": "How to boil potatoes in pressure cooker | How to boil potatoes | Tips & Tricks / Mountain Girl",
-      "channel": "Aapki Saheli HINDI",
-      "views": 684766,
-      "subs": 8780,
-      "ratio": 78.0,
-      "age_days": 2784,
-      "seconds": 203,
-      "tags": [
-       "Aloo kase ubbale",
-       "How to boil potatoes in pressure cooker",
-       "Tips & tricks",
-       "Mountain girl channel",
-       "Himachali youtuber",
-       "Pahadi youber"
-      ]
-     },
-     {
-      "title": "आलू को कैसे उबाले \\How to boil potatoes in pressure cooker without stains",
-      "channel": "anita navin",
-      "views": 142164,
-      "subs": 3130,
-      "ratio": 45.4,
-      "age_days": 3002,
-      "seconds": 106,
-      "tags": [
-       "how to boil potatoes",
-       "how to boil potato",
-       "how to boil potatoes in pressure cooker in hindi",
-       "how to boil potato in pressure cooker",
-       "aalu ko kese ubale",
-       "kukar me aalu ko kese boil kare"
-      ]
-     },
-     {
-      "title": "माइक्रोवेव में आलू उबालें मिनटों में | Potato boiling in microwave oven @thebawarchis",
-      "channel": "The Bawarchi's",
-      "views": 29044,
-      "subs": 1370,
-      "ratio": 21.2,
-      "age_days": 1058,
-      "seconds": 109,
-      "tags": [
-       "microwave recipe",
-       "microwave hacks",
-       "oven tips",
-       "माइक्रोवेव में आलू कैसे उबाले",
-       "trending video",
-       "youtube video"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "How to Boil Potatoes",
-      "channel": "wikiHow",
-      "views": 1368989,
-      "subs": 930000,
-      "ratio": 1.5,
-      "age_days": 2773,
-      "seconds": 57,
-      "tags": [
-       "wikihow",
-       "how to",
-       "diy",
-       "easy",
-       "simple",
-       "tips"
-      ]
-     },
-     {
-      "title": "How To Use A Pressure Cooker To Boil Potatoes | Veena Gidwani | IFN Sindhi",
-      "channel": "IFN Sindhi",
-      "views": 889348,
-      "subs": 8940,
-      "ratio": 99.5,
-      "age_days": 3956,
-      "seconds": 148,
-      "tags": [
-       "Kitchen Basics",
-       "I've no time to cook",
-       "quick cooking",
-       "fast cooking",
-       "2 minute recipes",
-       "How to boil potatoes in a pressure cooker"
-      ]
-     },
-     {
-      "title": "बिना पानी कुकर में आलू कैसे उबालें | How to Boil Potato in Pressure Cooker without  Water",
-      "channel": "Brijwasi Vyanjan With Seema",
-      "views": 848684,
-      "subs": 555000,
-      "ratio": 1.5,
-      "age_days": 2699,
-      "seconds": 391,
-      "tags": [
-       "आलू उबालने का सबसे बेहतरीन तरीका",
-       "How to Boil Potato Fast in Hindi",
-       "aaloo",
-       "allu",
-       "bina water boil karne ka tarika",
-       "आलू को कैसे उबाले"
-      ]
-     },
-     {
-      "title": "How to boil potatoes in pressure cooker | How to boil potatoes | Tips & Tricks / Mountain Girl",
-      "channel": "Aapki Saheli HINDI",
-      "views": 684766,
-      "subs": 8780,
-      "ratio": 78.0,
-      "age_days": 2784,
-      "seconds": 203,
-      "tags": [
-       "Aloo kase ubbale",
-       "How to boil potatoes in pressure cooker",
-       "Tips & tricks",
-       "Mountain girl channel",
-       "Himachali youtuber",
-       "Pahadi youber"
-      ]
-     },
-     {
-      "title": "नयी ट्रिक से, बिना फटे कुकर में आलू उबलने का बेहतरीन तरीका, How to  boil potatoes in the cooker fast",
-      "channel": "Shaluzlovebook Kitchen. ",
-      "views": 361678,
-      "subs": 3710000,
-      "ratio": 0.1,
-      "age_days": 3138,
-      "seconds": 220,
-      "tags": [
-       "how to boil potato",
-       "potatoes",
-       "how to boil potatoes",
-       "how to boil potatoes in microwave",
-       "how to",
-       "boiled potatoes"
-      ]
-     }
-    ]
-   }
-  },
-  "dahi kaise jamaye": {
-   "suggest": [
-    {
-     "phrase": "dahi kaise jamaye ghar par",
+     "phrase": "payesh recipe bengali gurer",
      "score": 1.5
     },
     {
-     "phrase": "dahi kaise jamaye nimbu se",
-     "score": 1.29
+     "phrase": "payesh recipe bengali narkel diye",
+     "score": 1.5
     },
     {
-     "phrase": "dahi ghar par kaise jamaye",
+     "phrase": "payesh recipe bengali in hindi",
+     "score": 1.5
+    },
+    {
+     "phrase": "payesh recipe bengali without gobindobhog rice",
+     "score": 1.38
+    },
+    {
+     "phrase": "payesh recipe bengali batasha",
+     "score": 1.33
+    },
+    {
+     "phrase": "payesh recipe bengali style",
      "score": 1.25
     },
     {
-     "phrase": "dahi kaise jamaye fridge mein",
-     "score": 1.24
-    },
-    {
-     "phrase": "dahi kaise jamaye bina dahi ke",
+     "phrase": "payesh recipe bengali easy",
      "score": 1.2
     },
     {
-     "phrase": "dahi kaise jamaye without dahi",
+     "phrase": "payesh recipe bengali rb kitchen",
+     "score": 1.2
+    },
+    {
+     "phrase": "payesh recipe",
+     "score": 1.18
+    },
+    {
+     "phrase": "payesh recipe bengali for birthday",
      "score": 1.17
     },
     {
-     "phrase": "dahi kaise jamaye mirch se",
+     "phrase": "payesh recipe bengali popi kitchen",
      "score": 1.17
     },
     {
-     "phrase": "dahi kaise jamaye dahi se",
+     "phrase": "payesh recipe bengali in kettle",
+     "score": 1.14
+    },
+    {
+     "phrase": "payesh recipe bengali tonnir pakshala",
+     "score": 1.14
+    },
+    {
+     "phrase": "payesh recipe bengali narkel",
      "score": 1.11
     },
     {
-     "phrase": "dahi kaise jamaye pani na chhode",
+     "phrase": "oats payesh recipe in bengali",
      "score": 1.11
     },
     {
-     "phrase": "dahi kaise jamaye thand me",
-     "score": 1.1
-    },
-    {
-     "phrase": "dahi kaise jamaye aaenge",
+     "phrase": "payesh recipe bengali bong eats",
      "score": 1.0
     },
     {
-     "phrase": "dahi kaise jamaye cook with parul",
+     "phrase": "payesh recipe bengali cooking studio by umme",
      "score": 1.0
     },
     {
-     "phrase": "ek katori dahi kaise jamaye",
+     "phrase": "payesh recipe bengali khejur gur",
      "score": 1.0
     },
     {
-     "phrase": "ek raat me dahi kaise jamaye",
-     "score": 1.0
+     "phrase": "payesh recipe bengali with milk powder",
+     "score": 0.97
     },
     {
-     "phrase": "dahi kaise jamaye hari mirch se",
-     "score": 1.0
-    },
-    {
-     "phrase": "dahi kaise jamaye in winter",
-     "score": 1.0
-    },
-    {
-     "phrase": "dahi kaise jamaye ki khatti na ho",
-     "score": 1.0
-    },
-    {
-     "phrase": "lal dahi kaise jamaye",
-     "score": 1.0
-    },
-    {
-     "phrase": "dahi kaise jamaye odia",
-     "score": 1.0
-    },
-    {
-     "phrase": "dahi kaise jamaye recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "dahi kaise jamaye steel ke bartan",
-     "score": 1.0
-    },
-    {
-     "phrase": "dahi kaise jamaye bina jaman ke",
-     "score": 0.98
-    },
-    {
-     "phrase": "dahi kaise jamaye chatori rajani",
-     "score": 0.83
-    },
-    {
-     "phrase": "dahi kaise jamaye milk powder",
+     "phrase": "payesh recipe bengali gura dudh",
      "score": 0.75
     },
     {
-     "phrase": "dahi kaise jamaye jata hai",
-     "score": 0.7
+     "phrase": "gurer payesh recipe bengali atanur rannaghar",
+     "score": 0.73
     },
     {
-     "phrase": "dahi kaise jamaye jo khatta na ho",
-     "score": 0.64
+     "phrase": "chaler payesh recipe bengali with condensed milk",
+     "score": 0.67
     },
     {
-     "phrase": "dahi kaise jamaye sagar kitchen",
-     "score": 0.63
+     "phrase": "thakur er payesh recipe bengali",
+     "score": 0.67
     },
     {
-     "phrase": "dahi kaise jamaye dudh se",
-     "score": 0.62
-    },
-    {
-     "phrase": "dahi kaise jamaye ki pani na chhode",
+     "phrase": "payesh recipe bengali with milkmaid",
      "score": 0.6
     },
     {
-     "phrase": "dahi kaise jamaye fridge mein rakh kar",
+     "phrase": "payesh recipe bengali for beginners",
+     "score": 0.6
+    },
+    {
+     "phrase": "payesh recipe bengali gur diye",
      "score": 0.58
+    },
+    {
+     "phrase": "payesh recipe bengali guro diye",
+     "score": 0.53
+    },
+    {
+     "phrase": "payesh recipe bengali ayesha",
+     "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 257,
+    "median_seconds": 258,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 82,
+    "median_title_chars": 96,
     "recurring_words": [
-     "curd",
-     "dahi",
-     "make",
-     "home",
-     "thick",
-     "kaise",
-     "jamaye",
+     "payesh",
      "recipe",
-     "jamane"
+     "bengali",
+     "sweet",
+     "dalia",
+     "paneer"
     ],
     "common_tags": [
-     "curd recipe",
-     "dahi",
-     "dahi recipe",
-     "दही जमाने का सही तरीका",
-     "how to make curd at home"
+     "payesh recipe",
+     "bengali payesh recipe",
+     "payesh",
+     "rice kheer recipe",
+     "rice kheer",
+     "পায়েস রেসিপি",
+     "chaler payesh recipe",
+     "payesh recipe bengali"
     ],
     "outliers": [
      {
-      "title": "घर पर दही कैसे जमाये - दही जमाने का तरीका - Curd Recipe at Home",
-      "channel": "The Indian Cook",
-      "views": 363561,
-      "subs": 3950,
-      "ratio": 92.0,
-      "age_days": 2008,
-      "seconds": 111,
+      "title": "সিমুই পায়েসের রেসিপি|simui payesh Recipe|Bengali style  simui payesh recipe|Chandanar hesel|",
+      "channel": "Chandanar Hesel",
+      "views": 44468,
+      "subs": 4510,
+      "ratio": 9.9,
+      "age_days": 1738,
+      "seconds": 258,
+      "tags": []
+     },
+     {
+      "title": "Paneer Payesh | Paneer Payasam | Paneer Kheer Recipe | Traditional Bengali Dessert Payesh Recipe",
+      "channel": "Randhane Biswa রন্ধনে বিশ্ব",
+      "views": 6084,
+      "subs": 192,
+      "ratio": 6.1,
+      "age_days": 1964,
+      "seconds": 222,
       "tags": [
-       "curd recipe",
-       "घर पर दही कैसे जमाये",
-       "फ्रिज में दही कैसे जमाये",
-       "घर में दही कैसे जमाये",
-       "मलाई वाला दही कैसे जमाये",
-       "दूध का दही कैसे जमाये"
+       "Paneer",
+       "Panir",
+       "Payesh",
+       "Payes",
+       "Payasam",
+       "Kheer"
+      ]
+     },
+     {
+      "title": "Payesh recipe ।। মিছরি দিয়ে পায়েস একবার এইভাবে বানিয়ে দেখো স্বাদ মুখে লেগে থাকবে ।।",
+      "channel": "Rasna Tripti",
+      "views": 2083,
+      "subs": 535,
+      "ratio": 2.1,
+      "age_days": 1494,
+      "seconds": 241,
+      "tags": []
+     },
+     {
+      "title": "Peper Payesh | স্বাদে অতুলনীয় কাঁচা পেঁপের পায়েস রেসিপি/ Raw Papaya Kheer Recipe in Bengali #payesh",
+      "channel": "Family Kitchen And Travel",
+      "views": 5685,
+      "subs": 2900,
+      "ratio": 2.0,
+      "age_days": 1224,
+      "seconds": 396,
+      "tags": [
+       "#FamilyKitchenAndTravel",
+       "#pepperpayesh",
+       "#kheer",
+       "#পায়েস",
+       "#peper_payesh",
+       "#পেঁপেরপায়েস"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "सिर्फ 1-2 घंटे मे हलवाई जैसा मलाई वाला गाढ़ा दही तैयार होगा इस सीक्रेट ट्रिक से | Creamy Thick Curd",
-      "channel": "Masala Kitchen",
-      "views": 8851683,
-      "subs": 8960000,
-      "ratio": 1.0,
-      "age_days": 2061,
-      "seconds": 486,
+      "title": "পায়েস রেসিপি সঠিক ভাবে কি করে করবেন জেনেনিন | payesh recipe bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 7290181,
+      "subs": 3970000,
+      "ratio": 1.8,
+      "age_days": 1169,
+      "seconds": 435,
       "tags": [
-       "masala kitchen",
-       "recipe by poonam devnani",
-       "halwai wala dahi",
-       "curd recipe",
-       "dahi recipe",
-       "दही जमाने का सही तरीका"
+       "payesh recipe",
+       "bengali payesh recipe",
+       "payesh",
+       "rice kheer recipe",
+       "rice kheer",
+       "পায়েস রেসিপি"
       ]
      },
      {
-      "title": "Make Dahi or Curd at home | दही कैसे जमायें । How to make thick curd recipe",
-      "channel": "NishaMadhulika",
-      "views": 5021418,
-      "subs": 15200000,
-      "ratio": 0.3,
-      "age_days": 5165,
-      "seconds": 234,
+      "title": "Nolen Gurer Payesh Recipe—Khejur Patali Gurer Payesh—Payesh Recipe with Jaggery—Bengali Sweet Recipe",
+      "channel": "Bong Eats",
+      "views": 1165802,
+      "subs": 1650000,
+      "ratio": 0.7,
+      "age_days": 3261,
+      "seconds": 298,
       "tags": [
-       "dahi",
-       "curt",
-       "yogurt",
-       "dahi at home in hindi",
-       "dahi at home with lemon",
-       "dahi at home without starter"
+       "gurer payesh recipe bengali",
+       "payesh recipe with jaggery",
+       "chaler payesh recipe",
+       "recipe of payesh in bengali language",
+       "bengali payesh recipe video",
+       "khejur gurer payesh"
       ]
      },
      {
-      "title": "Dahi Jamane Ka Sahi Tarika | میٹھا سخت موٹی بلائی والا دھی جمانے کا طریقہ | BaBa Food RRC",
-      "channel": "BaBa Food RRC",
-      "views": 2281972,
-      "subs": 5360000,
-      "ratio": 0.4,
-      "age_days": 1776,
-      "seconds": 387,
+      "title": "ঈদের দিনের পায়েস রেসিপি সঠিকভাবে কি করে করবেন Eid Special Dessert payesh recipe Bengali | RB kitchen",
+      "channel": "RB Kitchen",
+      "views": 147954,
+      "subs": 2490000,
+      "ratio": 0.1,
+      "age_days": 267,
+      "seconds": 231,
       "tags": [
-       "baba food rrc",
-       "baba food kitchen",
-       "baba food recipes",
-       "baba food Chef Rizwan",
-       "Chef Rizwan",
-       "dahi jamane ka sahi tareeka halwai jaisa"
+       "Payesh recipe bengali",
+       "Rannabanna",
+       "Bengali style payes recipe",
+       "Rb kitchen",
+       "Village",
+       "Tasty"
       ]
      },
      {
-      "title": "How to make set Curd at home in Winters | कैसे दही जमाए मार्केट जैसा जमाना | Kunal Kapur Recipes",
-      "channel": "Kunal Kapur",
-      "views": 2145304,
-      "subs": 6240000,
-      "ratio": 0.3,
-      "age_days": 2877,
-      "seconds": 145,
-      "tags": [
-       "Kunal Kapoor recipes",
-       "curd",
-       "how to set curd",
-       "set curd",
-       "dahi",
-       "सर्दियों में दही कैसे जमाएँ"
-      ]
+      "title": "সিমুই পায়েসের রেসিপি|simui payesh Recipe|Bengali style  simui payesh recipe|Chandanar hesel|",
+      "channel": "Chandanar Hesel",
+      "views": 44468,
+      "subs": 4510,
+      "ratio": 9.9,
+      "age_days": 1738,
+      "seconds": 258,
+      "tags": []
      },
      {
-      "title": "How to make thick Curd at home | ऐसे बनाएंगे तो एक ही बार मे मास्टर हो जाएंगे |😃",
-      "channel": "Bristi Home Kitchen",
-      "views": 2026560,
-      "subs": 7750000,
-      "ratio": 0.3,
-      "age_days": 1069,
-      "seconds": 369,
+      "title": "ভোগের পায়েস|Bhoger Payesh Recipe|Poromanno|Bengali Chaler Payesh Recipe|Bengali Puja Payesh Recipe",
+      "channel": "Nupur's Indian Kitchen",
+      "views": 24537,
+      "subs": 18600,
+      "ratio": 1.3,
+      "age_days": 1559,
+      "seconds": 266,
       "tags": [
-       "dahi recipe",
-       "curd recipe",
-       "दही जमाने का सही तरीका",
-       "how to make dahi",
-       "yogurt recipe",
-       "dahi recipe in hindi"
+       "bengali bhoger payesh",
+       "bhoger payesh recipe",
+       "bhoger payesh",
+       "payesh recipe",
+       "chaler payesh",
+       "bengali rice kheer recipe"
       ]
      }
     ]
    }
   },
-  "hara dhaniya kaise store kare": {
+  "nolen gur payesh kivabe banate hoy": {
    "suggest": [
     {
-     "phrase": "hara dhaniya kaise store karen",
-     "score": 3.33
+     "phrase": "payesh recipe bengali",
+     "score": 2.62
     },
     {
-     "phrase": "hara dhaniya lambe samay tak kaise store kare",
-     "score": 3.0
-    },
-    {
-     "phrase": "hara dhaniya ko fresh kaise rakhe",
-     "score": 2.42
-    },
-    {
-     "phrase": "dhaniya ko fresh kaise rakhe",
-     "score": 0.58
-    },
-    {
-     "phrase": "hara dhaniya ko kaise store kare",
-     "score": 0.25
-    },
-    {
-     "phrase": "hara dhaniya sukha kar kaise store karen",
-     "score": 0.2
-    },
-    {
-     "phrase": "bina fridge ke hara dhaniya kaise store karen",
-     "score": 0.17
+     "phrase": "payesh recipe",
+     "score": 1.7
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
     "median_seconds": 290,
-    "share_shorts": 0.07,
-    "share_questions": 0.2,
-    "median_title_chars": 94,
-    "recurring_words": [
-     "coriander",
-     "store",
-     "leaves",
-     "green",
-     "months",
-     "kitchen"
-    ],
-    "common_tags": [
-     "how to store coriander leaves",
-     "how to store coriander",
-     "how to store cilantro for long time",
-     "how to store curry leaves",
-     "how to keep coriander leaves fresh for long",
-     "how to store coriander for long time",
-     "how to store mint leaves",
-     "coriander"
-    ],
-    "outliers": [
-     {
-      "title": "इन 4 तरीकों से धनिए को स्टोर करें पूरे 1 साल तक खराब नहीं होगा | Hare Dhaniya Ko Store Kaise Karen",
-      "channel": "Kavita Food Corner",
-      "views": 609137,
-      "subs": 181000,
-      "ratio": 3.4,
-      "age_days": 2175,
-      "seconds": 413,
-      "tags": [
-       "Hare Dhaniya ko store kaise karen",
-       "how to make Dhaniya powder",
-       "how to store coriander leaves for long time",
-       "how to store coriander leaves",
-       "how to store coriander leaves for months?",
-       "homemade coriander powder"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "बिना फ्रिज़ के एक साल तक स्टोर करें हरा धनिया पत्ती। How to store Coriander leaves for months?",
-      "channel": "Maa, yeh kaise karun?",
-      "views": 5199770,
-      "subs": 8330000,
-      "ratio": 0.6,
-      "age_days": 2201,
-      "seconds": 351,
-      "tags": [
-       "how to store coriander leaves",
-       "how to store coriander",
-       "how to store coriander for long time",
-       "how to store curry leaves",
-       "how to store cilantro for long time",
-       "how to store mint leaves"
-      ]
-     },
-     {
-      "title": "1-2 महीने तक हरी मिर्च और हरे धनिया को इस तरह करे स्टोर-How to store green chilli and coriander,long",
-      "channel": "Shaluzlovebook Kitchen. ",
-      "views": 2547471,
-      "subs": 3710000,
-      "ratio": 0.7,
-      "age_days": 2948,
-      "seconds": 493,
-      "tags": [
-       "how to store coriander leaves",
-       "how to store coriander",
-       "coriander leaves",
-       "how to store coriander for long time",
-       "how to store curry leaves",
-       "how to store cilantro for long time"
-      ]
-     },
-     {
-      "title": "धनिया, मिर्च, पुदीना, करीपत्ता स्टोर करके कैसे रखें ? मेरा तरीका । How I store Coriander leaves etc",
-      "channel": "NishaMadhulika",
-      "views": 1940166,
-      "subs": 15200000,
-      "ratio": 0.1,
-      "age_days": 1646,
-      "seconds": 444,
-      "tags": [
-       "how to store dhaniya patta",
-       "how to store coriander leaves for week",
-       "how to store green chilli",
-       "how to store kari pataa",
-       "tips video",
-       "nisha madhulika tips video"
-      ]
-     },
-     {
-      "title": "How To Keep Coriander Leaves Fresh For Long | Useful Kitchen Tip by Kabitaskitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 916919,
-      "subs": 14600000,
-      "ratio": 0.1,
-      "age_days": 3788,
-      "seconds": 220,
-      "tags": [
-       "useful kitchen hacks",
-       "how to store curry leaves",
-       "how to store mint leaves",
-       "how to store cilantro for long time",
-       "cilantro saving tip",
-       "how to keep coriander leaves fresh for long"
-      ]
-     },
-     {
-      "title": "इन 4 तरीकों से धनिए को स्टोर करें पूरे 1 साल तक खराब नहीं होगा | Hare Dhaniya Ko Store Kaise Karen",
-      "channel": "Kavita Food Corner",
-      "views": 609137,
-      "subs": 181000,
-      "ratio": 3.4,
-      "age_days": 2175,
-      "seconds": 413,
-      "tags": [
-       "Hare Dhaniya ko store kaise karen",
-       "how to make Dhaniya powder",
-       "how to store coriander leaves for long time",
-       "how to store coriander leaves",
-       "how to store coriander leaves for months?",
-       "homemade coriander powder"
-      ]
-     }
-    ]
-   }
-  },
-  "jali hui dal kaise thik kare": {
-   "suggest": [
-    {
-     "phrase": "jali hui dal ko kaise thik kare",
-     "score": 6.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 318,
-    "share_shorts": 0.07,
-    "share_questions": 0.0,
-    "median_title_chars": 96,
-    "recurring_words": [
-     "recipe",
-     "jali",
-     "kaise",
-     "smell",
-     "tadka",
-     "karen",
-     "urad",
-     "burnt",
-     "thik",
-     "tarika"
-    ],
-    "common_tags": [
-     "jali hui sabji ko kaise theek kare"
-    ],
-    "outliers": [
-     {
-      "title": "white urad dal recipe l how to make white urad dal",
-      "channel": "Desi Khana ",
-      "views": 94774,
-      "subs": 1440,
-      "ratio": 65.8,
-      "age_days": 1302,
-      "seconds": 127,
-      "tags": []
-     },
-     {
-      "title": "Urad Dal Tadka Recipe 😋 | Dhuli Urad Dal Recipe | Dhaba Style - White Urad dal recipe 🤤",
-      "channel": "56 Vyanjan Cook With Shweta",
-      "views": 195572,
-      "subs": 4680,
-      "ratio": 41.8,
-      "age_days": 930,
-      "seconds": 239,
-      "tags": [
-       "Dal fry recipe",
-       "Dhaba style dal tadka",
-       "Lehsuni dal tadka",
-       "Restaurant style dal tadka",
-       "Urad dal",
-       "Urad dal recipe"
-      ]
-     },
-     {
-      "title": "How to fix burnt curry | سالن میں سے جلے کی بو دور کرنے کا طریقہ | Remedies for burnt food",
-      "channel": "Cook with Maha",
-      "views": 174773,
-      "subs": 6720,
-      "ratio": 26.0,
-      "age_days": 1842,
-      "seconds": 137,
-      "tags": [
-       "How to fix burnt smell from food",
-       "How to remove burnt smell from curry",
-       "How to remove burnt smell from gravy",
-       "Salan m se jalne ki smell door karne ka tareka",
-       "Salan main se jale ki smell khatm karne ka tareka",
-       "Agar salan jul jaye tu kya kiya jaye"
-      ]
-     },
-     {
-      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen, Dal Recipe, Jali Hui Dal Ko Kaise Thik Karen Dal Tadka Recipe",
-      "channel": "Aarohi cooking Recipe",
-      "views": 133173,
-      "subs": 9940,
-      "ratio": 13.4,
-      "age_days": 1929,
-      "seconds": 352,
-      "tags": [
-       "Jali hui daal ki smell kaise dur karen, jali hui chane dal ko kaise thik karen, tur dal recipe, udad ki daal recipe, masuri dal recipe, masoor ki dal, chana dal, toor da, l sbhi dal ki jale ka smell theek kare, jali hui dal ko thik karne ka tarika, jali hui daal, jali hui dal ko kaise thik karen, How to remove burnt smell from food, dal makhni jal gai ho to lgaye ye chonk,dal makhni, dal tadka lgane ke bad jal jaye to bhi ap ye tadka lga skte hai"
-      ]
-     },
-     {
-      "title": "जली हुई सब्जी का स्वाद कैसे ठीक करें/Sabji,Curry,Salan jal jaye to kya kare/remove burnt curry smell",
-      "channel": "loving moms kitchen n more",
-      "views": 324480,
-      "subs": 31100,
-      "ratio": 10.4,
-      "age_days": 2012,
-      "seconds": 170,
-      "tags": [
-       "sabji jalne par kya kare",
-       "burnt curry smell",
-       "how to remove burnt smell from food",
-       "how to remove burnt smell from sabji",
-       "daal jalne par kya kare",
-       "loving moms kitchen n more"
-      ]
-     },
-     {
-      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen l Jali Hui Daal l  जली हुई दाल का स्वाद ठीक करें मिनटों में",
-      "channel": "Aarohi cooking Recipe",
-      "views": 62792,
-      "subs": 9940,
-      "ratio": 6.3,
-      "age_days": 1775,
-      "seconds": 422,
-      "tags": [
-       "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe l jali hui dal ko thik karne ka tarika, dal tadka",
-       "Jali hui daal ki smell kaise dur karen, jali hui chane dal ko kaise thik karen, tur dal recipe, udad ki daal recipe, masuri dal recipe, masoor ki dal, chana dal, toor da, l sbhi dal ki jale ka smell theek kare, jali hui dal ko thik karne ka tarika, jali hui daal, jali hui dal ko kaise thik karen, How to remove burnt smell from food, dal makhni jal gai ho to lgaye ye",
-       "Dal Recipe"
-      ]
-     },
-     {
-      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe,jali hui dal ko thik karne ka tarika dal tadka",
-      "channel": "Aarohi cooking Recipe",
-      "views": 51625,
-      "subs": 9940,
-      "ratio": 5.2,
-      "age_days": 936,
-      "seconds": 617,
-      "tags": [
-       "jali hui dal ka swad kaise theek Karen",
-       "jali hui dal ko kaise sahi karen",
-       "jali hui dal ki smell kaise dur kare",
-       "jali hui dal ka theek Karen ka tarika",
-       "Aarohi cooking recipe"
-      ]
-     },
-     {
-      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe, jali hui dal ko thik karne ka tarika l dal tadka",
-      "channel": "Aarohi cooking Recipe",
-      "views": 37862,
-      "subs": 9940,
-      "ratio": 3.8,
-      "age_days": 1100,
-      "seconds": 421,
-      "tags": [
-       "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe, jali hui dal ko thik karne ka tarika l dal tadka",
-       "jali hui sabji ko kaise theek kare"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Dal Tadka Is Tarah Se Banae Khane Walo Ko Maza Aa Jae | Dal Tadka Very Tasty And Easy Recipe",
-      "channel": "Shan e Delhi",
-      "views": 1352534,
-      "subs": 2570000,
-      "ratio": 0.5,
-      "age_days": 1662,
-      "seconds": 352,
-      "tags": [
-       "shane delhi",
-       "shane dilli",
-       "dal",
-       "dal tadka",
-       "mash ki dal",
-       "dal makhni"
-      ]
-     },
-     {
-      "title": "बची हुई दाल से बनाएं इतना टेस्टी नाश्ता कि खाकर यकीन नहीं होगा कि आपने बनाया है leftover Dal Nashta",
-      "channel": "Dolly Tomar",
-      "views": 923915,
-      "subs": 3260000,
-      "ratio": 0.3,
-      "age_days": 2308,
-      "seconds": 318,
-      "tags": [
-       "dal ka nashta",
-       "bachi huyi daal ka nashta",
-       "leftover dal nashta in hindi",
-       "daal nashta in hindi",
-       "dal ki recipe",
-       "how to make dal nashta"
-      ]
-     },
-     {
-      "title": "जली हुई सब्जी का स्वाद कैसे ठीक करें/Sabji,Curry,Salan jal jaye to kya kare/remove burnt curry smell",
-      "channel": "loving moms kitchen n more",
-      "views": 324480,
-      "subs": 31100,
-      "ratio": 10.4,
-      "age_days": 2012,
-      "seconds": 170,
-      "tags": [
-       "sabji jalne par kya kare",
-       "burnt curry smell",
-       "how to remove burnt smell from food",
-       "how to remove burnt smell from sabji",
-       "daal jalne par kya kare",
-       "loving moms kitchen n more"
-      ]
-     },
-     {
-      "title": "Taste Transformation! Leftover Dal Recipes you won’t believe! I Breakfast Recipes I Pankaj Bhadouria",
-      "channel": "MasterChef Pankaj Bhadouria",
-      "views": 248571,
-      "subs": 2560000,
-      "ratio": 0.1,
-      "age_days": 1331,
-      "seconds": 763,
-      "tags": [
-       "leftover dal recipe",
-       "leftover toor dal recipe",
-       "dal paratha recipe",
-       "leftover dal dosa",
-       "leftover dal tikki",
-       "leftover recipes"
-      ]
-     },
-     {
-      "title": "Urad Dal Tadka Recipe 😋 | Dhuli Urad Dal Recipe | Dhaba Style - White Urad dal recipe 🤤",
-      "channel": "56 Vyanjan Cook With Shweta",
-      "views": 195572,
-      "subs": 4680,
-      "ratio": 41.8,
-      "age_days": 930,
-      "seconds": 239,
-      "tags": [
-       "Dal fry recipe",
-       "Dhaba style dal tadka",
-       "Lehsuni dal tadka",
-       "Restaurant style dal tadka",
-       "Urad dal",
-       "Urad dal recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "bacha hua chawal kaise rakhe": {
-   "suggest": [
-    {
-     "phrase": "bacha hua chawal ki recipe",
-     "score": 17.5
-    },
-    {
-     "phrase": "bacha hua chawal kaise",
-     "score": 4.0
-    },
-    {
-     "phrase": "rat ka bacha hua chawal recipe",
-     "score": 0.25
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 246,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 91,
+    "median_title_chars": 95,
     "recurring_words": [
-     "rice",
-     "leftover",
+     "payesh",
+     "gurer",
      "recipe",
-     "fried",
-     "chawal",
-     "nashta"
+     "nolen",
+     "jaggery",
+     "bengali",
+     "kheer",
+     "khejur",
+     "with",
+     "sweet"
     ],
     "common_tags": [
-     "rice recipe",
-     "leftover rice recipes",
-     "rice",
-     "breakfast recipe",
-     "breakfast recipes",
-     "chawal ke aate ka nashta",
-     "chawal ke aate ka nasta",
-     "easy breakfast recipe"
+     "gurer payesh",
+     "nolen gurer payesh",
+     "khejur gurer payesh",
+     "gurer payesh recipe",
+     "khejurer gurer payesh recipe",
+     "payesh recipe",
+     "nolen gurer payesh recipe"
     ],
     "outliers": [
      {
-      "title": "5 मिनट में बचे हुए चावल से बनाये टेस्टी रेसिपी |delicious leftover rice recipe | fried rice",
-      "channel": "aboywithwok",
-      "views": 3539654,
-      "subs": 100000,
-      "ratio": 35.4,
-      "age_days": 3078,
-      "seconds": 129,
+      "title": "Patali Gurer Payesh - Payesh Recipe with Jaggery Bengali Sweet Recipe",
+      "channel": "Anwesha Kitchen",
+      "views": 46597,
+      "subs": 6240,
+      "ratio": 7.5,
+      "age_days": 1797,
+      "seconds": 223,
       "tags": [
-       "leftover rice recipes",
-       "rice",
-       "how to cook rice",
-       "how to cook fried rice",
-       "fried rice indian style",
-       "veg dum biryani"
+       "paresh",
+       "gurer payesh",
+       "jaggery paresh",
+       "Bengali Food",
+       "bengali kheer",
+       "bengali rahna"
       ]
      },
      {
-      "title": "Instant Fried Rice with leftover Rice | 3S Kitchen",
-      "channel": "3S Kitchen",
-      "views": 1000624,
-      "subs": 110000,
-      "ratio": 9.1,
-      "age_days": 3318,
-      "seconds": 93,
+      "title": "Khejur gurer payesh recipe | nolen gurer payesh | how to make kheer with jaggery",
+      "channel": "Ranna Ghorer Rani",
+      "views": 25837,
+      "subs": 11600,
+      "ratio": 2.2,
+      "age_days": 1447,
+      "seconds": 269,
       "tags": [
-       "leftover rice",
-       "leftover rice recipe",
-       "rice kabab",
-       "recipe with leftover rice",
-       "leftover recipe",
-       "rice recipe"
-      ]
-     },
-     {
-      "title": "न देखा होगा न बनाया होगा बचे हुए चावल का इतना Tasty नाश्ता कि सब खाते ही जाएं Leftover rice nashta",
-      "channel": "Kitchen Magic by Vanisha",
-      "views": 2459968,
-      "subs": 748000,
-      "ratio": 3.3,
-      "age_days": 1247,
-      "seconds": 208,
-      "tags": [
-       "breakfast recipe",
-       "breakfast recipes",
-       "chawal ke aate ka nashta",
-       "chawal ke aate ka nasta",
-       "easy breakfast recipe",
-       "easy breakfast recipes"
-      ]
-     },
-     {
-      "title": "बचे हुए चावल से स्वादिष्ट फ्राइड राइस! बस 3 मिनट में टेस्टी नास्ता! Homemade Fried Rice, ",
-      "channel": "Food With Aarti Pooja",
-      "views": 51881,
-      "subs": 19900,
-      "ratio": 2.6,
-      "age_days": 418,
-      "seconds": 208,
-      "tags": [
-       "Food with Aarti Pooja",
-       "Fry",
-       "bache chawal ka nashta",
-       "bache hue chawal",
-       "bache hue chawal ki recipe",
-       "chawal Ki Recipe"
-      ]
-     },
-     {
-      "title": "अब बचे हुए चावल को फेकने की जरूरत नही | बासी चावल ताजा करने का नया तरीका | rice recipe |",
-      "channel": "Shail Ki Rasoi",
-      "views": 24185,
-      "subs": 10200,
-      "ratio": 2.4,
-      "age_days": 1330,
-      "seconds": 355,
-      "tags": [
-       "Shail ki rasoi",
-       "easy recipe",
-       "rice",
-       "rice recipe",
-       "how to make rice",
-       "rice recipe in indian"
+       "khejur gurer payesh recipe",
+       "nolen gurer payesh",
+       "how to make kheer with jaggery",
+       "nolen gurer payesh recipe bengali",
+       "khejurer gurer payesh recipe",
+       "gurer payesh recipe"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Leftover Rice Recipe |सुबह का नाश्ता बनाया 1 चम्मच तेल मे,कल के बचे चावल से|",
-      "channel": "Bristi Home Kitchen",
-      "views": 7115294,
-      "subs": 7750000,
-      "ratio": 0.9,
-      "age_days": 927,
-      "seconds": 508,
-      "tags": []
+      "title": "Nolen Gurer Payesh Recipe—Khejur Patali Gurer Payesh—Payesh Recipe with Jaggery—Bengali Sweet Recipe",
+      "channel": "Bong Eats",
+      "views": 1165802,
+      "subs": 1650000,
+      "ratio": 0.7,
+      "age_days": 3261,
+      "seconds": 298,
+      "tags": [
+       "gurer payesh recipe bengali",
+       "payesh recipe with jaggery",
+       "chaler payesh recipe",
+       "recipe of payesh in bengali language",
+       "bengali payesh recipe video",
+       "khejur gurer payesh"
+      ]
      },
      {
-      "title": "बचे हुए चावल की इतनी टेस्टी रेसिपी देख के आप हैरान रह जाओगे | Leftover Rice Breakfast",
-      "channel": "bharatzkitchen HINDI",
-      "views": 4055035,
-      "subs": 15000000,
+      "title": "খেজুর গুড়ের পায়েস | Notun Khejur Gurer Payesh | Nolen Gurer Payesh | Date palm Jaggery Recipe",
+      "channel": "Aysha Siddika",
+      "views": 942427,
+      "subs": 2410000,
+      "ratio": 0.4,
+      "age_days": 3270,
+      "seconds": 405,
+      "tags": [
+       "gurer payesh",
+       "khejur gurer payesh",
+       "nolen gurer payesh",
+       "notun gurer payesh",
+       "bengali gurer payesh recipe",
+       "traditional gurer payesh recipe"
+      ]
+     },
+     {
+      "title": "গুড়ের পায়েস | Gurer Payesh | Notun Gurer Payesh Recipe | Bangla Payesh Recipe| Payesh with Jaggery",
+      "channel": "Spice Bangla",
+      "views": 723775,
+      "subs": 2420000,
       "ratio": 0.3,
-      "age_days": 3029,
-      "seconds": 246,
+      "age_days": 3247,
+      "seconds": 290,
       "tags": [
-       "recipe",
-       "in hindi",
-       "tasty",
-       "spice",
-       "indian recipe",
-       "recipe in hindi"
+       "Spice Bangla",
+       "Bangla Recipes",
+       "গুড়ের পায়েস",
+       "Gurer Payesh",
+       "Notun Gurer Payesh Recipe",
+       "Bangla Payesh Recipe"
       ]
      },
      {
-      "title": "5 मिनट में बचे हुए चावल से बनाये टेस्टी रेसिपी |delicious leftover rice recipe | fried rice",
-      "channel": "aboywithwok",
-      "views": 3539654,
-      "subs": 100000,
-      "ratio": 35.4,
-      "age_days": 3078,
-      "seconds": 129,
+      "title": "খেজুরের গুড় বা নলেন গুড়ের পায়েস এভাবে বানালে দুধ কখনো কাটবে না স্বাদেও সেরা হবে||Nolen Gurer Payesh",
+      "channel": "Rondhon Porichoy",
+      "views": 512305,
+      "subs": 1060000,
+      "ratio": 0.5,
+      "age_days": 743,
+      "seconds": 289,
       "tags": [
-       "leftover rice recipes",
-       "rice",
-       "how to cook rice",
-       "how to cook fried rice",
-       "fried rice indian style",
-       "veg dum biryani"
+       "payesh recipe",
+       "gurer payesh recipe",
+       "how to make payesh at home",
+       "nolen gurer payesh recipe",
+       "khejur patali gurer payesh",
+       "khejurer gurer payesh recipe"
       ]
      },
      {
-      "title": "न देखा होगा न बनाया होगा बचे हुए चावल का इतना Tasty नाश्ता कि सब खाते ही जाएं Leftover rice nashta",
-      "channel": "Kitchen Magic by Vanisha",
-      "views": 2459968,
-      "subs": 748000,
-      "ratio": 3.3,
-      "age_days": 1247,
-      "seconds": 208,
-      "tags": [
-       "breakfast recipe",
-       "breakfast recipes",
-       "chawal ke aate ka nashta",
-       "chawal ke aate ka nasta",
-       "easy breakfast recipe",
-       "easy breakfast recipes"
-      ]
-     },
-     {
-      "title": "Leftover rice recipe |से पता चला है,जान बूझकर Daily ज्यादा बना रही हूँ |😀",
-      "channel": "Bristi Home Kitchen",
-      "views": 1374882,
-      "subs": 7750000,
+      "title": "স্পেশাল খেজুরে গুুঁড়ের পায়েস || khejur Gurer Payesh | Nolen Gurer Payesh | Bengali Sweet Recipe",
+      "channel": "RB Kitchen",
+      "views": 417860,
+      "subs": 2490000,
       "ratio": 0.2,
-      "age_days": 594,
-      "seconds": 315,
+      "age_days": 2211,
+      "seconds": 359,
       "tags": [
-       "eftover rice recipe",
-       "leftover rice recipes",
-       "rice idli recipe",
-       "idli recipe",
-       "soft idli recipe",
-       "left over rice idli"
+       "স্পেশাল খেজুরে গুুঁড়ের পায়েস",
+       "Khejur gurer payesh",
+       "Nolen gurer payesh",
+       "Date palm jaggery recipe",
+       "Khejur gurer payesh by RB kitchen",
+       "Bengali sweet recipe"
       ]
      }
     ]
    }
   },
-  "kitchen tips in hindi": {
+  "kitchen tips bangla": {
    "suggest": [
     {
-     "phrase": "kitchen टिप्स",
-     "score": 10.42
+     "phrase": "kitchen tips and tricks bangla",
+     "score": 2.5
     },
     {
      "phrase": "kitchen tips",
-     "score": 7.75
+     "score": 1.83
     },
     {
-     "phrase": "kitchen tricks",
-     "score": 5.82
-    },
-    {
-     "phrase": "kitchen tips in hindi useful information",
-     "score": 4.5
-    },
-    {
-     "phrase": "kitchen ke tips",
-     "score": 3.83
-    },
-    {
-     "phrase": "kitchen tips and tricks in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "kitchen tips shorts",
-     "score": 1.87
-    },
-    {
-     "phrase": "kitchen deep cleaning tips in hindi",
-     "score": 1.67
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks in hindi",
-     "score": 1.48
-    },
-    {
-     "phrase": "kitchen cleaning tips in hindi",
-     "score": 1.33
-    },
-    {
-     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "phrase": "kitchen tips in bangla",
      "score": 1.0
     },
     {
-     "phrase": "kitchen tips and tricks",
-     "score": 0.53
+     "phrase": "kitchen cleaning tips and tricks bangla",
+     "score": 0.5
     },
     {
-     "phrase": "new kitchen tips",
+     "phrase": "freeze cleaning tips in bengali",
      "score": 0.33
-    },
-    {
-     "phrase": "kitchen vastu tips in hindi",
-     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 765,
+    "median_seconds": 841,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 97,
+    "median_title_chars": 98,
     "recurring_words": [
      "tips",
      "kitchen",
-     "amazing",
-     "hacks",
-     "best",
-     "hindi",
      "tricks",
-     "cooking",
-     "kitchentips",
-     "viral"
+     "amazing",
+     "bengali"
     ],
     "common_tags": [
-     "kitchen tips and tricks",
-     "kitchen hacks",
-     "cooking hacks",
      "kitchen tips",
-     "11 बहुत काम आने वाले किचन के टिप्स",
-     "best kitchen tips",
-     "chhaya rasoi",
-     "amazing kitchen tips and tricks in hindi"
+     "tips",
+     "tricks",
+     "kitchen hacks",
+     "15 kitchen tips",
+     "amazing kitchen tips and tricks",
+     "kitchen tips and tricks"
     ],
     "outliers": [
      {
-      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
-      "channel": "Anaya Education Channel",
-      "views": 2502756,
-      "subs": 47800,
-      "ratio": 52.4,
-      "age_days": 466,
-      "seconds": 645,
-      "tags": []
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 465058,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 874,
+      "seconds": 722,
+      "tags": [
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
      },
      {
-      "title": "40 बहुत काम आने वाले किचन टिप्स जो आपको जरूर पसंद आएंगे!",
-      "channel": "ABC Kitchen Hacks ",
-      "views": 152111,
-      "subs": 3360,
-      "ratio": 45.3,
-      "age_days": 7,
-      "seconds": 1304,
+      "title": "গৃহিণীদের জেনে রাখা ভালো এই ১৫ টি কিচেন টিপস | 15 Amazing kitchen Tips & Tricks |",
+      "channel": "Tasnim's world ",
+      "views": 332853,
+      "subs": 6390,
+      "ratio": 52.1,
+      "age_days": 1143,
+      "seconds": 912,
       "tags": [
+       "গৃহিণীদের জেনে রাখা ভালো এই ১৫ টি কিচেন টিপস",
+       "15 Amazing kitchen Tips & Tricks",
+       "kitchen tips",
+       "অবিশ্বাস্য কিচেন টিপস",
+       "tasnim's world"
+      ]
+     },
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325217,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1204,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
        "kitchen hacks",
-       "cooking hacks",
-       "food hacks",
-       "easy kitchen hacks",
-       "quick cooking ideas",
-       "easy food ideas"
+       "amazing kitchen tips and tricks"
       ]
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212586,
-      "subs": 39600,
-      "ratio": 30.6,
-      "age_days": 562,
-      "seconds": 764,
+      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 120227,
+      "subs": 7750,
+      "ratio": 15.5,
+      "age_days": 1219,
+      "seconds": 1338,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
       ]
      },
      {
-      "title": "61 best tips and hacks #kitchentips #quotes #viral #cookinghacks #suvichar #usefultips #trending ",
-      "channel": "Anaya Education Channel",
-      "views": 1003542,
-      "subs": 47800,
-      "ratio": 21.0,
-      "age_days": 421,
-      "seconds": 629,
+      "title": "✨স্মার্ট গৃহিণীদের জন্য অসাধারণ ১২ টি কিচেন টিপস্ যা দেখলে আপনার উপকারে আসবেই😱Kitchen Tips & Tricks ",
+      "channel": "Faria's family vlog ",
+      "views": 61839,
+      "subs": 4200,
+      "ratio": 14.7,
+      "age_days": 214,
+      "seconds": 734,
       "tags": []
      },
      {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi /11 Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 712106,
-      "subs": 250000,
-      "ratio": 2.8,
-      "age_days": 749,
-      "seconds": 895,
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526362,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2342,
+      "seconds": 841,
       "tags": [
-       "amazing kitchen tips and tricks in hindi",
-       "11 बहुत काम आने वाले किचन के टिप्स",
-       "11 kitchen tips",
-       "best kitchen tips",
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "🤭সংসারের খরচ বাচাতে অসাধারণ ১০ টি কিচেন টিপস ||10 Smart Kitchen Tips||Easy Kitchen Hacks.",
+      "channel": "Mukta's Daily Vlog",
+      "views": 594215,
+      "subs": 49600,
+      "ratio": 12.0,
+      "age_days": 948,
+      "seconds": 750,
+      "tags": []
+     },
+     {
+      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 196438,
+      "subs": 16500,
+      "ratio": 11.9,
+      "age_days": 1944,
+      "seconds": 490,
+      "tags": [
+       "৫০ টি কিচেন টিপস",
+       "50 clever kitchen tips",
+       "kitchen tips for the home",
+       "50 kitchen tips",
        "new kitchen tips",
-       "latest kitchen tips"
+       "কিচেন টিপস"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "१० बहुत काम के किचन टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Kitchen Tips | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 23015433,
-      "subs": 14600000,
-      "ratio": 1.6,
-      "age_days": 2494,
-      "seconds": 765,
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526362,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2342,
+      "seconds": 841,
       "tags": [
        "kitchen tips",
-       "kitchen cleaning",
-       "kitchen tips and tricks",
-       "किचन टिप्स इन हिंदी वीडियो",
-       "kitchen cleaning life hacks",
-       "easy kitchen tips"
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
       ]
      },
      {
-      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 16812657,
-      "subs": 14600000,
-      "ratio": 1.2,
-      "age_days": 2469,
-      "seconds": 674,
-      "tags": [
-       "kitchen tips and tricks",
-       "cooking hacks",
-       "cooking tips by kabita",
-       "kabitaskitchen",
-       "cooking tips",
-       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
-      ]
-     },
-     {
-      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
-      "channel": "Masala Kitchen",
-      "views": 2584755,
-      "subs": 8960000,
-      "ratio": 0.3,
-      "age_days": 1079,
-      "seconds": 1022,
-      "tags": [
-       "kitchen hacks",
-       "small kitchen hacks",
-       "top 10 kitchen hacks",
-       "best kitchen hacks",
-       "kitchen hacks and tips",
-       "kitchen hacks and tricks"
-      ]
-     },
-     {
-      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
-      "channel": "Anaya Education Channel",
-      "views": 2502756,
-      "subs": 47800,
-      "ratio": 52.4,
-      "age_days": 466,
-      "seconds": 645,
+      "title": "🤭সংসারের খরচ বাচাতে অসাধারণ ১০ টি কিচেন টিপস ||10 Smart Kitchen Tips||Easy Kitchen Hacks.",
+      "channel": "Mukta's Daily Vlog",
+      "views": 594215,
+      "subs": 49600,
+      "ratio": 12.0,
+      "age_days": 948,
+      "seconds": 750,
       "tags": []
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212586,
-      "subs": 39600,
-      "ratio": 30.6,
-      "age_days": 562,
-      "seconds": 764,
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 465058,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 874,
+      "seconds": 722,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
+     },
+     {
+      "title": "গৃহিণীদের জেনে রাখা ভালো এই ১৫ টি কিচেন টিপস | 15 Amazing kitchen Tips & Tricks |",
+      "channel": "Tasnim's world ",
+      "views": 332853,
+      "subs": 6390,
+      "ratio": 52.1,
+      "age_days": 1143,
+      "seconds": 912,
+      "tags": [
+       "গৃহিণীদের জেনে রাখা ভালো এই ১৫ টি কিচেন টিপস",
+       "15 Amazing kitchen Tips & Tricks",
+       "kitchen tips",
+       "অবিশ্বাস্য কিচেন টিপস",
+       "tasnim's world"
+      ]
+     },
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325217,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1204,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     }
+    ]
+   }
+  },
+  "rannaghor tips bangla": {
+   "suggest": [
+    {
+     "phrase": "rannaghor",
+     "score": 18.5
+    },
+    {
+     "phrase": "ranna recipe bangla",
+     "score": 0.87
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 722,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 89,
+    "recurring_words": [
+     "kitchen",
+     "rannaghar",
+     "tips",
+     "full",
+     "bangla",
+     "tricks",
+     "bengali",
+     "atanur"
+    ],
+    "common_tags": [
+     "zee bangla",
+     "জী বাংলা",
+     "rannaghar",
+     "rannaghar zee bangla",
+     "rannaghar full episode",
+     "rannaghar today episode",
+     "kitchen",
+     "cleaning tips"
+    ],
+    "outliers": [
+     {
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 465058,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 874,
+      "seconds": 722,
+      "tags": [
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
+     },
+     {
+      "title": "যে ৯ টি ক্লিনিং টিপস জানা থাকলে রান্নাঘর গোছানো ও দুর্গন্ধমুক্ত রাখা হবে অনেক সহজ|kitchen clean tips",
+      "channel": "Mahir Galib world ",
+      "views": 391398,
+      "subs": 29800,
+      "ratio": 13.1,
+      "age_days": 944,
+      "seconds": 818,
+      "tags": [
+       "Cleaning tips",
+       "Tips & tricks",
+       "Kitchen",
+       "Kitchen hacks",
+       "Tips"
+      ]
+     },
+     {
+      "title": "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
+      "channel": "Cooking Art BD.",
+      "views": 125936,
+      "subs": 29600,
+      "ratio": 4.3,
+      "age_days": 2565,
+      "seconds": 262,
+      "tags": [
+       "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
+       "রান্না ঘরের সেরা টিপস",
+       "Kitchen Tips and Tricks",
+       "ranna",
+       "rannaghorer tips",
+       "ranna ghorer tips"
+      ]
+     },
+     {
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10701968,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1200,
+      "seconds": 485,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "ভোগের খিচুড়ি বানানোর সঠিক পদ্ধতি | bhoger khichuri recipe in bengali | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 10701968,
+      "subs": 3970000,
+      "ratio": 2.7,
+      "age_days": 1200,
+      "seconds": 485,
+      "tags": [
+       "bhoger khichuri",
+       "bhoger khichuri recipe",
+       "khichuri recipe",
+       "bengali khichuri recipe",
+       "khichuri recipe in bengali",
+       "khichuri"
+      ]
+     },
+     {
+      "title": "সহজ পাটিসাপটা পিঠা রেসিপি  দুরকম পূর সহ | patishapta pitha recipe in bengali | Atanur rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 3972328,
+      "subs": 3970000,
+      "ratio": 1.0,
+      "age_days": 1066,
+      "seconds": 418,
+      "tags": [
+       "patishapta pitha recipe",
+       "patishapta recipe",
+       "pitha recipe",
+       "pati shapta recipe",
+       "patishapta pitha",
+       "পাটিসাপটা রেসিপি"
+      ]
+     },
+     {
+      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
+      "channel": "MA MASI KITCHEN",
+      "views": 649939,
+      "subs": 422000,
+      "ratio": 1.5,
+      "age_days": 2218,
+      "seconds": 368,
+      "tags": [
+       "কিচেন টিপস",
+       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
+       "kitchen tips and tricks in Bengali",
+       "bengali kitchen tips",
+       "kitchen hacks",
+       "useful kitchen hacks in bengali"
+      ]
+     },
+     {
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 465058,
+      "subs": 6640,
+      "ratio": 70.0,
+      "age_days": 874,
+      "seconds": 722,
+      "tags": [
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
+      ]
+     },
+     {
+      "title": "যে ৯ টি ক্লিনিং টিপস জানা থাকলে রান্নাঘর গোছানো ও দুর্গন্ধমুক্ত রাখা হবে অনেক সহজ|kitchen clean tips",
+      "channel": "Mahir Galib world ",
+      "views": 391398,
+      "subs": 29800,
+      "ratio": 13.1,
+      "age_days": 944,
+      "seconds": 818,
+      "tags": [
+       "Cleaning tips",
+       "Tips & tricks",
+       "Kitchen",
+       "Kitchen hacks",
+       "Tips"
+      ]
+     }
+    ]
+   }
+  },
+  "aloo kemon kore sedho kore": {
+   "suggest": [
+    {
+     "phrase": "aloo bhaja recipe",
+     "score": 0.4
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 259,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 93,
+    "recurring_words": [
+     "recipe",
+     "aloo",
+     "potato",
+     "alur",
+     "bengali",
+     "chokha",
+     "curry",
+     "bhat"
+    ],
+    "common_tags": [],
+    "outliers": [
+     {
+      "title": "sada alur torkari/সাদা আলুর তরকারি লুচি পরোটার সাথে খাবার জন্য।।",
+      "channel": "Bong tradifood & vlog",
+      "views": 206682,
+      "subs": 2110,
+      "ratio": 98.0,
+      "age_days": 1933,
+      "seconds": 157,
+      "tags": []
+     },
+     {
+      "title": "আলু সেদ্ধ মাখা//আলুর চোখা রেসিপি //spicy mashed potato recipe | alur choka",
+      "channel": "Kolkatar স্বাদ",
+      "views": 89702,
+      "subs": 1140,
+      "ratio": 78.7,
+      "age_days": 1827,
+      "seconds": 197,
+      "tags": [
+       "আলু সেদ্ধ মাখা",
+       "আলুর ছক্কা",
+       "বাংলা রেসিপি",
+       "How to make mashed potato",
+       "How to make spicy mashed potato in bengali easy",
+       "Bengali recipe"
+      ]
+     },
+     {
+      "title": "Phena Bhat Recipe | Bengali Rice Congee | Seddo Baat- Fena Bhat | Fena Bhat by Food & Passion",
+      "channel": "Paulami Sharma",
+      "views": 37866,
+      "subs": 1150,
+      "ratio": 32.9,
+      "age_days": 2368,
+      "seconds": 76,
+      "tags": [
+       "phena bhat",
+       "fena bhat",
+       "fena bhat recipe",
+       "bhate bhat recipe",
+       "bhate bhate",
+       "seddho bhat"
+      ]
+     },
+     {
+      "title": "নিরামিষ আলুর ভর্তা গরম ভাতে দারুণ স্বাদ। Veg Aloo Bhorta Recipe.",
+      "channel": "Mamonir Kitchen & Others",
+      "views": 28778,
+      "subs": 3190,
+      "ratio": 9.0,
+      "age_days": 1492,
+      "seconds": 214,
+      "tags": []
+     },
+     {
+      "title": "স্পেশাল নিরামিষ আলুর ডাল রেসিপি।।Alur Dal Recipe/Aloor Dal/Potato Curry Recipe",
+      "channel": "Tania's kitchen's story",
+      "views": 306339,
+      "subs": 52500,
+      "ratio": 5.8,
+      "age_days": 1371,
+      "seconds": 297,
+      "tags": []
+     },
+     {
+      "title": "Lock down এ এক দম সহজ পদ্ধতিতে অসাধারণ সাধে বানিয়ে নিন আলু দিয়ে ডিমের ঝোল/ডিমের রেসিপি/Egg curry.",
+      "channel": "Parbati cooking house",
+      "views": 1930313,
+      "subs": 390000,
+      "ratio": 4.9,
+      "age_days": 2451,
+      "seconds": 259,
+      "tags": [
+       "ডিমের ঝোল",
+       "ডিমের তরকারি",
+       "ডিমের অমলেট কারি",
+       "ডিম রান্না",
+       "ডিম রান্নার রেসিপি",
+       "Egg curry bengali recipe"
+      ]
+     },
+     {
+      "title": "শুধু চাল, আলু, সয়াবিন দিয়ে দূর্দান্ত স্বাদের নিরামিষ এই রান্না করে সবাইকে খুশি করুন | One Pot Meal",
+      "channel": "Susmita-r rannaghor (slice of life)",
+      "views": 1324252,
+      "subs": 405000,
+      "ratio": 3.3,
+      "age_days": 1822,
+      "seconds": 612,
+      "tags": [
+       "without onion and garlic soya pulao recipe",
+       "pure veg rice recipe",
+       "aloo soyabean rice recipe",
+       "no onion no garlic recipe",
+       "one pot recipe",
+       "soya chunk rice recipe"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Lock down এ এক দম সহজ পদ্ধতিতে অসাধারণ সাধে বানিয়ে নিন আলু দিয়ে ডিমের ঝোল/ডিমের রেসিপি/Egg curry.",
+      "channel": "Parbati cooking house",
+      "views": 1930313,
+      "subs": 390000,
+      "ratio": 4.9,
+      "age_days": 2451,
+      "seconds": 259,
+      "tags": [
+       "ডিমের ঝোল",
+       "ডিমের তরকারি",
+       "ডিমের অমলেট কারি",
+       "ডিম রান্না",
+       "ডিম রান্নার রেসিপি",
+       "Egg curry bengali recipe"
+      ]
+     },
+     {
+      "title": "দোকানের মতো আলু বিরিয়ানি রেসিপি বাড়িতেই বানিয়ে নিন| Aloo biryani recipe in bangla| Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 1927629,
+      "subs": 3970000,
+      "ratio": 0.5,
+      "age_days": 912,
+      "seconds": 620,
+      "tags": [
+       "আলু বিরিয়ানি রেসিপি",
+       "aloo dum biryani recipe in bengali",
+       "biryani recipe",
+       "aloo biryani recipe",
+       "aloo dum biryani recipe",
+       "potato biryani recipe"
+      ]
+     },
+     {
+      "title": "শুধু চাল, আলু, সয়াবিন দিয়ে দূর্দান্ত স্বাদের নিরামিষ এই রান্না করে সবাইকে খুশি করুন | One Pot Meal",
+      "channel": "Susmita-r rannaghor (slice of life)",
+      "views": 1324252,
+      "subs": 405000,
+      "ratio": 3.3,
+      "age_days": 1822,
+      "seconds": 612,
+      "tags": [
+       "without onion and garlic soya pulao recipe",
+       "pure veg rice recipe",
+       "aloo soyabean rice recipe",
+       "no onion no garlic recipe",
+       "one pot recipe",
+       "soya chunk rice recipe"
+      ]
+     },
+     {
+      "title": "Aloo Chokha/Alu Bhorta Recipe—Alu Bhate Recipe—Bengali Recipe of Spicy Mashed Potato",
+      "channel": "Bong Eats",
+      "views": 1040885,
+      "subs": 1650000,
+      "ratio": 0.6,
+      "age_days": 3226,
+      "seconds": 170,
+      "tags": [
+       "aloo bhorta recipe",
+       "aloo chokha bihari style",
+       "what is bhorta",
+       "kacha morich bhorta",
+       "bangladeshi vorta recipe",
+       "rajasthani aloo bharta recipe"
+      ]
+     },
+     {
+      "title": "পুর ভরার ঝামেলা ছাড়া সহজ পদ্ধতিতে বানাও সেরা স্বাদের আলুর পরোটা | Aloo Paratha Recipe | Alur Porota",
+      "channel": "Rondhon Porichoy",
+      "views": 331419,
+      "subs": 1060000,
+      "ratio": 0.3,
+      "age_days": 1425,
+      "seconds": 348,
+      "tags": [
+       "paratha recipe",
+       "aloo paratha",
+       "aloo paratha bengali style",
+       "how to make aloo paratha",
+       "aloo paratha recipe in bengali",
+       "aloo paratha recipe bangla"
       ]
      }
     ]
