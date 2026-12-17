@@ -1,0 +1,646 @@
+{
+ "title": "StorySutra doc saraighat part B",
+ "kind": "documentary",
+ "channel": "storybook",
+ "ratio": "16:9",
+ "length": 420,
+ "clips_only": true,
+ "outro": false,
+ "language": "hi",
+ "music": false,
+ "ambient": true,
+ "style": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+ "notes": "Hindi history documentary 'सरायघाट का युद्ध और अहोम साम्राज्य: लाचित बरफुकन (1228-1682)' part B (shorts/histdoc.py).",
+ "upload": {
+  "title": "लाचित बरफुकन की पूरी कहानी | Battle of Saraighat #saraighat #ahom",
+  "description": "सरायघाट का युद्ध और लाचित बरफुकन: मार्च 1671 में ब्रह्मपुत्र के तंग पानी पर अहोम और मुग़ल नावें आमने-सामने थीं, और अहोम सेनापति बीमार था। फिर भी अहोम राज्य ने मुग़ल सेना को कैसे रोका? इस डॉक्यूमेंट्री में हम 1228 में सुकफा के सफ़र से शुरू करते हैं, अहोम राज्य की पाइक व्यवस्था और मिट्टी के तटबंध समझत",
+  "tags": [
+   "lachit borphukan history in hindi",
+   "battle of saraighat in hindi",
+   "ahom kingdom history in hindi",
+   "lachit borphukan kaun the",
+   "mughal vs ahom war",
+   "assam ka itihas",
+   "lachit borphukan",
+   "ahom dynasty"
+  ]
+ },
+ "research": {
+  "lesson": "A small riverine kingdom stopped a Mughal army at Saraighat in 1671 through geography (a narrow river), embankments, a labour system that could become an army, and timely reinforcements, with Lachit Borphukan as the commander who joined these together; later tradition has added legend to the facts.",
+  "claims": [
+   {
+    "text": "Sukapha, a Tai prince, crossed the Patkai range from Mong Mao into the Brahmaputra valley; the Ahom kingdom dates from 1228",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom",
+     "https://en.wikipedia.org/wiki/Sukapha"
+    ]
+   },
+   {
+    "text": "He travelled with about 9,000 people, three queens, two sons, a daughter, 300 horses and two elephants",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sukapha"
+    ]
+   },
+   {
+    "text": "He left Mong Mao in 1215, reached Namrup in December 1228 via the Pangsau pass; the journey took about thirteen years",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sukapha"
+    ]
+   },
+   {
+    "text": "Some Tai chronicles say he came from Mong Mit in 1227, not Mong Mao",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sukapha"
+    ]
+   },
+   {
+    "text": "Accounts of Sukapha's life and origins in different chronicles are full of contradictions",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sukapha"
+    ]
+   },
+   {
+    "text": "His intention was to settle on fallow land and farm, not to conquer and raid",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "After decades of moving between settlements he settled at Charaideo in 1253",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom",
+     "https://en.wikipedia.org/wiki/Sukapha"
+    ]
+   },
+   {
+    "text": "Charaideo stayed the symbolic centre; later capitals included Charagua, Garhgaon (1540-1707) and Rangpur (from 1707)",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom",
+     "https://en.wikipedia.org/wiki/Sukapha"
+    ]
+   },
+   {
+    "text": "Sukapha died in 1268; his kingdom lay between the Brahmaputra, the Disang, the Dikhow and the Naga Hills",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sukapha"
+    ]
+   },
+   {
+    "text": "The kingdom was largely multi-ethnic; Tai Ahom were under 10 percent in the 1872 and 1881 censuses",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "The kingdom was called Mung Dun Shun Kham until 1401, then Asom/Assam",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "The origin of the name Assam from Shan/Shyam is only a possibility",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "Pratap Singha ruled 1603-1641; Ahoms allied with the Koch Hajo branch from 1603; it collapsed in 1614; Battle of Samdhara 1616",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "The Mughals extended rule to Bengal in 1576; the Ahom-Mughal wars ran from 1615 to 1682",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom",
+     "https://en.wikipedia.org/wiki/Ahom%E2%80%93Mughal_conflicts"
+    ]
+   },
+   {
+    "text": "In 1657, during the Shah Jahan succession war, Jayadhwaj Singha occupied Kamrup",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "In 1662 Aurangzeb sent Mir Jumla; the Mughals occupied Garhgaon",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "The Persian chronicle Fathiya-i-ibriya mentions 32,000 ships of the king of Assam; the figure is only a chronicle's claim",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "A Treaty of Ghilajharighat was made in 1663 and the two sides later disputed it",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom%E2%80%93Mughal_conflicts"
+    ]
+   },
+   {
+    "text": "Jayadhwaj Singha ruled 1648-1663; Chakradhwaj Singha 1663-1670",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "Under the paik system adult commoner men owed the state labour and military service for months each year",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "The paik system was reorganised in 1608 or 1609 depending on the author",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "The Ahoms cleared forest and built embankments",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "Upper Assam before the Ahoms was an alluvial plain full of jungles and marshes",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    ]
+   },
+   {
+    "text": "The Ahom army set out for Guwahati around 20 August 1667; the Mughal governor Firoz Khan was unprepared",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom%E2%80%93Mughal_conflicts"
+    ]
+   },
+   {
+    "text": "The grand attack on Itakhuli came on the night of 4 November 1667; the fort fell in mid-November and Guwahati was retaken",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "Aurangzeb learned of the losses on 19 December 1667 and commissioned Raja Ram Singh of Amber",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "Ram Singh left Delhi on 27 December 1667 and reached Rangamati in February 1669 with Rashid Khan, the former faujdar of Guwahati",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "Ram Singh's force: 30,000 infantry, 18,000 cavalry, 21 Rajput chiefs, 40 ships; Koch archer numbers conflict between the infobox (15,000) and the text (10,000)",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "Lachit was Borphukan, the Ahom viceroy in the west and commander; he set up headquarters at Andharubali and had a complex system of mud embankments built at Guwahati",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+     "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    ]
+   },
+   {
+    "text": "At Saraighat the Brahmaputra is at its narrowest about 1 km wide",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "By tradition Lachit executed his own uncle; no historical document mentions the incident",
+    "status": "LEGEND",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "The battle took place in the middle of March 1671; the exact day is not known",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "The Mughals had large boats, some carrying as many as sixteen cannons",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "Lachit and the Ahom admiral were seriously ill; the Nara Hazarika commanded; Lachit watched from the gatehouse of Itakhuli fort",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "At the decisive point Lachit ordered attacks and took six war-boats towards the naval battle",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "The Ahoms spanned the river with an improvised bridge of boats and attacked from front and rear",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "20,000 soldiers under Atan Buragohain from Samdhara were sent by the new king Udayaditya Singha",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "On land the Ahoms under Laluksola Phukan beat the Mughals, but Mughal boats forced the Ahom boats to retreat",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "The Mughal admiral Munnawar Khan was killed by a gunshot from the back",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "The Mughals lost three top-ranking amirs and another 4,000 dead",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "The Mughals were pursued to the Manas river; Ram Singh left Kamrup on 7 April 1671; the Ahoms took Guwahati and ended the years-long siege",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    ]
+   },
+   {
+    "text": "Lachit died at Kaliabor in April 1672 aged about 49, not from the illness at Saraighat",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+     "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    ]
+   },
+   {
+    "text": "Sources differ on his burial place: Teok or Holongapar in Jorhat",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    ]
+   },
+   {
+    "text": "Laluk Sola, his brother and successor, deserted Guwahati for the Mughals in 1679; Gadadhar Singha recovered it at Itakhuli in 1682, ending Mughal control of Kamrup",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+     "https://en.wikipedia.org/wiki/Ahom%E2%80%93Mughal_conflicts"
+    ]
+   },
+   {
+    "text": "One account says Laluk handed Guwahati over for four lakh rupees",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom%E2%80%93Mughal_conflicts"
+    ]
+   },
+   {
+    "text": "The Ahom-Mughal conflicts ran from November 1615 to August 1682 and ended in an Ahom victory",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ahom%E2%80%93Mughal_conflicts"
+    ]
+   },
+   {
+    "text": "By the early 20th century the legend of Barphukan was iconic; Bhuyan's 1947 biography mythologized his exploits",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    ]
+   },
+   {
+    "text": "Historian Udayaditya Bharali disputes the Hindu framing of Lachit",
+    "status": "DISPUTED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    ]
+   },
+   {
+    "text": "24 November began as a local Lachit Divas in a few Upper Assam localities in the early 20th century",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    ]
+   },
+   {
+    "text": "The best passing-out cadet of the National Defence Academy receives a Lachit Borphukan gold medal",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of an Ahom army and boats moving down a river towards a distant fort in the early morning haze The place is the wide Brahmaputra river in Assam in the 1600s, with brown water, sandbanks, low green hills on the far bank and morning mist. Period: 1667-1671. The light is pale morning light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot glides slowly along the river. Initially boats move forward. A moment later oars dip. Then mist drifts. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and oars are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "chapter": "गुवाहाटी की घेराबंदी",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A high-angle view of a night attack on a brick-and-mud fort beside a river with torches, ladders and shields on the walls The place is Itakhuli fort at Guwahati in the 1600s, a mud-and-brick fort on a low rise beside the river with a wooden gatehouse. Period: 1667-1671. The light is orange torchlight in deep blue night. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The high-angle descends slowly over the fort. Initially torches move along the walls. A moment later sparks fly. Then the gate swings open. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only night shouts and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A medium shot of an exhausted messenger kneeling with a sealed letter before a high carved throne in an imperial hall The place is a Mughal imperial court hall in the 1660s, with carved sandstone arches, carpets, brass lamps and an empty throne on a platform. Period: 1667-1671. The light is warm lamplight with deep shadows. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the messenger. Initially the messenger bows. A moment later a lamp flickers. Then a curtain stirs. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only echoing hall and silence are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of a vast army column with elephants, horsemen and baggage carts winding across a dusty plain towards a distant river The figure is a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The place is a long dusty road across northern India and Bengal in the 1660s, with an army column of horsemen, elephants and baggage carts. Period: 1667-1671. The light is golden late-afternoon light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pans slowly along the column. Initially dust rises. A moment later banners ripple. Then the elephants plod. The figure stays a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only marching and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. An aerial view of a massive army camp with hundreds of tents, horse lines, elephants and a fleet of boats on the river The place is a Mughal army camp on the Brahmaputra bank in the 1660s, with large tents, horses, war elephants and cannon boats tied along the shore. Period: 1667-1671. The light is warm hazy afternoon light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The aerial glides slowly over the camp. Initially smoke rises from cooking fires. A moment later horses move in lines. Then the river glints. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a great camp murmur are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A medium shot of the commander in a white cotton tunic and red-bordered cloth standing on the riverbank giving orders to officers The figure is a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The place is a long mud and timber embankment on the Brahmaputra bank at Guwahati in the 1660s, with bamboo stakes, baskets of earth and workers carrying soil. Period: 1667-1671. The light is bright morning light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the commander. Initially he points along the river. A moment later officers nod. Then his cloth stirs in the wind. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only river and workers are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A high-angle view of long winding earthen embankments with bamboo stakes beside the river, workers swarming along them The place is a long mud and timber embankment on the Brahmaputra bank at Guwahati in the 1660s, with bamboo stakes, baskets of earth and workers carrying soil. Period: 1667-1671. The light is warm morning light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The high-angle descends slowly over the embankments. Initially workers carry baskets. A moment later soil is piled. Then boats pass in the river. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only digging and shouting are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A top-down view of a hand-drawn clay model of the river, banks and embankments on a table, small wooden boats placed along it The figure is a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The place is a historian's study with old palm-leaf and paper manuscripts, rolled maps, a brass lamp and a wooden desk. Period: 1667-1671. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The top-down moves slowly over the model. Initially a hand moves a small boat. A moment later the lamp flickers. Then a bamboo marker is set down. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room and clay sounds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A close shot of a plain sword lying across a mud embankment at dusk, a bamboo stake and a basket of earth beside it The place is a long mud and timber embankment on the Brahmaputra bank at Guwahati in the 1660s, with bamboo stakes, baskets of earth and workers carrying soil. Period: 1667-1671. The light is low red dusk light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close shot holds close on the sword. Initially dust drifts across the blade. A moment later the light fades. Then a breeze stirs the grass. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and silence are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A medium shot of a historian at a desk closing an old book with a frown, a shelf of manuscripts behind him The place is a historian's study with old palm-leaf and paper manuscripts, rolled maps, a brass lamp and a wooden desk. Period: 1667-1671. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the historian. Initially he closes the book. A moment later he looks up. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of two armies camped on opposite banks of the broad river with campfires and tents glowing at dusk The place is a Mughal army camp on the Brahmaputra bank in the 1660s, with large tents, horses, war elephants and cannon boats tied along the shore. Period: 1667-1671. The light is deep blue dusk with orange fires. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pans slowly across the two banks. Initially campfires flicker. A moment later boats patrol the water. Then mist rises. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only night insects and distant drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A low-angle view of the Rajput commander in a saffron turban on a war elephant looking across the river, banners behind him The figure is a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The place is a Mughal army camp on the Brahmaputra bank in the 1660s, with large tents, horses, war elephants and cannon boats tied along the shore. Period: 1667-1671. The light is hard golden light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The low-angle rises slowly towards the commander. Initially he raises a hand. A moment later the elephant steps. Then banners ripple. The figure stays a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only horns and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of the narrow river before dawn with mist, two silent fleets of boats on opposite sides and a pale light on the water The place is the narrow stretch of the Brahmaputra at Saraighat near Guwahati in 1671, about a kilometre wide, with low wooded hills on both banks and wooden war boats on the water. Period: 1667-1671. The light is cold blue pre-dawn light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds steady on the river. Initially mist drifts. A moment later the boats sit still. Then the light grows. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only silence and water are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A close-up of a calendar-like palm-leaf manuscript page with blank lines of script held by a hand beside a lamp The place is a historian's study with old palm-leaf and paper manuscripts, rolled maps, a brass lamp and a wooden desk. Period: March-April 1671. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close-up holds close on the page. Initially the page trembles. A moment later the lamp flickers. Then a finger rests on a line. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "chapter": "सरायघाट की लड़ाई",
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. An aerial view of a line of wooden boats lashed together across the river as a bridge, soldiers crossing it with shields The place is the narrow stretch of the Brahmaputra at Saraighat near Guwahati in 1671, about a kilometre wide, with low wooded hills on both banks and wooden war boats on the water. Period: March-April 1671. The light is pale morning light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The aerial glides slowly along the boat bridge. Initially soldiers cross. A moment later the boats rock. Then mist drifts under the bridge. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water, footsteps and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of a large column of foot soldiers with long spears and shields marching along a river bank towards a camp The place is Guwahati in the 1600s, a riverside town with low green hills, a wooden fort gatehouse on a rise and thatched bamboo houses by the river. Period: March-April 1671. The light is bright morning light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pans slowly along the column. Initially the column marches. A moment later dust rises. Then banners of plain cloth stir. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only marching feet and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of a river battle with cannon smoke rolling over Mughal boats and small Ahom boats turning back, the bank full of fighting on the left The place is the narrow stretch of the Brahmaputra at Saraighat near Guwahati in 1671, about a kilometre wide, with low wooded hills on both banks and wooden war boats on the water. Period: March-April 1671. The light is flashes of fire in thick smoke. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot shakes gently with each blast. Initially the cannons fire. A moment later smoke rolls over the water. Then the Ahom boats turn back. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only cannon thunder and shouts are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A medium shot of the sick commander seated in a wooden gatehouse looking out at the smoke over the river, an attendant beside him The figure is a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The place is Itakhuli fort at Guwahati in the 1600s, a mud-and-brick fort on a low rise beside the river with a wooden gatehouse. Period: March-April 1671. The light is dim grey light through smoke. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the commander. Initially smoke drifts past the window. A moment later he grips the rail. Then the attendant steps back. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only distant cannon fire are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A low-angle view of six slim wooden war boats rowed fast across the river with the commander standing at the prow of the first The figure is a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The place is the deck of an Ahom wooden war boat on the Brahmaputra, with long oars, bamboo shields, warriors in plain cotton and spears. Period: March-April 1671. The light is bright hard light through smoke. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The low-angle rises slowly towards the prow. Initially the oars pull in rhythm. A moment later spray flies. Then the commander raises his sword. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only oars, water and cannon fire are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A high-angle view of small Ahom boats closing in around larger Mughal boats in a narrow river with smoke and arrows over the water The place is the narrow stretch of the Brahmaputra at Saraighat near Guwahati in 1671, about a kilometre wide, with low wooded hills on both banks and wooden war boats on the water. Period: March-April 1671. The light is grey light with smoke and flashes. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The high-angle descends slowly over the fight. Initially boats close in. A moment later arrows cross the smoke. Then the Mughal boats turn. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only shouts, splashing and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A close shot of a fallen steel cap and a broken oar floating on the river among smoke, ripples spreading around them The place is the narrow stretch of the Brahmaputra at Saraighat near Guwahati in 1671, about a kilometre wide, with low wooded hills on both banks and wooden war boats on the water. Period: March-April 1671. The light is dim grey light through smoke. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close shot holds close on the water. Initially ripples spread. A moment later smoke drifts across. Then the cap turns slowly. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and fading shouts are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of Mughal boats turning back down the river with ragged sails, smoke behind them, and Ahom boats holding the middle of the river The place is the narrow stretch of the Brahmaputra at Saraighat near Guwahati in 1671, about a kilometre wide, with low wooded hills on both banks and wooden war boats on the water. Period: March-April 1671. The light is pale gold light through thinning smoke. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pans slowly across the river. Initially the Mughal boats turn. A moment later smoke thins. Then the Ahom boats hold their line. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and fading drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. An aerial view of a defeated army column retreating along a river towards the west under a pale sky The place is a long dusty road across northern India and Bengal in the 1660s, with an army column of horsemen, elephants and baggage carts. Period: March-April 1671. The light is pale gold evening light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The aerial glides slowly along the retreat. Initially dust rises. A moment later the column moves west. Then birds cross the sky. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and distant drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A silhouette of the Rajput commander on his elephant at the river's edge at sunset looking back at the water as his army moves away The figure is a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The place is a Mughal army camp on the Brahmaputra bank in the 1660s, with large tents, horses, war elephants and cannon boats tied along the shore. Period: March-April 1671. The light is deep orange sunset light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The silhouette holds steady on the silhouette. Initially the elephant turns. A moment later the army moves away. Then the sun sinks. The figure stays a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and fading drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of a quiet riverside house under tall trees at dusk with a single lamp lit in the doorway The place is a quiet grassy memorial mound in Jorhat in Assam, with a low earthen dome and tall trees around it. Period: 1672-1682. The light is soft blue dusk light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pushes in slowly towards the lamp. Initially the lamp flame sways. A moment later leaves fall. Then the dusk deepens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only crickets and wind are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "chapter": "जीत के बाद: लाचित और विरासत",
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A close-up of a white cotton turban cloth folded on a wooden stool beside a lit lamp The place is a quiet grassy memorial mound in Jorhat in Assam, with a low earthen dome and tall trees around it. Period: 1672-1682. The light is warm dim lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close-up holds close on the cloth. Initially the lamp flickers. A moment later the cloth stirs. Then shadows move. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of a quiet grassy earthen mound with tall trees in Jorhat at morning, a simple path leading to it The place is a quiet grassy memorial mound in Jorhat in Assam, with a low earthen dome and tall trees around it. Period: 1672-1682. The light is soft misty morning light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pushes in slowly towards the mound. Initially mist drifts across the grass. A moment later birds land on the mound. Then the light brightens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only morning birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A medium shot of an Ahom officer in plain cotton handing over a bundle of papers to a Mughal officer at a river fort gate The place is Itakhuli fort at Guwahati in the 1600s, a mud-and-brick fort on a low rise beside the river with a wooden gatehouse. Period: 1672-1682. The light is tense grey afternoon light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the handover. Initially the officer hands over the bundle. A moment later the gate creaks. Then a flag stirs. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and a creaking gate are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A close-up of a heavy cloth bag of silver coins spilling a few coins on a wooden table beside a lamp The place is a historian's study with old palm-leaf and paper manuscripts, rolled maps, a brass lamp and a wooden desk. Period: 1672-1682. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close-up holds close on the coins. Initially a coin rolls. A moment later the lamp flickers. Then the bag settles. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of an Ahom army storming a river fort at dawn with boats along the bank and banners of plain cloth The place is Itakhuli fort at Guwahati in the 1600s, a mud-and-brick fort on a low rise beside the river with a wooden gatehouse. Period: 1672-1682. The light is bright dawn light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pushes in slowly towards the fort. Initially the army surges forward. A moment later boats land on the bank. Then smoke rises. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only shouts and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. An aerial view of a calm Brahmaputra river at sunrise with a single wooden boat crossing the golden water The place is the Brahmaputra river in Assam today at sunset, with a wide calm river, sandbars and country boats. Period: 1672-1682. The light is warm golden sunrise light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The aerial rises slowly over the river. Initially the boat glides. A moment later the water shimmers. Then birds cross. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and morning birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A medium shot of a historian at a river's edge unrolling a map across a wooden table with the river behind him The place is the Brahmaputra river in Assam today at sunset, with a wide calm river, sandbars and country boats. Period: today. The light is soft golden light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the map. Initially the map unrolls. A moment later a breeze lifts its edge. Then the river glints. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only river wind are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A top-down view of a clay model of the river with boats, embankments and a bridge of boats arranged together on a table The figure is a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The place is a historian's study with old palm-leaf and paper manuscripts, rolled maps, a brass lamp and a wooden desk. Period: today. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The top-down moves slowly over the model. Initially a hand adjusts a boat. A moment later the lamp flickers. Then a bamboo marker is set. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. An over-the-shoulder view behind a writer at a desk writing a thick book of blank pages, a framed painting of a river battle on the wall The place is a historian's study with old palm-leaf and paper manuscripts, rolled maps, a brass lamp and a wooden desk. Period: today. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The over-the-shoulder holds over his shoulder. Initially his pen moves. A moment later he turns a page. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only pen scratching are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A medium shot of two historians at a table with open books, one gesturing a question, the other thoughtfully listening The place is a historian's study with old palm-leaf and paper manuscripts, rolled maps, a brass lamp and a wooden desk. Period: today. The light is warm lamplight. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The medium shot pushes in slowly on the two. Initially one gestures. A moment later the other nods slowly. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of villagers gathered at dusk around a small lit memorial with oil lamps and marigold garlands near a river The place is a quiet grassy memorial mound in Jorhat in Assam, with a low earthen dome and tall trees around it. Period: today. The light is warm dusk light with lamps. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot pans slowly across the gathering. Initially lamps flicker. A moment later people bow their heads. Then the river glints. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only quiet voices and crickets are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "exit_and_entry"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A close-up of a gold medal with a plain unreadable relief resting on a folded white cloth with a red border The place is a historian's study with old palm-leaf and paper manuscripts, rolled maps, a brass lamp and a wooden desk. Period: today. The light is warm soft light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The close-up holds close on the medal. Initially light slides across the gold. A moment later the cloth stirs. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A wide shot of a lone wooden boat drifting on the Brahmaputra at sunset with sandbars and green hills on the far bank The place is the Brahmaputra river in Assam today at sunset, with a wide calm river, sandbars and country boats. Period: today. The light is warm sunset light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds steady on the river. Initially the boat drifts. A moment later ripples spread. Then the sun sinks. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and evening birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. An aerial view rising over the Brahmaputra and green hills at dusk with the first stars above the water The place is the Brahmaputra river in Assam today at sunset, with a wide calm river, sandbars and country boats. Period: today. The light is deep blue dusk light. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The aerial rises slowly into the sky. Initially the light fades. A moment later stars appear. Then the river darkens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and crickets are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A dense multi-layered epic history collage in widescreen: on the left third a large heroic portrait of the commander from the chest up in a white cotton turban and red-bordered shoulder cloth, looking towards the right, and behind and to the right a fleet of wooden war boats on the broad Brahmaputra, a mud embankment with bamboo stakes, a hill fort gatehouse and cannon smoke under a golden amber and crimson sky. The figure is a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The upper right two-thirds of the sky is kept open and calm, a plain dark sky with nothing in it, reserved for a title. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds almost still on the collage. Initially the clouds drift slowly. A moment later light glints on the stone and metal. Then the flags and water move gently. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a soft wind is heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A dense multi-layered epic history collage in widescreen: on the right third a Rajput commander in a saffron turban on a war elephant from the waist up, and to the left a river with Ahom war boats against large cannon-carrying Mughal boats, smoke and a green hill fort behind under a crimson sky. The figure is a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The upper left two-thirds of the sky is kept open and calm, a plain dark sky with nothing in it, reserved for a title. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds almost still on the collage. Initially the clouds drift slowly. A moment later light glints on the stone and metal. Then the flags and water move gently. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a soft wind is heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10,
+   "transition": "camera_move_bridge"
+  },
+  {
+   "image_prompt": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama. A dense multi-layered epic history collage in widescreen: on the left third a Tai prince with a topknot and a spear from the chest up, looking towards a green river valley, with a long procession of people, horses and two elephants crossing a mountain pass, a wooden royal hall and war boats on the Brahmaputra in golden light. The figure is a Tai prince of about forty with a topknot, a plain dark cotton jacket, a woven shoulder cloth and a long spear. The upper right two-thirds of the sky is kept open and calm, a plain dark sky with nothing in it, reserved for a title. Colours: golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows. Finely detailed digital historical oil painting with an epic illustrated movie-poster feel: crisp architectural detail, rich textures of stone, silk, brass and leaves, realistic faces and hands, dramatic cinematic light and layered depth, period-accurate costume, weapons and buildings only. Every sign, flag, banner, page and inscription in the picture is plain, with blank surfaces. Widescreen landscape composition.",
+   "video_prompt": "The wide shot holds almost still on the collage. Initially the clouds drift slowly. A moment later light glints on the stone and metal. Then the flags and water move gently. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a soft wind is heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+   "seconds": 10
+  }
+ ]
+}

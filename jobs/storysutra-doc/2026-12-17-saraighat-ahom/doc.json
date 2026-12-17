@@ -1,0 +1,2382 @@
+{
+ "slug": "saraighat",
+ "topic": "सरायघाट का युद्ध और अहोम साम्राज्य: लाचित बरफुकन (1228-1682)",
+ "lesson": "A small riverine kingdom stopped a Mughal army at Saraighat in 1671 through geography (a narrow river), embankments, a labour system that could become an army, and timely reinforcements, with Lachit Borphukan as the commander who joined these together; later tradition has added legend to the facts.",
+ "narrator": "hin-advait-male",
+ "privacy": "public",
+ "job_size": 40,
+ "style": "Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama.",
+ "palette": "golden amber sunset, deep crimson, rich historical gold, tropical green, river blue, warm sandstone and dramatic dark shadows",
+ "places": {
+  "river": "The place is the wide Brahmaputra river in Assam in the 1600s, with brown water, sandbanks, low green hills on the far bank and morning mist.",
+  "narrows": "The place is the narrow stretch of the Brahmaputra at Saraighat near Guwahati in 1671, about a kilometre wide, with low wooded hills on both banks and wooden war boats on the water.",
+  "guwahati": "The place is Guwahati in the 1600s, a riverside town with low green hills, a wooden fort gatehouse on a rise and thatched bamboo houses by the river.",
+  "bund": "The place is a long mud and timber embankment on the Brahmaputra bank at Guwahati in the 1660s, with bamboo stakes, baskets of earth and workers carrying soil.",
+  "patkai": "The place is a forested pass in the Patkai hills between Myanmar and Assam in the 1200s, with thick jungle, mist, and a narrow muddy trail.",
+  "paddy": "The place is a rice-growing village in the Brahmaputra valley in the 1500s, with bamboo houses on stilts, green paddy fields, a pond and betel-nut palms.",
+  "capital": "The place is Garhgaon, the Ahom capital in the 1600s, with a large wooden royal hall with a high sloping thatched roof, bamboo fences, and a broad earthen rampart.",
+  "mughalcamp": "The place is a Mughal army camp on the Brahmaputra bank in the 1660s, with large tents, horses, war elephants and cannon boats tied along the shore.",
+  "mughalcourt": "The place is a Mughal imperial court hall in the 1660s, with carved sandstone arches, carpets, brass lamps and an empty throne on a platform.",
+  "road": "The place is a long dusty road across northern India and Bengal in the 1660s, with an army column of horsemen, elephants and baggage carts.",
+  "fort": "The place is Itakhuli fort at Guwahati in the 1600s, a mud-and-brick fort on a low rise beside the river with a wooden gatehouse.",
+  "boats": "The place is the deck of an Ahom wooden war boat on the Brahmaputra, with long oars, bamboo shields, warriors in plain cotton and spears.",
+  "study": "The place is a historian's study with old palm-leaf and paper manuscripts, rolled maps, a brass lamp and a wooden desk.",
+  "memorial": "The place is a quiet grassy memorial mound in Jorhat in Assam, with a low earthen dome and tall trees around it.",
+  "today": "The place is the Brahmaputra river in Assam today at sunset, with a wide calm river, sandbars and country boats."
+ },
+ "characters": [
+  {
+   "id": "lachit",
+   "name": "लाचित बरफुकन (Lachit Borphukan)",
+   "say": "ला-चित बर-फुकन",
+   "tag": "a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side",
+   "basis": "Historically informed reconstruction; no contemporary portrait is used."
+  },
+  {
+   "id": "ramsingh",
+   "name": "राजा राम सिंह (Ram Singh of Amber)",
+   "say": "राम सिंह",
+   "tag": "a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword",
+   "basis": "Artistic reconstruction; no portrait is used."
+  },
+  {
+   "id": "sukapha",
+   "name": "सुकफा (Sukapha)",
+   "say": "सु-क-फा",
+   "tag": "a Tai prince of about forty with a topknot, a plain dark cotton jacket, a woven shoulder cloth and a long spear",
+   "basis": "Artistic reconstruction of a 13th-century Tai prince; no portrait exists."
+  }
+ ],
+ "never_show": [
+  "modern buildings, roads, wires or clothing",
+  "readable lettering, real flags or invented coats of arms",
+  "deity images (rule 36)",
+  "gore: deaths are shown through objects (a fallen steel cap, a lamp, smoke)",
+  "the Mughal emperor's face"
+ ],
+ "pronunciations": [
+  {
+   "word": "Lachit Borphukan",
+   "say": "ला-चित बर-फुकन"
+  },
+  {
+   "word": "Saraighat",
+   "say": "सराई-घाट"
+  },
+  {
+   "word": "Sukapha",
+   "say": "सु-क-फा"
+  },
+  {
+   "word": "Charaideo",
+   "say": "चरा-इदेव"
+  },
+  {
+   "word": "Itakhuli",
+   "say": "इता-खुली"
+  },
+  {
+   "word": "Andharubali",
+   "say": "अँधारु-बली"
+  },
+  {
+   "word": "Ghilajharighat",
+   "say": "घिला-झारी-घाट"
+  },
+  {
+   "word": "Garhgaon",
+   "say": "गढ़-गाँव"
+  }
+ ],
+ "sources": [
+  {
+   "id": "W1",
+   "title": "Ahom kingdom (first ~40,000 characters verbatim, rest as page summary)",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+   "date": "opened 17 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W2",
+   "title": "Sukapha",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Sukapha",
+   "date": "opened 17 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W3",
+   "title": "Ahom-Mughal conflicts (first ~40,000 characters verbatim, rest as page summary)",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Ahom%E2%80%93Mughal_conflicts",
+   "date": "opened 17 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W4",
+   "title": "Battle of Saraighat (first ~40,000 characters verbatim, rest as page summary)",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+   "date": "opened 17 Dec 2026",
+   "opened": true
+  },
+  {
+   "id": "W5",
+   "title": "Lachit Borphukan (first ~40,000 characters verbatim, rest as page summary)",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Lachit_Borphukan",
+   "date": "opened 17 Dec 2026",
+   "opened": true
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Sukapha, a Tai prince, crossed the Patkai range from Mong Mao into the Brahmaputra valley; the Ahom kingdom dates from 1228",
+   "sources": [
+    "W1",
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "high"
+  },
+  {
+   "id": "C2",
+   "text": "He travelled with about 9,000 people, three queens, two sons, a daughter, 300 horses and two elephants",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C3",
+   "text": "He left Mong Mao in 1215, reached Namrup in December 1228 via the Pangsau pass; the journey took about thirteen years",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C4",
+   "text": "Some Tai chronicles say he came from Mong Mit in 1227, not Mong Mao",
+   "sources": [
+    "W2"
+   ],
+   "status": "DISPUTED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C5",
+   "text": "Accounts of Sukapha's life and origins in different chronicles are full of contradictions",
+   "sources": [
+    "W2"
+   ],
+   "status": "DISPUTED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C6",
+   "text": "His intention was to settle on fallow land and farm, not to conquer and raid",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C7",
+   "text": "After decades of moving between settlements he settled at Charaideo in 1253",
+   "sources": [
+    "W1",
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C8",
+   "text": "Charaideo stayed the symbolic centre; later capitals included Charagua, Garhgaon (1540-1707) and Rangpur (from 1707)",
+   "sources": [
+    "W1",
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C9",
+   "text": "Sukapha died in 1268; his kingdom lay between the Brahmaputra, the Disang, the Dikhow and the Naga Hills",
+   "sources": [
+    "W2"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C10",
+   "text": "The kingdom was largely multi-ethnic; Tai Ahom were under 10 percent in the 1872 and 1881 censuses",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C11",
+   "text": "The kingdom was called Mung Dun Shun Kham until 1401, then Asom/Assam",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C12",
+   "text": "The origin of the name Assam from Shan/Shyam is only a possibility",
+   "sources": [
+    "W1"
+   ],
+   "status": "DISPUTED",
+   "confidence": "low"
+  },
+  {
+   "id": "C13",
+   "text": "Pratap Singha ruled 1603-1641; Ahoms allied with the Koch Hajo branch from 1603; it collapsed in 1614; Battle of Samdhara 1616",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C14",
+   "text": "The Mughals extended rule to Bengal in 1576; the Ahom-Mughal wars ran from 1615 to 1682",
+   "sources": [
+    "W1",
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C15",
+   "text": "In 1657, during the Shah Jahan succession war, Jayadhwaj Singha occupied Kamrup",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C16",
+   "text": "In 1662 Aurangzeb sent Mir Jumla; the Mughals occupied Garhgaon",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C17",
+   "text": "The Persian chronicle Fathiya-i-ibriya mentions 32,000 ships of the king of Assam; the figure is only a chronicle's claim",
+   "sources": [
+    "W1"
+   ],
+   "status": "DISPUTED",
+   "confidence": "low"
+  },
+  {
+   "id": "C18",
+   "text": "A Treaty of Ghilajharighat was made in 1663 and the two sides later disputed it",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C19",
+   "text": "Jayadhwaj Singha ruled 1648-1663; Chakradhwaj Singha 1663-1670",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C20",
+   "text": "Under the paik system adult commoner men owed the state labour and military service for months each year",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C21",
+   "text": "The paik system was reorganised in 1608 or 1609 depending on the author",
+   "sources": [
+    "W1"
+   ],
+   "status": "DISPUTED",
+   "confidence": "low"
+  },
+  {
+   "id": "C22",
+   "text": "The Ahoms cleared forest and built embankments",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C23",
+   "text": "Upper Assam before the Ahoms was an alluvial plain full of jungles and marshes",
+   "sources": [
+    "W1"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  },
+  {
+   "id": "C24",
+   "text": "The Ahom army set out for Guwahati around 20 August 1667; the Mughal governor Firoz Khan was unprepared",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C25",
+   "text": "The grand attack on Itakhuli came on the night of 4 November 1667; the fort fell in mid-November and Guwahati was retaken",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C26",
+   "text": "Aurangzeb learned of the losses on 19 December 1667 and commissioned Raja Ram Singh of Amber",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C27",
+   "text": "Ram Singh left Delhi on 27 December 1667 and reached Rangamati in February 1669 with Rashid Khan, the former faujdar of Guwahati",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C28",
+   "text": "Ram Singh's force: 30,000 infantry, 18,000 cavalry, 21 Rajput chiefs, 40 ships; Koch archer numbers conflict between the infobox (15,000) and the text (10,000)",
+   "sources": [
+    "W4"
+   ],
+   "status": "DISPUTED",
+   "confidence": "low"
+  },
+  {
+   "id": "C29",
+   "text": "Lachit was Borphukan, the Ahom viceroy in the west and commander; he set up headquarters at Andharubali and had a complex system of mud embankments built at Guwahati",
+   "sources": [
+    "W4",
+    "W5"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C30",
+   "text": "At Saraighat the Brahmaputra is at its narrowest about 1 km wide",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C31",
+   "text": "By tradition Lachit executed his own uncle; no historical document mentions the incident",
+   "sources": [
+    "W4"
+   ],
+   "status": "LEGEND",
+   "confidence": "medium"
+  },
+  {
+   "id": "C32",
+   "text": "The battle took place in the middle of March 1671; the exact day is not known",
+   "sources": [
+    "W4"
+   ],
+   "status": "DISPUTED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C33",
+   "text": "The Mughals had large boats, some carrying as many as sixteen cannons",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C34",
+   "text": "Lachit and the Ahom admiral were seriously ill; the Nara Hazarika commanded; Lachit watched from the gatehouse of Itakhuli fort",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C35",
+   "text": "At the decisive point Lachit ordered attacks and took six war-boats towards the naval battle",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C36",
+   "text": "The Ahoms spanned the river with an improvised bridge of boats and attacked from front and rear",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C37",
+   "text": "20,000 soldiers under Atan Buragohain from Samdhara were sent by the new king Udayaditya Singha",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C38",
+   "text": "On land the Ahoms under Laluksola Phukan beat the Mughals, but Mughal boats forced the Ahom boats to retreat",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C39",
+   "text": "The Mughal admiral Munnawar Khan was killed by a gunshot from the back",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C40",
+   "text": "The Mughals lost three top-ranking amirs and another 4,000 dead",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C41",
+   "text": "The Mughals were pursued to the Manas river; Ram Singh left Kamrup on 7 April 1671; the Ahoms took Guwahati and ended the years-long siege",
+   "sources": [
+    "W4"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C42",
+   "text": "Lachit died at Kaliabor in April 1672 aged about 49, not from the illness at Saraighat",
+   "sources": [
+    "W4",
+    "W5"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C43",
+   "text": "Sources differ on his burial place: Teok or Holongapar in Jorhat",
+   "sources": [
+    "W5"
+   ],
+   "status": "DISPUTED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C44",
+   "text": "Laluk Sola, his brother and successor, deserted Guwahati for the Mughals in 1679; Gadadhar Singha recovered it at Itakhuli in 1682, ending Mughal control of Kamrup",
+   "sources": [
+    "W4",
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C45",
+   "text": "One account says Laluk handed Guwahati over for four lakh rupees",
+   "sources": [
+    "W3"
+   ],
+   "status": "DISPUTED",
+   "confidence": "low"
+  },
+  {
+   "id": "C46",
+   "text": "The Ahom-Mughal conflicts ran from November 1615 to August 1682 and ended in an Ahom victory",
+   "sources": [
+    "W3"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C47",
+   "text": "By the early 20th century the legend of Barphukan was iconic; Bhuyan's 1947 biography mythologized his exploits",
+   "sources": [
+    "W5"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C48",
+   "text": "Historian Udayaditya Bharali disputes the Hindu framing of Lachit",
+   "sources": [
+    "W5"
+   ],
+   "status": "DISPUTED",
+   "confidence": "low"
+  },
+  {
+   "id": "C49",
+   "text": "24 November began as a local Lachit Divas in a few Upper Assam localities in the early 20th century",
+   "sources": [
+    "W5"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "medium"
+  },
+  {
+   "id": "C50",
+   "text": "The best passing-out cadet of the National Defence Academy receives a Lachit Borphukan gold medal",
+   "sources": [
+    "W5"
+   ],
+   "status": "PARTIALLY VERIFIED",
+   "confidence": "low"
+  }
+ ],
+ "chapters": [
+  {
+   "stage": "THE GREAT MYSTERY",
+   "title": "मार्च 1671: ब्रह्मपुत्र का पानी",
+   "first_scene": "S01"
+  },
+  {
+   "stage": "THE LAND BEFORE THE LEGEND",
+   "title": "ब्रह्मपुत्र की घाटी और सुकफा का सफ़र",
+   "first_scene": "S07"
+  },
+  {
+   "stage": "THE RISE OF POWER",
+   "title": "चराइदेव से गढ़गाँव तक",
+   "first_scene": "S17"
+  },
+  {
+   "stage": "THE ARRIVAL OF NEW POWERS",
+   "title": "मुग़लों से टकराव",
+   "first_scene": "S26"
+  },
+  {
+   "stage": "THE GOLDEN AGE AND TRANSFORMATION",
+   "title": "वह तंत्र जिसने राज्य को टिकाए रखा",
+   "first_scene": "S34"
+  },
+  {
+   "stage": "THE CONFLICT",
+   "title": "गुवाहाटी की घेराबंदी",
+   "first_scene": "S41"
+  },
+  {
+   "stage": "THE HISTORICAL CLIMAX",
+   "title": "सरायघाट की लड़ाई",
+   "first_scene": "S54"
+  },
+  {
+   "stage": "THE LEGACY",
+   "title": "जीत के बाद: लाचित और विरासत",
+   "first_scene": "S65"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "period": "March 1671",
+   "line": "मार्च 1671। गुवाहाटी के पास ब्रह्मपुत्र सबसे तंग हो जाती है, बस एक किलोमीटर चौड़ी। इसी पानी में मुग़ल और अहोम नावें अब आमने-सामने हैं।",
+   "claims": [
+    "C30",
+    "C32"
+   ],
+   "shot": "A wide shot",
+   "subject": "of dozens of wooden war boats facing each other across a narrow brown river at dawn, oars raised, smoke from cannons drifting over the water",
+   "place": "narrows",
+   "light": "cold grey dawn light with a pale gold edge",
+   "camera": "pushes in slowly over the water",
+   "motion": [
+    "mist drifts across the river",
+    "oars lift and fall",
+    "the boats edge closer"
+   ],
+   "ambience": "water, drums and distant shouts",
+   "characters": [],
+   "label": "मार्च 1671, सरायघाट",
+   "framing": "disputed"
+  },
+  {
+   "id": "S02",
+   "period": "March 1671",
+   "line": "मुग़ल नावों पर तोपें लदी हैं, कुछ पर पूरी सोलह-सोलह। सामने अहोम नावें छोटी हैं, और उनका सेनापति बीमारी से बिस्तर पर पड़ा है।",
+   "claims": [
+    "C33",
+    "C34"
+   ],
+   "shot": "A low-angle",
+   "subject": "of a large Mughal war boat with rows of cannons along its side and soldiers in steel caps on the deck, seen from the water",
+   "place": "narrows",
+   "light": "hard white morning light",
+   "camera": "rises slowly along the hull",
+   "motion": [
+    "a cannon crew turns a barrel",
+    "smoke curls from a slow-match",
+    "the boat rocks on the water"
+   ],
+   "ambience": "creaking timber and water",
+   "characters": []
+  },
+  {
+   "id": "S03",
+   "period": "March 1671",
+   "line": "उस सेनापति का नाम था लाचित बरफुकन। और इसी दिन, बीमारी में भी, उसने अपनी छह नावें लेकर पानी में उतरने का फ़ैसला किया।",
+   "claims": [
+    "C34",
+    "C35"
+   ],
+   "shot": "A close shot",
+   "subject": "of a sick commander in a white cotton tunic gripping the wooden frame of a gatehouse window, looking out at the river",
+   "place": "fort",
+   "light": "dim grey light through a wooden lattice",
+   "camera": "holds close on his face",
+   "motion": [
+    "he draws a slow breath",
+    "his hand tightens on the wood",
+    "he steps away from the window"
+   ],
+   "ambience": "wind and distant drums",
+   "characters": [
+    "lachit"
+   ]
+  },
+  {
+   "id": "S04",
+   "period": "March 1671",
+   "line": "एक तरफ़ भारत का सबसे ताक़तवर साम्राज्य था, दूसरी तरफ़ ब्रह्मपुत्र के किनारे बसा एक राज्य। और नतीजा वह निकला, जिसकी उम्मीद शायद ही किसी को थी।",
+   "claims": [
+    "C41"
+   ],
+   "shot": "An aerial",
+   "subject": "view over the broad Brahmaputra river at sunrise with two fleets of tiny boats on the water, green hills on both banks",
+   "place": "river",
+   "light": "low golden sunrise light",
+   "camera": "glides slowly over the river",
+   "motion": [
+    "mist lifts from the water",
+    "the boats drift on the current",
+    "a flock of birds crosses"
+   ],
+   "ambience": "wind, water and far-off drums",
+   "characters": []
+  },
+  {
+   "id": "S05",
+   "period": "March 1671",
+   "line": "सवाल यह है कि एक बीमार सेनापति और छोटी नावों के सहारे अहोम राज्य ने इतनी बड़ी मुग़ल सेना को कैसे रोक लिया? और यह राज्य आख़िर था कौन?",
+   "claims": [
+    "C46"
+   ],
+   "shot": "A profile",
+   "subject": "of a thoughtful narrator-historian in a plain cotton shirt standing at a river's edge looking over the water at dawn",
+   "place": "today",
+   "light": "soft pink morning light",
+   "camera": "holds steady on the profile",
+   "motion": [
+    "wind lifts his collar",
+    "the river glints",
+    "he turns his head slowly"
+   ],
+   "ambience": "river wind and distant birds",
+   "characters": []
+  },
+  {
+   "id": "S06",
+   "period": "March 1671",
+   "line": "इसका जवाब सिर्फ़ एक लड़ाई में नहीं, बल्कि साढ़े चार सौ साल पुरानी कहानी में छिपा है, जो 1228 में पहाड़ी दर्रों से शुरू होती है।",
+   "claims": [
+    "C1"
+   ],
+   "shot": "A top-down",
+   "subject": "view of an old hand-painted parchment map of Assam without lettering, a winding blue river and small painted hills",
+   "place": "study",
+   "light": "warm lamplight from the upper left",
+   "camera": "moves slowly across the map",
+   "motion": [
+    "lamplight flickers across the parchment",
+    "the river line seems to glow",
+    "a hand rests on the edge"
+   ],
+   "ambience": "a quiet room and paper rustling",
+   "characters": []
+  },
+  {
+   "id": "S07",
+   "period": "the Brahmaputra valley",
+   "line": "असम की घाटी को बीच से ब्रह्मपुत्र नदी काटती है। बरसात में यह फैल जाती है, और इसके किनारे की ज़मीन जंगल और दलदल से भरी थी।",
+   "claims": [
+    "C23"
+   ],
+   "shot": "An aerial",
+   "subject": "view of the huge Brahmaputra winding through a green valley of jungle and marsh with distant blue hills",
+   "place": "river",
+   "light": "soft golden afternoon light",
+   "camera": "glides slowly along the river",
+   "motion": [
+    "clouds move over the valley",
+    "the river shimmers",
+    "birds lift from the marsh"
+   ],
+   "ambience": "flowing water and tropical birds",
+   "characters": [],
+   "label": "घाटी, नदी, दलदल"
+  },
+  {
+   "id": "S08",
+   "period": "the Brahmaputra valley",
+   "line": "इस घाटी में सड़कें कम थीं, और आने-जाने का सबसे बड़ा रास्ता नदी ही थी। इसीलिए इस इलाक़े की कहानी में नावें हमेशा बड़ी भूमिका निभाती रहीं।",
+   "claims": [
+    "C23"
+   ],
+   "shot": "A medium shot",
+   "subject": "of fishermen pushing a long wooden boat off a muddy bank into the river, tall grass and palms behind them",
+   "place": "river",
+   "light": "warm early light",
+   "camera": "holds steady on the boat",
+   "motion": [
+    "the boat slides into the water",
+    "ripples spread",
+    "a fisherman raises a pole"
+   ],
+   "ambience": "water and reeds",
+   "characters": []
+  },
+  {
+   "id": "S09",
+   "period": "1215-1253",
+   "line": "अब चलते हैं सन 1215 में। दूर पूरब में मोंग माओ नाम का इलाक़ा है, जहाँ से सुकफा नाम का एक ताई राजकुमार अपने लोगों के साथ निकल पड़ा।",
+   "claims": [
+    "C3"
+   ],
+   "shot": "A silhouette",
+   "subject": "of a long line of travellers with horses and two elephants walking along a mountain ridge against a misty sunrise",
+   "place": "patkai",
+   "light": "bright sunrise light behind them",
+   "camera": "follows the line slowly",
+   "motion": [
+    "the line winds forward",
+    "mist rolls through the valley",
+    "an elephant swings its trunk"
+   ],
+   "ambience": "wind and footsteps",
+   "characters": [],
+   "label": "सुकफा का सफ़र, 1215"
+  },
+  {
+   "id": "S10",
+   "period": "1215-1253",
+   "line": "उसके साथ करीब नौ हज़ार लोग थे, तीन रानियाँ, बच्चे, तीन सौ घोड़े और दो हाथी। यह किसी हमले की फ़ौज नहीं, बल्कि बसने निकला काफ़िला था।",
+   "claims": [
+    "C2",
+    "C6"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a large procession of families with bundles, horses and two elephants crossing a stream in a forest clearing",
+   "place": "patkai",
+   "light": "green filtered forest light",
+   "camera": "pans slowly along the procession",
+   "motion": [
+    "people wade through the stream",
+    "horses shake water off",
+    "an elephant steps forward"
+   ],
+   "ambience": "jungle sounds and splashing",
+   "characters": [
+    "sukapha"
+   ]
+  },
+  {
+   "id": "S11",
+   "period": "1215-1253",
+   "line": "वे घने जंगलों और ऊँचे पहाड़ों से होकर गुज़रे, और पटकाई की पहाड़ियाँ पार करके दिसंबर 1228 में असम की धरती पर नामरूप पहुँचे।",
+   "claims": [
+    "C3"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of the prince at the top of a steep forest path looking down at a green river valley below the pass",
+   "place": "patkai",
+   "light": "cool misty morning light",
+   "camera": "rises slowly beside the prince",
+   "motion": [
+    "mist moves through the trees",
+    "the prince lifts his spear",
+    "the valley brightens"
+   ],
+   "ambience": "wind in the trees",
+   "characters": [
+    "sukapha"
+   ]
+  },
+  {
+   "id": "S12",
+   "period": "1215-1253",
+   "line": "इस सफ़र में लगभग तेरह साल लगे। इतिहासकार इसी साल, 1228 को, अहोम राज्य की नींव का साल मानते हैं।",
+   "claims": [
+    "C1",
+    "C3"
+   ],
+   "shot": "A close-up",
+   "subject": "of a muddy footprint filling with water on the bank of a river at dawn, a travel-worn sandal beside it",
+   "place": "paddy",
+   "light": "soft sunrise light",
+   "camera": "holds close on the footprint",
+   "motion": [
+    "water seeps into the print",
+    "a leaf floats by",
+    "the light warms"
+   ],
+   "ambience": "quiet water and birds",
+   "characters": []
+  },
+  {
+   "id": "S13",
+   "period": "1215-1253",
+   "line": "पर यह कहानी हर जगह एक जैसी नहीं मिलती। कुछ ताई वृत्तांत कहते हैं कि वह मोंग माओ से नहीं, बल्कि मोंग मित से 1227 में निकला था।",
+   "claims": [
+    "C4"
+   ],
+   "shot": "A top-down",
+   "subject": "view of two old paper manuscripts lying side by side on a wooden desk, each with blank lines of script, a brass lamp between them",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "moves slowly between the manuscripts",
+   "motion": [
+    "a page edge lifts in a breeze",
+    "the lamplight flickers",
+    "a hand points at one page"
+   ],
+   "ambience": "a quiet room",
+   "characters": [],
+   "label": "विवादित: मोंग माओ या मोंग मित?",
+   "framing": "disputed"
+  },
+  {
+   "id": "S14",
+   "period": "1215-1253",
+   "line": "सुकफा के जन्म और परिवार के बारे में अलग-अलग ग्रंथ अलग बातें कहते हैं। इतिहासकारों ने इनमें से एक सुसंगत तस्वीर बनाने की कोशिश की है।",
+   "claims": [
+    "C5"
+   ],
+   "shot": "A medium shot",
+   "subject": "of a historian at a desk comparing two old manuscripts with a magnifying glass, shelves of books behind him",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "pushes in slowly on the desk",
+   "motion": [
+    "he lifts the magnifying glass",
+    "a page turns",
+    "the lamp flickers"
+   ],
+   "ambience": "a quiet room and pen scratching",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S15",
+   "period": "1215-1253",
+   "line": "सुकफा ने तलवार से राज्य छीनने का रास्ता नहीं चुना। उसका इरादा था कि वह खाली पड़ी ज़मीन पर हमेशा के लिए बसे और खेती करे।",
+   "claims": [
+    "C6"
+   ],
+   "shot": "A medium shot",
+   "subject": "of the prince kneeling to press a handful of dark soil in his palm at the edge of a green clearing, people planting behind him",
+   "place": "paddy",
+   "light": "soft golden afternoon light",
+   "camera": "pushes in slowly on the prince",
+   "motion": [
+    "the soil falls from his hand",
+    "people bend to plant",
+    "a breeze moves the grass"
+   ],
+   "ambience": "wind and birds",
+   "characters": [
+    "sukapha"
+   ]
+  },
+  {
+   "id": "S16",
+   "period": "1215-1253",
+   "line": "कुछ दशकों तक वह जगह-जगह बस्तियाँ बसाते घूमता रहा। आख़िर 1253 में वह चराइदेव में टिका, और यहीं से एक लंबा सफ़र शुरू हुआ।",
+   "claims": [
+    "C7"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a new settlement of bamboo and thatch houses on a green rise with low blue hills behind, smoke from cooking fires",
+   "place": "paddy",
+   "light": "golden evening light",
+   "camera": "pans slowly across the settlement",
+   "motion": [
+    "smoke rises from the roofs",
+    "people carry water",
+    "evening birds fly home"
+   ],
+   "ambience": "evening birds and village sounds",
+   "characters": [],
+   "label": "चराइदेव, 1253"
+  },
+  {
+   "id": "S17",
+   "period": "1253-1614",
+   "line": "चराइदेव राजधानी नहीं रही, पर यह अहोम राजाओं के लिए हमेशा खास रहा। राजधानी बदलती रही, लेकिन चराइदेव अहोम सत्ता का प्रतीकात्मक केंद्र बना रहा।",
+   "claims": [
+    "C8"
+   ],
+   "shot": "An aerial",
+   "subject": "view of a quiet green hill with tall trees and low earthen mounds in a clearing beside paddy fields",
+   "place": "capital",
+   "light": "soft misty morning light",
+   "camera": "drifts slowly over the hill",
+   "motion": [
+    "mist lifts from the trees",
+    "birds circle",
+    "the light spreads over the fields"
+   ],
+   "ambience": "morning birds and wind",
+   "characters": []
+  },
+  {
+   "id": "S18",
+   "period": "1253-1614",
+   "line": "सन 1268 में सुकफा का निधन हुआ। तब तक उनका राज्य ब्रह्मपुत्र, दिसांग और दिखौ नदियों और नागा पहाड़ियों के बीच के इलाक़े में फैल चुका था।",
+   "claims": [
+    "C9"
+   ],
+   "shot": "A top-down",
+   "subject": "view of an old hand-painted map of Upper Assam without lettering, three blue rivers and a small painted hill range, a brass compass on it",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "moves slowly across the map",
+   "motion": [
+    "lamplight flickers",
+    "the rivers seem to glow",
+    "a hand traces a border"
+   ],
+   "ambience": "a quiet room",
+   "characters": []
+  },
+  {
+   "id": "S19",
+   "period": "1253-1614",
+   "line": "आगे की सदियों में राजधानी कई बार बदली। चराइदेव के बाद चरागुआ, फिर 1540 से गढ़गाँव, और 1707 से रंगपुर।",
+   "claims": [
+    "C8"
+   ],
+   "shot": "A medium shot",
+   "subject": "of a royal caravan of carts, elephants and officials in plain cotton leaving a wooden town at sunrise",
+   "place": "capital",
+   "light": "golden sunrise light",
+   "camera": "follows the caravan slowly",
+   "motion": [
+    "the carts roll out",
+    "an elephant plods ahead",
+    "dust rises on the road"
+   ],
+   "ambience": "carts and morning birds",
+   "characters": []
+  },
+  {
+   "id": "S20",
+   "period": "1253-1614",
+   "line": "ये लोग बाहर से आए थे, पर उन्होंने स्थानीय लोगों को अपने साथ जोड़ा। इसीलिए यह राज्य बहुजातीय बना, और उन्नीसवीं सदी की जनगणनाओं में ताई अहोम दस प्रतिशत से कम थे।",
+   "claims": [
+    "C10"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a busy riverside market with people in different cotton dress, bamboo baskets, fish, rice and cloth, a wooden jetty behind",
+   "place": "paddy",
+   "light": "warm afternoon light",
+   "camera": "pans slowly along the market",
+   "motion": [
+    "traders bargain",
+    "a boat unloads sacks",
+    "children run past"
+   ],
+   "ambience": "a bustling market",
+   "characters": []
+  },
+  {
+   "id": "S21",
+   "period": "1253-1614",
+   "line": "राज्य का नाम भी बदला। पहले अहोम इसे मुंग दुन शुन खाम कहते थे, और 1401 के बाद यह असम कहलाने लगा।",
+   "claims": [
+    "C11"
+   ],
+   "shot": "A close-up",
+   "subject": "of a hand writing on a palm-leaf manuscript with a bamboo pen, blank unreadable strokes, a clay inkpot beside",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "holds close on the hand",
+   "motion": [
+    "the pen moves",
+    "the lamp flickers",
+    "a leaf turns"
+   ],
+   "ambience": "a pen scratching",
+   "characters": []
+  },
+  {
+   "id": "S22",
+   "period": "1253-1614",
+   "line": "असम नाम कहाँ से आया, इस पर पक्का जवाब नहीं है। कुछ विद्वान इसे शान या स्याम शब्द से जोड़ते हैं, पर यह सिर्फ़ एक संभावना है।",
+   "claims": [
+    "C12"
+   ],
+   "shot": "A medium shot",
+   "subject": "of two scholars bent over an old map in a lamp-lit room, one pointing, the other shaking his head",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "pushes in slowly on the scholars",
+   "motion": [
+    "one scholar points at the map",
+    "the other shakes his head",
+    "the lamp flickers"
+   ],
+   "ambience": "a quiet room",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S23",
+   "period": "1253-1614",
+   "line": "सत्रहवीं सदी की शुरुआत में राजा प्रताप सिंह का दौर आया। वे 1603 से 1641 तक राजा रहे, और अहोम राज्य अब पश्चिम की ओर देखने लगा।",
+   "claims": [
+    "C13"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of a king in a white cotton robe and red-bordered shoulder cloth seated on a carved wooden throne in a high thatched hall",
+   "place": "capital",
+   "light": "warm lamplight and a shaft of daylight",
+   "camera": "rises slowly towards the throne",
+   "motion": [
+    "a courtier bows",
+    "a lamp flame sways",
+    "daylight slides across the floor"
+   ],
+   "ambience": "a quiet hall",
+   "characters": [],
+   "label": "राजा प्रताप सिंह, 1603-1641"
+  },
+  {
+   "id": "S24",
+   "period": "1253-1614",
+   "line": "पश्चिम में कोच राज्य बँट चुका था। 1603 से अहोमों ने कोच हाजो शाखा से गठबंधन किया, पर 1614 में उस शाखा की ताक़त ढह गई।",
+   "claims": [
+    "C13"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a green river plain to the west with a ruined wooden fort and soldiers riding away along the bank at dusk",
+   "place": "guwahati",
+   "light": "red-orange dusk light",
+   "camera": "pans slowly across the plain",
+   "motion": [
+    "soldiers ride away",
+    "smoke drifts over the fort",
+    "the sky darkens"
+   ],
+   "ambience": "hooves and wind",
+   "characters": []
+  },
+  {
+   "id": "S25",
+   "period": "1253-1614",
+   "line": "और अब इसी कमज़ोर पड़ी ज़मीन के पास एक नया और ताक़तवर पड़ोसी आ पहुँचा था। उसकी सीमा बंगाल तक आ चुकी थी: मुग़ल साम्राज्य।",
+   "claims": [
+    "C14"
+   ],
+   "shot": "An aerial",
+   "subject": "view of a vast Mughal army with elephants, cavalry and tents spread along a river plain towards a distant green hill",
+   "place": "mughalcamp",
+   "light": "hard late-afternoon light",
+   "camera": "glides slowly over the camp",
+   "motion": [
+    "banners ripple",
+    "dust rises from the cavalry",
+    "an elephant column moves"
+   ],
+   "ambience": "a great army murmur and drums",
+   "characters": [],
+   "label": "मुग़ल सीमा, 1576"
+  },
+  {
+   "id": "S26",
+   "period": "1576-1667",
+   "line": "1576 में मुग़ल बंगाल तक पहुँच चुके थे। और 1615 से अहोमों और मुग़लों के बीच टकराव का लंबा सिलसिला शुरू हुआ, जो 1682 तक चला।",
+   "claims": [
+    "C14"
+   ],
+   "shot": "A close shot",
+   "subject": "of a heavy iron cannon on a wooden carriage beside the river bank, soldiers loading it, smoke from a slow-match",
+   "place": "mughalcamp",
+   "light": "dim golden light",
+   "camera": "holds close on the cannon",
+   "motion": [
+    "a soldier rams powder",
+    "smoke curls up",
+    "the river glints behind"
+   ],
+   "ambience": "river and clanking metal",
+   "characters": []
+  },
+  {
+   "id": "S27",
+   "period": "1576-1667",
+   "line": "1616 में समधारा में दोनों की भिड़ंत हुई। उसके बाद कभी नावों से, कभी किलों के घेरे से, यह जंग दशकों तक किसी न किसी रूप में चलती रही।",
+   "claims": [
+    "C13",
+    "C14"
+   ],
+   "shot": "A wide shot",
+   "subject": "of wooden war boats clashing on a broad river near a fort, arrows and smoke over the water",
+   "place": "river",
+   "light": "hazy afternoon light",
+   "camera": "pans slowly across the clash",
+   "motion": [
+    "boats collide",
+    "smoke drifts over the water",
+    "arrows arc across the sky"
+   ],
+   "ambience": "shouts, drums and splashing",
+   "characters": []
+  },
+  {
+   "id": "S28",
+   "period": "1576-1667",
+   "line": "1657 में जब दिल्ली में शाहजहाँ के बेटों के बीच गद्दी की लड़ाई छिड़ी, तब राजा जयध्वज सिंह ने मौक़ा देखकर कामरूप पर क़ब्ज़ा कर लिया।",
+   "claims": [
+    "C15"
+   ],
+   "shot": "A medium shot",
+   "subject": "of a king in white cotton and a red-bordered cloth studying a map with his commanders in a thatched war hall",
+   "place": "capital",
+   "light": "warm lamplight",
+   "camera": "pushes in slowly on the map",
+   "motion": [
+    "a commander points to the west",
+    "the lamp flickers",
+    "the king nods"
+   ],
+   "ambience": "a quiet hall",
+   "characters": [],
+   "label": "1657: कामरूप पर क़ब्ज़ा"
+  },
+  {
+   "id": "S29",
+   "period": "1576-1667",
+   "line": "1662 में औरंगज़ेब ने मीर जुमला को असम पर चढ़ाई के लिए भेजा। मुग़ल सेना आगे बढ़ी और अहोम राजधानी गढ़गाँव पर क़ब्ज़ा कर लिया।",
+   "claims": [
+    "C16"
+   ],
+   "shot": "A high-angle",
+   "subject": "view of a Mughal army column marching across a green plain towards a wooden capital town with thatched roofs",
+   "place": "road",
+   "light": "bright afternoon light",
+   "camera": "descends slowly over the column",
+   "motion": [
+    "banners ripple",
+    "dust rises",
+    "the town's smoke thins"
+   ],
+   "ambience": "marching feet and drums",
+   "characters": [],
+   "label": "1662: मीर जुमला"
+  },
+  {
+   "id": "S30",
+   "period": "1576-1667",
+   "line": "उस दौर के फ़ारसी ग्रंथ फ़तहिया-ए-इब्रिया में लिखा है कि असम के राजा के पास बत्तीस हज़ार नावें थीं। यह एक वृत्तांत का दावा भर है, पक्की गिनती नहीं।",
+   "claims": [
+    "C17"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a river crowded to the horizon with hundreds of small wooden boats under a hazy sky",
+   "place": "river",
+   "light": "hazy golden light",
+   "camera": "pans slowly along the boats",
+   "motion": [
+    "the boats rock",
+    "smoke drifts",
+    "birds cross the sky"
+   ],
+   "ambience": "water and distant calls",
+   "characters": [],
+   "label": "विवादित आँकड़ा",
+   "framing": "disputed"
+  },
+  {
+   "id": "S31",
+   "period": "1576-1667",
+   "line": "1663 में घिलाझारीघाट की संधि हुई। पर आगे चलकर दोनों पक्षों के बीच इस संधि को लेकर भी विवाद चलता रहा।",
+   "claims": [
+    "C18"
+   ],
+   "shot": "An over-the-shoulder",
+   "subject": "view behind a scribe at a low desk writing a treaty with two officials in different dress watching",
+   "place": "mughalcourt",
+   "light": "warm lamplight",
+   "camera": "holds over the scribe's shoulder",
+   "motion": [
+    "his pen moves",
+    "an official nods",
+    "the lamp flickers"
+   ],
+   "ambience": "a quiet room",
+   "characters": [],
+   "label": "1663: घिलाझारीघाट की संधि"
+  },
+  {
+   "id": "S32",
+   "period": "1576-1667",
+   "line": "उसी साल राजा जयध्वज सिंह का निधन हुआ, और गद्दी चक्रध्वज सिंह को मिली, जो 1670 तक राजा रहे।",
+   "claims": [
+    "C19"
+   ],
+   "shot": "A close-up",
+   "subject": "of a lit brass lamp beside an empty carved wooden royal seat in a dim thatched hall",
+   "place": "capital",
+   "light": "dim amber lamplight",
+   "camera": "pushes in slowly on the lamp",
+   "motion": [
+    "the flame sways",
+    "shadows move on the seat",
+    "smoke drifts upward"
+   ],
+   "ambience": "a still hall",
+   "characters": []
+  },
+  {
+   "id": "S33",
+   "period": "1576-1667",
+   "line": "1667 आते-आते गुवाहाटी मुग़लों के हाथ में थी। पर अहोम उसे वापस लेने का मन बना चुके थे, और अब उनके पास एक नई ताक़त भी थी।",
+   "claims": [
+    "C25"
+   ],
+   "shot": "A wide shot",
+   "subject": "of the town of Guwahati with a Mughal-held fort on a rise above the river and Ahom boats gathering quietly on the far bank",
+   "place": "guwahati",
+   "light": "tense grey dusk light",
+   "camera": "pushes in slowly across the river",
+   "motion": [
+    "boats gather on the far bank",
+    "a flag stirs on the fort",
+    "the dusk deepens"
+   ],
+   "ambience": "river and distant drums",
+   "characters": []
+  },
+  {
+   "id": "S34",
+   "period": "1608-1667",
+   "line": "एक छोटी आबादी वाला राज्य बार-बार इतनी बड़ी सेनाएँ कैसे झेलता रहा? इसका जवाब राज्य की अपनी खास व्यवस्था में था, जिसे पाइक प्रथा कहते हैं।",
+   "claims": [
+    "C20"
+   ],
+   "shot": "A medium shot",
+   "subject": "of villagers gathering in a courtyard before an officer who counts them with a bamboo tally stick",
+   "place": "paddy",
+   "light": "warm morning light",
+   "camera": "pushes in slowly on the officer",
+   "motion": [
+    "the officer lifts the tally stick",
+    "villagers line up",
+    "a child watches"
+   ],
+   "ambience": "village murmur",
+   "characters": [],
+   "label": "पाइक प्रथा"
+  },
+  {
+   "id": "S35",
+   "period": "1608-1667",
+   "line": "पाइक प्रथा में हर वयस्क पुरुष को साल में कुछ महीने राज्य की सेवा देनी होती थी, कभी सिपाही बनकर, कभी नाव या बाँध बनाने वाला मज़दूर बनकर।",
+   "claims": [
+    "C20"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a long line of men with baskets of earth and spades building an embankment while others carve a long boat on the bank",
+   "place": "bund",
+   "light": "warm afternoon light",
+   "camera": "pans slowly along the working line",
+   "motion": [
+    "workers pass baskets of earth",
+    "chisels strike timber",
+    "the river glints"
+   ],
+   "ambience": "digging, chisels and chanting",
+   "characters": []
+  },
+  {
+   "id": "S36",
+   "period": "1608-1667",
+   "line": "इन लोगों को समूहों में बाँटा जाता था, और हर समूह पर एक अफ़सर होता था। यानी ज़रूरत पड़ने पर पूरा राज्य सेना में बदल सकता था।",
+   "claims": [
+    "C20"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of an officer in a white turban lifting a bamboo staff before ranks of men in plain cotton with spears and shields",
+   "place": "capital",
+   "light": "bright morning light",
+   "camera": "rises slowly towards the officer",
+   "motion": [
+    "the officer raises the staff",
+    "the ranks stand straight",
+    "a banner of plain cloth stirs"
+   ],
+   "ambience": "a drum and marching feet",
+   "characters": []
+  },
+  {
+   "id": "S37",
+   "period": "1608-1667",
+   "line": "यह व्यवस्था 1608 के आसपास नए सिरे से संगठित की गई। हालाँकि इतिहासकारों के बीच साल को लेकर फ़र्क़ है: कोई 1608 कहता है, कोई 1609।",
+   "claims": [
+    "C21"
+   ],
+   "shot": "A top-down",
+   "subject": "view of a wooden desk with two stacked palm-leaf manuscripts and a bamboo pen, a brass lamp between them",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "moves slowly over the manuscripts",
+   "motion": [
+    "a page edge lifts",
+    "the lamp flickers",
+    "a hand reaches in"
+   ],
+   "ambience": "a quiet room",
+   "characters": [],
+   "label": "विवादित साल: 1608 या 1609",
+   "framing": "disputed"
+  },
+  {
+   "id": "S38",
+   "period": "1608-1667",
+   "line": "यहाँ के लोग नदी के आदमी थे। जंगल साफ़ करके खेत बनाना और बाढ़ रोकने के लिए बाँध बनाना, यह उनकी ज़िंदगी का हिस्सा था।",
+   "claims": [
+    "C22"
+   ],
+   "shot": "A wide shot",
+   "subject": "of workers clearing jungle with axes beside a new rice field and a long earthen bund along a river",
+   "place": "paddy",
+   "light": "soft golden afternoon light",
+   "camera": "pans slowly across the field",
+   "motion": [
+    "an axe falls",
+    "a tree sways",
+    "workers carry soil on their heads"
+   ],
+   "ambience": "axes and birds",
+   "characters": []
+  },
+  {
+   "id": "S39",
+   "period": "1608-1667",
+   "line": "मिट्टी के बाँध बनाने का यही हुनर क्या आगे चलकर जंग में काम आने वाला था? इस सवाल का जवाब हमें गुवाहाटी की घेराबंदी में मिलेगा।",
+   "claims": [
+    "C22"
+   ],
+   "shot": "An extreme close-up",
+   "subject": "of calloused hands pressing wet mud into a bamboo-stake embankment, the river behind them",
+   "place": "bund",
+   "light": "soft golden light",
+   "camera": "holds close on the hands",
+   "motion": [
+    "the hands press the mud",
+    "water drips",
+    "the river moves behind"
+   ],
+   "ambience": "water and digging",
+   "characters": []
+  },
+  {
+   "id": "S40",
+   "period": "1608-1667",
+   "line": "और फिर 1667 में अहोम सेना ने एक ऐसा क़दम उठाया, जिसने दिल्ली के मुग़ल दरबार तक को हिला दिया।",
+   "claims": [
+    "C24"
+   ],
+   "shot": "A silhouette",
+   "subject": "of an Ahom army column with long spears and shields marching along a river bank against a red dawn sky",
+   "place": "guwahati",
+   "light": "deep red dawn light",
+   "camera": "follows the column slowly",
+   "motion": [
+    "the column marches",
+    "mist rises",
+    "the sun climbs"
+   ],
+   "ambience": "marching feet and drums",
+   "characters": []
+  },
+  {
+   "id": "S41",
+   "period": "1667-1671",
+   "line": "अगस्त 1667 के आसपास अहोम सेना राजधानी से निकली। गुवाहाटी का मुग़ल फ़ौजदार फ़ीरोज़ ख़ान इस हमले के लिए तैयार नहीं था।",
+   "claims": [
+    "C24"
+   ],
+   "shot": "A wide shot",
+   "subject": "of an Ahom army and boats moving down a river towards a distant fort in the early morning haze",
+   "place": "river",
+   "light": "pale morning light",
+   "camera": "glides slowly along the river",
+   "motion": [
+    "boats move forward",
+    "oars dip",
+    "mist drifts"
+   ],
+   "ambience": "water and oars",
+   "characters": [],
+   "label": "अगस्त 1667"
+  },
+  {
+   "id": "S42",
+   "period": "1667-1671",
+   "line": "4 नवंबर 1667 की रात इतुखुली क़िले पर बड़ा हमला हुआ। नवंबर के बीच तक क़िला गिर गया, और गुवाहाटी फिर अहोमों के हाथ में आ गई।",
+   "claims": [
+    "C25"
+   ],
+   "shot": "A high-angle",
+   "subject": "view of a night attack on a brick-and-mud fort beside a river with torches, ladders and shields on the walls",
+   "place": "fort",
+   "light": "orange torchlight in deep blue night",
+   "camera": "descends slowly over the fort",
+   "motion": [
+    "torches move along the walls",
+    "sparks fly",
+    "the gate swings open"
+   ],
+   "ambience": "night shouts and drums",
+   "characters": [],
+   "label": "इतुखुली का पतन, 1667"
+  },
+  {
+   "id": "S43",
+   "period": "1667-1671",
+   "line": "19 दिसंबर 1667 को औरंगज़ेब को इस हार की ख़बर मिली। उसने आमेर के राजा राम सिंह को गुवाहाटी वापस लेने का ज़िम्मा सौंपा।",
+   "claims": [
+    "C26"
+   ],
+   "shot": "A medium shot",
+   "subject": "of an exhausted messenger kneeling with a sealed letter before a high carved throne in an imperial hall",
+   "place": "mughalcourt",
+   "light": "warm lamplight with deep shadows",
+   "camera": "pushes in slowly on the messenger",
+   "motion": [
+    "the messenger bows",
+    "a lamp flickers",
+    "a curtain stirs"
+   ],
+   "ambience": "echoing hall and silence",
+   "characters": [],
+   "label": "19 दिसंबर 1667"
+  },
+  {
+   "id": "S44",
+   "period": "1667-1671",
+   "line": "राम सिंह 27 दिसंबर 1667 को दिल्ली से रवाना हुए। रास्ता बहुत लंबा था, और वे फ़रवरी 1669 में रंगामाटी पहुँचे।",
+   "claims": [
+    "C27"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a vast army column with elephants, horsemen and baggage carts winding across a dusty plain towards a distant river",
+   "place": "road",
+   "light": "golden late-afternoon light",
+   "camera": "pans slowly along the column",
+   "motion": [
+    "dust rises",
+    "banners ripple",
+    "the elephants plod"
+   ],
+   "ambience": "marching and drums",
+   "characters": [
+    "ramsingh"
+   ],
+   "label": "दिल्ली से रंगामाटी"
+  },
+  {
+   "id": "S45",
+   "period": "1667-1671",
+   "line": "मुग़ल सेना बहुत बड़ी थी: तीस हज़ार पैदल, अठारह हज़ार घुड़सवार, इक्कीस राजपूत सरदार और चालीस नावें। कोच तीरंदाज़ों के आँकड़े अलग-अलग मिलते हैं।",
+   "claims": [
+    "C28"
+   ],
+   "shot": "An aerial",
+   "subject": "view of a massive army camp with hundreds of tents, horse lines, elephants and a fleet of boats on the river",
+   "place": "mughalcamp",
+   "light": "warm hazy afternoon light",
+   "camera": "glides slowly over the camp",
+   "motion": [
+    "smoke rises from cooking fires",
+    "horses move in lines",
+    "the river glints"
+   ],
+   "ambience": "a great camp murmur",
+   "characters": [],
+   "label": "विवादित आँकड़े",
+   "framing": "disputed"
+  },
+  {
+   "id": "S46",
+   "period": "1667-1671",
+   "line": "इसके सामने अहोम सेना थी। गुवाहाटी की रक्षा का ज़िम्मा था पश्चिम के अहोम वायसराय, यानी बरफुकन पर: लाचित बरफुकन।",
+   "claims": [
+    "C29"
+   ],
+   "shot": "A medium shot",
+   "subject": "of the commander in a white cotton tunic and red-bordered cloth standing on the riverbank giving orders to officers",
+   "place": "bund",
+   "light": "bright morning light",
+   "camera": "pushes in slowly on the commander",
+   "motion": [
+    "he points along the river",
+    "officers nod",
+    "his cloth stirs in the wind"
+   ],
+   "ambience": "river and workers",
+   "characters": [
+    "lachit"
+   ],
+   "label": "लाचित बरफुकन"
+  },
+  {
+   "id": "S47",
+   "period": "1667-1671",
+   "line": "लाचित ने नदी किनारे अँधारुबली में अपना मुख्यालय बनाया, और गुवाहाटी में मिट्टी के तटबंधों की एक जटिल व्यवस्था तैयार करवाई।",
+   "claims": [
+    "C29"
+   ],
+   "shot": "A high-angle",
+   "subject": "view of long winding earthen embankments with bamboo stakes beside the river, workers swarming along them",
+   "place": "bund",
+   "light": "warm morning light",
+   "camera": "descends slowly over the embankments",
+   "motion": [
+    "workers carry baskets",
+    "soil is piled",
+    "boats pass in the river"
+   ],
+   "ambience": "digging and shouting",
+   "characters": [],
+   "label": "अँधारुबली"
+  },
+  {
+   "id": "S48",
+   "period": "1667-1671",
+   "line": "सरायघाट में ब्रह्मपुत्र सबसे तंग है, लगभग एक किलोमीटर चौड़ी। इसी पानी में मुग़ल नावों का आना रोकने की योजना बनाई गई।",
+   "claims": [
+    "C30"
+   ],
+   "shot": "A top-down",
+   "subject": "view of a hand-drawn clay model of the river, banks and embankments on a table, small wooden boats placed along it",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "moves slowly over the model",
+   "motion": [
+    "a hand moves a small boat",
+    "the lamp flickers",
+    "a bamboo marker is set down"
+   ],
+   "ambience": "a quiet room and clay sounds",
+   "characters": [
+    "lachit"
+   ]
+  },
+  {
+   "id": "S49",
+   "period": "1667-1671",
+   "line": "परंपरा में एक कहानी चलती है कि लाचित ने अपने मामा को ख़ुद मौत की सज़ा दी, और कहा कि मेरे मामा मेरे देश से बड़े नहीं हैं।",
+   "claims": [
+    "C31"
+   ],
+   "shot": "A close shot",
+   "subject": "of a plain sword lying across a mud embankment at dusk, a bamboo stake and a basket of earth beside it",
+   "place": "bund",
+   "light": "low red dusk light",
+   "camera": "holds close on the sword",
+   "motion": [
+    "dust drifts across the blade",
+    "the light fades",
+    "a breeze stirs the grass"
+   ],
+   "ambience": "wind and silence",
+   "characters": [],
+   "label": "परंपरा: मामा की कहानी",
+   "framing": "legend"
+  },
+  {
+   "id": "S50",
+   "period": "1667-1671",
+   "line": "लेकिन इस घटना का ज़िक्र किसी ऐतिहासिक दस्तावेज़ में नहीं मिलता। इसलिए इसे सिर्फ़ परंपरा कहना ठीक होगा, पक्का इतिहास नहीं।",
+   "claims": [
+    "C31"
+   ],
+   "shot": "A medium shot",
+   "subject": "of a historian at a desk closing an old book with a frown, a shelf of manuscripts behind him",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "pushes in slowly on the historian",
+   "motion": [
+    "he closes the book",
+    "he looks up",
+    "the lamp flickers"
+   ],
+   "ambience": "a quiet room",
+   "characters": [],
+   "framing": "legend"
+  },
+  {
+   "id": "S51",
+   "period": "1667-1671",
+   "line": "फ़रवरी 1669 से मुग़ल सेना गुवाहाटी के सामने जमी रही। इसके बाद क़रीब दो साल तक दोनों के बीच घेराबंदी और टकराव चलता रहा।",
+   "claims": [
+    "C27",
+    "C41"
+   ],
+   "shot": "A wide shot",
+   "subject": "of two armies camped on opposite banks of the broad river with campfires and tents glowing at dusk",
+   "place": "mughalcamp",
+   "light": "deep blue dusk with orange fires",
+   "camera": "pans slowly across the two banks",
+   "motion": [
+    "campfires flicker",
+    "boats patrol the water",
+    "mist rises"
+   ],
+   "ambience": "night insects and distant drums",
+   "characters": []
+  },
+  {
+   "id": "S52",
+   "period": "1667-1671",
+   "line": "मुग़ल सेना ने उत्तरी किनारे की कमान राम सिंह के हाथ में रखी। और सबको पता था कि अब फ़ैसला किसी भी दिन हो सकता है।",
+   "claims": [
+    "C27"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of the Rajput commander in a saffron turban on a war elephant looking across the river, banners behind him",
+   "place": "mughalcamp",
+   "light": "hard golden light",
+   "camera": "rises slowly towards the commander",
+   "motion": [
+    "he raises a hand",
+    "the elephant steps",
+    "banners ripple"
+   ],
+   "ambience": "horns and drums",
+   "characters": [
+    "ramsingh"
+   ]
+  },
+  {
+   "id": "S53",
+   "period": "1667-1671",
+   "line": "अब सब कुछ एक आख़िरी लड़ाई पर टिका था, और यह लड़ाई ज़मीन पर नहीं, ब्रह्मपुत्र के पानी पर लड़ी जानी थी।",
+   "claims": [
+    "C32"
+   ],
+   "shot": "A wide shot",
+   "subject": "of the narrow river before dawn with mist, two silent fleets of boats on opposite sides and a pale light on the water",
+   "place": "narrows",
+   "light": "cold blue pre-dawn light",
+   "camera": "holds steady on the river",
+   "motion": [
+    "mist drifts",
+    "the boats sit still",
+    "the light grows"
+   ],
+   "ambience": "silence and water",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S54",
+   "period": "March-April 1671",
+   "line": "मार्च 1671 के बीच का कोई दिन। सही तारीख़ इतिहास में पक्की नहीं है, पर लड़ाई का महीना और साल साफ़ हैं।",
+   "claims": [
+    "C32"
+   ],
+   "shot": "A close-up",
+   "subject": "of a calendar-like palm-leaf manuscript page with blank lines of script held by a hand beside a lamp",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "holds close on the page",
+   "motion": [
+    "the page trembles",
+    "the lamp flickers",
+    "a finger rests on a line"
+   ],
+   "ambience": "a quiet room",
+   "characters": [],
+   "label": "सरायघाट: मार्च 1671",
+   "framing": "disputed"
+  },
+  {
+   "id": "S55",
+   "period": "March-April 1671",
+   "line": "अहोम सेना ने नदी पर नावों का एक अस्थायी पुल बना लिया था, ताकि मुग़ल नावों पर आगे और पीछे, दोनों तरफ़ से एक साथ हमला हो सके।",
+   "claims": [
+    "C36"
+   ],
+   "shot": "An aerial",
+   "subject": "view of a line of wooden boats lashed together across the river as a bridge, soldiers crossing it with shields",
+   "place": "narrows",
+   "light": "pale morning light",
+   "camera": "glides slowly along the boat bridge",
+   "motion": [
+    "soldiers cross",
+    "the boats rock",
+    "mist drifts under the bridge"
+   ],
+   "ambience": "water, footsteps and drums",
+   "characters": [],
+   "label": "नावों का पुल"
+  },
+  {
+   "id": "S56",
+   "period": "March-April 1671",
+   "line": "नए राजा उदयादित्य सिंह ने समधारा से बीस हज़ार सैनिकों की मदद भेजी, जिसकी कमान अतन बुड़ागोहाईं के हाथ में थी।",
+   "claims": [
+    "C37"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a large column of foot soldiers with long spears and shields marching along a river bank towards a camp",
+   "place": "guwahati",
+   "light": "bright morning light",
+   "camera": "pans slowly along the column",
+   "motion": [
+    "the column marches",
+    "dust rises",
+    "banners of plain cloth stir"
+   ],
+   "ambience": "marching feet and drums",
+   "characters": []
+  },
+  {
+   "id": "S57",
+   "period": "March-April 1671",
+   "line": "ज़मीन पर लालुकसोला फुकन के नेतृत्व में अहोम सेना जीत रही थी। पर पानी में मुग़ल नावों की तोपों ने अहोम नावों को पीछे धकेलना शुरू कर दिया।",
+   "claims": [
+    "C38"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a river battle with cannon smoke rolling over Mughal boats and small Ahom boats turning back, the bank full of fighting on the left",
+   "place": "narrows",
+   "light": "flashes of fire in thick smoke",
+   "camera": "shakes gently with each blast",
+   "motion": [
+    "the cannons fire",
+    "smoke rolls over the water",
+    "the Ahom boats turn back"
+   ],
+   "ambience": "cannon thunder and shouts",
+   "characters": []
+  },
+  {
+   "id": "S58",
+   "period": "March-April 1671",
+   "line": "अहोम सेनापति और नौसेना के प्रमुख, दोनों बहुत बीमार थे। नाव सेना की कमान नारा हज़ारिका के पास थी, और लाचित इतुखुली के द्वार से लड़ाई देख रहे थे।",
+   "claims": [
+    "C34"
+   ],
+   "shot": "A medium shot",
+   "subject": "of the sick commander seated in a wooden gatehouse looking out at the smoke over the river, an attendant beside him",
+   "place": "fort",
+   "light": "dim grey light through smoke",
+   "camera": "pushes in slowly on the commander",
+   "motion": [
+    "smoke drifts past the window",
+    "he grips the rail",
+    "the attendant steps back"
+   ],
+   "ambience": "distant cannon fire",
+   "characters": [
+    "lachit"
+   ]
+  },
+  {
+   "id": "S59",
+   "period": "March-April 1671",
+   "line": "और तभी निर्णायक पल आया। लाचित ने हमले के आदेश दिए, और बीमारी की हालत में ख़ुद छह युद्ध-नावें लेकर नदी की लड़ाई की ओर निकल पड़े।",
+   "claims": [
+    "C35"
+   ],
+   "shot": "A low-angle",
+   "subject": "view of six slim wooden war boats rowed fast across the river with the commander standing at the prow of the first",
+   "place": "boats",
+   "light": "bright hard light through smoke",
+   "camera": "rises slowly towards the prow",
+   "motion": [
+    "the oars pull in rhythm",
+    "spray flies",
+    "the commander raises his sword"
+   ],
+   "ambience": "oars, water and cannon fire",
+   "characters": [
+    "lachit"
+   ],
+   "label": "छह नावें"
+  },
+  {
+   "id": "S60",
+   "period": "March-April 1671",
+   "line": "उस संकरे पानी में अहोम नावों ने मुग़ल नावों को घेर लिया। आगे से भी हमला हुआ, और पीछे से भी।",
+   "claims": [
+    "C36"
+   ],
+   "shot": "A high-angle",
+   "subject": "view of small Ahom boats closing in around larger Mughal boats in a narrow river with smoke and arrows over the water",
+   "place": "narrows",
+   "light": "grey light with smoke and flashes",
+   "camera": "descends slowly over the fight",
+   "motion": [
+    "boats close in",
+    "arrows cross the smoke",
+    "the Mughal boats turn"
+   ],
+   "ambience": "shouts, splashing and drums",
+   "characters": []
+  },
+  {
+   "id": "S61",
+   "period": "March-April 1671",
+   "line": "इसी लड़ाई में मुग़ल नौसेनापति मुन्नवर ख़ान पीछे से चली एक गोली से मारे गए। यह मुग़लों के लिए एक भारी चोट थी।",
+   "claims": [
+    "C39"
+   ],
+   "shot": "A close shot",
+   "subject": "of a fallen steel cap and a broken oar floating on the river among smoke, ripples spreading around them",
+   "place": "narrows",
+   "light": "dim grey light through smoke",
+   "camera": "holds close on the water",
+   "motion": [
+    "ripples spread",
+    "smoke drifts across",
+    "the cap turns slowly"
+   ],
+   "ambience": "water and fading shouts",
+   "characters": []
+  },
+  {
+   "id": "S62",
+   "period": "March-April 1671",
+   "line": "धीरे-धीरे मुग़ल सेना पीछे हटने लगी। उसने तीन बड़े अमीर खो दिए, और क़रीब चार हज़ार सैनिक मारे गए।",
+   "claims": [
+    "C40"
+   ],
+   "shot": "A wide shot",
+   "subject": "of Mughal boats turning back down the river with ragged sails, smoke behind them, and Ahom boats holding the middle of the river",
+   "place": "narrows",
+   "light": "pale gold light through thinning smoke",
+   "camera": "pans slowly across the river",
+   "motion": [
+    "the Mughal boats turn",
+    "smoke thins",
+    "the Ahom boats hold their line"
+   ],
+   "ambience": "water and fading drums",
+   "characters": []
+  },
+  {
+   "id": "S63",
+   "period": "March-April 1671",
+   "line": "इस जीत के साथ गुवाहाटी की बरसों लंबी घेराबंदी ख़त्म हुई, और मुग़ल सेना को मानस नदी तक पीछे खदेड़ दिया गया।",
+   "claims": [
+    "C41"
+   ],
+   "shot": "An aerial",
+   "subject": "view of a defeated army column retreating along a river towards the west under a pale sky",
+   "place": "road",
+   "light": "pale gold evening light",
+   "camera": "glides slowly along the retreat",
+   "motion": [
+    "dust rises",
+    "the column moves west",
+    "birds cross the sky"
+   ],
+   "ambience": "wind and distant drums",
+   "characters": []
+  },
+  {
+   "id": "S64",
+   "period": "March-April 1671",
+   "line": "7 अप्रैल 1671 को राम सिंह कामरूप छोड़कर रंगामाटी के लिए रवाना हो गए। ब्रह्मपुत्र पर यह लड़ाई अहोमों के नाम रही।",
+   "claims": [
+    "C41"
+   ],
+   "shot": "A silhouette",
+   "subject": "of the Rajput commander on his elephant at the river's edge at sunset looking back at the water as his army moves away",
+   "place": "mughalcamp",
+   "light": "deep orange sunset light",
+   "camera": "holds steady on the silhouette",
+   "motion": [
+    "the elephant turns",
+    "the army moves away",
+    "the sun sinks"
+   ],
+   "ambience": "wind and fading drums",
+   "characters": [
+    "ramsingh"
+   ],
+   "label": "रंगामाटी, 7 अप्रैल 1671"
+  },
+  {
+   "id": "S65",
+   "period": "1672-1682",
+   "line": "बीमारी के बावजूद लाचित ने पानी पर यह जीत दिलाई, पर वे ज़्यादा दिन नहीं जिए। अप्रैल 1672 में कालियाबोर में उनका निधन हो गया।",
+   "claims": [
+    "C42"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a quiet riverside house under tall trees at dusk with a single lamp lit in the doorway",
+   "place": "memorial",
+   "light": "soft blue dusk light",
+   "camera": "pushes in slowly towards the lamp",
+   "motion": [
+    "the lamp flame sways",
+    "leaves fall",
+    "the dusk deepens"
+   ],
+   "ambience": "crickets and wind",
+   "characters": [],
+   "label": "कालियाबोर, 1672"
+  },
+  {
+   "id": "S66",
+   "period": "1672-1682",
+   "line": "इतिहासकार साफ़ लिखते हैं कि वे सरायघाट वाली बीमारी से नहीं मरे। उस वक़्त उनकी उम्र लगभग उनचास साल थी।",
+   "claims": [
+    "C42"
+   ],
+   "shot": "A close-up",
+   "subject": "of a white cotton turban cloth folded on a wooden stool beside a lit lamp",
+   "place": "memorial",
+   "light": "warm dim lamplight",
+   "camera": "holds close on the cloth",
+   "motion": [
+    "the lamp flickers",
+    "the cloth stirs",
+    "shadows move"
+   ],
+   "ambience": "a quiet room",
+   "characters": []
+  },
+  {
+   "id": "S67",
+   "period": "1672-1682",
+   "line": "उनकी समाधि कहाँ है, इस पर भी स्रोत एकमत नहीं हैं। कहीं जोरहाट का टेओक लिखा है, तो कहीं होलोंगापार।",
+   "claims": [
+    "C43"
+   ],
+   "shot": "A wide shot",
+   "subject": "of a quiet grassy earthen mound with tall trees in Jorhat at morning, a simple path leading to it",
+   "place": "memorial",
+   "light": "soft misty morning light",
+   "camera": "pushes in slowly towards the mound",
+   "motion": [
+    "mist drifts across the grass",
+    "birds land on the mound",
+    "the light brightens"
+   ],
+   "ambience": "morning birds",
+   "characters": [],
+   "label": "विवादित: समाधि कहाँ?",
+   "framing": "disputed"
+  },
+  {
+   "id": "S68",
+   "period": "1672-1682",
+   "line": "आगे की कहानी और दिलचस्प है। लाचित के भाई लालुकसोला उनके बाद बरफुकन बने, पर 1679 में वे गुवाहाटी छोड़कर मुग़लों के पास चले गए।",
+   "claims": [
+    "C44"
+   ],
+   "shot": "A medium shot",
+   "subject": "of an Ahom officer in plain cotton handing over a bundle of papers to a Mughal officer at a river fort gate",
+   "place": "fort",
+   "light": "tense grey afternoon light",
+   "camera": "pushes in slowly on the handover",
+   "motion": [
+    "the officer hands over the bundle",
+    "the gate creaks",
+    "a flag stirs"
+   ],
+   "ambience": "wind and a creaking gate",
+   "characters": [],
+   "label": "1679"
+  },
+  {
+   "id": "S69",
+   "period": "1672-1682",
+   "line": "कहा जाता है कि गुवाहाटी चार लाख रुपये के बदले मुग़लों को सौंप दी गई थी। पर यह दावा एक ही वृत्तांत में मिलता है।",
+   "claims": [
+    "C45"
+   ],
+   "shot": "A close-up",
+   "subject": "of a heavy cloth bag of silver coins spilling a few coins on a wooden table beside a lamp",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "holds close on the coins",
+   "motion": [
+    "a coin rolls",
+    "the lamp flickers",
+    "the bag settles"
+   ],
+   "ambience": "a quiet room",
+   "characters": [],
+   "label": "विवादित दावा",
+   "framing": "disputed"
+  },
+  {
+   "id": "S70",
+   "period": "1672-1682",
+   "line": "मगर 1682 में गदाधर सिंह के नेतृत्व में अहोमों ने इतुखुली की लड़ाई जीती, और कामरूप से मुग़ल नियंत्रण हमेशा के लिए ख़त्म हो गया।",
+   "claims": [
+    "C44"
+   ],
+   "shot": "A wide shot",
+   "subject": "of an Ahom army storming a river fort at dawn with boats along the bank and banners of plain cloth",
+   "place": "fort",
+   "light": "bright dawn light",
+   "camera": "pushes in slowly towards the fort",
+   "motion": [
+    "the army surges forward",
+    "boats land on the bank",
+    "smoke rises"
+   ],
+   "ambience": "shouts and drums",
+   "characters": [],
+   "label": "इतुखुली, 1682"
+  },
+  {
+   "id": "S71",
+   "period": "1672-1682",
+   "line": "इस तरह नवंबर 1615 से अगस्त 1682 तक चला अहोम-मुग़ल संघर्ष, लगभग सड़सठ साल बाद, अहोम जीत के साथ ख़त्म हुआ।",
+   "claims": [
+    "C46"
+   ],
+   "shot": "An aerial",
+   "subject": "view of a calm Brahmaputra river at sunrise with a single wooden boat crossing the golden water",
+   "place": "today",
+   "light": "warm golden sunrise light",
+   "camera": "rises slowly over the river",
+   "motion": [
+    "the boat glides",
+    "the water shimmers",
+    "birds cross"
+   ],
+   "ambience": "water and morning birds",
+   "characters": []
+  },
+  {
+   "id": "S72",
+   "period": "today",
+   "line": "तो अब पहले सवाल पर लौटते हैं। अहोम जीते कैसे? स्रोतों से जो तस्वीर बनती है, वह किसी अकेले सेनापति की जीत की नहीं, पूरे तंत्र की जीत की है।",
+   "claims": [
+    "C46"
+   ],
+   "shot": "A medium shot",
+   "subject": "of a historian at a river's edge unrolling a map across a wooden table with the river behind him",
+   "place": "today",
+   "light": "soft golden light",
+   "camera": "pushes in slowly on the map",
+   "motion": [
+    "the map unrolls",
+    "a breeze lifts its edge",
+    "the river glints"
+   ],
+   "ambience": "river wind",
+   "characters": []
+  },
+  {
+   "id": "S73",
+   "period": "today",
+   "line": "तंग नदी, मिट्टी के तटबंध, नावों का पुल, समधारा से आई मदद और साल भर सेवा देने वाले पाइक। इन सबको एक योजना में जोड़ने का काम लाचित ने किया।",
+   "claims": [
+    "C20",
+    "C29",
+    "C30",
+    "C36",
+    "C37"
+   ],
+   "shot": "A top-down",
+   "subject": "view of a clay model of the river with boats, embankments and a bridge of boats arranged together on a table",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "moves slowly over the model",
+   "motion": [
+    "a hand adjusts a boat",
+    "the lamp flickers",
+    "a bamboo marker is set"
+   ],
+   "ambience": "a quiet room",
+   "characters": [
+    "lachit"
+   ]
+  },
+  {
+   "id": "S74",
+   "period": "today",
+   "line": "बीसवीं सदी की शुरुआत तक लाचित की कथा एक प्रतीक बन चुकी थी। 1947 में भुइयाँ की लिखी जीवनी ने उनके कारनामों को और मिथकीय रंग दे दिया।",
+   "claims": [
+    "C47"
+   ],
+   "shot": "An over-the-shoulder",
+   "subject": "view behind a writer at a desk writing a thick book of blank pages, a framed painting of a river battle on the wall",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "holds over his shoulder",
+   "motion": [
+    "his pen moves",
+    "he turns a page",
+    "the lamp flickers"
+   ],
+   "ambience": "pen scratching",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S75",
+   "period": "today",
+   "line": "लाचित की छवि को किस रंग में पेश किया जाए, इस पर भी बहस है। इतिहासकार उदयादित्य भराली उन्हें हिंदू रंग में पेश करने के नज़रिये से सहमत नहीं हैं।",
+   "claims": [
+    "C48"
+   ],
+   "shot": "A medium shot",
+   "subject": "of two historians at a table with open books, one gesturing a question, the other thoughtfully listening",
+   "place": "study",
+   "light": "warm lamplight",
+   "camera": "pushes in slowly on the two",
+   "motion": [
+    "one gestures",
+    "the other nods slowly",
+    "the lamp flickers"
+   ],
+   "ambience": "a quiet room",
+   "characters": [],
+   "framing": "disputed"
+  },
+  {
+   "id": "S76",
+   "period": "today",
+   "line": "आज भी असम में 24 नवंबर को लाचित दिवस मनाया जाता है, जो शुरू में सिर्फ़ ऊपरी असम के कुछ इलाक़ों में मनाया जाता था।",
+   "claims": [
+    "C49"
+   ],
+   "shot": "A wide shot",
+   "subject": "of villagers gathered at dusk around a small lit memorial with oil lamps and marigold garlands near a river",
+   "place": "memorial",
+   "light": "warm dusk light with lamps",
+   "camera": "pans slowly across the gathering",
+   "motion": [
+    "lamps flicker",
+    "people bow their heads",
+    "the river glints"
+   ],
+   "ambience": "quiet voices and crickets",
+   "characters": [],
+   "label": "लाचित दिवस, 24 नवंबर"
+  },
+  {
+   "id": "S77",
+   "period": "today",
+   "line": "राष्ट्रीय रक्षा अकादमी के सबसे अच्छे पासआउट कैडेट को आज लाचित बरफुकन के नाम का स्वर्ण पदक दिया जाता है।",
+   "claims": [
+    "C50"
+   ],
+   "shot": "A close-up",
+   "subject": "of a gold medal with a plain unreadable relief resting on a folded white cloth with a red border",
+   "place": "study",
+   "light": "warm soft light",
+   "camera": "holds close on the medal",
+   "motion": [
+    "light slides across the gold",
+    "the cloth stirs",
+    "the lamp flickers"
+   ],
+   "ambience": "a quiet room",
+   "characters": []
+  },
+  {
+   "id": "S78",
+   "period": "today",
+   "line": "आपके हिसाब से सरायघाट की जीत में सबसे बड़ी भूमिका किसकी थी: सेनापति की, ब्रह्मपुत्र के पानी की, या पाइक व्यवस्था की? कमेंट में ज़रूर बताइए।",
+   "claims": [],
+   "shot": "A wide shot",
+   "subject": "of a lone wooden boat drifting on the Brahmaputra at sunset with sandbars and green hills on the far bank",
+   "place": "today",
+   "light": "warm sunset light",
+   "camera": "holds steady on the river",
+   "motion": [
+    "the boat drifts",
+    "ripples spread",
+    "the sun sinks"
+   ],
+   "ambience": "water and evening birds",
+   "characters": [],
+   "label": "आपकी राय?"
+  },
+  {
+   "id": "S79",
+   "period": "today",
+   "line": "वीडियो देखने के लिए धन्यवाद! अच्छा लगे तो लाइक, शेयर और सब्सक्राइब ज़रूर करें, ऐसी ही और ऐतिहासिक कहानियों के लिए।",
+   "claims": [],
+   "shot": "An aerial",
+   "subject": "view rising over the Brahmaputra and green hills at dusk with the first stars above the water",
+   "place": "today",
+   "light": "deep blue dusk light",
+   "camera": "rises slowly into the sky",
+   "motion": [
+    "the light fades",
+    "stars appear",
+    "the river darkens"
+   ],
+   "ambience": "wind and crickets",
+   "characters": []
+  }
+ ],
+ "thumbnails": [
+  {
+   "id": "T1",
+   "pick": true,
+   "concept": "The sick commander and the river fleet",
+   "characters": [
+    "lachit"
+   ],
+   "text_side": "right",
+   "background": "on the left third a large heroic portrait of the commander from the chest up in a white cotton turban and red-bordered shoulder cloth, looking towards the right, and behind and to the right a fleet of wooden war boats on the broad Brahmaputra, a mud embankment with bamboo stakes, a hill fort gatehouse and cannon smoke under a golden amber and crimson sky.",
+   "title_space": "upper right two-thirds of the sky",
+   "main": "सरायघाट",
+   "small": "का युद्ध",
+   "promise": "बीमार सेनापति की जीत"
+  },
+  {
+   "id": "T2",
+   "concept": "Ahom against the Mughal army",
+   "characters": [
+    "ramsingh"
+   ],
+   "text_side": "left",
+   "background": "on the right third a Rajput commander in a saffron turban on a war elephant from the waist up, and to the left a river with Ahom war boats against large cannon-carrying Mughal boats, smoke and a green hill fort behind under a crimson sky.",
+   "title_space": "upper left two-thirds of the sky",
+   "main": "अहोम बनाम मुग़ल",
+   "small": "सरायघाट, 1671",
+   "promise": "नदी पर कैसे हारे?"
+  },
+  {
+   "id": "T3",
+   "concept": "The long road of the Ahom kingdom",
+   "characters": [
+    "sukapha"
+   ],
+   "text_side": "right",
+   "background": "on the left third a Tai prince with a topknot and a spear from the chest up, looking towards a green river valley, with a long procession of people, horses and two elephants crossing a mountain pass, a wooden royal hall and war boats on the Brahmaputra in golden light.",
+   "title_space": "upper right two-thirds of the sky",
+   "main": "अहोम राज्य",
+   "small": "का इतिहास",
+   "promise": "1228 से 1682 तक"
+  }
+ ],
+ "packaging": {
+  "titles": [
+   "सरायघाट का युद्ध: बीमार सेनापति ने मुग़ल सेना को कैसे रोका?",
+   "लाचित बरफुकन की पूरी कहानी | Battle of Saraighat #saraighat #ahom",
+   "अहोम साम्राज्य का इतिहास: मुग़लों से 67 साल की जंग",
+   "सुकफा से लाचित तक: अहोम राज्य की कहानी",
+   "एक नदी, एक सेनापति: सरायघाट 1671"
+  ],
+  "recommended": 1,
+  "description": "सरायघाट का युद्ध और लाचित बरफुकन: मार्च 1671 में ब्रह्मपुत्र के तंग पानी पर अहोम और मुग़ल नावें आमने-सामने थीं, और अहोम सेनापति बीमार था। फिर भी अहोम राज्य ने मुग़ल सेना को कैसे रोका? इस डॉक्यूमेंट्री में हम 1228 में सुकफा के सफ़र से शुरू करते हैं, अहोम राज्य की पाइक व्यवस्था और मिट्टी के तटबंध समझते हैं, 1667 में गुवाहाटी की वापसी देखते हैं, और फिर 1671 की निर्णायक नदी-लड़ाई तक पहुँचते हैं। जहाँ स्रोत एकमत नहीं हैं (लड़ाई की सही तारीख़, मामा की कहानी, आँकड़े, समाधि का स्थान), वहाँ हमने बताया है। पहले सवाल का जवाब वीडियो के अंत में।\n\nस्रोत: विकिपीडिया के पन्ने (Ahom kingdom, Sukapha, Ahom-Mughal conflicts, Battle of Saraighat, Lachit Borphukan), पूरी सूची और दावों की स्थिति हमारी स्रोत-सूची में। तस्वीरें और आवाज़ AI से बनी कलाकारों की पुनर्कल्पनाएँ हैं।\n\nऔर ऐसी ऐतिहासिक कहानियों के लिए Rasoi ke Nuskhe को सब्सक्राइब करें। आपकी अगली डॉक्यूमेंट्री किस राज्य या राजा पर हो?",
+  "tags": [
+   "lachit borphukan history in hindi",
+   "battle of saraighat in hindi",
+   "ahom kingdom history in hindi",
+   "lachit borphukan kaun the",
+   "mughal vs ahom war",
+   "assam ka itihas",
+   "lachit borphukan",
+   "ahom dynasty"
+  ],
+  "keywords": [
+   "सरायघाट का युद्ध",
+   "लाचित बरफुकन",
+   "अहोम साम्राज्य",
+   "असम का इतिहास",
+   "battle of saraighat",
+   "lachit borphukan",
+   "ahom kingdom",
+   "assam history"
+  ],
+  "hashtags": [
+   "#saraighat",
+   "#lachitborphukan",
+   "#ahomkingdom",
+   "#assamhistory",
+   "#indianhistory"
+  ],
+  "question": "आपके हिसाब से सरायघाट की जीत में सबसे बड़ी भूमिका किसकी थी: सेनापति की, नदी की या पाइक व्यवस्था की?",
+  "pinned_comment": "इस वीडियो के तथ्य विकिपीडिया के पन्नों से लिए गए हैं और हर दावे की स्थिति स्रोत-सूची में दी गई है; जहाँ इतिहासकार एकमत नहीं, वहाँ हमने साफ़ कहा है। क्या आप कभी गुवाहाटी या सरायघाट गए हैं? अपना अनुभव लिखिए, और बताइए अगली डॉक्यूमेंट्री किस राज्य या राजा पर हो!"
+ },
+ "end": {
+  "scene": "S77",
+  "channel": "Rasoi ke Nuskhe",
+  "line": "ऐसी ही ऐतिहासिक कहानियों के लिए सब्सक्राइब करें"
+ },
+ "title_card": "सरायघाट का युद्ध"
+}

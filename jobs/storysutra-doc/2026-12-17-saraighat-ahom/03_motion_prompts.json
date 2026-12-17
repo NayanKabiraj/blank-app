@@ -1,0 +1,792 @@
+[
+ {
+  "scene_id": "S01",
+  "input_image": "S01 (02_image_prompts)",
+  "main_motion": "mist drifts across the river; oars lift and fall; the boats edge closer",
+  "camera_motion": "pushes in slowly over the water",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly over the water. Initially mist drifts across the river. A moment later oars lift and fall. Then the boats edge closer. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water, drums and distant shouts are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S02",
+  "input_image": "S02 (02_image_prompts)",
+  "main_motion": "a cannon crew turns a barrel; smoke curls from a slow-match; the boat rocks on the water",
+  "camera_motion": "rises slowly along the hull",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly along the hull. Initially a cannon crew turns a barrel. A moment later smoke curls from a slow-match. Then the boat rocks on the water. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only creaking timber and water are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S03",
+  "input_image": "S03 (02_image_prompts)",
+  "main_motion": "he draws a slow breath; his hand tightens on the wood; he steps away from the window",
+  "camera_motion": "holds close on his face",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close shot holds close on his face. Initially he draws a slow breath. A moment later his hand tightens on the wood. Then he steps away from the window. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and distant drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S04",
+  "input_image": "S04 (02_image_prompts)",
+  "main_motion": "mist lifts from the water; the boats drift on the current; a flock of birds crosses",
+  "camera_motion": "glides slowly over the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly over the river. Initially mist lifts from the water. A moment later the boats drift on the current. Then a flock of birds crosses. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind, water and far-off drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S05",
+  "input_image": "S05 (02_image_prompts)",
+  "main_motion": "wind lifts his collar; the river glints; he turns his head slowly",
+  "camera_motion": "holds steady on the profile",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The profile holds steady on the profile. Initially wind lifts his collar. A moment later the river glints. Then he turns his head slowly. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only river wind and distant birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S06",
+  "input_image": "S06 (02_image_prompts)",
+  "main_motion": "lamplight flickers across the parchment; the river line seems to glow; a hand rests on the edge",
+  "camera_motion": "moves slowly across the map",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down moves slowly across the map. Initially lamplight flickers across the parchment. A moment later the river line seems to glow. Then a hand rests on the edge. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room and paper rustling are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S07",
+  "input_image": "S07 (02_image_prompts)",
+  "main_motion": "clouds move over the valley; the river shimmers; birds lift from the marsh",
+  "camera_motion": "glides slowly along the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly along the river. Initially clouds move over the valley. A moment later the river shimmers. Then birds lift from the marsh. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only flowing water and tropical birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S08",
+  "input_image": "S08 (02_image_prompts)",
+  "main_motion": "the boat slides into the water; ripples spread; a fisherman raises a pole",
+  "camera_motion": "holds steady on the boat",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot holds steady on the boat. Initially the boat slides into the water. A moment later ripples spread. Then a fisherman raises a pole. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and reeds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S09",
+  "input_image": "S09 (02_image_prompts)",
+  "main_motion": "the line winds forward; mist rolls through the valley; an elephant swings its trunk",
+  "camera_motion": "follows the line slowly",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The silhouette follows the line slowly. Initially the line winds forward. A moment later mist rolls through the valley. Then an elephant swings its trunk. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and footsteps are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S10",
+  "input_image": "S10 (02_image_prompts)",
+  "main_motion": "people wade through the stream; horses shake water off; an elephant steps forward",
+  "camera_motion": "pans slowly along the procession",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly along the procession. Initially people wade through the stream. A moment later horses shake water off. Then an elephant steps forward. The figure stays a Tai prince of about forty with a topknot, a plain dark cotton jacket, a woven shoulder cloth and a long spear. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only jungle sounds and splashing are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S11",
+  "input_image": "S11 (02_image_prompts)",
+  "main_motion": "mist moves through the trees; the prince lifts his spear; the valley brightens",
+  "camera_motion": "rises slowly beside the prince",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly beside the prince. Initially mist moves through the trees. A moment later the prince lifts his spear. Then the valley brightens. The figure stays a Tai prince of about forty with a topknot, a plain dark cotton jacket, a woven shoulder cloth and a long spear. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind in the trees are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S12",
+  "input_image": "S12 (02_image_prompts)",
+  "main_motion": "water seeps into the print; a leaf floats by; the light warms",
+  "camera_motion": "holds close on the footprint",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up holds close on the footprint. Initially water seeps into the print. A moment later a leaf floats by. Then the light warms. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only quiet water and birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S13",
+  "input_image": "S13 (02_image_prompts)",
+  "main_motion": "a page edge lifts in a breeze; the lamplight flickers; a hand points at one page",
+  "camera_motion": "moves slowly between the manuscripts",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down moves slowly between the manuscripts. Initially a page edge lifts in a breeze. A moment later the lamplight flickers. Then a hand points at one page. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S14",
+  "input_image": "S14 (02_image_prompts)",
+  "main_motion": "he lifts the magnifying glass; a page turns; the lamp flickers",
+  "camera_motion": "pushes in slowly on the desk",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the desk. Initially he lifts the magnifying glass. A moment later a page turns. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room and pen scratching are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S15",
+  "input_image": "S15 (02_image_prompts)",
+  "main_motion": "the soil falls from his hand; people bend to plant; a breeze moves the grass",
+  "camera_motion": "pushes in slowly on the prince",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the prince. Initially the soil falls from his hand. A moment later people bend to plant. Then a breeze moves the grass. The figure stays a Tai prince of about forty with a topknot, a plain dark cotton jacket, a woven shoulder cloth and a long spear. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S16",
+  "input_image": "S16 (02_image_prompts)",
+  "main_motion": "smoke rises from the roofs; people carry water; evening birds fly home",
+  "camera_motion": "pans slowly across the settlement",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the settlement. Initially smoke rises from the roofs. A moment later people carry water. Then evening birds fly home. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only evening birds and village sounds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S17",
+  "input_image": "S17 (02_image_prompts)",
+  "main_motion": "mist lifts from the trees; birds circle; the light spreads over the fields",
+  "camera_motion": "drifts slowly over the hill",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial drifts slowly over the hill. Initially mist lifts from the trees. A moment later birds circle. Then the light spreads over the fields. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only morning birds and wind are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S18",
+  "input_image": "S18 (02_image_prompts)",
+  "main_motion": "lamplight flickers; the rivers seem to glow; a hand traces a border",
+  "camera_motion": "moves slowly across the map",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down moves slowly across the map. Initially lamplight flickers. A moment later the rivers seem to glow. Then a hand traces a border. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S19",
+  "input_image": "S19 (02_image_prompts)",
+  "main_motion": "the carts roll out; an elephant plods ahead; dust rises on the road",
+  "camera_motion": "follows the caravan slowly",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot follows the caravan slowly. Initially the carts roll out. A moment later an elephant plods ahead. Then dust rises on the road. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only carts and morning birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S20",
+  "input_image": "S20 (02_image_prompts)",
+  "main_motion": "traders bargain; a boat unloads sacks; children run past",
+  "camera_motion": "pans slowly along the market",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly along the market. Initially traders bargain. A moment later a boat unloads sacks. Then children run past. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a bustling market are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S21",
+  "input_image": "S21 (02_image_prompts)",
+  "main_motion": "the pen moves; the lamp flickers; a leaf turns",
+  "camera_motion": "holds close on the hand",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up holds close on the hand. Initially the pen moves. A moment later the lamp flickers. Then a leaf turns. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a pen scratching are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S22",
+  "input_image": "S22 (02_image_prompts)",
+  "main_motion": "one scholar points at the map; the other shakes his head; the lamp flickers",
+  "camera_motion": "pushes in slowly on the scholars",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the scholars. Initially one scholar points at the map. A moment later the other shakes his head. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S23",
+  "input_image": "S23 (02_image_prompts)",
+  "main_motion": "a courtier bows; a lamp flame sways; daylight slides across the floor",
+  "camera_motion": "rises slowly towards the throne",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly towards the throne. Initially a courtier bows. A moment later a lamp flame sways. Then daylight slides across the floor. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S24",
+  "input_image": "S24 (02_image_prompts)",
+  "main_motion": "soldiers ride away; smoke drifts over the fort; the sky darkens",
+  "camera_motion": "pans slowly across the plain",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the plain. Initially soldiers ride away. A moment later smoke drifts over the fort. Then the sky darkens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only hooves and wind are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S25",
+  "input_image": "S25 (02_image_prompts)",
+  "main_motion": "banners ripple; dust rises from the cavalry; an elephant column moves",
+  "camera_motion": "glides slowly over the camp",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly over the camp. Initially banners ripple. A moment later dust rises from the cavalry. Then an elephant column moves. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a great army murmur and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S26",
+  "input_image": "S26 (02_image_prompts)",
+  "main_motion": "a soldier rams powder; smoke curls up; the river glints behind",
+  "camera_motion": "holds close on the cannon",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close shot holds close on the cannon. Initially a soldier rams powder. A moment later smoke curls up. Then the river glints behind. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only river and clanking metal are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S27",
+  "input_image": "S27 (02_image_prompts)",
+  "main_motion": "boats collide; smoke drifts over the water; arrows arc across the sky",
+  "camera_motion": "pans slowly across the clash",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the clash. Initially boats collide. A moment later smoke drifts over the water. Then arrows arc across the sky. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only shouts, drums and splashing are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S28",
+  "input_image": "S28 (02_image_prompts)",
+  "main_motion": "a commander points to the west; the lamp flickers; the king nods",
+  "camera_motion": "pushes in slowly on the map",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the map. Initially a commander points to the west. A moment later the lamp flickers. Then the king nods. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet hall are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S29",
+  "input_image": "S29 (02_image_prompts)",
+  "main_motion": "banners ripple; dust rises; the town's smoke thins",
+  "camera_motion": "descends slowly over the column",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The high-angle descends slowly over the column. Initially banners ripple. A moment later dust rises. Then the town's smoke thins. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only marching feet and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S30",
+  "input_image": "S30 (02_image_prompts)",
+  "main_motion": "the boats rock; smoke drifts; birds cross the sky",
+  "camera_motion": "pans slowly along the boats",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly along the boats. Initially the boats rock. A moment later smoke drifts. Then birds cross the sky. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and distant calls are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S31",
+  "input_image": "S31 (02_image_prompts)",
+  "main_motion": "his pen moves; an official nods; the lamp flickers",
+  "camera_motion": "holds over the scribe's shoulder",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The over-the-shoulder holds over the scribe's shoulder. Initially his pen moves. A moment later an official nods. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S32",
+  "input_image": "S32 (02_image_prompts)",
+  "main_motion": "the flame sways; shadows move on the seat; smoke drifts upward",
+  "camera_motion": "pushes in slowly on the lamp",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up pushes in slowly on the lamp. Initially the flame sways. A moment later shadows move on the seat. Then smoke drifts upward. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a still hall are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S33",
+  "input_image": "S33 (02_image_prompts)",
+  "main_motion": "boats gather on the far bank; a flag stirs on the fort; the dusk deepens",
+  "camera_motion": "pushes in slowly across the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly across the river. Initially boats gather on the far bank. A moment later a flag stirs on the fort. Then the dusk deepens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only river and distant drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S34",
+  "input_image": "S34 (02_image_prompts)",
+  "main_motion": "the officer lifts the tally stick; villagers line up; a child watches",
+  "camera_motion": "pushes in slowly on the officer",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the officer. Initially the officer lifts the tally stick. A moment later villagers line up. Then a child watches. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only village murmur are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S35",
+  "input_image": "S35 (02_image_prompts)",
+  "main_motion": "workers pass baskets of earth; chisels strike timber; the river glints",
+  "camera_motion": "pans slowly along the working line",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly along the working line. Initially workers pass baskets of earth. A moment later chisels strike timber. Then the river glints. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only digging, chisels and chanting are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S36",
+  "input_image": "S36 (02_image_prompts)",
+  "main_motion": "the officer raises the staff; the ranks stand straight; a banner of plain cloth stirs",
+  "camera_motion": "rises slowly towards the officer",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly towards the officer. Initially the officer raises the staff. A moment later the ranks stand straight. Then a banner of plain cloth stirs. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a drum and marching feet are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S37",
+  "input_image": "S37 (02_image_prompts)",
+  "main_motion": "a page edge lifts; the lamp flickers; a hand reaches in",
+  "camera_motion": "moves slowly over the manuscripts",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down moves slowly over the manuscripts. Initially a page edge lifts. A moment later the lamp flickers. Then a hand reaches in. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S38",
+  "input_image": "S38 (02_image_prompts)",
+  "main_motion": "an axe falls; a tree sways; workers carry soil on their heads",
+  "camera_motion": "pans slowly across the field",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the field. Initially an axe falls. A moment later a tree sways. Then workers carry soil on their heads. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only axes and birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S39",
+  "input_image": "S39 (02_image_prompts)",
+  "main_motion": "the hands press the mud; water drips; the river moves behind",
+  "camera_motion": "holds close on the hands",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The extreme close-up holds close on the hands. Initially the hands press the mud. A moment later water drips. Then the river moves behind. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and digging are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S40",
+  "input_image": "S40 (02_image_prompts)",
+  "main_motion": "the column marches; mist rises; the sun climbs",
+  "camera_motion": "follows the column slowly",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The silhouette follows the column slowly. Initially the column marches. A moment later mist rises. Then the sun climbs. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only marching feet and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S41",
+  "input_image": "S41 (02_image_prompts)",
+  "main_motion": "boats move forward; oars dip; mist drifts",
+  "camera_motion": "glides slowly along the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot glides slowly along the river. Initially boats move forward. A moment later oars dip. Then mist drifts. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and oars are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S42",
+  "input_image": "S42 (02_image_prompts)",
+  "main_motion": "torches move along the walls; sparks fly; the gate swings open",
+  "camera_motion": "descends slowly over the fort",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The high-angle descends slowly over the fort. Initially torches move along the walls. A moment later sparks fly. Then the gate swings open. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only night shouts and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S43",
+  "input_image": "S43 (02_image_prompts)",
+  "main_motion": "the messenger bows; a lamp flickers; a curtain stirs",
+  "camera_motion": "pushes in slowly on the messenger",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the messenger. Initially the messenger bows. A moment later a lamp flickers. Then a curtain stirs. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only echoing hall and silence are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S44",
+  "input_image": "S44 (02_image_prompts)",
+  "main_motion": "dust rises; banners ripple; the elephants plod",
+  "camera_motion": "pans slowly along the column",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly along the column. Initially dust rises. A moment later banners ripple. Then the elephants plod. The figure stays a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only marching and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S45",
+  "input_image": "S45 (02_image_prompts)",
+  "main_motion": "smoke rises from cooking fires; horses move in lines; the river glints",
+  "camera_motion": "glides slowly over the camp",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly over the camp. Initially smoke rises from cooking fires. A moment later horses move in lines. Then the river glints. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a great camp murmur are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S46",
+  "input_image": "S46 (02_image_prompts)",
+  "main_motion": "he points along the river; officers nod; his cloth stirs in the wind",
+  "camera_motion": "pushes in slowly on the commander",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the commander. Initially he points along the river. A moment later officers nod. Then his cloth stirs in the wind. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only river and workers are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S47",
+  "input_image": "S47 (02_image_prompts)",
+  "main_motion": "workers carry baskets; soil is piled; boats pass in the river",
+  "camera_motion": "descends slowly over the embankments",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The high-angle descends slowly over the embankments. Initially workers carry baskets. A moment later soil is piled. Then boats pass in the river. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only digging and shouting are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S48",
+  "input_image": "S48 (02_image_prompts)",
+  "main_motion": "a hand moves a small boat; the lamp flickers; a bamboo marker is set down",
+  "camera_motion": "moves slowly over the model",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down moves slowly over the model. Initially a hand moves a small boat. A moment later the lamp flickers. Then a bamboo marker is set down. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room and clay sounds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S49",
+  "input_image": "S49 (02_image_prompts)",
+  "main_motion": "dust drifts across the blade; the light fades; a breeze stirs the grass",
+  "camera_motion": "holds close on the sword",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close shot holds close on the sword. Initially dust drifts across the blade. A moment later the light fades. Then a breeze stirs the grass. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and silence are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S50",
+  "input_image": "S50 (02_image_prompts)",
+  "main_motion": "he closes the book; he looks up; the lamp flickers",
+  "camera_motion": "pushes in slowly on the historian",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the historian. Initially he closes the book. A moment later he looks up. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S51",
+  "input_image": "S51 (02_image_prompts)",
+  "main_motion": "campfires flicker; boats patrol the water; mist rises",
+  "camera_motion": "pans slowly across the two banks",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the two banks. Initially campfires flicker. A moment later boats patrol the water. Then mist rises. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only night insects and distant drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S52",
+  "input_image": "S52 (02_image_prompts)",
+  "main_motion": "he raises a hand; the elephant steps; banners ripple",
+  "camera_motion": "rises slowly towards the commander",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly towards the commander. Initially he raises a hand. A moment later the elephant steps. Then banners ripple. The figure stays a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only horns and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S53",
+  "input_image": "S53 (02_image_prompts)",
+  "main_motion": "mist drifts; the boats sit still; the light grows",
+  "camera_motion": "holds steady on the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot holds steady on the river. Initially mist drifts. A moment later the boats sit still. Then the light grows. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only silence and water are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S54",
+  "input_image": "S54 (02_image_prompts)",
+  "main_motion": "the page trembles; the lamp flickers; a finger rests on a line",
+  "camera_motion": "holds close on the page",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up holds close on the page. Initially the page trembles. A moment later the lamp flickers. Then a finger rests on a line. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S55",
+  "input_image": "S55 (02_image_prompts)",
+  "main_motion": "soldiers cross; the boats rock; mist drifts under the bridge",
+  "camera_motion": "glides slowly along the boat bridge",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly along the boat bridge. Initially soldiers cross. A moment later the boats rock. Then mist drifts under the bridge. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water, footsteps and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S56",
+  "input_image": "S56 (02_image_prompts)",
+  "main_motion": "the column marches; dust rises; banners of plain cloth stir",
+  "camera_motion": "pans slowly along the column",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly along the column. Initially the column marches. A moment later dust rises. Then banners of plain cloth stir. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only marching feet and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S57",
+  "input_image": "S57 (02_image_prompts)",
+  "main_motion": "the cannons fire; smoke rolls over the water; the Ahom boats turn back",
+  "camera_motion": "shakes gently with each blast",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot shakes gently with each blast. Initially the cannons fire. A moment later smoke rolls over the water. Then the Ahom boats turn back. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only cannon thunder and shouts are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S58",
+  "input_image": "S58 (02_image_prompts)",
+  "main_motion": "smoke drifts past the window; he grips the rail; the attendant steps back",
+  "camera_motion": "pushes in slowly on the commander",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the commander. Initially smoke drifts past the window. A moment later he grips the rail. Then the attendant steps back. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only distant cannon fire are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S59",
+  "input_image": "S59 (02_image_prompts)",
+  "main_motion": "the oars pull in rhythm; spray flies; the commander raises his sword",
+  "camera_motion": "rises slowly towards the prow",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The low-angle rises slowly towards the prow. Initially the oars pull in rhythm. A moment later spray flies. Then the commander raises his sword. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only oars, water and cannon fire are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S60",
+  "input_image": "S60 (02_image_prompts)",
+  "main_motion": "boats close in; arrows cross the smoke; the Mughal boats turn",
+  "camera_motion": "descends slowly over the fight",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The high-angle descends slowly over the fight. Initially boats close in. A moment later arrows cross the smoke. Then the Mughal boats turn. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only shouts, splashing and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S61",
+  "input_image": "S61 (02_image_prompts)",
+  "main_motion": "ripples spread; smoke drifts across; the cap turns slowly",
+  "camera_motion": "holds close on the water",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close shot holds close on the water. Initially ripples spread. A moment later smoke drifts across. Then the cap turns slowly. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and fading shouts are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S62",
+  "input_image": "S62 (02_image_prompts)",
+  "main_motion": "the Mughal boats turn; smoke thins; the Ahom boats hold their line",
+  "camera_motion": "pans slowly across the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the river. Initially the Mughal boats turn. A moment later smoke thins. Then the Ahom boats hold their line. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and fading drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S63",
+  "input_image": "S63 (02_image_prompts)",
+  "main_motion": "dust rises; the column moves west; birds cross the sky",
+  "camera_motion": "glides slowly along the retreat",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial glides slowly along the retreat. Initially dust rises. A moment later the column moves west. Then birds cross the sky. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and distant drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S64",
+  "input_image": "S64 (02_image_prompts)",
+  "main_motion": "the elephant turns; the army moves away; the sun sinks",
+  "camera_motion": "holds steady on the silhouette",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The silhouette holds steady on the silhouette. Initially the elephant turns. A moment later the army moves away. Then the sun sinks. The figure stays a Rajput nobleman of about forty with a full black moustache, a saffron turban with a jewelled pin, a white long coat and a curved sword. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and fading drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S65",
+  "input_image": "S65 (02_image_prompts)",
+  "main_motion": "the lamp flame sways; leaves fall; the dusk deepens",
+  "camera_motion": "pushes in slowly towards the lamp",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly towards the lamp. Initially the lamp flame sways. A moment later leaves fall. Then the dusk deepens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only crickets and wind are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S66",
+  "input_image": "S66 (02_image_prompts)",
+  "main_motion": "the lamp flickers; the cloth stirs; shadows move",
+  "camera_motion": "holds close on the cloth",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up holds close on the cloth. Initially the lamp flickers. A moment later the cloth stirs. Then shadows move. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S67",
+  "input_image": "S67 (02_image_prompts)",
+  "main_motion": "mist drifts across the grass; birds land on the mound; the light brightens",
+  "camera_motion": "pushes in slowly towards the mound",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly towards the mound. Initially mist drifts across the grass. A moment later birds land on the mound. Then the light brightens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only morning birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S68",
+  "input_image": "S68 (02_image_prompts)",
+  "main_motion": "the officer hands over the bundle; the gate creaks; a flag stirs",
+  "camera_motion": "pushes in slowly on the handover",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the handover. Initially the officer hands over the bundle. A moment later the gate creaks. Then a flag stirs. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and a creaking gate are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S69",
+  "input_image": "S69 (02_image_prompts)",
+  "main_motion": "a coin rolls; the lamp flickers; the bag settles",
+  "camera_motion": "holds close on the coins",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up holds close on the coins. Initially a coin rolls. A moment later the lamp flickers. Then the bag settles. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S70",
+  "input_image": "S70 (02_image_prompts)",
+  "main_motion": "the army surges forward; boats land on the bank; smoke rises",
+  "camera_motion": "pushes in slowly towards the fort",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pushes in slowly towards the fort. Initially the army surges forward. A moment later boats land on the bank. Then smoke rises. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only shouts and drums are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S71",
+  "input_image": "S71 (02_image_prompts)",
+  "main_motion": "the boat glides; the water shimmers; birds cross",
+  "camera_motion": "rises slowly over the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial rises slowly over the river. Initially the boat glides. A moment later the water shimmers. Then birds cross. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and morning birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S72",
+  "input_image": "S72 (02_image_prompts)",
+  "main_motion": "the map unrolls; a breeze lifts its edge; the river glints",
+  "camera_motion": "pushes in slowly on the map",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the map. Initially the map unrolls. A moment later a breeze lifts its edge. Then the river glints. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only river wind are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S73",
+  "input_image": "S73 (02_image_prompts)",
+  "main_motion": "a hand adjusts a boat; the lamp flickers; a bamboo marker is set",
+  "camera_motion": "moves slowly over the model",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The top-down moves slowly over the model. Initially a hand adjusts a boat. A moment later the lamp flickers. Then a bamboo marker is set. The figure stays a lean Assamese commander of about forty-five with a trim moustache, a white cotton cloth wrapped as a turban, a plain white cotton tunic with a red-bordered shoulder cloth and a straight sword at his side. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S74",
+  "input_image": "S74 (02_image_prompts)",
+  "main_motion": "his pen moves; he turns a page; the lamp flickers",
+  "camera_motion": "holds over his shoulder",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The over-the-shoulder holds over his shoulder. Initially his pen moves. A moment later he turns a page. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only pen scratching are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S75",
+  "input_image": "S75 (02_image_prompts)",
+  "main_motion": "one gestures; the other nods slowly; the lamp flickers",
+  "camera_motion": "pushes in slowly on the two",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The medium shot pushes in slowly on the two. Initially one gestures. A moment later the other nods slowly. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S76",
+  "input_image": "S76 (02_image_prompts)",
+  "main_motion": "lamps flicker; people bow their heads; the river glints",
+  "camera_motion": "pans slowly across the gathering",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot pans slowly across the gathering. Initially lamps flicker. A moment later people bow their heads. Then the river glints. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only quiet voices and crickets are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S77",
+  "input_image": "S77 (02_image_prompts)",
+  "main_motion": "light slides across the gold; the cloth stirs; the lamp flickers",
+  "camera_motion": "holds close on the medal",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The close-up holds close on the medal. Initially light slides across the gold. A moment later the cloth stirs. Then the lamp flickers. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only a quiet room are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S78",
+  "input_image": "S78 (02_image_prompts)",
+  "main_motion": "the boat drifts; ripples spread; the sun sinks",
+  "camera_motion": "holds steady on the river",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The wide shot holds steady on the river. Initially the boat drifts. A moment later ripples spread. Then the sun sinks. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only water and evening birds are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ },
+ {
+  "scene_id": "S79",
+  "input_image": "S79 (02_image_prompts)",
+  "main_motion": "the light fades; stars appear; the river darkens",
+  "camera_motion": "rises slowly into the sky",
+  "clip_seconds": 10,
+  "pacing": "slow documentary",
+  "negative_constraints": "faces keep their shape; buildings keep their lines; no sudden camera moves",
+  "prompt": "The aerial rises slowly into the sky. Initially the light fades. A moment later stars appear. Then the river darkens. The motion stays slow and realistic like a documentary camera on a steady rig: faces keep their shape and features, buildings keep their straight lines and proportions, people move gently and naturally, cloth, smoke, water and leaves move softly, and the whole shot ends calm and steady. No one speaks; only wind and crickets are heard. Epic historical oil painting of 17th-century Assam and the Brahmaputra with cinematic movie-poster drama."
+ }
+]
