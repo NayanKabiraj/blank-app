@@ -1,887 +1,1419 @@
 {
- "generated": "2026-12-16T03:49:06+00:00",
+ "generated": "2026-12-17T00:09:54+00:00",
  "queries": {
-  "rosogolla history": {
+  "aloo kaise ubale": {
    "suggest": [
     {
-     "phrase": "rosogolla recipe bengali",
-     "score": 19.0
+     "phrase": "aalu ko kaise ubale",
+     "score": 3.49
     },
     {
-     "phrase": "rosogolla full movie bengali 2018",
-     "score": 6.67
+     "phrase": "aloo kaise ubale bina cooker ke",
+     "score": 2.0
     },
     {
-     "phrase": "rosogolla",
-     "score": 1.5
+     "phrase": "aloo kaise ubale in cooker",
+     "score": 1.83
     },
     {
-     "phrase": "history of rasgulla",
+     "phrase": "aloo kaise ubale without cooker",
+     "score": 1.83
+    },
+    {
+     "phrase": "aloo kaise ubale kitni seeti mein",
+     "score": 1.7
+    },
+    {
+     "phrase": "aalu kaise ubale cooker mein",
+     "score": 1.64
+    },
+    {
+     "phrase": "air fryer mein aloo kaise ubale",
+     "score": 1.61
+    },
+    {
+     "phrase": "ifb oven me aloo kaise ubale",
+     "score": 1.6
+    },
+    {
+     "phrase": "aalu kaise ubale jaate hain",
+     "score": 1.12
+    },
+    {
+     "phrase": "aalu kaise ubale bina cooker ke",
+     "score": 1.11
+    },
+    {
+     "phrase": "bina pani ke aloo kaise ubale",
+     "score": 1.11
+    },
+    {
+     "phrase": "aalu kaise ubale microwave mein",
+     "score": 1.1
+    },
+    {
+     "phrase": "anda aloo kaise ubale",
      "score": 1.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 481,
-    "share_shorts": 0.0,
-    "share_questions": 0.47,
-    "median_title_chars": 95,
-    "recurring_words": [
-     "rosogolla",
-     "history",
-     "bengal",
-     "sweet",
-     "food",
-     "rasgulla",
-     "bengali",
-     "odisha",
-     "story"
-    ],
-    "common_tags": [
-     "rosogolla",
-     "rasgulla history",
-     "rasagola",
-     "rosogolla history",
-     "rasgulla",
-     "bengali rasgulla"
-    ],
-    "outliers": [
-     {
-      "title": "এ কি মিষ্টান্ন না ফল? Rosogolla || Movie Scene|| Windows Drama",
-      "channel": "Windows Drama",
-      "views": 219775,
-      "subs": 9640,
-      "ratio": 22.8,
-      "age_days": 1091,
-      "seconds": 174,
-      "tags": []
-     },
-     {
-      "title": "বাংলা না ওড়িশা — রসগোল্লার আসল জন্ম কোথায়? শতবর্ষের বিতর্ক ও অজানা ইতিহাস | History of Rasgolla |",
-      "channel": "গল্প হলেও সত্যি",
-      "views": 72044,
-      "subs": 5750,
-      "ratio": 12.5,
-      "age_days": 81,
-      "seconds": 957,
-      "tags": [
-       "Rosogollar jonmer itihas",
-       "Rosogolla history",
-       "Rasgulla history",
-       "history of rasgulla",
-       "history of rasogolla",
-       "story of rasgolla"
-      ]
-     },
-     {
-      "title": "রসগোল্লা আবিস্কারের ইতিহাস | History of Rosogolla | Nabin Chandra Das | Rosogolla History in Bengali",
-      "channel": "Bay of Bengal",
-      "views": 24012,
-      "subs": 12000,
-      "ratio": 2.0,
-      "age_days": 1949,
-      "seconds": 333,
-      "tags": [
-       "rosogolla",
-       "Rasgulla",
-       "Rasagola",
-       "Discovery of Rosogolla in Bengal",
-       "Nabin Chandra Das",
-       "sponge rosogolla"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "প্রাচীন বাংলার মিষ্টির ইতিহাস ৷ History of Sweets of Bengal #bengalisweets #rosogolla #bengalifood",
-      "channel": "Anirban Das",
-      "views": 305947,
-      "subs": 461000,
-      "ratio": 0.7,
-      "age_days": 1257,
-      "seconds": 450,
-      "tags": [
-       "বাংলা",
-       "অনির্বাণ",
-       "history of sweets of bengal",
-       "history of sweets",
-       "kolkata mishti",
-       "best sweets of kolkata"
-      ]
-     },
-     {
-      "title": "এ কি মিষ্টান্ন না ফল? Rosogolla || Movie Scene|| Windows Drama",
-      "channel": "Windows Drama",
-      "views": 219775,
-      "subs": 9640,
-      "ratio": 22.8,
-      "age_days": 1091,
-      "seconds": 174,
-      "tags": []
-     },
-     {
-      "title": "Rasgulla -  Itihaas Ki Thaali Se | Episode 4 | Food Diaries | Food Culture | Food History",
-      "channel": "EPIC TV",
-      "views": 96607,
-      "subs": 1730000,
-      "ratio": 0.1,
-      "age_days": 1933,
-      "seconds": 315,
-      "tags": [
-       "epic",
-       "itihaas ki thali se",
-       "itihaas ki thali se epic",
-       "rasgulla",
-       "rasgulla origin",
-       "bengali rasgulla"
-      ]
-     },
-     {
-      "title": "বাংলা না ওড়িশা — রসগোল্লার আসল জন্ম কোথায়? শতবর্ষের বিতর্ক ও অজানা ইতিহাস | History of Rasgolla |",
-      "channel": "গল্প হলেও সত্যি",
-      "views": 72044,
-      "subs": 5750,
-      "ratio": 12.5,
-      "age_days": 81,
-      "seconds": 957,
-      "tags": [
-       "Rosogollar jonmer itihas",
-       "Rosogolla history",
-       "Rasgulla history",
-       "history of rasgulla",
-       "history of rasogolla",
-       "story of rasgolla"
-      ]
-     },
-     {
-      "title": "রসগোল্লা বাংলার নাকি ওড়িশার? রসগোল্লার ইতিহাস । History of Rosogolla #rosogolla #bengali #sweet",
-      "channel": "Anirban Das",
-      "views": 44936,
-      "subs": 461000,
-      "ratio": 0.1,
-      "age_days": 871,
-      "seconds": 984,
-      "tags": [
-       "Bengal",
-       "Bengali",
-       "Bangla",
-       "sweet",
-       "sweets of Bengal",
-       "rosogolla"
-      ]
-     }
-    ]
-   }
-  },
-  "rosogolla kar abishkar": {
-   "suggest": [
-    {
-     "phrase": "rosogolla",
-     "score": 19.0
     },
     {
-     "phrase": "rosogolla rosogolla",
-     "score": 6.5
+     "phrase": "dal me aloo kaise ubale",
+     "score": 1.0
     },
     {
-     "phrase": "rosogolla song",
+     "phrase": "electric kettle mein aloo kaise ubale",
+     "score": 1.0
+    },
+    {
+     "phrase": "bina gas ke aloo kaise ubale",
+     "score": 1.0
+    },
+    {
+     "phrase": "lg microwave me aloo kaise ubale",
+     "score": 1.0
+    },
+    {
+     "phrase": "bina aloo ubale samosa kaise banaye",
+     "score": 1.0
+    },
+    {
+     "phrase": "induction par aloo kaise ubale",
+     "score": 0.83
+    },
+    {
+     "phrase": "daal ke saath aloo kaise ubale",
+     "score": 0.75
+    },
+    {
+     "phrase": "aloo ko kaise ubale cooker mein",
      "score": 0.7
     },
     {
-     "phrase": "rosogolla full movie bengali 2018",
+     "phrase": "aloo ko kaise ubale bina cooker ke",
+     "score": 0.64
+    },
+    {
+     "phrase": "aalu kaise ubale without cooker",
+     "score": 0.64
+    },
+    {
+     "phrase": "bina pani aloo kaise ubale",
      "score": 0.5
     },
     {
-     "phrase": "kolkata rosogolla",
-     "score": 0.25
+     "phrase": "otg oven me aloo kaise ubale",
+     "score": 0.5
     },
     {
-     "phrase": "rosogolla recipe bengali",
-     "score": 0.2
+     "phrase": "bhagone me aloo kaise ubale",
+     "score": 0.38
+    },
+    {
+     "phrase": "oven me aloo kaise ubale",
+     "score": 0.33
+    },
+    {
+     "phrase": "chawal ke saath aloo kaise ubale",
+     "score": 0.33
+    },
+    {
+     "phrase": "aalu ko kaise ubale without cooker",
+     "score": 0.33
+    },
+    {
+     "phrase": "aloo cooker mein kaise ubale",
+     "score": 0.3
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 225,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 68,
-    "recurring_words": [
-     "chakraborty",
-     "live",
-     "song",
-     "cover"
-    ],
-    "common_tags": [],
-    "outliers": [
-     {
-      "title": "অভিষেক | মাইকেল মধুসূদন দত্ত | Class 10 | কার্টুন @edutoons_bangla ",
-      "channel": "edutoons bangla",
-      "views": 48900,
-      "subs": 4390,
-      "ratio": 11.1,
-      "age_days": 150,
-      "seconds": 205,
-      "tags": [
-       "অভিষেক কার্টুন",
-       "অভিষেক কবিতার সম্পূর্ণ আলোচনা",
-       "অভিষেক কবিতার বিষয়বস্ত",
-       "অভিষেক class 10 cartoon",
-       "অভিষেক কবিতা মাইকেল মধুসূদন দত্ত class 10",
-       "class 10 bengali অভিষেক"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Amar Moneri Angone | আমার মনেরই অঙ্গনে | Shabnur & Riaz | Runa & Andrew | Bostir Meye | Anupam",
-      "channel": "Anupam Movie Songs",
-      "views": 20903177,
-      "subs": 16800000,
-      "ratio": 1.2,
-      "age_days": 2973,
-      "seconds": 254,
-      "tags": [
-       "Amar Moner Ei Angone bangla movie song",
-       "Shabnur & Riaz",
-       "Runa & Andrew",
-       "Amar Moneri Angone bostir meye movie song",
-       "bostir meye movie song",
-       "shabnur movie song"
-      ]
-     },
-     {
-      "title": "Khushir Sagare Aami | Bourani | Bengali Movie Song | Lata Mangeshkar",
-      "channel": "Angel Bengali Songs",
-      "views": 4588859,
-      "subs": 5290000,
-      "ratio": 0.9,
-      "age_days": 5448,
-      "seconds": 250,
-      "tags": [
-       "Bengali Movie Song",
-       "Bengali movie songs",
-       "Bangla Movie Song",
-       "Bangla Cinemar Gan",
-       "Bengali Cinema Song",
-       "Bengali Film Song"
-      ]
-     },
-     {
-      "title": "A Chitar Agoone | Kumar Sanu | Lyrical Video | Tapasya  |Tapas Paul, Indrani Haldar",
-      "channel": "Sony Music Bangla",
-      "views": 377037,
-      "subs": 1920000,
-      "ratio": 0.2,
-      "age_days": 672,
-      "seconds": 297,
-      "tags": [
-       "a chitar agoone",
-       "kumar sanu songs",
-       "tapasya movie songs",
-       "tapas paul songs",
-       "indrani haldar songs",
-       "bengali lyrical video"
-      ]
-     },
-     {
-      "title": "আবিষ্কার ও আবিষ্কারক || Invention & Inventor || Science GK In Bengali",
-      "channel": "PRITAM Explained",
-      "views": 114082,
-      "subs": 121000,
-      "ratio": 0.9,
-      "age_days": 1325,
-      "seconds": 484,
-      "tags": [
-       "আবিষ্কার ও আবিষ্কারক",
-       "Invention & Inventor",
-       "invention and inventors name list",
-       "invention and discovery",
-       "invention and discovery gk in bengali",
-       "invention and their inventors"
-      ]
-     },
-     {
-      "title": "অভিষেক | মাইকেল মধুসূদন দত্ত | Class 10 | কার্টুন @edutoons_bangla ",
-      "channel": "edutoons bangla",
-      "views": 48900,
-      "subs": 4390,
-      "ratio": 11.1,
-      "age_days": 150,
-      "seconds": 205,
-      "tags": [
-       "অভিষেক কার্টুন",
-       "অভিষেক কবিতার সম্পূর্ণ আলোচনা",
-       "অভিষেক কবিতার বিষয়বস্ত",
-       "অভিষেক class 10 cartoon",
-       "অভিষেক কবিতা মাইকেল মধুসূদন দত্ত class 10",
-       "class 10 bengali অভিষেক"
-      ]
-     }
-    ]
-   }
-  },
-  "rosogolla origin bengal odisha": {
-   "suggest": [
-    {
-     "phrase": "rosogolla recipe bengali",
-     "score": 19.0
-    },
-    {
-     "phrase": "rosogolla",
-     "score": 9.33
-    },
-    {
-     "phrase": "kolkata rosogolla",
-     "score": 2.58
-    },
-    {
-     "phrase": "rosogolla rosogolla",
-     "score": 2.25
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 185,
-    "share_shorts": 0.2,
-    "share_questions": 0.47,
-    "median_title_chars": 89,
-    "recurring_words": [
-     "odisha",
-     "bengal",
-     "rosogolla",
-     "rasgulla",
-     "origin",
-     "history",
-     "west",
-     "story",
-     "sweet",
-     "over"
-    ],
-    "common_tags": [
-     "rasagola",
-     "rasgulla",
-     "rosogolla",
-     "bengal",
-     "rasgulla history",
-     "odisha",
-     "orissa",
-     "latest news"
-    ],
-    "outliers": [
-     {
-      "title": "What Sourav Ganguly Said About Rasagola Origin in 2011 & 2022  | Dadagiri | #Rasgulla #Puri #Odisha",
-      "channel": "Odita Trust",
-      "views": 63378,
-      "subs": 194,
-      "ratio": 63.4,
-      "age_days": 1594,
-      "seconds": 168,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "What Sourav Ganguly Said About Rasagola Origin in 2011 & 2022  | Dadagiri | #Rasgulla #Puri #Odisha",
-      "channel": "Odita Trust",
-      "views": 63378,
-      "subs": 194,
-      "ratio": 63.4,
-      "age_days": 1594,
-      "seconds": 168,
-      "tags": []
-     },
-     {
-      "title": "রসগোল্লা বাংলার নাকি ওড়িশার? রসগোল্লার ইতিহাস । History of Rosogolla #rosogolla #bengali #sweet",
-      "channel": "Anirban Das",
-      "views": 44936,
-      "subs": 461000,
-      "ratio": 0.1,
-      "age_days": 871,
-      "seconds": 984,
-      "tags": [
-       "Bengal",
-       "Bengali",
-       "Bangla",
-       "sweet",
-       "sweets of Bengal",
-       "rosogolla"
-      ]
-     },
-     {
-      "title": "What is Geographical Indications- Rasgulla History- Rosogola battle between Odisha and West Bengal",
-      "channel": "StudyIQ IAS",
-      "views": 5946,
-      "subs": 20600000,
-      "ratio": 0.0,
-      "age_days": 3307,
-      "seconds": 693,
-      "tags": [
-       "rasagola",
-       "rasgoola",
-       "jagannath",
-       "puri",
-       "salipur",
-       "bangla raasgoola"
-      ]
-     },
-     {
-      "title": "Sorry, Odisha! ‘Banglar Rosogolla’ Wins GI Tag | The Quint",
-      "channel": "The Quint",
-      "views": 4822,
-      "subs": 4160000,
-      "ratio": 0.0,
-      "age_days": 3318,
-      "seconds": 185,
-      "tags": [
-       "quint news",
-       "the quint",
-       "latest news",
-       "current news",
-       "quint videos",
-       "news in india"
-      ]
-     },
-     {
-      "title": "Bengal Wins The Fight With Odisha Over Origin Of Rosogolla, Gets GI Tag, Watch, reaction o",
-      "channel": "ABP ANANDA",
-      "views": 3406,
-      "subs": 14600000,
-      "ratio": 0.0,
-      "age_days": 3319,
-      "seconds": 49,
-      "tags": [
-       "Bengal Wins",
-       "Fight With Odisha Over Origin Of Rosogolla",
-       "Gets GI Tag",
-       "Partha Chatterjee",
-       "ABP Ananda Videos"
-      ]
-     }
-    ]
-   }
-  },
-  "rosogolla gi tag": {
-   "suggest": [
-    {
-     "phrase": "rosogolla recipe bengali",
-     "score": 23.5
-    },
-    {
-     "phrase": "rosogolla",
-     "score": 10.5
-    },
-    {
-     "phrase": "rosogolla song",
-     "score": 3.67
-    },
-    {
-     "phrase": "rosogolla rosogolla",
-     "score": 0.25
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 311,
+    "median_seconds": 141,
     "share_shorts": 0.07,
     "share_questions": 0.0,
-    "median_title_chars": 67,
+    "median_title_chars": 89,
     "recurring_words": [
-     "rasgulla",
-     "odisha",
-     "recipe",
-     "rosogolla",
-     "rasagola",
-     "wins"
+     "boil",
+     "potatoes",
+     "cooker",
+     "kaise",
+     "pressure",
+     "potato",
+     "aalu",
+     "ubale",
+     "without"
     ],
     "common_tags": [
-     "rasgulla",
-     "gi tag",
-     "how to make rasgulla",
-     "bengali rasgulla recipe"
+     "how to",
+     "how to boil potatoes",
+     "tips",
+     "wikihow",
+     "diy",
+     "easy",
+     "simple",
+     "how to boil potato"
     ],
     "outliers": [
      {
-      "title": "Lal Rosogolla | Red Rasgulla | Authentic Odisha Rasagola Recipe |  Smart Cooking By Atithi",
-      "channel": "Smart Cooking By Atithi",
-      "views": 2875,
-      "subs": 1190,
-      "ratio": 2.4,
-      "age_days": 2304,
-      "seconds": 396,
+      "title": "How To Use A Pressure Cooker To Boil Potatoes | Veena Gidwani | IFN Sindhi",
+      "channel": "IFN Sindhi",
+      "views": 889348,
+      "subs": 8940,
+      "ratio": 99.5,
+      "age_days": 3956,
+      "seconds": 148,
       "tags": [
-       "lal rasgulla",
-       "rasgulla",
-       "lal rasgulle",
-       "bengali rasgulla recipe",
-       "how to make rasgulla",
-       "Lal Rosogolla"
+       "Kitchen Basics",
+       "I've no time to cook",
+       "quick cooking",
+       "fast cooking",
+       "2 minute recipes",
+       "How to boil potatoes in a pressure cooker"
+      ]
+     },
+     {
+      "title": "How to boil potatoes in pressure cooker | How to boil potatoes | Tips & Tricks / Mountain Girl",
+      "channel": "Aapki Saheli HINDI",
+      "views": 684766,
+      "subs": 8780,
+      "ratio": 78.0,
+      "age_days": 2784,
+      "seconds": 203,
+      "tags": [
+       "Aloo kase ubbale",
+       "How to boil potatoes in pressure cooker",
+       "Tips & tricks",
+       "Mountain girl channel",
+       "Himachali youtuber",
+       "Pahadi youber"
+      ]
+     },
+     {
+      "title": "आलू को कैसे उबाले \\How to boil potatoes in pressure cooker without stains",
+      "channel": "anita navin",
+      "views": 142164,
+      "subs": 3130,
+      "ratio": 45.4,
+      "age_days": 3002,
+      "seconds": 106,
+      "tags": [
+       "how to boil potatoes",
+       "how to boil potato",
+       "how to boil potatoes in pressure cooker in hindi",
+       "how to boil potato in pressure cooker",
+       "aalu ko kese ubale",
+       "kukar me aalu ko kese boil kare"
+      ]
+     },
+     {
+      "title": "माइक्रोवेव में आलू उबालें मिनटों में | Potato boiling in microwave oven @thebawarchis",
+      "channel": "The Bawarchi's",
+      "views": 29044,
+      "subs": 1370,
+      "ratio": 21.2,
+      "age_days": 1058,
+      "seconds": 109,
+      "tags": [
+       "microwave recipe",
+       "microwave hacks",
+       "oven tips",
+       "माइक्रोवेव में आलू कैसे उबाले",
+       "trending video",
+       "youtube video"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Rasgulla Recipe | Tips for Soft Roshogullas | पर्फ़ेक्ट नरम रसगुल्ला की रेसिपी | Chef Sanjyot Keer",
-      "channel": "Your Food Lab",
-      "views": 3295982,
-      "subs": 7450000,
-      "ratio": 0.4,
-      "age_days": 1652,
-      "seconds": 779,
+      "title": "How to Boil Potatoes",
+      "channel": "wikiHow",
+      "views": 1368989,
+      "subs": 930000,
+      "ratio": 1.5,
+      "age_days": 2773,
+      "seconds": 57,
       "tags": [
-       "Recipes",
-       "Comfort food",
-       "Street food",
-       "Indiancuisine"
+       "wikihow",
+       "how to",
+       "diy",
+       "easy",
+       "simple",
+       "tips"
       ]
      },
      {
-      "title": "GI TAG TO RASGULLA",
-      "channel": "Bala Latha Madam",
-      "views": 7181,
-      "subs": 1390000,
-      "ratio": 0.0,
-      "age_days": 2690,
-      "seconds": 311,
+      "title": "How To Use A Pressure Cooker To Boil Potatoes | Veena Gidwani | IFN Sindhi",
+      "channel": "IFN Sindhi",
+      "views": 889348,
+      "subs": 8940,
+      "ratio": 99.5,
+      "age_days": 3956,
+      "seconds": 148,
       "tags": [
-       "సమాచార హక్కు చట్టం లో సవరణలు",
-       "CSB",
-       "IAS",
-       "ACADEMY",
-       "CSB IAS ACADEMY",
-       "MALLAVARAPU"
+       "Kitchen Basics",
+       "I've no time to cook",
+       "quick cooking",
+       "fast cooking",
+       "2 minute recipes",
+       "How to boil potatoes in a pressure cooker"
       ]
      },
      {
-      "title": "Sorry, Odisha! ‘Banglar Rosogolla’ Wins GI Tag | The Quint",
-      "channel": "The Quint",
-      "views": 4822,
-      "subs": 4160000,
-      "ratio": 0.0,
-      "age_days": 3318,
-      "seconds": 185,
+      "title": "बिना पानी कुकर में आलू कैसे उबालें | How to Boil Potato in Pressure Cooker without  Water",
+      "channel": "Brijwasi Vyanjan With Seema",
+      "views": 848684,
+      "subs": 555000,
+      "ratio": 1.5,
+      "age_days": 2699,
+      "seconds": 391,
       "tags": [
-       "quint news",
-       "the quint",
-       "latest news",
-       "current news",
-       "quint videos",
-       "news in india"
+       "आलू उबालने का सबसे बेहतरीन तरीका",
+       "How to Boil Potato Fast in Hindi",
+       "aaloo",
+       "allu",
+       "bina water boil karne ka tarika",
+       "आलू को कैसे उबाले"
       ]
      },
      {
-      "title": "Bengal Wins The Fight With Odisha Over Origin Of Rosogolla, Gets GI Tag, Watch, reaction o",
-      "channel": "ABP ANANDA",
-      "views": 3406,
-      "subs": 14600000,
-      "ratio": 0.0,
-      "age_days": 3319,
-      "seconds": 49,
+      "title": "How to boil potatoes in pressure cooker | How to boil potatoes | Tips & Tricks / Mountain Girl",
+      "channel": "Aapki Saheli HINDI",
+      "views": 684766,
+      "subs": 8780,
+      "ratio": 78.0,
+      "age_days": 2784,
+      "seconds": 203,
       "tags": [
-       "Bengal Wins",
-       "Fight With Odisha Over Origin Of Rosogolla",
-       "Gets GI Tag",
-       "Partha Chatterjee",
-       "ABP Ananda Videos"
+       "Aloo kase ubbale",
+       "How to boil potatoes in pressure cooker",
+       "Tips & tricks",
+       "Mountain girl channel",
+       "Himachali youtuber",
+       "Pahadi youber"
       ]
      },
      {
-      "title": "GI Tag and the Rasgulla Debate",
-      "channel": "GKToday",
-      "views": 2899,
-      "subs": 944000,
-      "ratio": 0.0,
-      "age_days": 2690,
-      "seconds": 186,
+      "title": "नयी ट्रिक से, बिना फटे कुकर में आलू उबलने का बेहतरीन तरीका, How to  boil potatoes in the cooker fast",
+      "channel": "Shaluzlovebook Kitchen. ",
+      "views": 361678,
+      "subs": 3710000,
+      "ratio": 0.1,
+      "age_days": 3138,
+      "seconds": 220,
       "tags": [
-       "gktoday",
-       "trivia",
-       "upsc gk",
-       "ssc gk",
-       "cgl gk",
-       "government exam gk"
+       "how to boil potato",
+       "potatoes",
+       "how to boil potatoes",
+       "how to boil potatoes in microwave",
+       "how to",
+       "boiled potatoes"
       ]
      }
     ]
    }
   },
-  "nobin chandra das rosogolla": {
+  "dahi kaise jamaye": {
    "suggest": [
     {
-     "phrase": "rosogolla recipe bengali",
-     "score": 19.25
+     "phrase": "dahi kaise jamaye ghar par",
+     "score": 1.5
     },
     {
-     "phrase": "kolkata rosogolla",
-     "score": 5.17
+     "phrase": "dahi kaise jamaye nimbu se",
+     "score": 1.29
     },
     {
-     "phrase": "rosogolla full movie bengali 2018",
-     "score": 3.5
+     "phrase": "dahi ghar par kaise jamaye",
+     "score": 1.25
     },
     {
-     "phrase": "rosogolla",
-     "score": 2.0
+     "phrase": "dahi kaise jamaye fridge mein",
+     "score": 1.24
+    },
+    {
+     "phrase": "dahi kaise jamaye bina dahi ke",
+     "score": 1.2
+    },
+    {
+     "phrase": "dahi kaise jamaye without dahi",
+     "score": 1.17
+    },
+    {
+     "phrase": "dahi kaise jamaye mirch se",
+     "score": 1.17
+    },
+    {
+     "phrase": "dahi kaise jamaye dahi se",
+     "score": 1.11
+    },
+    {
+     "phrase": "dahi kaise jamaye pani na chhode",
+     "score": 1.11
+    },
+    {
+     "phrase": "dahi kaise jamaye thand me",
+     "score": 1.1
+    },
+    {
+     "phrase": "dahi kaise jamaye aaenge",
+     "score": 1.0
+    },
+    {
+     "phrase": "dahi kaise jamaye cook with parul",
+     "score": 1.0
+    },
+    {
+     "phrase": "ek katori dahi kaise jamaye",
+     "score": 1.0
+    },
+    {
+     "phrase": "ek raat me dahi kaise jamaye",
+     "score": 1.0
+    },
+    {
+     "phrase": "dahi kaise jamaye hari mirch se",
+     "score": 1.0
+    },
+    {
+     "phrase": "dahi kaise jamaye in winter",
+     "score": 1.0
+    },
+    {
+     "phrase": "dahi kaise jamaye ki khatti na ho",
+     "score": 1.0
+    },
+    {
+     "phrase": "lal dahi kaise jamaye",
+     "score": 1.0
+    },
+    {
+     "phrase": "dahi kaise jamaye odia",
+     "score": 1.0
+    },
+    {
+     "phrase": "dahi kaise jamaye recipe",
+     "score": 1.0
+    },
+    {
+     "phrase": "dahi kaise jamaye steel ke bartan",
+     "score": 1.0
+    },
+    {
+     "phrase": "dahi kaise jamaye bina jaman ke",
+     "score": 0.98
+    },
+    {
+     "phrase": "dahi kaise jamaye chatori rajani",
+     "score": 0.83
+    },
+    {
+     "phrase": "dahi kaise jamaye milk powder",
+     "score": 0.75
+    },
+    {
+     "phrase": "dahi kaise jamaye jata hai",
+     "score": 0.7
+    },
+    {
+     "phrase": "dahi kaise jamaye jo khatta na ho",
+     "score": 0.64
+    },
+    {
+     "phrase": "dahi kaise jamaye sagar kitchen",
+     "score": 0.63
+    },
+    {
+     "phrase": "dahi kaise jamaye dudh se",
+     "score": 0.62
+    },
+    {
+     "phrase": "dahi kaise jamaye ki pani na chhode",
+     "score": 0.6
+    },
+    {
+     "phrase": "dahi kaise jamaye fridge mein rakh kar",
+     "score": 0.58
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 160,
-    "share_shorts": 0.13,
-    "share_questions": 0.07,
-    "median_title_chars": 87,
+    "median_seconds": 257,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 82,
     "recurring_words": [
-     "chandra",
-     "rosogolla",
-     "nabin",
-     "inventor",
-     "vlog",
-     "nobin",
-     "sweet",
-     "kolkata",
-     "rossogolla",
-     "bengali"
+     "curd",
+     "dahi",
+     "make",
+     "home",
+     "thick",
+     "kaise",
+     "jamaye",
+     "recipe",
+     "jamane"
     ],
     "common_tags": [
-     "nabin chandra das",
-     "rosogolla"
+     "curd recipe",
+     "dahi",
+     "dahi recipe",
+     "दही जमाने का सही तरीका",
+     "how to make curd at home"
     ],
     "outliers": [
      {
-      "title": "Nobin Chandra Das Inventor of Rossogolla",
-      "channel": "Dhiman Das",
-      "views": 41656,
-      "subs": 343,
-      "ratio": 41.7,
-      "age_days": 5540,
-      "seconds": 270,
+      "title": "घर पर दही कैसे जमाये - दही जमाने का तरीका - Curd Recipe at Home",
+      "channel": "The Indian Cook",
+      "views": 363561,
+      "subs": 3950,
+      "ratio": 92.0,
+      "age_days": 2008,
+      "seconds": 111,
       "tags": [
-       "Nobin",
-       "Chandra",
-       "Das",
-       "Inventor",
-       "of",
-       "Rossogolla"
-      ]
-     },
-     {
-      "title": "HISTORY OF ROSOGOLLA | NABIN CHANDRA DAS | K C DAS | BENGALI SWEETS | WALK WITH BONG BOYS | KOLKATA",
-      "channel": "SB VLOGS",
-      "views": 16707,
-      "subs": 1690,
-      "ratio": 9.9,
-      "age_days": 1893,
-      "seconds": 473,
-      "tags": [
-       "history of rasgulla",
-       "nobin chandra das",
-       "vola moira",
-       "রসগোল্লা'র ইতিহাস",
-       "history of rosogolla",
-       "nabin chandra das"
+       "curd recipe",
+       "घर पर दही कैसे जमाये",
+       "फ्रिज में दही कैसे जमाये",
+       "घर में दही कैसे जमाये",
+       "मलाई वाला दही कैसे जमाये",
+       "दूध का दही कैसे जमाये"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Rosogolla || Movie Scene || Ujaan Gangully || Kharaj Mukherjee || @windowsdramaofficial",
-      "channel": "WINDOWS",
-      "views": 55928,
-      "subs": 926000,
-      "ratio": 0.1,
-      "age_days": 1218,
-      "seconds": 67,
-      "tags": []
-     },
-     {
-      "title": "Nobin Chandra Das Inventor of Rossogolla",
-      "channel": "Dhiman Das",
-      "views": 41656,
-      "subs": 343,
-      "ratio": 41.7,
-      "age_days": 5540,
-      "seconds": 270,
+      "title": "सिर्फ 1-2 घंटे मे हलवाई जैसा मलाई वाला गाढ़ा दही तैयार होगा इस सीक्रेट ट्रिक से | Creamy Thick Curd",
+      "channel": "Masala Kitchen",
+      "views": 8851683,
+      "subs": 8960000,
+      "ratio": 1.0,
+      "age_days": 2061,
+      "seconds": 486,
       "tags": [
-       "Nobin",
-       "Chandra",
-       "Das",
-       "Inventor",
-       "of",
-       "Rossogolla"
+       "masala kitchen",
+       "recipe by poonam devnani",
+       "halwai wala dahi",
+       "curd recipe",
+       "dahi recipe",
+       "दही जमाने का सही तरीका"
       ]
      },
      {
-      "title": "HISTORY OF ROSOGOLLA | NABIN CHANDRA DAS | K C DAS | BENGALI SWEETS | WALK WITH BONG BOYS | KOLKATA",
-      "channel": "SB VLOGS",
-      "views": 16707,
-      "subs": 1690,
-      "ratio": 9.9,
-      "age_days": 1893,
-      "seconds": 473,
+      "title": "Make Dahi or Curd at home | दही कैसे जमायें । How to make thick curd recipe",
+      "channel": "NishaMadhulika",
+      "views": 5021418,
+      "subs": 15200000,
+      "ratio": 0.3,
+      "age_days": 5165,
+      "seconds": 234,
       "tags": [
-       "history of rasgulla",
-       "nobin chandra das",
-       "vola moira",
-       "রসগোল্লা'র ইতিহাস",
-       "history of rosogolla",
-       "nabin chandra das"
+       "dahi",
+       "curt",
+       "yogurt",
+       "dahi at home in hindi",
+       "dahi at home with lemon",
+       "dahi at home without starter"
       ]
      },
      {
-      "title": "রসগোল্লার জন্মস্থান!! নবীন চন্দ্র দাশ, রসগোল্লার সৃষ্টিকর্তা। কোথায় এই মিষ্টি পাওয়া যায়??",
-      "channel": "Snehashis Kingdom",
-      "views": 2525,
-      "subs": 4500,
-      "ratio": 0.6,
-      "age_days": 1779,
-      "seconds": 418,
+      "title": "Dahi Jamane Ka Sahi Tarika | میٹھا سخت موٹی بلائی والا دھی جمانے کا طریقہ | BaBa Food RRC",
+      "channel": "BaBa Food RRC",
+      "views": 2281972,
+      "subs": 5360000,
+      "ratio": 0.4,
+      "age_days": 1776,
+      "seconds": 387,
       "tags": [
-       "#food"
+       "baba food rrc",
+       "baba food kitchen",
+       "baba food recipes",
+       "baba food Chef Rizwan",
+       "Chef Rizwan",
+       "dahi jamane ka sahi tareeka halwai jaisa"
       ]
      },
      {
-      "title": "Reaction of NabinChandra Sas's family, who is the inventor of Rasogolla",
-      "channel": "Zee 24 Ghanta",
-      "views": 1490,
-      "subs": 7560000,
-      "ratio": 0.0,
-      "age_days": 3319,
-      "seconds": 151,
+      "title": "How to make set Curd at home in Winters | कैसे दही जमाए मार्केट जैसा जमाना | Kunal Kapur Recipes",
+      "channel": "Kunal Kapur",
+      "views": 2145304,
+      "subs": 6240000,
+      "ratio": 0.3,
+      "age_days": 2877,
+      "seconds": 145,
       "tags": [
-       "Zee 24 ghanta",
-       "bangla news",
-       "zee bangla news",
-       "24 ghanta",
-       "bengal news",
-       "bengali news"
+       "Kunal Kapoor recipes",
+       "curd",
+       "how to set curd",
+       "set curd",
+       "dahi",
+       "सर्दियों में दही कैसे जमाएँ"
+      ]
+     },
+     {
+      "title": "How to make thick Curd at home | ऐसे बनाएंगे तो एक ही बार मे मास्टर हो जाएंगे |😃",
+      "channel": "Bristi Home Kitchen",
+      "views": 2026560,
+      "subs": 7750000,
+      "ratio": 0.3,
+      "age_days": 1069,
+      "seconds": 369,
+      "tags": [
+       "dahi recipe",
+       "curd recipe",
+       "दही जमाने का सही तरीका",
+       "how to make dahi",
+       "yogurt recipe",
+       "dahi recipe in hindi"
       ]
      }
     ]
    }
   },
-  "odisha rasagola history": {
-   "suggest": [],
+  "hara dhaniya kaise store kare": {
+   "suggest": [
+    {
+     "phrase": "hara dhaniya kaise store karen",
+     "score": 3.33
+    },
+    {
+     "phrase": "hara dhaniya lambe samay tak kaise store kare",
+     "score": 3.0
+    },
+    {
+     "phrase": "hara dhaniya ko fresh kaise rakhe",
+     "score": 2.42
+    },
+    {
+     "phrase": "dhaniya ko fresh kaise rakhe",
+     "score": 0.58
+    },
+    {
+     "phrase": "hara dhaniya ko kaise store kare",
+     "score": 0.25
+    },
+    {
+     "phrase": "hara dhaniya sukha kar kaise store karen",
+     "score": 0.2
+    },
+    {
+     "phrase": "bina fridge ke hara dhaniya kaise store karen",
+     "score": 0.17
+    }
+   ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 480,
-    "share_shorts": 0.0,
-    "share_questions": 0.33,
-    "median_title_chars": 75,
+    "median_seconds": 290,
+    "share_shorts": 0.07,
+    "share_questions": 0.2,
+    "median_title_chars": 94,
     "recurring_words": [
-     "rasgulla",
-     "odisha",
-     "history",
-     "bengal",
-     "rasagola",
-     "sweet",
-     "story",
-     "west"
+     "coriander",
+     "store",
+     "leaves",
+     "green",
+     "months",
+     "kitchen"
     ],
     "common_tags": [
-     "odisha rasagola",
-     "rasagola",
-     "rasgulla history",
-     "rasagola history",
-     "history of rasgulla",
-     "rasgulla",
-     "kunal vijaykar",
-     "kunal vijayakar"
+     "how to store coriander leaves",
+     "how to store coriander",
+     "how to store cilantro for long time",
+     "how to store curry leaves",
+     "how to keep coriander leaves fresh for long",
+     "how to store coriander for long time",
+     "how to store mint leaves",
+     "coriander"
     ],
     "outliers": [
      {
-      "title": "What Sourav Ganguly Said About Rasagola Origin in 2011 & 2022  | Dadagiri | #Rasgulla #Puri #Odisha",
-      "channel": "Odita Trust",
-      "views": 63378,
-      "subs": 194,
-      "ratio": 63.4,
-      "age_days": 1594,
-      "seconds": 168,
-      "tags": []
+      "title": "इन 4 तरीकों से धनिए को स्टोर करें पूरे 1 साल तक खराब नहीं होगा | Hare Dhaniya Ko Store Kaise Karen",
+      "channel": "Kavita Food Corner",
+      "views": 609137,
+      "subs": 181000,
+      "ratio": 3.4,
+      "age_days": 2175,
+      "seconds": 413,
+      "tags": [
+       "Hare Dhaniya ko store kaise karen",
+       "how to make Dhaniya powder",
+       "how to store coriander leaves for long time",
+       "how to store coriander leaves",
+       "how to store coriander leaves for months?",
+       "homemade coriander powder"
+      ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Odisha: Temple Kitchens & Rasgulla’s Legacy | Raja Rasoi Aur Anya Kahaniyaan S02 Ep 2",
-      "channel": "EPIC TV",
-      "views": 403078,
-      "subs": 1730000,
-      "ratio": 0.2,
-      "age_days": 472,
-      "seconds": 1359,
+      "title": "बिना फ्रिज़ के एक साल तक स्टोर करें हरा धनिया पत्ती। How to store Coriander leaves for months?",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 5199770,
+      "subs": 8330000,
+      "ratio": 0.6,
+      "age_days": 2201,
+      "seconds": 351,
       "tags": [
-       "epic",
-       "the epic channel",
-       "epic channel shows",
-       "epic channel",
-       "epic channel episodes",
-       "Odisha food culture"
+       "how to store coriander leaves",
+       "how to store coriander",
+       "how to store coriander for long time",
+       "how to store curry leaves",
+       "how to store cilantro for long time",
+       "how to store mint leaves"
       ]
      },
      {
-      "title": "What Sourav Ganguly Said About Rasagola Origin in 2011 & 2022  | Dadagiri | #Rasgulla #Puri #Odisha",
-      "channel": "Odita Trust",
-      "views": 63378,
-      "subs": 194,
-      "ratio": 63.4,
-      "age_days": 1594,
-      "seconds": 168,
+      "title": "1-2 महीने तक हरी मिर्च और हरे धनिया को इस तरह करे स्टोर-How to store green chilli and coriander,long",
+      "channel": "Shaluzlovebook Kitchen. ",
+      "views": 2547471,
+      "subs": 3710000,
+      "ratio": 0.7,
+      "age_days": 2948,
+      "seconds": 493,
+      "tags": [
+       "how to store coriander leaves",
+       "how to store coriander",
+       "coriander leaves",
+       "how to store coriander for long time",
+       "how to store curry leaves",
+       "how to store cilantro for long time"
+      ]
+     },
+     {
+      "title": "धनिया, मिर्च, पुदीना, करीपत्ता स्टोर करके कैसे रखें ? मेरा तरीका । How I store Coriander leaves etc",
+      "channel": "NishaMadhulika",
+      "views": 1940166,
+      "subs": 15200000,
+      "ratio": 0.1,
+      "age_days": 1646,
+      "seconds": 444,
+      "tags": [
+       "how to store dhaniya patta",
+       "how to store coriander leaves for week",
+       "how to store green chilli",
+       "how to store kari pataa",
+       "tips video",
+       "nisha madhulika tips video"
+      ]
+     },
+     {
+      "title": "How To Keep Coriander Leaves Fresh For Long | Useful Kitchen Tip by Kabitaskitchen",
+      "channel": "Kabita's Kitchen",
+      "views": 916919,
+      "subs": 14600000,
+      "ratio": 0.1,
+      "age_days": 3788,
+      "seconds": 220,
+      "tags": [
+       "useful kitchen hacks",
+       "how to store curry leaves",
+       "how to store mint leaves",
+       "how to store cilantro for long time",
+       "cilantro saving tip",
+       "how to keep coriander leaves fresh for long"
+      ]
+     },
+     {
+      "title": "इन 4 तरीकों से धनिए को स्टोर करें पूरे 1 साल तक खराब नहीं होगा | Hare Dhaniya Ko Store Kaise Karen",
+      "channel": "Kavita Food Corner",
+      "views": 609137,
+      "subs": 181000,
+      "ratio": 3.4,
+      "age_days": 2175,
+      "seconds": 413,
+      "tags": [
+       "Hare Dhaniya ko store kaise karen",
+       "how to make Dhaniya powder",
+       "how to store coriander leaves for long time",
+       "how to store coriander leaves",
+       "how to store coriander leaves for months?",
+       "homemade coriander powder"
+      ]
+     }
+    ]
+   }
+  },
+  "jali hui dal kaise thik kare": {
+   "suggest": [
+    {
+     "phrase": "jali hui dal ko kaise thik kare",
+     "score": 6.0
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 318,
+    "share_shorts": 0.07,
+    "share_questions": 0.0,
+    "median_title_chars": 96,
+    "recurring_words": [
+     "recipe",
+     "jali",
+     "kaise",
+     "smell",
+     "tadka",
+     "karen",
+     "urad",
+     "burnt",
+     "thik",
+     "tarika"
+    ],
+    "common_tags": [
+     "jali hui sabji ko kaise theek kare"
+    ],
+    "outliers": [
+     {
+      "title": "white urad dal recipe l how to make white urad dal",
+      "channel": "Desi Khana ",
+      "views": 94774,
+      "subs": 1440,
+      "ratio": 65.8,
+      "age_days": 1302,
+      "seconds": 127,
       "tags": []
      },
      {
-      "title": "Who Won the Rasgulla War? Bengal vs. Odisha | A Century of Stories | 10",
-      "channel": "A Century Of Stories ",
-      "views": 8944,
-      "subs": 45000,
+      "title": "Urad Dal Tadka Recipe 😋 | Dhuli Urad Dal Recipe | Dhaba Style - White Urad dal recipe 🤤",
+      "channel": "56 Vyanjan Cook With Shweta",
+      "views": 195572,
+      "subs": 4680,
+      "ratio": 41.8,
+      "age_days": 930,
+      "seconds": 239,
+      "tags": [
+       "Dal fry recipe",
+       "Dhaba style dal tadka",
+       "Lehsuni dal tadka",
+       "Restaurant style dal tadka",
+       "Urad dal",
+       "Urad dal recipe"
+      ]
+     },
+     {
+      "title": "How to fix burnt curry | سالن میں سے جلے کی بو دور کرنے کا طریقہ | Remedies for burnt food",
+      "channel": "Cook with Maha",
+      "views": 174773,
+      "subs": 6720,
+      "ratio": 26.0,
+      "age_days": 1842,
+      "seconds": 137,
+      "tags": [
+       "How to fix burnt smell from food",
+       "How to remove burnt smell from curry",
+       "How to remove burnt smell from gravy",
+       "Salan m se jalne ki smell door karne ka tareka",
+       "Salan main se jale ki smell khatm karne ka tareka",
+       "Agar salan jul jaye tu kya kiya jaye"
+      ]
+     },
+     {
+      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen, Dal Recipe, Jali Hui Dal Ko Kaise Thik Karen Dal Tadka Recipe",
+      "channel": "Aarohi cooking Recipe",
+      "views": 133173,
+      "subs": 9940,
+      "ratio": 13.4,
+      "age_days": 1929,
+      "seconds": 352,
+      "tags": [
+       "Jali hui daal ki smell kaise dur karen, jali hui chane dal ko kaise thik karen, tur dal recipe, udad ki daal recipe, masuri dal recipe, masoor ki dal, chana dal, toor da, l sbhi dal ki jale ka smell theek kare, jali hui dal ko thik karne ka tarika, jali hui daal, jali hui dal ko kaise thik karen, How to remove burnt smell from food, dal makhni jal gai ho to lgaye ye chonk,dal makhni, dal tadka lgane ke bad jal jaye to bhi ap ye tadka lga skte hai"
+      ]
+     },
+     {
+      "title": "जली हुई सब्जी का स्वाद कैसे ठीक करें/Sabji,Curry,Salan jal jaye to kya kare/remove burnt curry smell",
+      "channel": "loving moms kitchen n more",
+      "views": 324480,
+      "subs": 31100,
+      "ratio": 10.4,
+      "age_days": 2012,
+      "seconds": 170,
+      "tags": [
+       "sabji jalne par kya kare",
+       "burnt curry smell",
+       "how to remove burnt smell from food",
+       "how to remove burnt smell from sabji",
+       "daal jalne par kya kare",
+       "loving moms kitchen n more"
+      ]
+     },
+     {
+      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen l Jali Hui Daal l  जली हुई दाल का स्वाद ठीक करें मिनटों में",
+      "channel": "Aarohi cooking Recipe",
+      "views": 62792,
+      "subs": 9940,
+      "ratio": 6.3,
+      "age_days": 1775,
+      "seconds": 422,
+      "tags": [
+       "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe l jali hui dal ko thik karne ka tarika, dal tadka",
+       "Jali hui daal ki smell kaise dur karen, jali hui chane dal ko kaise thik karen, tur dal recipe, udad ki daal recipe, masuri dal recipe, masoor ki dal, chana dal, toor da, l sbhi dal ki jale ka smell theek kare, jali hui dal ko thik karne ka tarika, jali hui daal, jali hui dal ko kaise thik karen, How to remove burnt smell from food, dal makhni jal gai ho to lgaye ye",
+       "Dal Recipe"
+      ]
+     },
+     {
+      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe,jali hui dal ko thik karne ka tarika dal tadka",
+      "channel": "Aarohi cooking Recipe",
+      "views": 51625,
+      "subs": 9940,
+      "ratio": 5.2,
+      "age_days": 936,
+      "seconds": 617,
+      "tags": [
+       "jali hui dal ka swad kaise theek Karen",
+       "jali hui dal ko kaise sahi karen",
+       "jali hui dal ki smell kaise dur kare",
+       "jali hui dal ka theek Karen ka tarika",
+       "Aarohi cooking recipe"
+      ]
+     },
+     {
+      "title": "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe, jali hui dal ko thik karne ka tarika l dal tadka",
+      "channel": "Aarohi cooking Recipe",
+      "views": 37862,
+      "subs": 9940,
+      "ratio": 3.8,
+      "age_days": 1100,
+      "seconds": 421,
+      "tags": [
+       "Jali Hui Dal Ki Smell Kaise Dur Karen l Dal Recipe, jali hui dal ko thik karne ka tarika l dal tadka",
+       "jali hui sabji ko kaise theek kare"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Dal Tadka Is Tarah Se Banae Khane Walo Ko Maza Aa Jae | Dal Tadka Very Tasty And Easy Recipe",
+      "channel": "Shan e Delhi",
+      "views": 1352534,
+      "subs": 2570000,
+      "ratio": 0.5,
+      "age_days": 1662,
+      "seconds": 352,
+      "tags": [
+       "shane delhi",
+       "shane dilli",
+       "dal",
+       "dal tadka",
+       "mash ki dal",
+       "dal makhni"
+      ]
+     },
+     {
+      "title": "बची हुई दाल से बनाएं इतना टेस्टी नाश्ता कि खाकर यकीन नहीं होगा कि आपने बनाया है leftover Dal Nashta",
+      "channel": "Dolly Tomar",
+      "views": 923915,
+      "subs": 3260000,
+      "ratio": 0.3,
+      "age_days": 2308,
+      "seconds": 318,
+      "tags": [
+       "dal ka nashta",
+       "bachi huyi daal ka nashta",
+       "leftover dal nashta in hindi",
+       "daal nashta in hindi",
+       "dal ki recipe",
+       "how to make dal nashta"
+      ]
+     },
+     {
+      "title": "जली हुई सब्जी का स्वाद कैसे ठीक करें/Sabji,Curry,Salan jal jaye to kya kare/remove burnt curry smell",
+      "channel": "loving moms kitchen n more",
+      "views": 324480,
+      "subs": 31100,
+      "ratio": 10.4,
+      "age_days": 2012,
+      "seconds": 170,
+      "tags": [
+       "sabji jalne par kya kare",
+       "burnt curry smell",
+       "how to remove burnt smell from food",
+       "how to remove burnt smell from sabji",
+       "daal jalne par kya kare",
+       "loving moms kitchen n more"
+      ]
+     },
+     {
+      "title": "Taste Transformation! Leftover Dal Recipes you won’t believe! I Breakfast Recipes I Pankaj Bhadouria",
+      "channel": "MasterChef Pankaj Bhadouria",
+      "views": 248571,
+      "subs": 2560000,
+      "ratio": 0.1,
+      "age_days": 1331,
+      "seconds": 763,
+      "tags": [
+       "leftover dal recipe",
+       "leftover toor dal recipe",
+       "dal paratha recipe",
+       "leftover dal dosa",
+       "leftover dal tikki",
+       "leftover recipes"
+      ]
+     },
+     {
+      "title": "Urad Dal Tadka Recipe 😋 | Dhuli Urad Dal Recipe | Dhaba Style - White Urad dal recipe 🤤",
+      "channel": "56 Vyanjan Cook With Shweta",
+      "views": 195572,
+      "subs": 4680,
+      "ratio": 41.8,
+      "age_days": 930,
+      "seconds": 239,
+      "tags": [
+       "Dal fry recipe",
+       "Dhaba style dal tadka",
+       "Lehsuni dal tadka",
+       "Restaurant style dal tadka",
+       "Urad dal",
+       "Urad dal recipe"
+      ]
+     }
+    ]
+   }
+  },
+  "bacha hua chawal kaise rakhe": {
+   "suggest": [
+    {
+     "phrase": "bacha hua chawal ki recipe",
+     "score": 17.5
+    },
+    {
+     "phrase": "bacha hua chawal kaise",
+     "score": 4.0
+    },
+    {
+     "phrase": "rat ka bacha hua chawal recipe",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 246,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 91,
+    "recurring_words": [
+     "rice",
+     "leftover",
+     "recipe",
+     "fried",
+     "chawal",
+     "nashta"
+    ],
+    "common_tags": [
+     "rice recipe",
+     "leftover rice recipes",
+     "rice",
+     "breakfast recipe",
+     "breakfast recipes",
+     "chawal ke aate ka nashta",
+     "chawal ke aate ka nasta",
+     "easy breakfast recipe"
+    ],
+    "outliers": [
+     {
+      "title": "5 मिनट में बचे हुए चावल से बनाये टेस्टी रेसिपी |delicious leftover rice recipe | fried rice",
+      "channel": "aboywithwok",
+      "views": 3539654,
+      "subs": 100000,
+      "ratio": 35.4,
+      "age_days": 3078,
+      "seconds": 129,
+      "tags": [
+       "leftover rice recipes",
+       "rice",
+       "how to cook rice",
+       "how to cook fried rice",
+       "fried rice indian style",
+       "veg dum biryani"
+      ]
+     },
+     {
+      "title": "Instant Fried Rice with leftover Rice | 3S Kitchen",
+      "channel": "3S Kitchen",
+      "views": 1000624,
+      "subs": 110000,
+      "ratio": 9.1,
+      "age_days": 3318,
+      "seconds": 93,
+      "tags": [
+       "leftover rice",
+       "leftover rice recipe",
+       "rice kabab",
+       "recipe with leftover rice",
+       "leftover recipe",
+       "rice recipe"
+      ]
+     },
+     {
+      "title": "न देखा होगा न बनाया होगा बचे हुए चावल का इतना Tasty नाश्ता कि सब खाते ही जाएं Leftover rice nashta",
+      "channel": "Kitchen Magic by Vanisha",
+      "views": 2459968,
+      "subs": 748000,
+      "ratio": 3.3,
+      "age_days": 1247,
+      "seconds": 208,
+      "tags": [
+       "breakfast recipe",
+       "breakfast recipes",
+       "chawal ke aate ka nashta",
+       "chawal ke aate ka nasta",
+       "easy breakfast recipe",
+       "easy breakfast recipes"
+      ]
+     },
+     {
+      "title": "बचे हुए चावल से स्वादिष्ट फ्राइड राइस! बस 3 मिनट में टेस्टी नास्ता! Homemade Fried Rice, ",
+      "channel": "Food With Aarti Pooja",
+      "views": 51881,
+      "subs": 19900,
+      "ratio": 2.6,
+      "age_days": 418,
+      "seconds": 208,
+      "tags": [
+       "Food with Aarti Pooja",
+       "Fry",
+       "bache chawal ka nashta",
+       "bache hue chawal",
+       "bache hue chawal ki recipe",
+       "chawal Ki Recipe"
+      ]
+     },
+     {
+      "title": "अब बचे हुए चावल को फेकने की जरूरत नही | बासी चावल ताजा करने का नया तरीका | rice recipe |",
+      "channel": "Shail Ki Rasoi",
+      "views": 24185,
+      "subs": 10200,
+      "ratio": 2.4,
+      "age_days": 1330,
+      "seconds": 355,
+      "tags": [
+       "Shail ki rasoi",
+       "easy recipe",
+       "rice",
+       "rice recipe",
+       "how to make rice",
+       "rice recipe in indian"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Leftover Rice Recipe |सुबह का नाश्ता बनाया 1 चम्मच तेल मे,कल के बचे चावल से|",
+      "channel": "Bristi Home Kitchen",
+      "views": 7115294,
+      "subs": 7750000,
+      "ratio": 0.9,
+      "age_days": 927,
+      "seconds": 508,
+      "tags": []
+     },
+     {
+      "title": "बचे हुए चावल की इतनी टेस्टी रेसिपी देख के आप हैरान रह जाओगे | Leftover Rice Breakfast",
+      "channel": "bharatzkitchen HINDI",
+      "views": 4055035,
+      "subs": 15000000,
+      "ratio": 0.3,
+      "age_days": 3029,
+      "seconds": 246,
+      "tags": [
+       "recipe",
+       "in hindi",
+       "tasty",
+       "spice",
+       "indian recipe",
+       "recipe in hindi"
+      ]
+     },
+     {
+      "title": "5 मिनट में बचे हुए चावल से बनाये टेस्टी रेसिपी |delicious leftover rice recipe | fried rice",
+      "channel": "aboywithwok",
+      "views": 3539654,
+      "subs": 100000,
+      "ratio": 35.4,
+      "age_days": 3078,
+      "seconds": 129,
+      "tags": [
+       "leftover rice recipes",
+       "rice",
+       "how to cook rice",
+       "how to cook fried rice",
+       "fried rice indian style",
+       "veg dum biryani"
+      ]
+     },
+     {
+      "title": "न देखा होगा न बनाया होगा बचे हुए चावल का इतना Tasty नाश्ता कि सब खाते ही जाएं Leftover rice nashta",
+      "channel": "Kitchen Magic by Vanisha",
+      "views": 2459968,
+      "subs": 748000,
+      "ratio": 3.3,
+      "age_days": 1247,
+      "seconds": 208,
+      "tags": [
+       "breakfast recipe",
+       "breakfast recipes",
+       "chawal ke aate ka nashta",
+       "chawal ke aate ka nasta",
+       "easy breakfast recipe",
+       "easy breakfast recipes"
+      ]
+     },
+     {
+      "title": "Leftover rice recipe |से पता चला है,जान बूझकर Daily ज्यादा बना रही हूँ |😀",
+      "channel": "Bristi Home Kitchen",
+      "views": 1374882,
+      "subs": 7750000,
       "ratio": 0.2,
-      "age_days": 1157,
-      "seconds": 603,
+      "age_days": 594,
+      "seconds": 315,
       "tags": [
-       "kunal vijaykar",
-       "kunal vijayakar",
-       "indian history in english",
-       "the history of india",
-       "rasgulla war",
-       "bengali rasgulla"
+       "eftover rice recipe",
+       "leftover rice recipes",
+       "rice idli recipe",
+       "idli recipe",
+       "soft idli recipe",
+       "left over rice idli"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips in hindi": {
+   "suggest": [
+    {
+     "phrase": "kitchen टिप्स",
+     "score": 10.42
+    },
+    {
+     "phrase": "kitchen tips",
+     "score": 7.75
+    },
+    {
+     "phrase": "kitchen tricks",
+     "score": 5.82
+    },
+    {
+     "phrase": "kitchen tips in hindi useful information",
+     "score": 4.5
+    },
+    {
+     "phrase": "kitchen ke tips",
+     "score": 3.83
+    },
+    {
+     "phrase": "kitchen tips and tricks in hindi",
+     "score": 2.2
+    },
+    {
+     "phrase": "kitchen tips shorts",
+     "score": 1.87
+    },
+    {
+     "phrase": "kitchen deep cleaning tips in hindi",
+     "score": 1.67
+    },
+    {
+     "phrase": "kitchen cleaning tips and tricks in hindi",
+     "score": 1.48
+    },
+    {
+     "phrase": "kitchen cleaning tips in hindi",
+     "score": 1.33
+    },
+    {
+     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "score": 1.0
+    },
+    {
+     "phrase": "kitchen tips and tricks",
+     "score": 0.53
+    },
+    {
+     "phrase": "new kitchen tips",
+     "score": 0.33
+    },
+    {
+     "phrase": "kitchen vastu tips in hindi",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 765,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 97,
+    "recurring_words": [
+     "tips",
+     "kitchen",
+     "amazing",
+     "hacks",
+     "best",
+     "hindi",
+     "tricks",
+     "cooking",
+     "kitchentips",
+     "viral"
+    ],
+    "common_tags": [
+     "kitchen tips and tricks",
+     "kitchen hacks",
+     "cooking hacks",
+     "kitchen tips",
+     "11 बहुत काम आने वाले किचन के टिप्स",
+     "best kitchen tips",
+     "chhaya rasoi",
+     "amazing kitchen tips and tricks in hindi"
+    ],
+    "outliers": [
+     {
+      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
+      "channel": "Anaya Education Channel",
+      "views": 2502756,
+      "subs": 47800,
+      "ratio": 52.4,
+      "age_days": 466,
+      "seconds": 645,
+      "tags": []
+     },
+     {
+      "title": "40 बहुत काम आने वाले किचन टिप्स जो आपको जरूर पसंद आएंगे!",
+      "channel": "ABC Kitchen Hacks ",
+      "views": 152111,
+      "subs": 3360,
+      "ratio": 45.3,
+      "age_days": 7,
+      "seconds": 1304,
+      "tags": [
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "easy food ideas"
       ]
      },
      {
-      "title": "What is Geographical Indications- Rasgulla History- Rosogola battle between Odisha and West Bengal",
-      "channel": "StudyIQ IAS",
-      "views": 5946,
-      "subs": 20600000,
-      "ratio": 0.0,
-      "age_days": 3307,
-      "seconds": 693,
+      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
+      "channel": "Zaika4U",
+      "views": 1212586,
+      "subs": 39600,
+      "ratio": 30.6,
+      "age_days": 562,
+      "seconds": 764,
       "tags": [
-       "rasagola",
-       "rasgoola",
-       "jagannath",
-       "puri",
-       "salipur",
-       "bangla raasgoola"
+       "Zaika4u",
+       "Health tips",
+       "Kitchen tips",
+       "Beauty tips",
+       "Ache vichar",
+       "Kitchen tips and tricks in hindi"
       ]
      },
      {
-      "title": "THE HISTORY OF RASGULLA WAR - WEST BENGAL VS ODISHA | A Century Of Stories #shorts",
-      "channel": "A Century Of Stories ",
-      "views": 1708,
-      "subs": 45000,
-      "ratio": 0.0,
-      "age_days": 1155,
-      "seconds": 68,
+      "title": "61 best tips and hacks #kitchentips #quotes #viral #cookinghacks #suvichar #usefultips #trending ",
+      "channel": "Anaya Education Channel",
+      "views": 1003542,
+      "subs": 47800,
+      "ratio": 21.0,
+      "age_days": 421,
+      "seconds": 629,
+      "tags": []
+     },
+     {
+      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi /11 Kitchen Tips",
+      "channel": "Kadian's Cooking",
+      "views": 712106,
+      "subs": 250000,
+      "ratio": 2.8,
+      "age_days": 749,
+      "seconds": 895,
       "tags": [
-       "kunal vijaykar sudha murthy",
-       "kunal vijaykar",
-       "kunal vijaykar rahul gandhi",
-       "kunal vijayakar",
-       "indian history in english",
-       "the history of india"
+       "amazing kitchen tips and tricks in hindi",
+       "11 बहुत काम आने वाले किचन के टिप्स",
+       "11 kitchen tips",
+       "best kitchen tips",
+       "new kitchen tips",
+       "latest kitchen tips"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "१० बहुत काम के किचन टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Kitchen Tips | KabitasKitchen",
+      "channel": "Kabita's Kitchen",
+      "views": 23015433,
+      "subs": 14600000,
+      "ratio": 1.6,
+      "age_days": 2494,
+      "seconds": 765,
+      "tags": [
+       "kitchen tips",
+       "kitchen cleaning",
+       "kitchen tips and tricks",
+       "किचन टिप्स इन हिंदी वीडियो",
+       "kitchen cleaning life hacks",
+       "easy kitchen tips"
+      ]
+     },
+     {
+      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
+      "channel": "Kabita's Kitchen",
+      "views": 16812657,
+      "subs": 14600000,
+      "ratio": 1.2,
+      "age_days": 2469,
+      "seconds": 674,
+      "tags": [
+       "kitchen tips and tricks",
+       "cooking hacks",
+       "cooking tips by kabita",
+       "kabitaskitchen",
+       "cooking tips",
+       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
+      ]
+     },
+     {
+      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
+      "channel": "Masala Kitchen",
+      "views": 2584755,
+      "subs": 8960000,
+      "ratio": 0.3,
+      "age_days": 1079,
+      "seconds": 1022,
+      "tags": [
+       "kitchen hacks",
+       "small kitchen hacks",
+       "top 10 kitchen hacks",
+       "best kitchen hacks",
+       "kitchen hacks and tips",
+       "kitchen hacks and tricks"
+      ]
+     },
+     {
+      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
+      "channel": "Anaya Education Channel",
+      "views": 2502756,
+      "subs": 47800,
+      "ratio": 52.4,
+      "age_days": 466,
+      "seconds": 645,
+      "tags": []
+     },
+     {
+      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
+      "channel": "Zaika4U",
+      "views": 1212586,
+      "subs": 39600,
+      "ratio": 30.6,
+      "age_days": 562,
+      "seconds": 764,
+      "tags": [
+       "Zaika4u",
+       "Health tips",
+       "Kitchen tips",
+       "Beauty tips",
+       "Ache vichar",
+       "Kitchen tips and tricks in hindi"
       ]
      }
     ]
