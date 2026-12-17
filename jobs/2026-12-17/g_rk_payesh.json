@@ -1,0 +1,454 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "characters": [
+  {
+   "name": "Hands",
+   "tag": "HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown"
+  }
+ ],
+ "format": "fast",
+ "title": "Rupkothar recipe - nolen gurer payesh",
+ "length": 90,
+ "scenes": [
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown lifting a spoonful of creamy white nolen gurer payesh with golden-brown swirls from a brass bowl, steam curling up on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — The finished payesh. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The spoon lifts a creamy spoonful and steam curls up as the camera pushes in slowly. One continuous action. Sound: a soft spoon and birds. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "নলেন গুড়ের পায়েস, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "নলেন গুড়ের পায়েস"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Top-down shot, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown arranging a banana leaf with a small heap of white gobindobhog rice, a steel jug of full-fat milk, a dark block of nolen gur date palm jaggery, three green cardamom pods and one bay leaf on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Ingredients. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The hands slide the last item, the dark block of nolen gur, into place on the banana leaf. One continuous action. Sound: soft clinks and birds. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "উপকরণ: এক লিটার ফুল-ক্রিম দুধ, পঞ্চাশ গ্রাম গোবিন্দভোগ চাল, একশো গ্রাম নলেন গুড়।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "উপকরণ"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown washing 50 grams of small white gobindobhog rice in a steel bowl of clear water and draining it in a sieve on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Step one, wash the rice. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The water runs clear as the rice is rinsed and drained in the sieve. One continuous action. Sound: running water and a soft breeze. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ এক। পঞ্চাশ গ্রাম গোবিন্দভোগ চাল ধুয়ে জল ঝরিয়ে নিন।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ধাপ ১: চাল ধোয়া"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Medium close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown dropping one bay leaf and three crushed green cardamom pods into a wide steel pot of milk coming to a boil on the clay chulha on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Step two, boil the milk with spices. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The spices drop into the milk and small bubbles rise as the milk heats. One continuous action. Sound: a soft fire and milk simmering. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ দুই। এক লিটার দুধে একটা তেজপাতা আর তিনটে এলাচ দিয়ে ফুটিয়ে নিন।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "ধাপ ২: দুধ ফোটানো"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Medium close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown stirring the washed rice into the hot milk with a long wooden spoon on a low fire, the milk thickening on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Step three, simmer the rice in the milk. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The spoon stirs slowly and the milk thickens as the rice softens. One continuous action. Sound: a soft simmer and a crackling fire. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ তিন। চাল দিয়ে কম আঁচে নেড়ে নেড়ে চাল নরম আর দুধ ঘন হওয়া পর্যন্ত ফোটান।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ধাপ ৩: চাল সেদ্ধ"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown lifting the steel pot of thick creamy payesh off the clay chulha and setting it on a mat to rest, steam rising on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Step four, take it off the fire. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The pot is lifted off the fire and set down, and the steam slowly thins. One continuous action. Sound: a dying fire and a soft breeze. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ চার। আঁচ থেকে নামিয়ে কয়েক মিনিট রেখে দিন।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "ধাপ ৪: বিশ্রাম"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown crumbling a dark block of nolen gur into the warm payesh and stirring until it melts into golden-brown swirls on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Step five, stir in the nolen gur. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The gur melts into the white payesh and the spoon draws golden-brown swirls. One continuous action. Sound: a soft spoon and a gentle breeze. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ পাঁচ। আঁচ বন্ধ করে একশো গ্রাম নলেন গুড় ভেঙে মিশিয়ে গলিয়ে নিন।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "ধাপ ৫: নলেন গুড়"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Medium close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown ladling the finished golden-brown payesh into small brass bowls on a banana leaf on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Step six, serve warm or chill. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The ladle pours the payesh into a bowl and the surface settles. One continuous action. Sound: a soft ladle and birds. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ ছয়। গরম বা ঠান্ডা, যেভাবে পছন্দ, ছোট বাটিতে ঢেলে নিন।",
+   "seconds": 10,
+   "transition": "fade",
+   "label": "ধাপ ৬: পরিবেশন"
+  },
+  {
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Extreme close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown setting a brass bowl of creamy nolen gurer payesh with a cardamom pod on top in front of the camera, steam rising on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — Serve. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The bowl is set down gently and the steam rises as the camera pulls back slowly. One continuous action. Sound: birds and a soft breeze. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ঠান্ডার দিনে নলেন গুড়ের পায়েস। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "পরিবেশন"
+  }
+ ],
+ "context": [
+  "nolen gurer payesh",
+  "payesh recipe bengali",
+  "khejur gurer payesh",
+  "bengali sweet recipe",
+  "gobindobhog rice",
+  "nolen gur",
+  "winter sweet"
+ ],
+ "recipe": {
+  "title": "Nolen gurer payesh (Bengali rice pudding with date palm jaggery)",
+  "description": "Gobindobhog rice simmered in full-fat milk with cardamom and a bay leaf, finished off the heat with nolen gur (winter date palm jaggery).",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 10,
+  "cook_min": 45,
+  "ingredients": [
+   {
+    "name": "full-fat milk",
+    "qty": 1,
+    "unit": "l"
+   },
+   {
+    "name": "gobindobhog rice",
+    "qty": 50,
+    "unit": "g",
+    "note": "washed and drained"
+   },
+   {
+    "name": "nolen gur (date palm jaggery)",
+    "qty": 100,
+    "unit": "g",
+    "note": "recipes use 100-150 g, to taste"
+   },
+   {
+    "name": "green cardamom pods",
+    "qty": 3,
+    "unit": "pieces",
+    "note": "lightly crushed"
+   },
+   {
+    "name": "bay leaf",
+    "qty": 1,
+    "unit": "pieces"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Wash the gobindobhog rice and drain it.",
+    "heat": "none",
+    "minutes": 5,
+    "ingredients": [
+     "gobindobhog rice"
+    ]
+   },
+   {
+    "text": "Bring the milk to a boil with the bay leaf and the crushed cardamom pods.",
+    "heat": "medium",
+    "minutes": 10,
+    "ingredients": [
+     "full-fat milk",
+     "bay leaf",
+     "green cardamom pods"
+    ]
+   },
+   {
+    "text": "Add the rice and simmer on low, stirring often, until the rice is soft and the milk has thickened.",
+    "heat": "low",
+    "minutes": 30,
+    "ingredients": [
+     "gobindobhog rice"
+    ]
+   },
+   {
+    "text": "Take the pot off the heat and let it rest for a few minutes.",
+    "heat": "none",
+    "minutes": 5,
+    "ingredients": []
+   },
+   {
+    "text": "Crumble in the nolen gur off the heat and stir until it melts.",
+    "heat": "none",
+    "minutes": 2,
+    "ingredients": [
+     "nolen gur (date palm jaggery)"
+    ]
+   },
+   {
+    "text": "Serve warm, or chill it first.",
+    "heat": "none",
+    "minutes": 1,
+    "ingredients": []
+   }
+  ],
+  "serving": "Serve warm or chilled in small bowls.",
+  "storage": "Keep covered in the fridge and eat within a day."
+ },
+ "segments": [
+  {
+   "narration": "নলেন গুড়ের পায়েস, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "উপকরণ: এক লিটার ফুল-ক্রিম দুধ, পঞ্চাশ গ্রাম গোবিন্দভোগ চাল।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ লিটার দুধ / 1 litre milk",
+     "at": 0.3,
+     "dur": 2.0
+    },
+    {
+     "text": "৫০ গ্রাম চাল / 50 g rice",
+     "at": 2.4,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "narration": "আরও লাগবে একশো গ্রাম নলেন গুড়, তিনটে এলাচ আর একটা তেজপাতা।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 2,
+     "end": 6
+    },
+    {
+     "clip": 2,
+     "start": 6,
+     "end": 10
+    }
+   ],
+   "measure": [
+    {
+     "text": "১০০ গ্রাম নলেন গুড় / 100 g nolen gur",
+     "at": 0.3,
+     "dur": 2.2
+    },
+    {
+     "text": "৩টি এলাচ / 3 cardamom",
+     "at": 2.8,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ এক। পঞ্চাশ গ্রাম গোবিন্দভোগ চাল ধুয়ে জল ঝরিয়ে নিন।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৫০ গ্রাম চাল / 50 g rice",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ দুই। এক লিটার দুধে একটা তেজপাতা আর তিনটে এলাচ দিয়ে ফুটিয়ে নিন।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ লিটার দুধ / 1 litre milk",
+     "at": 0.6,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ তিন। চাল দিয়ে কম আঁচে নেড়ে নেড়ে ফোটান, চাল নরম আর দুধ ঘন না হওয়া পর্যন্ত।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "কম আঁচ / low heat",
+     "at": 0.6,
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ চার। আঁচ থেকে নামিয়ে কয়েক মিনিট রেখে দিন।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৫ মিনিট / 5 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ পাঁচ। আঁচ বন্ধ করে একশো গ্রাম নলেন গুড় ভেঙে মিশিয়ে গলিয়ে নিন।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১০০ গ্রাম গুড় / 100 g gur",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ ছয়। গরম বা ঠান্ডা, যেভাবে পছন্দ, ছোট বাটিতে ঢেলে নিন।",
+   "cuts": [
+    {
+     "clip": 8,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 8,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "ঠান্ডার দিনে নলেন গুড়ের পায়েস। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "cuts": [
+    {
+     "clip": 9,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 9,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "end_narration": "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "নলেন গুড়ের পায়েস!",
+  "label": "শীতের স্বাদ",
+  "banner": "Nolen Gurer Payesh"
+ },
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "card": {
+  "title": "নলেন গুড়ের পায়েস (৪ জনের জন্য)",
+  "ingredients": [
+   "ফুল-ক্রিম দুধ ১ লিটার",
+   "গোবিন্দভোগ চাল ৫০ গ্রাম",
+   "নলেন গুড় ১০০ গ্রাম",
+   "এলাচ ৩টি",
+   "তেজপাতা ১টি"
+  ],
+  "steps": [
+   "১. ৫০ গ্রাম চাল ধুয়ে জল ঝরান।",
+   "২. ১ লিটার দুধে তেজপাতা আর এলাচ দিয়ে ফোটান।",
+   "৩. চাল দিয়ে কম আঁচে নেড়ে ফোটান, চাল নরম, দুধ ঘন না হওয়া পর্যন্ত।",
+   "৪. আঁচ থেকে নামিয়ে ৫ মিনিট রাখুন।",
+   "৫. আঁচ বন্ধ করে ১০০ গ্রাম নলেন গুড় ভেঙে মিশিয়ে গলান।",
+   "৬. গরম বা ঠান্ডা পরিবেশন করুন।"
+  ]
+ },
+ "upload": {
+  "title": "নলেন গুড়ের পায়েস রেসিপি | Nolen Gurer Payesh Recipe",
+  "description": "সহজ নলেন গুড়ের পায়েস, ধাপে ধাপে, মাপ সহ (৪ জনের জন্য):\nউপকরণ: ফুল-ক্রিম দুধ ১ লিটার, গোবিন্দভোগ চাল ৫০ গ্রাম, নলেন গুড় ১০০ গ্রাম (রেসিপিভেদে ১০০-১৫০ গ্রাম, স্বাদমতো), এলাচ ৩টি, তেজপাতা ১টি।\nগরম বা ঠান্ডা পরিবেশন করুন। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #nolengurerpayesh #payeshrecipe #bengalisweet",
+  "tags": [
+   "nolen gurer payesh",
+   "nolen gurer payesh recipe",
+   "gurer payesh recipe",
+   "payesh recipe bengali",
+   "khejur gurer payesh",
+   "bengali payesh recipe",
+   "bengali sweet recipe"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#nolengurerpayesh",
+   "#payeshrecipe",
+   "#bengalisweet"
+  ]
+ },
+ "notes": "Nolen gurer payesh, a NEW winter Bengali recipe (never made on this channel: kochuri, patishapta, aloo phulkopir dalna, bhoger khichuri, aloo posto). Quantities: 1 litre full-fat milk, 50 g gobindobhog rice, 100 g nolen gur, 3 cardamom, 1 bay leaf, serves 4: PARTIALLY VERIFIED from search-result summaries of Veg Recipes of India (1 L milk, 1/4 cup = 50 g rice, 1/2 cup = 100 g gur, 3 cardamom, 1 bay leaf), Bong Eats, Archana's Kitchen and Aahaaram (one lists 150 g gur, so the video says 100 g and the description says 100-150 g to taste); no page was opened. Timings (10 min boil, about 30 min simmer, 5 min rest) are ESTIMATES; the sources do not agree on them. Adding the gur off the heat is the common method, and one source says whole milk is needed because low-fat milk may split with the jaggery; the claim that the gur must wait for the milk to cool is NOT made (no source). Hot milk: cook the milk on a stable pot with care. Channel check: 48 subscribers. Learning applied (rule 51): first line is a promise ending in !, clip 1 is the finished payesh, last cooking shot is the close-up serve."
+}

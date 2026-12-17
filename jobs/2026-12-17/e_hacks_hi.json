@@ -1,0 +1,141 @@
+{
+ "kind": "drama",
+ "ambient": true,
+ "clips_only": true,
+ "outro": false,
+ "music": false,
+ "channel": "storybook",
+ "ratio": "9:16",
+ "length": 100,
+ "language": "hi",
+ "series": "CookingHacks",
+ "playlist": "CookingHacks",
+ "style": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Dida",
+   "tag": "DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none"
+  },
+  {
+   "name": "Tuktuk",
+   "tag": "TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none"
+  },
+  {
+   "name": "Dadu",
+   "tag": "DADU — 74, thin and tall, short white beard, round wire glasses, white kurta and a checked green gamchha over one shoulder; voice: none"
+  }
+ ],
+ "title": "Dadi Ke 5 Nuskhe Aloo Dahi Dhaniya",
+ "notes": "Cooking Hacks Short in Hindi, 17 Dec 2026 (rule 47). Theme: five kitchen habits for texture and safety. Weather: bright, cool winter noon. Story beat: Tuktuk pours the cold water himself and stays away from the fire; the child never holds the knife or the hot pan. Hacks (none used before; checked the used tables in VILLAGE_HACKS_TASK.md and the 11-16 Dec jobs): 1 TECHNIQUE (the familiar one, first): start potatoes in cold water; why: heat travels slowly to the middle of a dense potato, so a cold start cooks it evenly while a boiling-water start overcooks the outside: PARTIALLY VERIFIED (search results 17 Dec 2026: Cook's Country/America's Test Kitchen side-by-side test, Tasting Table, The Takeout, Chowhound; thin slices are an exception and green vegetables go into boiling water, so the narration says whole or chunked potatoes). Saves: mushy or raw potatoes. 2 TECHNIQUE: set dahi from lukewarm milk (about 40-45 C, a finger you can hold in it about 10 s); why: culture bacteria die in very hot milk and the curd can turn watery: PARTIALLY VERIFIED (search results: Veg Recipes of India, Onmanorama, a dairy-starter guide citing the US National Center for Home Food Preservation; ranges differ by source, so the narration gives the finger test, not a number). Saves: failed dahi. 3 STORAGE: wrap coriander in a dry paper and keep it in a box; why: moisture makes it slimy, paper absorbs it: PARTIALLY VERIFIED (search results: MasterClass, Food52, Piping Pot Curry, The Clever Carrot; storage times differ, so no number of days is claimed). Saves: wasted greens. 4 RESCUE: a scorched dal or curry: do not scrape, turn off the fire and move the unburnt top to a clean pot; why: scraping stirs the burnt layer into the food: PARTIALLY VERIFIED (search results: Better Homes & Gardens Australia, Your Life Choices, The Reluctant Gourmet; a home cook reports the burnt taste can remain, so the narration does not promise the taste is gone). Saves: a pot of dal. 5 SAFETY: cool leftover rice within about an hour in small portions and refrigerate; why: rice can carry Bacillus cereus spores that survive cooking and multiply when it stays warm: PARTIALLY VERIFIED (search results: Food Standards Scotland, Food Standards Australia New Zealand, UK council food-safety page; the NHS page was not found, USDA says within 2 hours, so the narration says about an hour). Saves: stomach upset. Kinds: technique (1, 2), storage (3), rescue (4), safety (5). No health remedies. Channel check: 48 subscribers, Shorts 41.8 % viewed (17 Dec brief). Learning applied (rule 51): the opening is a question that names the problem, the title names the hook hack (cold-start potatoes), nothing generic. Gap: texture and safety hacks with reasons. Growth: Hindi how-to phrases from SEO research. Viral: problem-as-question openers.",
+ "scenes": [
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Extreme close-up, vertical 9:16 composition. a steel bowl of boiled potato halves on a woven mat in bright winter noon light, one potato cut open showing a mushy broken outside and a pale firm raw centre, steam curling up, a pair of hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none holding the cut potato. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — A pot of potatoes that are soft outside and raw inside. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The camera pushes slowly in on the cut potato as steam curls up and the hand turns it to show the raw centre. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft simmer and a rooster far away. No music. No subtitles. No on-screen text.",
+   "narration": "आलू कभी बाहर से गल जाते हैं और अंदर से कच्चे रह जाते हैं, क्यों? आज दादी के पाँच नुस्खे, हर एक के कारण के साथ।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium shot, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting on a low stool pointing worriedly at a halved raw-centred potato on a brass plate, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none smiles beside the clay chulha with a steel pot, a clay pot of milk and a covered pot of rice nearby, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with bright warm winter-noon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Tuktuk's questions. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk points at the potato, then at the milk and the rice; Dida laughs kindly and nods. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a crackling fire and a pot bubbling softly. No music. No subtitles. No on-screen text.",
+   "narration": "टुकटुक ने पूछा, दादी, आलू अंदर से कच्चे क्यों रहते हैं, दही जमता क्यों नहीं, और रात का चावल क्या सुरक्षित रहता है?",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none placing whole peeled potatoes into a steel pot of cold water on the clay chulha with a low fire, the water still and clear, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with bright warm winter-noon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hack one: potatoes start in cold water. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Dida lowers the potatoes into the cold water, sets the pot on the low fire and a few tiny bubbles begin to rise slowly. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft fire and water starting to warm. No music. No subtitles. No on-screen text.",
+   "narration": "पहला नुस्खा। आलू ठंडे पानी में डालकर उबालिए। धीरे गरम होने से गर्मी अंदर तक बराबर पहुँचती है, इसलिए बाहर गलता नहीं और अंदर कच्चा नहीं रहता।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none dipping a clean finger into a steel pot of cooled milk to test it is only lukewarm, a small bowl of fresh curd (the starter) waiting beside the pot on a woven mat, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with bright warm winter-noon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hack two: lukewarm milk for dahi. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The finger dips in and out of the milk, Dida nods, then a spoon of curd is stirred gently into the milk. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a quiet room and a soft spoon stirring. No music. No subtitles. No on-screen text.",
+   "narration": "दूसरा नुस्खा। दही जमाने के लिए दूध गुनगुना रखिए, जितना उँगली डुबोकर सह सकें। ज़्यादा गरम दूध में जामन के बैक्टीरिया मर सकते हैं।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. High-angle shot looking down, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none wrapping a bunch of fresh green coriander in a dry sheet of plain paper and laying it in a steel box with a few more green leaves around, on a woven mat, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with bright warm winter-noon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Hack three: coriander in dry paper. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The paper is folded around the coriander and the hands lay it in the steel box and press the lid on. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: soft paper rustling. No music. No subtitles. No on-screen text.",
+   "narration": "तीसरा नुस्खा। हरा धनिया सूखे कागज़ में लपेटकर डिब्बे में रखिए। नमी उसे गलाती है, कागज़ नमी सोखता है, इसलिए धनिया कई दिन ताज़ा रहता है।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none turning off the fire under a steel pot whose bottom is dark, then ladling the pale unburnt dal from the top into a clean brass pot, leaving the dark layer at the bottom untouched, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with bright warm winter-noon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Hack four: rescue the scorched pot. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Dida takes the pot off the fire and carefully ladles the top dal into the clean pot without scraping the bottom. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft ladle and a crackling fire dying down. No music. No subtitles. No on-screen text.",
+   "narration": "चौथा नुस्खा। दाल नीचे लग जाए, तो खुरचिए मत। आँच बंद कीजिए और ऊपर का बिना जला हिस्सा दूसरे बर्तन में निकाल लीजिए।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Extreme close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none spreading hot cooked rice thinly on a wide steel plate to cool, then spooning small portions into two small steel boxes ready for the cool pantry, steam rising from the plate, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with bright warm winter-noon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Hack five: cool the rice quickly. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The hands spread the rice thin on the plate and the steam thins; then small portions are spooned into the boxes. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft spoon and a quiet room. No music. No subtitles. No on-screen text.",
+   "narration": "पाँचवाँ नुस्खा। बचा चावल एक घंटे के भीतर छोटे हिस्सों में ठंडा करके फ्रिज में रखिए। पके चावल के बीजाणु गरमी में बढ़कर पेट ख़राब कर सकते हैं।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium shot, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting on a low stool well away from the fire, pouring cold water into a pot of potatoes with a smile, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none dips a finger into a pot of milk and nods, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with bright warm winter-noon light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Tuktuk helps. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk pours the water carefully and gives a thumbs up; Dida tests the milk and smiles. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft simmer and a crackling fire. No music. No subtitles. No on-screen text.",
+   "narration": "टुकटुक ने पतीले में ठंडा पानी भरकर आलू रखे, और दादी ने दूध की गुनगुनाहट परखी। दोनों ने मिलकर काम किया, और टुकटुक आग से दूर ही रहा।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. High-angle shot looking down, vertical 9:16 composition. a brass plate with soft evenly boiled potato curry, a bowl of freshly set thick white curd and a sprig of green coriander on a banana leaf, on a woven mat on the veranda in warm winter-noon light. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — The finished meal. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Steam rises gently from the curry as the camera glides slowly over the plate and the curd. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: morning birds and a soft breeze. No music. No subtitles. No on-screen text.",
+   "narration": "शाम की थाली तैयार है: नरम उबले आलू की सब्ज़ी, ताज़ा जमा दही और धनिया की हरी महक। आपको इनमें से कौन सा नुस्खा सबसे काम का लगा?",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Wide shot, vertical 9:16 composition. the village at golden sunset, the pond glowing orange, paddy fields beyond, DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none and TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting together on the veranda steps looking at the sky, kitchen smoke curling from the thatch. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Calm ending. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The camera pulls slowly back as the sun sinks and birds fly home across the sky. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: evening birds and crickets starting. No music. No subtitles. No on-screen text.",
+   "narration": "अगला नुस्खा किस चीज़ का हो? कमेंट में ज़रूर बताइए। कल फिर मिलेंगे, दादी की रसोई में।",
+   "seconds": 10
+  }
+ ],
+ "context": [
+  "aloo kaise ubale",
+  "aloo thande pani me ubalna",
+  "dahi kaise jamaye",
+  "gunguna doodh dahi",
+  "hara dhaniya kaise store kare",
+  "dhaniya kagaz me",
+  "jali hui dal kaise thik kare",
+  "bacha hua chawal kaise rakhe",
+  "chawal fridge me",
+  "kitchen tips in hindi",
+  "dadi ke nuskhe",
+  "rasoi tips"
+ ],
+ "series_hashtag": "#dadikenuskhe",
+ "upload": {
+  "title": "आलू ठंडे पानी में उबालिए! 5 रसोई नुस्खे | Kitchen Tips in Hindi #dadikenuskhe #kitchentips",
+  "description": "आलू बाहर से गल जाते हैं और अंदर से कच्चे रहते हैं? दादी के 5 नुस्खे, हर एक का कारण सहित: 1. आलू ठंडे पानी में उबालिए, बराबर पकते हैं। 2. दही गुनगुने दूध में जमाइए। 3. धनिया सूखे कागज़ में रखिए, ताज़ा रहता है। 4. नीचे लगी दाल खुरचिए मत, ऊपर का हिस्सा निकालिए। 5. बचा चावल जल्दी ठंडा करके फ्रिज में रखिए। आपको कौन सा नुस्खा सबसे काम का लगा? This video is AI-generated (pictures and voice).\n\n#dadikenuskhe #kitchentips #haradhaniya #dahijamaye",
+  "tags": [
+   "aloo kaise ubale",
+   "dahi kaise jamaye",
+   "hara dhaniya kaise store kare",
+   "jali hui dal kaise thik kare",
+   "bacha hua chawal kaise rakhe",
+   "kitchen tips in hindi",
+   "dadi ke nuskhe"
+  ],
+  "hashtags": [
+   "#dadikenuskhe",
+   "#kitchentips",
+   "#haradhaniya",
+   "#dahijamaye"
+  ]
+ },
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/s/462806774021/scratchpad/d1217/seo_hi.json"
+  ]
+ }
+}
