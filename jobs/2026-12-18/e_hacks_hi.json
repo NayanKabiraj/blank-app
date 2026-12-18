@@ -50,7 +50,7 @@
    "transition": "match_on_action"
   },
   {
-   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none covering a soft smooth ball of wheat dough in a steel bowl with a damp white cloth on a woven mat, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft grey-gold morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none covering a soft smooth ball of wheat dough in a steel bowl with a damp white cloth on a woven mat, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft grey-gold morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture. A large steel bowl holding a round ball of pale wheat dough sits clearly in the centre of the frame on the woven mat, the damp white cloth already covering half of the dough and the hands lowering it over the rest; the dough and the bowl are the main subject.",
    "video_prompt": "S04 — Hack two: rest the roti dough. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The damp cloth is laid over the dough ball and smoothed down gently by the hands. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a quiet room and soft cloth rustling. No music. No subtitles. No on-screen text.",
    "narration": "दूसरा नुस्खा। आटा गूँधकर बीस-तीस मिनट ढककर रखिए। आराम मिलने पर ग्लूटन ढीला हो जाता है, इसलिए रोटी बेलना आसान और रोटी नरम बनती है।",
    "seconds": 10,
@@ -142,5 +142,16 @@
   "seo_files": [
    "/tmp/claude-0/s/462806774021/scratchpad/d1218/seo_hi.json"
   ]
+ },
+ "keep_clips": {
+  "1": 53538876,
+  "2": 53538915,
+  "3": 53538933,
+  "5": 53538971,
+  "6": 53538998,
+  "7": 53539035,
+  "8": 53539067,
+  "9": 53539109,
+  "10": 53539145
  }
 }
