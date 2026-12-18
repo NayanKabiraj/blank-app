@@ -153,3 +153,12 @@ How it is made:
 | 2026-12-12 | FOOD-FIRST SAMPLE 2 | too-spicy curry: whisked doi (hands only) |
 | 2026-12-12 | PUBLISHED _YsEMp-la-0 (5 hacks) | soggy muri in a dry kadai; brinjal in salt water; pat fish dry; whisked doi for a too-spicy curry; green tomatoes ripened with a ripe banana in a covered basket |
 | 2026-12-12 | PUBLISHED _oNTyG62irg (recipe) | Koraishutir Kochuri |
+
+## 9. Facebook cross-post (owner, 18 Dec 2026; CLAUDE.md rule 52)
+Both daily Rupkothar Shorts are also posted to the Facebook Page "রূপকথার রান্নাঘর RupkotharRannaghar" (Windsor.ai connector `facebook_organic`, account `1432406899965112`; the owner connected it on 18 Dec 2026).
+1. **When:** right after each Short's `upload-url.yml` run has finished and printed its `release` (IST). Do the 5-hack Short first, the recipe second.
+2. **How:** `mcp__Windsor_ai__execute_action` with connector `facebook_organic`, account `1432406899965112`, action `create_video_post` and params `video_url` (the Videosly mp4 `downloadUrl` used for the upload), `title` (the job's bilingual upload title) and `description` (the job's upload description, which already ends with the hashtags), plus `scheduled_publish_time` = the YouTube `release` converted to UTC (IST minus 5:30). Load the Windsor tools with ToolSearch first (`select:mcp__Windsor_ai__execute_action`).
+3. **Limits:** Facebook accepts a scheduled time only 10 minutes to 29 days ahead; if the release is closer than 10 minutes, already past, or the upload failed, post immediately only if the YouTube video is already public, otherwise skip and say so. A normal video post, never a Reel (Reels cannot be scheduled). The Windsor `list_scheduled_posts` action does not list scheduled videos, so the success message with the video id is the proof; record it in the summary.
+4. **Check before posting:** the Videosly mp4 is the same video that was uploaded (same videoId); the job passed `python3 -m shorts.recipecard check`; the title and description are the job's own text (never typed from memory: copy them from the job file's `upload` block).
+5. **If Windsor refuses** (page not connected, token expired, plan limit), do not retry in a loop: say so prominently in the summary with the exact error, and give the owner the link from `get_connector_connect_info` (connector `facebook_organic`).
+6. **Summary line:** for each Short, `Facebook: scheduled <UTC time> (video id <id>)`, or `Facebook: NOT posted (<reason>)`.
