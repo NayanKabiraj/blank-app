@@ -1,1406 +1,1113 @@
 {
- "generated": "2026-12-18T00:12:17+00:00",
+ "generated": "2026-12-19T00:08:57+00:00",
  "queries": {
-  "mishti doi recipe bengali": {
+  "chawal chipakte hain kya kare": {
    "suggest": [
     {
-     "phrase": "mishti doi recipe in bengali",
-     "score": 14.08
+     "phrase": "chawal chipak jaye to kya kare",
+     "score": 22.0
     },
     {
-     "phrase": "mishti doi recipe",
-     "score": 8.3
+     "phrase": "chawal geela ho jaye to kya kare",
+     "score": 7.5
     },
     {
-     "phrase": "mishti doi recipe bengali style",
-     "score": 4.5
+     "phrase": "chawal gila ho jaye to kya kare",
+     "score": 3.67
     },
     {
-     "phrase": "mishti doi recipe in bengali at home",
-     "score": 2.83
+     "phrase": "sali chawal kya hota hai",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 176,
+    "share_shorts": 0.0,
+    "share_questions": 0.27,
+    "median_title_chars": 90,
+    "recurring_words": [
+     "rice",
+     "perfect",
+     "cook",
+     "basmati",
+     "tips",
+     "biryani",
+     "chawal"
+    ],
+    "common_tags": [
+     "how to cook"
+    ],
+    "outliers": [
+     {
+      "title": "Chawal Ki Kachri | कुकर में चावल की कुरडई (कुडलई) बनाने का परफेक्ट तरीका | How to Make Rice Kurdai",
+      "channel": "Cumin Curry",
+      "views": 6072094,
+      "subs": 290000,
+      "ratio": 20.9,
+      "age_days": 2100,
+      "seconds": 515,
+      "tags": [
+       "rice kachri recipe",
+       "kachri rice recipe",
+       "rice crispy recipe",
+       "rice cracker recipe",
+       "how to make",
+       "how to cook"
+      ]
+     },
+     {
+      "title": "मिनटों में बिना भिगोए खिले खिले चावल बनाने का सबसे सरल तरीका | how to make rice perfectly",
+      "channel": "Yummy Food HINDI",
+      "views": 214701,
+      "subs": 28700,
+      "ratio": 7.5,
+      "age_days": 2276,
+      "seconds": 215,
+      "tags": [
+       "how to make rice",
+       "rice recipes",
+       "rice kaise banate hain",
+       "yummy food hindi",
+       "rice kaise banaye",
+       "rice kaise banta hai"
+      ]
+     },
+     {
+      "title": "चावल की रोटी अब ना ही टूटेगी और ना ही चिपके गी। अगर आप यह tips follow करेंगे तो.",
+      "channel": "Desi videshi khana with sanyog",
+      "views": 30049,
+      "subs": 4100,
+      "ratio": 7.3,
+      "age_days": 2406,
+      "seconds": 176,
+      "tags": []
+     },
+     {
+      "title": "अगर Zarda पकने के बाद उसके चावल टाईट हो जाए तो क्या करे? | Zarda Ke Tite Chawal Theek Karne Ki Tips",
+      "channel": "Cook With Ikku",
+      "views": 19930,
+      "subs": 4170,
+      "ratio": 4.8,
+      "age_days": 443,
+      "seconds": 61,
+      "tags": [
+       "zarda recipe",
+       "zarda pulao recipe",
+       "zarda banane ka tarika",
+       "zarda rice recipe",
+       "zarda",
+       "zarda sewai recipe"
+      ]
+     },
+     {
+      "title": "अगर आपका चावल गिला हो गया है तो इस तरीके से करें ठीक  | kitchen tip",
+      "channel": "Madhumita",
+      "views": 353477,
+      "subs": 159000,
+      "ratio": 2.2,
+      "age_days": 2450,
+      "seconds": 167,
+      "tags": [
+       "hacks",
+       "health",
+       "kitchen tips",
+       "DIY",
+       "cleaning",
+       "gile chawal ko theek karne ka tareka"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Chawal Ki Kachri | कुकर में चावल की कुरडई (कुडलई) बनाने का परफेक्ट तरीका | How to Make Rice Kurdai",
+      "channel": "Cumin Curry",
+      "views": 6072094,
+      "subs": 290000,
+      "ratio": 20.9,
+      "age_days": 2100,
+      "seconds": 515,
+      "tags": [
+       "rice kachri recipe",
+       "kachri rice recipe",
+       "rice crispy recipe",
+       "rice cracker recipe",
+       "how to make",
+       "how to cook"
+      ]
+     },
+     {
+      "title": "How to Cook Rice खिले खिले चावल बनाने के सबसे आसान पर्फेक्ट ३ तरीके बिना चिपके Perfect Rice - Rice",
+      "channel": "CookwithParul",
+      "views": 2689451,
+      "subs": 11000000,
+      "ratio": 0.2,
+      "age_days": 2595,
+      "seconds": 747,
+      "tags": [
+       "खिले खिले चावल कैसे बनाये",
+       "How to cook rice perfectly",
+       "Useful Tips To Make Perfect White Rice",
+       "कुकर में खिले खिले चावल बनाने के बेस्ट टिप्स",
+       "Best Tips for Cooking Rice in Cooker",
+       "परफेक्ट खिले खिले चावल बनाये आसानी"
+      ]
+     },
+     {
+      "title": "चावल बनाने के दो तरीके | how to cook rice | Honest Kitchen | Chef Bhupi",
+      "channel": "Chef Bhupi's kitchen",
+      "views": 2097733,
+      "subs": 2840000,
+      "ratio": 0.7,
+      "age_days": 2130,
+      "seconds": 403,
+      "tags": [
+       "how to cook rice",
+       "how to boil rice",
+       "how to boil rice for fried rice",
+       "rice boiling method",
+       "absorption method rice",
+       "absorption method rice basmati"
+      ]
+     },
+     {
+      "title": "परफेक्ट व खिले खिले चावल बनाने का आसान तरीका | Maa, Chawal Kaise Banaun? | How To Cook Perfect Rice?",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 1952294,
+      "subs": 8330000,
+      "ratio": 0.2,
+      "age_days": 2366,
+      "seconds": 172,
+      "tags": [
+       "masala kitchen",
+       "poonam devnani",
+       "maa yeh kaise karun",
+       "how to cook",
+       "maa kaise banega",
+       "khaana banana"
+      ]
+     },
+     {
+      "title": "All about Rice || Basmati vs Sella? (How to Boil Perfect Rice)",
+      "channel": "Kun Foods",
+      "views": 913347,
+      "subs": 3390000,
+      "ratio": 0.3,
+      "age_days": 2020,
+      "seconds": 600,
+      "tags": [
+       "cooking",
+       "best",
+       "indian",
+       "food",
+       "pakistani",
+       "restaurant"
+      ]
+     }
+    ]
+   }
+  },
+  "adrak kaise chheele": {
+   "suggest": [
+    {
+     "phrase": "adrak kaise lagaye",
+     "score": 24.0
     },
     {
-     "phrase": "doi recipe in bangla",
-     "score": 2.17
+     "phrase": "adrak ki chai",
+     "score": 7.92
     },
     {
-     "phrase": "mishti doi recipe in bengali atanur rannaghar",
-     "score": 1.84
+     "phrase": "adrak",
+     "score": 4.0
     },
     {
-     "phrase": "mishti doi recipe in bengali microwave",
-     "score": 1.53
+     "phrase": "adrak kaise ho gaye",
+     "score": 2.58
     },
     {
-     "phrase": "mishti doi recipe in bengali oven",
-     "score": 1.42
+     "phrase": "adrak kaise ugaye",
+     "score": 2.0
     },
     {
-     "phrase": "tok mishti doi recipe bengali",
-     "score": 1.12
+     "phrase": "adrak ki chatni",
+     "score": 1.83
     },
     {
-     "phrase": "easy mishti doi recipe in bengali",
+     "phrase": "adrak ko kaise ugaye",
      "score": 1.0
     },
     {
-     "phrase": "bengali mishti doi recipe in tamil",
-     "score": 0.74
+     "phrase": "adrak ki kheti",
+     "score": 0.83
     },
     {
-     "phrase": "bengali mishti doi recipe in hindi",
-     "score": 0.6
+     "phrase": "adrak ka achar",
+     "score": 0.83
     },
     {
-     "phrase": "mishti doi",
-     "score": 0.58
+     "phrase": "adrak kaise hota hai",
+     "score": 0.33
     },
     {
-     "phrase": "bengali mishti doi recipe in telugu",
-     "score": 0.54
-    },
-    {
-     "phrase": "homemade mishti doi recipe in bengali",
-     "score": 0.5
-    },
-    {
-     "phrase": "bengali sweet mishti doi recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "sada mishti doi recipe in bengali",
-     "score": 0.48
-    },
-    {
-     "phrase": "doi bananor recipe",
-     "score": 0.42
+     "phrase": "adrak ka ras kaise nikale",
+     "score": 0.33
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 243,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 89,
-    "recurring_words": [
-     "recipe",
-     "mishti",
-     "bengali",
-     "misti",
-     "sweet",
-     "yogurt",
-     "dahi",
-     "perfect",
-     "easy"
-    ],
-    "common_tags": [
-     "mishti doi recipe",
-     "bengali mishti doi recipe",
-     "bengali sweet yoghurt recipe",
-     "bhapa doi recipe",
-     "mishti doi",
-     "easy mishti dahi recipe",
-     "recipes",
-     "mitha doi"
-    ],
-    "outliers": [
-     {
-      "title": "Bengali Mishti Doi | Bengali quick Sweet Yogurt| Quick and Easy process |Home made dahi",
-      "channel": "Bake With Ananya",
-      "views": 29570,
-      "subs": 381,
-      "ratio": 29.6,
-      "age_days": 1874,
-      "seconds": 100,
-      "tags": [
-       "#bengali doi",
-       "Bengali doi",
-       "ghore pata doi",
-       "bake with ananya",
-       "bengali mishti doi recipe",
-       "bengali sweet yoghurt recipe"
-      ]
-     },
-     {
-      "title": "ঘরেপাতা মিষ্টি দই || চুলা ও ওভেনে তৈরী দই || Mishti Doi Dahi || Perfect Curd/ Sweet yogurt at home",
-      "channel": "Aysha Siddika",
-      "views": 13170255,
-      "subs": 2410000,
-      "ratio": 5.5,
-      "age_days": 3495,
-      "seconds": 458,
-      "tags": [
-       "ঘরেপাতা মিষ্টি দই",
-       "চুলা ও ওভেনে তৈরী দই",
-       "বগুড়ার দই",
-       "Mishti Doi/Dahi",
-       "mishti doi",
-       "doi"
-      ]
-     },
-     {
-      "title": "bengali mishti doi | mishti dahi recipe | sweet yoghurt - tips & tricks, no oven no pressure cooker",
-      "channel": "Hebbars Kitchen",
-      "views": 18732939,
-      "subs": 8040000,
-      "ratio": 2.3,
-      "age_days": 2087,
-      "seconds": 239,
-      "tags": [
-       "Mitha Dahi",
-       "bengali mishti doi recipe",
-       "bengali sweet yoghurt recipe",
-       "bhapa doi recipe",
-       "easy mishti dahi recipe",
-       "easy mishti doi recipe"
-      ]
-     },
-     {
-      "title": "बंगाल की फेमस मिठाई मिष्टी दोई | Misti Doi Recipe | Honest kitchen",
-      "channel": "Chef Bhupi's kitchen",
-      "views": 5913846,
-      "subs": 2840000,
-      "ratio": 2.1,
-      "age_days": 1715,
-      "seconds": 505,
-      "tags": [
-       "indian recipes",
-       "indian recipes video",
-       "indian recipes video in hindi",
-       "honest kitchen by chef bhupi",
-       "chef bhupi recipes",
-       "mishti doi recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "bengali mishti doi | mishti dahi recipe | sweet yoghurt - tips & tricks, no oven no pressure cooker",
-      "channel": "Hebbars Kitchen",
-      "views": 18732939,
-      "subs": 8040000,
-      "ratio": 2.3,
-      "age_days": 2087,
-      "seconds": 239,
-      "tags": [
-       "Mitha Dahi",
-       "bengali mishti doi recipe",
-       "bengali sweet yoghurt recipe",
-       "bhapa doi recipe",
-       "easy mishti dahi recipe",
-       "easy mishti doi recipe"
-      ]
-     },
-     {
-      "title": "ঘরেপাতা মিষ্টি দই || চুলা ও ওভেনে তৈরী দই || Mishti Doi Dahi || Perfect Curd/ Sweet yogurt at home",
-      "channel": "Aysha Siddika",
-      "views": 13170255,
-      "subs": 2410000,
-      "ratio": 5.5,
-      "age_days": 3495,
-      "seconds": 458,
-      "tags": [
-       "ঘরেপাতা মিষ্টি দই",
-       "চুলা ও ওভেনে তৈরী দই",
-       "বগুড়ার দই",
-       "Mishti Doi/Dahi",
-       "mishti doi",
-       "doi"
-      ]
-     },
-     {
-      "title": "মিষ্টি দই বানানোর সঠিক ও সহজ নিয়ম |Misti Doi recipe| Misti Doi Recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 6355666,
-      "subs": 3970000,
-      "ratio": 1.6,
-      "age_days": 944,
-      "seconds": 628,
-      "tags": [
-       "mitha doi",
-       "misti dahi",
-       "bengali mishti doi recipe",
-       "bengali sweet",
-       "yoghurt recipe",
-       "bhapa doi recipe"
-      ]
-     },
-     {
-      "title": "बंगाल की फेमस मिठाई मिष्टी दोई | Misti Doi Recipe | Honest kitchen",
-      "channel": "Chef Bhupi's kitchen",
-      "views": 5913846,
-      "subs": 2840000,
-      "ratio": 2.1,
-      "age_days": 1715,
-      "seconds": 505,
-      "tags": [
-       "indian recipes",
-       "indian recipes video",
-       "indian recipes video in hindi",
-       "honest kitchen by chef bhupi",
-       "chef bhupi recipes",
-       "mishti doi recipe"
-      ]
-     },
-     {
-      "title": "Bengali Mishti Doi Recipe | बंगाली मिष्टी दही बनाने का आसान तरीका | Misti Doi Recipe |KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 2556311,
-      "subs": 14600000,
-      "ratio": 0.2,
-      "age_days": 2001,
-      "seconds": 497,
-      "tags": [
-       "बंगाली मिष्टी दोई रेसिपी",
-       "bengali sweet yoghurt recipe",
-       "bengali mishti doi",
-       "homemade mishti doi recipe",
-       "mishti doi recipe video",
-       "mishti doi recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "mishti doi kivabe banate hoy": {
-   "suggest": [
-    {
-     "phrase": "mishti doi recipe",
-     "score": 0.45
-    },
-    {
-     "phrase": "mishti doi recipe in bengali",
-     "score": 0.42
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 432,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 99,
-    "recurring_words": [
-     "recipe",
-     "mishti",
-     "misti",
-     "sweet",
-     "bengali",
-     "dahi",
-     "home",
-     "curd"
-    ],
-    "common_tags": [
-     "mishti doi recipe",
-     "bengali mishti doi recipe",
-     "bengali sweet yoghurt recipe",
-     "bhapa doi recipe",
-     "bengali mishti doi",
-     "doi recipe",
-     "sweet recipes",
-     "sweet recipes easy"
-    ],
-    "outliers": [
-     {
-      "title": "যাদের দই জমে না তাদের জন্য ১ ঘন্টায় পারফেক্ট মিষ্টি দই তৈরির ১০০% নো ফেইল রেসিপি | Mishti Doi Recipe",
-      "channel": "Rekha's Vlog & Cooking Show",
-      "views": 7910503,
-      "subs": 213000,
-      "ratio": 37.1,
-      "age_days": 1694,
-      "seconds": 406,
-      "tags": [
-       "Rekha's Vlog",
-       "Rekha's cooking",
-       "Rekha's recipe",
-       "মিষ্টি দই",
-       "পারফেক্ট মিষ্টি দই",
-       "১ ঘন্টায় পারফেক্ট মিষ্টি দই তৈরির রেসিপি"
-      ]
-     },
-     {
-      "title": "ওভেনে ঘরে তৈরি মিষ্টি দই রেসিপি Bengali Mishti Doi / Sweet yogurt Recipe in Oven at home (Doi Dahi)",
-      "channel": "Ankhi's Recipes",
-      "views": 57893,
-      "subs": 7300,
-      "ratio": 7.9,
-      "age_days": 1322,
-      "seconds": 236,
-      "tags": [
-       "নতুন রেসিপি ২০২০"
-      ]
-     },
-     {
-      "title": "মিঠা দৈ // Mitha Doi // Sweet Curd // Mishti Doi Recipe at Home 🤤🤤",
-      "channel": "Fresh Assamese Recipe ",
-      "views": 13353,
-      "subs": 1920,
-      "ratio": 7.0,
-      "age_days": 932,
-      "seconds": 214,
-      "tags": []
-     },
-     {
-      "title": "এই ভিডিও দেখে দই তৈরি করলে আর কোনো ভুল হবে না | মিষ্টি দই রেসিপি | Misti Doi | Cup Doi | Sweet Curd",
-      "channel": "Rondhon Porichoy",
-      "views": 6332935,
-      "subs": 1060000,
-      "ratio": 6.0,
-      "age_days": 1735,
-      "seconds": 500,
-      "tags": [
-       "mishti doi recipe",
-       "sweet yogurt",
-       "doi recipe",
-       "mishti dahi",
-       "cup doi recipe",
-       "yogurt recipe"
-      ]
-     },
-     {
-      "title": "ঘরেপাতা মিষ্টি দই || চুলা ও ওভেনে তৈরী দই || Mishti Doi Dahi || Perfect Curd/ Sweet yogurt at home",
-      "channel": "Aysha Siddika",
-      "views": 13170255,
-      "subs": 2410000,
-      "ratio": 5.5,
-      "age_days": 3495,
-      "seconds": 458,
-      "tags": [
-       "ঘরেপাতা মিষ্টি দই",
-       "চুলা ও ওভেনে তৈরী দই",
-       "বগুড়ার দই",
-       "Mishti Doi/Dahi",
-       "mishti doi",
-       "doi"
-      ]
-     },
-     {
-      "title": "| নববর্ষ স্পেশাল ক্ষীর দই রেসিপি | Home made kheer doi recipe #mistidoi #doi",
-      "channel": "Mina's kitchen",
-      "views": 14578,
-      "subs": 4750,
-      "ratio": 3.1,
-      "age_days": 978,
-      "seconds": 136,
-      "tags": [
-       "#longvideo #video #youtubevideo",
-       "#recipe #doirecipe",
-       "#kheerdoi",
-       "#bengalirecipe #noboborshospeacial",
-       "#viral #tranding",
-       "#bengalistylefood #alltypefood"
-      ]
-     },
-     {
-      "title": "bengali mishti doi | mishti dahi recipe | sweet yoghurt - tips & tricks, no oven no pressure cooker",
-      "channel": "Hebbars Kitchen",
-      "views": 18732939,
-      "subs": 8040000,
-      "ratio": 2.3,
-      "age_days": 2087,
-      "seconds": 239,
-      "tags": [
-       "Mitha Dahi",
-       "bengali mishti doi recipe",
-       "bengali sweet yoghurt recipe",
-       "bhapa doi recipe",
-       "easy mishti dahi recipe",
-       "easy mishti doi recipe"
-      ]
-     },
-     {
-      "title": "बंगाल की फेमस मिठाई मिष्टी दोई | Misti Doi Recipe | Honest kitchen",
-      "channel": "Chef Bhupi's kitchen",
-      "views": 5913846,
-      "subs": 2840000,
-      "ratio": 2.1,
-      "age_days": 1715,
-      "seconds": 505,
-      "tags": [
-       "indian recipes",
-       "indian recipes video",
-       "indian recipes video in hindi",
-       "honest kitchen by chef bhupi",
-       "chef bhupi recipes",
-       "mishti doi recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "bengali mishti doi | mishti dahi recipe | sweet yoghurt - tips & tricks, no oven no pressure cooker",
-      "channel": "Hebbars Kitchen",
-      "views": 18732939,
-      "subs": 8040000,
-      "ratio": 2.3,
-      "age_days": 2087,
-      "seconds": 239,
-      "tags": [
-       "Mitha Dahi",
-       "bengali mishti doi recipe",
-       "bengali sweet yoghurt recipe",
-       "bhapa doi recipe",
-       "easy mishti dahi recipe",
-       "easy mishti doi recipe"
-      ]
-     },
-     {
-      "title": "ঘরেপাতা মিষ্টি দই || চুলা ও ওভেনে তৈরী দই || Mishti Doi Dahi || Perfect Curd/ Sweet yogurt at home",
-      "channel": "Aysha Siddika",
-      "views": 13170255,
-      "subs": 2410000,
-      "ratio": 5.5,
-      "age_days": 3495,
-      "seconds": 458,
-      "tags": [
-       "ঘরেপাতা মিষ্টি দই",
-       "চুলা ও ওভেনে তৈরী দই",
-       "বগুড়ার দই",
-       "Mishti Doi/Dahi",
-       "mishti doi",
-       "doi"
-      ]
-     },
-     {
-      "title": "যাদের দই জমে না তাদের জন্য ১ ঘন্টায় পারফেক্ট মিষ্টি দই তৈরির ১০০% নো ফেইল রেসিপি | Mishti Doi Recipe",
-      "channel": "Rekha's Vlog & Cooking Show",
-      "views": 7910503,
-      "subs": 213000,
-      "ratio": 37.1,
-      "age_days": 1694,
-      "seconds": 406,
-      "tags": [
-       "Rekha's Vlog",
-       "Rekha's cooking",
-       "Rekha's recipe",
-       "মিষ্টি দই",
-       "পারফেক্ট মিষ্টি দই",
-       "১ ঘন্টায় পারফেক্ট মিষ্টি দই তৈরির রেসিপি"
-      ]
-     },
-     {
-      "title": "মিষ্টি দই বানানোর সঠিক ও সহজ নিয়ম |Misti Doi recipe| Misti Doi Recipe in bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 6355666,
-      "subs": 3970000,
-      "ratio": 1.6,
-      "age_days": 944,
-      "seconds": 628,
-      "tags": [
-       "mitha doi",
-       "misti dahi",
-       "bengali mishti doi recipe",
-       "bengali sweet",
-       "yoghurt recipe",
-       "bhapa doi recipe"
-      ]
-     },
-     {
-      "title": "এই ভিডিও দেখে দই তৈরি করলে আর কোনো ভুল হবে না | মিষ্টি দই রেসিপি | Misti Doi | Cup Doi | Sweet Curd",
-      "channel": "Rondhon Porichoy",
-      "views": 6332935,
-      "subs": 1060000,
-      "ratio": 6.0,
-      "age_days": 1735,
-      "seconds": 500,
-      "tags": [
-       "mishti doi recipe",
-       "sweet yogurt",
-       "doi recipe",
-       "mishti dahi",
-       "cup doi recipe",
-       "yogurt recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "dim fresh kina kivabe bujhbo": {
-   "suggest": [
-    {
-     "phrase": "whatsapp e block korle kivabe bujbo",
-     "score": 9.62
-    },
-    {
-     "phrase": "whatsapp a block korle ki kore bujhbo",
-     "score": 0.87
-    },
-    {
-     "phrase": "kivabe bujbo ami pregnant",
-     "score": 0.2
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 390,
+    "median_seconds": 268,
     "share_shorts": 0.07,
-    "share_questions": 0.33,
-    "median_title_chars": 81,
+    "share_questions": 0.0,
+    "median_title_chars": 98,
     "recurring_words": [
-     "iphone",
-     "bangla",
-     "used",
-     "laptop",
-     "check"
+     "garlic",
+     "ginger",
+     "paste",
+     "adrak",
+     "kitchen",
+     "store",
+     "recipe"
     ],
-    "common_tags": [],
+    "common_tags": [
+     "how to cut loki",
+     "loki ko kaise kate",
+     "loki cutting",
+     "loki grating",
+     "loki squize",
+     "loki peal"
+    ],
     "outliers": [
      {
-      "title": "মাছ কিনে ঠকেছেন ??  তাহলে এই ভিডিওটি আপনার জন্য  || ভাল মাছ চেনার উপায়",
-      "channel": "job preparation with Shohug ",
-      "views": 15635,
-      "subs": 1150,
-      "ratio": 13.6,
-      "age_days": 1237,
-      "seconds": 105,
-      "tags": []
-     },
-     {
-      "title": "IVF ভ্রূণ প্রতিস্থাপনের পর কখন বুঝবেন আপনি গর্ভবতী? | IVF Pregnancy Symptoms & Beta hCG Test",
-      "channel": "Dr. Hasna Hena Pervin",
-      "views": 47791,
-      "subs": 5010,
-      "ratio": 9.5,
-      "age_days": 1367,
-      "seconds": 84,
+      "title": "लेहेसून छीलने के 2-आसान तरिके जिस्से आप 1- किलो लेहेसुं भी 10- मिनट में चील लोगे Garlic Peel Trick",
+      "channel": "chahar cooking",
+      "views": 4046203,
+      "subs": 101000,
+      "ratio": 40.1,
+      "age_days": 1583,
+      "seconds": 423,
       "tags": [
-       "IVF ভ্রূণ প্রতিস্থাপনে",
-       "IVF ভ্রূণ প্রতিস্থাপনের পর কখন বুঝবেন আপনি গর্ভবতী",
-       "IVF Pregnancy Symptoms & Beta hCG Test",
-       "IVF Pregnancy Symptoms",
-       "hCG Test",
-       "Pregnancy Symptoms"
+       "how to peel garlic fast",
+       "how to peel garlic fast and easy",
+       "how to peel off garlic skin fast and easy thin slice",
+       "lahsun chilne ka asan tarika",
+       "lahsun chilne ka asan tarika bataen",
+       "lahsun chilne ka asan tarika batao"
       ]
      },
      {
-      "title": "কিভাবে বুঝবেন Used laptop খোলা হয়েছে কিনা ||Used Laptop Vs Refurbished Laptop",
-      "channel": "Laptop Byte",
-      "views": 22731,
-      "subs": 2710,
-      "ratio": 8.4,
-      "age_days": 422,
-      "seconds": 416,
+      "title": "লক্ষ্ণীসোনা | Lokkhishona | Covered by Porshi | Jodi Akdin Movie Song | Rtv Music Special",
+      "channel": "Rtv Music",
+      "views": 40593671,
+      "subs": 4870000,
+      "ratio": 8.3,
+      "age_days": 2795,
+      "seconds": 319,
       "tags": [
-       "Used laptop buying guide Bangla",
-       "Used laptop check bangla",
-       "Used laptop check for best performance",
-       "Used laptop parts change check",
-       "How to check used laptop parts changed",
-       "Used laptop kinar age ki ki check korbo"
-      ]
-     },
-     {
-      "title": "how to identify fertile chicken eggs | বীজ ডিম চিনার উপায় | দেশি মুরগির বীজ ডিম পরিক্ষা| ডিম পরিক্ষা",
-      "channel": "পরিবারের বিভিন্ন কাজ",
-      "views": 178175,
-      "subs": 34200,
-      "ratio": 5.2,
-      "age_days": 1761,
-      "seconds": 223,
-      "tags": [
-       "বীজ ডিম চিনার উপায়",
-       "দেশি মুরগির ডিম পরিক্ষা",
-       "দেশি মুরগির বীজ ডিম পরিক্ষা",
-       "বীজ ডিম চিনার সহজ পদ্ধতি",
-       "বীজ ডিম সহজে পরিক্ষা",
-       "পরিবারের বিভিন্ন কাজ"
-      ]
-     },
-     {
-      "title": "টাটকা ইলিশ মাছ চেনার ৫ কৌশল। 5 techniques to identify fresh hilsa. in bangla.",
-      "channel": "TRUST OF EARTH",
-      "views": 10476,
-      "subs": 2520,
-      "ratio": 4.2,
-      "age_days": 1220,
-      "seconds": 90,
-      "tags": [
-       "Trust of earth",
-       "ইলিশ মাছ",
-       "ইলিশ",
-       "ইলিশ চেনার উপায়",
-       "ইলিশ ধরার উপায়",
-       "ইলিশ মাছের রেসিপি"
-      ]
-     },
-     {
-      "title": "২৫ হাজারে iPhone XS Max ভালো হবে কি?🤔iPhone XS Max Bangla Review 2025",
-      "channel": "Tech Shibly",
-      "views": 169334,
-      "subs": 74400,
-      "ratio": 2.3,
-      "age_days": 566,
-      "seconds": 558,
-      "tags": [
-       "iphone xs max price in bangladesh 2025",
-       "iphone xs max review",
-       "iphone xs max price",
-       "iphone xs max quality",
-       "iphone xs max review 2025",
-       "iphone xs max used"
+       "bangla",
+       "bangla songs",
+       "bangladeshi song",
+       "bangla music",
+       "new movie song",
+       "rtv music"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Ovulation Symptom । How to know ovulation Bengali । ওভুলেসন এর লক্ষণ কি কি । The Bong Parenting",
-      "channel": "The Bong Parenting",
-      "views": 849438,
-      "subs": 492000,
-      "ratio": 1.7,
-      "age_days": 2005,
-      "seconds": 738,
+      "title": "লক্ষ্ণীসোনা | Lokkhishona | Covered by Porshi | Jodi Akdin Movie Song | Rtv Music Special",
+      "channel": "Rtv Music",
+      "views": 40593671,
+      "subs": 4870000,
+      "ratio": 8.3,
+      "age_days": 2795,
+      "seconds": 319,
       "tags": [
-       "the bong parenting",
-       "ovulation symptoms",
-       "ovulation symptoms in bangla",
-       "ওভিউলেশন এর লক্ষণগুলি কি কি",
-       "how to know ovulation",
-       "best ovulation symptom"
+       "bangla",
+       "bangla songs",
+       "bangladeshi song",
+       "bangla music",
+       "new movie song",
+       "rtv music"
       ]
      },
      {
-      "title": "How To Check If Someone Is Online On Snapchat?",
-      "channel": "TechSimplify",
-      "views": 210061,
-      "subs": 275000,
-      "ratio": 0.8,
-      "age_days": 923,
-      "seconds": 45,
+      "title": "2 किलो लहसुन सिर्फ 2 मिनिट में छिलने के तीन बहुत ही नये और आसान तरीके। how to Peel garlic |...",
+      "channel": "Creative class @ SARIKA",
+      "views": 5570708,
+      "subs": 3470000,
+      "ratio": 1.6,
+      "age_days": 2384,
+      "seconds": 523,
       "tags": [
-       "how to know online on snapchat",
-       "how to know if someone is online on snapchat",
-       "how to find if someone is online on snapchat",
-       "how to see online on snapchat",
-       "how to know someone last seen on snapchat",
-       "snapchat"
+       "lahsun chilne ka tarika",
+       "लहसुन छिलने का आसान तरीका",
+       "लहसुन छिलने का आसान तरीका बताए",
+       "lahsun chilne",
+       "lahsun ka chilka nikalne ka tarika",
+       "garlic chilne ka tarika"
       ]
      },
      {
-      "title": "কে জাদু করেছে আয়নায় দেখতে পাবেন এই আমলটি করুন | ব্ল্যাক ম্যাজিক জাদু বান কে করেছে তা জানার উপায়",
-      "channel": "Zubayer Bin Emam",
-      "views": 183582,
-      "subs": 1570000,
+      "title": "लेहेसून छीलने के 2-आसान तरिके जिस्से आप 1- किलो लेहेसुं भी 10- मिनट में चील लोगे Garlic Peel Trick",
+      "channel": "chahar cooking",
+      "views": 4046203,
+      "subs": 101000,
+      "ratio": 40.1,
+      "age_days": 1583,
+      "seconds": 423,
+      "tags": [
+       "how to peel garlic fast",
+       "how to peel garlic fast and easy",
+       "how to peel off garlic skin fast and easy thin slice",
+       "lahsun chilne ka asan tarika",
+       "lahsun chilne ka asan tarika bataen",
+       "lahsun chilne ka asan tarika batao"
+      ]
+     },
+     {
+      "title": "Homemade Ginger Garlic Paste | Store For 6 Months | ادرک لہسن کے پیسٹ کو محفوظ کرنے کا طریقہ",
+      "channel": "BaBa Food RRC",
+      "views": 386886,
+      "subs": 5360000,
       "ratio": 0.1,
-      "age_days": 503,
-      "seconds": 728,
+      "age_days": 1152,
+      "seconds": 232,
       "tags": [
-       "see black magician in the mirror",
-       "who did blackmagic",
-       "কে যাদু করেছে জানার উপায়",
-       "যাদুকর চেনার দোয়া",
-       "আয়না পড়া",
-       "কিভাবে জানব কে যাদু করল"
+       "baba food rrc",
+       "baba fun rrc",
+       "ramish ch vlogs",
+       "Chef Rizwan",
+       "vlogs",
+       "family vlogs"
       ]
      },
      {
-      "title": "how to identify fertile chicken eggs | বীজ ডিম চিনার উপায় | দেশি মুরগির বীজ ডিম পরিক্ষা| ডিম পরিক্ষা",
-      "channel": "পরিবারের বিভিন্ন কাজ",
-      "views": 178175,
-      "subs": 34200,
-      "ratio": 5.2,
-      "age_days": 1761,
-      "seconds": 223,
+      "title": "लहसुन छील कर पैक करने का बिज़नेस | garlic peeling business | lahsun ka business kaise karen | ASK",
+      "channel": "Anoop Singh Kamboj",
+      "views": 157538,
+      "subs": 461000,
+      "ratio": 0.3,
+      "age_days": 1587,
+      "seconds": 459,
       "tags": [
-       "বীজ ডিম চিনার উপায়",
-       "দেশি মুরগির ডিম পরিক্ষা",
-       "দেশি মুরগির বীজ ডিম পরিক্ষা",
-       "বীজ ডিম চিনার সহজ পদ্ধতি",
-       "বীজ ডিম সহজে পরিক্ষা",
-       "পরিবারের বিভিন্ন কাজ"
-      ]
-     },
-     {
-      "title": "২৫ হাজারে iPhone XS Max ভালো হবে কি?🤔iPhone XS Max Bangla Review 2025",
-      "channel": "Tech Shibly",
-      "views": 169334,
-      "subs": 74400,
-      "ratio": 2.3,
-      "age_days": 566,
-      "seconds": 558,
-      "tags": [
-       "iphone xs max price in bangladesh 2025",
-       "iphone xs max review",
-       "iphone xs max price",
-       "iphone xs max quality",
-       "iphone xs max review 2025",
-       "iphone xs max used"
+       "garlic peeling business",
+       "lahsun ka business kaise kare",
+       "garlic ka business kaise kare",
+       "lahsun ka business kaise karen",
+       "garlic business",
+       "garlic peeling business success story"
       ]
      }
     ]
    }
   },
-  "roti noram kivabe banabo": {
+  "paneer sakht ho gaya to kya kare": {
+   "suggest": [
+    {
+     "phrase": "paneer gila ho jaye to kya kare",
+     "score": 21.0
+    },
+    {
+     "phrase": "paneer agar tight ho jaye to kya karen",
+     "score": 5.5
+    },
+    {
+     "phrase": "paneer jam jaye to kya kare",
+     "score": 1.83
+    },
+    {
+     "phrase": "paneer na fate toh kya kare",
+     "score": 1.0
+    },
+    {
+     "phrase": "paneer kharab ho jaye to kaise thik kare",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 293,
+    "share_shorts": 0.0,
+    "share_questions": 0.13,
+    "median_title_chars": 92,
+    "recurring_words": [
+     "paneer",
+     "recipe",
+     "make",
+     "home",
+     "kaise",
+     "homemade"
+    ],
+    "common_tags": [
+     "paneer",
+     "how to make paneer at home",
+     "how to make paneer",
+     "paneer bhurji",
+     "how to make paneer bhurji"
+    ],
+    "outliers": [
+     {
+      "title": "रेस्टोरेंट जैसी पनीर भुर्जी घर पर बनाने का आसान तरीका Restaurant style Paneer Bhurji recipe",
+      "channel": "Kavita Kitchen",
+      "views": 3586431,
+      "subs": 268000,
+      "ratio": 13.4,
+      "age_days": 2645,
+      "seconds": 219,
+      "tags": [
+       "paneer bhurji",
+       "how to make paneer bhurji",
+       "paneer bhurji recipe",
+       "paneer bhurji dry",
+       "paneer",
+       "paneer recipes"
+      ]
+     },
+     {
+      "title": "हलवाई सख्त पनीर को नर्म कैसे बनाते है | how to make spongy and Soft Paneer |  kusum'skitchen",
+      "channel": "Shree Khatu Shyam",
+      "views": 231075,
+      "subs": 22300,
+      "ratio": 10.4,
+      "age_days": 1915,
+      "seconds": 253,
+      "tags": [
+       "how to make soft paneer",
+       "how to make soft paneer at home",
+       "soft paneer",
+       "soft and spongy paneer",
+       "सख्त पनीर को नर्म कैसे बनाए",
+       "सॉफ्ट पनीर बनाने की विधि"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "घर पर पनीर कैसे बनायें ?  How to make Paneer at home - Homemade Paneer",
+      "channel": "NishaMadhulika",
+      "views": 14561840,
+      "subs": 15200000,
+      "ratio": 1.0,
+      "age_days": 5481,
+      "seconds": 311,
+      "tags": [
+       "how to make paneer at home",
+       "how to make paneer in hindi",
+       "homemade paneer by nisha madhulika",
+       "homemade paneer recipes",
+       "homemade paneer recipe in hindi",
+       "homemade paneer recipe vinegar"
+      ]
+     },
+     {
+      "title": "फटे हुए दूध से बाज़ार जैसा पनीर बनाने का तरीका देखकर आप दंग रह जाएँगे | Homemade Paneer  Recipe",
+      "channel": "Shaluzlovebook Kitchen. ",
+      "views": 5597420,
+      "subs": 3710000,
+      "ratio": 1.5,
+      "age_days": 3125,
+      "seconds": 293,
+      "tags": [
+       "fate hue dudh ki recipe",
+       "homemade paneer",
+       "paneer",
+       "home made paneer",
+       "how to make paneer at home",
+       "how to make paneer"
+      ]
+     },
+     {
+      "title": "1 Kg हो या 50 Kg इस सीक्रेट से घर में बनेगा डेरी जैसा सॉफ्ट पनीर | HOW TO MAKE  PANEER AT HOME DAIRY",
+      "channel": "CookwithParul",
+      "views": 3649417,
+      "subs": 11000000,
+      "ratio": 0.3,
+      "age_days": 515,
+      "seconds": 628,
+      "tags": [
+       "how to make paneer at home",
+       "homemade paneer recipe",
+       "पनीर कैसे बनाये घर",
+       "घर में पनीर बनाने की विधि",
+       "घर पर पनीर कैसे बनाएं",
+       "पनीर कैसे बनाएं घर पर"
+      ]
+     },
+     {
+      "title": "रेस्टोरेंट जैसी पनीर भुर्जी घर पर बनाने का आसान तरीका Restaurant style Paneer Bhurji recipe",
+      "channel": "Kavita Kitchen",
+      "views": 3586431,
+      "subs": 268000,
+      "ratio": 13.4,
+      "age_days": 2645,
+      "seconds": 219,
+      "tags": [
+       "paneer bhurji",
+       "how to make paneer bhurji",
+       "paneer bhurji recipe",
+       "paneer bhurji dry",
+       "paneer",
+       "paneer recipes"
+      ]
+     },
+     {
+      "title": "सिर्फ 110 रुपये मे 600 ग्राम पनीर बनाये घर पर | How to make Paneer at home? | Paneer Recipe |",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 3354957,
+      "subs": 8330000,
+      "ratio": 0.4,
+      "age_days": 2273,
+      "seconds": 318,
+      "tags": [
+       "paneer",
+       "how to make paneer",
+       "how to make cottage cheese",
+       "dairy jaisa paneer",
+       "high protien food",
+       "homemade cottage cheese"
+      ]
+     }
+    ]
+   }
+  },
+  "masala bhunne se pehle kya kare": {
    "suggest": [],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 365,
+    "median_seconds": 446,
     "share_shorts": 0.0,
-    "share_questions": 0.07,
+    "share_questions": 0.0,
     "median_title_chars": 97,
     "recurring_words": [
-     "roti",
+     "masala",
+     "chicken",
      "recipe",
-     "soft",
-     "chapati",
-     "ruti",
-     "make",
-     "atta",
-     "recipes",
-     "weight"
+     "mutton",
+     "bhuna",
+     "chef"
     ],
     "common_tags": [
-     "আটার রুটি",
-     "atta roti",
-     "rava chapati"
+     "sabji masala recipe",
+     "sabji masala powder",
+     "easy chicken curry",
+     "chicken masala",
+     "salted almonds"
     ],
     "outliers": [
      {
-      "title": "How to make soft chapati नरम चपाती या रोटी कैसे बनाएं  Full video with details",
-      "channel": "Shirin Bargir's kitchen",
-      "views": 1299932,
-      "subs": 5850,
-      "ratio": 222.2,
-      "age_days": 1214,
-      "seconds": 418,
+      "title": "Desi Style Chicken Fry Recipe | Masala Chicken Fry | Quick Chicken Starter",
+      "channel": "Ashus Delicacies",
+      "views": 5928034,
+      "subs": 2050000,
+      "ratio": 2.9,
+      "age_days": 481,
+      "seconds": 172,
       "tags": [
-       "soft chapati kaise banaye",
-       "naram chapati kaise banaye",
-       "नरम चपाती कैसे बनाएं",
-       "फुल्के कैसे बनाएं",
-       "रोटी कैसे बनाएं",
-       "phulke kaise banaye"
-      ]
-     },
-     {
-      "title": "SOFT ROTI | How To Make Super Soft Handmade Roti.",
-      "channel": "All Things Food",
-      "views": 3180942,
-      "subs": 33200,
-      "ratio": 95.8,
-      "age_days": 2144,
-      "seconds": 310,
-      "tags": []
-     },
-     {
-      "title": "তুলতুলে নরম সিদ্ধ রুটি তৈরির রেসিপি||Soft Ruti Recipe || norom roti recipe",
-      "channel": "Himika's Kitchen",
-      "views": 1654509,
-      "subs": 62600,
-      "ratio": 26.4,
-      "age_days": 2353,
-      "seconds": 354,
-      "tags": [
-       "How to make roti",
-       "ruti recipe bangla",
-       "সিদ্ধ আটার রুটি",
-       "নরম রুটি রেসিপি",
-       "আটার রুটি",
-       "moidar ruti bangla recipe"
-      ]
-     },
-     {
-      "title": "Phulka Recipe | soft Chapati | Soft Roti | Avoid the 5 common mistakes | Tips & Tricks",
-      "channel": "Recipe Checkr",
-      "views": 2532188,
-      "subs": 313000,
-      "ratio": 8.1,
-      "age_days": 2176,
-      "seconds": 413,
-      "tags": [
-       "recipe checkr",
-       "5 common mistakes when making Phulka",
-       "phulka",
-       "common mistake when making phulka",
-       "how to make a soft phulka",
-       "phulka recipe"
-      ]
-     },
-     {
-      "title": "Roti / রুটি বলের মতো ফোলানো ও দীর্ঘক্ষণ নরম রাখার সিক্রেট / Chapati / Gomer Atar Ruti / Recipe #108",
-      "channel": "SalmaTheChef",
-      "views": 1302535,
-      "subs": 249000,
-      "ratio": 5.2,
-      "age_days": 2911,
-      "seconds": 365,
-      "tags": [
-       "হাতে গড়া রুটি",
-       "gomer atar ruti",
-       "গমের আটার রুটি",
-       "atar ruti recipe",
-       "atar ruti",
-       "atar ruti bangla"
-      ]
-     },
-     {
-      "title": "How to Make Better Rotis—The secret behind soft rotis/phulkas that stay soft even when cold",
-      "channel": "Bong Eats",
-      "views": 6416438,
-      "subs": 1650000,
-      "ratio": 3.9,
-      "age_days": 3066,
-      "seconds": 328,
-      "tags": [
-       "roti recipe",
-       "rooti",
-       "ruti",
-       "phulko ruti",
-       "roti in Bangla",
-       "atta roti"
-      ]
-     },
-     {
-      "title": "আটায়ে মেশাও এই জিনিস রুটি ফুলবে আর ৩ দিন নরম থাকবে হবে গ্যাস অম্বল/ruti bananor recipe Roti recipe",
-      "channel": "sangitaskitchen",
-      "views": 1016038,
-      "subs": 499000,
-      "ratio": 2.0,
-      "age_days": 1137,
-      "seconds": 521,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "How to Make Better Rotis—The secret behind soft rotis/phulkas that stay soft even when cold",
-      "channel": "Bong Eats",
-      "views": 6416438,
-      "subs": 1650000,
-      "ratio": 3.9,
-      "age_days": 3066,
-      "seconds": 328,
-      "tags": [
-       "roti recipe",
-       "rooti",
-       "ruti",
-       "phulko ruti",
-       "roti in Bangla",
-       "atta roti"
-      ]
-     },
-     {
-      "title": "Ragi Roti Recipe - How To Make Soft Ragi Roti - Easy Finger Millet Chapathi  | Skinny Recipes",
-      "channel": "Skinny Recipes",
-      "views": 6390894,
-      "subs": 3590000,
-      "ratio": 1.8,
-      "age_days": 2003,
-      "seconds": 513,
-      "tags": [
-       "yt:cc=on",
-       "ragi roti",
-       "ragi roti recipe",
-       "ragi chapathi",
-       "soft ragi roti",
-       "gluten free roti"
-      ]
-     },
-     {
-      "title": "SOFT ROTI | How To Make Super Soft Handmade Roti.",
-      "channel": "All Things Food",
-      "views": 3180942,
-      "subs": 33200,
-      "ratio": 95.8,
-      "age_days": 2144,
-      "seconds": 310,
-      "tags": []
-     },
-     {
-      "title": "Phulka Recipe | soft Chapati | Soft Roti | Avoid the 5 common mistakes | Tips & Tricks",
-      "channel": "Recipe Checkr",
-      "views": 2532188,
-      "subs": 313000,
-      "ratio": 8.1,
-      "age_days": 2176,
-      "seconds": 413,
-      "tags": [
-       "recipe checkr",
-       "5 common mistakes when making Phulka",
-       "phulka",
-       "common mistake when making phulka",
-       "how to make a soft phulka",
-       "phulka recipe"
-      ]
-     },
-     {
-      "title": "তুলতুলে নরম সিদ্ধ রুটি তৈরির রেসিপি||Soft Ruti Recipe || norom roti recipe",
-      "channel": "Himika's Kitchen",
-      "views": 1654509,
-      "subs": 62600,
-      "ratio": 26.4,
-      "age_days": 2353,
-      "seconds": 354,
-      "tags": [
-       "How to make roti",
-       "ruti recipe bangla",
-       "সিদ্ধ আটার রুটি",
-       "নরম রুটি রেসিপি",
-       "আটার রুটি",
-       "moidar ruti bangla recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "ginger garlic paste freeze kivabe": {
-   "suggest": [
-    {
-     "phrase": "freeze cleaning tips in bengali",
-     "score": 18.42
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 229,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 96,
-    "recurring_words": [
-     "paste",
-     "ginger",
-     "garlic",
-     "recipe",
-     "store"
-    ],
-    "common_tags": [
-     "ginger garlic paste",
-     "ginger garlic paste recipe",
-     "garlic paste",
-     "ginger paste",
-     "ada rosun songrokkhon",
-     "homemade ginger garlic paste",
-     "how to make ginger garlic paste"
-    ],
-    "outliers": [
-     {
-      "title": "How to store homemade ginger paste for months || Preserve Ginger paste with 2 simple ingredients",
-      "channel": "With Nabanita",
-      "views": 69316,
-      "subs": 1550,
-      "ratio": 44.7,
-      "age_days": 2461,
-      "seconds": 215,
-      "tags": [
-       "gingerpaste",
-       "storegingerpaste",
-       "preservegingerpaste",
-       "corona",
-       "covid19tips",
-       "ginger"
-      ]
-     },
-     {
-      "title": "Ginger,Apple Cider Vinegar, Garlic , Honey & Lemon Health Tonic for better immunity",
-      "channel": "Kitchen with Khansa",
-      "views": 197632,
-      "subs": 4900,
-      "ratio": 40.3,
-      "age_days": 1837,
-      "seconds": 155,
-      "tags": [
-       "health tonic syrup",
-       "health tonic apple cider vinegar",
-       "a complete health tonic",
-       "health tonic benefits",
-       "health tonic for old age",
-       "kitchen with khansa"
-      ]
-     },
-     {
-      "title": "ফ্রিজে বাটা মশলা সংরক্ষণ।যে ভুল হয়।Preservation of Spice Paste in Refrigerator।Dr.Mumtahina Tabassum",
-      "channel": "Dr. Mumtahina Tabassum",
-      "views": 53123,
-      "subs": 6630,
-      "ratio": 8.0,
-      "age_days": 1714,
-      "seconds": 127,
-      "tags": []
-     },
-     {
-      "title": "ফ্রিজ ছাড়া আদা রসুন কিভাবে সংরক্ষণ করলে সারাবছর ভালো থাকবে নষ্ট হবে না | ada rosun songrokkhon",
-      "channel": "Piur Rannaghor with village food",
-      "views": 1167315,
-      "subs": 188000,
-      "ratio": 6.2,
-      "age_days": 648,
-      "seconds": 736,
-      "tags": [
-       "ada rosun songrokkhon",
-       "ada rosun",
-       "ada rosun bata",
-       "ada rosun blender",
-       "ada rosun gura recipe bangla",
-       "ada rosun batar sothik porimap"
-      ]
-     },
-     {
-      "title": "How to store peeled raw garlic for long time | KR 138 #howtostoregarlic",
-      "channel": "Kitchen Revelations",
-      "views": 130607,
-      "subs": 22600,
-      "ratio": 5.8,
-      "age_days": 1784,
-      "seconds": 306,
-      "tags": [
-       "how to store garlic",
-       "how to store garlic for long time",
-       "garlic preservationm",
-       "garlic preservation",
-       "how to preserve garlic",
-       "how to store garlic at home"
-      ]
-     },
-     {
-      "title": "আদা রসুনের পেস্ট তৈরি এবং দীর্ঘদিন সংরক্ষণের বৈজ্ঞানিক পদ্ধতি !!",
-      "channel": "Mahira's Recipe World",
-      "views": 38237,
-      "subs": 9600,
-      "ratio": 4.0,
-      "age_days": 1246,
-      "seconds": 180,
-      "tags": [
-       "আদা রসুনের পেস্ট তৈরি এবং দীর্ঘদিন সংরক্ষণের বৈজ্ঞানিক পদ্ধতি",
-       "How to preserve ginger paste for long time in Bangla",
-       "How to preserve garlic paste for long time in Bangla",
-       "How to preserve ginger and garlic paste for long time in Bangla",
-       "আদা রসুন এর পেস্ট তৈরি ও সংরক্ষণ পদ্ধতি",
-       "আদা রসুন ব্লেন্ড করার নিয়ম"
+       "chicken fry",
+       "how to make chicken fry",
+       "chicken fry recipe",
+       "chicken recipe",
+       "chicken fry recipe in hindi",
+       "easy chicken fry recipe"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Ginger Garlic Paste बनाने का तरीका 1 Year Life बिना केमिकल - अदरक लहसुन का पेस्ट Recipe",
-      "channel": "CookingShooking Hindi",
-      "views": 2402069,
-      "subs": 13500000,
-      "ratio": 0.2,
-      "age_days": 2528,
-      "seconds": 404,
+      "title": "सिर्फ1चम्मच ये मसाला किसीभी सब्ज़ी में डाल दो उंगलियां न चाटने लगो तोकहना| Kitchen King Sabji Masala",
+      "channel": "CookwithParul",
+      "views": 10293554,
+      "subs": 11000000,
+      "ratio": 0.9,
+      "age_days": 1786,
+      "seconds": 507,
       "tags": [
-       "ginger garlic paste",
-       "ginger garlic paste recipe",
-       "garlic paste",
-       "cookingshooking",
-       "ginger garlic",
-       "ginger paste"
+       "sabji masala recipe",
+       "sabji masala",
+       "how to make sabji masala at home",
+       "sabzi masala",
+       "masala",
+       "sabji masala powder"
       ]
      },
      {
-      "title": "ফ্রিজ ছাড়া আদা রসুন কিভাবে সংরক্ষণ করলে সারাবছর ভালো থাকবে নষ্ট হবে না | ada rosun songrokkhon",
-      "channel": "Piur Rannaghor with village food",
-      "views": 1167315,
-      "subs": 188000,
-      "ratio": 6.2,
-      "age_days": 648,
-      "seconds": 736,
+      "title": "Desi Style Chicken Fry Recipe | Masala Chicken Fry | Quick Chicken Starter",
+      "channel": "Ashus Delicacies",
+      "views": 5928034,
+      "subs": 2050000,
+      "ratio": 2.9,
+      "age_days": 481,
+      "seconds": 172,
       "tags": [
-       "ada rosun songrokkhon",
-       "ada rosun",
-       "ada rosun bata",
-       "ada rosun blender",
-       "ada rosun gura recipe bangla",
-       "ada rosun batar sothik porimap"
+       "chicken fry",
+       "how to make chicken fry",
+       "chicken fry recipe",
+       "chicken recipe",
+       "chicken fry recipe in hindi",
+       "easy chicken fry recipe"
       ]
      },
      {
-      "title": "😁 ডিপফ্রিজে রাখার পরেও আদা রসুন বাটা শক্ত বরফ হয়ে না জমার নিনজা টেকনিক😍😍 Frozen Ginger Garlic Paste",
-      "channel": "Enjoy Amar Rannaghor",
-      "views": 559009,
-      "subs": 1150000,
+      "title": "Tasty Garam Masala | ख़ुशबूदार और बेस्ट गरम मसाला रेसिपी ।Homemade Garam Masala | Chef Ranveer Brar",
+      "channel": "Chef Ranveer Brar",
+      "views": 4335777,
+      "subs": 9080000,
       "ratio": 0.5,
-      "age_days": 1015,
-      "seconds": 229,
+      "age_days": 2381,
+      "seconds": 551,
       "tags": [
-       "আদা রসুন বাটা",
-       "ginger garlic paste",
-       "ginger paste",
-       "ডিপফ্রিজে না রেখেও দীর্ঘদিন আদা রসুন বাটা সংরক্ষণের পদ্ধতি",
-       "আদা রসুন বাটা সংরক্ষণ"
+       "garam masala recipe",
+       "garam masala powder recipe",
+       "garam masala Ranveer brar",
+       "garam masala seivathu eppadi",
+       "garam masala banane ki vidhi",
+       "garam masala at home"
       ]
      },
      {
-      "title": "পেঁয়াজ বা আদা-রসুন বেটে ফ্রিজে রাখেন? সাবধান! হতে পারে মারাত্মক ক্ষতি | Healthy Lifestyle",
-      "channel": "Channel 24 Entertainment",
-      "views": 506127,
-      "subs": 2060000,
-      "ratio": 0.2,
-      "age_days": 549,
-      "seconds": 104,
+      "title": "चिकन बनते वक़्त बस ये 2 चीज़े कर लो  स्वाद हमेशा अच्छा आएगा - VILLAGE STYLE DESI CHICKEN CURRY",
+      "channel": "bharatzkitchen HINDI",
+      "views": 4202048,
+      "subs": 15000000,
+      "ratio": 0.3,
+      "age_days": 1387,
+      "seconds": 399,
       "tags": [
-       "Healthy Lifestyle",
-       "Kitchen tips",
-       "আদা-রসুন বেটে ফ্রিজে রাখেন",
-       "পেঁয়াজ বা আদা-রসুন বেটে ফ্রিজে রাখেন",
-       "Ginger Garlic Tips",
-       "যে ৪ খাবার ফ্রিজে রাখলে বিষাক্ত হয়"
+       "chicken gravy",
+       "simple chicken curry",
+       "how to make chicken curry",
+       "easy chicken curry",
+       "homemade chicken curry",
+       "indian recipes"
       ]
      },
      {
-      "title": "लहसुन अदरक को 1 साल से भी ज्यादा स्टोर करने का सबसे आसन तरीका-Ginger Garlic Paste Recipe-Homemade",
-      "channel": "Shaluzlovebook Kitchen. ",
-      "views": 232531,
-      "subs": 3710000,
-      "ratio": 0.1,
-      "age_days": 2209,
-      "seconds": 318,
+      "title": "ये रेसिपी खाके मुँह में होगा स्वाद का धमाका |Chicken Bhuna Masala |Masaledar chicken beginner recipe",
+      "channel": "bharatzkitchen HINDI",
+      "views": 4076243,
+      "subs": 15000000,
+      "ratio": 0.3,
+      "age_days": 434,
+      "seconds": 446,
       "tags": [
-       "ginger garlic paste",
-       "how to make ginger garlic paste",
-       "homemade ginger garlic paste",
-       "how to store ginger garlic paste",
-       "ginger garlic paste recipe",
-       "garlic ginger paste"
+       "andhra chicken curry",
+       "chicken masala curry",
+       "easy chicken curry",
+       "indian chicken curry",
+       "chicken masala",
+       "dhaba style chicken curry"
       ]
      }
     ]
    }
   },
-  "kitchen tips bangla": {
+  "karela ki kadwahat kaise kam kare": {
    "suggest": [
     {
-     "phrase": "kitchen tips",
-     "score": 6.58
+     "phrase": "karela kadwa ho jaye to kya karen",
+     "score": 3.58
     },
     {
-     "phrase": "kitchen tips and tricks bangla",
-     "score": 2.5
+     "phrase": "karela kadwa na bane kaise banaye",
+     "score": 0.75
     },
     {
-     "phrase": "kitchen tips in bangla",
-     "score": 1.0
+     "phrase": "karela ka kadwa kaise nikale",
+     "score": 0.45
     },
     {
-     "phrase": "kitchen cleaning tips and tricks bangla",
-     "score": 0.5
-    },
-    {
-     "phrase": "bangla tips",
+     "phrase": "karela ubal kar kaise banaye",
      "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 404,
+    "median_seconds": 230,
     "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 98,
+    "share_questions": 0.13,
+    "median_title_chars": 87,
     "recurring_words": [
-     "tips",
-     "kitchen",
-     "tricks",
-     "amazing",
-     "bengali",
-     "cooking",
-     "bangla",
-     "useful"
+     "karela",
+     "bitter",
+     "gourd",
+     "karele",
+     "sabzi",
+     "recipe",
+     "remove",
+     "bitterness"
     ],
     "common_tags": [
-     "kitchen tips",
-     "tips",
-     "kitchen hacks",
-     "tricks",
-     "kitchen tips and tricks",
-     "কিচেন টিপস",
-     "15 kitchen tips",
-     "amazing kitchen tips and tricks"
+     "how to remove bitterness from bitter gourd",
+     "bitter gourd",
+     "remove bitterness from bitter gourd",
+     "tips to remove bitterness from bitter gourd",
+     "karela fry recipe",
+     "karela recipe",
+     "karele ki sabzi"
     ],
     "outliers": [
      {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325238,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1205,
-      "seconds": 1166,
+      "title": "Remove bitterness of bitter gourd|karele ki karwahat dur karne ka tarika |My food facts",
+      "channel": "My food facts  75k ",
+      "views": 62481,
+      "subs": 6240,
+      "ratio": 10.0,
+      "age_days": 1376,
+      "seconds": 230,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
+       "how to remove bitterness from bitter gourd",
+       "tips to remove bitterness from bitter gourd",
+       "remove bitterness from bitter gourd",
+       "bitter gourd",
+       "hack to remove bitterness from bitter gourd",
+       "trick to remove bitterness from bitter gourd"
       ]
      },
      {
-      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 120242,
-      "subs": 7750,
-      "ratio": 15.5,
-      "age_days": 1220,
-      "seconds": 1338,
+      "title": "बिना कड़वाहट करेला प्याज की सब्जी। करेले की सब्जी। karela pyaz ki sabji। Bittergourd Onion Sabzi।",
+      "channel": "Shyam Rasoi",
+      "views": 13235432,
+      "subs": 2630000,
+      "ratio": 5.0,
+      "age_days": 1707,
+      "seconds": 330,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
+       "karela fry",
+       "karela",
+       "karela fry recipe",
+       "karela recipe",
+       "crispy karela fry",
+       "how to make karela fry"
       ]
      },
      {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526391,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2343,
-      "seconds": 841,
+      "title": "Karele ki Sabzi ये एक चीज़ डाले और करेले की कड़वाहट ख़त्म करें-करेले की सब्ज़ीکرلے کی سبزی Karela Masala",
+      "channel": "Shaila's Dastarkhwan",
+      "views": 268645,
+      "subs": 106000,
+      "ratio": 2.5,
+      "age_days": 2979,
+      "seconds": 464,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
-      ]
-     },
-     {
-      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
-      "channel": "Raiha Raisa Vlog ",
-      "views": 196472,
-      "subs": 16500,
-      "ratio": 11.9,
-      "age_days": 1945,
-      "seconds": 490,
-      "tags": [
-       "৫০ টি কিচেন টিপস",
-       "50 clever kitchen tips",
-       "kitchen tips for the home",
-       "50 kitchen tips",
-       "new kitchen tips",
-       "কিচেন টিপস"
-      ]
-     },
-     {
-      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 210915,
-      "subs": 19400,
-      "ratio": 10.9,
-      "age_days": 81,
-      "seconds": 1004,
-      "tags": []
-     },
-     {
-      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 138930,
-      "subs": 19400,
-      "ratio": 7.2,
-      "age_days": 489,
-      "seconds": 871,
-      "tags": []
-     },
-     {
-      "title": "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
-      "channel": "Cooking Art BD.",
-      "views": 125958,
-      "subs": 29600,
-      "ratio": 4.3,
-      "age_days": 2566,
-      "seconds": 262,
-      "tags": [
-       "রান্না ঘরের সেরা অমূল্য ১০ টিপস/10 Kitchen Tips and Tricks/Kitchen tips/Clever Kitchen Hacks/ranna",
-       "রান্না ঘরের সেরা টিপস",
-       "Kitchen Tips and Tricks",
-       "ranna",
-       "rannaghorer tips",
-       "ranna ghorer tips"
+       "کرلے کی سبزی",
+       "Karele ki Sabzi",
+       "करेले की सब्ज़ी",
+       "ये एक चीज़ डाले और करेले की कड़वाहट ख़त्म करें",
+       "bitter gourd recipe",
+       "karele ki kadwahat kaise dur kare"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526391,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2343,
-      "seconds": 841,
+      "title": "बिना कड़वाहट करेला प्याज की सब्जी। करेले की सब्जी। karela pyaz ki sabji। Bittergourd Onion Sabzi।",
+      "channel": "Shyam Rasoi",
+      "views": 13235432,
+      "subs": 2630000,
+      "ratio": 5.0,
+      "age_days": 1707,
+      "seconds": 330,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
+       "karela fry",
+       "karela",
+       "karela fry recipe",
+       "karela recipe",
+       "crispy karela fry",
+       "how to make karela fry"
       ]
      },
      {
-      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
-      "channel": "MA MASI KITCHEN",
-      "views": 649943,
-      "subs": 422000,
-      "ratio": 1.5,
-      "age_days": 2219,
-      "seconds": 368,
+      "title": "Bharwa Karela recipe | भरवां करेला दादीमा की रेसिपी | Kaadha bonus recipe | Chef Ranveer Brar",
+      "channel": "Chef Ranveer Brar",
+      "views": 3327815,
+      "subs": 9080000,
+      "ratio": 0.4,
+      "age_days": 1191,
+      "seconds": 1204,
       "tags": [
-       "কিচেন টিপস",
-       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
-       "kitchen tips and tricks in Bengali",
-       "bengali kitchen tips",
+       "bharwaa karela",
+       "bharwaan karela",
+       "stuffed karela",
+       "भरवां करेला",
+       "stuffed bitter gourd",
+       "punjabi bharwa karela"
+      ]
+     },
+     {
+      "title": "करेले की मज़्ज़ेदार बिना कड़वाहट की सब्ज़ी  Karela Ki Sabzi | Kunal Kapur | Ghar Ka Khana | Lunch Dinner",
+      "channel": "Kunal Kapur",
+      "views": 2719902,
+      "subs": 6240000,
+      "ratio": 0.4,
+      "age_days": 1015,
+      "seconds": 570,
+      "tags": [
+       "kunal kapur recipes",
+       "chef kunal kapoor",
+       "kunal kapoor recipes",
+       "kunal kapur",
+       "chef kunal",
+       "indian recipes"
+      ]
+     },
+     {
+      "title": "इन 7 नये तरीके से बनायें करेले की सब्जी तो कड़वी नहीं लगेगी | Karele ki Sabzi",
+      "channel": "Taste Unfold",
+      "views": 903131,
+      "subs": 1540000,
+      "ratio": 0.6,
+      "age_days": 2777,
+      "seconds": 509,
+      "tags": [
+       "Karele ki Sabzi",
+       "Karela Fry Recipe",
+       "Karele ki Sabzi Recipe in Hindi",
+       "Bitter gourd with Onions",
+       "Karela aur Pyaz ki Sabzi",
+       "Karele"
+      ]
+     },
+     {
+      "title": "Karele ki Sabzi ये एक चीज़ डाले और करेले की कड़वाहट ख़त्म करें-करेले की सब्ज़ीکرلے کی سبزی Karela Masala",
+      "channel": "Shaila's Dastarkhwan",
+      "views": 268645,
+      "subs": 106000,
+      "ratio": 2.5,
+      "age_days": 2979,
+      "seconds": 464,
+      "tags": [
+       "کرلے کی سبزی",
+       "Karele ki Sabzi",
+       "करेले की सब्ज़ी",
+       "ये एक चीज़ डाले और करेले की कड़वाहट ख़त्म करें",
+       "bitter gourd recipe",
+       "karele ki kadwahat kaise dur kare"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips in hindi": {
+   "suggest": [
+    {
+     "phrase": "kitchen tips",
+     "score": 11.58
+    },
+    {
+     "phrase": "kitchen टिप्स",
+     "score": 6.13
+    },
+    {
+     "phrase": "kitchen tricks",
+     "score": 4.5
+    },
+    {
+     "phrase": "kitchen tips in hindi useful information",
+     "score": 4.5
+    },
+    {
+     "phrase": "kitchen tips and tricks in hindi",
+     "score": 2.2
+    },
+    {
+     "phrase": "kitchen deep cleaning tips in hindi",
+     "score": 1.67
+    },
+    {
+     "phrase": "kitchen cleaning tips and tricks in hindi",
+     "score": 1.48
+    },
+    {
+     "phrase": "kitchen tips shorts",
+     "score": 1.43
+    },
+    {
+     "phrase": "kitchen cleaning tips in hindi",
+     "score": 1.33
+    },
+    {
+     "phrase": "kitchen tips and tricks",
+     "score": 1.08
+    },
+    {
+     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "score": 1.0
+    },
+    {
+     "phrase": "kitchen ke tips",
+     "score": 0.69
+    },
+    {
+     "phrase": "new kitchen tips",
+     "score": 0.33
+    },
+    {
+     "phrase": "kitchen vastu tips in hindi",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 664,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 99,
+    "recurring_words": [
+     "tips",
+     "kitchen",
+     "hindi",
+     "amazing",
+     "best",
+     "tricks",
+     "useful"
+    ],
+    "common_tags": [
+     "kitchen hacks",
+     "cooking hacks",
+     "food hacks",
+     "easy kitchen hacks",
+     "quick cooking ideas",
+     "chhaya rasoi",
+     "kitchen tips and tricks",
+     "time saving kitchen hacks"
+    ],
+    "outliers": [
+     {
+      "title": "40 बहुत काम आने वाले किचन टिप्स जो आपको जरूर पसंद आएंगे!",
+      "channel": "ABC Kitchen Hacks ",
+      "views": 169914,
+      "subs": 3470,
+      "ratio": 49.0,
+      "age_days": 9,
+      "seconds": 1304,
+      "tags": [
        "kitchen hacks",
-       "useful kitchen hacks in bengali"
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "easy food ideas"
       ]
      },
      {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325238,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1205,
-      "seconds": 1166,
+      "title": "10 बहुत काम आने वाले किचन टिप्स / 10 Amazing Kitchen Tips and tricks in Hindi / Useful Kitchen Tips ",
+      "channel": "Shaziya's Kitchen Hacks",
+      "views": 60848,
+      "subs": 6550,
+      "ratio": 9.3,
+      "age_days": 15,
+      "seconds": 906,
+      "tags": []
+     },
+     {
+      "title": "बहुत काम के वायरल किचन टिप्स |पल -पल काम आने वाले टिप्स | यूजफुल किचन टिप्स |kitchen tips and tricks",
+      "channel": "Chhaya Rasoi",
+      "views": 749501,
+      "subs": 92700,
+      "ratio": 8.1,
+      "age_days": 755,
+      "seconds": 1405,
       "tags": [
+       "Chhaya Rasoi",
        "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
+       "useful kitchen tips",
+       "kitchen tips in hindi",
+       "kitchen tips and tricks",
+       "kitchen"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "बहुत काम के वायरल किचन टिप्स |पल -पल काम आने वाले टिप्स | यूजफुल किचन टिप्स |kitchen tips and tricks",
+      "channel": "Chhaya Rasoi",
+      "views": 749501,
+      "subs": 92700,
+      "ratio": 8.1,
+      "age_days": 755,
+      "seconds": 1405,
+      "tags": [
+       "Chhaya Rasoi",
+       "kitchen tips",
+       "useful kitchen tips",
+       "kitchen tips in hindi",
+       "kitchen tips and tricks",
+       "kitchen"
+      ]
+     },
+     {
+      "title": "😱 9 बहुत ही काम आने वाले किचन टिप्स | धनिया महीनों तक रहेगा ताजा! Amazing Kitchen Tips",
+      "channel": "Healthy kitchen 1M",
+      "views": 193882,
+      "subs": 161000,
+      "ratio": 1.2,
+      "age_days": 45,
+      "seconds": 415,
+      "tags": [
        "kitchen hacks",
-       "amazing kitchen tips and tricks"
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "time saving kitchen hacks"
       ]
      },
      {
-      "title": "রান্নাঘরের কাজ অনেকটাই সহজ করবে এই ১০টি কিচেন টিপস | 10 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Rondhon Porichoy",
-      "views": 303046,
-      "subs": 1060000,
-      "ratio": 0.3,
-      "age_days": 1999,
-      "seconds": 404,
+      "title": "40 बहुत काम आने वाले किचन टिप्स जो आपको जरूर पसंद आएंगे!",
+      "channel": "ABC Kitchen Hacks ",
+      "views": 169914,
+      "subs": 3470,
+      "ratio": 49.0,
+      "age_days": 9,
+      "seconds": 1304,
       "tags": [
-       "kitchen tips bangla",
-       "kitchen tips bengali",
-       "কিচেন টিপস বাংলা",
-       "সহজ কিচেন টিপস",
-       "rondhon porichoy"
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "easy food ideas"
       ]
      },
      {
-      "title": "৬টি অসম্ভব কাজের কিচেন টিপস আপনার রান্না ঘরের জীবন সহজ করবে,অপচয় থেকে বাঁচাবে।Kitchen Tips & Tricks",
-      "channel": "Mithila's Kitchen",
-      "views": 278463,
-      "subs": 304000,
-      "ratio": 0.9,
-      "age_days": 1531,
-      "seconds": 362,
+      "title": "11 बहुत ही काम आने वाले किचन टिप्स/10 Amazing Kitchen Tips In Hindi/Best Kitchen Tips in Hindi/#tips",
+      "channel": "Healthy kitchen 1M",
+      "views": 121587,
+      "subs": 161000,
+      "ratio": 0.8,
+      "age_days": 47,
+      "seconds": 430,
       "tags": [
-       "kitchen tips",
-       "crafts ideas",
-       "how to",
-       "crafts",
-       "do it yourself",
-       "tips"
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "time saving kitchen hacks"
+      ]
+     },
+     {
+      "title": "10 Useful Daily Tips Part 1 | कमाल के घरेलु टिप्स उपाय नुस्खे | Useful Kitchen Tips",
+      "channel": "Upchar Nuskhe",
+      "views": 121357,
+      "subs": 5890000,
+      "ratio": 0.0,
+      "age_days": 2818,
+      "seconds": 173,
+      "tags": [
+       "new kitchen tips in hindi",
+       "10 useful easy kitchen tips",
+       "indian kitchen tips in hindi",
+       "kitchen hacks in hindi",
+       "most important kitchen tips",
+       "most useful kitchen tips at home"
       ]
      }
     ]
