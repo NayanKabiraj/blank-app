@@ -26,6 +26,18 @@ The owner asked for this on 12 Dec 2026: a second YouTube account, posting Benga
 >   - A recipe Short is the finished dish (hook) → a top-down shot of ALL the ingredients with quantities → one clip per step (5-6 steps) → serve. That makes 8-9 clips, about 65-75 s.
 >   - A hack Short is the problem → the fix as 3-4 numbered steps (for example: lower the heat, whisk, add a spoon at a time, simmer and taste) → the result. That makes 6 clips, about 45 s, and the "why" is spoken during the step it explains.
 
+
+## 0. FAMILY ILLUSTRATION STYLE (owner, 19 Dec 2026): wins over "hands only" and the banner look below
+Every Rupkothar Short (hacks and recipe, fast format) is drawn as a hand-painted Bengali village family storybook, from the owner's reference picture (mother cooking in a courtyard, little girl watching, father reading a newspaper, a spotted goat, clay chulha, brinjal basket, spice bowls).
+- **Style tag** (word for word, at the start of every image and video prompt; keep it under 25 words so the shot type stays in the first 40 words the validator reads): "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16."
+- **Fixed cast** (copy each tag word for word whenever the person is in the shot; one fixed look, never improvised):
+  - MAA: "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  - TUKTUK: "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  - BABA: "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+- **Keeping the people the same from clip to clip** (the first sample drew different faces and extra old men): at most two named people in a shot (three only in the first or the last wide shot), always end the image prompt with "Only the people named here are in the picture, no one else.", describe each person only by their tag, and never write "a man" or "a woman" on its own. Close-ups of the food may show only MAA's hands with her bangles and saree edge. BABA never cooks, he reads the newspaper or eats; TUKTUK is always kept away from the fire and the oil.
+- Food first still holds: every step clip shows the action happening, the food stays in sharp focus, and the first clip is the finished dish. The place line is "in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby."
+- Model job: `jobs/rupkotha/family_beguni_sample.json` (the 19 Dec sample).
+
 ## 1. What makes it different from StorySutra's hacks
 
 | | StorySutra Cooking Hacks (rule 47) | Rupkothar Rannaghor |
