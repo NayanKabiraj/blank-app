@@ -399,7 +399,9 @@
   ],
   "serving": "Serve hot straight after frying; the coating softens as it sits.",
   "storage": "Best eaten at once.",
-  "safety": "Hot oil: an adult fries, in a stable kadhai, a few slices at a time, with the batter-coated slices lowered gently so the oil does not splash."
+  "safety": {
+   "note": "Hot oil: an adult fries, in a stable kadhai, a few slices at a time, with the batter-coated slices lowered gently so the oil does not splash."
+  }
  },
  "end_narration": "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
  "hook": {
