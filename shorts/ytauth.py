@@ -110,6 +110,34 @@ def channel_name(channel: str) -> str:
     return CHANNELS.get(channel, channel)
 
 
+# Channel ids that a key must authorize (19 Dec 2026: two sign-ins were stored against the wrong channel and Bengali Shorts went to Rasoi ke Nuskhe).
+EXPECTED_CHANNEL_IDS = {"storybook": "UCEV0KTZBPYwtWt8GQU3ZH8w"}   # Rasoi ke Nuskhe (formerly StorySutra)
+CHANNEL_IDS_FILE = config.DATA_DIR / "yt_channel_ids.json"          # key -> {"id", "title"}: what each stored token really points at
+
+
+def channel_of(access_token: str) -> tuple[str, str]:
+    """(channel id, title) of the channel an access token acts for ('', '' if it cannot be read)."""
+    r = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
+                     headers={"Authorization": f"Bearer {access_token}"}, timeout=30)
+    items = (r.json().get("items") or []) if r.status_code == 200 else []
+    return (items[0]["id"], items[0]["snippet"]["title"]) if items else ("", "")
+
+
+def check_channel(channel: str, cid: str, title: str) -> str:
+    """'' if the token may be stored for this key, else the reason it must be refused (wrong channel)."""
+    want = EXPECTED_CHANNEL_IDS.get(channel)
+    if want and cid and cid != want:
+        return f"This sign-in is for the channel '{title}', but {channel_name(channel)} needs its own channel. Authorize again and choose {channel_name(channel)} on Google's account screen."
+    try:
+        known = json.loads(CHANNEL_IDS_FILE.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        known = {}
+    for other, rec in known.items():
+        if other != channel and cid and rec.get("id") == cid:
+            return f"This sign-in is for '{title}', which is already the {channel_name(other)} account. {channel_name(channel)} is a different channel: authorize again and choose it."
+    return ""
+
+
 def token_file(lang: str):
     return config.DATA_DIR / f"yt_token_{lang}.enc"
 
@@ -282,11 +310,23 @@ def complete(code: str, state: str) -> tuple[bool, str]:
                                          "refresh_token": new, "grant_type": "refresh_token"}, timeout=30)
     if chk.status_code != 200:
         return False, f"The new refresh token did not work: {chk.json().get('error')}"
+    cid, title = channel_of(chk.json().get("access_token", ""))
+    bad = check_channel(channel, cid, title)
+    if bad:
+        _write_status("wrong_channel", f"signed in as {title}")
+        return False, bad
     config.DATA_DIR.mkdir(exist_ok=True)
+    if cid:
+        try:
+            known = json.loads(CHANNEL_IDS_FILE.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            known = {}
+        known[channel] = {"id": cid, "title": title}
+        CHANNEL_IDS_FILE.write_text(json.dumps(known, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     token_file("en" if channel == "main" else channel).write_bytes(_fernet().encrypt(new.encode()))
     _write_status("restored", "new refresh token stored" + ("" if channel == "main" else f" for the {channel_name(channel)} channel"))
     PENDING.unlink(missing_ok=True)
-    return True, f"New credentials have been stored securely (scope: {granted})."
+    return True, f"New credentials have been stored securely for the channel '{title or channel_name(channel)}' (scope: {granted})."
 
 
 def _parse_callback(text: str) -> tuple[str, str]:
