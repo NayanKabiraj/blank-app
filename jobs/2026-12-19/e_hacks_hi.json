@@ -64,7 +64,7 @@
    "transition": "match_on_action"
   },
   {
-   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Extreme close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none gently shaking whole cumin seeds, cloves and coriander seeds in a dry iron pan over the low clay-chulha fire, thin fragrant smoke rising, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft grey-gold morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Extreme close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none gently shaking whole cumin seeds, cloves and coriander seeds in a dry iron pan over the low clay-chulha fire, thin fragrant smoke rising, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft grey-gold morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture. Exactly one old woman alone in the frame, a single figure, no collage, no split panels, no duplicate faces; the pan and the spices are the main subject.",
    "video_prompt": "S06 — Hack four: toast whole spices. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The pan is shaken gently and the spices darken slightly as thin smoke rises. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft sizzle and a crackling fire. No music. No subtitles. No on-screen text.",
    "narration": "चौथा नुस्खा। साबुत मसाले पीसने से पहले सूखी कड़ाही में हल्का भून लीजिए। गरमी से उनके तेल निकलते हैं, इसलिए ख़ुशबू गहरी होती है। ठंडा करके ही पीसिए।",
    "seconds": 10,
@@ -132,5 +132,16 @@
    "#karela",
    "#chawal"
   ]
+ },
+ "keep_clips": {
+  "1": 53683620,
+  "2": 53683663,
+  "3": 53683685,
+  "4": 53683709,
+  "5": 53683730,
+  "7": 53683810,
+  "8": 53683832,
+  "9": 53683852,
+  "10": 53683870
  }
 }

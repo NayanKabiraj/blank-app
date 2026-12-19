@@ -36,7 +36,7 @@
    "transition": "fade"
   },
   {
-   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown holding a knob of ginger and scraping its thin brown skin with the edge of a steel spoon, pale flesh showing, no knife in the picture on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture.",
+   "image_prompt": "Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Close-up, vertical 9:16 composition, of the HANDS — a Bengali woman's hands only, red-and-white shakha-pola bangles, the edge of a white saree with a red border, face never shown holding a knob of ginger and scraping its thin brown skin with the edge of a steel spoon, pale flesh showing, no knife in the picture on a rustic courtyard kitchen floor by a clay chulha with burning firewood, banana leaves and clay pots softly blurred behind. No face in the picture, only hands. The food fills the frame. No text, letters or numbers anywhere in the picture. The hands hold one knob of fresh ginger with brown skin and scrape it with the edge of a steel spoon; the hands, the spoon and the ginger fill the frame; no plates of cooked food, no rice, no curry anywhere in the picture.",
    "video_prompt": "S03 — Hack two, peel ginger with a spoon. Warm sunlit semi-realistic painting of Bengali village cooking, golden-hour light, rich saturated colours, food in sharp focus, soft bokeh greenery, rustic clay and brass kitchenware, vertical 9:16. Motion starts on the very first frame. The spoon edge scrapes along the ginger and thin curls of skin fall onto a plate. One continuous action. Sound: a soft scraping and a quiet courtyard. The motion continues smoothly to the very last frame. Only the hands and the food move; no face ever appears. Keep the food, cookware and hands identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
    "narration": "দুই। আদার খোসা চামচের কিনারা দিয়ে চেঁছে নিন। খোসা পাতলা, তাই আদা নষ্ট হয় না।",
    "seconds": 10,
@@ -256,5 +256,13 @@
    "#paneer"
   ]
  },
- "notes": "same as Hindi 2026-12-19: the 5 hacks in the same order (rinse rice; scrape ginger with a spoon; hard paneer in gently warm salted water 5-10 min; dry-toast whole spices; salt and squeeze karela) with the same why. Statuses copied: all PARTIALLY VERIFIED (search results 19 Dec 2026; see the Hindi job's notes for the sources and caveats). No new claim; no knife in any picture. Retention rule: the first line is a problem question ending in ! and the first clip is fluffy rice with soft paneer."
+ "notes": "same as Hindi 2026-12-19: the 5 hacks in the same order (rinse rice; scrape ginger with a spoon; hard paneer in gently warm salted water 5-10 min; dry-toast whole spices; salt and squeeze karela) with the same why. Statuses copied: all PARTIALLY VERIFIED (search results 19 Dec 2026; see the Hindi job's notes for the sources and caveats). No new claim; no knife in any picture. Retention rule: the first line is a problem question ending in ! and the first clip is fluffy rice with soft paneer.",
+ "keep_clips": {
+  "1": 53684265,
+  "2": 53684296,
+  "4": 53684336,
+  "5": 53684359,
+  "6": 53684423,
+  "7": 53684451
+ }
 }
