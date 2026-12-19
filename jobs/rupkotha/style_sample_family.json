@@ -1,0 +1,80 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Richly saturated hand-painted storybook illustration of a Bengali village courtyard, bold ink outlines with fine hatching, warm golden-hour sunlight, mud-plastered cottage with clay-tile roof, hanging lantern, bamboo fence, banana trees, glowing clay chulha fire, vivid reds and greens, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "characters": [
+  {
+   "name": "Ma",
+   "tag": "MA — a smiling Bengali mother with a red sindoor mark, black hair in a bun, red-and-white laal-paar saree, white shakha-pola bangles"
+  },
+  {
+   "name": "Tuktuk",
+   "tag": "TUKTUK — a cheerful little girl of about six with short black hair, a red hairclip and a cream floral frock, bare feet"
+  },
+  {
+   "name": "Baba",
+   "tag": "BABA — a smiling father with a moustache, white vest and blue check lungi, reading a newspaper on a low wooden stool"
+  }
+ ],
+ "format": "sample",
+ "title": "Rupkothar style sample - family courtyard",
+ "length": 40,
+ "scenes": [
+  {
+   "image_prompt": "Richly saturated hand-painted storybook illustration of a Bengali village courtyard, bold ink outlines with fine hatching, warm golden-hour sunlight, mud-plastered cottage with clay-tile roof, hanging lantern, bamboo fence, banana trees, glowing clay chulha fire, vivid reds and greens, vertical 9:16. Wide shot, vertical 9:16 composition, MA kneels by a clay chulha stirring a black iron kadai of golden beguni fritters, TUKTUK rests her chin on her hands and watches with a big smile, BABA reads his newspaper near the cottage door, a spotted goat by the bamboo fence, a basket of brinjals, green beans and coriander in the foreground, small clay bowls of red chilli, turmeric and salt. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Beguni, family courtyard. Richly saturated hand-painted storybook illustration of a Bengali village courtyard, bold ink outlines with fine hatching, warm golden-hour sunlight, mud-plastered cottage with clay-tile roof, hanging lantern, bamboo fence, banana trees, glowing clay chulha fire, vivid reds and greens, vertical 9:16. MA kneels by a clay chulha stirring a black iron kadai of golden beguni fritters, TUKTUK rests her chin on her hands and watches with a big smile, BABA reads his newspaper near the cottage door, a spotted goat by the bamboo fence, a basket of brinjals, green beans and coriander in the foreground, small clay bowls of red chilli, turmeric and salt. The fire flickers, steam rises from the kadai, the newspaper rustles and the goat flicks its ear.",
+   "narration": "গরম গরম বেগুনি, আজ উঠোনের উনুনে!",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "Beguni, family courtyard"
+  },
+  {
+   "image_prompt": "Richly saturated hand-painted storybook illustration of a Bengali village courtyard, bold ink outlines with fine hatching, warm golden-hour sunlight, mud-plastered cottage with clay-tile roof, hanging lantern, bamboo fence, banana trees, glowing clay chulha fire, vivid reds and greens, vertical 9:16. Medium close-up, vertical 9:16 composition, MA dips a thin purple brinjal slice into a thick golden besan batter in a brass bowl while TUKTUK watches wide-eyed beside her, the glowing clay chulha and the black iron kadai just behind them, a basket of brinjals at their feet and the mud cottage wall with its hanging lantern in the soft background. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Batter dip. Richly saturated hand-painted storybook illustration of a Bengali village courtyard, bold ink outlines with fine hatching, warm golden-hour sunlight, mud-plastered cottage with clay-tile roof, hanging lantern, bamboo fence, banana trees, glowing clay chulha fire, vivid reds and greens, vertical 9:16. MA dips a thin purple brinjal slice into a thick golden besan batter in a brass bowl while TUKTUK watches wide-eyed beside her. The slice is lifted dripping with batter and TUKTUK leans closer with a gasp.",
+   "narration": "ব্যাটারে ডুবিয়ে, গরম তেলে!",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "Batter dip"
+  },
+  {
+   "image_prompt": "Richly saturated hand-painted storybook illustration of a Bengali village courtyard, bold ink outlines with fine hatching, warm golden-hour sunlight, mud-plastered cottage with clay-tile roof, hanging lantern, bamboo fence, banana trees, glowing clay chulha fire, vivid reds and greens, vertical 9:16. Medium shot, vertical 9:16 composition, MA lifts a crisp golden beguni with a steel spoon and offers it to TUKTUK, who laughs and reaches for it, steam rising, BABA smiling over his newspaper behind them. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Serve. Richly saturated hand-painted storybook illustration of a Bengali village courtyard, bold ink outlines with fine hatching, warm golden-hour sunlight, mud-plastered cottage with clay-tile roof, hanging lantern, bamboo fence, banana trees, glowing clay chulha fire, vivid reds and greens, vertical 9:16. MA lifts a crisp golden beguni with a steel spoon and offers it to TUKTUK, who laughs and reaches for it, steam rising, BABA smiling over his newspaper behind them. TUKTUK blows on the beguni and takes a happy bite, MA laughs.",
+   "narration": "সোনালি, মুচমুচে বেগুনি!",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "Serve"
+  },
+  {
+   "image_prompt": "Richly saturated hand-painted storybook illustration of a Bengali village courtyard, bold ink outlines with fine hatching, warm golden-hour sunlight, mud-plastered cottage with clay-tile roof, hanging lantern, bamboo fence, banana trees, glowing clay chulha fire, vivid reds and greens, vertical 9:16. Wide shot, vertical 9:16 composition, MA smiles at the camera-facing side of the courtyard as she sets a banana-leaf plate of hot beguni on a low wooden stool, TUKTUK and BABA sit together beside her, the spotted goat looks on from the bamboo fence, golden evening light across the cottage. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Richly saturated hand-painted storybook illustration of a Bengali village courtyard, bold ink outlines with fine hatching, warm golden-hour sunlight, mud-plastered cottage with clay-tile roof, hanging lantern, bamboo fence, banana trees, glowing clay chulha fire, vivid reds and greens, vertical 9:16. MA smiles at the camera-facing side of the courtyard as she sets a banana-leaf plate of hot beguni on a low wooden stool, TUKTUK and BABA sit together beside her, the spotted goat looks on from the bamboo fence, golden evening light across the cottage. The family laughs together and steam curls from the plate.",
+   "narration": "পুরো পরিবারের সঙ্গে, গরম গরম!",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "Together"
+  }
+ ],
+ "context": [
+  "beguni",
+  "family courtyard",
+  "village kitchen"
+ ],
+ "upload": {
+  "title": "Style sample",
+  "description": "Style sample, not for publishing.",
+  "tags": [
+   "sample",
+   "beguni",
+   "bengali village",
+   "family kitchen",
+   "style test"
+  ]
+ }
+}
