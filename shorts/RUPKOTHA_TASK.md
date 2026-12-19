@@ -162,3 +162,10 @@ Both daily Rupkothar Shorts are also posted to the Facebook Page "রূপক�
 4. **Check before posting:** the Videosly mp4 is the same video that was uploaded (same videoId); the job passed `python3 -m shorts.recipecard check`; the title and description are the job's own text (never typed from memory: copy them from the job file's `upload` block).
 5. **If Windsor refuses** (page not connected, token expired, plan limit), do not retry in a loop: say so prominently in the summary with the exact error, and give the owner the link from `get_connector_connect_info` (connector `facebook_organic`).
 6. **Summary line:** for each Short, `Facebook: scheduled <UTC time> (video id <id>)`, or `Facebook: NOT posted (<reason>)`.
+
+## 10. Right channel, every time (19 Dec 2026)
+
+Two Google sign-ins were once stored against the wrong channel, so both Bengali Shorts landed on Rasoi ke Nuskhe. `shorts/ytauth.py` now refuses a sign-in whose channel is another key's channel (`data/yt_channel_ids.json`; storybook is pinned to Rasoi ke Nuskhe) and the message names the channel it saw.
+- When you show the sign-in banner, say which channel the owner must pick on Google's account screen (Rupkothar Rannaghor for `account2`, Rasoi ke Nuskhe for `storybook`).
+- After every `upload-url.yml` run, look the new video id up (`vidiq_get_videos_by_ids`); a Rupkothar Short whose `channelTitle` is not Rupkothar Rannaghor is a failure: stop, do not post it to Facebook, tell the owner.
+- A Videosly post to StorySutra must be private (no `scheduledAt`). If `video-meta.yml` answers "invalid scheduled publishing time", the video is already public and cannot be rescheduled: say so in the summary instead of retrying.
