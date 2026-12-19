@@ -26,7 +26,7 @@
  ],
  "format": "fast",
  "title": "Rupkothar recipe - beguni (family style)",
- "length": 90,
+ "length": 100,
  "scenes": [
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles lifts a golden crispy besan-battered brinjal fritter with steel tongs from a plate of hot beguni, steam curling up, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet beside her reaching up with a delighted open-mouthed smile, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
@@ -45,8 +45,16 @@
    "label": "উপকরণ"
   },
   {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles sits by the banana leaf and sets a small brass bowl with a pinch of yellow turmeric, a small bowl of white salt and a small jug of frying oil beside the purple brinjal and the bowls of besan and rice flour, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet peeking over the leaf at them with curious eyes, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Ingredients, turmeric, salt and oil. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA sits by the banana leaf and sets the small bowls of turmeric and salt and the jug of oil in place. The bowls settle and TUKTUK leans closer with wide eyes. One continuous action. Sound: soft clinks and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আরও লাগবে এক চিমটে হলুদ, নুন আর ভাজার তেল।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "আরও উপকরণ"
+  },
+  {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles kneels and lays thin round slices of purple brinjal on a clean white cloth and pats them dry, the whole brinjal beside her, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet kneeling opposite her watching with her chin on her hands, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
-   "video_prompt": "S03 — Step one, slice the brinjal. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. MAA lays the slices and pats each one dry while TUKTUK leans in to watch. One continuous action. Sound: a soft cloth rustle and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "video_prompt": "S04 — Step one, slice the brinjal. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. MAA lays the slices and pats each one dry while TUKTUK leans in to watch. One continuous action. Sound: a soft cloth rustle and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
    "narration": "ধাপ এক। বেগুন গোল করে পাতলা কেটে মুছে জল ঝরিয়ে নিন।",
    "seconds": 10,
    "transition": "dissolve",
@@ -54,7 +62,7 @@
   },
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles whisks a thick pale-yellow besan batter in a steel bowl with a pinch of turmeric, salt and a little water mixed in, smooth with no lumps, smiling down at it, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
-   "video_prompt": "S04 — Step two, the batter. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. The whisk circles through the thick smooth batter as MAA smiles. One continuous action. Sound: a soft whisk in a bowl. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "video_prompt": "S05 — Step two, the batter. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. The whisk circles through the thick smooth batter as MAA smiles. One continuous action. Sound: a soft whisk in a bowl. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
    "narration": "ধাপ দুই। বেসন, চালের গুঁড়ো, হলুদ, নুন আর জলে ঘন ব্যাটার গুলুন।",
    "seconds": 10,
    "transition": "fade",
@@ -62,7 +70,7 @@
   },
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles sets an iron kadai of clear oil on the clay chulha with a medium fire, small shimmers rising from the oil, no splashing, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting safely a few steps away on a low wooden stool, BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi reading a newspaper near the cottage door, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
-   "video_prompt": "S05 — Step three, heat the oil. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. The kadai is set on the fire and the oil begins to shimmer as the newspaper rustles. One continuous action. Sound: a soft fire and warming oil. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "video_prompt": "S06 — Step three, heat the oil. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. The kadai is set on the fire and the oil begins to shimmer as the newspaper rustles. One continuous action. Sound: a soft fire and warming oil. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
    "narration": "ধাপ তিন। কড়াইয়ে তেল মাঝারি আঁচে গরম করুন, খুব বেশি গরম নয়।",
    "seconds": 10,
    "transition": "dissolve",
@@ -70,7 +78,7 @@
   },
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition, over MAA's shoulder as she dips a round brinjal slice into the thick besan batter in a steel bowl so it is fully coated, then lifts it with a thin drip of batter, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet watching beside her with wide eyes, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
-   "video_prompt": "S06 — Step four, dip in batter. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. over MAA's shoulder as she dips a round brinjal slice into the thick besan batter in a steel bowl so it is fully coated. The slice is dipped into the batter and lifted out evenly coated. One continuous action. Sound: a soft dip and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "video_prompt": "S07 — Step four, dip in batter. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. over MAA's shoulder as she dips a round brinjal slice into the thick besan batter in a steel bowl so it is fully coated. The slice is dipped into the batter and lifted out evenly coated. One continuous action. Sound: a soft dip and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
    "narration": "ধাপ চার। বেগুনের টুকরো ব্যাটারে ডুবিয়ে গরম তেলে ছাড়ুন।",
    "seconds": 10,
    "transition": "fade",
@@ -78,7 +86,7 @@
   },
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, batter-coated brinjal fritters turning golden and crisp in a black kadai of hot oil, turned gently with a steel spider held by MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles's hand in white-and-red shakha-pola bangles, firelight glowing under the kadai, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
-   "video_prompt": "S07 — Step five, fry golden. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. batter-coated brinjal fritters turning golden and crisp in a black kadai of hot oil. The fritters sizzle and turn golden and crisp as the spider turns them gently. One continuous action. Sound: a gentle sizzle and a crackling fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "video_prompt": "S08 — Step five, fry golden. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. batter-coated brinjal fritters turning golden and crisp in a black kadai of hot oil. The fritters sizzle and turn golden and crisp as the spider turns them gently. One continuous action. Sound: a gentle sizzle and a crackling fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
    "narration": "ধাপ পাঁচ। মাঝারি আঁচে দুই পিঠ সোনালি আর মুচমুচে হওয়া পর্যন্ত ভাজুন।",
    "seconds": 10,
    "transition": "dissolve",
@@ -86,7 +94,7 @@
   },
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles lifts golden crispy beguni with a steel spider onto a plate lined with kitchen paper to drain, steam rising, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet waiting beside her with an eager smile, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
-   "video_prompt": "S08 — Step six, drain and serve. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. The beguni are lifted onto the paper and the steam rises. One continuous action. Sound: a soft crackle and a quiet breeze. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "video_prompt": "S09 — Step six, drain and serve. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. The beguni are lifted onto the paper and the steam rises. One continuous action. Sound: a soft crackle and a quiet breeze. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
    "narration": "ধাপ ছয়। কাগজে তুলে তেল ঝরিয়ে গরম গরম পরিবেশন করুন।",
    "seconds": 10,
    "transition": "fade",
@@ -94,7 +102,7 @@
   },
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Low-angle shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles sets a plate of golden crispy beguni with a small bowl of chutney on a low wooden stool, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet and BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi sitting happily beside her, BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi holding his newspaper down, golden evening light, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
-   "video_prompt": "S09 — Serve with the family. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. The plate is set down, the family smiles and the steam curls up. One continuous action. Sound: a soft breeze and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "video_prompt": "S10 — Serve with the family. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA — a smiling Bengali mother of about 35 with a round face. The plate is set down, the family smiles and the steam curls up. One continuous action. Sound: a soft breeze and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
    "narration": "গরম গরম বেগুনি। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
    "seconds": 10,
    "label": "পরিবেশন"
@@ -163,14 +171,14 @@
    "narration": "আরও লাগবে এক চিমটে হলুদ, নুন আর ভাজার তেল।",
    "cuts": [
     {
-     "clip": 2,
-     "start": 2,
-     "end": 6
+     "clip": 3,
+     "start": 0,
+     "end": 4
     },
     {
-     "clip": 2,
-     "start": 6,
-     "end": 10
+     "clip": 3,
+     "start": 4,
+     "end": 8
     }
    ],
    "measure": [
@@ -185,12 +193,12 @@
    "narration": "ধাপ এক। বেগুন গোল করে পাতলা কেটে মুছে জল ঝরিয়ে নিন।",
    "cuts": [
     {
-     "clip": 3,
+     "clip": 4,
      "start": 0,
      "end": 4
     },
     {
-     "clip": 3,
+     "clip": 4,
      "start": 4,
      "end": 8
     }
@@ -201,12 +209,12 @@
    "narration": "ধাপ দুই। বেসন, চালের গুঁড়ো, হলুদ, নুন আর জলে ঘন ব্যাটার গুলুন।",
    "cuts": [
     {
-     "clip": 4,
+     "clip": 5,
      "start": 0,
      "end": 4
     },
     {
-     "clip": 4,
+     "clip": 5,
      "start": 4,
      "end": 8
     }
@@ -223,12 +231,12 @@
    "narration": "ধাপ তিন। কড়াইয়ে তেল মাঝারি আঁচে গরম করুন, খুব বেশি গরম নয়।",
    "cuts": [
     {
-     "clip": 5,
+     "clip": 6,
      "start": 0,
      "end": 4
     },
     {
-     "clip": 5,
+     "clip": 6,
      "start": 4,
      "end": 8
     }
@@ -239,12 +247,12 @@
    "narration": "ধাপ চার। বেগুনের টুকরো ব্যাটারে ডুবিয়ে গরম তেলে ছাড়ুন।",
    "cuts": [
     {
-     "clip": 6,
+     "clip": 7,
      "start": 0,
      "end": 4
     },
     {
-     "clip": 6,
+     "clip": 7,
      "start": 4,
      "end": 8
     }
@@ -255,12 +263,12 @@
    "narration": "ধাপ পাঁচ। মাঝারি আঁচে দুই পিঠ সোনালি আর মুচমুচে হওয়া পর্যন্ত ভাজুন।",
    "cuts": [
     {
-     "clip": 7,
+     "clip": 8,
      "start": 0,
      "end": 4
     },
     {
-     "clip": 7,
+     "clip": 8,
      "start": 4,
      "end": 8
     }
@@ -277,12 +285,12 @@
    "narration": "ধাপ ছয়। কাগজে তুলে তেল ঝরিয়ে গরম গরম পরিবেশন করুন।",
    "cuts": [
     {
-     "clip": 8,
+     "clip": 9,
      "start": 0,
      "end": 4
     },
     {
-     "clip": 8,
+     "clip": 9,
      "start": 4,
      "end": 8
     }
@@ -293,12 +301,12 @@
    "narration": "গরম গরম বেগুনি। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
    "cuts": [
     {
-     "clip": 9,
+     "clip": 10,
      "start": 0,
      "end": 4
     },
     {
-     "clip": 9,
+     "clip": 10,
      "start": 4,
      "end": 8
     }
@@ -472,5 +480,16 @@
   4.7,
   4.8,
   6.1
- ]
+ ],
+ "keep_clips": {
+  "1": 53781849,
+  "2": 53781928,
+  "4": 53781958,
+  "5": 53782005,
+  "6": 53782026,
+  "7": 53782051,
+  "8": 53782120,
+  "9": 53782143,
+  "10": 53782202
+ }
 }

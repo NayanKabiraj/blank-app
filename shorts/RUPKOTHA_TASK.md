@@ -36,7 +36,8 @@ Every Rupkothar Short (hacks and recipe, fast format) is drawn as a hand-painted
   - BABA: "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
 - **Keeping the people the same from clip to clip** (the first sample drew different faces and extra old men): at most two named people in a shot (three only in the first or the last wide shot), always end the image prompt with "Only the people named here are in the picture, no one else.", describe each person only by their tag, and never write "a man" or "a woman" on its own. Close-ups of the food may show only MAA's hands with her bangles and saree edge. BABA never cooks, he reads the newspaper or eats; TUKTUK is always kept away from the fire and the oil.
 - Food first still holds: every step clip shows the action happening, the food stays in sharp focus, and the first clip is the finished dish. The place line is "in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby."
-- Model job: `jobs/rupkotha/family_beguni_sample.json` (the 19 Dec sample).
+- **No clip is ever replayed** (owner, 19 Dec 2026: "don't repeat any clip during the video"): every narration segment has its OWN clip, cut as `0-4` and `4-8` of that clip, so a recipe Short has 10 clips (finished dish, TWO ingredient clips because the ingredients take two sentences, 6 steps, serve) and a hacks Short has 7. `python -m shorts.recipecard check` refuses a clip that appears in two segments or two overlapping cuts of one clip.
+- Model job: `jobs/rupkotha/family_beguni_sample.json` (the 19 Dec sample, 10 clips).
 
 ## 1. What makes it different from StorySutra's hacks
 

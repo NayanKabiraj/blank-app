@@ -51,8 +51,11 @@ def test_level_sound_brings_a_quiet_video_to_about_minus_14(tmp_path):
 
 
 def _fast_job():
-    cuts = [{"clip": 1, "start": i * 1.5, "end": (i + 1) * 1.5} for i in range(6)]
-    seg = lambda n, m=(): {"narration": n, "cuts": cuts, "measure": list(m)}
+    n_seg = [0]
+
+    def seg(n, m=()):                                     # every segment has its own clip (owner, 19 Dec 2026: no clip is replayed)
+        n_seg[0] += 1
+        return {"narration": n, "cuts": [{"clip": n_seg[0], "start": i * 1.5, "end": (i + 1) * 1.5} for i in range(6)], "measure": list(m)}
     return {"format": "fast", "hook": {"text": "গরম ভোগের খিচুড়ি!"}, "card": {"title": "t", "ingredients": ["a"], "steps": ["b"]}, "end_narration": "x",
             "segments": [seg("গরম খিচুড়ি, ঠিক মাপে!"), seg("দুই", [{"text": "১ কাপ ডাল / 1 cup dal"}, {"text": "২ মিনিট / 2 min"}, {"text": "১ চামচ / 1 tbsp"}]), seg("শেষ, কীভাবে হয়?")],
             "durations": [10.0, 12.0, 10.0, 5.0],
@@ -63,8 +66,15 @@ def test_fast_job_passes_and_composes_cuts():
     from shorts import recipecard
     j = _fast_job()
     assert recipecard.check(j) == []
-    c = recipecard.compose(j, ["lib:9"])
+    c = recipecard.compose(j, ["lib:9", "lib:10", "lib:11"])
     assert len(c["segments"]) == 4 and c["segments"][0]["images"][1] == {"media": "lib:9", "start": 1.5, "end": 3, "volume": 0} and c["segments"][-1]["images"] == []
+
+
+def test_a_replayed_clip_is_refused():
+    from shorts import recipecard
+    j = _fast_job()
+    j["segments"][1]["cuts"] = j["segments"][0]["cuts"]
+    assert any("never replay" in x for x in recipecard.check(j))
 
 
 def test_fast_rules_are_enforced():

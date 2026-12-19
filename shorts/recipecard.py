@@ -46,6 +46,19 @@ def fast_problems(job: dict) -> list[str]:
     seg, d = job.get("segments") or [], job.get("durations") or []
     if not seg:
         return ["fast format needs `segments`"]
+    seen = {}                                     # owner, 19 Dec 2026: no clip is ever replayed in the video
+    for i, sg in enumerate(seg, 1):
+        ranges = {}
+        for c in sg.get("cuts") or []:
+            ranges.setdefault(c.get("clip"), []).append((c.get("start", 0), c.get("end", 0)))
+            seen.setdefault(c.get("clip"), set()).add(i)
+        for clip, rs in ranges.items():
+            rs.sort()
+            if any(b[0] < a[1] for a, b in zip(rs, rs[1:])):
+                p.append(f"segment {i}: the cuts of clip {clip} overlap, so part of it plays twice")
+    for clip, segs in seen.items():
+        if len(segs) > 1:
+            p.append(f"clip {clip} is used in segments {sorted(segs)}: give every segment its own clip, never replay one")
     words = (job.get("hook") or {}).get("text", "").split()
     if not 3 <= len(words) <= 5:
         p.append("hook.text must be 3-5 words (the bold on-screen text of the first 2 seconds)")
