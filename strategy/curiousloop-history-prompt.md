@@ -1,0 +1,2 @@
+# Owner's prompt: Hindi history documentary studio (20 Dec 2026)
+Saved in summary form; the full text was pasted in chat. Key rules: research with 5+ credible sources, fact check, disputed claims qualified, Hindi script 1,000-1,200 words (hook in first 20 s), cinematic stickman, character consistency, storyboard per line, VideoExpress clips of 6-10 s, Hindi narration, subtitles, thumbnail (3 concepts, 1280x720, Hindi 2-5 words), SEO (3 titles, description with sources, chapters, tags, pinned comment), QA before publishing, never claim work done that is not.
