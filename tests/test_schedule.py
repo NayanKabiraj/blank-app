@@ -69,3 +69,8 @@ def test_peak_slots_respect_private_and_off(monkeypatch):
     assert schedule.next_slot("storybook", _at(7)) is None
     monkeypatch.setenv("YT_SCHEDULE", "waking")
     assert schedule.publish_at("private", "storybook") is None
+
+
+def test_curiousloop_documentaries_go_at_21_00_and_its_shorts_keep_the_default_plan():
+    assert [t.strftime("%H:%M") for t in schedule.slot_times(dt.date(2026, 12, 21), channel="main", short=False)] == ["21:00"]
+    assert [t.strftime("%H:%M") for t in schedule.slot_times(dt.date(2026, 12, 21), channel="main", short=True)][0] == "08:00"
