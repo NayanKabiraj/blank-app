@@ -4,6 +4,7 @@ One script.json per film holds the lines, one visual per line and the packaging;
 (first film: Rome, jobs/curiousloop-doc/2026-12-21-rome). No video is committed (rule 41).
 
     python -m shorts.curiousdoc check   script.json                    advisory: shot variety and the war/map/artifact mix
+    python -m shorts.curiousdoc research script.json OUTDIR            research/sources.md, chronology.md, fact_check.md, historical_uncertainties.md
     python -m shorts.curiousdoc build   script.json OUTDIR            ve_1.json, ve_2.json (VideoExpress clips_only jobs, locked camera)
     python -m shorts.curiousdoc compose script.json ids.json OUTDIR   comp1..3.json (Videosly narration compositions; ids = one lib:<id> per line)
     python -m shorts.curiousdoc film    script.json durations.json OUTDIR link1 link2 link3   film.json for shorts/docfilm.py (motion none)
@@ -90,7 +91,8 @@ def scene(ln: dict) -> dict:
 def jobs(s: dict) -> list[dict]:
     lines = s["lines"]
     h = math.ceil(len(lines) / 2)
-    research = {"lesson": s["lesson"], "claims": s["claims"]}
+    rc = s.get("research", {}).get("claims")
+    research = {"lesson": s["lesson"], "claims": ([{"claim": c["text"], "status": c["status"], "source": ", ".join(c["sources"])} for c in rc] if rc else s["claims"])}
     end = dict(scene({"shot": "Wide shot", "subject": s["end"]["subject"], "motion": s["end"]["motion"]}))
     out = []
     for p, part in enumerate((lines[:h], lines[h:]), 1):
@@ -128,7 +130,7 @@ def film(s: dict, durations: list[float], links: list[str]) -> dict:
             "topic": s["topic"], "motion": "none", "narration": links, "durations": durations,
             "beats": [{"clip": clip_url(s, i), "text": x["line"], "chapter": x.get("chapter"), "label": x.get("label")} for i, x in enumerate(s["lines"])],
             "title_card": pk["title_card"], "end": {"clip": B + s["clip_name"].format(p=2, n=e["clip_n"]), "channel": e["channel"], "line": e["line"]},
-            "thumbnail": "thumbnail.jpg", "sources": s["sources"]}
+            "thumbnail": "thumbnail.jpg", "sources": s.get("sources") or [f"{x['title']} ({x['publisher']})" for x in s["research"]["sources"] if x.get("opened")]}
 
 
 def thumb(s: dict, frame: str, out: str) -> None:
@@ -162,9 +164,70 @@ def thumb(s: dict, frame: str, out: str) -> None:
     im.save(out, quality=92)
 
 
+RESEARCH_MIN = {"sources": 8, "claims": 25, "uncertainties": 4, "voices": 2, "chronology": 12}
+
+
+def research_problems(s: dict) -> list[str]:
+    """Advisory depth check of the research block (owner, 20 Dec 2026: documentary style from deeper research).
+    s["research"] = {"sources": [{"id","title","publisher","url","opened": bool}], "claims": [{"id","text","status","sources": [ids]}],
+    "chronology": [{"when","what","claims": [ids]}], "uncertainties": [{"question","views": [str]}], "voices": [{"who","what","claim"}]}
+    and every line carries "claims": [ids] (a pure hook or closing line carries "style": true instead)."""
+    r = s.get("research")
+    if not r:
+        return ["no research block (sources, claims, chronology, uncertainties, voices): see the Documentary research and style section of shorts/CURIOUSLOOP_HISTORY_DOC.md"]
+    out = []
+    src = {x["id"]: x for x in r.get("sources", [])}
+    opened = [x for x in src.values() if x.get("opened")]
+    if len(opened) < RESEARCH_MIN["sources"]:
+        out.append(f"{len(opened)} opened sources (at least {RESEARCH_MIN['sources']})")
+    pubs = {x.get("publisher", "") for x in opened}
+    if len(pubs) < 3:
+        out.append(f"only {len(pubs)} different publishers among the opened sources (at least 3, so two pages are not one author's view)")
+    claims = {c["id"]: c for c in r.get("claims", [])}
+    if len(claims) < RESEARCH_MIN["claims"]:
+        out.append(f"{len(claims)} claims (at least {RESEARCH_MIN['claims']})")
+    for c in claims.values():
+        if not c.get("sources") or any(x not in src for x in c["sources"]):
+            out.append(f"claim {c['id']} has no valid source ids")
+        if c.get("status") not in ("VERIFIED", "PARTIALLY VERIFIED", "DISPUTED", "LEGEND", "UNVERIFIED"):
+            out.append(f"claim {c['id']} has no status")
+        if c.get("status") == "VERIFIED" and len({src[x].get("publisher") for x in c.get("sources", []) if x in src}) < 2:
+            out.append(f"claim {c['id']} is VERIFIED but not from two independent publishers")
+    for k in ("uncertainties", "voices", "chronology"):
+        if len(r.get(k, [])) < RESEARCH_MIN[k]:
+            out.append(f"{len(r.get(k, []))} {k} (at least {RESEARCH_MIN[k]})")
+    for i, ln in enumerate(s["lines"], 1):
+        ids = ln.get("claims")
+        if ids is None and not ln.get("style"):
+            out.append(f"line {i} has no `claims` (or `style`: true for a pure hook or closing line)")
+        elif ids and any(x not in claims for x in ids):
+            out.append(f"line {i} cites an unknown claim id")
+    used = {x for ln in s["lines"] for x in (ln.get("claims") or [])}
+    if claims and len(used) < 0.6 * len(claims):
+        out.append(f"only {len(used)} of {len(claims)} claims appear in the script (research that never reaches the film)")
+    return out
+
+
+def research_files(s: dict, out: Path) -> None:
+    """Write research/sources.md, chronology.md, fact_check.md, historical_uncertainties.md beside the film job."""
+    r = s["research"]
+    d = out / "research"
+    d.mkdir(parents=True, exist_ok=True)
+    src = {x["id"]: x for x in r["sources"]}
+    (d / "sources.md").write_text("# Sources\n\n" + "\n".join(
+        f"- **{x['id']}** {x['title']} ({x.get('publisher', '')}) {x.get('url', '')} " + ("opened" if x.get("opened") else "NOT opened") for x in r["sources"]) + "\n", encoding="utf-8")
+    (d / "chronology.md").write_text("# Chronology\n\n" + "\n".join(
+        f"- **{x['when']}**: {x['what']} [{', '.join(x.get('claims', []))}]" for x in r["chronology"]) + "\n", encoding="utf-8")
+    (d / "fact_check.md").write_text("# Fact check\n\n| Claim | Status | Sources |\n|---|---|---|\n" + "\n".join(
+        f"| {c['id']} {c['text']} | {c['status']} | {', '.join(c['sources'])} |" for c in r["claims"]) + "\n", encoding="utf-8")
+    (d / "historical_uncertainties.md").write_text("# Historical uncertainties\n\n" + "\n".join(
+        f"## {u['question']}\n" + "\n".join(f"- {v}" for v in u["views"]) + "\n" for u in r["uncertainties"]) + "\n## Voices quoted or paraphrased\n" + "\n".join(
+        f"- {v['who']}: {v['what']} [{v.get('claim', '')}]" for v in r["voices"]) + "\n", encoding="utf-8")
+
+
 def check(s: dict) -> list[str]:
-    """Advisory problems of a script.json: shot and kind variety, documentary scene mix."""
-    out, lines = [], s["lines"]
+    """Advisory problems of a script.json: shot and kind variety, documentary scene mix, research depth."""
+    out, lines = research_problems(s), s["lines"]
     n = len(lines)
     from collections import Counter
     shots = Counter((ln.get("shot") or KINDS.get(ln.get("kind", ""), {}).get("shot") or "?") for ln in lines)
@@ -182,6 +245,10 @@ def check(s: dict) -> list[str]:
 
 
 def main(argv: list[str]) -> int:
+    if len(argv) >= 3 and argv[0] == "research":
+        research_files(load(argv[1]), Path(argv[2]))
+        print(f"research files written to {argv[2]}/research")
+        return 0
     if len(argv) >= 2 and argv[0] == "check":
         problems = check(load(argv[1]))
         print("\n".join(f"NOTE: {p}" for p in problems) or "SCRIPT OK")

@@ -33,3 +33,21 @@ def test_scene_kinds_make_documentary_prompts():
     assert "no blood" in curiousdoc.scene({"kind": "war", "subject": "x"})["image_prompt"]
     notes = curiousdoc.check({"lines": [{"line": "a", "kind": "war", "subject": "x"}]})
     assert any("map scenes" in n for n in notes)
+
+
+def _research(n_sources=8, n_claims=25):
+    src = [{"id": f"S{i}", "title": f"t{i}", "publisher": f"p{i % 4}", "url": "u", "opened": True} for i in range(n_sources)]
+    claims = [{"id": f"C{i}", "text": "x", "status": "PARTIALLY VERIFIED", "sources": ["S0"]} for i in range(n_claims)]
+    return {"sources": src, "claims": claims, "chronology": [{"when": str(i), "what": "w", "claims": ["C0"]} for i in range(12)],
+            "uncertainties": [{"question": "q", "views": ["a", "b"]}] * 4, "voices": [{"who": "w", "what": "x", "claim": "C0"}] * 2}
+
+
+def test_research_depth_check_and_files(tmp_path):
+    lines = [{"line": "a", "claims": [f"C{i}"]} for i in range(25)] + [{"line": "hook", "style": True}]
+    ok = {"lines": lines, "research": _research()}
+    assert curiousdoc.research_problems(ok) == []
+    assert any("opened sources" in p for p in curiousdoc.research_problems({"lines": lines, "research": _research(n_sources=3)}))
+    assert any("no `claims`" in p for p in curiousdoc.research_problems({"lines": [{"line": "b"}], "research": _research()}))
+    assert any("no research block" in p for p in curiousdoc.research_problems({"lines": lines}))
+    curiousdoc.research_files(ok, tmp_path)
+    assert {p.name for p in (tmp_path / "research").iterdir()} == {"sources.md", "chronology.md", "fact_check.md", "historical_uncertainties.md"}
