@@ -24,6 +24,7 @@ W = 1080
 CREAM, INK, TERRA, GOLD, LEAF = "#FFF4DC", "#3B2314", "#B5481F", "#F2B233", "#3E7D3A"
 SERIF_B = "/usr/share/fonts/truetype/noto/NotoSerifBengali-Bold.ttf"
 SANS = "/usr/share/fonts/truetype/noto/NotoSansBengali-Regular.ttf"
+SERIF = "/usr/share/fonts/truetype/noto/NotoSerifBengali-Regular.ttf"      # the reference sets everything in a serif
 SANS_B = "/usr/share/fonts/truetype/noto/NotoSansBengali-Bold.ttf"
 LATIN_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 BN = "০১২৩৪৫৬৭৮৯"
@@ -97,7 +98,7 @@ def numbered(d: ImageDraw.ImageDraw, x: int, y: int, width: int, items, f, gap: 
         d.text((x, y), bn_num(k + 1) + ".", font=f, fill=INK)
         for line in wrap(d, text, f, width - 40):
             d.text((x + 40, y), line, font=f, fill=INK)
-            y += 36
+            y += 34
         y += gap
     return y
 
@@ -120,7 +121,7 @@ def onepage(spec: dict) -> Image.Image:
     for line in wrap(d, spec["title_bn"], f1, 620):
         d.text((M, y), line, font=f1, fill=INK)
         y += lh
-    tag = font(SERIF_B, 25)
+    tag = font(SERIF, 25)
     for line in wrap(d, spec.get("tagline", spec["title_en"]), tag, 640)[:2]:
         d.text((M + 2, y + 8), line, font=tag, fill=INK)
         y += 34
@@ -128,14 +129,14 @@ def onepage(spec: dict) -> Image.Image:
     fx, fy = 770, 78
     for k, fact in enumerate(spec.get("facts", [])[:2]):
         (icon_serve if k == 0 else icon_clock)(d, fx, fy)
-        d.text((fx + 48, fy + 16), fact, font=font(SERIF_B, 26), fill=INK, anchor="lm")
+        d.text((fx + 48, fy + 16), fact, font=font(SERIF, 25), fill=INK, anchor="lm")
         fy += 62
     y0 = max(top_end, fy) + 8
     pic = rounded(cover_crop(spec["cover"], W - 2 * M, HERO_H, spec.get("cover_anchor", 0.5)), 40)
     im.paste(pic, (M, y0), pic)
     y = y0 + HERO_H + 44
     top = y
-    nf = font(SANS, 25)
+    nf = font(SERIF, 24)
     rows = spec["ingredients"] if recipe else [t for t, _ in spec["hacks"]]
     texts = [f"{amt} {name}" for name, amt in rows] if recipe else rows
     tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
@@ -144,7 +145,7 @@ def onepage(spec: dict) -> Image.Image:
         left_h += len(wrap(tmp, t, nf, LW - 80 - (40 if not recipe else 0))) * 34 + 12
     left_h += 28
     d.rounded_rectangle((M, top, M + LW, top + left_h), 40, fill="#EEEAE6")
-    d.text((M + LW // 2, top + 48), "উপকরণ" if recipe else "৫টি কৌশল", font=font(SERIF_B, 36), fill=INK, anchor="mm")
+    d.text((M + LW // 2, top + 48), "উপকরণ" if recipe else "৫টি কৌশল", font=font(SERIF, 36), fill=INK, anchor="mm")
     yy = top + 96
     for k, t in enumerate(texts):
         x = M + 40
@@ -156,14 +157,13 @@ def onepage(spec: dict) -> Image.Image:
             yy += 34
         yy += 12
     end_left = top + left_h
-    d.text((RX + (W - M - RX) // 2, top + 48), "পদ্ধতি" if recipe else "কেন কাজ করে", font=font(SERIF_B, 36), fill=INK, anchor="mm")
+    d.text((RX + (W - M - RX) // 2, top + 48), "পদ্ধতি" if recipe else "কেন কাজ করে", font=font(SERIF, 36), fill=INK, anchor="mm")
     steps = spec["steps"] if recipe else [w for _, w in spec["hacks"]]
-    end_right = numbered(d, RX, top + 96, W - M - RX, steps, font(SANS, 26), gap=18)
+    end_right = numbered(d, RX, top + 96, W - M - RX, steps, font(SERIF, 24), gap=14)
     bottom = max(end_left, end_right)
     d.line((DIV, top, DIV, bottom), fill=INK, width=2)
-    H = bottom + 120
-    d.text((W // 2, H - 56), spec["brand"], font=font(SERIF_B, 30), fill=TERRA, anchor="mm")
-    d.text((W // 2, H - 24), "ভালো লাগলে ছবিটা সেভ করে রাখুন", font=font(SANS, 20), fill="#8A5A2B", anchor="mm")
+    H = bottom + 100
+    d.text((W // 2, H - 44), spec["brand"], font=font(SERIF, 26), fill="#8C8680", anchor="mm")
     return im.crop((0, 0, W, H))
 
 
