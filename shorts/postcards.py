@@ -28,7 +28,7 @@ SERIF = "/usr/share/fonts/truetype/noto/NotoSerifBengali-Regular.ttf"      # the
 SANS_B = "/usr/share/fonts/truetype/noto/NotoSansBengali-Bold.ttf"
 LATIN_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 BN = "০১২৩৪৫৬৭৮৯"
-HERO_H = 520
+HERO_H = 600
 
 
 def font(path: str, size: int) -> ImageFont.FreeTypeFont:
