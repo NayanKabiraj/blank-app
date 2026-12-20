@@ -23,3 +23,9 @@ Spec: the owner's prompt, `strategy/curiousloop-history-prompt.md`. Pipeline: th
 6. **Finish:** `python3 -m shorts.cleanup --outputs`, `git reflog expire --expire=now --all && git prune --expire=now`. Summary: topic, title, link, release, sources and statuses, QA, anything skipped.
 
 **Owner choices (20 Dec 2026):** narrator Arjun (`hin-arjun-male`), music Turning Point at 0.12, picture motion off, locked camera, no zoom or pan in the cut (`"motion": "none"` in film.json), series name इतिहास की परतें, CuriousLoop channel, a film every second day (odd days of the month; skip if a CuriousLoop film was released or is scheduled within 40 h), release 21:00 IST.
+
+## Lessons from the first film (Rome, 20 Dec 2026; published as zDaG0iW-gvI, release 20 Dec 21:00 IST)
+- **`videoexpress-out` holds only the files of the LAST run.** A later run (even a one-clip remake) deletes every earlier clip, and `docfilm.yml` reads its clips from there, so the upload failed with 404s. After the LAST clip run, `docfilm.yml` must run on exactly those clips: if you remade clips in a second run, make a third "keep-all" run first (every scene in `keep_clips`, new job titles, both jobs in ONE dispatch; it only saves the clips, about 5 minutes) and point `clip_name` in script.json at its file names (`..._all_clipNN_final.mp4`).
+- **The freeze gate** (`docfilm.yml` refuses a film with a frozen stretch) failed on the end screen: a near-static twilight-sky clip, slowed 2.1x and dimmed, counted as frozen at the very end. Make the end-screen clip lively (flames, walking figures, birds, smoke).
+- **CuriousLoop's Google sign-in had expired** (invalid_grant): the owner re-authorised it at the start; the check against `data/yt_channel_ids.json` showed `main` = CuriousLoop (UC08Y--En34VMJxcxm0b2qOg).
+- Clip frames that needed a remake: East Asian roofs in Roman scenes (3 of 50 clips). The record of the first run is on the branch `docs/2026-12-21-rome`.
