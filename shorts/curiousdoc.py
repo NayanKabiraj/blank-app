@@ -63,6 +63,31 @@ KINDS = {
     "march": {"shot": "Wide shot", "look": "a long column of tiny stickman travellers, soldiers or caravans winding through a dramatic landscape of mountains, desert or forest",
               "motion": "the long column moves steadily along the road, dust rises and the clouds drift"},
 }
+# The wildlife series "Shadows of the Jungle" (owner, 20 Dec 2026; posted on the same channel, 8-10 min, music kept, uploads PRIVATE until reviewed):
+# photorealistic documentary look, one fixed tigress identity (a labelled reconstruction), no stickmen.
+JUNGLE_STYLE = ("Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, "
+                "authentic Kumaon Himalayan foothills and sal forest.")
+JUNGLE_TIGER = ("The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle "
+                "(a cinematic reconstruction, not documented).")
+JUNGLE_NEG = "No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects."
+JUNGLE_KINDS = {
+    "forest": {"shot": "Wide shot", "look": "a dense sal forest in the Kumaon foothills with tall dark trunks, mist and shafts of light",
+               "motion": "the mist drifts slowly between the trunks and leaves sway in the breeze"},
+    "tiger": {"shot": "Medium shot", "look": "an adult tigress moving through the forest", "motion": "the tigress moves steadily and the leaves and mist move around her", "tiger": True},
+    "tiger-close": {"shot": "Close-up", "look": "the face of the tigress in natural light", "motion": "the tigress blinks slowly and her whiskers and fur stir slightly", "tiger": True},
+    "village": {"shot": "Wide shot", "look": "a hill village of the early 1900s with stone houses, slate roofs, terraced fields and villagers in simple traditional clothes seen from far away",
+                "motion": "villagers walk along the paths and wood smoke rises from the houses"},
+    "hunter": {"shot": "Over-the-shoulder shot", "look": "a man in 1900s khaki bush clothes and a wide-brimmed hat holding an old double-barrelled rifle, seen only from behind or in silhouette so no face is visible",
+               "motion": "mist drifts through the forest in front of him and he slowly turns his head"},
+    "river": {"shot": "High-angle shot", "look": "a forested river valley with a wide shingle river, steep slopes and drifting mist", "motion": "the mist drifts along the valley and the river glitters"},
+    "night": {"shot": "Wide shot", "look": "a dark forest at night under moonlight and mist with distant warm lantern lights", "motion": "fireflies glow and the mist drifts through the moonlight"},
+    "track": {"shot": "Extreme close-up", "look": "tiger tracks or a paw print pressed in wet forest mud", "motion": "water seeps slowly into the print and a leaf trembles"},
+    "artifact": {"shot": "Close-up", "look": "an old leather-bound book, a brass compass and an oil lantern on a rough wooden table in warm light", "motion": "the lantern flame flickers and dust drifts through the light"},
+}
+SERIES = {
+    "history": {"style": STYLE, "kinds": KINDS, "neg": NEG, "domain": "History", "tag": TAG},
+    "jungle": {"style": JUNGLE_STYLE, "kinds": JUNGLE_KINDS, "neg": JUNGLE_NEG, "domain": "History", "tag": None},
+}
 KIND_QUOTAS = {"war+siege": 6, "map": 5}          # advisory minimums per film for a war or empire topic; lighter topics may use fewer
 
 
@@ -70,18 +95,30 @@ def load(p) -> dict:
     return json.loads(Path(p).read_text(encoding="utf-8"))
 
 
-def scene(ln: dict) -> dict:
-    k = KINDS.get(ln.get("kind", ""))
-    if k:      # documentary look from the kind, the specifics from `subject` and `motion`
-        shot = ln.get("shot") or k["shot"]
-        pad = (" Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point.")
-        img = f"{STYLE} {shot} of {k['look']}: {ln['subject']}.{pad} The recurring guide figure is {TAG}. {NEG}"
-        mot = ln.get("motion") or k["motion"]
+def scene(ln: dict, series: str = "history") -> dict:
+    cfg = SERIES[series]
+    style, neg = cfg["style"], cfg["neg"]
+    k = cfg["kinds"].get(ln.get("kind", ""))
+    if series == "jungle":
+        tiger = " " + JUNGLE_TIGER if (ln.get("tiger") or (k or {}).get("tiger")) else ""
+        shot = ln.get("shot") or (k or {}).get("shot", "Wide shot")
+        look = f"{k['look']}: " if k else ""
+        pad = " The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, an earthy palette of greens, ambers and deep shadows, and layered depth from foreground to far background."
+        img = f"{style} {shot} of {look}{ln['subject']}.{pad}{tiger} {neg}"
+        mot = ln.get("motion") or (k or {}).get("motion", "natural movement stirs the scene")
+        vid = (f"{style} {LOCK} Initially {mot}. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm."
+               f"{PADV.replace('figures keep exactly the same simple black stickman design, ', '')}{tiger}")
     else:
-        img = f"{STYLE} {ln['shot']} {ln['subject']}.{PADI} The recurring guide figure is {TAG}. {NEG}"
-        mot = ln["motion"]
-    vid = (f"{STYLE} {LOCK} Initially {mot}. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm."
-           f"{PADV} The recurring guide figure is {TAG}.")
+        if k:      # documentary look from the kind, the specifics from `subject` and `motion`
+            shot = ln.get("shot") or k["shot"]
+            pad = (" Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point.")
+            img = f"{style} {shot} of {k['look']}: {ln['subject']}.{pad} The recurring guide figure is {TAG}. {neg}"
+            mot = ln.get("motion") or k["motion"]
+        else:
+            img = f"{style} {ln['shot']} {ln['subject']}.{PADI} The recurring guide figure is {TAG}. {neg}"
+            mot = ln["motion"]
+        vid = (f"{style} {LOCK} Initially {mot}. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm."
+               f"{PADV} The recurring guide figure is {TAG}.")
     sc = {"image_prompt": img, "video_prompt": vid, "seconds": "10", "transition": "time_or_place_jump"}
     if ln.get("chapter"):
         sc["chapter"] = ln["chapter"]
@@ -89,16 +126,18 @@ def scene(ln: dict) -> dict:
 
 
 def jobs(s: dict) -> list[dict]:
+    series = s.get("series", "history")
+    cfg = SERIES[series]
     lines = s["lines"]
     h = math.ceil(len(lines) / 2)
     rc = s.get("research", {}).get("claims")
     research = {"lesson": s["lesson"], "claims": ([{"claim": c["text"], "status": c["status"], "source": ", ".join(c["sources"])} for c in rc] if rc else s["claims"])}
-    end = dict(scene({"shot": "Wide shot", "subject": s["end"]["subject"], "motion": s["end"]["motion"]}))
+    end = dict(scene({"shot": "Wide shot", "subject": s["end"]["subject"], "motion": s["end"]["motion"]}, series))
     out = []
     for p, part in enumerate((lines[:h], lines[h:]), 1):
-        sc = [scene(x) for x in part] + ([end] if p == 2 else [])
+        sc = [scene(x, series) for x in part] + ([end] if p == 2 else [])
         out.append({"title": s["job_title"].format(p=p), "kind": "documentary", "channel": "main", "clips_only": True, "outro": False, "ratio": "16:9",
-                    "language": "hi", "domain": "History", "topic": s["topic"], "length": len(sc) * 10, "style": STYLE, "ambient": True, "music": False,
+                    "language": "hi", "domain": cfg["domain"], "topic": s["topic"], "length": len(sc) * 10, "style": cfg["style"], "ambient": True, "music": False,
                     "research": research, "notes": s.get("notes", "CuriousLoop Hindi history documentary. Locked camera (owner: no zoom or pan)."),
                     "upload": {"title": s["packaging"]["title"][:90], "description": s["packaging"]["description"][:400], "tags": s["packaging"]["tags"]},
                     "scenes": sc})
@@ -112,8 +151,13 @@ def groups(n: int) -> list[tuple[int, int]]:
 
 def compose(s: dict, ids: list[str]) -> list[dict]:
     assert len(ids) == len(s["lines"]), f"{len(ids)} clip ids for {len(s['lines'])} lines"
-    return [{"language": "hi", "segments": [{"narration": s["lines"][i]["line"], "images": [{"media": ids[i], "volume": 0.1}]} for i in range(a, b)]}
-            for a, b in groups(len(ids))]
+    def seg(i):
+        ln = s["lines"][i]
+        x = {"narration": ln["line"], "images": [{"media": ids[i], "volume": 0.05 if s.get("series") == "jungle" else 0.1}]}
+        if ln.get("sound"):                     # a looping ambience at a low explicit volume (rule 47 style: narration must stay audible)
+            x["sounds"] = [{"sound": ln["sound"], "volume": 0.08}]
+        return x
+    return [{"language": "hi", "segments": [seg(i) for i in range(a, b)]} for a, b in groups(len(ids))]
 
 
 def clip_url(s: dict, i: int) -> str:
@@ -233,13 +277,19 @@ def check(s: dict) -> list[str]:
     shots = Counter((ln.get("shot") or KINDS.get(ln.get("kind", ""), {}).get("shot") or "?") for ln in lines)
     out += [f"shot type '{k}' is used {v} times of {n} (at most a third)" for k, v in shots.items() if v > n / 3]
     kinds = Counter(ln.get("kind", "") for ln in lines)
+    if s.get("series") == "jungle":
+        if kinds.get("forest", 0) + kinds.get("river", 0) + kinds.get("night", 0) < 6:
+            out.append("fewer than 6 forest, river or night establishing shots")
+        if kinds.get("tiger", 0) + kinds.get("tiger-close", 0) < 6:
+            out.append("fewer than 6 tiger scenes (the episode is about the animal)")
+        return out
     if kinds.get("war", 0) + kinds.get("siege", 0) < KIND_QUOTAS["war+siege"]:
         out.append(f"only {kinds.get('war', 0) + kinds.get('siege', 0)} war or siege scenes (advisory: at least {KIND_QUOTAS['war+siege']} for a war or empire topic)")
     if kinds.get("map", 0) < KIND_QUOTAS["map"]:
         out.append(f"only {kinds.get('map', 0)} map scenes (advisory: at least {KIND_QUOTAS['map']}; open every chapter that moves across geography with a map)")
     if not kinds.get("artifact", 0):
         out.append("no artifact close-up (coins, a weapon, a scroll)")
-    bad = [k for k in kinds if k and k not in KINDS]
+    bad = [k for k in kinds if k and k not in SERIES[s.get("series", "history")]["kinds"]]
     out += [f"unknown kind '{k}'" for k in bad]
     return out
 
