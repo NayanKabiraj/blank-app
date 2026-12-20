@@ -4,6 +4,7 @@ the facts (servings, time) at the top right, one big rounded picture of the FINI
 directions on the right, split by a thin vertical line. No other pictures.
 
     python -m shorts.postcards spec.json out.jpg
+    python -m shorts.postcards from-job job.json hero.jpg out.jpg      (the spec is built from the job's card, recipe and upload)
 
 spec.json: {"kind": "recipe"|"hacks", "brand", "title_bn", "title_en", "facts": [str, str], "cover": "frame.jpg", "cover_anchor": 0..1 (1 = keep the
             bottom of the frame, where the dish usually is),
@@ -138,7 +139,7 @@ def onepage(spec: dict) -> Image.Image:
     top = y
     nf = font(SERIF, 24)
     rows = spec["ingredients"] if recipe else [t for t, _ in spec["hacks"]]
-    texts = [f"{amt} {name}" for name, amt in rows] if recipe else rows
+    texts = [f"{amt} {name}".strip() for name, amt in rows] if recipe else rows
     tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
     left_h = 92
     for k, t in enumerate(texts):
@@ -167,6 +168,26 @@ def onepage(spec: dict) -> Image.Image:
     return im.crop((0, 0, W, H))
 
 
+def spec_from_job(job: dict, cover: str, anchor: float = 0.85) -> dict:
+    """Card spec from a Rupkothar fast job (its `card`, `recipe`, `upload`): nothing is typed twice."""
+    card, up = job["card"], job.get("upload", {})
+    title_bn = up.get("title", "").split("|")[0].strip() or card["title"]
+    spec = {"kind": "hacks" if job.get("short") == "hacks" else "recipe", "brand": "রূপকথার রান্নাঘর", "title_bn": title_bn,
+            "title_en": (up.get("title", "").split("|")[-1].strip() if "|" in up.get("title", "") else ""), "cover": cover, "cover_anchor": anchor,
+            "tagline": job.get("tagline") or (up.get("description", "").splitlines() or [""])[0]}
+    strip = lambda t: t.split(". ", 1)[1] if t[:1] in BN and ". " in t[:4] else t
+    if spec["kind"] == "recipe":
+        rc = job.get("recipe", {})
+        mins = int(rc.get("prep_min", 0)) + int(rc.get("cook_min", 0))
+        spec["facts"] = [f"{bn_num(int(rc.get('servings', 4)))} জনের জন্য", f"প্রায় {bn_num(mins)} মিনিট"]
+        spec["ingredients"] = [[line, ""] for line in card["ingredients"]]
+        spec["steps"] = [strip(t) for t in card["steps"]]
+    else:
+        spec["facts"] = ["৫টি কৌশল", "কারণ সহ"]
+        spec["hacks"] = [[h, strip(w)] for h, w in zip(card["ingredients"], card["steps"])]
+    return spec
+
+
 def render(spec: dict, out: str | Path) -> Path:
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -175,6 +196,10 @@ def render(spec: dict, out: str | Path) -> Path:
 
 
 def main(argv: list[str]) -> int:
+    if len(argv) == 5 and argv[1] == "from-job":              # python -m shorts.postcards from-job job.json hero.jpg out.jpg
+        job = json.loads(Path(argv[2]).read_text(encoding="utf-8"))
+        print(render(spec_from_job(job, argv[3]), argv[4]))
+        return 0
     if len(argv) != 3:
         print(__doc__)
         return 2
