@@ -51,3 +51,13 @@ def test_research_depth_check_and_files(tmp_path):
     assert any("no research block" in p for p in curiousdoc.research_problems({"lines": lines}))
     curiousdoc.research_files(ok, tmp_path)
     assert {p.name for p in (tmp_path / "research").iterdir()} == {"sources.md", "chronology.md", "fact_check.md", "historical_uncertainties.md"}
+
+
+def test_jungle_series_is_photorealistic_with_one_tiger_identity():
+    sc = curiousdoc.scene({"kind": "tiger", "subject": "walking along a stream"}, "jungle")
+    assert "Photorealistic" in sc["image_prompt"] and "stickman" not in sc["image_prompt"]
+    assert "pale orange coat" in sc["image_prompt"] and "pale orange coat" in sc["video_prompt"]
+    assert "pale orange coat" not in curiousdoc.scene({"kind": "forest", "subject": "x"}, "jungle")["image_prompt"]
+    assert len(sc["image_prompt"].split()) >= 120 and "no zoom, no pan" in sc["video_prompt"]
+    comp = curiousdoc.compose({"series": "jungle", "lines": [{"line": str(i), "sound": "night-crickets"} for i in range(3)]}, ["lib:1", "lib:2", "lib:3"])
+    assert comp[0]["segments"][0]["sounds"] == [{"sound": "night-crickets", "volume": 0.08}]
