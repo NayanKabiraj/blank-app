@@ -1,385 +1,79 @@
 {
- "generated": "2026-12-20T00:17:24+00:00",
+ "generated": "2026-12-20T05:51:18+00:00",
  "queries": {
-  "cholar dal recipe bengali": {
-   "suggest": [
-    {
-     "phrase": "cholar dal recipe bengali mistir dokaner moto",
-     "score": 4.5
-    },
-    {
-     "phrase": "cholar dal recipe bengali biye bari style",
-     "score": 4.17
-    },
-    {
-     "phrase": "cholar dal recipe bengali atanur rannaghar",
-     "score": 2.83
-    },
-    {
-     "phrase": "cholar dal recipe bengali popi kitchen",
-     "score": 2.67
-    },
-    {
-     "phrase": "cholar dal recipe bengali without pressure cooker",
-     "score": 2.45
-    },
-    {
-     "phrase": "cholar dal recipe bengali without coconut",
-     "score": 2.2
-    },
-    {
-     "phrase": "cholar dal recipe bengali hotel style",
-     "score": 2.08
-    },
-    {
-     "phrase": "cholar dal recipe bengali with fried rice",
-     "score": 1.87
-    },
-    {
-     "phrase": "cholar dal recipe bengali lost and rare recipes",
-     "score": 1.45
-    },
-    {
-     "phrase": "cholar dal recipe bengali narkel diye",
-     "score": 1.44
-    },
-    {
-     "phrase": "cholar dal recipe bengali dokaner moto",
-     "score": 1.25
-    },
-    {
-     "phrase": "cholar dal recipe bengali in pressure cooker",
-     "score": 1.17
-    },
-    {
-     "phrase": "cholar dal recipe bengali narkel chara",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal recipe bengali easy",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal recipe bengali for rice",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal recipe bengali ganguly",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal recipe bengali narkel",
-     "score": 1.0
-    },
-    {
-     "phrase": "recipe of cholar dal bengali style",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal recipe bengali restaurant style",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal recipe bengali style",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal recipe bengali tonnir pakshala",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal recipe bengali with chicken",
-     "score": 0.98
-    },
-    {
-     "phrase": "cholar dal recipe bengali vater sathe",
-     "score": 0.91
-    },
-    {
-     "phrase": "cholar dal recipe bengali for bhog",
-     "score": 0.87
-    },
-    {
-     "phrase": "cholar dal recipe bengali bong eats",
-     "score": 0.83
-    },
-    {
-     "phrase": "cholar dal recipe bengali ranna banna",
-     "score": 0.64
-    },
-    {
-     "phrase": "cholar dal recipe",
-     "score": 0.57
-    },
-    {
-     "phrase": "cholar dal puri recipe bengali atanur rannaghar",
-     "score": 0.56
-    },
-    {
-     "phrase": "cholar dal recipe bengali veg",
-     "score": 0.5
-    },
-    {
-     "phrase": "cholar dal recipe bengali amish",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "cholar dal for luchi": {
-   "suggest": [
-    {
-     "phrase": "cholar dal recipe bengali",
-     "score": 14.93
-    },
-    {
-     "phrase": "cholar daler recipe",
-     "score": 4.98
-    },
-    {
-     "phrase": "how to make cholar dal for luchi",
-     "score": 4.33
-    },
-    {
-     "phrase": "cholar dal recipe",
-     "score": 3.23
-    },
-    {
-     "phrase": "niramish cholar dal recipe bengali",
-     "score": 1.59
-    },
-    {
-     "phrase": "cholar dal luchi recipe bengali",
-     "score": 1.58
-    },
-    {
-     "phrase": "cholar dal er luchi",
-     "score": 1.14
-    },
-    {
-     "phrase": "cholar dal diye luchi",
-     "score": 1.12
-    },
-    {
-     "phrase": "cholar dal oluchi",
-     "score": 1.11
-    },
-    {
-     "phrase": "cholar dal r luchi recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal and luchi",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal luchi recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal with luchi",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal ar luchi",
-     "score": 0.67
-    },
-    {
-     "phrase": "cholar dal recipe with luchi",
-     "score": 0.5
-    },
-    {
-     "phrase": "cholar dal r luchi",
-     "score": 0.25
-    },
-    {
-     "phrase": "cholar dal recipe for luchi",
-     "score": 0.2
-    },
-    {
-     "phrase": "cholar dal",
-     "score": 0.2
-    },
-    {
-     "phrase": "cholar dal o luchi recipe",
-     "score": 0.2
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "kitchen tips bangla": {
-   "suggest": [
-    {
-     "phrase": "kitchen tips and tricks bangla",
-     "score": 2.5
-    },
-    {
-     "phrase": "kitchen tips",
-     "score": 2.33
-    },
-    {
-     "phrase": "kitchen tips in bangla",
-     "score": 1.0
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks bangla",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "dal e nun beshi hole ki korbo": {
-   "suggest": [
-    {
-     "phrase": "torkarite lobon besi hole komanor upay",
-     "score": 10.02
-    },
-    {
-     "phrase": "deri kore firle bari oviman ki korbo",
-     "score": 0.53
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "dim sheddho khosa chharano": {
+  "ledikeni history": {
    "suggest": [],
    "outliers": {
     "available": false,
     "reason": "Refresh token expired or was revoked (invalid_grant)."
    }
   },
-  "bengali dal recipe": {
+  "ledikeni kothay toiri hoy": {
    "suggest": [
     {
-     "phrase": "bengali egg dal tadka recipe",
-     "score": 2.0
+     "phrase": "hira kivabe toiri hoy",
+     "score": 2.98
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "no search results returned"
+   }
+  },
+  "lady canning sweet kolkata": {
+   "suggest": [],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "pantua ledikeni difference": {
+   "suggest": [
+    {
+     "phrase": "pantua recipe",
+     "score": 18.0
     },
     {
-     "phrase": "bengali dal recipe in hindi",
-     "score": 1.75
+     "phrase": "pantua recipe in bengali",
+     "score": 12.0
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "bhim chandra nag sweets": {
+   "suggest": [],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "bengali sweets history": {
+   "suggest": [
+    {
+     "phrase": "bengali audio story",
+     "score": 9.83
     },
     {
-     "phrase": "bengali dal recipe without pressure cooker",
-     "score": 1.33
+     "phrase": "bengali short story",
+     "score": 6.0
     },
     {
-     "phrase": "bengali dal recipe moong",
-     "score": 1.25
+     "phrase": "bengali story",
+     "score": 3.17
     },
     {
-     "phrase": "bengali chana dal recipe",
-     "score": 1.1
+     "phrase": "bengali thali recipe",
+     "score": 1.5
     },
     {
-     "phrase": "bengali dal aloo recipe",
+     "phrase": "history of bengali sweets",
      "score": 1.0
     },
     {
-     "phrase": "bengali dal bhat recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "dal dim recipe bengali",
-     "score": 1.0
-    },
-    {
-     "phrase": "moong dal fry recipe bengali",
-     "score": 1.0
-    },
-    {
-     "phrase": "bengali garur dal recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "cholar dal recipe bengali hotel style",
-     "score": 1.0
-    },
-    {
-     "phrase": "bengali masoor dal khichdi recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "bengali lau dal recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "non bengali dal recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "oror dal recipe bengali",
-     "score": 1.0
-    },
-    {
-     "phrase": "bengali dal puri recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "bengali rajma dal recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "bengali dal seddho recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "bengali dal recipe with raw mango",
-     "score": 0.87
-    },
-    {
-     "phrase": "bengali dal recipe in tamil",
-     "score": 0.87
-    },
-    {
-     "phrase": "cholar dal recipe bengali atanur rannaghar",
-     "score": 0.83
-    },
-    {
-     "phrase": "dal puri recipe bengali easy",
-     "score": 0.62
-    },
-    {
-     "phrase": "motor dal recipe bengali atanur rannaghar",
-     "score": 0.58
-    },
-    {
-     "phrase": "bengali arhar dal recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "bengali dal bori recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "bengali recipe chalta dal",
-     "score": 0.5
-    },
-    {
-     "phrase": "lau dal dim recipe bengali",
-     "score": 0.5
-    },
-    {
-     "phrase": "bengali dal fry recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "bengali green moong dal recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "cholar dal recipe bengali halua",
+     "phrase": "bengali classic movie",
      "score": 0.5
     }
    ],
