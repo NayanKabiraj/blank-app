@@ -1,1218 +1,219 @@
 {
- "generated": "2026-12-19T00:11:34+00:00",
+ "generated": "2026-12-20T00:13:03+00:00",
  "queries": {
-  "beguni recipe bengali": {
+  "daal mein namak zyada ho jaye to kya kare": {
    "suggest": [
     {
-     "phrase": "beguni recipe",
-     "score": 8.3
+     "phrase": "dal me namak jyada ho jaye to kya karna chahiye",
+     "score": 14.5
     },
     {
-     "phrase": "beguni recipe bengali atanur rannaghar",
+     "phrase": "daal mein namak jyada ho jaye to kya karen",
+     "score": 6.5
+    },
+    {
+     "phrase": "agar daal mein namak jyada ho jaye to kya kare",
+     "score": 4.0
+    },
+    {
+     "phrase": "agar daal me namak jyada ho jaye to kya kare",
      "score": 2.0
     },
     {
-     "phrase": "beguni recipe bengali popi kitchen",
-     "score": 1.7
+     "phrase": "agar daal sabji mein namak zyada ho jaye to kya karen",
+     "score": 1.4
     },
     {
-     "phrase": "beguni recipe bengali without besan",
-     "score": 1.67
-    },
-    {
-     "phrase": "beguni recipe bengali air fryer",
-     "score": 1.62
-    },
-    {
-     "phrase": "beguni recipe bengali dokaner moto",
-     "score": 1.5
-    },
-    {
-     "phrase": "beguni recipe bengali tonnir pakshala",
-     "score": 1.5
-    },
-    {
-     "phrase": "beguni recipe bengali style",
+     "phrase": "daal me agar namak jyada ho jaye to kya kare",
      "score": 1.33
     },
     {
-     "phrase": "beguni recipe bengali without rice flour",
-     "score": 1.33
-    },
-    {
-     "phrase": "beguni recipe bengali niramish",
-     "score": 1.25
-    },
-    {
-     "phrase": "beguni recipe bengali biye bari",
-     "score": 1.14
-    },
-    {
-     "phrase": "beguni recipe bengali easy",
-     "score": 1.11
-    },
-    {
-     "phrase": "beguni recipe bengali ganguly",
-     "score": 1.1
-    },
-    {
-     "phrase": "beguni chop recipe bengali",
+     "phrase": "daal mein namak jyada ho jaye to kya kare",
      "score": 1.0
     },
     {
-     "phrase": "beguni recipe in bengali",
+     "phrase": "daal me namak jyada ho jaye to kya kare",
      "score": 1.0
     },
     {
-     "phrase": "kumro beguni recipe bengali",
-     "score": 1.0
+     "phrase": "agar khane me namak jyada ho jaye to kya kare",
+     "score": 0.41
     },
     {
-     "phrase": "muchmuche beguni recipe bengali",
-     "score": 1.0
+     "phrase": "namak jyada hone par kya kare",
+     "score": 0.27
     },
     {
-     "phrase": "beguni recipe bengali recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "how to make beguni",
-     "score": 0.83
-    },
-    {
-     "phrase": "alu diye beguni recipe bengali",
-     "score": 0.75
-    },
-    {
-     "phrase": "crispy beguni recipe bengali",
-     "score": 0.5
-    },
-    {
-     "phrase": "tasty beguni recipe bengali",
-     "score": 0.5
-    },
-    {
-     "phrase": "beguni alur recipe bengali",
-     "score": 0.33
-    },
-    {
-     "phrase": "butter beguni recipe bengali",
-     "score": 0.33
-    },
-    {
-     "phrase": "masala beguni recipe bengali",
-     "score": 0.33
-    },
-    {
-     "phrase": "perfect beguni recipe bengali",
-     "score": 0.33
-    },
-    {
-     "phrase": "begun tarkari recipe bengali",
-     "score": 0.33
-    },
-    {
-     "phrase": "posto beguni recipe bengali",
+     "phrase": "chane ki daal mein namak zyada ho jaye to kya karen",
      "score": 0.25
     },
     {
-     "phrase": "beguni",
+     "phrase": "dal me namak jyada ho jaye to kya kare",
+     "score": 0.1
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "anda aasani se kaise chheele": {
+   "suggest": [
+    {
+     "phrase": "anda ubal kar kaise banaen",
+     "score": 21.0
+    },
+    {
+     "phrase": "anda kaise banaen",
+     "score": 0.5
+    },
+    {
+     "phrase": "anda ubalne ka tarika",
+     "score": 0.5
+    },
+    {
+     "phrase": "anda kaise banta",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "doodh ubal kar bahar na aaye kaise": {
+   "suggest": [],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "hara dhaniya kaise store kare": {
+   "suggest": [
+    {
+     "phrase": "hara dhaniya kaise store karen",
+     "score": 3.33
+    },
+    {
+     "phrase": "hara dhaniya lambe samay tak kaise store kare",
+     "score": 3.0
+    },
+    {
+     "phrase": "hara dhaniya ko fresh kaise rakhe",
+     "score": 1.83
+    },
+    {
+     "phrase": "dhaniya ko fresh kaise rakhe",
+     "score": 0.58
+    },
+    {
+     "phrase": "hara dhaniya ko kaise store kare",
+     "score": 0.25
+    },
+    {
+     "phrase": "hara dhaniya sukha kar kaise store karen",
+     "score": 0.2
+    },
+    {
+     "phrase": "bina fridge ke hara dhaniya kaise store karen",
      "score": 0.17
     }
    ],
    "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 451,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 96,
-    "recurring_words": [
-     "recipe",
-     "beguni",
-     "crispy",
-     "iftar",
-     "special"
-    ],
-    "common_tags": [
-     "beguni recipe",
-     "বেগুনি রেসিপি",
-     "ramadan special recipe",
-     "beguni",
-     "বেগুনি",
-     "beguni making recipes",
-     "manha recipes",
-     "iftar recipe"
-    ],
-    "outliers": [
-     {
-      "title": "এই নিরামিষ বেগুন রেসিপির স্বাদ ৩ দিন পর্যন্ত জিভে লেগে থাকবে|| বেগুনের রেসিপি||নিরামিষ রান্না রেসিপি",
-      "channel": "OUR  VILLAGE FOOD COOKING",
-      "views": 4666507,
-      "subs": 183000,
-      "ratio": 25.5,
-      "age_days": 821,
-      "seconds": 499,
-      "tags": [
-       "নিরামিষ রেসিপি রান্না",
-       "নিরামিষ রেসিপি বাংলা",
-       "নিরামিষ রেসিপি দেখাও",
-       "নিরামিষ রেসিপি",
-       "নিরামিষ রান্নার রেসিপি",
-       "নিরামিষ পনির রেসিপি"
-      ]
-     },
-     {
-      "title": "ইফতার স্পেশাল মুচমুচে ও ফুলকো বেগুনি বানানোর গোপন রেসিপি‼️Beguni Recipe/Ramadan special recipe/iftar",
-      "channel": "It's Tonnir Pakshala ",
-      "views": 3940184,
-      "subs": 301000,
-      "ratio": 13.1,
-      "age_days": 664,
-      "seconds": 451,
-      "tags": [
-       "বেগুনি রেসিপি",
-       "Beguni recipe",
-       "Iftar recipe",
-       "Ramadan special recipe",
-       "Beguni",
-       "বেগুনি"
-      ]
-     },
-     {
-      "title": "মচমচে পারফেক্ট বেগুনি বানানোর সবচেয়ে সহজ রেসিপি | বেগুনী | Crispy & Tasty Parfect Beguni Recipe",
-      "channel": "Manha Recipes",
-      "views": 5669625,
-      "subs": 831000,
-      "ratio": 6.8,
-      "age_days": 2793,
-      "seconds": 368,
-      "tags": [
-       "cooking",
-       "beguni making recipes",
-       "Manha Recipes",
-       "Crispiest Beguni recipes",
-       "Brinjals Chop Telebhaja recipe",
-       "Beguni recipe in bangla"
-      ]
-     },
-     {
-      "title": "দোকানে যেভাবে মুচমুচে চপ, বেগুনি ও ফুলুরি বানায় | এই রেসিপি কেউ বলে না | Beguni Recipe",
-      "channel": "BENGAL SWEETS",
-      "views": 416352,
-      "subs": 87400,
-      "ratio": 4.8,
-      "age_days": 278,
-      "seconds": 1185,
-      "tags": [
-       "Beguni Recipe",
-       "restaurant style beguni recipe",
-       "how to make perfect beguni at home",
-       "crispy beguni recipe bengali",
-       "alur chop recipe",
-       "beguni recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "মচমচে পারফেক্ট বেগুনি বানানোর সবচেয়ে সহজ রেসিপি | বেগুনী | Crispy & Tasty Parfect Beguni Recipe",
-      "channel": "Manha Recipes",
-      "views": 5669625,
-      "subs": 831000,
-      "ratio": 6.8,
-      "age_days": 2793,
-      "seconds": 368,
-      "tags": [
-       "cooking",
-       "beguni making recipes",
-       "Manha Recipes",
-       "Crispiest Beguni recipes",
-       "Brinjals Chop Telebhaja recipe",
-       "Beguni recipe in bangla"
-      ]
-     },
-     {
-      "title": "এই নিরামিষ বেগুন রেসিপির স্বাদ ৩ দিন পর্যন্ত জিভে লেগে থাকবে|| বেগুনের রেসিপি||নিরামিষ রান্না রেসিপি",
-      "channel": "OUR  VILLAGE FOOD COOKING",
-      "views": 4666507,
-      "subs": 183000,
-      "ratio": 25.5,
-      "age_days": 821,
-      "seconds": 499,
-      "tags": [
-       "নিরামিষ রেসিপি রান্না",
-       "নিরামিষ রেসিপি বাংলা",
-       "নিরামিষ রেসিপি দেখাও",
-       "নিরামিষ রেসিপি",
-       "নিরামিষ রান্নার রেসিপি",
-       "নিরামিষ পনির রেসিপি"
-      ]
-     },
-     {
-      "title": "ইফতার স্পেশাল মুচমুচে ও ফুলকো বেগুনি বানানোর গোপন রেসিপি‼️Beguni Recipe/Ramadan special recipe/iftar",
-      "channel": "It's Tonnir Pakshala ",
-      "views": 3940184,
-      "subs": 301000,
-      "ratio": 13.1,
-      "age_days": 664,
-      "seconds": 451,
-      "tags": [
-       "বেগুনি রেসিপি",
-       "Beguni recipe",
-       "Iftar recipe",
-       "Ramadan special recipe",
-       "Beguni",
-       "বেগুনি"
-      ]
-     },
-     {
-      "title": "মুচমুচে বেগুনির ব্যাটার তৈরির কৌশল সহ রেসিপি | Secret of Perfect Crispy Beguni Recipe | Iftar Recipe",
-      "channel": "Recipes by Sheza's Mom",
-      "views": 1985461,
-      "subs": 1380000,
-      "ratio": 1.4,
-      "age_days": 2426,
-      "seconds": 251,
-      "tags": [
-       "beguni recipe in bangla",
-       "ইফতার রেসিপি",
-       "perfect beguni",
-       "মচমচে বেগুনী",
-       "beguni recipe",
-       "বেগুনি বানানোর রেসিপি"
-      ]
-     },
-     {
-      "title": "মুচমুচে বেগুনি বানানোর সবচেয়ে সহজ রেসিপি | বেগুনী |  Crispy Perfect Beguni Recipe |Lipi's Kitchen",
-      "channel": "Lipi's Kitchen",
-      "views": 1755598,
-      "subs": 921000,
-      "ratio": 1.9,
-      "age_days": 2532,
-      "seconds": 317,
-      "tags": [
-       "মুচমুচে বেগুনি বানানোর সহজ রেসিপি",
-       "বেগুনী",
-       "crispy perfect beguni recipe",
-       "cooking",
-       "beguni making recipes",
-       "Manha Recipes"
-      ]
-     }
-    ]
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
    }
   },
-  "beguni kivabe banate hoy": {
+  "kele jaldi kaale na ho kaise": {
    "suggest": [
     {
-     "phrase": "how to make beguni",
-     "score": 4.67
+     "phrase": "kele khane ka sahi samay",
+     "score": 8.5
     },
     {
-     "phrase": "beguni recipe",
-     "score": 3.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 317,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 97,
-    "recurring_words": [
-     "recipe",
-     "beguni",
-     "crispy",
-     "special",
-     "iftar",
-     "ramadan",
-     "bengali"
-    ],
-    "common_tags": [
-     "beguni recipe",
-     "beguni making recipes",
-     "manha recipes",
-     "বেগুনি রেসিপি",
-     "iftar recipe",
-     "beguni",
-     "cooking",
-     "crispiest beguni recipes"
-    ],
-    "outliers": [
-     {
-      "title": "Crispy beguni recipe | Crispy baingan pakoda | Light and crispy eggplant fritters | Brinjal pakora",
-      "channel": "cooking heavenly",
-      "views": 209362,
-      "subs": 9510,
-      "ratio": 22.0,
-      "age_days": 1712,
-      "seconds": 181,
-      "tags": [
-       "beguni recipe",
-       "crispy beguni recipe",
-       "crispy baingan ke pakode",
-       "baigan pakoda",
-       "baingan pakoda",
-       "light and crispy beguni recipe"
-      ]
-     },
-     {
-      "title": "ইফতার স্পেশাল মুচমুচে ও ফুলকো বেগুনি বানানোর গোপন রেসিপি‼️Beguni Recipe/Ramadan special recipe/iftar",
-      "channel": "It's Tonnir Pakshala ",
-      "views": 3940184,
-      "subs": 301000,
-      "ratio": 13.1,
-      "age_days": 664,
-      "seconds": 451,
-      "tags": [
-       "বেগুনি রেসিপি",
-       "Beguni recipe",
-       "Iftar recipe",
-       "Ramadan special recipe",
-       "Beguni",
-       "বেগুনি"
-      ]
-     },
-     {
-      "title": "মচমচে পারফেক্ট বেগুনি বানানোর সবচেয়ে সহজ রেসিপি | বেগুনী | Crispy & Tasty Parfect Beguni Recipe",
-      "channel": "Manha Recipes",
-      "views": 5669625,
-      "subs": 831000,
-      "ratio": 6.8,
-      "age_days": 2793,
-      "seconds": 368,
-      "tags": [
-       "cooking",
-       "beguni making recipes",
-       "Manha Recipes",
-       "Crispiest Beguni recipes",
-       "Brinjals Chop Telebhaja recipe",
-       "Beguni recipe in bangla"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "মচমচে পারফেক্ট বেগুনি বানানোর সবচেয়ে সহজ রেসিপি | বেগুনী | Crispy & Tasty Parfect Beguni Recipe",
-      "channel": "Manha Recipes",
-      "views": 5669625,
-      "subs": 831000,
-      "ratio": 6.8,
-      "age_days": 2793,
-      "seconds": 368,
-      "tags": [
-       "cooking",
-       "beguni making recipes",
-       "Manha Recipes",
-       "Crispiest Beguni recipes",
-       "Brinjals Chop Telebhaja recipe",
-       "Beguni recipe in bangla"
-      ]
-     },
-     {
-      "title": "ইফতার স্পেশাল মুচমুচে ও ফুলকো বেগুনি বানানোর গোপন রেসিপি‼️Beguni Recipe/Ramadan special recipe/iftar",
-      "channel": "It's Tonnir Pakshala ",
-      "views": 3940184,
-      "subs": 301000,
-      "ratio": 13.1,
-      "age_days": 664,
-      "seconds": 451,
-      "tags": [
-       "বেগুনি রেসিপি",
-       "Beguni recipe",
-       "Iftar recipe",
-       "Ramadan special recipe",
-       "Beguni",
-       "বেগুনি"
-      ]
-     },
-     {
-      "title": "মুচমুচে বেগুনির ব্যাটার তৈরির কৌশল সহ রেসিপি | Secret of Perfect Crispy Beguni Recipe | Iftar Recipe",
-      "channel": "Recipes by Sheza's Mom",
-      "views": 1985461,
-      "subs": 1380000,
-      "ratio": 1.4,
-      "age_days": 2426,
-      "seconds": 251,
-      "tags": [
-       "beguni recipe in bangla",
-       "ইফতার রেসিপি",
-       "perfect beguni",
-       "মচমচে বেগুনী",
-       "beguni recipe",
-       "বেগুনি বানানোর রেসিপি"
-      ]
-     },
-     {
-      "title": "মুচমুচে বেগুনি বানানোর সবচেয়ে সহজ রেসিপি | বেগুনী |  Crispy Perfect Beguni Recipe |Lipi's Kitchen",
-      "channel": "Lipi's Kitchen",
-      "views": 1755598,
-      "subs": 921000,
-      "ratio": 1.9,
-      "age_days": 2532,
-      "seconds": 317,
-      "tags": [
-       "মুচমুচে বেগুনি বানানোর সহজ রেসিপি",
-       "বেগুনী",
-       "crispy perfect beguni recipe",
-       "cooking",
-       "beguni making recipes",
-       "Manha Recipes"
-      ]
-     },
-     {
-      "title": "বেগুনি দোকানের মতো মচমচে ও পারফেক্ট কি দিলে হবে জেনেনিন | Beguni Recipe In Bangla | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 1605900,
-      "subs": 3970000,
-      "ratio": 0.4,
-      "age_days": 639,
-      "seconds": 436,
-      "tags": [
-       "Beguni recipe",
-       "beguni recipe bangla",
-       "beguni making recipes",
-       "manha recipes",
-       "crispiest beguni recipes",
-       "brinjals chop telebhaja recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "begun bhaja recipe": {
-   "suggest": [
-    {
-     "phrase": "begun vaja recipe bangla",
-     "score": 6.0
+     "phrase": "kele kaise pakaaye",
+     "score": 3.83
     },
     {
-     "phrase": "begun bhaja",
-     "score": 5.55
+     "phrase": "kele ke fayde",
+     "score": 3.5
     },
     {
-     "phrase": "begun bhaja recipe bengali style",
-     "score": 2.5
-    },
-    {
-     "phrase": "begun bhaja recipe in hindi",
-     "score": 2.25
-    },
-    {
-     "phrase": "begun bhaja recipe with egg",
-     "score": 1.62
-    },
-    {
-     "phrase": "begun bhaja bengali recipe air fryer",
-     "score": 1.53
-    },
-    {
-     "phrase": "begun diye macher tel bhaja recipe",
-     "score": 1.48
-    },
-    {
-     "phrase": "begun bhaja recipe banglar rannaghor",
-     "score": 1.36
-    },
-    {
-     "phrase": "begun bhaja recipe dikhao",
-     "score": 1.2
-    },
-    {
-     "phrase": "begun bhaja recipe with dahi",
-     "score": 1.14
-    },
-    {
-     "phrase": "alu begun bhaja recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "begun bhaja bengali recipe in hindi",
-     "score": 1.0
-    },
-    {
-     "phrase": "crispy begun bhaja recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "gol begun bhaja recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "begun bhaja ki recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "lomba begun bhaja recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "much much begun bhaja recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "normal begun bhaja recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "recipe of begun bhaja",
-     "score": 1.0
-    },
-    {
-     "phrase": "palang begun bhaja recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "begun bhaja recipe bengali",
-     "score": 0.83
-    },
-    {
-     "phrase": "begun bhaja with suji recipe",
-     "score": 0.83
-    },
-    {
-     "phrase": "diksha patgiri begun bhaja recipe",
-     "score": 0.7
-    },
-    {
-     "phrase": "begun bhaja recipe bangladeshi",
-     "score": 0.5
-    },
-    {
-     "phrase": "aloo begun bhaja recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "begun bhapa doi recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "begun bhaja recipe in bengali",
-     "score": 0.5
-    },
-    {
-     "phrase": "khichuri begun bhaja recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "masala begun bhaja recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "begun bhaja new recipe",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 231,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 75,
-    "recurring_words": [
-     "recipe",
-     "begun",
-     "bhaja",
-     "eggplant",
-     "bengali",
-     "baingan",
-     "crispy",
-     "brinjal",
-     "make",
-     "fried"
-    ],
-    "common_tags": [
-     "begun bhaja recipe",
-     "begun bhaja",
-     "recipes",
-     "simple recipes",
-     "quick and easy recipes",
-     "begun bhaja bengali recipe",
-     "baingan bhaja",
-     "baingan fry recipe"
-    ],
-    "outliers": [
-     {
-      "title": "Crispy beguni recipe | Crispy baingan pakoda | Light and crispy eggplant fritters | Brinjal pakora",
-      "channel": "cooking heavenly",
-      "views": 209359,
-      "subs": 9510,
-      "ratio": 22.0,
-      "age_days": 1712,
-      "seconds": 181,
-      "tags": [
-       "beguni recipe",
-       "crispy beguni recipe",
-       "crispy baingan ke pakode",
-       "baigan pakoda",
-       "baingan pakoda",
-       "light and crispy beguni recipe"
-      ]
-     },
-     {
-      "title": "নামমাত্র তেলে মুচমুচে বেগুন ভাজা রেসিপি | Begun Bhaja Recipe |",
-      "channel": "Walida's Life",
-      "views": 188750,
-      "subs": 27700,
-      "ratio": 6.8,
-      "age_days": 761,
-      "seconds": 231,
-      "tags": [
-       "Walidas Life",
-       "begun bhaja recipe",
-       "begun bhaja bengali recipe",
-       "bengali begun bhaja recipe",
-       "begun bhaja",
-       "baingan bhaja recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Baingan Tawa Fry Recipe | How To Make Crispy Baingan Fry | MOTHER'S RECIPE | Begun Bhaja",
-      "channel": "Rajshri Food",
-      "views": 2809874,
-      "subs": 3390000,
-      "ratio": 0.8,
-      "age_days": 2031,
-      "seconds": 239,
-      "tags": [
-       "baingan tawa fry",
-       "brinjal fry recipe",
-       "fried eggplant recipe",
-       "begun bhaja recipe",
-       "brinjal tawa fry",
-       "baingan fry recipe"
-      ]
-     },
-     {
-      "title": "কম তেলে বাহারি স্বাদে বেগুন ভাজির টিপস| How to Make Bringal Fry | Begun Bhaja | Bengali Eggplant Fry",
-      "channel": "Recipes by Sheza's Mom",
-      "views": 1853384,
-      "subs": 1380000,
-      "ratio": 1.3,
-      "age_days": 2809,
-      "seconds": 322,
-      "tags": [
-       "begun bhaja recipe",
-       "begun bhaja bengali recipe",
-       "how to make begun bhaja",
-       "বেগুন ভাজা",
-       "begun fry",
-       "baingan fry recipe"
-      ]
-     },
-     {
-      "title": "Crispiest Beguni Recipe—Bengali batter-fried brinjals—chop telebhaja recipe",
-      "channel": "Bong Eats",
-      "views": 1574061,
-      "subs": 1650000,
-      "ratio": 1.0,
-      "age_days": 3060,
-      "seconds": 223,
-      "tags": [
-       "beguni biguni baguni beguni bananor",
-       "begun bhaja",
-       "begun or chop",
-       "beguni colour",
-       "beguni chop recipe",
-       "beguni baja"
-      ]
-     },
-     {
-      "title": "Begun Bhaja Recipe - Baingan Fry Recipe - Brinjal Tawa Fry  - Eggplant Fry",
-      "channel": "NishaMadhulika",
-      "views": 966818,
-      "subs": 15200000,
-      "ratio": 0.1,
-      "age_days": 3580,
-      "seconds": 269,
-      "tags": [
-       "tawa brinjal masala",
-       "Bengali begun bhaja recipe",
-       "Baigun Bhajja",
-       "venkaya vepudu recipe",
-       "Begun Bhaja Recipe",
-       "Baingan Fry/Bhaji/Vaji"
-      ]
-     },
-     {
-      "title": "Crispy Eggplant Fry Anyone Can Make",
-      "channel": "Banglar Rannaghor",
-      "views": 964477,
-      "subs": 1990000,
-      "ratio": 0.5,
-      "age_days": 1155,
-      "seconds": 184,
-      "tags": [
-       "recipes",
-       "simple recipes",
-       "quick and easy recipes"
-      ]
-     }
-    ]
-   }
-  },
-  "karola tito kombe kivabe": {
-   "suggest": [
-    {
-     "phrase": "karola recipe",
-     "score": 25.0
-    },
-    {
-     "phrase": "time kivabe thik korbo",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 1,
-    "median_seconds": 60,
-    "share_shorts": 1.0,
-    "share_questions": 1.0,
-    "median_title_chars": 75,
-    "recurring_words": [],
-    "common_tags": [],
-    "outliers": [],
-    "top_by_views": [
-     {
-      "title": "করলার রস খেলে কি ডায়াবেটিস কমে? Nutritionist Aysha Siddika | Shad o Shastho",
-      "channel": "MEGHNA TV",
-      "views": 33813,
-      "subs": 755000,
-      "ratio": 0.0,
-      "age_days": 1847,
-      "seconds": 60,
-      "tags": [
-       "aysha siddika",
-       "nutrition",
-       "bangla health tips",
-       "health video",
-       "health tips",
-       "nutrition facts"
-      ]
-     }
-    ]
-   }
-  },
-  "paneer shokto holey ki korbo": {
-   "suggest": [
-    {
-     "phrase": "ham hole ki koronio",
+     "phrase": "kele ka fayda",
      "score": 0.67
+    },
+    {
+     "phrase": "kele kaise pakaye",
+     "score": 0.5
     }
    ],
    "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 187,
-    "share_shorts": 0.07,
-    "share_questions": 0.47,
-    "median_title_chars": 83,
-    "recurring_words": [],
-    "common_tags": [],
-    "outliers": [
-     {
-      "title": "পানি ফোটানোর পাতিলের কড়া লালচে দাগ /আয়রন দূর করার উপায়। Panir patil poriskar। Useful Kitchen Tips",
-      "channel": "Fatema Mahmuda",
-      "views": 52003,
-      "subs": 6840,
-      "ratio": 7.6,
-      "age_days": 2031,
-      "seconds": 401,
-      "tags": [
-       "পানি ফোটানোর পাতিলের কড়া লালচে দাগ /আয়রন দূর করার উপায়",
-       "পানি ফোটানোর পাতিলের কড়া লালচে দাগ ও আয়রন দূর করার উপায়",
-       "পানি ফোটানোর পাতিল পরিষ্কার",
-       "পাতিলের লালচে দাগ দুর করার উপায়",
-       "পাতিলের আয়রন",
-       "আয়রন দূর করার উপায়"
-      ]
-     },
-     {
-      "title": "মাত্র ১০ টাকায় টবের শক্ত মাটি নরম করার সহজ উপায় | How to Soften Hard Soil in Pots",
-      "channel": "বিজ্ঞান AI কৃষি বাংলা ",
-      "views": 23134,
-      "subs": 7800,
-      "ratio": 3.0,
-      "age_days": 120,
-      "seconds": 387,
-      "tags": [
-       "বিজ্ঞান AI কৃষি বাংলা",
-       "AI কৃষি",
-       "টবের মাটি নরম করার উপায়",
-       "শক্ত মাটি নরম করার উপায়",
-       "মাটি নরম করার উপায়",
-       "টবের মাটির যত্ন"
-      ]
-     },
-     {
-      "title": "প্রাকৃতিক ভাবে কিভাবে পাতলা পায়খানা বন্ধ করা যায়? #AsktheDoctor",
-      "channel": "MediBuddy - Your Health Friend",
-      "views": 647884,
-      "subs": 239000,
-      "ratio": 2.7,
-      "age_days": 2647,
-      "seconds": 53,
-      "tags": [
-       "পাতলা পায়খানা",
-       "loose motion",
-       "পাতলা পায়খানার ঘরোয়া টোটকা",
-       "পাতলা পায়খানার ঔষধ",
-       "পাতলা পায়খানার চিকিৎসা",
-       "ঘন ঘন পায়খানা"
-      ]
-     },
-     {
-      "title": "নরম ও ফুলকো রুটি বানানো এবং সংরক্ষণ পদ্ধতি (সকল টিপস সহ) | Attar Ruti Recipe | Roti Recipe",
-      "channel": "My Cooking House",
-      "views": 2182130,
-      "subs": 1110000,
-      "ratio": 2.0,
-      "age_days": 1677,
-      "seconds": 572,
-      "tags": [
-       "রুটি রেসিপি",
-       "roti recipe",
-       "atar ruti bangla",
-       "আটার রুটি",
-       "Chapati recipe",
-       "ফুলকো রুটি"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "নরম ও ফুলকো রুটি বানানো এবং সংরক্ষণ পদ্ধতি (সকল টিপস সহ) | Attar Ruti Recipe | Roti Recipe",
-      "channel": "My Cooking House",
-      "views": 2182130,
-      "subs": 1110000,
-      "ratio": 2.0,
-      "age_days": 1677,
-      "seconds": 572,
-      "tags": [
-       "রুটি রেসিপি",
-       "roti recipe",
-       "atar ruti bangla",
-       "আটার রুটি",
-       "Chapati recipe",
-       "ফুলকো রুটি"
-      ]
-     },
-     {
-      "title": "শিশুর পাতলা পায়খানা হলে কি কি খাবার খাওয়া উচিত, কি কি খাবার খাওয়া উচিত না?",
-      "channel": "Kids and Mom",
-      "views": 2080621,
-      "subs": 1320000,
-      "ratio": 1.6,
-      "age_days": 1834,
-      "seconds": 137,
-      "tags": [
-       "Nutritionist Aysha Siddika",
-       "Kids and Mom",
-       "bangla health video",
-       "bangla health tips",
-       "Nutritionist",
-       "Aysha Siddika"
-      ]
-     },
-     {
-      "title": "প্রাকৃতিক ভাবে কিভাবে পাতলা পায়খানা বন্ধ করা যায়? #AsktheDoctor",
-      "channel": "MediBuddy - Your Health Friend",
-      "views": 647884,
-      "subs": 239000,
-      "ratio": 2.7,
-      "age_days": 2647,
-      "seconds": 53,
-      "tags": [
-       "পাতলা পায়খানা",
-       "loose motion",
-       "পাতলা পায়খানার ঘরোয়া টোটকা",
-       "পাতলা পায়খানার ঔষধ",
-       "পাতলা পায়খানার চিকিৎসা",
-       "ঘন ঘন পায়খানা"
-      ]
-     },
-     {
-      "title": "স্তনে দুধ জমে যাওয়া, ব্যথা, ফুলে যাওয়ার কারন?| স্তনে দুধ জমে ব্যথার প্রতিকার কি?|Breast Engorgement",
-      "channel": "Health Bangla Beauty",
-      "views": 293802,
-      "subs": 1010000,
-      "ratio": 0.3,
-      "age_days": 2120,
-      "seconds": 621,
-      "tags": [
-       "স্তনে দুধ জমে যাওয়া ব্যথা ফুলে যাওয়ার কারন?",
-       "স্তনে দুধ জমে ব্যথার প্রতিকার কি?",
-       "Breast Engorgement",
-       "Treatment of Breast Engorgement or Clogged Milk Duct",
-       "Health Bangla Beauty",
-       "স্তনে দুধ জমে গেলে কি করবেন?"
-      ]
-     },
-     {
-      "title": "স্তনে গোটা হলে কি করবেন? ডা.ফাতেমা আক্তার চৌধুরী চমন || Doctorbari",
-      "channel": "Gaousul Azam",
-      "views": 247374,
-      "subs": 156000,
-      "ratio": 1.6,
-      "age_days": 2277,
-      "seconds": 182,
-      "tags": [
-       "ডাক্তার বাড়ী - Doctor Bari",
-       "Medical help",
-       "daily health tips",
-       "bangal doctor",
-       "রোগের চিকিৎসা",
-       "ডক্টরের সেবা"
-      ]
-     }
-    ]
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
    }
   },
-  "kitchen tips bangla": {
+  "kitchen tips in hindi": {
    "suggest": [
     {
      "phrase": "kitchen tips",
-     "score": 9.08
+     "score": 11.12
     },
     {
-     "phrase": "kitchen tips and tricks bangla",
-     "score": 2.5
+     "phrase": "kitchen टिप्स",
+     "score": 8.29
     },
     {
-     "phrase": "kitchen tips in bangla",
+     "phrase": "kitchen tricks",
+     "score": 5.93
+    },
+    {
+     "phrase": "kitchen tips in hindi useful information",
+     "score": 4.5
+    },
+    {
+     "phrase": "kitchen tips and tricks in hindi",
+     "score": 2.2
+    },
+    {
+     "phrase": "kitchen deep cleaning tips in hindi",
+     "score": 1.67
+    },
+    {
+     "phrase": "kitchen cleaning tips and tricks in hindi",
+     "score": 1.48
+    },
+    {
+     "phrase": "kitchen cleaning tips in hindi",
+     "score": 1.33
+    },
+    {
+     "phrase": "kitchen tips and tricks",
+     "score": 1.28
+    },
+    {
+     "phrase": "kitchen tips shorts",
+     "score": 1.27
+    },
+    {
+     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
      "score": 1.0
     },
     {
-     "phrase": "kitchen cleaning tips and tricks bangla",
-     "score": 0.5
+     "phrase": "kitchen ke tips",
+     "score": 0.75
     },
     {
-     "phrase": "bangla tips",
-     "score": 0.2
+     "phrase": "new kitchen tips",
+     "score": 0.33
     },
     {
-     "phrase": "tips bengali",
-     "score": 0.2
+     "phrase": "kitchen vastu tips in hindi",
+     "score": 0.25
     }
    ],
    "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 750,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 98,
-    "recurring_words": [
-     "kitchen",
-     "tips",
-     "tricks",
-     "amazing",
-     "bengali"
-    ],
-    "common_tags": [
-     "kitchen tips",
-     "kitchen hacks",
-     "kitchen tips and tricks",
-     "tips",
-     "tricks",
-     "কিচেন টিপস",
-     "15 kitchen tips",
-     "amazing kitchen tips and tricks"
-    ],
-    "outliers": [
-     {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325270,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1206,
-      "seconds": 1166,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 120263,
-      "subs": 7750,
-      "ratio": 15.5,
-      "age_days": 1221,
-      "seconds": 1338,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "✨স্মার্ট গৃহিণীদের জন্য অসাধারণ ১২ টি কিচেন টিপস্ যা দেখলে আপনার উপকারে আসবেই😱Kitchen Tips & Tricks ",
-      "channel": "Faria's family vlog ",
-      "views": 61847,
-      "subs": 4200,
-      "ratio": 14.7,
-      "age_days": 216,
-      "seconds": 734,
-      "tags": []
-     },
-     {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526417,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2344,
-      "seconds": 841,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
-      ]
-     },
-     {
-      "title": "🤭সংসারের খরচ বাচাতে অসাধারণ ১০ টি কিচেন টিপস ||10 Smart Kitchen Tips||Easy Kitchen Hacks.",
-      "channel": "Mukta's Daily Vlog",
-      "views": 594278,
-      "subs": 49600,
-      "ratio": 12.0,
-      "age_days": 950,
-      "seconds": 750,
-      "tags": []
-     },
-     {
-      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
-      "channel": "Raiha Raisa Vlog ",
-      "views": 196529,
-      "subs": 16500,
-      "ratio": 11.9,
-      "age_days": 1946,
-      "seconds": 490,
-      "tags": [
-       "৫০ টি কিচেন টিপস",
-       "50 clever kitchen tips",
-       "kitchen tips for the home",
-       "50 kitchen tips",
-       "new kitchen tips",
-       "কিচেন টিপস"
-      ]
-     },
-     {
-      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 211807,
-      "subs": 19400,
-      "ratio": 10.9,
-      "age_days": 82,
-      "seconds": 1004,
-      "tags": []
-     },
-     {
-      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 138998,
-      "subs": 19400,
-      "ratio": 7.2,
-      "age_days": 490,
-      "seconds": 871,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526417,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2344,
-      "seconds": 841,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
-      ]
-     },
-     {
-      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
-      "channel": "MA MASI KITCHEN",
-      "views": 649953,
-      "subs": 422000,
-      "ratio": 1.5,
-      "age_days": 2220,
-      "seconds": 368,
-      "tags": [
-       "কিচেন টিপস",
-       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
-       "kitchen tips and tricks in Bengali",
-       "bengali kitchen tips",
-       "kitchen hacks",
-       "useful kitchen hacks in bengali"
-      ]
-     },
-     {
-      "title": "🤭সংসারের খরচ বাচাতে অসাধারণ ১০ টি কিচেন টিপস ||10 Smart Kitchen Tips||Easy Kitchen Hacks.",
-      "channel": "Mukta's Daily Vlog",
-      "views": 594278,
-      "subs": 49600,
-      "ratio": 12.0,
-      "age_days": 950,
-      "seconds": 750,
-      "tags": []
-     },
-     {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325270,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1206,
-      "seconds": 1166,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "রান্নাঘরের কাজ অনেকটাই সহজ করবে এই ১০টি কিচেন টিপস | 10 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Rondhon Porichoy",
-      "views": 303060,
-      "subs": 1060000,
-      "ratio": 0.3,
-      "age_days": 2000,
-      "seconds": 404,
-      "tags": [
-       "kitchen tips bangla",
-       "kitchen tips bengali",
-       "কিচেন টিপস বাংলা",
-       "সহজ কিচেন টিপস",
-       "rondhon porichoy"
-      ]
-     }
-    ]
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
    }
   }
  }
