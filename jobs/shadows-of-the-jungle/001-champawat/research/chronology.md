@@ -1,0 +1,16 @@
+# Chronology
+
+- **late 19th century**: Estimated 40,000 tigers in India [C20]
+- **c. 1895-1897**: The Champawat tigress is born [C1]
+- **late 1890s**: Attacks begin in Rupal, western Nepal [C2]
+- **undated, early 1900s**: Nepali Army beat drives her across the Sarda river [C3]
+- **early 1900s**: Territory around Champawat in Kumaon [C4]
+- **11 May 1907**: Fungar attack; Corbett follows the blood trail [C8]
+- **12 May 1907**: Beat of 298 men in the Champa gorge; the tigress is shot [C10]
+- **1936**: Hailey National Park, India's first national park [C19]
+- **1944**: Man-Eaters of Kumaon published [C14]
+- **1955-1956**: Park renamed Corbett National Park [C19]
+- **early 1970s**: Tiger numbers fall to about 1,827 [C20]
+- **1 April 1973**: Project Tiger launched [C20]
+- **2006**: National Tiger Conservation Authority formed [C20]
+- **2022**: India's tigers estimated at 3,167 to 3,682 [C21]
