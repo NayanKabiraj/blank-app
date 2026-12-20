@@ -5,8 +5,8 @@ with its amount and every step with a photo; a hack card has the hero picture, t
     python -m shorts.postcards spec.json out.jpg
 
 spec.json: {"kind": "recipe"|"hacks", "brand", "title_bn", "title_en", "chips": [..], "cover": "frame.jpg",
-            recipe: "ingredients": [[name, amount], ..], "steps": [text, ..], "step_photos": [frame, ..]
-            hacks:  "hacks": [[title, why], ..], "hack_photos": [frame, ..]}
+            recipe: "ingredients": [[name, amount], ..], "steps": [text, ..]
+            hacks:  "hacks": [[title, why], ..]}
 Frames are stills taken from the finished clips (ffmpeg -ss 3 -frames:v 1); text is shaped by Pillow's raqm layout with Noto Bengali fonts
 (Latin letters need DejaVu, the Bengali fonts have none). No image is committed (rule 41): cards are made in /tmp and uploaded from there.
 """
@@ -25,7 +25,7 @@ SANS = "/usr/share/fonts/truetype/noto/NotoSansBengali-Regular.ttf"
 SANS_B = "/usr/share/fonts/truetype/noto/NotoSansBengali-Bold.ttf"
 LATIN_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 BN = "০১২৩৪৫৬৭৮৯"
-HERO_H = 440
+HERO_H = 800
 
 
 def font(path: str, size: int) -> ImageFont.FreeTypeFont:
@@ -36,11 +36,12 @@ def bn_num(n: int) -> str:
     return "".join(BN[int(c)] for c in str(n))
 
 
-def cover_crop(path: str, w: int, h: int) -> Image.Image:
+def cover_crop(path: str, w: int, h: int, anchor: float = 0.5) -> Image.Image:
+    """Fill w x h from the picture; anchor 0 keeps the top, 1 the bottom (the dish usually sits low in the frame)."""
     im = Image.open(path).convert("RGB")
     s = max(w / im.width, h / im.height)
     im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
-    x, y = (im.width - w) // 2, (im.height - h) // 2
+    x, y = (im.width - w) // 2, int((im.height - h) * anchor)
     return im.crop((x, y, x + w, y + h))
 
 
@@ -73,26 +74,27 @@ def shadow(d: ImageDraw.ImageDraw, xy, text, f, fill, off=4, anchor="la"):
 
 
 def hero(spec: dict) -> Image.Image:
-    im = cover_crop(spec["cover"], W, HERO_H).convert("RGBA")
+    """The finished dish is the main picture: a big frame, the title across the top (a dark fade keeps the dish clear)."""
+    im = cover_crop(spec["cover"], W, HERO_H, spec.get("cover_anchor", 1.0)).convert("RGBA")
     g = Image.new("RGBA", im.size, (0, 0, 0, 0))
     gd = ImageDraw.Draw(g)
-    for y in range(HERO_H // 3, HERO_H):
-        gd.line((0, y, W, y), fill=(20, 8, 0, int(225 * (y - HERO_H // 3) / (HERO_H * 2 // 3))))
+    for y in range(0, 330):
+        gd.line((0, y, W, y), fill=(20, 8, 0, int(215 * (1 - y / 330))))
     im = Image.alpha_composite(im, g).convert("RGB")
     d = ImageDraw.Draw(im)
     pill = "রেসিপি" if spec["kind"] == "recipe" else "৫টি কৌশল"
-    pf = font(SERIF_B, 36)
-    pw = int(d.textlength(pill, font=pf)) + 60
-    d.rounded_rectangle((40, 36, 40 + pw, 104), 34, fill=TERRA)
-    d.text((40 + pw // 2, 70), pill, font=pf, fill="#FFFFFF", anchor="mm")
+    pf = font(SERIF_B, 34)
+    pw = int(d.textlength(pill, font=pf)) + 56
+    d.rounded_rectangle((40, 34, 40 + pw, 98), 32, fill=TERRA)
+    d.text((40 + pw // 2, 66), pill, font=pf, fill="#FFFFFF", anchor="mm")
     long = len(spec["title_bn"]) >= 16
-    f1, lh = (font(SERIF_B, 78), 100) if long else (font(SERIF_B, 100), 124)
-    lines = wrap(d, spec["title_bn"], f1, W - 100)
-    y = HERO_H - 70 - len(lines) * lh - 20
-    for line in lines:
+    f1, lh = (font(SERIF_B, 76), 96) if long else (font(SERIF_B, 96), 118)
+    y = 118
+    for line in wrap(d, spec["title_bn"], f1, W - 100):
         shadow(d, (48, y), line, f1, "#FFFFFF")
         y += lh
-    shadow(d, (52, y + 2), spec["title_en"].upper(), font(LATIN_B, 36), GOLD, off=3)
+    shadow(d, (52, y), spec["title_en"].upper(), font(LATIN_B, 34), GOLD, off=3)
+    d.rectangle((0, HERO_H - 6, W, HERO_H), fill=TERRA)
     return im
 
 
@@ -115,27 +117,24 @@ def chips_row(d: ImageDraw.ImageDraw, y: int, chips: list[str]) -> int:
     return y + 50
 
 
-def step_rows(im: Image.Image, d: ImageDraw.ImageDraw, y: int, rows, photos, row_h: int, tf, colour=INK) -> int:
+def step_rows(d: ImageDraw.ImageDraw, y: int, rows, row_h: int, tf, hack: bool = False) -> int:
+    """Text only (no small pictures): a number, then the step, or for a hack its title and its reason."""
     for k, text in enumerate(rows):
         yy = y + k * row_h
-        d.rounded_rectangle((44, yy, W - 44, yy + row_h - 12), 22, fill="#FFFAEE", outline="#E5C58A", width=2)
-        if k < len(photos):
-            ph = rounded(cover_crop(photos[k], 190, row_h - 34), 16)
-            im.paste(ph, (58, yy + 11), ph)
-        cx = 58 + 190 + 38
-        d.ellipse((cx - 26, yy + (row_h - 12) // 2 - 26, cx + 26, yy + (row_h - 12) // 2 + 26), fill=LEAF if colour == "hack" else TERRA)
-        d.text((cx, yy + (row_h - 12) // 2), bn_num(k + 1), font=font(SERIF_B, 32), fill="#FFFFFF", anchor="mm")
-        yield_text = text if isinstance(text, tuple) else (None, text)
-        title, body = yield_text
+        d.rounded_rectangle((44, yy, W - 44, yy + row_h - 10), 22, fill="#FFFAEE", outline="#E5C58A", width=2)
+        cy = yy + (row_h - 10) // 2
+        d.ellipse((66, cy - 28, 122, cy + 28), fill=LEAF if hack else TERRA)
+        d.text((94, cy), bn_num(k + 1), font=font(SERIF_B, 34), fill="#FFFFFF", anchor="mm")
+        title, body = text if isinstance(text, tuple) else (None, text)
+        width = W - 44 - 150 - 20
         lines = []
         if title:
-            lines += [(l, font(SANS_B, 32), TERRA) for l in wrap(d, title, font(SANS_B, 32), W - 44 - (cx + 44) - 16)[:2]]
-        lines += [(l, tf, INK) for l in wrap(d, body, tf, W - 44 - (cx + 44) - 16)[: (2 if title else 3)]]
-        h = sum(40 if f is tf else 42 for _, f, _ in lines)
-        ty = yy + (row_h - 12 - h) // 2
-        for line, f, c in lines:
-            d.text((cx + 44, ty), line, font=f, fill=c)
-            ty += 40 if f is tf else 42
+            lines += [(l, font(SANS_B, 33), TERRA, 44) for l in wrap(d, title, font(SANS_B, 33), width)[:2]]
+        lines += [(l, tf, INK, 40) for l in wrap(d, body, tf, width)[: (2 if title else 3)]]
+        ty = cy - sum(h for *_, h in lines) // 2
+        for line, f, c, h in lines:
+            d.text((150, ty), line, font=f, fill=c)
+            ty += h
     return y + len(rows) * row_h
 
 
@@ -144,9 +143,8 @@ def onepage(spec: dict) -> Image.Image:
     ing = spec.get("ingredients", [])
     n_rows = (len(ing) + 1) // 2
     rows = spec["steps"] if recipe else [tuple(h) for h in spec["hacks"]]
-    photos = spec.get("step_photos" if recipe else "hack_photos", [])
-    row_h = 120 if recipe else 150
-    chips_h = 80 + (62 if len(spec.get("chips", [])) > 3 else 0)
+    row_h = 92 if recipe else 124
+    chips_h = 90 + (62 if len(spec.get("chips", [])) > 4 else 0)
     H = HERO_H + chips_h + (74 + 28 + n_rows * 54 + 20 if recipe else 0) + 74 + 20 + len(rows) * row_h + 130
     im = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(im)
@@ -156,7 +154,7 @@ def onepage(spec: dict) -> Image.Image:
         d.line((0, j, W, j), fill="#F7E8C6", width=2)
     im.paste(hero(spec), (0, 0))
     d.rectangle((14, 14, W - 14, H - 14), outline=TERRA, width=6)
-    y = chips_row(d, HERO_H + 16, spec.get("chips", [])) + 28
+    y = chips_row(d, HERO_H + 22, spec.get("chips", [])) + 28
     if recipe:
         y = band(d, y, "উপকরণ", "Ingredients") + 20
         nf, af = font(SANS_B, 30), font(SANS, 28)
@@ -172,10 +170,10 @@ def onepage(spec: dict) -> Image.Image:
             d.text((x0 + (W - 88) // 2 - 24, cy), amt, font=af2, fill=TERRA, anchor="rm")
         y += n_rows * 54 + 28
         y = band(d, y, "ধাপে ধাপে", "Step by step") + 20
-        y = step_rows(im, d, y, rows, photos, row_h, font(SANS, 29))
+        y = step_rows(d, y, rows, row_h, font(SANS, 30))
     else:
         y = band(d, y, "৫টি কৌশল", "Why it works") + 20
-        y = step_rows(im, d, y, rows, photos, row_h, font(SANS, 29), colour="hack")
+        y = step_rows(d, y, rows, row_h, font(SANS, 30), hack=True)
     d.text((W // 2, H - 78), spec["brand"], font=font(SERIF_B, 36), fill=TERRA, anchor="mm")
     d.text((W // 2, H - 40), "ভালো লাগলে ছবিটা সেভ করে রাখুন", font=font(SANS, 22), fill="#8A5A2B", anchor="mm")
     return im
