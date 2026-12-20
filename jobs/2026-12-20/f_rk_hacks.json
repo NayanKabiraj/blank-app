@@ -1,0 +1,268 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "format": "fast",
+ "length": 70,
+ "short": "hacks",
+ "end_narration": "পাঁচটা কৌশল স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  },
+  {
+   "name": "TUKTUK",
+   "tag": "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  },
+  {
+   "name": "BABA",
+   "tag": "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+  }
+ ],
+ "title": "Rupkothar hacks - dal anda doodh kola dhonepata",
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles tastes a spoonful of yellow dal from a steel ladle and scrunches her face at the salt, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet beside her laughing with his hand over his mouth, a pot of dal on the clay chulha, a bunch of coriander, boiled eggs, a pot of milk and a bunch of bananas on a brass plate near them, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Salty dal, five fixes. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA scrunches her face and shakes her head, TUKTUK giggles. The camera pushes in a little as steam rises from the dal pot. One continuous action. Sound: a soft bubbling pot and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ডালে নুন বেশি? দুধ উথলে যায়? পাঁচটা কৌশলে ঠিক হবে!",
+   "seconds": 10,
+   "label": "Salty dal, five fixes",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles standing an unwashed bunch of fresh green coriander with its stems in a clear glass of water on a low wooden stool and slipping a loose cloth bag over the leaves, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet watching her with big eyes, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Hack one, coriander in a glass. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA stands the coriander in the glass and draws the loose bag over the leaves. TUKTUK leans in to watch. One continuous action. Sound: soft water and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "এক। ধনেপাতা না ধুয়ে ডাঁটাসুদ্ধ জলের গ্লাসে রাখুন, পাতায় আলগা থলি ঢাকুন। ডাঁটা জল টানে, পাতা তাজা থাকে।",
+   "seconds": 10,
+   "label": "Hack one, coriander in a glass",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles pouring hot water from a small brass jug into a steel pot of yellow dal and stirring with a wooden ladle, half a lemon on a plate beside the pot, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet watching from a stool a few steps away, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hack two, dilute the salty dal. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Hot water streams from the jug into the dal and the ladle stirs it thinner. The yellow dal turns gentler as TUKTUK watches. One continuous action. Sound: pouring water and a soft bubbling pot. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "দুই। ডালে নুন বেশি হলে আলু নয়, গরম জল মিশিয়ে ডাল পাতলা করুন। নুন একই থাকে, কিন্তু কম লাগে।",
+   "seconds": 10,
+   "label": "Hack two, dilute the salty dal",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles's hand with white-and-red shakha-pola bangles lowering a white egg with a steel ladle into a pot of boiling water, a bowl of cold water ready beside the pot, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hack three, eggs into boiling water. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The ladle lowers the egg slowly into the rolling water. Bubbles rise around the egg. One continuous action. Sound: a rolling boil and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "তিন। ডিম ফুটন্ত জলে আস্তে ছাড়ুন, এগারো মিনিট পর ঠান্ডা জলে দিন। খোসা সহজে ওঠে।",
+   "seconds": 10,
+   "label": "Hack three, eggs into boiling water",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, a steel pot of milk on the clay chulha with a long wooden spoon laid across its rim and white foam rising to the spoon, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles standing close beside it watching with a small smile, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting safely a few steps away on a low stool, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Hack four, wooden spoon over the milk. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The milk foam rises, touches the wooden spoon and the bubbles pop back down. MAA keeps her eyes on the pot. One continuous action. Sound: milk bubbling softly and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "চার। দুধ ফোটানোর সময় হাঁড়ির মুখে কাঠের হাতা আড়াআড়ি রাখুন। বুদবুদ ফাটে, তবে অল্পক্ষণ, তাই আঁচ কম রাখুন।",
+   "seconds": 10,
+   "label": "Hack four, wooden spoon over the milk",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition, over MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles's shoulder as she wraps a small piece of clear plastic film tightly around the top of a banana stem on a bunch of separated yellow bananas, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet beside her pressing a second stem with a smile, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Hack five, wrap the banana stems. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The clear film is wound tightly around the stem and pressed smooth. TUKTUK copies her and grins. One continuous action. Sound: a soft crinkle of film and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "পাঁচ। কলা আলাদা করে প্রতিটা বোঁটায় প্লাস্টিক মুড়ুন। পাকা ধীর হয়, পুরো থামে না।",
+   "seconds": 10,
+   "label": "Hack five, wrap the banana stems",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Low-angle shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet and BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi sitting together on a woven mat with a brass plate of gentle yellow dal, halved boiled eggs, a glass of warm milk and ripe bananas, a glass holding fresh coriander beside them, golden evening light, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — The family meal. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The family laughs together and steam curls up from the dal. BABA raises his glass of milk. One continuous action. Sound: a soft breeze and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আজ কোন কৌশলটা কাজে লাগবে? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "The family meal"
+  }
+ ],
+ "segments": [
+  {
+   "narration": "ডালে নুন বেশি? দুধ উথলে যায়? পাঁচটা কৌশলে ঠিক হবে!",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "এক। ধনেপাতা না ধুয়ে ডাঁটাসুদ্ধ জলের গ্লাসে রাখুন, পাতায় আলগা থলি ঢাকুন। ডাঁটা জল টানে, পাতা তাজা থাকে।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "দুই। ডালে নুন বেশি হলে আলু নয়, গরম জল মিশিয়ে ডাল পাতলা করুন। নুন একই থাকে, কিন্তু কম লাগে।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "তিন। ডিম ফুটন্ত জলে আস্তে ছাড়ুন, এগারো মিনিট পর ঠান্ডা জলে দিন। খোসা সহজে ওঠে।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১১ মিনিট / 11 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "চার। দুধ ফোটানোর সময় হাঁড়ির মুখে কাঠের হাতা আড়াআড়ি রাখুন। বুদবুদ ফাটে, তবে অল্পক্ষণ, তাই আঁচ কম রাখুন।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "পাঁচ। কলা আলাদা করে প্রতিটা বোঁটায় প্লাস্টিক মুড়ুন। পাকা ধীর হয়, পুরো থামে না।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "আজ কোন কৌশলটা কাজে লাগবে? কমেন্টে লিখুন।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "hook": {
+  "text": "ডালে নুন বেশি হলে?",
+  "label": "জেনে রাখুন",
+  "banner": "5 Smart Kitchen Hacks"
+ },
+ "card": {
+  "title": "রান্নাঘরের ৫টি কৌশল",
+  "ingredients_head": "কৌশল",
+  "ingredients": [
+   "ধনেপাতা ডাঁটাসুদ্ধ জলের গ্লাসে",
+   "বেশি নুনের ডালে গরম জল",
+   "ফুটন্ত জলে ডিম, তারপর ঠান্ডা জল",
+   "দুধের হাঁড়িতে কাঠের হাতা",
+   "কলার বোঁটায় প্লাস্টিক মোড়া"
+  ],
+  "steps_head": "কেন কাজ করে",
+  "steps": [
+   "১. ডাঁটা জল টানে, পাতা বেশিদিন তাজা",
+   "২. জল মিশলে নুন কম লাগে, আলু নুন টানে না",
+   "৩. হঠাৎ গরমে খোসা কম আটকায়",
+   "৪. বুদবুদ ফাটে, তবে অল্পক্ষণ: আঁচ কম রাখুন",
+   "৫. এথিলিন গ্যাস কমে, পাকা ধীর হয়"
+  ]
+ },
+ "context": [
+  "kitchen tips bangla",
+  "dal e nun beshi hole ki korbo",
+  "dim sheddho khosa chharano",
+  "dudh uthle jay keno",
+  "kola taratari pake keno",
+  "dhonepata taja rakhar upay",
+  "rannaghor tips",
+  "kitchen hacks bengali"
+ ],
+ "upload": {
+  "title": "ডালে নুন বেশি হলে কী করবেন | 5 Kitchen Hacks",
+  "description": "রান্নাঘরের পাঁচটা কৌশল, কারণ সহ:\n১. ধনেপাতা না ধুয়ে ডাঁটাসুদ্ধ জলের গ্লাসে রাখুন, পাতায় আলগা থলি ঢাকুন।\n২. ডালে নুন বেশি হলে গরম জল মিশিয়ে পাতলা করুন, আলু নুন টানে না।\n৩. ডিম ফুটন্ত জলে আস্তে ছেড়ে প্রায় ১১ মিনিট পর ঠান্ডা জলে দিন।\n৪. দুধের হাঁড়ির মুখে কাঠের হাতা আড়াআড়ি রাখুন, তবে আঁচ কম রাখুন।\n৫. কলা আলাদা করে বোঁটায় প্লাস্টিক মুড়ুন, পাকা ধীর হয়।\nকোন কৌশলটা আপনার কাজে লাগল? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #kitchentipsbangla #kitchenhacks #dal",
+  "tags": [
+   "kitchen tips bangla",
+   "kitchen tips and tricks bangla",
+   "kitchen tips in bangla",
+   "bengali kitchen tips",
+   "dal e nun beshi hole ki korbo",
+   "cooking tips bangla",
+   "kitchen hacks",
+   "rannaghor tips"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#kitchentipsbangla",
+   "#kitchenhacks",
+   "#dal"
+  ]
+ },
+ "notes": "Rupkothar 5-hack Short, 20 Dec 2026, family style. Same as Hindi 20 Dec 2026 (dal, anda, doodh, kela, dhaniya). Hacks and statuses, all PARTIALLY VERIFIED from search-result summaries on 20 Dec 2026, no page opened: 1 coriander stems in a glass of water with a loose bag over the leaves (Food Network, MasterClass, Fine Gardening trial, A Couple Cooks; shelf-life figures vary); 2 salty dal: the potato does not remove salt, dilute with water, acid or dairy only mask a little (Tasting Table, Fine Dining Lovers, MasterClass); 3 boiled eggs: lower into boiling water for easier peeling, about 11 minutes then cold water (Tasting Table; Serious Eats via Food52 and others; America's Test Kitchen prefers steaming); 4 wooden spoon across the milk pot: buys a little time, then heats up, so keep the flame low (Central Queensland University, ScienceAlert, The Takeout); 5 banana stems wrapped in film: slows ripening a little, never stops it, day counts are anecdotal (Chowhound, The Takeout, Tasting Table). Safety: an adult handles boiling water, milk and the flame; the child is kept away. Channel check, Learning applied, Gap, Growth, Viral lines: see the Hindi job notes."
+}

@@ -1,0 +1,518 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  },
+  {
+   "name": "TUKTUK",
+   "tag": "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  },
+  {
+   "name": "BABA",
+   "tag": "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+  }
+ ],
+ "format": "fast",
+ "title": "Rupkothar recipe - cholar dal (family style)",
+ "length": 100,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles ladles hot golden cholar dal with pale coconut pieces into a brass bowl beside a plate of puffed luchi, steam curling up, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet beside her reaching up with a delighted smile, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — The finished cholar dal. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA ladles the golden cholar dal into the brass bowl. TUKTUK leans in with a happy gasp and steam curls up. One continuous action. Sound: a soft ladle and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম গরম ছোলার ডাল, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "seconds": 10,
+   "label": "The finished cholar dal",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles's hands, in white-and-red shakha-pola bangles and the red-bordered white saree, setting on a banana leaf a steel bowl of one cup of chana dal, a small bowl of yellow turmeric, a small bowl of salt and a steel jug of water on the swept earth floor, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Ingredients, dal and water. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The hands slide the last bowl of chana dal into place on the banana leaf. The bowls settle on the leaf. One continuous action. Sound: soft clinks and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "উপকরণ: এক কাপ ছোলার ডাল, আধ চা-চামচ হলুদ, নুন আর তিন কাপ জল।",
+   "seconds": 10,
+   "label": "Ingredients, dal and water",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles sits by the banana leaf and sets small brass bowls of ghee, coconut pieces, sugar, cumin seeds, ginger paste, a bay leaf and a dried red chilli beside the chana dal, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet peeking over the leaf at them with curious eyes, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — More ingredients. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA sets the small bowls and the bay leaf and chilli in place. TUKTUK leans closer with wide eyes. One continuous action. Sound: soft clinks and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আরও লাগবে ঘি, নারকেল কুচি, চিনি, তেজপাতা, শুকনো লঙ্কা, জিরে আর আদাবাটা।",
+   "seconds": 10,
+   "label": "More ingredients",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles kneels and rinses chana dal in a steel bowl under a thin stream of water and covers it with water to soak, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet kneeling opposite her with his chin on his hands, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Step one, soak the dal. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA pours water over the dal and sets the bowl aside to soak. TUKTUK watches the water cover the dal. One continuous action. Sound: running water and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ এক। ডাল ধুয়ে এক ঘণ্টা জলে ভিজিয়ে রাখুন।",
+   "seconds": 10,
+   "label": "Step one, soak the dal",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles skims pale foam with a steel spoon from a pot of soaked chana dal simmering with turmeric, salt and water on the clay chulha, the water yellow and the dal softening, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Step two, boil the dal. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The pot simmers gently and the spoon lifts the foam from the yellow water. MAA smiles at the soft bubbles. One continuous action. Sound: a gentle simmer and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ দুই। ভেজানো ডাল হলুদ, নুন আর জলে নরম হওয়া পর্যন্ত ফোটান।",
+   "seconds": 10,
+   "label": "Step two, boil the dal",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles frying pale coconut pieces in ghee in a small black kadai on the clay chulha until they turn golden, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting safely a few steps away on a low wooden stool, BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi reading a newspaper near the cottage door, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Step three, fry the coconut. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The coconut pieces sizzle in the ghee and turn golden. The newspaper rustles and the coconut browns. One continuous action. Sound: a gentle sizzle and a crackling fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ তিন। কড়াইয়ে ঘিয়ে নারকেল কুচি সোনালি করে ভেজে তুলে রাখুন।",
+   "seconds": 10,
+   "label": "Step three, fry the coconut",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition, over MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles's shoulder as she drops a bay leaf, a dried red chilli and cumin seeds into hot ghee in the small kadai and stirs in ginger paste, the spices sizzling, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet watching from a stool a few steps away, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Step four, the tempering. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The bay leaf, chilli and cumin sizzle in the ghee and the ginger paste is stirred in. Fragrant steam curls up. One continuous action. Sound: a bright sizzle and a crackling fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ চার। ওই ঘিয়ে তেজপাতা, শুকনো লঙ্কা, জিরে আর আদাবাটা ফোড়ন দিন।",
+   "seconds": 10,
+   "label": "Step four, the tempering",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, sizzling tempering of ghee, bay leaf, cumin and red chilli being poured from the small kadai held in MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles's hand with white-and-red shakha-pola bangles into a pot of simmering yellow dal, a spoon of sugar and the golden coconut pieces beside the pot, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Step five, combine and simmer. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The sizzling tempering is poured into the dal and the sugar and coconut are stirred in. The dal bubbles gently around the spoon. One continuous action. Sound: a loud sizzle then a gentle simmer. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ পাঁচ। ফোড়ন ডালে ঢেলে চিনি আর নারকেল মিশিয়ে কয়েক মিনিট ফোটান।",
+   "seconds": 10,
+   "label": "Step five, combine and simmer",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles ladles golden cholar dal into a brass bowl and spoons a small drop of ghee on top, steam rising, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet waiting beside her with an eager smile, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — Step six, ladle and ghee. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The ladle fills the bowl and a drop of ghee melts on top. The steam rises and TUKTUK licks his lips. One continuous action. Sound: a soft ladle and a quiet breeze. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ ছয়। বাটিতে গরম ডাল ঢেলে ওপরে একটু ঘি দিন।",
+   "seconds": 10,
+   "label": "Step six, ladle and ghee",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Low-angle shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles sets a brass bowl of cholar dal and a plate of luchi on a low wooden stool, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet and BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi sitting happily beside her, BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi holding his newspaper down, golden evening light, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Serve with the family. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The bowl is set down, the family smiles and the steam curls up. BABA tears a luchi. One continuous action. Sound: a soft breeze and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম গরম ছোলার ডাল। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "Serve with the family"
+  }
+ ],
+ "context": [
+  "cholar dal",
+  "cholar dal recipe",
+  "cholar dal bengali",
+  "bengali cholar dal with coconut",
+  "cholar dal for luchi",
+  "how to make cholar dal",
+  "bengali dal recipe",
+  "cholar dal bangla"
+ ],
+ "segments": [
+  {
+   "narration": "গরম গরম ছোলার ডাল, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "উপকরণ: এক কাপ ছোলার ডাল, আধ চা-চামচ হলুদ, নুন আর তিন কাপ জল।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ কাপ ছোলার ডাল / 1 cup chana dal",
+     "at": 0.3,
+     "dur": 1.4
+    },
+    {
+     "text": "½ চা-চামচ হলুদ / ½ tsp turmeric",
+     "at": 1.8,
+     "dur": 1.4
+    },
+    {
+     "text": "৩ কাপ জল / 3 cups water",
+     "at": 3.3,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "narration": "আরও লাগবে ঘি, নারকেল কুচি, চিনি, তেজপাতা, শুকনো লঙ্কা, জিরে আর আদাবাটা।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ টেবিল চামচ ঘি / 1 tbsp ghee",
+     "at": 0.3,
+     "dur": 1.1
+    },
+    {
+     "text": "২ টেবিল চামচ নারকেল কুচি / 2 tbsp coconut",
+     "at": 1.5,
+     "dur": 1.1
+    },
+    {
+     "text": "১ চা-চামচ চিনি / 1 tsp sugar",
+     "at": 2.8,
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ এক। ডাল ধুয়ে এক ঘণ্টা জলে ভিজিয়ে রাখুন।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ ঘণ্টা / 1 hour",
+     "at": 0.6,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ দুই। ভেজানো ডাল হলুদ, নুন আর জলে নরম হওয়া পর্যন্ত ফোটান।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৩০-৪০ মিনিট / 30-40 min",
+     "at": 0.6,
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ তিন। কড়াইয়ে ঘিয়ে নারকেল কুচি সোনালি করে ভেজে তুলে রাখুন।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১-২ মিনিট / 1-2 min",
+     "at": 0.6,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ চার। ওই ঘিয়ে তেজপাতা, শুকনো লঙ্কা, জিরে আর আদাবাটা ফোড়ন দিন।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "ধাপ পাঁচ। ফোড়ন ডালে ঢেলে চিনি আর নারকেল মিশিয়ে কয়েক মিনিট ফোটান।",
+   "cuts": [
+    {
+     "clip": 8,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 8,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "২-৫ মিনিট / 2-5 min",
+     "at": 0.6,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ ছয়। বাটিতে গরম ডাল ঢেলে ওপরে একটু ঘি দিন।",
+   "cuts": [
+    {
+     "clip": 9,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 9,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "গরম গরম ছোলার ডাল। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "cuts": [
+    {
+     "clip": 10,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 10,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "recipe": {
+  "title": "Cholar dal (Bengali chana dal with coconut)",
+  "description": "Chana dal soaked and boiled soft, finished with a ghee tempering of bay leaf, cumin, dried red chilli and ginger, golden coconut pieces and a little sugar; served hot with luchi.",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 70,
+  "cook_min": 50,
+  "ingredients": [
+   {
+    "name": "chana dal",
+    "qty": 1,
+    "unit": "cup",
+    "note": "about 200 g, soaked 1 hour"
+   },
+   {
+    "name": "turmeric",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "salt",
+    "qty": 1,
+    "unit": "to taste"
+   },
+   {
+    "name": "water",
+    "qty": 3,
+    "unit": "cup",
+    "note": "an estimate; add a little more if the dal is not yet soft"
+   },
+   {
+    "name": "ghee",
+    "qty": 1,
+    "unit": "tbsp",
+    "note": "sources use 1 tsp to 3 tbsp"
+   },
+   {
+    "name": "coconut pieces",
+    "qty": 2,
+    "unit": "tbsp",
+    "note": "thin pieces of fresh coconut"
+   },
+   {
+    "name": "sugar",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "bay leaf",
+    "qty": 1,
+    "unit": "piece"
+   },
+   {
+    "name": "dried red chilli",
+    "qty": 1,
+    "unit": "piece"
+   },
+   {
+    "name": "cumin seeds",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "ginger paste",
+    "qty": 0.5,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Rinse the chana dal and soak it in water for 1 hour.",
+    "heat": "none",
+    "minutes": 60,
+    "ingredients": [
+     "chana dal",
+     "water"
+    ]
+   },
+   {
+    "text": "Boil the soaked dal with the turmeric, salt and 3 cups of water on a gentle simmer, skimming the foam, until soft.",
+    "heat": "medium",
+    "minutes": 40,
+    "ingredients": [
+     "turmeric",
+     "salt",
+     "water"
+    ]
+   },
+   {
+    "text": "Fry the coconut pieces in the ghee until golden and set them aside.",
+    "heat": "medium",
+    "minutes": 2,
+    "ingredients": [
+     "ghee",
+     "coconut pieces"
+    ]
+   },
+   {
+    "text": "In the same ghee sizzle the bay leaf, dried red chilli and cumin, then stir in the ginger paste.",
+    "heat": "medium",
+    "minutes": 1,
+    "ingredients": [
+     "bay leaf",
+     "dried red chilli",
+     "cumin seeds",
+     "ginger paste"
+    ]
+   },
+   {
+    "text": "Pour the tempering into the dal, add the sugar and the coconut, and simmer a few minutes.",
+    "heat": "medium",
+    "minutes": 5,
+    "ingredients": [
+     "sugar"
+    ]
+   },
+   {
+    "text": "Ladle into bowls and add a little ghee on top; serve hot.",
+    "heat": "none",
+    "minutes": 1,
+    "ingredients": []
+   }
+  ],
+  "serving": "Serve hot with luchi or rice.",
+  "storage": "Keeps 1 day in the fridge; reheat gently with a splash of water.",
+  "safety": {
+   "note": "Hot ghee and a simmering pot: an adult cooks, the child stays a few steps away, and the tempering is poured in carefully because it spits."
+  }
+ },
+ "end_narration": "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "গরম গরম ছোলার ডাল!",
+  "label": "ডাল-লুচি",
+  "banner": "Cholar Dal"
+ },
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "card": {
+  "title": "ছোলার ডাল (৪ জনের জন্য)",
+  "ingredients": [
+   "ছোলার ডাল ১ কাপ",
+   "হলুদ আধ চা-চামচ, নুন স্বাদমতো",
+   "জল ৩ কাপ",
+   "ঘি ১ টেবিল চামচ",
+   "নারকেল কুচি ২ টেবিল চামচ, চিনি ১ চা-চামচ",
+   "তেজপাতা, শুকনো লঙ্কা, জিরে, আদাবাটা"
+  ],
+  "steps": [
+   "১. ডাল ধুয়ে এক ঘণ্টা ভিজিয়ে রাখুন।",
+   "২. হলুদ, নুন আর জলে নরম করে ফোটান।",
+   "৩. ঘিয়ে নারকেল কুচি সোনালি করে ভাজুন।",
+   "৪. ওই ঘিয়ে তেজপাতা, লঙ্কা, জিরে, আদাবাটা ফোড়ন দিন।",
+   "৫. ফোড়ন ঢেলে চিনি, নারকেল মিশিয়ে ফোটান।",
+   "৬. বাটিতে ঢেলে ওপরে একটু ঘি দিন।"
+  ]
+ },
+ "upload": {
+  "title": "ঘি-গন্ধী ছোলার ডাল রেসিপি | Cholar Dal Recipe",
+  "description": "ঘরে ছোলার ডাল, ধাপে ধাপে, মাপ সহ (৪ জনের জন্য):\nউপকরণ: ছোলার ডাল ১ কাপ, হলুদ আধ চা-চামচ, নুন, জল ৩ কাপ, ঘি ১ টেবিল চামচ, নারকেল কুচি ২ টেবিল চামচ, চিনি ১ চা-চামচ, তেজপাতা, শুকনো লঙ্কা, জিরে, আদাবাটা।\nগরম গরম লুচির সঙ্গে পরিবেশন করুন। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #cholardal #bengalirecipe #luchi",
+  "tags": [
+   "cholar dal",
+   "cholar dal recipe",
+   "cholar dal bengali",
+   "how to make cholar dal",
+   "bengali cholar dal with coconut",
+   "cholar dal for luchi",
+   "bengali dal recipe",
+   "cholar dal bangla"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#cholardal",
+   "#bengalirecipe",
+   "#luchi"
+  ]
+ },
+ "notes": "Cholar dal (Bengali chana dal with coconut), a NEW Bengali recipe 20 Dec 2026 (made so far: kochuri, patishapta, aloo phulkopir dalna, bhoger khichuri, aloo posto, nolen gurer payesh, mishti doi, beguni). Quantities: 1 cup chana dal (about 200 g), 1/2 tsp turmeric, 3 cups water (ESTIMATE), 1 tbsp ghee (sources range from 1 tsp to 3 tbsp), 2 tbsp coconut pieces (sources range 2 tbsp to 1/2 cup), 1 tsp sugar, 1 bay leaf, 1 dried red chilli, 1/2 tsp cumin, 1/2 tsp ginger paste, serves 4: PARTIALLY VERIFIED from search-result summaries on 20 Dec 2026 (Veg Recipes of India, Bongeats, Maunika Gowardhan, Whisk Affair, Archana's Kitchen, Food52, Holy Cow Vegan); no page could be opened (the hosts are blocked in this session) so the exact quantities are a midpoint of the ranges the sources give. Timings are estimates: soaking 1 hour (Archana's Kitchen), boiling about 30-40 minutes after soaking (sources vary from 10-15 minutes to 45 minutes; a pressure cooker is faster); the sources agree the dal should end thick, not soupy. Safety: hot ghee and a spitting tempering, an adult cooks, the child stays away from the flame. Channel check, Learning applied, Gap, Growth, Viral: see the Hindi job notes."
+}
