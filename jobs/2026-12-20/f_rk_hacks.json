@@ -45,7 +45,7 @@
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles standing an unwashed bunch of fresh green coriander with its stems in a clear glass of water on a low wooden stool and slipping a loose cloth bag over the leaves, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet watching her with big eyes, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
    "video_prompt": "S02 — Hack one, coriander in a glass. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA stands the coriander in the glass and draws the loose bag over the leaves. TUKTUK leans in to watch. One continuous action. Sound: soft water and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
-   "narration": "এক। ধনেপাতা না ধুয়ে ডাঁটাসুদ্ধ জলের গ্লাসে রাখুন, পাতায় আলগা থলি ঢাকুন। ডাঁটা জল টানে, পাতা তাজা থাকে।",
+   "narration": "এক। ধনেপাতা না ধুয়ে ডাঁটাসুদ্ধ জলের গ্লাসে রাখুন, পাতায় আলগা থলি ঢাকুন। পাতা তাজা থাকে।",
    "seconds": 10,
    "label": "Hack one, coriander in a glass",
    "transition": "fade"
@@ -53,7 +53,7 @@
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles pouring hot water from a small brass jug into a steel pot of yellow dal and stirring with a wooden ladle, half a lemon on a plate beside the pot, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet watching from a stool a few steps away, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
    "video_prompt": "S03 — Hack two, dilute the salty dal. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Hot water streams from the jug into the dal and the ladle stirs it thinner. The yellow dal turns gentler as TUKTUK watches. One continuous action. Sound: pouring water and a soft bubbling pot. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
-   "narration": "দুই। ডালে নুন বেশি হলে আলু নয়, গরম জল মিশিয়ে ডাল পাতলা করুন। নুন একই থাকে, কিন্তু কম লাগে।",
+   "narration": "দুই। ডালে নুন বেশি হলে আলু নয়, গরম জল মিশিয়ে ডাল পাতলা করুন। নুন কম লাগে।",
    "seconds": 10,
    "label": "Hack two, dilute the salty dal",
    "transition": "dissolve"
@@ -69,7 +69,7 @@
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, a steel pot of milk on the clay chulha with a long wooden spoon laid across its rim and white foam rising to the spoon, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles standing close beside it watching with a small smile, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting safely a few steps away on a low stool, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
    "video_prompt": "S05 — Hack four, wooden spoon over the milk. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The milk foam rises, touches the wooden spoon and the bubbles pop back down. MAA keeps her eyes on the pot. One continuous action. Sound: milk bubbling softly and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
-   "narration": "চার। দুধ ফোটানোর সময় হাঁড়ির মুখে কাঠের হাতা আড়াআড়ি রাখুন। বুদবুদ ফাটে, তবে অল্পক্ষণ, তাই আঁচ কম রাখুন।",
+   "narration": "চার। দুধের হাঁড়ির মুখে কাঠের হাতা আড়াআড়ি রাখুন, বুদবুদ ফাটে। তবে অল্পক্ষণ, আঁচ কম রাখুন।",
    "seconds": 10,
    "label": "Hack four, wooden spoon over the milk",
    "transition": "dissolve"
@@ -108,7 +108,7 @@
    "measure": []
   },
   {
-   "narration": "এক। ধনেপাতা না ধুয়ে ডাঁটাসুদ্ধ জলের গ্লাসে রাখুন, পাতায় আলগা থলি ঢাকুন। ডাঁটা জল টানে, পাতা তাজা থাকে।",
+   "narration": "এক। ধনেপাতা না ধুয়ে ডাঁটাসুদ্ধ জলের গ্লাসে রাখুন, পাতায় আলগা থলি ঢাকুন। পাতা তাজা থাকে।",
    "cuts": [
     {
      "clip": 2,
@@ -124,7 +124,7 @@
    "measure": []
   },
   {
-   "narration": "দুই। ডালে নুন বেশি হলে আলু নয়, গরম জল মিশিয়ে ডাল পাতলা করুন। নুন একই থাকে, কিন্তু কম লাগে।",
+   "narration": "দুই। ডালে নুন বেশি হলে আলু নয়, গরম জল মিশিয়ে ডাল পাতলা করুন। নুন কম লাগে।",
    "cuts": [
     {
      "clip": 3,
@@ -162,7 +162,7 @@
    ]
   },
   {
-   "narration": "চার। দুধ ফোটানোর সময় হাঁড়ির মুখে কাঠের হাতা আড়াআড়ি রাখুন। বুদবুদ ফাটে, তবে অল্পক্ষণ, তাই আঁচ কম রাখুন।",
+   "narration": "চার। দুধের হাঁড়ির মুখে কাঠের হাতা আড়াআড়ি রাখুন, বুদবুদ ফাটে। তবে অল্পক্ষণ, আঁচ কম রাখুন।",
    "cuts": [
     {
      "clip": 5,
