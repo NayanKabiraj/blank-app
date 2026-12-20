@@ -1,0 +1,134 @@
+{
+ "title": "Shadows of the Jungle sample",
+ "kind": "documentary",
+ "channel": "main",
+ "clips_only": true,
+ "outro": false,
+ "ratio": "16:9",
+ "language": "hi",
+ "domain": "History",
+ "topic": "The Champawat man-eater (Man-Eaters of Kumaon, Jim Corbett, 1944)",
+ "length": 120,
+ "style": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest.",
+ "ambient": true,
+ "music": false,
+ "research": {
+  "lesson": "The Champawat tigress, a Bengal tiger credited with an estimated 436 human deaths (a disputed figure) in Nepal and Kumaon, was shot by Jim Corbett on 12 May 1907 after a beat of 298 men.",
+  "claims": [
+   {
+    "claim": "Bengal tigress, born c. 1895-1897; attacks began in Rupal, western Nepal in the late 1890s",
+    "status": "PARTIALLY VERIFIED",
+    "source": "Wikipedia: Champawat Tiger"
+   },
+   {
+    "claim": "Driven across the Sarda river into Kumaon by a Nepali Army beat; territory around Champawat; up to about 32 km a night",
+    "status": "PARTIALLY VERIFIED",
+    "source": "Wikipedia: Champawat Tiger"
+   },
+   {
+    "claim": "Estimated 436 deaths (Guinness Book of Records 1997); another page calls about 200 in Nepal an allegation",
+    "status": "DISPUTED",
+    "source": "Wikipedia: Champawat Tiger; Jim Corbett"
+   },
+   {
+    "claim": "11 May 1907 Fungar attack; 12 May 1907 beat of 298 men; shot by Corbett; broken canines on the right side; age 10-12",
+    "status": "PARTIALLY VERIFIED",
+    "source": "Wikipedia: Champawat Tiger"
+   },
+   {
+    "claim": "Man-Eaters of Kumaon, first published 1944, first story is Champawat Man-eater",
+    "status": "PARTIALLY VERIFIED",
+    "source": "Wikipedia: Man-Eaters of Kumaon"
+   }
+  ]
+ },
+ "notes": "Sample, 20 Dec 2026, Shadows of the Jungle. Wikipedia only (3 pages, the Corbett page partly via summary); the tiger's look is a labelled reconstruction; victims' ages and the 16 vs 17 year dispute left out.",
+ "upload": {
+  "title": "Champawat Man-Eater sample",
+  "description": "Sample.",
+  "tags": [
+   "champawat tiger",
+   "jim corbett",
+   "man eaters of kumaon",
+   "tiger documentary",
+   "kumaon history"
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Wide shot of a dense sal forest in the Kumaon foothills at night under thick mist, tall dark trunks, a few tiny warm lantern lights of a distant hill village glowing far below. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the mist drifts slowly between the trunks, fireflies glow and the distant lantern lights flicker. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "chapter": "1 · The silence of the jungle"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Extreme close-up of a tigress's amber eyes watching from deep inside dark green foliage in low pre-dawn light. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented). The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the leaves sway slightly and the eyes slowly blink in the dim light. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented).",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Medium shot of an adult tigress walking slowly along a shallow forest stream among wet boulders in soft morning mist. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented). The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the tigress walks steadily across the frame and the water ripples around her paws. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented).",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. High-angle shot looking down on a wide river valley in the western Nepal foothills at dawn, forested slopes, a winding river and a few small thatched hamlets, drifting mist. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the mist drifts along the valley and smoke rises from the hamlets. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Wide shot of a tigress wading across a broad shallow river at first light, forested banks on both sides, ripples spreading around her. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented). The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the tigress wades steadily through the current and mist rises from the water. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented).",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "chapter": "2 · Across the river"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Low-angle shot looking up at a tigress standing on a rocky ridge at dusk above steep terraced hill fields of the Kumaon hills, a red and gold sky behind. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented). The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the clouds drift slowly across the sunset and the tigress's tail sways. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented).",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Wide shot of a hill village of the early 1900s with stone houses and slate roofs among terraced fields, village women in simple traditional saris and shawls walking in a line along a forest path carrying bundles of firewood, seen from far away. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the women walk steadily along the path and wood smoke rises from the houses. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Extreme close-up of a large tiger paw print pressed deep in wet forest mud with water slowly pooling in it, leaves around the edge. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially water seeps slowly into the print and a fallen leaf trembles in the breeze. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Over-the-shoulder shot from behind a man in 1900s khaki bush clothes and a wide-brimmed hat holding an old double-barrelled rifle, looking into a misty forest gorge, his face not visible. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the mist drifts through the gorge in front of him and he slowly lifts his head. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "chapter": "3 · The hunt"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Close-up of a worn leather-bound book with gilt edges, a brass compass and an old oil lantern on a rough wooden table in warm lantern light, dust in the air. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the lantern flame flickers and dust motes drift through the warm light. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. High-angle shot looking down into a deep forested river gorge at midday where a long line of small villagers in 1900s clothing stretches along the steep slopes, a river glittering below. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the long line of villagers moves slowly along the slope and birds lift from the trees. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Wide shot of a quiet forest gorge at first light after the events, mist lifting from the river, sunbeams through tall sal trees, no animals and no people in view. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, the colour palette is earthy greens, ambers and deep shadows, every surface shows fine realistic texture such as wet bark, damp leaves, stone, cloth and water, and the depth of the scene is layered from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the mist lifts slowly from the river and sunbeams shift across the forest floor. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout, with only natural movement such as drifting mist, swaying leaves, flowing water and light shifting slowly.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  }
+ ]
+}
