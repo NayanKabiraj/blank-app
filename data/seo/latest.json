@@ -1,79 +1,242 @@
 {
- "generated": "2026-12-20T05:51:18+00:00",
+ "generated": "2026-12-20T11:50:27+00:00",
  "queries": {
-  "ledikeni history": {
-   "suggest": [],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "ledikeni kothay toiri hoy": {
+  "roman empire kaise toota": {
    "suggest": [
     {
-     "phrase": "hira kivabe toiri hoy",
-     "score": 2.98
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "no search results returned"
-   }
-  },
-  "lady canning sweet kolkata": {
-   "suggest": [],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "pantua ledikeni difference": {
-   "suggest": [
-    {
-     "phrase": "pantua recipe",
-     "score": 18.0
+     "phrase": "roman empire kaise khatam hua",
+     "score": 8.0
     },
     {
-     "phrase": "pantua recipe in bengali",
-     "score": 12.0
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "bhim chandra nag sweets": {
-   "suggest": [],
-   "outliers": {
-    "available": false,
-    "reason": "Refresh token expired or was revoked (invalid_grant)."
-   }
-  },
-  "bengali sweets history": {
-   "suggest": [
-    {
-     "phrase": "bengali audio story",
-     "score": 9.83
-    },
-    {
-     "phrase": "bengali short story",
-     "score": 6.0
-    },
-    {
-     "phrase": "bengali story",
-     "score": 3.17
-    },
-    {
-     "phrase": "bengali thali recipe",
+     "phrase": "roman samrajya",
      "score": 1.5
     },
     {
-     "phrase": "history of bengali sweets",
+     "phrase": "roman samrajya history in hindi",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "fall of rome in hindi": {
+   "suggest": [
+    {
+     "phrase": "the fall of rome explained in 13 minutes in hindi",
+     "score": 3.5
+    },
+    {
+     "phrase": "the fall of rome explained in 13 minutes hindi",
+     "score": 1.0
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "rome ka itihas": {
+   "suggest": [
+    {
+     "phrase": "rome ka itihas in hindi",
+     "score": 13.42
+    },
+    {
+     "phrase": "rom ka itihas in hindi",
+     "score": 5.03
+    },
+    {
+     "phrase": "prachin rome ka itihas",
+     "score": 1.5
+    },
+    {
+     "phrase": "rome er itihas",
+     "score": 1.0
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "roman empire history in hindi": {
+   "suggest": [
+    {
+     "phrase": "roman empire history in hindi study iq",
+     "score": 4.5
+    },
+    {
+     "phrase": "roman empire history in hindi class 11",
+     "score": 4.25
+    },
+    {
+     "phrase": "roman empire history in hindi dhruv rathee",
+     "score": 3.4
+    },
+    {
+     "phrase": "roman empire history in hindi khan sir",
+     "score": 3.33
+    },
+    {
+     "phrase": "holy roman empire history in hindi",
+     "score": 2.14
+    },
+    {
+     "phrase": "roman empire full history in hindi",
+     "score": 1.17
+    },
+    {
+     "phrase": "roman empire history explained in hindi",
      "score": 1.0
     },
     {
-     "phrase": "bengali classic movie",
+     "phrase": "history of roman empire in hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "the history of roman empire in hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "full history of roman empire in hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "roman empire history in urdu hindi",
+     "score": 0.12
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "why did the roman empire fall": {
+   "suggest": [
+    {
+     "phrase": "why did the western roman empire fall",
+     "score": 3.5
+    },
+    {
+     "phrase": "mary beard why did the roman empire fall",
+     "score": 2.91
+    },
+    {
+     "phrase": "why did the holy roman empire fall",
+     "score": 2.5
+    },
+    {
+     "phrase": "why did the roman empire converted to christianity",
+     "score": 1.5
+    },
+    {
+     "phrase": "why did the roman empire really fall",
+     "score": 1.29
+    },
+    {
+     "phrase": "why did the roman empire last so long",
+     "score": 1.25
+    },
+    {
+     "phrase": "how did the roman empire fall",
+     "score": 1.0
+    },
+    {
+     "phrase": "why did the roman empire collapse",
+     "score": 1.0
+    },
+    {
+     "phrase": "why did the roman empire split",
+     "score": 1.0
+    },
+    {
+     "phrase": "why did the eastern roman empire fall",
+     "score": 0.93
+    },
+    {
+     "phrase": "why did the roman empire collapse with mary beard",
+     "score": 0.83
+    },
+    {
+     "phrase": "how did the western roman empire fall",
+     "score": 0.5
+    },
+    {
+     "phrase": "why did the roman empire stop expanding",
+     "score": 0.5
+    },
+    {
+     "phrase": "why roman empire fall",
+     "score": 0.33
+    },
+    {
+     "phrase": "how the roman empire fall",
+     "score": 0.33
+    },
+    {
+     "phrase": "what year did the roman empire fall",
+     "score": 0.33
+    },
+    {
+     "phrase": "why did the roman empire split into two",
+     "score": 0.33
+    },
+    {
+     "phrase": "how did the holy roman empire fall",
+     "score": 0.25
+    },
+    {
+     "phrase": "how did the eastern roman empire fall",
+     "score": 0.2
+    },
+    {
+     "phrase": "why did roman empire split in two",
+     "score": 0.2
+    },
+    {
+     "phrase": "how did the roman empire start and fall",
+     "score": 0.17
+    },
+    {
+     "phrase": "about roman empire in hindi",
+     "score": 0.12
+    },
+    {
+     "phrase": "how roman empire fall in hindi",
+     "score": 0.11
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "Refresh token expired or was revoked (invalid_grant)."
+   }
+  },
+  "rome samrajya ka patan": {
+   "suggest": [
+    {
+     "phrase": "rom samrajya ke patan ke karan",
+     "score": 10.83
+    },
+    {
+     "phrase": "roman samrajya",
+     "score": 3.33
+    },
+    {
+     "phrase": "roman samrajya ke patan ke karan",
+     "score": 2.83
+    },
+    {
+     "phrase": "roman samrajya history in hindi",
+     "score": 2.75
+    },
+    {
+     "phrase": "rom samrajya history",
+     "score": 1.0
+    },
+    {
+     "phrase": "roman samrajya ke bare mein bataiye",
      "score": 0.5
     }
    ],
