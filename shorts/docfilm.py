@@ -16,7 +16,7 @@ The pictures are VideoExpress image-to-video clips (clips_only jobs, 16:9, 10 s 
 
 film.json: {"title", "description", "tags": [5-8], "lang", "privacy", "topic", "narration": [Videosly mp4 links in order],
 "durations": [seconds per line], "beats": [{"clip": url, "text": line, "chapter": str|null, "label": str|null}],
-"title_card": str, "end": {"clip": url, "channel": str, "line": str}, "thumbnail": "thumbnail.jpg", "sources": [str]}
+"title_card": str, "motion": "none" (optional: no zoom/pan added), "end": {"clip": url, "channel": str, "line": str}, "thumbnail": "thumbnail.jpg", "sources": [str]}
 No video is committed (rule 41): the film is built on the runner and uploaded from there.
 """
 from __future__ import annotations
@@ -140,9 +140,11 @@ def _ff(*args):
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", *map(str, args)])
 
 
-def segment(i: int, url: str, L: float, out: Path) -> Path:
+def segment(i: int, url: str, L: float, out: Path, static: bool = False) -> Path:
     f = max(1.0, L / 9.9)                       # slow the clip just enough that it lasts the whole line
-    vf = (f"setpts=PTS*{f:.4f},fps={FPS},scale={W * 3 // 2}:{H * 3 // 2},{motion(i, L)},"
+    # static: film.json "motion": "none" (owner, 20 Dec 2026, CuriousLoop: no zoom or pan added in the cut)
+    mv = f"scale={W}:{H}" if static else f"scale={W * 3 // 2}:{H * 3 // 2},{motion(i, L)}"
+    vf = (f"setpts=PTS*{f:.4f},fps={FPS},{mv},"
           f"trim=duration={L:.3f},setpts=PTS-STARTPTS,format=yuv420p")
     _ff("-i", url, "-an", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", out)
     return out
@@ -159,14 +161,15 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
     segs = []
     for i, b in enumerate(beats):
         L = d[i] + (T / 2 if i == 0 else T * 1.5 if i == len(d) - 1 else T)
-        segs.append(segment(i, b["clip"], L, work / f"s{i:02d}.mp4"))
+        segs.append(segment(i, b["clip"], L, work / f"s{i:02d}.mp4", film.get("motion") == "none"))
         print(f"segment {i + 1}/{len(beats)}", flush=True)
     end = film["end"]
     (work / "end.ass").write_text(_ass([
         f"Dialogue: 0,{_ts(0.4)},{_ts(END)},ch,,0,0,0,,{{\\fad(500,0)}}{end.get('channel', '')}",
         f"Dialogue: 0,{_ts(0.9)},{_ts(END)},sub,,0,0,0,,{{\\fad(500,0)}}{end.get('line', '')}"], film.get("lang", "bn")), encoding="utf-8")
-    vf = (f"setpts=PTS*2.1,fps={FPS},scale={W * 3 // 2}:{H * 3 // 2},zoompan=z='1.05+0.08*on/{int(END * FPS)}':"
-          f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},boxblur=6:1,eq=brightness=-0.12,"
+    zoom_end = (f"scale={W}:{H}" if film.get("motion") == "none" else
+                f"scale={W * 3 // 2}:{H * 3 // 2},zoompan=z='1.05+0.08*on/{int(END * FPS)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}")
+    vf = (f"setpts=PTS*2.1,fps={FPS},{zoom_end},boxblur=6:1,eq=brightness=-0.12,"
           f"trim=duration={END},setpts=PTS-STARTPTS,ass={work / 'end.ass'},format=yuv420p")
     _ff("-i", end["clip"], "-an", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", work / "end.mp4")
     segs.append(work / "end.mp4")
