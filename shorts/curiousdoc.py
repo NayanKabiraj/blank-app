@@ -1,4 +1,4 @@
-"""CuriousLoop Hindi history documentaries (owner, 20 Dec 2026: a film every second day, shorts/CURIOUSLOOP_HISTORY_DOC.md).
+"""CuriousLoop Hindi history documentaries (owner, 20 Dec 2026: a film every day, shorts/CURIOUSLOOP_HISTORY_DOC.md).
 
 One script.json per film holds the lines, one visual per line and the packaging; this module turns it into the pieces the pipeline needs
 (first film: Rome, jobs/curiousloop-doc/2026-12-21-rome). No video is committed (rule 41).
