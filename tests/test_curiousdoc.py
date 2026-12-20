@@ -22,3 +22,14 @@ def test_compose_and_film_line_up():
     f = curiousdoc.film(s, [10.0] * len(s["lines"]), [f"https://assets.videosly.ai/{k}.mp4" for k in "abc"])
     assert f["motion"] == "none"
     assert docfilm.check(f) == []
+
+
+def test_scene_kinds_make_documentary_prompts():
+    for kind in ("war", "siege", "map", "artifact"):
+        sc = curiousdoc.scene({"kind": kind, "subject": "the Roman Empire"})
+        assert len(sc["image_prompt"].split()) >= 120 and len(sc["video_prompt"].split()) >= 90
+        assert "no zoom, no pan" in sc["video_prompt"]
+    assert "no writing" in curiousdoc.scene({"kind": "map", "subject": "x"})["image_prompt"]
+    assert "no blood" in curiousdoc.scene({"kind": "war", "subject": "x"})["image_prompt"]
+    notes = curiousdoc.check({"lines": [{"line": "a", "kind": "war", "subject": "x"}]})
+    assert any("map scenes" in n for n in notes)
