@@ -1,0 +1,74 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "format": "sample",
+ "title": "Rupkothar food hero shots",
+ "length": 40,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, a polished brass pot filled with thick golden-yellow cholar dal with small pale coconut pieces and a glistening drop of ghee, a steel ladle resting in it, beside a brass plate of three puffed golden luchi, thin steam curling up, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Cholar dal and luchi. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam curls up from the dal and a glint of light moves over the brass. The food stays exactly as in the start image. One continuous action. Sound: a soft bubbling and birds. The motion continues smoothly to the very last frame. Nobody appears. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম গরম, ঠিক মাপে।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "Cholar dal and luchi"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, a round brass thali on a woven straw mat holding a bowl of gentle yellow dal, two halves of a peeled white boiled egg, a ripe yellow banana and a glass of fresh green coriander standing in water, a steel glass of warm milk beside it, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — The finished thali. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Light steam rises from the dal and the milk. The food stays exactly as in the start image. One continuous action. Sound: a soft breeze and birds. The motion continues smoothly to the very last frame. Nobody appears. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম গরম, ঠিক মাপে।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "The finished thali"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Low-angle shot, vertical 9:16 composition, a banana-leaf plate piled with hot golden crisp beguni fritters of purple brinjal slices, a small bowl of red chutney beside it, steam rising, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Beguni. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam curls up from the beguni and the chutney shimmers. The food stays exactly as in the start image. One continuous action. Sound: a soft crackle and birds. The motion continues smoothly to the very last frame. Nobody appears. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম গরম, ঠিক মাপে।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "Beguni"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, a brass bowl of thick creamy mishti doi set in a clay pot lined with a dusting of cardamom and a few chopped pistachios, a steel spoon beside it, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Mishti doi. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The light glows warmer over the creamy surface. The food stays exactly as in the start image. One continuous action. Sound: a quiet breeze and birds. The motion continues smoothly to the very last frame. Nobody appears. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম গরম, ঠিক মাপে।",
+   "seconds": 10,
+   "transition": "dissolve",
+   "label": "Mishti doi"
+  }
+ ],
+ "context": [
+  "food hero",
+  "cholar dal",
+  "beguni",
+  "mishti doi",
+  "thali"
+ ],
+ "upload": {
+  "title": "Food hero sample",
+  "description": "Food-only hero pictures for recipe cards, not for publishing.",
+  "tags": [
+   "sample",
+   "food",
+   "cholar dal",
+   "beguni",
+   "mishti doi"
+  ]
+ },
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  }
+ ]
+}
