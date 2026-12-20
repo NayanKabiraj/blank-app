@@ -3,6 +3,7 @@
 One script.json per film holds the lines, one visual per line and the packaging; this module turns it into the pieces the pipeline needs
 (first film: Rome, jobs/curiousloop-doc/2026-12-21-rome). No video is committed (rule 41).
 
+    python -m shorts.curiousdoc check   script.json                    advisory: shot variety and the war/map/artifact mix
     python -m shorts.curiousdoc build   script.json OUTDIR            ve_1.json, ve_2.json (VideoExpress clips_only jobs, locked camera)
     python -m shorts.curiousdoc compose script.json ids.json OUTDIR   comp1..3.json (Videosly narration compositions; ids = one lib:<id> per line)
     python -m shorts.curiousdoc film    script.json durations.json OUTDIR link1 link2 link3   film.json for shorts/docfilm.py (motion none)
@@ -10,7 +11,9 @@ One script.json per film holds the lines, one visual per line and the packaging;
 
 script.json: {"slug", "title", "topic", "lesson", "claims": [{"claim","status","source"}], "sources": [str], "clip_name": "Rome_film_part_{p}_clip{n:02d}_final.mp4",
 "job_title": "Rome film part {p}", "packaging": {"title","description","tags"[5-8],"title_card"}, "thumb": {"line1","line2","tag","side"},
-"end": {"channel","line","clip_part","clip_n"}, "lines": [{"line": Hindi line 12-34 words, "chapter": str|null, "label": str|null, "shot": "Wide shot", "subject": "of ...", "motion": "..."}]}
+"end": {"channel","line","clip_part","clip_n"}, "lines": [{"line": Hindi line 12-34 words, "chapter": str|null, "label": str|null, "kind": one of KINDS (optional), "shot": "Wide shot" (optional with a kind),
+"subject": "of ..." (no kind) or the specifics of the kind's scene, "motion": "..." (optional with a kind)}]}
+Scene kinds: war, siege, map, city, court, portrait, artifact, sea, march (see KINDS). Maps are drawn WITHOUT writing; place names go in the line's `label` (added in the cut).
 Lines are split into two VideoExpress jobs of ceil(n/2) scenes (the end-screen clip is the last scene of job 2) and three Videosly narration videos (each under 300 s).
 """
 from __future__ import annotations
@@ -34,13 +37,49 @@ B = "https://raw.githubusercontent.com/NayanKabiraj/blank-app/videoexpress-out/"
 MUSIC, MUSIC_VOL, VOICE = "turning-point", 0.12, "hin-arjun-male"     # owner picks, 20 Dec 2026
 
 
+# Scene kinds (owner, 20 Dec 2026: "more detailed war scenes, world maps and the other things a documentary needs"). A line may carry "kind"; its
+# `subject` then names the specific content and the kind adds the documentary look. Bloodless (rule: no gore): the dead are shown only as dropped shields.
+KINDS = {
+    "war": {"shot": "Wide shot", "look": "a vast battlefield with fine period detail seen from a hill, thousands of tiny stickman soldiers in two opposing colour-coded armies in tight formations, "
+            "rows of raised spears and shields, cavalry charging in long lines, standard-bearers with banners, drifting dust and smoke, a dramatic sky; no blood and no gore, the fallen are shown only as dropped shields and spears",
+            "motion": "the two armies advance in tight formation, the banners wave, the cavalry lines gallop across the field and dust rolls over the ground"},
+    "siege": {"shot": "Low-angle shot", "look": "a detailed siege of a great walled city, tall stone walls and towers, stickman defenders along the battlements, stickman attackers with long ladders, "
+              "a siege tower, catapults and battering rams, flaming arrows crossing the sky, smoke rising; no blood and no gore",
+              "motion": "the siege tower rolls forward, the catapults swing, flaming arrows cross the sky and smoke rises from the walls"},
+    "map": {"shot": "High-angle shot", "look": "a top-down view of a large aged parchment map with painted coastlines, rivers, mountain ranges and seas in rich colours, territories shaded in solid colour blocks, "
+            "tiny stickman armies and small ships travelling along glowing dotted routes; absolutely no writing, no letters, no numbers and no labels on the map",
+            "motion": "the shaded territory slowly spreads across the map, tiny armies and ships travel along the glowing dotted routes and a soft light sweeps over the parchment"},
+    "city": {"shot": "Wide shot", "look": "a grand panoramic view of a historic city with monumental buildings, streets, markets, walls and a river or harbour, crowded with tiny stickman citizens",
+             "motion": "the tiny stickman citizens walk through the streets, smoke rises from chimneys and boats move on the water"},
+    "court": {"shot": "Medium shot", "look": "a grand royal hall or council chamber with tall columns, banners and rich fabrics, stickman rulers, advisers and guards in period dress",
+              "motion": "the stickman advisers lean toward the ruler, a guard shifts his stance and torch flames flicker across the walls"},
+    "portrait": {"shot": "Close-up", "look": "a dramatic close-up portrait of one important stickman in detailed period costume and distinctive accessories against a historic backdrop",
+                 "motion": "the cloak and plume sway in the wind and the light moves slowly across the costume"},
+    "artifact": {"shot": "Extreme close-up", "look": "an extreme close-up of a historic object, such as ancient coins, a sword, a helmet, a carved stone, a clay tablet or a scroll, on a textured surface in raking light; no writing or letters on it",
+                 "motion": "dust motes drift through the beam of light and a small flame flickers beside the object"},
+    "sea": {"shot": "Wide shot", "look": "a detailed seascape or harbour with historic wooden ships, billowing sails and oars, stickman sailors, and a busy quay with cargo",
+            "motion": "the ships glide over the waves, the sails fill with wind and stickman sailors move along the decks"},
+    "march": {"shot": "Wide shot", "look": "a long column of tiny stickman travellers, soldiers or caravans winding through a dramatic landscape of mountains, desert or forest",
+              "motion": "the long column moves steadily along the road, dust rises and the clouds drift"},
+}
+KIND_QUOTAS = {"war+siege": 6, "map": 5}          # advisory minimums per film for a war or empire topic; lighter topics may use fewer
+
+
 def load(p) -> dict:
     return json.loads(Path(p).read_text(encoding="utf-8"))
 
 
 def scene(ln: dict) -> dict:
-    img = f"{STYLE} {ln['shot']} {ln['subject']}.{PADI} The recurring guide figure is {TAG}. {NEG}"
-    vid = (f"{STYLE} {LOCK} Initially {ln['motion']}. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm."
+    k = KINDS.get(ln.get("kind", ""))
+    if k:      # documentary look from the kind, the specifics from `subject` and `motion`
+        shot = ln.get("shot") or k["shot"]
+        pad = (" Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point.")
+        img = f"{STYLE} {shot} of {k['look']}: {ln['subject']}.{pad} The recurring guide figure is {TAG}. {NEG}"
+        mot = ln.get("motion") or k["motion"]
+    else:
+        img = f"{STYLE} {ln['shot']} {ln['subject']}.{PADI} The recurring guide figure is {TAG}. {NEG}"
+        mot = ln["motion"]
+    vid = (f"{STYLE} {LOCK} Initially {mot}. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm."
            f"{PADV} The recurring guide figure is {TAG}.")
     sc = {"image_prompt": img, "video_prompt": vid, "seconds": "10", "transition": "time_or_place_jump"}
     if ln.get("chapter"):
@@ -123,7 +162,30 @@ def thumb(s: dict, frame: str, out: str) -> None:
     im.save(out, quality=92)
 
 
+def check(s: dict) -> list[str]:
+    """Advisory problems of a script.json: shot and kind variety, documentary scene mix."""
+    out, lines = [], s["lines"]
+    n = len(lines)
+    from collections import Counter
+    shots = Counter((ln.get("shot") or KINDS.get(ln.get("kind", ""), {}).get("shot") or "?") for ln in lines)
+    out += [f"shot type '{k}' is used {v} times of {n} (at most a third)" for k, v in shots.items() if v > n / 3]
+    kinds = Counter(ln.get("kind", "") for ln in lines)
+    if kinds.get("war", 0) + kinds.get("siege", 0) < KIND_QUOTAS["war+siege"]:
+        out.append(f"only {kinds.get('war', 0) + kinds.get('siege', 0)} war or siege scenes (advisory: at least {KIND_QUOTAS['war+siege']} for a war or empire topic)")
+    if kinds.get("map", 0) < KIND_QUOTAS["map"]:
+        out.append(f"only {kinds.get('map', 0)} map scenes (advisory: at least {KIND_QUOTAS['map']}; open every chapter that moves across geography with a map)")
+    if not kinds.get("artifact", 0):
+        out.append("no artifact close-up (coins, a weapon, a scroll)")
+    bad = [k for k in kinds if k and k not in KINDS]
+    out += [f"unknown kind '{k}'" for k in bad]
+    return out
+
+
 def main(argv: list[str]) -> int:
+    if len(argv) >= 2 and argv[0] == "check":
+        problems = check(load(argv[1]))
+        print("\n".join(f"NOTE: {p}" for p in problems) or "SCRIPT OK")
+        return 0
     if len(argv) < 3 or argv[0] not in ("build", "compose", "film", "thumb"):
         print(__doc__)
         return 2
