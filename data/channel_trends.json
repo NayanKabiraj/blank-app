@@ -1,11 +1,11 @@
 {
  "available": true,
- "generated": "2026-12-20T19:26:56+00:00",
+ "generated": "2026-12-21T02:31:01+00:00",
  "days": 28,
  "channel": {
   "viewCount": 13133,
   "subscriberCount": 48,
-  "videoCount": 262
+  "videoCount": 263
  },
  "channel_status": {
   "privacyStatus": "public",
@@ -15,12 +15,22 @@
  },
  "videos": [
   {
+   "id": "nlLc5COeVFI",
+   "title": "चम्पावत की आदमख़ोर बाघिन | Champawat Man-Eater #jimcorbett #tiger",
+   "published": "2026-12-21T01:49:08Z",
+   "duration": "PT7M59S",
+   "privacy": "public",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "zDaG0iW-gvI",
    "title": "रोम साम्राज्य कैसे टूटा? | Fall of Rome in Hindi #romanempire #fallofrome",
    "published": "2026-12-20T15:30:25Z",
    "duration": "PT8M14S",
    "privacy": "public",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0
   },
@@ -800,7 +810,7 @@
    "published": "2026-11-29T07:09:03Z",
    "duration": "PT5M2S",
    "privacy": "public",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 0
   },
@@ -1580,7 +1590,7 @@
    "published": "2026-11-16T10:25:26Z",
    "duration": "PT5M3S",
    "privacy": "public",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0
   },
@@ -2003,16 +2013,6 @@
    "views": 35,
    "likes": 3,
    "comments": 0
-  },
-  {
-   "id": "L9traTOPIrs",
-   "title": "Ek ajnabee haseena se||#guitar #acousticguitar",
-   "published": "2022-08-18T03:31:13Z",
-   "duration": "PT16S",
-   "privacy": "public",
-   "views": 113,
-   "likes": 11,
-   "comments": 0
   }
  ],
  "analytics": [
@@ -2042,10 +2042,10 @@
   },
   {
    "video": "r6T3O7pXezg",
-   "views": 30,
+   "views": 33,
    "estimatedMinutesWatched": 8,
-   "averageViewDuration": 41,
-   "averageViewPercentage": 43.72,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 40.96,
    "subscribersGained": 0
   },
   {
@@ -2066,10 +2066,10 @@
   },
   {
    "video": "cwb_sHbjxwE",
-   "views": 21,
+   "views": 19,
    "estimatedMinutesWatched": 1,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 16.34,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 18.33,
    "subscribersGained": 0
   },
   {
@@ -2121,14 +2121,6 @@
    "subscribersGained": 0
   },
   {
-   "video": "qf-UeA0pKao",
-   "views": 13,
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 35,
-   "averageViewPercentage": 13.03,
-   "subscribersGained": 0
-  },
-  {
    "video": "IJiTm6g85As",
    "views": 12,
    "estimatedMinutesWatched": 1,
@@ -2158,14 +2150,6 @@
    "estimatedMinutesWatched": 1,
    "averageViewDuration": 13,
    "averageViewPercentage": 36.86,
-   "subscribersGained": 0
-  },
-  {
-   "video": "GOmKtQvKMX8",
-   "views": 11,
-   "estimatedMinutesWatched": 15,
-   "averageViewDuration": 135,
-   "averageViewPercentage": 41.45,
    "subscribersGained": 0
   },
   {
@@ -2201,6 +2185,22 @@
    "subscribersGained": 0
   },
   {
+   "video": "GOmKtQvKMX8",
+   "views": 10,
+   "estimatedMinutesWatched": 14,
+   "averageViewDuration": 143,
+   "averageViewPercentage": 43.88,
+   "subscribersGained": 0
+  },
+  {
+   "video": "qf-UeA0pKao",
+   "views": 10,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 4.25,
+   "subscribersGained": 0
+  },
+  {
    "video": "EvzP8k7wyeo",
    "views": 9,
    "estimatedMinutesWatched": 0,
@@ -2233,27 +2233,11 @@
    "subscribersGained": 0
   },
   {
-   "video": "zx56v1qrtuI",
-   "views": 8,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 27,
-   "averageViewPercentage": 46.61,
-   "subscribersGained": 0
-  },
-  {
    "video": "8UK5mr33cGk",
    "views": 7,
    "estimatedMinutesWatched": 1,
    "averageViewDuration": 34,
    "averageViewPercentage": 65.09,
-   "subscribersGained": 0
-  },
-  {
-   "video": "QEDE7B2SeBc",
-   "views": 7,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 45.05,
    "subscribersGained": 0
   },
   {
@@ -2273,19 +2257,19 @@
    "subscribersGained": 0
   },
   {
-   "video": "oF2anyi3SyM",
-   "views": 7,
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 34,
-   "averageViewPercentage": 58.660000000000004,
-   "subscribersGained": 0
-  },
-  {
    "video": "ryWe8wxndE0",
    "views": 7,
    "estimatedMinutesWatched": 2,
    "averageViewDuration": 42,
    "averageViewPercentage": 75.25,
+   "subscribersGained": 0
+  },
+  {
+   "video": "0A6Y4R5qo8Y",
+   "views": 6,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 99,
+   "averageViewPercentage": 32.28,
    "subscribersGained": 0
   },
   {
@@ -2353,14 +2337,6 @@
    "subscribersGained": 0
   },
   {
-   "video": "0A6Y4R5qo8Y",
-   "views": 5,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0
-  },
-  {
    "video": "2tCuuVP78Vw",
    "views": 5,
    "estimatedMinutesWatched": 0,
@@ -2383,34 +2359,58 @@
    "averageViewDuration": 48,
    "averageViewPercentage": 83.45,
    "subscribersGained": 0
+  },
+  {
+   "video": "Wv7Hv1hdU2w",
+   "views": 5,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 64.48,
+   "subscribersGained": 0
+  },
+  {
+   "video": "ZIjzPzBWmuw",
+   "views": 5,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 60,
+   "averageViewPercentage": 110.40999999999998,
+   "subscribersGained": 0
+  },
+  {
+   "video": "ZKKnfOx5xUQ",
+   "views": 5,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 7.15,
+   "subscribersGained": 0
   }
  ],
  "split": [
   {
    "creatorContentType": "shorts",
-   "views": 1693,
-   "estimatedMinutesWatched": 226,
-   "averageViewPercentage": 40.6
+   "views": 1671,
+   "estimatedMinutesWatched": 219,
+   "averageViewPercentage": 40.06
   },
   {
    "creatorContentType": "videoOnDemand",
-   "views": 206,
-   "estimatedMinutesWatched": 157,
-   "averageViewPercentage": 18.33
+   "views": 200,
+   "estimatedMinutesWatched": 152,
+   "averageViewPercentage": 18.14
   }
  ],
  "totals_365d": {
-  "minutes": 226,
-  "shorts_minutes": 607,
+  "minutes": 227,
+  "shorts_minutes": 609,
   "subscribersGained": 5
  },
  "shorts_90d": {
-  "views": 3586
+  "views": 3589
  },
  "search_terms": [
   {
    "term": "hero's journey",
-   "views": 8,
+   "views": 9,
    "minutes": 2.0
   },
   {
