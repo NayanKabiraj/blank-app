@@ -69,12 +69,16 @@ JUNGLE_STYLE = ("Photorealistic cinematic wildlife documentary footage shot on a
                 "authentic Kumaon Himalayan foothills and sal forest.")
 JUNGLE_TIGER = ("The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle "
                 "(a cinematic reconstruction, not documented).")
+JUNGLE_LEOPARD = ("The leopard is an adult male Indian leopard with a golden-tan coat, dark rosettes and a broad head, a little over two metres long "
+                  "(a cinematic reconstruction, not documented).")
 JUNGLE_NEG = "No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects."
 JUNGLE_KINDS = {
     "forest": {"shot": "Wide shot", "look": "a dense sal forest in the Kumaon foothills with tall dark trunks, mist and shafts of light",
                "motion": "the mist drifts slowly between the trunks and leaves sway in the breeze"},
     "tiger": {"shot": "Medium shot", "look": "an adult tigress moving through the forest", "motion": "the tigress moves steadily and the leaves and mist move around her", "tiger": True},
     "tiger-close": {"shot": "Close-up", "look": "the face of the tigress in natural light", "motion": "the tigress blinks slowly and her whiskers and fur stir slightly", "tiger": True},
+    "leopard": {"shot": "Medium shot", "look": "an adult male leopard moving along a hillside path at dusk", "motion": "the leopard pads steadily and grass and mist move around him", "tiger": True, "leopard": True},
+    "leopard-close": {"shot": "Close-up", "look": "the face of the leopard in dim natural light", "motion": "the leopard blinks slowly and his whiskers and fur stir slightly", "tiger": True, "leopard": True},
     "village": {"shot": "Wide shot", "look": "a hill village of the early 1900s with stone houses, slate roofs, terraced fields and villagers in simple traditional clothes seen from far away",
                 "motion": "villagers walk along the paths and wood smoke rises from the houses"},
     "hunter": {"shot": "Over-the-shoulder shot", "look": "a man in 1900s khaki bush clothes and a wide-brimmed hat holding an old double-barrelled rifle, seen only from behind or in silhouette so no face is visible",
@@ -100,7 +104,7 @@ def scene(ln: dict, series: str = "history") -> dict:
     style, neg = cfg["style"], cfg["neg"]
     k = cfg["kinds"].get(ln.get("kind", ""))
     if series == "jungle":
-        tiger = " " + JUNGLE_TIGER if (ln.get("tiger") or (k or {}).get("tiger")) else ""
+        tiger = (" " + (JUNGLE_LEOPARD if (ln.get("animal") == "leopard" or (k or {}).get("leopard")) else JUNGLE_TIGER)) if (ln.get("tiger") or (k or {}).get("tiger")) else ""
         shot = ln.get("shot") or (k or {}).get("shot", "Wide shot")
         look = f"{k['look']}: " if k else ""
         pad = " The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, an earthy palette of greens, ambers and deep shadows, and layered depth from foreground to far background."
@@ -280,7 +284,7 @@ def check(s: dict) -> list[str]:
     if s.get("series") == "jungle":
         if kinds.get("forest", 0) + kinds.get("river", 0) + kinds.get("night", 0) < 6:
             out.append("fewer than 6 forest, river or night establishing shots")
-        if kinds.get("tiger", 0) + kinds.get("tiger-close", 0) < 6:
+        if kinds.get("tiger", 0) + kinds.get("tiger-close", 0) + kinds.get("leopard", 0) + kinds.get("leopard-close", 0) < 6:
             out.append("fewer than 6 tiger scenes (the episode is about the animal)")
         return out
     if kinds.get("war", 0) + kinds.get("siege", 0) < KIND_QUOTAS["war+siege"]:

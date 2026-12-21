@@ -1,0 +1,16 @@
+# Chronology
+
+- **25 Jul 1875**: Corbett is born in Nainital [R21]
+- **1907**: Corbett shoots the Champawat tigress, his first man-eater [R21]
+- **1910**: Corbett sets out to kill the Panar leopard [R18]
+- **1918**: Influenza epidemic; the first victim, from Benji village, is killed [R1, R6]
+- **1918-1926**: About eight years of fear on the Kedarnath and Badrinath road [R1]
+- **Autumn 1925**: Corbett takes up the hunt [R5]
+- **2 May 1926**: Corbett shoots the leopard with a .275 Rigby [R5]
+- **1944**: 'Man-Eaters of Kumaon' is published [R22]
+- **1954**: 'The Man-Eating Leopard of Rudraprayag' is published by OUP [R20]
+- **19 Apr 1955**: Corbett dies in Nyeri, Kenya [R21]
+- **1972**: India's Wildlife Protection Act sets the rule for declaring man-eaters [R26]
+- **2001-2010**: 45 legally declared man-eaters shot in Uttarakhand [R25]
+- **2005**: BBC Two dramatization, described as entirely fictionalized [R9]
+- **2022**: India's leopard count about 13,874; Uttarakhand 652 [R23]
