@@ -16,20 +16,23 @@ from common import load_yaml, words
 def gates(s: dict, folder: Path | None = None) -> list[tuple[str, str, str]]:
     from shorts import curiousdoc
     q = load_yaml("production.yaml")["quality_gates"]
-    wpm = load_yaml("narration.yaml")["languages"]["hi" if s.get("language", "hi") == "hi" else "en"]["words_per_minute"]
+    lc = load_yaml("narration.yaml")["languages"]["hi" if s.get("language", "hi") == "hi" else "en"]
+    wpm = lc["words_per_minute"]
+    cps = lc.get("characters_per_second")
     out = []
     rp = curiousdoc.research_problems(s)
     out.append(("research", "PASS" if not rp else "FAIL", "; ".join(rp) or "all research minimums met"))
     lines = [x["line"] for x in s["lines"]]
     n = len(lines)
     total = sum(words(x) for x in lines)
-    secs = total / wpm * 60
+    sec_of = (lambda x: len("".join(x.split())) / cps + 0.3) if cps else (lambda x: words(x) / wpm * 60)
+    secs = sum(sec_of(x) for x in lines)
     out.append(("script: hook", "PASS" if "?" in " ".join(lines[:5]) or "!" in " ".join(lines[:5]) else "FAIL", "a question or exclamation in the first five lines"))
-    long = [i + 1 for i, x in enumerate(lines) if words(x) / wpm * 60 > q["script"]["max_line_seconds"]]
+    long = [i + 1 for i, x in enumerate(lines) if sec_of(x) > q["script"]["max_line_seconds"]]
     out.append(("script: line length", "PASS" if not long else "FAIL", f"lines over {q['script']['max_line_seconds']} s: {long}" if long else "no line over the limit"))
     dup = [k for k, v in Counter(lines).items() if v > 1]
     out.append(("script: repetition", "PASS" if not dup else "FAIL", f"{len(dup)} repeated lines"))
-    out.append(("script: runtime", "INFO", f"{total} words, about {int(secs // 60)}:{int(secs % 60):02d} at {wpm} wpm"))
+    out.append(("script: runtime", "INFO", f"{total} words, about {int(secs // 60)}:{int(secs % 60):02d} of speech ({'measured ' + str(cps) + ' characters per second' if cps else str(wpm) + ' wpm'})"))
     shots = Counter((x.get("shot") or x.get("kind") or "?") for x in s["lines"])
     worst = max(shots.values()) / n
     out.append(("visuals: variety", "PASS" if worst <= q["script"]["max_shot_share"] else "FAIL", f"most common shot/kind share {worst:.2f}"))

@@ -14,8 +14,8 @@ Controls words per second and line length for the chosen voice. Use when lines r
 Ensures each line fits its scene.
 
 ## Workflow
-1. Measure words per line and estimated seconds at the configured speed.
-2. Split lines over about 11 seconds.
+1. Measure non-space characters per line and estimate seconds with the measured rate in config/narration.yaml (Arjun, Hindi: about 8.6 characters per second plus 0.3 s; word counts alone under-estimate long-word lines).
+2. Split or tighten lines over 11 seconds (about 92 characters).
 3. Pad short lines only when the picture needs time.
 4. Write durations.json after the voice render.
 

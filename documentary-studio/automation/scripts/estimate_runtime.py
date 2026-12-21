@@ -1,6 +1,6 @@
 """Narration runtime from real word counts and the configured speaking speed.
 
-    python3 estimate_runtime.py <narration_annotated.txt|clean.txt|script.json> [--lang hi] [--wpm 135]
+    python3 estimate_runtime.py <narration_annotated.txt|clean.txt|script.json> [--lang hi] [--wpm 125] [--words]
 Lines: "N. text" per line, or script.json lines. Reports total words, estimated mm:ss (with pause allowances for tags), the longest line and lines over the limit.
 """
 from __future__ import annotations
@@ -21,10 +21,15 @@ def read_lines(p: Path) -> list[str]:
     return out
 
 
-def estimate(lines: list[str], wpm: float, pauses: dict, max_line: float) -> dict:
+def estimate(lines: list[str], wpm: float, pauses: dict, max_line: float, cps: float | None = None, pad: float = 0.3) -> dict:
+    """Seconds per line. With `cps` (characters per second, measured from a real render) the length is non-space characters / cps + pad and the pause tags are
+    ignored (the TTS reads the clean text); without it, words / wpm plus the pause allowances of the tags."""
     per = []
     for ln in lines:
         w = len(strip_tags(ln).split())
+        if cps:
+            per.append(len(re.sub(r"\s", "", strip_tags(ln))) / cps + pad)
+            continue
         pause = sum(pauses.get(t, 0.3) for t in TAGS.findall(ln))
         per.append(w / wpm * 60 + pause)
     total = sum(per)
@@ -39,7 +44,10 @@ def main(argv: list[str]) -> int:
     lang = argv[argv.index("--lang") + 1] if "--lang" in argv else "hi"
     cfg = load_yaml("narration.yaml")
     wpm = float(argv[argv.index("--wpm") + 1]) if "--wpm" in argv else cfg["languages"][lang]["words_per_minute"]
-    r = estimate(read_lines(Path(argv[0])), wpm, cfg["pause_seconds"], cfg["max_line_seconds"])
+    L = cfg["languages"][lang]
+    cps = None if "--words" in argv else L.get("characters_per_second")
+    r = estimate(read_lines(Path(argv[0])), wpm, cfg["pause_seconds"], cfg["max_line_seconds"], cps, cfg.get("line_pad_seconds", 0.3))
+    r["model"] = f"{cps} non-space characters per second + pad" if cps else f"{wpm} words per minute"
     print(json.dumps(r, ensure_ascii=False))
     return 1 if r["lines_over_limit"] else 0
 

@@ -14,9 +14,9 @@ Estimates narration runtime from word count and configured speed. Use at outline
 Runtime math for planning.
 
 ## Workflow
-1. Count spoken words per line.
-2. Divide by the configured words per minute (config/narration.yaml).
-3. Add pause allowances.
+1. Count non-space characters and words per line.
+2. Use the measured characters per second in config/narration.yaml (words per minute is only the fallback); pause tags count only for a human narrator, not for the TTS.
+3. Re-measure the rate from the first real render and update the config.
 4. Compare with the tier target and report the delta.
 
 ## Inputs

@@ -1,5 +1,5 @@
 # Outline: कॉन्स्टैंटिनोपल कैसे गिरा?
-Runtime target: 8-10 min | Word budget: 1,380 at 138 wpm (script v2: 1,073 words, about 7:50 of speech + end screen) | Chapters: 8
+Runtime target: 8-10 min | Word budget: about 900 words (v3: 898 words, about 7:29 of speech at the measured Arjun rate, plus the end screen; the 8-minute floor is narrowly missed, see progress.json) | Chapters: 8
 Central question: how did a city with 1,000-year-old walls fall in 53 days? Answer (evidence-based): not by cannon alone: a larger army, a giant gun, ships hauled overland, thin defences and a few disputed moments.
 Cold open: dawn, 29 May 1453, the drums on the walls.
 | # | chapter | question | scenes | end hook |

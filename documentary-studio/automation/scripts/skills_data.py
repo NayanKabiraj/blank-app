@@ -221,7 +221,7 @@ SKILLS = {
   ["No chapter is monotone.", "Emotion matches the facts.", "Intensity builds toward the climax."]),
 "narration-pacing-controller": ("narration", "Controls words per second and line length for the chosen voice. Use when lines run long on the clip.",
   "Ensures each line fits its scene.",
-  ["Measure words per line and estimated seconds at the configured speed.", "Split lines over about 11 seconds.", "Pad short lines only when the picture needs time.", "Write durations.json after the voice render."],
+  ["Measure non-space characters per line and estimate seconds with the measured rate in config/narration.yaml (Arjun, Hindi: about 8.6 characters per second plus 0.3 s; word counts alone under-estimate long-word lines).", "Split or tighten lines over 11 seconds (about 92 characters).", "Pad short lines only when the picture needs time.", "Write durations.json after the voice render."],
   "lines, durations", "line-length report",
   ["Every line 2-15 seconds in the final cut.", "No frozen picture because of a long line.", "Total runtime reported."]),
 "pronunciation-guide-builder": ("narration", "Builds a pronunciation guide for names, places and terms. Use when a script contains foreign or uncommon names.",
@@ -241,7 +241,7 @@ SKILLS = {
   ["Transcript matches script.", "Names pronounced as in the guide.", "No segment over the limit."]),
 "narration-duration-estimator": ("narration", "Estimates narration runtime from word count and configured speed. Use at outline and again at final script.",
   "Runtime math for planning.",
-  ["Count spoken words per line.", "Divide by the configured words per minute (config/narration.yaml).", "Add pause allowances.", "Compare with the tier target and report the delta."],
+  ["Count non-space characters and words per line.", "Use the measured characters per second in config/narration.yaml (words per minute is only the fallback); pause tags count only for a human narrator, not for the TTS.", "Re-measure the rate from the first real render and update the config.", "Compare with the tier target and report the delta."],
   "narration lines, speaking speed", "runtime estimate",
   ["Uses real word counts, never guesses.", "States the speaking speed used.", "Flags deltas over 5 percent."]),
 # ---------------- visual ----------------

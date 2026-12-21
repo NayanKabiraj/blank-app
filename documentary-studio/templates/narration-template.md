@@ -9,6 +9,6 @@ Tags: [PAUSE] [LONG PAUSE] [WHISPER] [LOW VOICE] [EMPHASIS] [SLOW] [BUILD INTENS
 1. [EMPHASIS]<key word> ... [PAUSE] <line>
 
 ## Runtime
-words: <n>   speed: <wpm>   estimated: <mm:ss>   longest line: <s>
+words: <n>   speed: <wpm>   estimated: <mm:ss> (measured chars per second)   longest line: <s>
 ## Pronunciation guide
 | name | spoken form | notes |

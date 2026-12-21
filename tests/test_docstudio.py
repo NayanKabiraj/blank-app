@@ -43,7 +43,13 @@ def test_new_project_creates_gated_structure(monkeypatch):
     try:
         ap = json.loads((d / "approval.json").read_text())
         assert ap["publishing"] is None and ap["paid_generation"] is None
-        assert (d / "manifest.json").exists() and json.loads((d / "manifest.json").read_text())["word_budget"] == 15 * 138
+        assert (d / "manifest.json").exists() and json.loads((d / "manifest.json").read_text())["word_budget"] == 15 * 125
     finally:
         import shutil
         shutil.rmtree(d)
+
+
+def test_runtime_estimator_character_model():
+    # measured model: non-space characters / cps + pad, pause tags ignored (the TTS reads the clean text)
+    r = estimate_runtime.estimate(["अब स [PAUSE] क ख"], 125, {"[PAUSE]": 5}, 11, cps=2.0, pad=0.5)
+    assert r["seconds"] == 3.0  # 5 non-space characters / 2 + 0.5
