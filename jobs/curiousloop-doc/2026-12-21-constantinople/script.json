@@ -555,18 +555,19 @@
  },
  "lines": [
   {
-   "line": "उनतीस मई, चौदह सौ तिरपन की सुबह, एक हज़ार साल पुराने शहर की दीवारों पर आख़िरी बार नगाड़े गूँजे। सवाल यह है कि इतनी ऊँची दीवारों वाला शहर आख़िर गिरा कैसे?",
+   "line": "उनतीस मई, चौदह सौ तिरपन। भोर से पहले, हज़ार साल पुरानी दीवारों पर नगाड़े गूँजते हैं। सवाल एक ही: इतना महफ़ूज़ शहर गिरा कैसे?",
    "kind": "siege",
    "subject": "Constantinople's great land walls at dawn on 29 May 1453, Ottoman stickman soldiers with ladders and a huge bombard below, Byzantine defenders with gold and red banners on the towers, smoke and drifting dust",
    "chapter": "1 · सवाल",
    "label": "29 मई 1453 · कॉन्स्टैंटिनोपल",
    "claims": [
     "C13",
-    "C28"
+    "C28",
+    "C9"
    ]
   },
   {
-   "line": "यह कॉन्स्टैंटिनोपल था, रोमन साम्राज्य की आख़िरी राजधानी, जहाँ तीन तरफ़ पानी था और ज़मीन की तरफ़ क़रीब साढ़े पाँच किलोमीटर लंबी, दोहरी दीवार।",
+   "line": "यह कॉन्स्टैंटिनोपल है। तीन तरफ़ समुद्र, और ज़मीन की तरफ़ साढ़े पाँच किलोमीटर लंबी दोहरी दीवार। रोमन साम्राज्य की आख़िरी राजधानी।",
    "kind": "city",
    "subject": "Constantinople seen from the sea in 1453, the great domed church, red tiled roofs, the Theodosian land walls closing the city on the western side and sea walls along the water",
    "chapter": null,
@@ -576,7 +577,7 @@
    ]
   },
   {
-   "line": "यह शहर यूरोप और एशिया के बीच बोस्फ़ोरस पर बसा था। जो इसे थामता, वह काले सागर और भूमध्य सागर के बीच के रास्ते पर भी पकड़ बना लेता।",
+   "line": "बोस्फ़ोरस पर बसा यह शहर यूरोप और एशिया का दरवाज़ा था। जो इसे थामता, काले सागर और भूमध्य सागर के रास्ते पर उसकी पकड़ होती।",
    "kind": "map",
    "subject": "the Bosphorus strait between Europe and Asia joining the Black Sea and the Sea of Marmara, with Constantinople as a golden walled shape on the European shore and ships on glowing dotted routes",
    "chapter": null,
@@ -586,7 +587,7 @@
    ]
   },
   {
-   "line": "पर इस बार हमलावर कोई मामूली सुल्तान नहीं था। इक्कीस साल का मेहमद दूसरा, जिसने ठान लिया था कि यह शहर उसके नाम से याद किया जाएगा।",
+   "line": "और इस बार दरवाज़े पर इक्कीस साल का एक सुल्तान खड़ा था: मेहमद दूसरा। उसका इरादा साफ़ था। यह शहर अब उसका होगा।",
    "kind": "portrait",
    "subject": "Sultan Mehmed II, a young stickman in a white turban and a red cloak with golden embroidery, standing before an Ottoman army tent at sunrise",
    "chapter": null,
@@ -596,7 +597,7 @@
    ]
   },
   {
-   "line": "इस कहानी में एक दानवाकार तोप है, जहाज़ों का पहाड़ी सफ़र है, और आख़िरी रात के कुछ ऐसे पल हैं जिन पर इतिहासकार आज भी एकमत नहीं हैं।",
+   "line": "इस कहानी में एक दानवाकार तोप है, पहाड़ पार करते जहाज़ हैं, और आख़िरी रात के कुछ पल, जिन पर इतिहासकार आज भी एकमत नहीं।",
    "kind": "map",
    "subject": "a map with a long glowing dotted route carrying a giant cannon over land and tiny ships over a hill toward a walled city by the sea",
    "chapter": null,
@@ -604,7 +605,7 @@
    "style": true
   },
   {
-   "line": "सम्राट कॉन्स्टैंटिन ग्यारहवें छह जनवरी, चौदह सौ उनचास को मिस्त्रा में सम्राट घोषित हुए। बारह मार्च को वे राजधानी पहुँचे, पर उनका राज्याभिषेक कभी नहीं हुआ।",
+   "line": "छह जनवरी, चौदह सौ उनचास को मिस्त्रा में कॉन्स्टैंटिन ग्यारहवें सम्राट घोषित हुए। बारह मार्च को राजधानी पहुँचे। राज्याभिषेक? वह कभी हुआ ही नहीं।",
    "kind": "portrait",
    "subject": "Emperor Constantine XI, a stickman in a purple and gold Byzantine robe with a simple gold circlet, in a Byzantine palace hall with arched windows",
    "chapter": "2 · दो शासक, एक शहर",
@@ -614,7 +615,7 @@
    ]
   },
   {
-   "line": "साम्राज्य अब सिमटकर एक शहर और उसके आसपास के इलाक़े भर का रह गया था। शहर की आबादी शायद पचास हज़ार से भी कम थी।",
+   "line": "कभी का विशाल साम्राज्य अब लगभग एक शहर रह गया था, जिसकी आबादी शायद पचास हज़ार से भी कम थी।",
    "kind": "court",
    "subject": "a half-empty Byzantine council chamber with a few stickman advisers and guards, faded golden mosaics, a tall candle stand, the emperor at the head of the table",
    "chapter": null,
@@ -624,7 +625,7 @@
    ]
   },
   {
-   "line": "मदद के लिए कॉन्स्टैंटिन ने पश्चिमी यूरोप की ओर देखा। चौदह सौ उनतालीस में चर्चों के मिलन की घोषणा हो चुकी थी, पर जो मदद आई, वह बहुत कम थी।",
+   "line": "मदद के लिए कॉन्स्टैंटिन ने पश्चिम की ओर देखा। चर्चों के मिलन की घोषणा हो चुकी थी, फिर भी यूरोप से मदद बहुत कम आई।",
    "kind": "court",
    "subject": "Byzantine envoys in long robes pleading before Western European stickman nobles and church officials in a stone hall",
    "chapter": null,
@@ -634,7 +635,7 @@
    ]
   },
   {
-   "line": "शहर की असली ताक़त थियोडोसियन दीवारें थीं। भीतरी दीवार क़रीब बारह मीटर ऊँची थी, उसमें छियानवे मीनारें थीं, और आगे बाहरी दीवार तथा इक्कीस मीटर चौड़ी खाई थी।",
+   "line": "शहर की असली ताक़त उसकी थियोडोसियन दीवारें थीं: भीतरी दीवार बारह मीटर ऊँची, छियानवे मीनारें, फिर बाहरी दीवार, और सामने बीस मीटर से चौड़ी खाई।",
    "kind": "siege",
    "subject": "the inner and outer Theodosian walls with the moat in front, seen from below: a tall inner wall with many towers, a lower outer wall and a wide ditch",
    "chapter": null,
@@ -644,7 +645,7 @@
    ]
   },
   {
-   "line": "ये दीवारें पाँचवीं सदी में बनी थीं। सन चार सौ सैंतालीस के भूकंप में सत्तावन मीनारें गिरीं, तो शहर ने सिर्फ़ साठ दिनों में उन्हें फिर खड़ा कर दिया।",
+   "line": "ये दीवारें पाँचवीं सदी में बनीं। चार सौ सैंतालीस के भूकंप में सत्तावन मीनारें गिरीं, पर साठ दिन में फिर खड़ी कर दी गईं।",
    "kind": "city",
    "subject": "the Theodosian land walls under repair after an earthquake, stickman workers on scaffolds with ropes, stone blocks and carts along a long line of towers",
    "chapter": null,
@@ -654,7 +655,7 @@
    ]
   },
   {
-   "line": "खाड़ी की तरफ़ भी बचाव था। गोल्डन हॉर्न के मुहाने पर लकड़ी के लट्ठों पर तैरती एक भारी ज़ंजीर दुश्मन के जहाज़ों को भीतर आने से रोकती थी।",
+   "line": "समुद्र की तरफ़ एक और ढाल थी: गोल्डन हॉर्न के मुहाने पर लट्ठों पर तैरती भारी ज़ंजीर, जो दुश्मन के जहाज़ों को रोकती थी।",
    "kind": "sea",
    "subject": "the entrance of the Golden Horn closed by a thick iron chain floating on wooden logs, small Byzantine and Italian galleys behind it, Ottoman ships beyond",
    "chapter": null,
@@ -664,7 +665,7 @@
    ]
   },
   {
-   "line": "फिर भी कॉन्स्टैंटिन के पास सात-आठ हज़ार सैनिक थे, जिनमें क़रीब दो हज़ार विदेशी थे, और उन्हें बारह मील लंबी दीवार की रखवाली करनी थी।",
+   "line": "फिर भी रक्षक कितने थे? सात-आठ हज़ार, जिनमें दो हज़ार विदेशी। और सामने बारह मील लंबी दीवार, जिसके हर हिस्से पर पहरा ज़रूरी था।",
    "kind": "siege",
    "subject": "Byzantine soldiers and foreign Genoese and Venetian stickman soldiers spread thinly along a long wall walkway at sunset, a commander pointing along the endless wall",
    "chapter": null,
@@ -674,7 +675,7 @@
    ]
   },
   {
-   "line": "उधर मेहमद ने चौदह सौ बावन में बोस्फ़ोरस के सबसे तंग हिस्से पर, जहाँ जलडमरूमध्य सिर्फ़ छह सौ साठ मीटर चौड़ा है, रूमेलीहिसारी क़िला बनवाना शुरू किया।",
+   "line": "उधर मेहमद ने चौदह सौ बावन में बोस्फ़ोरस के सबसे तंग हिस्से पर, सिर्फ़ छह सौ साठ मीटर चौड़े पानी पर, क़िला बनवाना शुरू किया।",
    "kind": "map",
    "subject": "the narrowest point of the Bosphorus with a new square fortress with three tall towers on the European shore and an older fortress on the Asian shore facing it, ships on glowing dotted routes between",
    "chapter": "3 · तोप और क़िला",
@@ -684,7 +685,7 @@
    ]
   },
   {
-   "line": "मक़सद साफ़ था: काले सागर से आने वाली हर मदद काट देना। जो जहाज़ क़िले के इशारे को अनसुना करता, उस पर तोप चल सकती थी।",
+   "line": "मक़सद साफ़ था: काले सागर से आने वाली हर मदद काट देना। इशारा अनसुना करने वाले जहाज़ पर क़िले की तोपें चल सकती थीं।",
    "kind": "sea",
    "subject": "Ottoman cannons on a stone fortress above the narrow strait firing a warning shot over the water at passing merchant ships with square sails",
    "chapter": null,
@@ -694,7 +695,7 @@
    ]
   },
   {
-   "line": "इसी बीच ऑरबान नाम का तोप-निर्माता सामने आया, जो ट्रांसिल्वेनिया का रहने वाला था। उसने सबसे पहले अपनी सेवाएँ सम्राट कॉन्स्टैंटिन को ही दीं।",
+   "line": "तभी एक तोप-निर्माता सामने आया, ऑरबान, ट्रांसिल्वेनिया का रहने वाला। उसने अपनी कारीगरी सबसे पहले सम्राट कॉन्स्टैंटिन को ही पेश की।",
    "kind": "portrait",
    "subject": "Orban, a stickman master cannon-founder in a dark leather apron with soot on his hands, standing before a huge bronze cannon mould and a glowing furnace",
    "chapter": null,
@@ -704,7 +705,7 @@
    ]
   },
   {
-   "line": "पर सम्राट के पास उसे देने के लिए न वेतन था, न सामान। ऑरबान सुल्तान के पास चला गया, और मेहमद ने उसे वह सब कुछ दिया जो वह चाहता था।",
+   "line": "सम्राट के पास न वेतन था, न सामान। ऑरबान सुल्तान के पास चला गया, और मेहमद ने उसे वह सब दिया, जो वह चाहता था।",
    "kind": "court",
    "subject": "Sultan Mehmed II seated receiving the cannon founder, who bows, in an Ottoman tent-palace hall with rich red and gold fabrics and viziers watching",
    "chapter": null,
@@ -714,7 +715,7 @@
    ]
   },
   {
-   "line": "तीन महीनों में एद्रिने में एक दानवाकार तोप ढाली गई, क़रीब साढ़े आठ मीटर लंबी। उसे क़रीब ढाई सौ किलोमीटर खींचने में साठ से ज़्यादा बैल और सैकड़ों आदमी लगे।",
+   "line": "तीन महीनों में एद्रिने में साढ़े आठ मीटर लंबी तोप ढाली गई। उसे क़रीब ढाई सौ किलोमीटर खींचने में साठ से ज़्यादा बैल लगे।",
    "kind": "march",
    "subject": "sixty oxen and hundreds of stickman workers dragging a gigantic bronze cannon on a wooden sledge along a muddy road through hills",
    "chapter": null,
@@ -724,7 +725,7 @@
    ]
   },
   {
-   "line": "वह तोप क़रीब साढ़े पाँच सौ किलो का पत्थर का गोला दाग सकती थी, पर दिन में सिर्फ़ सात बार, क्योंकि हर गोले के बाद उसे ठंडा करना पड़ता था।",
+   "line": "उसका गोला क़रीब साढ़े पाँच सौ किलो का पत्थर था। तोप दिन में बस सात बार चलती, हर गोले के बाद उसे ठंडा करना पड़ता।",
    "kind": "artifact",
    "subject": "a huge round stone cannonball beside a section of a bronze cannon barrel in warm firelight, soot and sparks on a rough workshop table",
    "chapter": null,
@@ -734,7 +735,7 @@
    ]
   },
   {
-   "line": "सुल्तान के पास सत्तर के आसपास तोपें थीं। फ़ौज के आकार पर स्रोत एकमत नहीं हैं: आधुनिक अनुमान पचास से अस्सी हज़ार का है, पश्चिमी गवाह एक से तीन लाख बताते हैं।",
+   "line": "सत्तर के आसपास तोपें। और फ़ौज? आधुनिक अनुमान पचास से अस्सी हज़ार, पर पश्चिमी गवाह एक से तीन लाख तक बताते हैं।",
    "kind": "war",
    "subject": "a vast Ottoman army camp of thousands of tents before the walls of Constantinople, rows of stickman soldiers, banners, and a line of cannons in batteries aimed at the walls",
    "chapter": null,
@@ -744,7 +745,7 @@
    ]
   },
   {
-   "line": "दो अप्रैल को उस्मानी फ़ौज ने डेरा डाला, पाँच अप्रैल को सुल्तान ख़ुद पहुँचा, और छह अप्रैल से घेराबंदी चलने लगी, जो कुल तिरपन दिन चली।",
+   "line": "दो अप्रैल को उस्मानी फ़ौज ने डेरा डाला। पाँच अप्रैल को सुल्तान पहुँचा। छह अप्रैल से घेराबंदी शुरू हुई, और यह कुल तिरपन दिन चली।",
    "kind": "war",
    "subject": "Ottoman troops marching up to the walls in early April 1453, tents, trenches, siege lines and banners in front of the great city walls",
    "chapter": "4 · घेराबंदी",
@@ -754,7 +755,7 @@
    ]
   },
   {
-   "line": "जनवरी में ही जेनोआ का सरदार ग्यूस्टिनियानी सात सौ सैनिकों के साथ पहुँच चुका था, और सम्राट ने उसे ज़मीनी दीवारों की कमान सौंप दी थी।",
+   "line": "जेनोआ का सरदार ग्यूस्टिनियानी जनवरी से शहर में था, सात सौ सैनिकों के साथ। सम्राट ने उसी को ज़मीनी दीवारों की कमान सौंपी थी।",
    "kind": "portrait",
    "subject": "Giovanni Giustiniani, a stickman Genoese captain in a polished steel breastplate and a plumed helmet, standing on a wall walkway with his men behind him",
    "chapter": null,
@@ -764,7 +765,7 @@
    ]
   },
   {
-   "line": "तोपों ने दीवारों पर गोले बरसाए और शहर की हिम्मत हिलाई, पर स्रोतों के मुताबिक़ वे दीवार को पूरी तरह भेद नहीं पाईं।",
+   "line": "तोपें दिन-रात गोले बरसाती रहीं। दीवारें हिलीं, हौसले भी, पर स्रोतों के मुताबिक़ वे दीवार को पूरी तरह भेद नहीं पाईं।",
    "kind": "siege",
    "subject": "Ottoman cannons firing at the tall land walls of Constantinople, stone shot striking the towers, dust and smoke rising, stickman defenders on the battlements",
    "chapter": null,
@@ -774,7 +775,7 @@
    ]
   },
   {
-   "line": "अठारह अप्रैल को पहला बड़ा हमला हुआ, जिसे क़रीब चार घंटे में नाकाम कर दिया गया। रक्षकों को कुछ देर के लिए उम्मीद की किरण मिली।",
+   "line": "अठारह अप्रैल को पहला बड़ा हमला हुआ, और क़रीब चार घंटे में नाकाम कर दिया गया। रक्षकों को कुछ देर उम्मीद की एक किरण दिखी।",
    "kind": "siege",
    "subject": "the first assault: Ottoman stickman soldiers with ladders running at the outer wall at dusk, defenders pushing them back, torch light on the walls",
    "chapter": null,
@@ -784,7 +785,7 @@
    ]
   },
   {
-   "line": "उस्मानी बेड़ा गोल्डन हॉर्न में घुसना चाहता था, पर ज़ंजीर रास्ता रोके खड़ी थी। बीस अप्रैल को चार ईसाई जहाज़ भीतर पहुँच गए, जिससे शहर में राहत की ख़बर फैली।",
+   "line": "बीस अप्रैल को चार ईसाई जहाज़ खाड़ी में पहुँच गए, और शहर में राहत की ख़बर फैली। पर मेहमद के पास एक अनोखा जवाब था।",
    "kind": "sea",
    "subject": "four tall Christian sailing ships pushing through the sea with a fleet of smaller Ottoman galleys around them, billowing sails, sunrise over the Golden Horn",
    "chapter": null,
@@ -794,7 +795,7 @@
    ]
   },
   {
-   "line": "तब मेहमद ने जहाज़ों को गलाता की पहाड़ी के ऊपर से, चिकने लट्ठों की पटरी पर खींचकर, गोल्डन हॉर्न में उतार दिया। तारीख़ बाईस अप्रैल मानी जाती है, एक स्रोत में तेईस।",
+   "line": "सुल्तान ने जहाज़ों को गलाता की पहाड़ी के ऊपर से, चिकने लट्ठों पर खींचकर, खाड़ी में उतार दिया। तारीख़ बाईस अप्रैल, कुछ स्रोतों में तेईस।",
    "kind": "map",
    "subject": "a map of the Bosphorus and the Golden Horn bay with a glowing dotted route over the hill of Galata carrying tiny ships overland from the Bosphorus into the Golden Horn",
    "chapter": null,
@@ -804,7 +805,7 @@
    ]
   },
   {
-   "line": "शहर के भीतर तनाव था। बाद के वृत्तांतों में अजीब संकेतों की चर्चा है: चाँद का ग्रहण, घना कोहरा, और हागिया सोफ़िया के गुंबद पर रोशनी। इन कहानियों का आधार कमज़ोर है।",
+   "line": "शहर में तनाव था। बाद के वृत्तांतों में अजीब संकेतों की चर्चा है: चाँद का ग्रहण, घना कोहरा, गुंबद पर रोशनी। आधार कमज़ोर है।",
    "kind": "city",
    "subject": "Constantinople at night with a pale partial moon, thick fog around the great domed church and a faint glow above its dome, stickman citizens in the street looking up",
    "chapter": null,
@@ -814,7 +815,7 @@
    ]
   },
   {
-   "line": "अट्ठाईस मई का दिन दोनों तरफ़ तैयारी और प्रार्थना में बीता। शहर के लोग और सैनिक विशाल चर्च में जमा हुए, जहाँ मोमबत्तियों की रोशनी में आख़िरी रात उतर रही थी।",
+   "line": "अट्ठाईस मई का दिन तैयारी और प्रार्थना में बीता। सैनिक और नागरिक विशाल चर्च में जमा हुए, और मोमबत्तियों की रोशनी में आख़िरी रात उतरी।",
    "kind": "court",
    "subject": "stickman Byzantine soldiers and citizens kneeling in prayer inside a vast church lit by candles and hanging lamps, on the eve of the assault",
    "chapter": "5 · आख़िरी रात",
@@ -824,7 +825,7 @@
    ]
   },
   {
-   "line": "उनतीस मई को आधी रात के कुछ ही देर बाद अंतिम हमला शुरू हुआ। आख़िरी लहर सुल्तान के सबसे चुनिंदा सैनिकों, जेनिसरियों की थी।",
+   "line": "उनतीस मई, आधी रात के कुछ ही देर बाद, अंतिम हमला शुरू हुआ। और आख़िरी लहर सुल्तान के सबसे चुनिंदा सैनिकों की थी: जेनिसरी।",
    "kind": "war",
    "subject": "the final assault at night, waves of Ottoman soldiers with torches and ladders rushing the walls of Constantinople, drums, banners, smoke, defenders with Byzantine banners on the towers",
    "chapter": null,
@@ -834,7 +835,7 @@
    ]
   },
   {
-   "line": "उनके सामने तीन हज़ार से ज़्यादा थके हुए रक्षक नहीं थे, जिनकी कमान ग्यूस्टिनियानी के पास थी। दीवार का यह मेसोटाइकियन नाम वाला हिस्सा सबसे कमज़ोर माना जाता था।",
+   "line": "उनके सामने तीन हज़ार से ज़्यादा थके रक्षक नहीं थे, जिनकी कमान ग्यूस्टिनियानी के पास थी। दीवार का यही हिस्सा सबसे कमज़ोर माना जाता था।",
    "kind": "siege",
    "subject": "a fragile section of wall between two towers with a stockade of timber and earth on top, a small band of exhausted defenders facing elite Ottoman troops with ladders",
    "chapter": null,
@@ -844,7 +845,7 @@
    ]
   },
   {
-   "line": "तभी तोप के गोले या तीर से ग्यूस्टिनियानी घायल हुआ और अपनी जगह छोड़कर पीछे चला गया। कहते हैं, उसी पल रक्षकों का हौसला डगमगाने लगा।",
+   "line": "और तभी, तोप के गोले या तीर से, ग्यूस्टिनियानी घायल हुआ और अपनी जगह छोड़कर पीछे चला गया। रक्षकों का हौसला डगमगाने लगा।",
    "kind": "portrait",
    "subject": "Giustiniani wounded and being helped from the wall by two stickman soldiers, his breastplate dented, torch smoke behind, defenders looking back anxiously",
    "chapter": null,
@@ -854,7 +855,7 @@
    ]
   },
   {
-   "line": "पर यहाँ इतिहासकार बँटे हैं। वेनिस के गवाह निकोलो बारबारो के मुताबिक़ उसे हल्की चोट थी, या शायद थी ही नहीं, जबकि जेनोआ ने कायरता के आरोपों को सख़्ती से ख़ारिज किया।",
+   "line": "पर इतिहासकार यहाँ बँटे हैं। वेनिस के गवाह बारबारो के मुताबिक़ चोट हल्की थी, या थी ही नहीं। जेनोआ ने कायरता का आरोप ठुकराया।",
    "kind": "artifact",
    "subject": "an old parchment diary with a quill and an inkwell by candlelight, pages with no readable writing",
    "chapter": null,
@@ -864,7 +865,7 @@
    ]
   },
   {
-   "line": "एक और रहस्य है कर्कोपोर्टा नाम का छोटा द्वार। डूकस के मुताबिक़ वह भूल से खुला रह गया और क़रीब पचास सैनिक भीतर घुसे, पर खुदाई में मेल खाता द्वार नहीं मिला।",
+   "line": "एक और रहस्य: कर्कोपोर्टा, एक छोटा द्वार। डूकस के मुताबिक़ वह खुला रह गया और पचास सैनिक घुसे। पर खुदाई में उसका मेल नहीं मिला।",
    "kind": "siege",
    "subject": "a small narrow postern gate at the foot of a tower in the wall of Constantinople, slightly open, a few Ottoman stickman soldiers slipping through at night by torchlight",
    "chapter": null,
@@ -874,7 +875,7 @@
    ]
   },
   {
-   "line": "जैसे-जैसे हमलावर भीतर पहुँचे, रक्षकों की क़तारें बिखरती गईं और गलियों में लड़ाई फैल गई। भोर होते-होते शहर का भाग्य तय हो चुका था।",
+   "line": "जैसे-जैसे हमलावर भीतर पहुँचे, रक्षकों की क़तारें बिखरने लगीं और गलियों में लड़ाई फैल गई। भोर तक शहर का भाग्य तय हो चुका था।",
    "kind": "siege",
    "subject": "Ottoman soldiers pouring through a broken gate into the narrow stone streets of Constantinople at first light, seen from low, banners tilting and smoke rising",
    "chapter": null,
@@ -884,7 +885,7 @@
    ]
   },
   {
-   "line": "सम्राट कॉन्स्टैंटिन आख़िर तक लड़ते रहे, ज़्यादातर वृत्तांत यही कहते हैं। उनकी मौत का कोई भरोसेमंद चश्मदीद ब्यौरा नहीं बचा है।",
+   "line": "सम्राट कॉन्स्टैंटिन आख़िर तक लड़ते रहे, ज़्यादातर वृत्तांत यही कहते हैं। उनकी मौत का कोई भरोसेमंद चश्मदीद ब्यौरा आज नहीं बचा।",
    "kind": "portrait",
    "subject": "Emperor Constantine XI in the purple robe lifting a sword at the wall as the dawn sky glows, the Byzantine double-headed eagle banner behind him",
    "chapter": null,
@@ -894,7 +895,7 @@
    ]
   },
   {
-   "line": "कोई कहता है वे लड़ते हुए गिरे, किसी के मुताबिक़ उस्मानी सैनिकों ने उन्हें मारा, और बारबारो लिखते हैं कि ठीक-ठीक किसी को मालूम ही नहीं था।",
+   "line": "कोई कहता है वे लड़ते हुए गिरे, किसी के मुताबिक़ उस्मानी सैनिकों ने उन्हें मारा। बारबारो लिखते हैं कि ठीक-ठीक किसी को मालूम नहीं था।",
    "kind": "artifact",
    "subject": "a torn Byzantine eagle banner and a dropped round shield and spear on cobblestones in grey dawn light",
    "chapter": null,
@@ -904,7 +905,7 @@
    ]
   },
   {
-   "line": "उस दिन शहर में लूटपाट हुई। एक अनुमान के मुताबिक़ क़रीब चार हज़ार नागरिक मारे गए और क़रीब तीस हज़ार को ग़ुलाम बनाया या बेच दिया गया।",
+   "line": "लूटपाट हुई। एक अनुमान में क़रीब चार हज़ार नागरिक मारे गए, तीस हज़ार ग़ुलाम बनाए या बेचे गए। एक वृत्तांत संख्या दोगुनी बताता है।",
    "kind": "city",
    "subject": "Constantinople at midday with smoke rising over rooftops, lines of stickman citizens being led through the streets by soldiers, ships waiting in the harbour",
    "chapter": "6 · शहर गिरा",
@@ -914,7 +915,7 @@
    ]
   },
   {
-   "line": "मेहमद ने शहर में प्रवेश किया। हागिया सोफ़िया जस्टिनियन के समय, पाँच सौ बत्तीस से पाँच सौ सैंतीस के बीच बनी थी, क़रीब बयासी मीटर लंबी और पचपन मीटर ऊँची।",
+   "line": "मेहमद ने शहर में प्रवेश किया। हागिया सोफ़िया पाँच सौ बत्तीस और सैंतीस के बीच जस्टिनियन के समय बनी: बयासी मीटर लंबी, पचपन ऊँची।",
    "kind": "portrait",
    "subject": "Sultan Mehmed II on horseback entering a vast domed church, a young stickman in a white turban, soldiers lowering their weapons, light through high windows",
    "chapter": null,
@@ -925,7 +926,7 @@
    ]
   },
   {
-   "line": "पहली जून को शुक्रवार की नमाज़ वहाँ पढ़ी गई और इमारत को मस्जिद बनाने का आदेश हुआ। बाद में वह संग्रहालय बनी, और दो हज़ार बीस से फिर मस्जिद है।",
+   "line": "पहली जून को शुक्रवार की नमाज़ हुई और इमारत को मस्जिद बनाने का आदेश आया। बाद में संग्रहालय बनी, फिर दो हज़ार बीस से मस्जिद।",
    "kind": "city",
    "subject": "the great domed church Hagia Sophia with a minaret rising beside it in warm light, stickman visitors crossing the courtyard",
    "chapter": null,
@@ -935,7 +936,7 @@
    ]
   },
   {
-   "line": "मेहमद ने राजधानी एद्रिने से हटाकर कॉन्स्टैंटिनोपल को बना लिया और ख़ुद को रोम का सीज़र, यानी क़ैसर-ए-रूम, कहना शुरू किया। पश्चिमी यूरोप ने यह उपाधि नहीं मानी।",
+   "line": "मेहमद ने राजधानी एद्रिने से हटाकर यहीं बना ली और ख़ुद को रोम का सीज़र, क़ैसर-ए-रूम, कहने लगा। पश्चिमी यूरोप ने यह उपाधि नहीं मानी।",
    "kind": "court",
    "subject": "Sultan Mehmed II in a new palace hall of Constantinople with viziers and scholars, a golden eagle and Ottoman banners, a map on the wall",
    "chapter": null,
@@ -945,7 +946,7 @@
    ]
   },
   {
-   "line": "उसने यूनानी चर्च को चलते रहने दिया और चौदह सौ चौवन में गेन्नाडियस स्कॉलरियस को पैट्रिआर्क बनाया। इस तरह शहर की यूनानी आबादी का एक ढाँचा बचा रहा।",
+   "line": "उसने यूनानी चर्च को चलते रहने दिया, और चौदह सौ चौवन में गेन्नाडियस स्कॉलरियस को पैट्रिआर्क बनाया। यूनानी आबादी का एक ढाँचा बचा रहा।",
    "kind": "court",
    "subject": "a Greek Orthodox patriarch in black robes standing before Mehmed II who offers a staff of office, both in a stone hall with candles",
    "chapter": null,
@@ -955,7 +956,7 @@
    ]
   },
   {
-   "line": "बाहर बचे यूनानी इलाक़े भी जल्दी सिमट गए। मिस्त्रा चौदह सौ साठ में गिरा और ट्रेबिज़ोंड चौदह सौ इकसठ में, और रोमन परंपरा का आख़िरी राज्य ख़त्म हो गया।",
+   "line": "बाहर बचे यूनानी इलाक़े भी सिमट गए: मिस्त्रा चौदह सौ साठ में गिरा, ट्रेबिज़ोंड चौदह सौ इकसठ में। रोमन परंपरा का आख़िरी राज्य ख़त्म हुआ।",
    "kind": "map",
    "subject": "Mystras in the Peloponnese and Trebizond on the Black Sea coast fading from Byzantine gold to Ottoman red on a painted map, tiny armies on dotted routes",
    "chapter": "7 · बदलती दुनिया",
@@ -965,7 +966,7 @@
    ]
   },
   {
-   "line": "कुछ विद्वान कहते हैं कि भागते यूनानी विद्वानों ने पश्चिम में पुनर्जागरण को बल दिया। पर इसका असर कितना था, और शहर का गिरना तय था या नहीं, इस पर बहस है।",
+   "line": "भागते यूनानी विद्वानों ने पुनर्जागरण को बल दिया, ऐसा कुछ विद्वान मानते हैं। असर कितना था, और गिरना तय था या नहीं, बहस है।",
    "kind": "artifact",
    "subject": "an open old book, a scroll and a brass astrolabe on a wooden table in an Italian study, candle flame, no writing visible",
    "chapter": "8 · सबक़",
@@ -976,7 +977,7 @@
    ]
   },
   {
-   "line": "शायद सबसे उलटा सबक़ यही है कि दीवार की ऊँचाई अकेली काफ़ी नहीं होती। लोग, साधन, साथी और कुछ फ़ैसले मिलकर तय करते हैं कि शहर टिकेगा या नहीं।",
+   "line": "सबसे उलटा सबक़ शायद यही है: दीवार की ऊँचाई अकेली काफ़ी नहीं। लोग, साधन, साथी और फ़ैसले मिलकर तय करते हैं, शहर टिकेगा या नहीं।",
    "kind": "portrait",
    "subject": "a lone stickman in a red cloak and bronze helmet standing on a tall ancient wall looking out over the sea at sunset, the sea walls stretching away",
    "chapter": null,
@@ -984,7 +985,7 @@
    "style": true
   },
   {
-   "line": "आपके हिसाब से कॉन्स्टैंटिनोपल बचाया जा सकता था? क्या सबसे बड़ी वजह तोप थी, कमज़ोर मदद थी या कुछ और? अपनी राय कमेंट में ज़रूर बताइए।",
+   "line": "आपको क्या लगता है, क्या कॉन्स्टैंटिनोपल बचाया जा सकता था? तोप, कमज़ोर मदद या कुछ और? अपनी राय कमेंट में ज़रूर बताइए।",
    "kind": "portrait",
    "subject": "the stickman guide in a red cloak and bronze helmet on a hill looking toward the skyline of a walled city at dusk",
    "chapter": null,
@@ -999,5 +1000,6 @@
    "label": null,
    "style": true
   }
- ]
+ ],
+ "narration_version": "v2 (better narration, 21 Dec 2026): cinematic rhythm, lines <= about 25 words (<= 11 s at 138 wpm), same scenes and claims as v1"
 }
