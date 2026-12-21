@@ -34,7 +34,7 @@ PLANS = {"waking": ["08:00", "11:00", "14:00", "17:00", "20:00", "22:30"],
 CHANNEL_PLANS = {
     "storybook": {"short": ["12:30", "19:30"], "long": ["21:00"]},     # StorySutra: Hindi hacks at midday, the bedtime story before 8 pm, documentaries at 9 pm
     "account2": {"short": ["13:00", "18:30"], "long": ["21:00"]},      # Rupkothar Rannaghor: hack Short after lunch, recipe Short before dinner prep, documentaries at 9 pm
-    "main": {"long": ["21:00"]},          # CuriousLoop: a Hindi history documentary every second day at 9 pm (owner, 20 Dec 2026)
+    "main": {"long": ["18:30", "21:00"]},   # Echoes of Time: Shadows of the Jungle 18:30, history 21:00 (owner, 21 Dec 2026)
 }
 LEAD_MINUTES = 20            # YouTube needs the slot to be in the future; keep a margin for the upload itself
 STATE = config.DATA_DIR / "upload_slots.json"
