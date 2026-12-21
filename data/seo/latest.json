@@ -1,672 +1,1056 @@
 {
- "generated": "2026-12-21T00:14:40+00:00",
+ "generated": "2026-12-21T04:42:50+00:00",
  "queries": {
-  "dudh puli recipe bangla": {
+  "constantinople ka patan": {
    "suggest": [
     {
-     "phrase": "dudh puli pitha recipe bangla",
-     "score": 1.33
+     "phrase": "constantinople",
+     "score": 8.0
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 980,
+    "share_shorts": 0.0,
+    "share_questions": 0.13,
+    "median_title_chars": 76,
+    "recurring_words": [
+     "fethi",
+     "kapatan",
+     "constantinople",
+     "stanbul'un",
+     "fall"
+    ],
+    "common_tags": [
+     "fatih sultan mehmet",
+     "fatih sultan mehmed",
+     "1453",
+     "sultan mehmed",
+     "osmanlı tarihi",
+     "history"
+    ],
+    "outliers": [
+     {
+      "title": "Walls of Constantinople | Turkish History",
+      "channel": "Sajid Afzal (Mahar)",
+      "views": 924102,
+      "subs": 207000,
+      "ratio": 4.5,
+      "age_days": 1481,
+      "seconds": 308,
+      "tags": [
+       "Travel",
+       "History",
+       "Technology",
+       "Documentry",
+       "think out of box",
+       "turkey"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "İstanbul'un Fethi - Tüm Savaşlar 🔥⚔️ @trt1",
+      "channel": "Mehmed: Fetihler Sultanı",
+      "views": 2297268,
+      "subs": 1230000,
+      "ratio": 1.9,
+      "age_days": 490,
+      "seconds": 14193,
+      "tags": [
+       "fatih sultan mehmet dizisi",
+       "fatih sultan mehmet dizisi trt",
+       "tarihi dizi",
+       "osmanlı devleti",
+       "osmanlı tarihi",
+       "mehmed fetihler sultanı"
+      ]
+     },
+     {
+      "title": "Walls of Constantinople | Turkish History",
+      "channel": "Sajid Afzal (Mahar)",
+      "views": 924102,
+      "subs": 207000,
+      "ratio": 4.5,
+      "age_days": 1481,
+      "seconds": 308,
+      "tags": [
+       "Travel",
+       "History",
+       "Technology",
+       "Documentry",
+       "think out of box",
+       "turkey"
+      ]
+     },
+     {
+      "title": "Ottomon सुल्तान ने कैसे किया आख़िरी Roman साम्राज्य का अंत? | Fall of Constantinople | Tarikh E807",
+      "channel": "The Lallantop",
+      "views": 367489,
+      "subs": 35100000,
+      "ratio": 0.0,
+      "age_days": 818,
+      "seconds": 707,
+      "tags": [
+       "Fall Of Constantinople Hindi",
+       "Byzantine Empire",
+       "Ottoman Empire Hindi",
+       "Sultan Mehmed II Hindi",
+       "Emperor Constantine XI",
+       "Fall Of Byzantium"
+      ]
+     },
+     {
+      "title": "UPPSC/PCS | कुस्तुनतुनिया का पतन (Fall of Constantinople) | Ottoman Empire | By Sanjan Sir",
+      "channel": "RWA Civil Services",
+      "views": 7380,
+      "subs": 922000,
+      "ratio": 0.0,
+      "age_days": 747,
+      "seconds": 1469,
+      "tags": [
+       "fall of constantinople 1453",
+       "fall of constantinople in hindi",
+       "fall of constantinople upsc",
+       "fall of constantinople rise of empires",
+       "napoleon ka patan kyon hua",
+       "ottoman empire fall"
+      ]
+     },
+     {
+      "title": "Çağ Açıp Çağ Kapatan Usta | 1453, Urban ve İstanbul'un Fethi",
+      "channel": "Tarihin Kırılma Anı",
+      "views": 771,
+      "subs": 46,
+      "ratio": 0.8,
+      "age_days": 51,
+      "seconds": 980,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "mehmed 2 history in hindi": {
+   "suggest": [
+    {
+     "phrase": "mehmed the conqueror",
+     "score": 18.5
     },
     {
-     "phrase": "dudh puli recipe bengali",
-     "score": 1.0
+     "phrase": "history mughal empire hindi",
+     "score": 3.5
     },
     {
-     "phrase": "dudh puli pitha recipe in bangla",
-     "score": 1.0
-    },
-    {
-     "phrase": "dudh puli recipe",
-     "score": 1.0
-    },
-    {
-     "phrase": "dudh puli recipe in bangla",
+     "phrase": "mehmed",
      "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 2366,
+    "share_shorts": 0.0,
+    "share_questions": 0.13,
+    "median_title_chars": 64,
+    "recurring_words": [
+     "mehmed",
+     "sultan",
+     "fatih",
+     "constantinople",
+     "fall",
+     "conqueror",
+     "fateh",
+     "history"
+    ],
+    "common_tags": [
+     "history",
+     "dareecha",
+     "sultan muhammad fateh",
+     "mehmed ii",
+     "sultan mehmed ii",
+     "constantinople"
+    ],
+    "outliers": [
+     {
+      "title": "The Greatest Sultan Mehmed II......Fatih? | Ottoman's Empire",
+      "channel": "The Golden Minaret",
+      "views": 592589,
+      "subs": 4880,
+      "ratio": 121.4,
+      "age_days": 99,
+      "seconds": 905,
+      "tags": [
+       "constantinople",
+       "world history",
+       "Mehmed II",
+       "Sultan Mehmed Fatih",
+       "Mehmed the Conqueror",
+       "Constantinople"
+      ]
+     },
+     {
+      "title": "Complete Life Story of Sultan Mehmed Fateh (Hindi)",
+      "channel": "Azeem Profiles ",
+      "views": 13376,
+      "subs": 2220,
+      "ratio": 6.0,
+      "age_days": 58,
+      "seconds": 4871,
+      "tags": []
+     },
+     {
+      "title": "Sultan Mehmed Fatih: The Rise, Fall and Dark Side of a Conqueror",
+      "channel": "Dareecha",
+      "views": 339672,
+      "subs": 146000,
+      "ratio": 2.3,
+      "age_days": 353,
+      "seconds": 1613,
+      "tags": [
+       "Dareecha",
+       "Sultan Muhammad Fateh",
+       "Sultan Muhammad Fatih",
+       "Sultan Muhammad II",
+       "Muhammad II",
+       "Mehmed II"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "The Great Sultan Mehmed Fatih ⚔️ | Usmaniya Khilafat",
+      "channel": "The Kohistani",
+      "views": 3111530,
+      "subs": 3100000,
+      "ratio": 1.0,
+      "age_days": 247,
+      "seconds": 2428,
+      "tags": []
+     },
+     {
+      "title": "Conquest of Constantinople by Sultan Mehmed II Fateh | Fall of Constantinople | Faisal Warraich",
+      "channel": "Dekho Suno Jano",
+      "views": 1845419,
+      "subs": 2920000,
+      "ratio": 0.6,
+      "age_days": 1738,
+      "seconds": 5326,
+      "tags": [
+       "Dekho Suno Jano",
+       "History",
+       "Biography",
+       "Animation",
+       "DSJ",
+       "Faisal Warraich"
+      ]
+     },
+     {
+      "title": "Real History Of Sultan Muhammad Fatih । कुसतुनतुनिया को जीतने वाले सुल्तान की कहानी - R.H Network",
+      "channel": "R.H NETWORK",
+      "views": 1224099,
+      "subs": 2450000,
+      "ratio": 0.5,
+      "age_days": 2338,
+      "seconds": 970,
+      "tags": [
+       "Real History Of Sultan Muhammad Fatih । कुसतुनतुनिया को जीतने वाले सुल्तान की कहानी - R.H Network",
+       "The Fatih Full Movie",
+       "Sultan Muhammad Fatih Ki History",
+       "History",
+       "Fatih Qustuntuniya",
+       "Usmani Saltanat 1453"
+      ]
+     },
+     {
+      "title": "The Rise of Sultan Mehmed II | Conqueror of Constantinople.",
+      "channel": "History With Sohail",
+      "views": 652805,
+      "subs": 384000,
+      "ratio": 1.7,
+      "age_days": 771,
+      "seconds": 29645,
+      "tags": [
+       "history",
+       "history with sohail",
+       "mongol",
+       "mongol empire",
+       "genghas khan",
+       "khan"
+      ]
+     },
+     {
+      "title": "The Greatest Sultan Mehmed II......Fatih? | Ottoman's Empire",
+      "channel": "The Golden Minaret",
+      "views": 592589,
+      "subs": 4880,
+      "ratio": 121.4,
+      "age_days": 99,
+      "seconds": 905,
+      "tags": [
+       "constantinople",
+       "world history",
+       "Mehmed II",
+       "Sultan Mehmed Fatih",
+       "Mehmed the Conqueror",
+       "Constantinople"
+      ]
+     }
+    ]
+   }
+  },
+  "alexander the great history in hindi": {
+   "suggest": [
+    {
+     "phrase": "alexander the great full history in hindi",
+     "score": 4.0
     },
     {
-     "phrase": "dudh puli pitha recipe banglar rannaghor",
+     "phrase": "history of alexander the great in hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "the history of alexander the great in hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "alexander the great in hindi",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 1736,
+    "share_shorts": 0.0,
+    "share_questions": 0.27,
+    "median_title_chars": 81,
+    "recurring_words": [
+     "alexander",
+     "great",
+     "hindi",
+     "history",
+     "story"
+    ],
+    "common_tags": [
+     "alexander the great",
+     "alexander",
+     "alexander the great documentary",
+     "alexander vs porus",
+     "bbc hindi",
+     "hindi news",
+     "news in hindi",
+     "porus"
+    ],
+    "outliers": [
+     {
+      "title": "Alexander The Great Story: जिसने आधी दुनिया जीती, लेकिन अंत में...",
+      "channel": "Mr Poonia",
+      "views": 1935029,
+      "subs": 5060,
+      "ratio": 382.4,
+      "age_days": 148,
+      "seconds": 1429,
+      "tags": [
+       "Alexander the Great",
+       "Sikandar Mahan",
+       "Alexander Story",
+       "Alexander the Great Full Story",
+       "Sikandar Mahan Full Story",
+       "Alexander History"
+      ]
+     },
+     {
+      "title": "The ENTIRE History of Alexander's Conquest (Hindi Documentary)",
+      "channel": "Flashback Frenzy",
+      "views": 2116165,
+      "subs": 27500,
+      "ratio": 77.0,
+      "age_days": 330,
+      "seconds": 1347,
+      "tags": [
+       "#Alexander #Hindihistory #Urduhistory #Macedonia #Alexanderthegreat"
+      ]
+     },
+     {
+      "title": "सिकंदर महान की पूरी कहानी | Alexander The Great History in Hindi | भारत अभियान और रहस्यमयी मृत्यु",
+      "channel": "KK Smart AI Classes",
+      "views": 160292,
+      "subs": 10200,
+      "ratio": 15.7,
+      "age_days": 38,
+      "seconds": 5543,
+      "tags": []
+     },
+     {
+      "title": "The Greatest General in History? Alexander the Great (All Parts)",
+      "channel": "Epic History",
+      "views": 29805921,
+      "subs": 3240000,
+      "ratio": 9.2,
+      "age_days": 3328,
+      "seconds": 3193,
+      "tags": [
+       "alexander the great",
+       "persian empire",
+       "alexander",
+       "macedonia",
+       "greek history",
+       "greek persian war"
+      ]
+     },
+     {
+      "title": "Alexander the Great: From Macedonia to the Indus (Hindi)",
+      "channel": "Ancient History",
+      "views": 185637,
+      "subs": 24200,
+      "ratio": 7.7,
+      "age_days": 288,
+      "seconds": 6702,
+      "tags": [
+       "Alexander the Great",
+       "Sikandar History in Hindi",
+       "Battle of Hydaspes",
+       "Alexander vs Porus",
+       "Battle of Gaugamela",
+       "Macedonia History"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "The Greatest General in History? Alexander the Great (All Parts)",
+      "channel": "Epic History",
+      "views": 29805921,
+      "subs": 3240000,
+      "ratio": 9.2,
+      "age_days": 3328,
+      "seconds": 3193,
+      "tags": [
+       "alexander the great",
+       "persian empire",
+       "alexander",
+       "macedonia",
+       "greek history",
+       "greek persian war"
+      ]
+     },
+     {
+      "title": "Alexander the Great: सिकंदर, पोरस को हराने के बाद क्यों अपने देश वापस लौट गया?(BBC Hindi)",
+      "channel": "BBC News Hindi",
+      "views": 5439741,
+      "subs": 22100000,
+      "ratio": 0.2,
+      "age_days": 1290,
+      "seconds": 906,
+      "tags": [
+       "BBC Hindi",
+       "hindi news",
+       "news in hindi",
+       "alexander the great",
+       "porus",
+       "alexander vs porus"
+      ]
+     },
+     {
+      "title": "Why Alexander Never Lost Any Battle | Story of the Great Alexander",
+      "channel": "Gaurav Thakur",
+      "views": 5090444,
+      "subs": 7420000,
+      "ratio": 0.7,
+      "age_days": 1787,
+      "seconds": 780,
+      "tags": [
+       "alexander",
+       "alexander the great",
+       "alexander emperor",
+       "emperor",
+       "Greek empire",
+       "Greece emperor"
+      ]
+     },
+     {
+      "title": "Alexander The Great Story:  सबसे बड़े साम्राज्य की स्थापना करने वाला नौजवान सिकंदर महान (BBC Hindi)",
+      "channel": "BBC News Hindi",
+      "views": 3949933,
+      "subs": 22100000,
+      "ratio": 0.2,
+      "age_days": 2009,
+      "seconds": 509,
+      "tags": [
+       "BBC Hindi",
+       "hindi news",
+       "news in hindi",
+       "Alexander The Great Story",
+       "Sikander Mahan",
+       "Egypt"
+      ]
+     },
+     {
+      "title": "Alexander The Great I Sikander Mahaan I Itihas Gawah Hai with Amrit Upadhyay I StudyIQ IAS Hindi",
+      "channel": "StudyIQ IAS हिंदी",
+      "views": 3729564,
+      "subs": 2650000,
+      "ratio": 1.4,
+      "age_days": 1102,
+      "seconds": 1402,
+      "tags": [
+       "StudyIQ IAS Hindi",
+       "UPSC",
+       "Itihas Gawah Hai",
+       "StudyIQ IAS",
+       "StudyIQ",
+       "alexander the great"
+      ]
+     }
+    ]
+   }
+  },
+  "ashoka maurya samrajya history hindi": {
+   "suggest": [
+    {
+     "phrase": "ashok samrat history in hindi",
+     "score": 12.5
+    },
+    {
+     "phrase": "ashok history in hindi",
+     "score": 10.17
+    },
+    {
+     "phrase": "samrat ashok history in hindi",
+     "score": 9.5
+    },
+    {
+     "phrase": "ashok maurya history in hindi",
+     "score": 2.45
+    },
+    {
+     "phrase": "ashok samrat story in hindi",
+     "score": 2.03
+    },
+    {
+     "phrase": "mahan samrat ashok history in hindi",
+     "score": 1.92
+    },
+    {
+     "phrase": "maurya samrajya ashok history in hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "samrat ashok history",
+     "score": 0.33
+    },
+    {
+     "phrase": "maurya samrajya history in hindi",
      "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 517,
+    "median_seconds": 1051,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 98,
+    "median_title_chars": 93,
     "recurring_words": [
-     "pitha",
-     "puli",
-     "recipe",
-     "dudh",
-     "bangladeshi",
-     "bangla",
-     "with"
+     "history",
+     "ashoka",
+     "empire",
+     "hindi",
+     "great",
+     "ancient",
+     "maurya",
+     "mauryan",
+     "upsc",
+     "samrat"
     ],
     "common_tags": [
-     "how to make dudh puli",
-     "dudh puli pitha recipe",
-     "দুধ পুলি",
-     "ক্ষির পুলি পিঠা রেসিপি",
-     "dudh puli pithe recipe",
-     "bengali dessert dudh puli recipe",
-     "দুধ পুলি পিঠা রেসিপি",
-     "pitha"
+     "ashoka history",
+     "upsc",
+     "ancient history for upsc",
+     "सम्राट अशोक",
+     "ashoka the great"
     ],
     "outliers": [
      {
-      "title": "৫ মিনিটে এইভাবেও যে চুষি পিঠা তৈরি করা যায় এই ভিডিওটি দেখলে অবাক হয়ে যাবেন⁉️Bangladeshi Pitha॥",
-      "channel": "It's Tonnir Pakshala ",
-      "views": 14819462,
-      "subs": 301000,
-      "ratio": 49.2,
-      "age_days": 730,
-      "seconds": 416,
-      "tags": [
-       "চুষি পিঠা রেসিপি",
-       "চুষি পিঠা",
-       "সেমাই পিঠা",
-       "সেমাই পিঠা রেসিপি",
-       "৫ মিনিটে চুষি পিঠা রেসিপি",
-       "চুই পিঠা রেসিপি"
-      ]
-     },
-     {
-      "title": "দুধ পুলি এভাবে বানালে ঠান্ডা হলে শক্ত হবেনা আর দুধে ফোটালে ভেঙেও যাবে না/ Dudh Puli Recipe With Tips",
-      "channel": "Sabnam's Kitchen",
-      "views": 7317091,
-      "subs": 156000,
-      "ratio": 46.9,
-      "age_days": 2188,
-      "seconds": 705,
-      "tags": [
-       "দুধ পুলি",
-       "ক্ষির পুলি পিঠা রেসিপি",
-       "dudh puli pithe recipe",
-       "how to make dudh puli",
-       "Bengali dessert dudh puli recipe",
-       "দুধ পুলি পিঠা রেসিপি"
-      ]
-     },
-     {
-      "title": "নরম তুলতুলে দুধ পুলি পিঠা মুখে দিলেই মিলিয়ে যাবে |Dudh Puli Pitha Recipe | Bangladeshi Pitha Recipe",
-      "channel": "Habiba kitchen and blog ",
-      "views": 343300,
-      "subs": 51300,
-      "ratio": 6.7,
-      "age_days": 430,
-      "seconds": 349,
-      "tags": [
-       "Dudh Puli, Dudhpuli, Dudh Puli Pitha, Bangla Pitha Recipe, bangladeshi pitha recipe, Dudh Puli Bengail Desert Recipe, Dudh Puli Bangladeshi Homemade, দুধ পুলি পিঠা, Bangladeshi Dudh Puli Pitha, Easy Recipe, bd recipe, Bengali Sweet Recipe, HOw to Make Perfect Dudh Puli Pitha, pitha, দুধ পুলি রেসিপি, দুধ পিঠা"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "৫ মিনিটে এইভাবেও যে চুষি পিঠা তৈরি করা যায় এই ভিডিওটি দেখলে অবাক হয়ে যাবেন⁉️Bangladeshi Pitha॥",
-      "channel": "It's Tonnir Pakshala ",
-      "views": 14819462,
-      "subs": 301000,
-      "ratio": 49.2,
-      "age_days": 730,
-      "seconds": 416,
-      "tags": [
-       "চুষি পিঠা রেসিপি",
-       "চুষি পিঠা",
-       "সেমাই পিঠা",
-       "সেমাই পিঠা রেসিপি",
-       "৫ মিনিটে চুষি পিঠা রেসিপি",
-       "চুই পিঠা রেসিপি"
-      ]
-     },
-     {
-      "title": "দুধ পুলি এভাবে বানালে ঠান্ডা হলে শক্ত হবেনা আর দুধে ফোটালে ভেঙেও যাবে না/ Dudh Puli Recipe With Tips",
-      "channel": "Sabnam's Kitchen",
-      "views": 7317091,
-      "subs": 156000,
-      "ratio": 46.9,
-      "age_days": 2188,
-      "seconds": 705,
-      "tags": [
-       "দুধ পুলি",
-       "ক্ষির পুলি পিঠা রেসিপি",
-       "dudh puli pithe recipe",
-       "how to make dudh puli",
-       "Bengali dessert dudh puli recipe",
-       "দুধ পুলি পিঠা রেসিপি"
-      ]
-     },
-     {
-      "title": "দুধ পুলি এইভাবে বানালে ঠান্ডা হলেও নরম থাকবে আর ফোটালেও ফাটবে না | Dudh puli pitha recipe in Bangla",
-      "channel": "Atanur Rannaghar",
-      "views": 5358757,
-      "subs": 3970000,
-      "ratio": 1.3,
-      "age_days": 706,
-      "seconds": 782,
-      "tags": [
-       "দুধ পুলি",
-       "ক্ষির পুলি পিঠা রেসিপি",
-       "dudh puli pithe recipe",
-       "how to make dudh puli",
-       "bengali dessert dudh puli recipe",
-       "দুধ পুলি পিঠা রেসিপি"
-      ]
-     },
-     {
-      "title": "শুকনো চালের গুঁড়ো দিয়ে নরম তুলতুলে দুধ চিতই পিঠা | Dudh chitoi Pitha Recipe Bangla, Doodh Chitui",
-      "channel": "Aysha Siddika",
-      "views": 4043120,
-      "subs": 2410000,
-      "ratio": 1.7,
-      "age_days": 1842,
-      "seconds": 517,
-      "tags": [
-       "dudh chitoi",
-       "dudh chitoi pitha",
-       "chitoi pitha",
-       "instant chitoi pitha",
-       "dudhe vijano chitoi pitha",
-       "doodh chitoi pitha"
-      ]
-     },
-     {
-      "title": "নরম তুলতুলে দুধ পুলি পিঠা মুখে দিলেই মিলিয়ে যাবে |Dudh Puli Pitha Recipe | Bangladeshi Pitha Recipe",
-      "channel": "Afsara’s mini Kitchen",
-      "views": 2003541,
-      "subs": 1440000,
-      "ratio": 1.4,
-      "age_days": 1122,
-      "seconds": 451,
-      "tags": [
-       "how to make dudh puli pitha",
-       "how to make dudh puli pitha in bengali",
-       "দুধ পুলি পিঠা বানানোর রেসিপি",
-       "dudh puli pitha recipe",
-       "দুধ পুলি পিঠা তৈরির রেসিপি",
-       "dudh puli recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "nolen gurer dudh puli": {
-   "suggest": [],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 423,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 96,
-    "recurring_words": [
-     "puli",
-     "dudh",
-     "pitha",
-     "nolen",
-     "gurer",
-     "recipe",
-     "bengali",
-     "pithe",
-     "with"
-    ],
-    "common_tags": [
-     "দুধ পুলি পিঠা রেসিপি",
-     "dudh puli pitha",
-     "dudh puli recipe"
-    ],
-    "outliers": [],
-    "top_by_views": [
-     {
-      "title": "দুধ পুলি এইভাবে বানালে ঠান্ডা হলেও নরম থাকবে আর ফোটালেও ফাটবে না | Dudh puli pitha recipe in Bangla",
-      "channel": "Atanur Rannaghar",
-      "views": 5358757,
-      "subs": 3970000,
-      "ratio": 1.3,
-      "age_days": 706,
-      "seconds": 782,
-      "tags": [
-       "দুধ পুলি",
-       "ক্ষির পুলি পিঠা রেসিপি",
-       "dudh puli pithe recipe",
-       "how to make dudh puli",
-       "bengali dessert dudh puli recipe",
-       "দুধ পুলি পিঠা রেসিপি"
-      ]
-     },
-     {
-      "title": "Doodh puli pitha recipe with patali gur—Bengali sweet rice dumplings with coconut and date jaggery",
-      "channel": "Bong Eats",
-      "views": 1032169,
-      "subs": 1660000,
-      "ratio": 0.6,
-      "age_days": 1808,
-      "seconds": 392,
+      "title": "The ENTIRE History of Maurya Empire (Hindi Documentary)",
+      "channel": "Flashback Frenzy",
+      "views": 605097,
+      "subs": 27500,
+      "ratio": 22.0,
+      "age_days": 389,
+      "seconds": 1254,
       "tags": []
      },
      {
-      "title": "‘NOLEN GURER BHAPA PULI & ROSHO PULI PITHA’ | ভাপা পুলি পিঠা | রসপুলি পিঠা | No Milk Bengali Pithe",
-      "channel": "Reba's Food Diaries",
-      "views": 1315,
-      "subs": 1210,
-      "ratio": 1.1,
-      "age_days": 1799,
-      "seconds": 618,
-      "tags": [
-       "Vapa Puli Pitha Recipe",
-       "ভাপা পুলি পিঠা",
-       "Bangladeshi Vapa Puli Pitha Recipe",
-       "নারকেলি ভাপা পুলি",
-       "Vapa Puli",
-       "Puli Pitha"
-      ]
+      "title": "Maurya Empire Full History in Hindi | मौर्य साम्राज्य | Ashoka | SSC UPSC | Chapter 6",
+      "channel": "Basic Concept 360",
+      "views": 183453,
+      "subs": 17200,
+      "ratio": 10.7,
+      "age_days": 175,
+      "seconds": 1841,
+      "tags": []
      },
      {
-      "title": "Dudh Puli Pitha - nolen gur ar pitha puli - Dudh Puli Pithe Recipe In Bangla-soma sharma😃😃",
-      "channel": "Tasty Food. Soma Sharma",
-      "views": 1054,
-      "subs": 5610,
+      "title": "Ashoka the Great & the Maurya Empire: Golden Age in Indian History | UPSC | GS History by Aadesh",
+      "channel": "GS History by Aadesh Singh",
+      "views": 1046545,
+      "subs": 394000,
+      "ratio": 2.7,
+      "age_days": 1181,
+      "seconds": 1026,
+      "tags": [
+       "aadesh singh",
+       "adesh singh",
+       "samrat ashok",
+       "ashoka history",
+       "ashoka the great",
+       "ashoka empire"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Samrat Ashok: अंग्रेजों से पहले भारत के सबसे बड़े भूभाग पर राज करने वाले सम्राट की कहानी- विवेचना",
+      "channel": "BBC News Hindi",
+      "views": 4075685,
+      "subs": 22100000,
       "ratio": 0.2,
-      "age_days": 2896,
-      "seconds": 317,
+      "age_days": 848,
+      "seconds": 1004,
       "tags": [
-       "dudh puli pitha",
-       "bengali pitha recipe",
-       "puli pithe recipe",
-       "pithe recipe in bangla",
-       "pitha recipe in bengali",
-       "pitha recipe"
+       "BBC Hindi",
+       "hindi news",
+       "news in hindi",
+       "Ashoka",
+       "Indian History",
+       "Ashoka History"
       ]
      },
      {
-      "title": "Nolen Gurer Dudh Puli Pitha | Dudh Puli Pitha | Nolen Gurer Puli Payesh",
-      "channel": "YT Kitchen Yums",
-      "views": 544,
-      "subs": 333,
-      "ratio": 0.5,
-      "age_days": 2529,
-      "seconds": 473,
-      "tags": [
-       "Dudh Puli Pitha",
-       "Nolen Gurer Dudh Puli Pitha",
-       "Nolen Gurer Puli Payesh",
-       "nolen gurer payesh",
-       "dudh puli recipe",
-       "puli pi"
-      ]
-     }
-    ]
-   }
-  },
-  "poush parbon pithe recipe": {
-   "suggest": [],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 431,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 84,
-    "recurring_words": [
-     "poush",
-     "parbon",
-     "pithe",
-     "recipe",
-     "pitha",
-     "special",
-     "patishapta",
-     "bengali",
-     "puli",
-     "recipes"
-    ],
-    "common_tags": [
-     "ami pampi",
-     "poush parbon special",
-     "patishapta pitha recipe",
-     "pitha recipe",
-     "patishapta pitha",
-     "patishapta recipe"
-    ],
-    "outliers": [],
-    "top_by_views": [
-     {
-      "title": "দুধ পুলি এইভাবে বানালে ঠান্ডা হলেও নরম থাকবে আর ফোটালেও ফাটবে না | Dudh puli pitha recipe in Bangla",
-      "channel": "Atanur Rannaghar",
-      "views": 5358757,
-      "subs": 3970000,
+      "title": "Ashoka the Great - कुख्यात सम्राट या फिर महान सम्राट से बौद्ध भिक्षु बनने की एक अनोखी दास्तान",
+      "channel": "ADBHUT MYSTERY",
+      "views": 3732754,
+      "subs": 2860000,
       "ratio": 1.3,
-      "age_days": 706,
-      "seconds": 782,
+      "age_days": 1830,
+      "seconds": 425,
       "tags": [
-       "দুধ পুলি",
-       "ক্ষির পুলি পিঠা রেসিপি",
-       "dudh puli pithe recipe",
-       "how to make dudh puli",
-       "bengali dessert dudh puli recipe",
-       "দুধ পুলি পিঠা রেসিপি"
+       "अशोक",
+       "सम्राट अशोक",
+       "कलिंग",
+       "चंद्रगुप्त मौर्य",
+       "मौर्य साम्राज्य",
+       "बिंदुसार"
       ]
      },
      {
-      "title": "সহজ পাটিসাপটা পিঠা রেসিপি  দুরকম পূর সহ | patishapta pitha recipe in bengali | Atanur rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 4033545,
-      "subs": 3970000,
-      "ratio": 1.0,
-      "age_days": 1070,
-      "seconds": 418,
+      "title": "Ashoka the Great & the Maurya Empire: Golden Age in Indian History | UPSC | GS History by Aadesh",
+      "channel": "GS History by Aadesh Singh",
+      "views": 1046545,
+      "subs": 394000,
+      "ratio": 2.7,
+      "age_days": 1181,
+      "seconds": 1026,
       "tags": [
-       "patishapta pitha recipe",
-       "patishapta recipe",
-       "pitha recipe",
-       "pati shapta recipe",
-       "patishapta pitha",
-       "পাটিসাপটা রেসিপি"
+       "aadesh singh",
+       "adesh singh",
+       "samrat ashok",
+       "ashoka history",
+       "ashoka the great",
+       "ashoka empire"
       ]
      },
      {
-      "title": "Poush Parbon Special - My Favourite - Gokul Pithey | Lost & Rare Recipes #lostandrarerecipes",
-      "channel": "Lost and Rare Recipes",
-      "views": 37674,
-      "subs": 322000,
-      "ratio": 0.1,
-      "age_days": 353,
-      "seconds": 600,
+      "title": "The ENTIRE History of Maurya Empire (Hindi Documentary)",
+      "channel": "Flashback Frenzy",
+      "views": 605097,
+      "subs": 27500,
+      "ratio": 22.0,
+      "age_days": 389,
+      "seconds": 1254,
       "tags": []
      },
      {
-      "title": "পৌষ সংক্রান্তি স্পেশাল চার রকম পিঠের রেসিপি | Poush Parbon Special 4 Pitha Recipe",
-      "channel": "Ami Pampi",
-      "views": 5654,
-      "subs": 9990,
-      "ratio": 0.6,
-      "age_days": 1437,
-      "seconds": 919,
+      "title": "Ashoka The Great | Ashoka Maurya | Shakhsiyat By Virad Dubey | StudyIQ IAS Hindi",
+      "channel": "StudyIQ IAS हिंदी",
+      "views": 447327,
+      "subs": 2650000,
+      "ratio": 0.2,
+      "age_days": 373,
+      "seconds": 2094,
       "tags": [
-       "Ami Pampi",
-       "পৌষ সংক্রান্তি স্পেশাল",
-       "চার রকম পিঠের রেসিপি",
-       "Poush Parbon Special",
-       "4 Pitha Recipe",
-       "Pitha"
-      ]
-     },
-     {
-      "title": "Malai Patishapta || Poush Parbon Special || Pithe Puli Recipe || Kheer er Patishapta",
-      "channel": "Tastebuds",
-      "views": 4786,
-      "subs": 7340,
-      "ratio": 0.7,
-      "age_days": 1810,
-      "seconds": 300,
-      "tags": [
-       "Malai Patishapta",
-       "Malai",
-       "Patishapta",
-       "Poush Parbon",
-       "Poush Parbon Special",
-       "Rosomalai"
+       "StudyIQ IAS",
+       "StudyIQ IAS Hindi",
+       "UPSC",
+       "UPSC 2026",
+       "UPSC 2028",
+       "IAS"
       ]
      }
     ]
    }
   },
-  "dhenros kombhabe kata chotchote na hoy": {
-   "suggest": [],
-   "outliers": {
-    "available": false,
-    "reason": "no search results returned"
-   }
-  },
-  "jhol e tel beshi hole ki korbo": {
+  "genghis khan history hindi": {
    "suggest": [
     {
-     "phrase": "chul pore gele ki korbo",
-     "score": 9.7
+     "phrase": "genghis khan history",
+     "score": 13.15
     },
     {
-     "phrase": "jor hole ki koronio",
-     "score": 7.08
+     "phrase": "genghis khan story",
+     "score": 11.83
     },
     {
-     "phrase": "jor asle ki korbo",
-     "score": 2.03
+     "phrase": "genghis khan history in hindi",
+     "score": 5.45
     },
     {
-     "phrase": "phone gorom hole ki koronio",
-     "score": 0.2
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "no search results returned"
-   }
-  },
-  "doi jhulie rakhar upay": {
-   "suggest": [
+     "phrase": "changez khan history in hindi",
+     "score": 4.71
+    },
     {
-     "phrase": "chuler jot charar upay",
-     "score": 0.33
+     "phrase": "genghis khan history in hindi movie",
+     "score": 2.25
+    },
+    {
+     "phrase": "genghis khan",
+     "score": 1.85
+    },
+    {
+     "phrase": "genghis khan full history in hindi",
+     "score": 1.67
+    },
+    {
+     "phrase": "history of genghis khan hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "mongolia genghis khan history in hindi",
+     "score": 0.75
+    },
+    {
+     "phrase": "genghis khan movie",
+     "score": 0.4
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 288,
-    "share_shorts": 0.07,
-    "share_questions": 0.0,
-    "median_title_chars": 77,
+    "median_seconds": 1046,
+    "share_shorts": 0.0,
+    "share_questions": 0.2,
+    "median_title_chars": 75,
     "recurring_words": [
-     "hair",
-     "hanging",
-     "easy"
+     "genghis",
+     "khan",
+     "history",
+     "hindi",
+     "mongols",
+     "fall"
     ],
     "common_tags": [
-     "hair care"
+     "genghis khan",
+     "mongol empire",
+     "genghis khan history",
+     "world history",
+     "history documentary",
+     "history channel",
+     "history"
     ],
     "outliers": [
      {
-      "title": "DIY| 1 Minute Hanging Pot -QUICK AND EASY| Hanging Pot With Rope| Janmashtmi decoration Special 2023",
-      "channel": "Dr.Craftoholic",
-      "views": 812122,
-      "subs": 3110,
-      "ratio": 261.1,
-      "age_days": 1939,
-      "seconds": 69,
+      "title": "चंगेज खान गुलामों के साथ क्या करता था? | Genghis Khan History in Hindi",
+      "channel": "Rifa Studios",
+      "views": 2263028,
+      "subs": 28000,
+      "ratio": 80.8,
+      "age_days": 261,
+      "seconds": 1450,
       "tags": [
-       "Dr.craftoholic"
+       "history documentary",
+       "dark history",
+       "history channel",
+       "medieval",
+       "documentary in hindi",
+       "world history"
       ]
      },
      {
-      "title": "বার বার দই বসাতে ব্যার্থ হচ্ছেন⁉️এক রেসিপিতেই সব সমস্যার সমাধান||মিস্টি দই রেসিপি||Misti doi recipe",
-      "channel": "Recipes By Anabia",
-      "views": 107166,
-      "subs": 1240,
-      "ratio": 86.4,
-      "age_days": 773,
-      "seconds": 608,
+      "title": "चंगेज़ खान: उस आदमी की कहानी जिसने दुनिया का सबसे विशाल साम्राज्य खड़ा किया | Journey with Ankit",
+      "channel": "Journey with ankit",
+      "views": 569434,
+      "subs": 54200,
+      "ratio": 10.5,
+      "age_days": 87,
+      "seconds": 2137,
       "tags": [
-       "Misti doi",
-       "misti doi recipe",
-       "doi recipe",
-       "misti doi recipe at home",
-       "dessert",
-       "recipe"
+       "genghis khan",
+       "genghis khan in hindi",
+       "genghis khan documentary",
+       "genghis khan history",
+       "genghis khan story",
+       "mongol empire"
       ]
      },
      {
-      "title": "DIY | 1 MINUTE HANGING PLANTER - QUICK AND EASY | HANGING POT WITH ROPE",
-      "channel": "MOM DOES DIY",
-      "views": 2906991,
-      "subs": 52900,
-      "ratio": 55.0,
-      "age_days": 2298,
-      "seconds": 75,
+      "title": "Why did the Mongols fail to conquer India? Genghis Khan, Alauddin Khalji, Lahore | Shubhankar Mishra",
+      "channel": "HistoryBook",
+      "views": 352997,
+      "subs": 96900,
+      "ratio": 3.6,
+      "age_days": 56,
+      "seconds": 1454,
       "tags": [
-       "DIY",
-       "1 MINUTE CRAFTS",
-       "PLANT HANGER",
-       "HANGING PLANT",
-       "HANGING POT",
-       "HANGING PLANTER"
+       "Shubhankar Mishra",
+       "shubhankar",
+       "NewsBook",
+       "History Book",
+       "mongol india",
+       "mongols india क्यों नहीं जीत पाए"
       ]
      },
      {
-      "title": "egg+yogurt hair pack#for smooth and silky hair/💯 %gone all hair problem",
-      "channel": "Ishita's tale",
-      "views": 133920,
-      "subs": 2590,
-      "ratio": 51.7,
-      "age_days": 2662,
-      "seconds": 300,
+      "title": "Who was Genghis Khan? | Complete Urdu Documentary Film | Faisal Warraich",
+      "channel": "Dekho Suno Jano",
+      "views": 7988229,
+      "subs": 2920000,
+      "ratio": 2.7,
+      "age_days": 2297,
+      "seconds": 6390,
       "tags": [
-       "hair mask#hair growth hair pack#egg hair pack#yogurt hair pack#chuler jatno",
-       "winter hair mask",
-       "hair fall ke liye mask",
-       "diy hair pack",
-       "dandruff problem dur kaise kare",
-       "chuler jotno"
-      ]
-     },
-     {
-      "title": "মহা লক্ষী মন্ত্র শুনলেই টাকা 💰#holyfirereiki #totka #vastutips #money #laxmimantra #moneymantras",
-      "channel": "Reiki Varta Sree Mithun Roy 👑 ",
-      "views": 7459329,
-      "subs": 441000,
-      "ratio": 16.9,
-      "age_days": 1179,
-      "seconds": 974,
-      "tags": [
-       "reikivarta",
-       "mithunroyreiki",
-       "reikimithunroy",
-       "holyfirereiki",
-       "mahalaxmimantra",
-       "Mahalaxmi Mantra for attract money"
-      ]
-     },
-     {
-      "title": "Easy way to drill clay pot without drill machine।। সহজেই মাটির পাত্র ছিদ্র করার উপায় #claypot",
-      "channel": "Best out of Waste",
-      "views": 13152,
-      "subs": 120,
-      "ratio": 13.2,
-      "age_days": 1350,
-      "seconds": 84,
-      "tags": []
-     },
-     {
-      "title": "VIPEK R2 Plus Rolling Clothes Rack",
-      "channel": "VIPEK",
-      "views": 67484,
-      "subs": 5260,
-      "ratio": 12.8,
-      "age_days": 1248,
-      "seconds": 25,
-      "tags": [
-       "rolling clothes rack",
-       "rolling rack",
-       "rolling garment rack",
-       "rolling closet rack",
-       "rolling coat rack",
-       "rolling hanging rack"
-      ]
-     },
-     {
-      "title": "শক্তিশালী রুকাইয়া আয়াত। জ্বীন, ভূত, কালো যাদু , রোগ, দুশ্চিন্তা কেটে যাবে - POWERFUL RUQYAH AYAT",
-      "channel": "Dear Quran Tilawat ",
-      "views": 2293033,
-      "subs": 229000,
-      "ratio": 10.0,
-      "age_days": 504,
-      "seconds": 4588,
-      "tags": [
-       "রুকাইয়া",
-       "সকাল সন্ধ্যার আমল আয়াত রুকাইয়া",
-       "কালো যাদু ধংস এর রুকাইয়া",
-       "বদনজর",
-       "রুকইয়াহ শারইয়্যাহ",
-       "রুকইয়াহ"
+       "Dekho Suno Jano",
+       "History",
+       "Biography",
+       "Animation",
+       "Short Story",
+       "DSJ"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "কালো জাদু , কু-নজর, জ্বীন থেকে বাঁচুন | 7x [Al-Fatiha, Ayatul Kursi, Amana Rasulu, 4 Quls ]",
-      "channel": "Sundar Quran Tilawat",
-      "views": 8384473,
-      "subs": 2250000,
-      "ratio": 3.7,
-      "age_days": 1119,
-      "seconds": 4205,
+      "title": "Who was Genghis Khan? | Complete Urdu Documentary Film | Faisal Warraich",
+      "channel": "Dekho Suno Jano",
+      "views": 7988229,
+      "subs": 2920000,
+      "ratio": 2.7,
+      "age_days": 2297,
+      "seconds": 6390,
       "tags": [
-       "ayatul kursi",
-       "ayatulk kursi 7x",
-       "ayat al kursi",
-       "ayat kursi",
-       "7x fatiha",
-       "nas 7x"
+       "Dekho Suno Jano",
+       "History",
+       "Biography",
+       "Animation",
+       "Short Story",
+       "DSJ"
       ]
      },
      {
-      "title": "মহা লক্ষী মন্ত্র শুনলেই টাকা 💰#holyfirereiki #totka #vastutips #money #laxmimantra #moneymantras",
-      "channel": "Reiki Varta Sree Mithun Roy 👑 ",
-      "views": 7459329,
-      "subs": 441000,
-      "ratio": 16.9,
-      "age_days": 1179,
-      "seconds": 974,
+      "title": "Why GENGHIS KHAN'S Body CAN NOT Be Found | Why Nobody Was Allowed To See It",
+      "channel": "Gaurav Thakur",
+      "views": 5627028,
+      "subs": 7420000,
+      "ratio": 0.8,
+      "age_days": 1524,
+      "seconds": 604,
       "tags": [
-       "reikivarta",
-       "mithunroyreiki",
-       "reikimithunroy",
-       "holyfirereiki",
-       "mahalaxmimantra",
-       "Mahalaxmi Mantra for attract money"
+       "genghis khan",
+       "why genghis khan body cannot be found",
+       "genghis khan history",
+       "genghis khan facts",
+       "tomb of genghis khan",
+       "where is the tomb of genghis khan"
       ]
      },
      {
-      "title": "✅ 30 Days Challenge : চুল পড় বন্ধ করার সহজ উপায় || Stop Hair Fall in Just 30 Days 💁🏻‍♀️✨",
-      "channel": "Elma Nur",
-      "views": 4046596,
-      "subs": 858000,
-      "ratio": 4.7,
-      "age_days": 1208,
-      "seconds": 569,
+      "title": "Why Genghis Khan Couldn’t Conquer India",
+      "channel": "Gaurav Thakur",
+      "views": 3638166,
+      "subs": 7420000,
+      "ratio": 0.5,
+      "age_days": 1779,
+      "seconds": 698,
+      "tags": [
+       "interesting facts",
+       "enigmatic facts",
+       "history facts",
+       "mongols",
+       "Genghis khan",
+       "Western Xia"
+      ]
+     },
+     {
+      "title": "चंगेज खान गुलामों के साथ क्या करता था? | Genghis Khan History in Hindi",
+      "channel": "Rifa Studios",
+      "views": 2263028,
+      "subs": 28000,
+      "ratio": 80.8,
+      "age_days": 261,
+      "seconds": 1450,
+      "tags": [
+       "history documentary",
+       "dark history",
+       "history channel",
+       "medieval",
+       "documentary in hindi",
+       "world history"
+      ]
+     },
+     {
+      "title": "दुनिया का सबसे निर्दई शासक चंगेज खां..! #khansirpatna #khansir #khangs",
+      "channel": "KHAN SIR COPYRIGHT TEAM",
+      "views": 1387698,
+      "subs": 3030000,
+      "ratio": 0.5,
+      "age_days": 991,
+      "seconds": 443,
+      "tags": [
+       "khan sir",
+       "khan gs",
+       "khansir",
+       "khangs",
+       "khan sir patna",
+       "khan gs research centre"
+      ]
+     }
+    ]
+   }
+  },
+  "hannibal carthage history hindi": {
+   "suggest": [
+    {
+     "phrase": "hannibal",
+     "score": 19.0
+    },
+    {
+     "phrase": "hannibal barca",
+     "score": 9.83
+    },
+    {
+     "phrase": "hannibal movie",
+     "score": 0.83
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 14,
+    "median_seconds": 901,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 83,
+    "recurring_words": [
+     "hannibal",
+     "hindi",
+     "barca",
+     "rome",
+     "roman",
+     "empire",
+     "urdu"
+    ],
+    "common_tags": [
+     "hannibal barca",
+     "ancient rome",
+     "hannibal",
+     "carthage",
+     "history"
+    ],
+    "outliers": [
+     {
+      "title": "हेनिबल बार्का , रोम का सबसे खतरनाक दुश्मन, Hannibal Explained, Complete Roman Empire",
+      "channel": "Study360",
+      "views": 33805,
+      "subs": 3700,
+      "ratio": 9.1,
+      "age_days": 155,
+      "seconds": 1062,
+      "tags": [
+       "Roman Empire",
+       "Roman History",
+       "Ancient Rome",
+       "Rome History",
+       "Roman Civilization",
+       "Roman Republic"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "The Man Who DESTROYED Romans | Battle of Teutoburg Forest in Hindi",
+      "channel": "Jigyasium",
+      "views": 719712,
+      "subs": 415000,
+      "ratio": 1.7,
+      "age_days": 778,
+      "seconds": 1301,
+      "tags": [
+       "battle of teutoburg forest",
+       "battle of teutoburg",
+       "battle of teutoburg forest in hindi",
+       "battle of teutoburg explained",
+       "battle of teutoburg forest rome total war",
+       "battle of teutoburg forest barbarians"
+      ]
+     },
+     {
+      "title": "Barbarians Rising: Hannibal: A Campaign of Vengeance (Episode 1) | History",
+      "channel": "HISTORY",
+      "views": 448012,
+      "subs": 15600000,
+      "ratio": 0.0,
+      "age_days": 3849,
+      "seconds": 286,
+      "tags": [
+       "history",
+       "history channel",
+       "history shows",
+       "history channel shows",
+       "barbarians",
+       "barbarians rising"
+      ]
+     },
+     {
+      "title": "The Rise and Fall of the Roman Empire 03 | Carthaginians, Hannibal, Julius Caesar  | Faisal Warraich",
+      "channel": "Faisal Warraich",
+      "views": 245985,
+      "subs": 1040000,
+      "ratio": 0.2,
+      "age_days": 778,
+      "seconds": 1508,
+      "tags": [
+       "Faisal Warraich",
+       "FSW",
+       "Latest",
+       "Ideas",
+       "#geopolitics"
+      ]
+     },
+     {
+      "title": "How Hannibal Led His Elephant Army Through the Alps to Attack Rome | Hindi",
+      "channel": "Jigyasium",
+      "views": 227252,
+      "subs": 415000,
+      "ratio": 0.5,
+      "age_days": 1380,
+      "seconds": 889,
       "tags": []
      },
      {
-      "title": "DIY | 1 MINUTE HANGING PLANTER - QUICK AND EASY | HANGING POT WITH ROPE",
-      "channel": "MOM DOES DIY",
-      "views": 2906991,
-      "subs": 52900,
-      "ratio": 55.0,
-      "age_days": 2298,
-      "seconds": 75,
+      "title": "Hannibal Barca Explained In Under 10 Minutes",
+      "channel": "Captivating History",
+      "views": 206468,
+      "subs": 506000,
+      "ratio": 0.4,
+      "age_days": 2197,
+      "seconds": 583,
       "tags": [
-       "DIY",
-       "1 MINUTE CRAFTS",
-       "PLANT HANGER",
-       "HANGING PLANT",
-       "HANGING POT",
-       "HANGING PLANTER"
-      ]
-     },
-     {
-      "title": "Doi Katla - Popular Bengali Traditional fish curry dish by Susmitar Rannaghor",
-      "channel": "Susmitar Rannaghor",
-      "views": 2643381,
-      "subs": 303000,
-      "ratio": 8.7,
-      "age_days": 3192,
-      "seconds": 288,
-      "tags": [
-       "Doi katla",
-       "fish curry recipe",
-       "katla macher dish",
-       "sorshe katla",
-       "Bengali Traditional fish curry",
-       "katla macher jhal"
+       "Hannibal Barca",
+       "Hannibal Barca for Kids",
+       "Punic Wars",
+       "Carthage",
+       "Ancient Rome",
+       "Third Punic War"
       ]
      }
     ]
