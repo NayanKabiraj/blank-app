@@ -36,69 +36,15 @@
   "motion": "fireflies drift through the mist, an owl flies across the blue sky and the distant village lights flicker"
  },
  "sources": [
-  {
-   "id": "S1",
-   "title": "Leopard of Rudraprayag",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Leopard_of_Rudraprayag",
-   "opened": true
-  },
-  {
-   "id": "S2",
-   "title": "Rudraprayag",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Rudraprayag",
-   "opened": true
-  },
-  {
-   "id": "S3",
-   "title": "Alaknanda River",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Alaknanda_River",
-   "opened": true
-  },
-  {
-   "id": "S4",
-   "title": "Garhwal Himalayas",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Garhwal_Himalayas",
-   "opened": true
-  },
-  {
-   "id": "S5",
-   "title": "Indian leopard",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Indian_leopard",
-   "opened": true
-  },
-  {
-   "id": "S6",
-   "title": "Leopard attack (Panar leopard section)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Leopard_attack",
-   "opened": true
-  },
-  {
-   "id": "S7",
-   "title": "Leopard",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Leopard",
-   "opened": true
-  },
-  {
-   "id": "S8",
-   "title": "Man-Eaters of Kumaon",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Man-Eaters_of_Kumaon",
-   "opened": true
-  },
-  {
-   "id": "S9",
-   "title": "Jim Corbett",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Jim_Corbett",
-   "opened": true
-  }
+  "Wikipedia: Leopard of Rudraprayag",
+  "Wikipedia: Rudraprayag",
+  "Wikipedia: Alaknanda River",
+  "Wikipedia: Garhwal Himalayas",
+  "Wikipedia: Indian leopard",
+  "Wikipedia: Leopard attack (Panar leopard section)",
+  "Wikipedia: Leopard",
+  "Wikipedia: Man-Eaters of Kumaon",
+  "Wikipedia: Jim Corbett"
  ],
  "research": {
   "sources": [
