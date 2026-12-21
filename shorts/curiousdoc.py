@@ -35,7 +35,7 @@ PADV = (" The picture stays perfectly steady throughout and the figures keep exa
         "with fine environmental movement such as drifting dust and swaying cloth.")
 NO_ASIA = (" Every building is clearly of the period and place described, with no anachronistic or wrongly styled architecture.")
 B = "https://raw.githubusercontent.com/NayanKabiraj/blank-app/videoexpress-out/"
-MUSIC, MUSIC_VOL, VOICE = "quiet-dawn", 0.06, "hin-arjun-male"     # owner picks, 20 Dec 2026 (Turning Point at 0.12 overwhelmed the voice)
+MUSIC, MUSIC_VOL, VOICE = "quiet-dawn", 0.06, "Vikram Khanna"     # owner picks, 20 Dec 2026 (Turning Point at 0.12 overwhelmed the voice)
 
 
 # Scene kinds (owner, 20 Dec 2026: "more detailed war scenes, world maps and the other things a documentary needs"). A line may carry "kind"; its
