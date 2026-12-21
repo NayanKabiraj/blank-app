@@ -1,0 +1,14 @@
+# Narration settings. words_per_minute is measured from real Videosly renders (Arjun, Hindi: 1,054 words ~ 7:40 of speech, about 138 wpm).
+languages:
+  hi:
+    voice: hin-arjun-male
+    words_per_minute: 138
+    style: "natural spoken Hindi, short sentences, no textbook phrasing, numbers and years spoken as words"
+  en:
+    voice: english-documentary-male    # choose with videosly_find_options before use
+    words_per_minute: 150
+    style: "clear, authoritative documentary English"
+performance_tags: ["[PAUSE]", "[LONG PAUSE]", "[WHISPER]", "[LOW VOICE]", "[EMPHASIS]", "[SLOW]", "[BUILD INTENSITY]", "[EMOTIONAL]", "[SILENCE]"]
+pause_seconds: {"[PAUSE]": 0.6, "[LONG PAUSE]": 1.2, "[SILENCE]": 2.0}
+max_line_seconds: 11
+outputs: [narration_clean.txt, narration_annotated.txt]

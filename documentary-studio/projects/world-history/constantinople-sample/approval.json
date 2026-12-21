@@ -1,0 +1,6 @@
+{
+ "paid_generation": null,
+ "final_export": null,
+ "publishing": null,
+ "note": "set each to {\"approved_by\": ..., \"date\": ...} only after the user's explicit yes; null means not approved"
+}
