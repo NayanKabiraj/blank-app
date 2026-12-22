@@ -256,7 +256,9 @@ def poster(s: dict, hero: str, animal: str, out: str) -> None:
     h = Image.open(hero).convert("RGB")
     hh = 900
     hw = int(h.width * hh / h.height)
-    hr = h.resize((hw, hh)).crop((hw // 2 - 330, 60, hw // 2 + 330, 780))
+    cx = int(hw * P.get("hero_x", 0.5))
+    cx = min(max(cx, 330), hw - 330)
+    hr = h.resize((hw, hh)).crop((cx - 330, 60, cx + 330, 780))
     hm = Image.new("L", hr.size, 255)
     d = ImageDraw.Draw(hm)
     for x in range(hr.width):
@@ -282,10 +284,11 @@ def poster(s: dict, hero: str, animal: str, out: str) -> None:
     # red banner with the yellow number
     dr.polygon([(330, 392), (1260, 380), (1250, 482), (322, 494)], fill=(190, 15, 15), outline=(255, 255, 255))
     fn, fb = ImageFont.truetype(black, 88), ImageFont.truetype(black, 70)
-    nw = dr.textlength(P["num"] + " ", font=fn)
+    nw = dr.textlength(P["num"] + " ", font=fn) if P.get("num") else 0
     bw = dr.textlength(P["banner"], font=fb)
     x0 = 790 - (nw + bw) / 2
-    stroke((x0, 438), P["num"] + " ", fn, (255, 215, 0), "lm", 6)
+    if P.get("num"):
+        stroke((x0, 438), P["num"] + " ", fn, (255, 215, 0), "lm", 6)
     stroke((x0 + nw, 438), P["banner"], fb, (255, 255, 255), "lm", 6)
     # yellow paper tag
     ft = ImageFont.truetype(black, 50)
