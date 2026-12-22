@@ -71,3 +71,7 @@ For films where people and animals meet (Corbett and the tigress), write the scr
 - per line `cast`, `layout` (who stands where), `light`, `palette`, `motion`, `shot`; characters that interact share ONE frame (tension: the rifle stays lowered, nothing moves, no gore);
 - vary shot, place and light from line to line; a recurring tracker and elder give the villagers a face; longer films are fine.
 Sample job: `jobs/samples/cast_sample_chowgarh.json` (12 scenes). Lesson: never start another VideoExpress run between uploading clips to Videosly and the docfilm run; use a keep-all run to re-fetch clips.
+
+## Poster thumbnails for the wildlife films (owner, 22 Dec 2026)
+`python3 -m shorts.curiousdoc poster script.json hero.png animal.png thumbnail.jpg`: the man large on the left, the animal's face top-centre, a huge white title, a red banner with a yellow number, a yellow tag and a parchment place-and-year tag, in English (script `poster` block: title1, title2, num, banner, tag, place). Take the frames from cast-bible clips; every claim on it must be true (write OFFICIAL or DISPUTED, never an unsourced count). Replace a live video's thumbnail with `docfilm.yml` input `thumbnail_for`.
+**Only the wildlife films (Shadows of the Jungle) are published from 22 Dec 2026 (owner)**; no new history film is made or released.

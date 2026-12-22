@@ -8,6 +8,7 @@ One script.json per film holds the lines, one visual per line and the packaging;
     python -m shorts.curiousdoc build   script.json OUTDIR            ve_1.json, ve_2.json (VideoExpress clips_only jobs, locked camera)
     python -m shorts.curiousdoc compose script.json ids.json OUTDIR   comp1..3.json (Videosly narration compositions; ids = one lib:<id> per line)
     python -m shorts.curiousdoc film    script.json durations.json OUTDIR link1 link2 link3   film.json for shorts/docfilm.py (motion none)
+    python -m shorts.curiousdoc poster  script.json hero.png animal.png OUT.jpg   wildlife poster thumbnail (script `poster` block)
     python -m shorts.curiousdoc thumb   script.json frame.png OUT.jpg        1280x720 Hindi thumbnail
 
 script.json: {"slug", "title", "topic", "lesson", "claims": [{"claim","status","source"}], "sources": [str], "clip_name": "Rome_film_part_{p}_clip{n:02d}_final.mp4",
@@ -231,6 +232,76 @@ def thumb(s: dict, frame: str, out: str) -> None:
     im.save(out, quality=92)
 
 
+def poster(s: dict, hero: str, animal: str, out: str) -> None:
+    """Poster thumbnail (owner, 22 Dec 2026, wildlife films): the man large on the left, the animal's face top-centre, huge white title
+    with a black outline, a red banner with a yellow number, a yellow paper tag and a parchment place-and-year tag. English text.
+    s["poster"] = {"title1","title2","num","banner","tag","place"}; every claim on it must be true (use OFFICIAL / DISPUTED where needed)."""
+    from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+    P = s["poster"]
+    W, H = 1280, 720
+    black = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
+    bold = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
+    ser = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
+    a = Image.open(animal).convert("RGB")
+    bg = ImageEnhance.Brightness(a.resize((W, H)).filter(ImageFilter.GaussianBlur(14))).enhance(0.6)
+    # animal face, top centre, feathered
+    ah = 430
+    aw = int(a.width * ah / a.height)
+    an = a.resize((aw, ah))
+    an = an.crop((max(0, aw // 2 - 360), 0, min(aw, aw // 2 + 360), ah))
+    m = Image.new("L", an.size, 0)
+    ImageDraw.Draw(m).ellipse((10, 6, an.width - 10, an.height - 6), fill=255)
+    bg.paste(an, (520, -40), m.filter(ImageFilter.GaussianBlur(22)))
+    # the man, left, feathered towards the right
+    h = Image.open(hero).convert("RGB")
+    hh = 900
+    hw = int(h.width * hh / h.height)
+    hr = h.resize((hw, hh)).crop((hw // 2 - 330, 60, hw // 2 + 330, 780))
+    hm = Image.new("L", hr.size, 255)
+    d = ImageDraw.Draw(hm)
+    for x in range(hr.width):
+        d.line([(x, 0), (x, hr.height)], fill=int(255 * min(1, max(0, (hr.width - x) / 240))))
+    bg.paste(ImageEnhance.Contrast(hr).enhance(1.15), (0, 0), hm)
+    vig = Image.new("L", (W, H), 0)
+    dv = ImageDraw.Draw(vig)
+    for y in range(H):
+        dv.line([(0, y), (W, y)], fill=int(120 * max(0, (y - 420) / 300)))
+    im = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), bg, vig)
+    dr = ImageDraw.Draw(im)
+
+    def stroke(xy, text, font, fill, anchor="la", sw=8):
+        dr.text(xy, text, font=font, fill=fill, anchor=anchor, stroke_width=sw, stroke_fill=(0, 0, 0))
+    def fit(text, size):
+        f = ImageFont.truetype(black, size)
+        while dr.textlength(text, font=f) > 800:
+            size -= 4
+            f = ImageFont.truetype(black, size)
+        return f
+    stroke((830, 190), P["title1"], fit(P["title1"], 84), (255, 215, 0), "ma", 7)
+    stroke((830, 262), P["title2"], fit(P["title2"], 112), (255, 255, 255), "ma", 8)
+    # red banner with the yellow number
+    dr.polygon([(330, 392), (1260, 380), (1250, 482), (322, 494)], fill=(190, 15, 15), outline=(255, 255, 255))
+    fn, fb = ImageFont.truetype(black, 88), ImageFont.truetype(black, 70)
+    nw = dr.textlength(P["num"] + " ", font=fn)
+    bw = dr.textlength(P["banner"], font=fb)
+    x0 = 790 - (nw + bw) / 2
+    stroke((x0, 438), P["num"] + " ", fn, (255, 215, 0), "lm", 6)
+    stroke((x0 + nw, 438), P["banner"], fb, (255, 255, 255), "lm", 6)
+    # yellow paper tag
+    ft = ImageFont.truetype(black, 50)
+    tw = dr.textlength(P["tag"], font=ft) + 60
+    tx = 790 - tw / 2
+    dr.polygon([(tx, 506), (tx + tw, 500), (tx + tw - 10, 582), (tx + 8, 588)], fill=(255, 205, 20))
+    dr.text((790, 544), P["tag"], font=ft, fill=(20, 15, 5), anchor="mm")
+    # parchment place tag
+    fp = ImageFont.truetype(ser, 38)
+    pw = dr.textlength(P["place"], font=fp) + 70
+    px = 790 - pw / 2
+    dr.rectangle((px, 617, px + pw, 683), fill=(232, 205, 150), outline=(90, 60, 25), width=3)
+    dr.text((790, 650), P["place"], font=fp, fill=(60, 35, 10), anchor="mm")
+    im.save(out, quality=92)
+
+
 RESEARCH_MIN = {"sources": 8, "claims": 25, "uncertainties": 4, "voices": 2, "chronology": 12}
 
 
@@ -350,6 +421,9 @@ def main(argv: list[str]) -> int:
     if len(argv) >= 2 and argv[0] == "check":
         problems = check(load(argv[1]))
         print("\n".join(f"NOTE: {p}" for p in problems) or "SCRIPT OK")
+        return 0
+    if len(argv) >= 5 and argv[0] == "poster":
+        poster(load(argv[1]), argv[2], argv[3], argv[4])
         return 0
     if len(argv) < 3 or argv[0] not in ("build", "compose", "film", "thumb"):
         print(__doc__)
