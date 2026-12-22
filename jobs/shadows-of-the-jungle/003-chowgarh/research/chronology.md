@@ -1,0 +1,17 @@
+# Chronology
+
+- **25 Jul 1875**: Corbett is born in Naini Tal [C16]
+- **12 May 1907**: Corbett shoots the Champawat tigress [C17]
+- **1925-1930**: The Chowgarh pair kills 64 people on the official count [C3]
+- **1928-1929**: Corbett's wartime and later standing as a man-eater hunter is already established [C19]
+- **1929**: District conference asks Corbett to shoot three man-eaters [C6]
+- **Apr 1929**: The Chowgarh cub is shot [C8]
+- **11 Apr 1930**: The Chowgarh tigress is shot [C8]
+- **1935**: Jungle Stories privately printed, 100 copies [C15]
+- **1936**: India's first national park is established as Hailey National Park [C22]
+- **early 1938**: Corbett films seven tigers together [C21]
+- **30 Nov 1938**: The Thak tigress is shot [C14]
+- **1944**: Man-Eaters of Kumaon is published [C15]
+- **19 Apr 1955**: Corbett dies in Nyeri [C16]
+- **1 Apr 1973**: Project Tiger is launched [C23]
+- **2022**: India counts 3,682 tigers [C23]
