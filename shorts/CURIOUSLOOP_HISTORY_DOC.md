@@ -77,9 +77,14 @@ Sample job: `jobs/samples/cast_sample_chowgarh.json` (12 scenes). Lesson: never 
 **Only the wildlife films (Shadows of the Jungle) are published from 22 Dec 2026 (owner)**; no new history film is made or released.
 
 ## Simple spoken Hindi, story chapters (owner, 22 Dec 2026)
-Model: the owner's reference transcript of a Corbett man-eater video (a YouTube transcript of a story-told documentary: chapters with story titles such as "The Sound in Daylight", "The Legend They Could Not Kill", "Two Hundred, and Two Hundred More", "The Promise"; each line a short plain sentence). The screenshot was only 135 px wide, so only its structure could be read, not its wording; the rules below come from that structure and the owner's request. Never copy its sentences.
+Model: the owner's reference video, a 2-hour Hindi documentary on a Garhwal man-eating leopard ("125 Killed, No Sound"), read from its YouTube transcript (22 Dec 2026, one screenshot, so only the first minute was readable). What it does, in its own simple words:
+- **Cold open in a scene, not a fact**: Chapter 1 "The Silence" opens inside one concrete night in a hill village (two men at a hookah, the embers spilling, one looks up and sees his friend dragged out of the door, the friend sitting an arm's length away had not heard a sound). Sensory details, a moving picture in every sentence, no dates yet.
+- **Then widen to the scale**, in one plain turn: "यह कोई एक रात की बात नहीं थी" (this was not one night), then the numbers (8 years, 500 square miles, 125 people in the official papers) and the rule everyone lived by after sunset.
+- Short sentences, everyday words (पीठ टिकाए, चुपचाप, घसीट कर, सरकारी कागज़), numbers written as people would say them; chapter titles are two or three plain English words ("The Silence").
+- Our rule 4 still applies: a scene may open the film only if it rests on a documented incident or is labelled a reconstruction; never invent quotes or dialogue.
+Never copy its sentences; write our own for our own topic.
 - Write as one person TELLING a story to a friend: everyday Hindustani words (लेकिन, इसलिए, यानी, फिर), no formal Sanskrit words (`curiousdoc check` flags परंतु, अतः, तत्पश्चात, द्वारा ... and gives the plain word).
-- One idea per sentence, at most 14 words; 2-3 short sentences per line; a question or a number to open each chapter ("दो सौ... और दो सौ और?"); repeat key numbers so they stick.
+- Open the film (and each chapter) with a concrete scene, then widen to the scale and numbers; one idea per sentence, at most 14 words; 2-3 short sentences per line; a question or a number to open each chapter ("दो सौ... और दो सौ और?"); repeat key numbers so they stick.
 - Chapters carry a STORY title (a sound, a promise, a question), 6-9 per film, each opening on a hook line and closing on a reversal or open question.
 - Say the doubt plainly ("स्रोत इस पर एकमत नहीं हैं") in the same simple voice; still no invented facts, quotes or dialogue.
 - Length: the same 8 minutes as before, up to 10 minutes at most (about 60-68 lines of 7-9 s); keep each line under about 118 non-space characters.
