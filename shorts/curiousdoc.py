@@ -279,29 +279,37 @@ def poster(s: dict, hero: str, animal: str, out: str) -> None:
             size -= 4
             f = ImageFont.truetype(black, size)
         return f
-    stroke((830, 190), P["title1"], fit(P["title1"], 84), (255, 215, 0), "ma", 7)
-    stroke((830, 262), P["title2"], fit(P["title2"], 112), (255, 255, 255), "ma", 8)
+    u = 40 if P.get("hindi") else 0     # with a Hindi line everything above it moves up
+    stroke((830, 190 - u), P["title1"], fit(P["title1"], 84), (255, 215, 0), "ma", 7)
+    stroke((830, 262 - u), P["title2"], fit(P["title2"], 112), (255, 255, 255), "ma", 8)
     # red banner with the yellow number
-    dr.polygon([(330, 392), (1260, 380), (1250, 482), (322, 494)], fill=(190, 15, 15), outline=(255, 255, 255))
+    dr.polygon([(330, 392 - u), (1260, 380 - u), (1250, 482 - u), (322, 494 - u)], fill=(190, 15, 15), outline=(255, 255, 255))
     fn, fb = ImageFont.truetype(black, 88), ImageFont.truetype(black, 70)
     nw = dr.textlength(P["num"] + " ", font=fn) if P.get("num") else 0
     bw = dr.textlength(P["banner"], font=fb)
     x0 = 790 - (nw + bw) / 2
     if P.get("num"):
-        stroke((x0, 438), P["num"] + " ", fn, (255, 215, 0), "lm", 6)
-    stroke((x0 + nw, 438), P["banner"], fb, (255, 255, 255), "lm", 6)
+        stroke((x0, 438 - u), P["num"] + " ", fn, (255, 215, 0), "lm", 6)
+    stroke((x0 + nw, 438 - u), P["banner"], fb, (255, 255, 255), "lm", 6)
     # yellow paper tag
     ft = ImageFont.truetype(black, 50)
     tw = dr.textlength(P["tag"], font=ft) + 60
     tx = 790 - tw / 2
-    dr.polygon([(tx, 506), (tx + tw, 500), (tx + tw - 10, 582), (tx + 8, 588)], fill=(255, 205, 20))
-    dr.text((790, 544), P["tag"], font=ft, fill=(20, 15, 5), anchor="mm")
+    dr.polygon([(tx, 506 - u), (tx + tw, 500 - u), (tx + tw - 10, 582 - u), (tx + 8, 588 - u)], fill=(255, 205, 20))
+    dr.text((790, 544 - u), P["tag"], font=ft, fill=(20, 15, 5), anchor="mm")
     # parchment place tag
     fp = ImageFont.truetype(ser, 38)
     pw = dr.textlength(P["place"], font=fp) + 70
     px = 790 - pw / 2
-    dr.rectangle((px, 617, px + pw, 683), fill=(232, 205, 150), outline=(90, 60, 25), width=3)
-    dr.text((790, 650), P["place"], font=fp, fill=(60, 35, 10), anchor="mm")
+    dr.rectangle((px, 617 + (28 if u else 0), px + pw, 683 + (14 if u else 0)), fill=(232, 205, 150), outline=(90, 60, 25), width=3)
+    dr.text((790, 650 + (21 if u else 0)), P["place"], font=fp, fill=(60, 35, 10), anchor="mm")
+    if P.get("hindi"):       # a big Hindi line under the tag (owner, 22 Dec 2026: Hindi text as well)
+        hp, hs = "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf", 64
+        fh = ImageFont.truetype(hp, hs, layout_engine=ImageFont.Layout.RAQM)
+        while dr.textlength(P["hindi"], font=fh) > 800:
+            hs -= 4
+            fh = ImageFont.truetype(hp, hs, layout_engine=ImageFont.Layout.RAQM)
+        stroke((790, 590), P["hindi"], fh, (255, 255, 255), "mm", 7)
     im.save(out, quality=92)
 
 
