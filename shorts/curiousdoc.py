@@ -399,9 +399,33 @@ def card_problems(s: dict) -> list[str]:
     return out
 
 
+FORMAL_HI = {"तत्पश्चात": "फिर / उसके बाद", "किंतु": "लेकिन", "परंतु": "लेकिन", "अतः": "इसलिए", "अर्थात": "यानी", "प्रायः": "अक्सर", "संभवतः": "शायद",
+             "तथापि": "फिर भी", "यद्यपि": "हालाँकि", "अत्यंत": "बहुत", "प्रतीत": "लगता", "समक्ष": "सामने", "उपरांत": "बाद", "तदनुसार": "इसलिए",
+             "अथवा": "या", "एवं": "और", "तथा": "और", "द्वारा": "से / ने", "सर्वाधिक": "सबसे ज़्यादा", "अनेक": "कई", "प्रारंभ": "शुरू", "समाप्त": "ख़त्म"}
+
+
+def simple_hindi_problems(s: dict, max_words: int = 14) -> list[str]:
+    """Advisory (owner, 22 Dec 2026: plain, easy, spoken Hindi like the reference transcript): one idea per sentence (at most `max_words` words),
+    everyday words instead of formal Sanskrit ones, chapters that carry a story title."""
+    import re
+    out = []
+    for i, ln in enumerate(s["lines"], 1):
+        for sent in re.split(r"[।?!]+", ln["line"]):
+            n = len(sent.split())
+            if n > max_words:
+                out.append(f"line {i}: a sentence of {n} words (at most {max_words}); split it: {sent.strip()[:40]}...")
+        for w, alt in FORMAL_HI.items():
+            if re.search(rf"(?<!\w){w}(?!\w)", ln["line"]):
+                out.append(f"line {i}: formal word '{w}', say '{alt}'")
+    ch = [ln.get("chapter") for ln in s["lines"] if ln.get("chapter")]
+    if len(ch) < 5:
+        out.append(f"only {len(ch)} chapters (a 8-10 minute film has 6-9, each with a story title, not a topic label)")
+    return out
+
+
 def check(s: dict) -> list[str]:
     """Advisory problems of a script.json: shot and kind variety, documentary scene mix, research depth."""
-    out, lines = research_problems(s) + card_problems(s), s["lines"]
+    out, lines = research_problems(s) + card_problems(s) + simple_hindi_problems(s), s["lines"]
     n = len(lines)
     from collections import Counter
     shots = Counter((ln.get("shot") or KINDS.get(ln.get("kind", ""), {}).get("shot") or "?") for ln in lines)

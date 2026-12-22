@@ -82,3 +82,11 @@ def test_card_problems_flag_unknown_cast_and_missing_fields():
 
 def test_jungle_video_prompt_has_no_garbled_template_text():
     assert "the with fine" not in curiousdoc.scene({"kind": "forest", "subject": "x"}, "jungle")["video_prompt"]
+
+
+def test_simple_hindi_flags_long_sentences_and_formal_words():
+    s = {"lines": [{"line": "परंतु " + " ".join(["शब्द"] * 20) + "।", "chapter": "1 · x"}]}
+    out = curiousdoc.simple_hindi_problems(s)
+    assert any("sentence of" in p for p in out) and any("परंतु" in p for p in out)
+    ok = {"lines": [{"line": "बाघ जंगल में था। लोग डरे हुए थे।", "chapter": f"{i} · y"} for i in range(5)]}
+    assert curiousdoc.simple_hindi_problems(ok) == []

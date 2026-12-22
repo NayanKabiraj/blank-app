@@ -75,3 +75,11 @@ Sample job: `jobs/samples/cast_sample_chowgarh.json` (12 scenes). Lesson: never 
 ## Poster thumbnails for the wildlife films (owner, 22 Dec 2026)
 `python3 -m shorts.curiousdoc poster script.json hero.png animal.png thumbnail.jpg`: the man large on the left, the animal's face top-centre, a huge white title, a red banner with a yellow number, a yellow tag and a parchment place-and-year tag, in English (script `poster` block: title1, title2, num, banner, tag, place). Take the frames from cast-bible clips; every claim on it must be true (write OFFICIAL or DISPUTED, never an unsourced count). Replace a live video's thumbnail with `docfilm.yml` input `thumbnail_for`.
 **Only the wildlife films (Shadows of the Jungle) are published from 22 Dec 2026 (owner)**; no new history film is made or released.
+
+## Simple spoken Hindi, story chapters (owner, 22 Dec 2026)
+Model: the owner's reference transcript of a Corbett man-eater video (a YouTube transcript of a story-told documentary: chapters with story titles such as "The Sound in Daylight", "The Legend They Could Not Kill", "Two Hundred, and Two Hundred More", "The Promise"; each line a short plain sentence). The screenshot was only 135 px wide, so only its structure could be read, not its wording; the rules below come from that structure and the owner's request. Never copy its sentences.
+- Write as one person TELLING a story to a friend: everyday Hindustani words (लेकिन, इसलिए, यानी, फिर), no formal Sanskrit words (`curiousdoc check` flags परंतु, अतः, तत्पश्चात, द्वारा ... and gives the plain word).
+- One idea per sentence, at most 14 words; 2-3 short sentences per line; a question or a number to open each chapter ("दो सौ... और दो सौ और?"); repeat key numbers so they stick.
+- Chapters carry a STORY title (a sound, a promise, a question), 6-9 per film, each opening on a hook line and closing on a reversal or open question.
+- Say the doubt plainly ("स्रोत इस पर एकमत नहीं हैं") in the same simple voice; still no invented facts, quotes or dialogue.
+- Length: the same 8 minutes as before, up to 10 minutes at most (about 60-68 lines of 7-9 s); keep each line under about 118 non-space characters.
