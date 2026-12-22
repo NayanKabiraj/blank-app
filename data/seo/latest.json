@@ -1,1435 +1,1267 @@
 {
- "generated": "2026-12-21T14:14:35+00:00",
+ "generated": "2026-12-22T00:10:40+00:00",
  "queries": {
-  "rudraprayag ka aadamkhor tendua": {
+  "teekhi sabji me kya dale": {
    "suggest": [
     {
-     "phrase": "#rudraprayag",
-     "score": 14.17
-    },
-    {
-     "phrase": "rudraprayag leopard",
-     "score": 2.5
-    },
-    {
-     "phrase": "tendua ke hamle se kaise bache",
-     "score": 0.67
-    },
-    {
-     "phrase": "tendua ke bare mein jankari",
-     "score": 0.2
+     "phrase": "sabji me tel jyada hone par kya kare",
+     "score": 1.0
     }
    ],
    "outliers": {
     "available": true,
-    "videos": 14,
-    "median_seconds": 680,
-    "share_shorts": 0.07,
-    "share_questions": 0.07,
-    "median_title_chars": 93,
+    "videos": 15,
+    "median_seconds": 387,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 97,
     "recurring_words": [
-     "rudraprayag",
-     "leopard",
-     "corbett",
-     "tendua",
-     "aadamkhor",
-     "story",
-     "eating",
-     "eater"
+     "sabji",
+     "recipe",
+     "aloo",
+     "style"
     ],
-    "common_tags": [
-     "rudraprayag leopard",
-     "jim corbett",
-     "man eating leopard of rudraprayag",
-     "man eating leopard",
-     "man eater of rudraprayag",
-     "rudraprayag ka tendua",
-     "rudraprayag man eater"
-    ],
+    "common_tags": [],
     "outliers": [
      {
-      "title": "Eight Years on the Pilgrim Road | The Man-Eating Leopard of Rudraprayag",
-      "channel": "Wild Predators Unleashed",
-      "views": 168619,
-      "subs": 8180,
-      "ratio": 20.6,
-      "age_days": 148,
-      "seconds": 7874,
+      "title": "\"टमाटर की ऐसी चटपटी चटनी जिसके आगे सब्जी भी फीकी लगे | Tomato Chutney Recipe\"",
+      "channel": "Apna Kitchen recipes",
+      "views": 1631810,
+      "subs": 105000,
+      "ratio": 15.5,
+      "age_days": 235,
+      "seconds": 541,
       "tags": [
-       "jim corbett",
-       "leopard of rudraprayag",
-       "man eating leopard of rudraprayag",
-       "rudraprayag leopard",
-       "man eater of rudraprayag",
-       "jim corbett stories"
+       "Tamatar Ki Chatni recipe",
+       "Viral tomato chutney",
+       "Tomato chutney recipe for dosa",
+       "Tamatar Ki chutney kaise banaye",
+       "Instant tomato chutney in 5 minutes",
+       "Dhaba style Tamatar chatni"
       ]
      },
      {
-      "title": "एक आदमखोर जिसने जिम कॉर्बेट को भी डर का एहसास दिलाया। Man-Eating Leopard Of Rudraprayag Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 463899,
-      "subs": 60100,
-      "ratio": 7.7,
-      "age_days": 1754,
-      "seconds": 1185,
-      "tags": []
+      "title": "टिंडे की ऐसी सब्जी जो सबको उंगलियां चाटने पर मजबूर कर दे  Dhaba Style Tinda Masala | Tinde Ki Sabji",
+      "channel": "pj home maker",
+      "views": 406685,
+      "subs": 206000,
+      "ratio": 2.0,
+      "age_days": 1728,
+      "seconds": 411,
+      "tags": [
+       "tinda ki sabji kaise banaye",
+       "tinda ki sabji recipe",
+       "tinda masala recipe",
+       "tinde ki sabji",
+       "tinda recipe",
+       "tinde ki sabji recipe"
+      ]
      }
     ],
     "top_by_views": [
      {
-      "title": "एक आदमखोर जिसने जिम कॉर्बेट को भी डर का एहसास दिलाया। Man-Eating Leopard Of Rudraprayag Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 463899,
-      "subs": 60100,
-      "ratio": 7.7,
-      "age_days": 1754,
-      "seconds": 1185,
-      "tags": []
-     },
-     {
-      "title": "Eight Years on the Pilgrim Road | The Man-Eating Leopard of Rudraprayag",
-      "channel": "Wild Predators Unleashed",
-      "views": 168619,
-      "subs": 8180,
-      "ratio": 20.6,
-      "age_days": 148,
-      "seconds": 7874,
-      "tags": [
-       "jim corbett",
-       "leopard of rudraprayag",
-       "man eating leopard of rudraprayag",
-       "rudraprayag leopard",
-       "man eater of rudraprayag",
-       "jim corbett stories"
-      ]
-     },
-     {
-      "title": "\"कॉर्बेट की सबसे कठिन लड़ाई\" Man Eating Leopard Of Rudraprayag - डर की वापसी! EP 1: Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 76244,
-      "subs": 60100,
-      "ratio": 1.3,
-      "age_days": 565,
-      "seconds": 3435,
-      "tags": [
-       "man eating leopard of rudraprayag",
-       "the man eating leopard of rudraprayag",
-       "rudraprayag leopard",
-       "man eater of rudraprayag",
-       "man eating leopard",
-       "maneating leopard of rudraprayag"
-      ]
-     },
-     {
-      "title": "Rudraprayag Man Eater 10। True Wilderness Story। Thrilling Hunting Stories Narration । आदमखोर तेंदुआ",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 36651,
-      "subs": 45700,
-      "ratio": 0.8,
-      "age_days": 781,
-      "seconds": 1996,
-      "tags": [
-       "जिम कॉर्बेट",
-       "कहानी",
-       "रूद्र प्रयाग का आदमखोर तेंदुआ",
-       "hunting story narration",
-       "story telling",
-       "vivek Awasthi"
-      ]
-     },
-     {
-      "title": "Rudraprayag Leopard -1| रुद्रप्रयाग का आदमखोर बाघ | Hunting Stories by #JimCorbett #CorbettLorec #4K",
-      "channel": "CorbettLore",
-      "views": 30091,
-      "subs": 71100,
+      "title": "कढ़ी बनाने का ये तरीका देख के कहेंगे पहले क्यों नहीं बनाया | राजस्थानी कढ़ी की विधि।Marwadi Kadhi",
+      "channel": "bharatzkitchen HINDI",
+      "views": 6389470,
+      "subs": 15000000,
       "ratio": 0.4,
-      "age_days": 1143,
-      "seconds": 1531,
+      "age_days": 1730,
+      "seconds": 304,
       "tags": [
-       "Rudraprayg",
-       "rudraprayag ka tendua",
-       "tenduaa",
-       "rudrprayag",
-       "maneater of rudraprayag",
-       "maneater tendua"
+       "मारवाडी रेसिपी",
+       "मारवाडी विडीयो",
+       "राजस्थानी कढी",
+       "मारवाडी कढी",
+       "कढी रेसिपी",
+       "बेसन की कढी"
+      ]
+     },
+     {
+      "title": "ये मिर्च की सब्जी जब भी बनाती हूं, घर के सारे लोग 2 रोटी ज्यादा ही खाते हैं | Mirch ki Sabji ",
+      "channel": "Suvidha Net Rasoi",
+      "views": 3346250,
+      "subs": 2630000,
+      "ratio": 1.3,
+      "age_days": 111,
+      "seconds": 289,
+      "tags": [
+       "hari mirch ki sabji",
+       "mirchi fry",
+       "dahi wali hari mirch",
+       "mirch ki sabji",
+       "sabji recipe",
+       "Moti hari mirch ki sabji"
+      ]
+     },
+     {
+      "title": "पूरी के साथ खाने वाली हलवाई स्टाइल आलू की PERFECT RECIPE| Halwai style Aloo ki Sabzi |Puri wale Aloo",
+      "channel": "bharatzkitchen HINDI",
+      "views": 3016246,
+      "subs": 15000000,
+      "ratio": 0.2,
+      "age_days": 1663,
+      "seconds": 559,
+      "tags": [
+       "aloo puri",
+       "aloo poori",
+       "how to make aloo puri",
+       "puri",
+       "aloo poori recipe in hindi",
+       "potato puri"
+      ]
+     },
+     {
+      "title": "1 बार इस ख़ास तड़के से बनाएं पालक की ऐसी अनोखी सब्जी - 2 की जगह 4 रोटी खाओगे | Lasooni Palak Recipe",
+      "channel": "Masala Kitchen",
+      "views": 2636917,
+      "subs": 8960000,
+      "ratio": 0.3,
+      "age_days": 1492,
+      "seconds": 557,
+      "tags": [
+       "Lasooni Palak Recipe In Hindi",
+       "Palak Lasuni",
+       "How to make Dhaba Style Lasooni Palak",
+       "Palak recipe",
+       "lasooni palak",
+       "lasooni palak dhaba style"
+      ]
+     },
+     {
+      "title": "इन 4 ट्रिक्स के साथ गट्टे की सब्जी बनायेंगे तो मुँह में जाते ही घुल जायेंगे | Gatta Ki Sabji Recipe",
+      "channel": "Masala Kitchen",
+      "views": 2275732,
+      "subs": 8960000,
+      "ratio": 0.3,
+      "age_days": 2013,
+      "seconds": 771,
+      "tags": [
+       "gatte ki sabzi",
+       "super soft besan ke gatte",
+       "gatta curry",
+       "masala kitchen recipe",
+       "besan gatta curry recipe",
+       "besan recipes"
       ]
      }
     ]
    }
   },
-  "rudraprayag man eating leopard": {
+  "rajma ko kaise ubale": {
    "suggest": [
     {
-     "phrase": "man eating leopard of rudraprayag",
-     "score": 14.75
+     "phrase": "rajma ko boil kaise kare",
+     "score": 16.48
     },
     {
-     "phrase": "rudraprayag man eating leopard 14",
-     "score": 3.5
+     "phrase": "rajma ko kaise ubalte hain",
+     "score": 6.82
     },
     {
-     "phrase": "rudraprayag man eating leopard 13",
-     "score": 2.33
-    },
-    {
-     "phrase": "rudraprayag man eating leopard 15",
-     "score": 1.7
-    },
-    {
-     "phrase": "man eating leopard of rudraprayag documentary",
+     "phrase": "kacha rajma ko kaise ubale",
      "score": 1.5
     },
     {
-     "phrase": "rudraprayag man eating leopard 12",
-     "score": 1.45
-    },
-    {
-     "phrase": "man eating leopard of rudraprayag malayalam",
+     "phrase": "rajma ko bina ubale kaise banaen",
      "score": 1.33
     },
     {
-     "phrase": "man eating leopard of rudraprayag audiobook",
+     "phrase": "rajma ko turant kaise ubale",
+     "score": 1.2
+    },
+    {
+     "phrase": "rajma kaise ubale jaate hain",
+     "score": 1.0
+    },
+    {
+     "phrase": "rajma bina ubale kaise banaen",
+     "score": 1.0
+    },
+    {
+     "phrase": "rajma ko jaldi se kaise ubale",
+     "score": 1.0
+    },
+    {
+     "phrase": "rajma ko bina bhigoye kaise ubale",
+     "score": 0.67
+    },
+    {
+     "phrase": "rajma bina bhigoye kaise banaye",
+     "score": 0.5
+    },
+    {
+     "phrase": "rajma ko jaldi kaise ubale",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 375,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 91,
+    "recurring_words": [
+     "rajma",
+     "recipe",
+     "boil",
+     "masala",
+     "kidney",
+     "beans",
+     "style",
+     "perfect"
+    ],
+    "common_tags": [
+     "rajma",
+     "rajma ki sabji",
+     "punjabi rajma recipe",
+     "rajma masala",
+     "rajma curry",
+     "how to boil rajma in pressure cooker",
+     "rajma kaise banate hain",
+     "rajma masala recipe"
+    ],
+    "outliers": [
+     {
+      "title": "How To Boil Lobiya | Rajma | How To Boil Red Kidney Beans | @KhanHomeFood",
+      "channel": "Khan Home Food",
+      "views": 985358,
+      "subs": 10700,
+      "ratio": 92.1,
+      "age_days": 1375,
+      "seconds": 115,
+      "tags": [
+       "How to boil lobiya",
+       "how to boil rajma",
+       "how to boil perfect rajma without pressure cooker",
+       "How to boil rajma in pressure cooker",
+       "How to boil perfect rajma",
+       "How To Boil Lobiya/Rajma"
+      ]
+     },
+     {
+      "title": "How to boil rajma perfectly | How to boil kidney beans | How to cook rajma",
+      "channel": "Taste My Recipe",
+      "views": 141419,
+      "subs": 21500,
+      "ratio": 6.6,
+      "age_days": 1659,
+      "seconds": 139,
+      "tags": [
+       "rajma curry in telugu",
+       "rajma chawal recipe",
+       "rajma ki sabji",
+       "rajma kaise banate hain",
+       "rajma ki sabji kaise banaen",
+       "rajma recipe in tamil"
+      ]
+     },
+     {
+      "title": "बिना भिगोए राजमा कैसे बनाए | Cook Instant Rajma without socking overnight | jyoti maurya |",
+      "channel": "Jyoti's Yummy Kitchen",
+      "views": 38266,
+      "subs": 7810,
+      "ratio": 4.9,
+      "age_days": 1351,
+      "seconds": 190,
+      "tags": [
+       "बिना सोडा बिना भिगोए राजमा कैसे गलाए | Cook Instant Rajma without socking overnight | jyoti maurya |"
+      ]
+     },
+     {
+      "title": "ऐसे बनाओ घर पर शादी वाला पंजाबी राजमा मसाला , घर वाले भी बोलेंगे कहा से सिखा -RAJMA MASALA Recipe",
+      "channel": "YnM - Foodie",
+      "views": 2995428,
+      "subs": 1520000,
+      "ratio": 2.0,
+      "age_days": 1732,
+      "seconds": 364,
+      "tags": [
+       "Rajma",
+       "Punjabi rajma masala"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "सोचा नहीं था इस तरह से राजमा बनाऊंगा तो इतने टेस्टी बन जायेंगे - PRESSURE COOKER RAJMA MASALA",
+      "channel": "bharatzkitchen HINDI",
+      "views": 12826439,
+      "subs": 15000000,
+      "ratio": 0.9,
+      "age_days": 1328,
+      "seconds": 412,
+      "tags": [
+       "rajma",
+       "rajma masala",
+       "rajma masala recipe",
+       "how to mak perfect rajma",
+       "rajma curry",
+       "punjabi rajma recipe"
+      ]
+     },
+     {
+      "title": "राजमा मसाला रेसिपी । Rajma Masala Curry Recipe । How to make Hotel style Rajma Masala",
+      "channel": "NishaMadhulika",
+      "views": 7293954,
+      "subs": 15200000,
+      "ratio": 0.5,
+      "age_days": 1919,
+      "seconds": 352,
+      "tags": [
+       "Authentic Punjabi Rajma Recipe",
+       "How to make rajma",
+       "Hotel style rajma",
+       "Rajma recipe in hindi",
+       "Rajma ki sabji",
+       "Punjabi rajma recipe"
+      ]
+     },
+     {
+      "title": "Rajma Chawal | Punjabi Home Style | स्वादिष्ट राजमा चावल | Chef Sanjyot Keer",
+      "channel": "Your Food Lab",
+      "views": 6905112,
+      "subs": 7450000,
+      "ratio": 0.9,
+      "age_days": 1518,
+      "seconds": 625,
+      "tags": [
+       "Recipes",
+       "Comfort food",
+       "Street food",
+       "Indiancuisine"
+      ]
+     },
+     {
+      "title": "दुनिया का सबसे टेस्टी राजमा का ये तरीका जिदगीभर याद रहेग| Perfect Rajma Masala Recipe | Rajma Recipe",
+      "channel": "CookwithParul",
+      "views": 4640152,
+      "subs": 11000000,
+      "ratio": 0.4,
+      "age_days": 1179,
+      "seconds": 794,
+      "tags": [
+       "punjabi rajma recipe",
+       "punjabi rajma chawal recipe",
+       "punjabi rajma chawal",
+       "rajma recipe",
+       "rajma ki sabji",
+       "rajma ki recipe"
+      ]
+     },
+     {
+      "title": "राजमा बनाएं मेरे ख़ास तरीके से | Rajma recipe RB style | Perfect Rajma secret tips | Chef RanveerBrar",
+      "channel": "Chef Ranveer Brar",
+      "views": 4301814,
+      "subs": 9080000,
+      "ratio": 0.5,
+      "age_days": 791,
+      "seconds": 900,
+      "tags": [
+       "rajma chawal",
+       "rajma",
+       "chawal",
+       "Easy Rajma",
+       "masala rajma",
+       "how to make rajma"
+      ]
+     }
+    ]
+   }
+  },
+  "aloo chips crispy kaise banaye": {
+   "suggest": [
+    {
+     "phrase": "aloo chips banane ka tarika",
+     "score": 14.42
+    },
+    {
+     "phrase": "aloo chips kaise banaye",
+     "score": 8.75
+    },
+    {
+     "phrase": "aloo chips kaise banate hain",
+     "score": 5.67
+    },
+    {
+     "phrase": "aloo chips kaise banaen",
+     "score": 5.43
+    },
+    {
+     "phrase": "aloo chips ki recipe",
+     "score": 4.87
+    },
+    {
+     "phrase": "how to make aloo chips at home",
+     "score": 4.03
+    },
+    {
+     "phrase": "aloo ke chips ki recipe",
+     "score": 2.0
+    },
+    {
+     "phrase": "aloo chips kaise banate hain ghar per",
      "score": 1.25
     },
     {
-     "phrase": "rudraprayag man eating leopard 6",
-     "score": 1.12
-    },
-    {
-     "phrase": "man eating leopard of rudraprayag full movie",
-     "score": 1.0
-    },
-    {
-     "phrase": "the man eating leopard of rudraprayag",
-     "score": 1.0
-    },
-    {
-     "phrase": "rudraprayag man eating leopard 11",
-     "score": 1.0
-    },
-    {
-     "phrase": "the man eating leopard of rudraprayag movie 2005",
-     "score": 0.87
-    },
-    {
-     "phrase": "rudraprayag man eating leopard 5",
-     "score": 0.86
-    },
-    {
-     "phrase": "rudraprayag man eating leopard 9",
-     "score": 0.83
-    },
-    {
-     "phrase": "rudraprayag man eating leopard 3",
-     "score": 0.7
-    },
-    {
-     "phrase": "man eating leopard of rudraprayag movie",
+     "phrase": "aloo chips kaise banta hai",
      "score": 0.5
     },
     {
-     "phrase": "the man eating leopard of rudraprayag movie",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 2147,
-    "share_shorts": 0.07,
-    "share_questions": 0.0,
-    "median_title_chars": 66,
-    "recurring_words": [
-     "leopard",
-     "rudraprayag",
-     "eating",
-     "corbett",
-     "part"
-    ],
-    "common_tags": [
-     "jim corbett",
-     "man eating leopard of rudraprayag",
-     "leopard of rudraprayag",
-     "jim corbett national park",
-     "leopard hunting",
-     "man eaters",
-     "jim corbett audiobook",
-     "rudraprayag leopard"
-    ],
-    "outliers": [
-     {
-      "title": "The Complete Hunt for the Leopard of Rudraprayag to Fall Asleep To",
-      "channel": "The Maneater Archive",
-      "views": 29591,
-      "subs": 1180,
-      "ratio": 25.1,
-      "age_days": 21,
-      "seconds": 6756,
-      "tags": [
-       "leopard of rudraprayag",
-       "man eating leopard of rudraprayag",
-       "jim corbett",
-       "jim corbett full story",
-       "rudraprayag leopard",
-       "man eater of rudraprayag"
-      ]
-     },
-     {
-      "title": "Eight Years on the Pilgrim Road | The Man-Eating Leopard of Rudraprayag",
-      "channel": "Wild Predators Unleashed",
-      "views": 168619,
-      "subs": 8180,
-      "ratio": 20.6,
-      "age_days": 148,
-      "seconds": 7874,
-      "tags": [
-       "jim corbett",
-       "leopard of rudraprayag",
-       "man eating leopard of rudraprayag",
-       "rudraprayag leopard",
-       "man eater of rudraprayag",
-       "jim corbett stories"
-      ]
-     },
-     {
-      "title": "Man-Eating Leopard of Rudraprayag by Jim Corbett- Part 2 | Audiobook (English) #jimcorbettaudiobook",
-      "channel": "SELVA LORE Stories",
-      "views": 281500,
-      "subs": 15400,
-      "ratio": 18.3,
-      "age_days": 2074,
-      "seconds": 11271,
-      "tags": [
-       "Jim Corbett",
-       "Jim Corbett audiobook",
-       "Man eating leopard of rudraprayag",
-       "audiobook",
-       "leopard hunting",
-       "Jim Corbett National Park"
-      ]
-     },
-     {
-      "title": "Man-Eating Leopard of Rudraprayag by Jim Corbett - Part 1 | Audiobook (English) #JimCorbettaudiobook",
-      "channel": "SELVA LORE Stories",
-      "views": 263811,
-      "subs": 15400,
-      "ratio": 17.1,
-      "age_days": 2081,
-      "seconds": 8464,
-      "tags": [
-       "Jim corbett",
-       "jim corbett national park",
-       "leopard hunting",
-       "leopards",
-       "Man eaters",
-       "Jim corbett audiobook"
-      ]
-     },
-     {
-      "title": "The Man-Eating Leopard of Rudraprayag (Part 1) | A Jim Corbett Man-Eater Story",
-      "channel": "The Maneater Archive",
-      "views": 9573,
-      "subs": 1180,
-      "ratio": 8.1,
-      "age_days": 34,
-      "seconds": 2147,
-      "tags": [
-       "jim corbett",
-       "rudraprayag",
-       "man eating leopard of rudraprayag",
-       "leopard of rudraprayag",
-       "man eater",
-       "man eating leopard"
-      ]
-     },
-     {
-      "title": "एक आदमखोर जिसने जिम कॉर्बेट को भी डर का एहसास दिलाया। Man-Eating Leopard Of Rudraprayag Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 463899,
-      "subs": 60100,
-      "ratio": 7.7,
-      "age_days": 1754,
-      "seconds": 1185,
-      "tags": []
-     },
-     {
-      "title": "The Deadliest Man Eaters to Ever Exist",
-      "channel": "Good Enough",
-      "views": 7474244,
-      "subs": 1590000,
-      "ratio": 4.7,
-      "age_days": 1136,
-      "seconds": 1153,
-      "tags": [
-       "champawat tiger",
-       "tigers",
-       "man eaters",
-       "History",
-       "India",
-       "Jim Corbett"
-      ]
-     },
-     {
-      "title": "The Maneating Leopard Of Rudraprayag -Jim Corbett",
-      "channel": "Scary Animal Attacks",
-      "views": 72715,
-      "subs": 28800,
-      "ratio": 2.5,
-      "age_days": 1172,
-      "seconds": 5429,
-      "tags": [
-       "Jim Corbett",
-       "maneating leopard of Rudraprayag",
-       "leopard attacks",
-       "lion attacks",
-       "leopard kill people",
-       "leopards kill people"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "The Deadliest Man Eaters to Ever Exist",
-      "channel": "Good Enough",
-      "views": 7474244,
-      "subs": 1590000,
-      "ratio": 4.7,
-      "age_days": 1136,
-      "seconds": 1153,
-      "tags": [
-       "champawat tiger",
-       "tigers",
-       "man eaters",
-       "History",
-       "India",
-       "Jim Corbett"
-      ]
-     },
-     {
-      "title": "एक आदमखोर जिसने जिम कॉर्बेट को भी डर का एहसास दिलाया। Man-Eating Leopard Of Rudraprayag Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 463899,
-      "subs": 60100,
-      "ratio": 7.7,
-      "age_days": 1754,
-      "seconds": 1185,
-      "tags": []
-     },
-     {
-      "title": "The Man-Eater of Gummalapur: \"Shaitan\"",
-      "channel": "Bob Gymlan",
-      "views": 374526,
-      "subs": 377000,
-      "ratio": 1.0,
-      "age_days": 515,
-      "seconds": 3417,
-      "tags": []
-     },
-     {
-      "title": "The Man-Eating Leopard of Panar",
-      "channel": "Wild World",
-      "views": 294431,
-      "subs": 141000,
-      "ratio": 2.1,
-      "age_days": 904,
-      "seconds": 2027,
-      "tags": []
-     },
-     {
-      "title": "Man-Eating Leopard of Rudraprayag by Jim Corbett- Part 2 | Audiobook (English) #jimcorbettaudiobook",
-      "channel": "SELVA LORE Stories",
-      "views": 281500,
-      "subs": 15400,
-      "ratio": 18.3,
-      "age_days": 2074,
-      "seconds": 11271,
-      "tags": [
-       "Jim Corbett",
-       "Jim Corbett audiobook",
-       "Man eating leopard of rudraprayag",
-       "audiobook",
-       "leopard hunting",
-       "Jim Corbett National Park"
-      ]
-     }
-    ]
-   }
-  },
-  "jim corbett leopard rudraprayag": {
-   "suggest": [
-    {
-     "phrase": "jim corbett story",
-     "score": 20.33
-    },
-    {
-     "phrase": "jim corbett rudraprayag leopard",
-     "score": 13.0
-    },
-    {
-     "phrase": "jim corbett man eating leopard rudraprayag",
-     "score": 2.5
-    },
-    {
-     "phrase": "jim corbett",
-     "score": 2.42
-    },
-    {
-     "phrase": "jim corbett the man-eating leopard of rudraprayag",
-     "score": 2.0
-    },
-    {
-     "phrase": "jim corbett park",
-     "score": 1.0
-    },
-    {
-     "phrase": "jim corbett national park",
+     "phrase": "aalu ke chips ghar per kaise banaen",
      "score": 0.33
     },
     {
-     "phrase": "jim corbett man eaters of kumaon",
-     "score": 0.33
+     "phrase": "aloo chips recipe at home",
+     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 1844,
-    "share_shorts": 0.07,
-    "share_questions": 0.0,
-    "median_title_chars": 71,
-    "recurring_words": [
-     "leopard",
-     "rudraprayag",
-     "eating",
-     "corbett",
-     "part",
-     "audiobook",
-     "english",
-     "jimcorbettaudiobook",
-     "hunt"
-    ],
-    "common_tags": [
-     "jim corbett",
-     "leopard hunting",
-     "jim corbett audiobook",
-     "man eating leopard of rudraprayag",
-     "leopard of rudraprayag",
-     "rudraprayag leopard",
-     "jim corbett national park",
-     "man eater of rudraprayag"
-    ],
-    "outliers": [
-     {
-      "title": "The Ghost of Rudraprayag: Jim Corbett’s Hunt for India’s Most Infamous Leopard",
-      "channel": "RunningHorse",
-      "views": 44742,
-      "subs": 832,
-      "ratio": 44.7,
-      "age_days": 539,
-      "seconds": 281,
-      "tags": []
-     },
-     {
-      "title": "The Complete Hunt for the Leopard of Rudraprayag to Fall Asleep To",
-      "channel": "The Maneater Archive",
-      "views": 29591,
-      "subs": 1180,
-      "ratio": 25.1,
-      "age_days": 21,
-      "seconds": 6756,
-      "tags": [
-       "leopard of rudraprayag",
-       "man eating leopard of rudraprayag",
-       "jim corbett",
-       "jim corbett full story",
-       "rudraprayag leopard",
-       "man eater of rudraprayag"
-      ]
-     },
-     {
-      "title": "Eight Years on the Pilgrim Road | The Man-Eating Leopard of Rudraprayag",
-      "channel": "Wild Predators Unleashed",
-      "views": 168619,
-      "subs": 8180,
-      "ratio": 20.6,
-      "age_days": 148,
-      "seconds": 7874,
-      "tags": [
-       "jim corbett",
-       "leopard of rudraprayag",
-       "man eating leopard of rudraprayag",
-       "rudraprayag leopard",
-       "man eater of rudraprayag",
-       "jim corbett stories"
-      ]
-     },
-     {
-      "title": "Man-Eating Leopard of Rudraprayag by Jim Corbett- Part 2 | Audiobook (English) #jimcorbettaudiobook",
-      "channel": "SELVA LORE Stories",
-      "views": 281500,
-      "subs": 15400,
-      "ratio": 18.3,
-      "age_days": 2074,
-      "seconds": 11271,
-      "tags": [
-       "Jim Corbett",
-       "Jim Corbett audiobook",
-       "Man eating leopard of rudraprayag",
-       "audiobook",
-       "leopard hunting",
-       "Jim Corbett National Park"
-      ]
-     },
-     {
-      "title": "Man-Eating Leopard of Rudraprayag by Jim Corbett - Part 1 | Audiobook (English) #JimCorbettaudiobook",
-      "channel": "SELVA LORE Stories",
-      "views": 263811,
-      "subs": 15400,
-      "ratio": 17.1,
-      "age_days": 2081,
-      "seconds": 8464,
-      "tags": [
-       "Jim corbett",
-       "jim corbett national park",
-       "leopard hunting",
-       "leopards",
-       "Man eaters",
-       "Jim corbett audiobook"
-      ]
-     },
-     {
-      "title": "Man Eating Leopard of Panar by Jim Corbett | Audiobook (English) #JimCorbettAudiobook",
-      "channel": "SELVA LORE Stories",
-      "views": 150971,
-      "subs": 15400,
-      "ratio": 9.8,
-      "age_days": 2108,
-      "seconds": 2722,
-      "tags": [
-       "Jim corbett",
-       "Jim corbett audiobook",
-       "Man eating leopard",
-       "Rudraprayag leopard",
-       "Leopard hunting",
-       "Indian jungle tales"
-      ]
-     },
-     {
-      "title": "एक आदमखोर जिसने जिम कॉर्बेट को भी डर का एहसास दिलाया। Man-Eating Leopard Of Rudraprayag Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 463899,
-      "subs": 60100,
-      "ratio": 7.7,
-      "age_days": 1754,
-      "seconds": 1185,
-      "tags": []
-     },
-     {
-      "title": "The Man-Eating Leopard of Panar",
-      "channel": "Wild World",
-      "views": 294431,
-      "subs": 141000,
-      "ratio": 2.1,
-      "age_days": 904,
-      "seconds": 2027,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Sunday Suspense | Rudraprayager Manushkheko | Jim Corbett | জিম কর্বেট | Mirchi Bangla Audio Story",
-      "channel": "Mirchi Bangla",
-      "views": 1191831,
-      "subs": 3300000,
-      "ratio": 0.4,
-      "age_days": 519,
-      "seconds": 8221,
-      "tags": [
-       "Sunday Suspense",
-       "sunday suspense audio story",
-       "sunday suspense new episode",
-       "sunday suspense notun parbo",
-       "bangla audio story",
-       "bangla audio book"
-      ]
-     },
-     {
-      "title": "एक आदमखोर जिसने जिम कॉर्बेट को भी डर का एहसास दिलाया। Man-Eating Leopard Of Rudraprayag Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 463899,
-      "subs": 60100,
-      "ratio": 7.7,
-      "age_days": 1754,
-      "seconds": 1185,
-      "tags": []
-     },
-     {
-      "title": "The Man-Eating Leopard of Panar",
-      "channel": "Wild World",
-      "views": 294431,
-      "subs": 141000,
-      "ratio": 2.1,
-      "age_days": 904,
-      "seconds": 2027,
-      "tags": []
-     },
-     {
-      "title": "Man-Eating Leopard of Rudraprayag by Jim Corbett- Part 2 | Audiobook (English) #jimcorbettaudiobook",
-      "channel": "SELVA LORE Stories",
-      "views": 281500,
-      "subs": 15400,
-      "ratio": 18.3,
-      "age_days": 2074,
-      "seconds": 11271,
-      "tags": [
-       "Jim Corbett",
-       "Jim Corbett audiobook",
-       "Man eating leopard of rudraprayag",
-       "audiobook",
-       "leopard hunting",
-       "Jim Corbett National Park"
-      ]
-     },
-     {
-      "title": "Man-Eating Leopard of Rudraprayag by Jim Corbett - Part 1 | Audiobook (English) #JimCorbettaudiobook",
-      "channel": "SELVA LORE Stories",
-      "views": 263811,
-      "subs": 15400,
-      "ratio": 17.1,
-      "age_days": 2081,
-      "seconds": 8464,
-      "tags": [
-       "Jim corbett",
-       "jim corbett national park",
-       "leopard hunting",
-       "leopards",
-       "Man eaters",
-       "Jim corbett audiobook"
-      ]
-     }
-    ]
-   }
-  },
-  "jim corbett story in hindi": {
-   "suggest": [
-    {
-     "phrase": "jim corbett story",
-     "score": 14.0
-    },
-    {
-     "phrase": "jim corbett national park tiger attack story in hindi",
-     "score": 3.75
-    },
-    {
-     "phrase": "lalajee story by jim corbett in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "jim corbett hunting story in hindi",
-     "score": 1.5
-    },
-    {
-     "phrase": "jim corbett tiger story in hindi",
-     "score": 1.33
-    },
-    {
-     "phrase": "jim corbett chudail story in hindi",
-     "score": 1.14
-    },
-    {
-     "phrase": "story of jim corbett in hindi",
-     "score": 1.0
-    },
-    {
-     "phrase": "jim corbett book story in hindi",
-     "score": 0.67
-    },
-    {
-     "phrase": "jim corbett audio story in hindi",
-     "score": 0.62
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 3748,
+    "median_seconds": 330,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 98,
+    "median_title_chars": 95,
     "recurring_words": [
-     "corbett",
-     "story",
-     "eater",
-     "tiger",
-     "stories",
-     "wildlife",
-     "hunting",
-     "jungle",
-     "vivek",
-     "awasthi"
+     "chips",
+     "potato",
+     "aloo",
+     "crispy",
+     "recipe",
+     "cookingshooking",
+     "wafers"
     ],
     "common_tags": [
-     "jim corbett",
-     "vivek awasthi",
-     "jim corbett life",
-     "jim corbett story",
-     "corbett",
-     "jim corbett stories",
-     "jim corbett books",
-     "vivek awasthi wildlife stories"
+     "potato chips",
+     "aloo chips recipe",
+     "instant potato chips",
+     "maa yeh kaise karun",
+     "aloo chips at home",
+     "aloo chips kaise banaye",
+     "आलू चिप्स",
+     "masala kitchen"
     ],
     "outliers": [
      {
-      "title": "436 Kills: The Champawat Man-Eater | Jim Corbett's First Hunt That Made Him a Legend",
-      "channel": "Wild Predators Unleashed",
-      "views": 431833,
-      "subs": 8180,
-      "ratio": 52.8,
-      "age_days": 107,
-      "seconds": 3908,
+      "title": "बाज़ार जैसी क्रिस्पी आलू  वेफ़र्स अब बनाये घर पर | Crispy Potato wafers।Aloo Wafers | Aloo Chips",
+      "channel": "Cook with kiara",
+      "views": 90233,
+      "subs": 3190,
+      "ratio": 28.3,
+      "age_days": 1415,
+      "seconds": 467,
       "tags": [
-       "jim corbett",
-       "champawat tigress",
-       "champawat man eater",
-       "man eater of champawat",
-       "champawat tiger",
-       "jim corbett stories"
+       "Aloo Wafers",
+       "aloo chips / wafers",
+       "aloo wafer recipe",
+       "aloo wafers",
+       "aloo wafers at home",
+       "aloo wafers banane ka tarika"
       ]
      },
      {
-      "title": "Ek Sahi ke Kaante ne Banayi Aadamkhor tigress! | Jim Corbett Muktesar Man-Eater hunting story",
-      "channel": "Jungle Audio Book",
-      "views": 53282,
-      "subs": 2210,
-      "ratio": 24.1,
-      "age_days": 57,
-      "seconds": 4218,
+      "title": "How to make Crispy French Fries ! Crispy Delicious ! Potato Chips ! Potato Recipes",
+      "channel": "Cooking Kun",
+      "views": 19912433,
+      "subs": 864000,
+      "ratio": 23.0,
+      "age_days": 1477,
+      "seconds": 266,
       "tags": [
-       "jim corbett",
-       "jim corbett story in hindi",
-       "jim corbett hindi",
-       "jim corbett ki kahani",
-       "muktesar man eater",
-       "muktesar ki aadamkhor sherni"
+       "cooking kun",
+       "street food",
+       "recipes",
+       "easy recipes",
+       "yt:cc=on",
+       "Potato Recipes"
       ]
      },
      {
-      "title": "The Kanda Man Eater Story in Hindi | Jim Corbett’s Thrilling Tiger Hunt | हिंदी ऑडियो बुक Summary",
-      "channel": "Hindi Story Club",
-      "views": 32175,
-      "subs": 2480,
-      "ratio": 13.0,
-      "age_days": 654,
-      "seconds": 6474,
+      "title": "Ranjeet Anna Makes Kerala Style Potato Chips | Indian Street Food",
+      "channel": "Aamchi Mumbai",
+      "views": 24973546,
+      "subs": 4220000,
+      "ratio": 5.9,
+      "age_days": 1696,
+      "seconds": 382,
       "tags": [
-       "Hindi Audiobooks",
-       "Hindi Audiobook Club",
-       "Best Hindi Audiobooks",
-       "Free Hindi Audiobooks",
-       "Self Help Audiobooks in Hindi",
-       "Motivational Books Hindi"
+       "street food",
+       "Indian street food",
+       "potato chips"
       ]
      },
      {
-      "title": "jim corbett ki anokhi raat jisne unhe sochne pe mjbur kar diya ki akhir us adamkhor ko kaise pakra",
-      "channel": "Wild LIfe Stories Podcast",
-      "views": 33838,
-      "subs": 3080,
-      "ratio": 11.0,
-      "age_days": 81,
-      "seconds": 9914,
-      "tags": []
-     },
-     {
-      "title": "A Snake, a Stone and a Tiger in the Dark | Jim Corbett’s Kanda Man-Eater",
-      "channel": "Wild Predators Unleashed",
-      "views": 80751,
-      "subs": 8180,
-      "ratio": 9.9,
-      "age_days": 163,
-      "seconds": 2581,
+      "title": "सालभर के लिए आलू के एकदम सफ़ेद,क्रिस्पी चिप्स बनाने का ये नया तरीका आजतक देखा ना होगा। Potato Chips",
+      "channel": "Shamal's cooking",
+      "views": 4166177,
+      "subs": 1470000,
+      "ratio": 2.8,
+      "age_days": 1401,
+      "seconds": 488,
       "tags": [
-       "jim corbett",
-       "kanda man eater",
-       "man eaters of kumaon",
-       "maneater of kumaon",
-       "jim corbett kanda",
-       "man eating tiger"
-      ]
-     },
-     {
-      "title": "मोहान का आदमखोर बाघ । The Mohaan Man Eater । Jim Corbett ।  शिकार कहानी। Best Hunting Story। Tales",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 217511,
-      "subs": 45700,
-      "ratio": 4.8,
-      "age_days": 945,
-      "seconds": 5509,
-      "tags": [
-       "tiger",
-       "hunting",
-       "story",
-       "Jim Corbett",
-       "story narration by Vivek Awasthi",
-       "best story telling"
-      ]
-     },
-     {
-      "title": "Mukteshwar Man Eater । Jim Corbett Tiger Hunting Story । Wildlife Stories । Jungle Story Narration",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 142495,
-      "subs": 45700,
-      "ratio": 3.1,
-      "age_days": 907,
-      "seconds": 4322,
-      "tags": [
-       "Jim Corbett",
-       "wildlife stories",
-       "jungle story",
-       "forest story",
-       "Vivek Awasthi",
-       "Vivek Awasthi vlogs"
-      ]
-     },
-     {
-      "title": "Thak Man-Eater Tigress Jumped on Jim Corbett's Rock! 😱 | True Jungle Story ! Vivek Awasthi Stories ",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 93519,
-      "subs": 45700,
-      "ratio": 2.0,
-      "age_days": 138,
-      "seconds": 4826,
-      "tags": [
-       "vivek awasthi",
-       "vivek awasthi wildlife stories",
-       "jungle tales",
-       "wildlife Story",
-       "jim corbett story",
-       "thak man Eater"
+       "potato Chips",
+       "shamals cooking",
+       "potato",
+       "chips",
+       "बटाटा वेफर्स",
+       "बटाटा चिप्स"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "436 Kills: The Champawat Man-Eater | Jim Corbett's First Hunt That Made Him a Legend",
-      "channel": "Wild Predators Unleashed",
-      "views": 431833,
-      "subs": 8180,
-      "ratio": 52.8,
-      "age_days": 107,
-      "seconds": 3908,
+      "title": "Ranjeet Anna Makes Kerala Style Potato Chips | Indian Street Food",
+      "channel": "Aamchi Mumbai",
+      "views": 24973546,
+      "subs": 4220000,
+      "ratio": 5.9,
+      "age_days": 1696,
+      "seconds": 382,
       "tags": [
-       "jim corbett",
-       "champawat tigress",
-       "champawat man eater",
-       "man eater of champawat",
-       "champawat tiger",
-       "jim corbett stories"
+       "street food",
+       "Indian street food",
+       "potato chips"
       ]
      },
      {
-      "title": "मोहान का आदमखोर बाघ । The Mohaan Man Eater । Jim Corbett ।  शिकार कहानी। Best Hunting Story। Tales",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 217511,
-      "subs": 45700,
-      "ratio": 4.8,
-      "age_days": 945,
-      "seconds": 5509,
+      "title": "How to make Crispy French Fries ! Crispy Delicious ! Potato Chips ! Potato Recipes",
+      "channel": "Cooking Kun",
+      "views": 19912433,
+      "subs": 864000,
+      "ratio": 23.0,
+      "age_days": 1477,
+      "seconds": 266,
       "tags": [
-       "tiger",
-       "hunting",
-       "story",
-       "Jim Corbett",
-       "story narration by Vivek Awasthi",
-       "best story telling"
+       "cooking kun",
+       "street food",
+       "recipes",
+       "easy recipes",
+       "yt:cc=on",
+       "Potato Recipes"
       ]
      },
      {
-      "title": "Mukteshwar Man Eater । Jim Corbett Tiger Hunting Story । Wildlife Stories । Jungle Story Narration",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 142495,
-      "subs": 45700,
-      "ratio": 3.1,
-      "age_days": 907,
-      "seconds": 4322,
+      "title": "क्रिस्पी आलू चिप्स १० मिनट में ना उबालना ना सुखाना | Instant Potato Chips | Aloo Chips | Kabita",
+      "channel": "Kabita's Kitchen",
+      "views": 13638666,
+      "subs": 14600000,
+      "ratio": 0.9,
+      "age_days": 2458,
+      "seconds": 443,
       "tags": [
-       "Jim Corbett",
-       "wildlife stories",
-       "jungle story",
-       "forest story",
-       "Vivek Awasthi",
-       "Vivek Awasthi vlogs"
+       "aloo chips recipe",
+       "aloo chips at home",
+       "aloo chips kaise banaye",
+       "instant potato chips",
+       "potato chips",
+       "आलू चिप्स"
       ]
      },
      {
-      "title": "Jim Corbett और Uttarakhand के Man-Eating Leopards की पूरी Story | Sherkhan Ep 05 | Wildlife Podcast",
-      "channel": "Aaj Tak Radio",
-      "views": 135926,
-      "subs": 669000,
-      "ratio": 0.2,
-      "age_days": 864,
-      "seconds": 3748,
+      "title": "मार्केट जैसी क्रिस्पी आलू की चिप्स अब बनाये घर पर | Crispy Potato Chips | Holi Special Recipe |",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 13373892,
+      "subs": 8330000,
+      "ratio": 1.6,
+      "age_days": 2100,
+      "seconds": 286,
       "tags": [
-       "man-eating leopards",
-       "uttarakhand",
-       "man eating leopard of rudraprayag",
-       "rudraprayag leopard",
-       "jim Corbett",
-       "Corbett"
+       "masala kitchen",
+       "poonam devnani",
+       "maa yeh kaise karun",
+       "maa kaise banega",
+       "cooking karna",
+       "potato chips"
       ]
      },
      {
-      "title": "Jim Corbett Biography । जिम कॉर्बेट जी का जीवन परिचय । Carpet Sahab । Life Of James Edward Corbett",
-      "channel": "VIVEK AWASTHI",
-      "views": 102498,
-      "subs": 773000,
-      "ratio": 0.1,
-      "age_days": 1004,
-      "seconds": 1838,
+      "title": "न उबालना न सुखना 5 Min में ढेरो क्रिस्पी आलू चिप्स-महीनो खाओ | Instant Aloo Potato Chips with Tips",
+      "channel": "CookwithParul",
+      "views": 7112363,
+      "subs": 11000000,
+      "ratio": 0.6,
+      "age_days": 1753,
+      "seconds": 612,
       "tags": [
-       "Jim Corbett",
-       "Jim Corbett life",
-       "Jim Corbett National park",
-       "Jim Corbett Tiger Reserve",
-       "vivek Awasthi",
-       "vivek Awasthi vlogs"
+       "aloo chips recipe",
+       "aloo chips at home",
+       "aloo chips kaise banaye",
+       "instant potato chips",
+       "potato chips",
+       "आलू चिप्स"
       ]
      }
     ]
    }
   },
-  "aadamkhor tendua kahani": {
+  "lahsun kuchalkar kyu dale": {
    "suggest": [
     {
-     "phrase": "aadamkhor tendua ki kahani",
-     "score": 2.0
+     "phrase": "lahsun ke nuksan",
+     "score": 22.0
     },
     {
-     "phrase": "aadamkhor janwar",
-     "score": 2.0
+     "phrase": "lahsun kyu nahi khana chahiye",
+     "score": 7.7
     },
     {
-     "phrase": "aadamkhor bagh ki kahani",
-     "score": 0.67
+     "phrase": "lahsun ke fayde",
+     "score": 6.0
     },
     {
-     "phrase": "aadamkhor bhediya",
-     "score": 0.67
+     "phrase": "lahsun kaise khaye",
+     "score": 3.83
+    },
+    {
+     "phrase": "lahsun ke fayde aur nuksan",
+     "score": 2.6
+    },
+    {
+     "phrase": "lahsun ki kali",
+     "score": 1.53
+    },
+    {
+     "phrase": "lahsun khane ke nuksan",
+     "score": 0.65
+    },
+    {
+     "phrase": "lahsun kyon hota hai",
+     "score": 0.25
+    },
+    {
+     "phrase": "lahsun kitne din tak khana chahiye",
+     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 1561,
+    "median_seconds": 467,
     "share_shorts": 0.0,
     "share_questions": 0.07,
     "median_title_chars": 96,
     "recurring_words": [
-     "leopard",
-     "rudraprayag",
-     "story",
-     "eating",
-     "eater",
-     "hunting",
-     "corbettlore",
-     "maneater",
-     "corbett"
+     "garlic",
+     "lahsun",
+     "recipe",
+     "maggi",
+     "kaise"
     ],
     "common_tags": [
-     "man eating leopard",
-     "man eating leopard of rudraprayag",
-     "rudraprayag leopard",
-     "leopard",
-     "jim corbett"
+     "indian recipes",
+     "indian recipes video",
+     "indian recipes video in hindi",
+     "honest kitchen by chef bhupi",
+     "chef bhupi recipes"
     ],
     "outliers": [
      {
-      "title": "रुद्रप्रयाग का आदमखोर तेंदुआ | जिसने सैकड़ों लोगों को अपना शिकार बनाया | THE MANEATER OF RUDRAPRAYAG",
-      "channel": "Dark Hindi",
-      "views": 9801,
-      "subs": 37,
-      "ratio": 9.8,
-      "age_days": 87,
-      "seconds": 778,
-      "tags": []
+      "title": "लहसुन लगाने से पहले यह 1 काम करो फिर देखो कमाल | Lahsun Ki Kheti",
+      "channel": "Ml farming",
+      "views": 1369922,
+      "subs": 29900,
+      "ratio": 45.8,
+      "age_days": 76,
+      "seconds": 358,
+      "tags": [
+       "Lahsun ki kheti",
+       "Lahsun ki kheti kaise kare",
+       "Lahsun ki kheti kaise ki jati he",
+       "Lahsun me konsa khad dale",
+       "Lahsun ki buvai kaise kare",
+       "Lahsun ki buvai kab kare"
+      ]
      },
      {
-      "title": "एक आदमखोर जिसने जिम कॉर्बेट को भी डर का एहसास दिलाया। Man-Eating Leopard Of Rudraprayag Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 463899,
-      "subs": 60100,
-      "ratio": 7.7,
-      "age_days": 1754,
-      "seconds": 1185,
-      "tags": []
+      "title": "Maggi recipe without onion garlic | Bina pyaj ki maggi kaise banaen | Jain style Maggi recipe",
+      "channel": "Poonam Triguns Kitchen",
+      "views": 133330,
+      "subs": 6860,
+      "ratio": 19.4,
+      "age_days": 1621,
+      "seconds": 236,
+      "tags": [
+       "Bina lahsun pyaj ke maggi kaise banaen",
+       "Bina pyaj ki maggi",
+       "Bina pyaj ki maggi kaise banti hai",
+       "Jain style Maggi recipe",
+       "how to make maggi without onion and garlic",
+       "maggi noodles without onion and garlic"
+      ]
      },
      {
-      "title": "Panar Man-Eater Leopard || पनार का आदमखोर तेंदुआ || Jim Corbett's Real Story Hindi Narration ||",
-      "channel": "Jungle Kahaniyan Official",
-      "views": 2667,
-      "subs": 1160,
-      "ratio": 2.3,
-      "age_days": 89,
-      "seconds": 3631,
-      "tags": []
+      "title": "Khwab mein sanp Dekhna || Khwab mein sanp nazar ana || khwabo ki tabeer || Maulana Ilyas Qadri",
+      "channel": "MADANI LIVE ",
+      "views": 198636,
+      "subs": 13100,
+      "ratio": 15.2,
+      "age_days": 963,
+      "seconds": 64,
+      "tags": [
+       "khwab mein sanp dekhna",
+       "sanpo ki tabeer",
+       "sanp ek sath dekhna",
+       "khwab mein sanp ana",
+       "dawatislami",
+       "maulana ilyas qadri"
+      ]
      },
      {
-      "title": "The Sangam Panther | संगम का आदमखोर तेंदुआ || Kenneth Anderson True Story Narration",
-      "channel": "Jungle Kahaniyan Official",
-      "views": 2599,
-      "subs": 1160,
-      "ratio": 2.2,
-      "age_days": 244,
-      "seconds": 4160,
-      "tags": []
+      "title": "लहसुन मे 30 दिनो बाद यह खाद जरूर डालें| जड़ विकास तना मोटा उत्पादन डबल |garlic farming| lahsun kheti",
+      "channel": "Aditya thakur kk",
+      "views": 796785,
+      "subs": 93600,
+      "ratio": 8.5,
+      "age_days": 55,
+      "seconds": 1131,
+      "tags": [
+       "Farming video",
+       "Fertilizer",
+       "Garlic fertilizer",
+       "Lahsun Ne pahla khad",
+       "Lahsun mein dusra khad",
+       "Lahsun mein pahla spry"
+      ]
+     },
+     {
+      "title": "जानिए मैगी मसाला किस चीज से बनता है ? | Maggi Masala Manufacturing | Maggi Masala Powder",
+      "channel": "Factory Ka Sach",
+      "views": 1669882,
+      "subs": 204000,
+      "ratio": 8.2,
+      "age_days": 243,
+      "seconds": 1659,
+      "tags": [
+       "maggi masala manufacturing",
+       "maggi masala powder",
+       "masala maggi making",
+       "how is maggi masala made in factory",
+       "how maggie masala is made in factory",
+       "maggie"
+      ]
+     },
+     {
+      "title": "भंडारे वाली अन्नकूट की सब्जी बनाना सीखो हलवाई भईया से | annakut recipe | annakut | Gadd ki sabji |",
+      "channel": "Indian Street Cook",
+      "views": 633062,
+      "subs": 90800,
+      "ratio": 7.0,
+      "age_days": 1174,
+      "seconds": 529,
+      "tags": [
+       "annakut recipe",
+       "annakut",
+       "gadd ki sabji",
+       "annakut ki sabji",
+       "annakut ki sabji halwai style",
+       "annakut ki sabji kaise banate hain"
+      ]
+     },
+     {
+      "title": "बिना लहसुन प्याज की ऐसी ग्रेवी जिससे 50 से ज्यादा सब्जियां बन सकती हैं | All Purpose Gravy |",
+      "channel": "Chef Bhupi's kitchen",
+      "views": 11785261,
+      "subs": 2850000,
+      "ratio": 4.1,
+      "age_days": 1593,
+      "seconds": 760,
+      "tags": [
+       "indian recipes",
+       "indian recipes video",
+       "indian recipes video in hindi",
+       "honest kitchen by chef bhupi",
+       "chef bhupi recipes",
+       "all purpose gravy"
+      ]
+     },
+     {
+      "title": "बिना प्याज -लहसुन  मुंबई पाव भाजी की रेसिपी | No Onion-Garlic Mumbai Pav Bhaji Ki Recipe | Nirav",
+      "channel": "Nirav Recipes",
+      "views": 158860,
+      "subs": 74100,
+      "ratio": 2.1,
+      "age_days": 461,
+      "seconds": 233,
+      "tags": [
+       "nirav recipe"
+      ]
      }
     ],
     "top_by_views": [
      {
-      "title": "एक आदमखोर जिसने जिम कॉर्बेट को भी डर का एहसास दिलाया। Man-Eating Leopard Of Rudraprayag Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 463899,
-      "subs": 60100,
-      "ratio": 7.7,
-      "age_days": 1754,
-      "seconds": 1185,
-      "tags": []
-     },
-     {
-      "title": "पनार का वो आदमखोर तेंदुआ !",
-      "channel": "BUBBLES news",
-      "views": 181885,
-      "subs": 4030000,
-      "ratio": 0.0,
-      "age_days": 647,
-      "seconds": 1341,
+      "title": "बिना लहसुन प्याज की ऐसी ग्रेवी जिससे 50 से ज्यादा सब्जियां बन सकती हैं | All Purpose Gravy |",
+      "channel": "Chef Bhupi's kitchen",
+      "views": 11785261,
+      "subs": 2850000,
+      "ratio": 4.1,
+      "age_days": 1593,
+      "seconds": 760,
       "tags": [
-       "animals",
-       "leopard",
-       "indian leopard",
-       "leopard documentry",
-       "bubblesnews"
+       "indian recipes",
+       "indian recipes video",
+       "indian recipes video in hindi",
+       "honest kitchen by chef bhupi",
+       "chef bhupi recipes",
+       "all purpose gravy"
       ]
      },
      {
-      "title": "Jim Corbett और Uttarakhand के Man-Eating Leopards की पूरी Story | Sherkhan Ep 05 | Wildlife Podcast",
-      "channel": "Aaj Tak Radio",
-      "views": 135926,
-      "subs": 669000,
+      "title": "नये तरीके से मटर-पनीर बनायेंगे बिना प्याज-लहसुन के तो शादियों वाली सब्जी भूल जायेंगे l Matar Paneer",
+      "channel": "Masala Kitchen",
+      "views": 1792814,
+      "subs": 8960000,
       "ratio": 0.2,
-      "age_days": 864,
-      "seconds": 3748,
+      "age_days": 1771,
+      "seconds": 486,
       "tags": [
-       "man-eating leopards",
-       "uttarakhand",
-       "man eating leopard of rudraprayag",
-       "rudraprayag leopard",
-       "jim Corbett",
-       "Corbett"
+       "matar paneer sabji",
+       "shadiyo wali matar kaju",
+       "mawa matar recipe",
+       "kaju curry recipe",
+       "restaurant style matar masala",
+       "paneer matar recipe"
       ]
      },
      {
-      "title": "\"कॉर्बेट की सबसे कठिन लड़ाई\" Man Eating Leopard Of Rudraprayag - डर की वापसी! EP 1: Jim Corbett",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 76244,
-      "subs": 60100,
-      "ratio": 1.3,
-      "age_days": 565,
-      "seconds": 3435,
+      "title": "जानिए मैगी मसाला किस चीज से बनता है ? | Maggi Masala Manufacturing | Maggi Masala Powder",
+      "channel": "Factory Ka Sach",
+      "views": 1669882,
+      "subs": 204000,
+      "ratio": 8.2,
+      "age_days": 243,
+      "seconds": 1659,
       "tags": [
-       "man eating leopard of rudraprayag",
-       "the man eating leopard of rudraprayag",
-       "rudraprayag leopard",
-       "man eater of rudraprayag",
-       "man eating leopard",
-       "maneating leopard of rudraprayag"
+       "maggi masala manufacturing",
+       "maggi masala powder",
+       "masala maggi making",
+       "how is maggi masala made in factory",
+       "how maggie masala is made in factory",
+       "maggie"
       ]
      },
      {
-      "title": "Terrifying Tale of the Man-Eater Leopard of Khakra | Vivek Awasthi Narrates Kumaun’s Dark History",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 53184,
-      "subs": 45700,
-      "ratio": 1.2,
-      "age_days": 683,
-      "seconds": 1243,
+      "title": "लहसुन लगाने से पहले यह 1 काम करो फिर देखो कमाल | Lahsun Ki Kheti",
+      "channel": "Ml farming",
+      "views": 1369922,
+      "subs": 29900,
+      "ratio": 45.8,
+      "age_days": 76,
+      "seconds": 358,
       "tags": [
-       "man Eater leopard",
-       "khakra",
-       "thakur dutt joshi story",
-       "vivek Awasthi wildlife Stories",
-       "story narration",
-       "story teller"
+       "Lahsun ki kheti",
+       "Lahsun ki kheti kaise kare",
+       "Lahsun ki kheti kaise ki jati he",
+       "Lahsun me konsa khad dale",
+       "Lahsun ki buvai kaise kare",
+       "Lahsun ki buvai kab kare"
+      ]
+     },
+     {
+      "title": "सर्दियों की बीमारी और जोड़ों के दर्द के लिए खास रामबाण है यह सब्जी- लहसुन की सब्जी | Lahsun Ki Sabzi",
+      "channel": "Chef Bhupi's kitchen",
+      "views": 1139241,
+      "subs": 2850000,
+      "ratio": 0.4,
+      "age_days": 1446,
+      "seconds": 376,
+      "tags": [
+       "indian recipes",
+       "indian recipes video",
+       "indian recipes video in hindi",
+       "honest kitchen by chef bhupi",
+       "chef bhupi recipes",
+       "lahsun ki sabji"
       ]
      }
     ]
    }
   },
-  "corbett man eater hindi": {
+  "tel me aag lage to kya kare": {
    "suggest": [
     {
-     "phrase": "jim corbett story",
-     "score": 15.5
-    },
-    {
-     "phrase": "man eater tiger in hindi",
+     "phrase": "tel me aag lag jaye to kya kare",
      "score": 4.0
-    },
-    {
-     "phrase": "man eater tiger",
-     "score": 3.33
-    },
-    {
-     "phrase": "jim corbett hunting story in hindi",
-     "score": 3.17
-    },
-    {
-     "phrase": "jim corbett man eater story",
-     "score": 2.83
-    },
-    {
-     "phrase": "jim corbett story in hindi",
-     "score": 0.5
-    },
-    {
-     "phrase": "jim corbett ki kahani",
-     "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 2897,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 98,
+    "median_seconds": 375,
+    "share_shorts": 0.07,
+    "share_questions": 0.07,
+    "median_title_chars": 94,
     "recurring_words": [
-     "eater",
-     "corbett",
-     "tiger",
-     "story",
-     "hunting",
-     "kumaon",
-     "tigress",
-     "stories",
-     "champawat",
-     "mukteshwar"
+     "free",
+     "fire",
+     "mobile",
+     "ringtone",
+     "mein",
+     "headshot",
+     "settings",
+     "setting",
+     "secret",
+     "phone"
     ],
     "common_tags": [
-     "jim corbett",
-     "wildlife stories",
-     "vivek awasthi",
-     "maneater",
-     "mukteshwar man eater",
-     "the mukteshwar man eater tiger",
-     "hunter",
-     "champawat tigress"
+     "op gameplay"
     ],
     "outliers": [
      {
-      "title": "Muktesar Man-Eater by Jim Corbett | Audiobook (English)",
-      "channel": "SELVA LORE Stories",
-      "views": 164980,
-      "subs": 15400,
-      "ratio": 10.7,
-      "age_days": 2067,
-      "seconds": 2897,
+      "title": "Sawan Mein Lag Gayi Aag - Ginny Weds Sunny | Yami, Vikrant | Mika, Neha & Badshah | Payal D, Mohsin",
+      "channel": "Sony Music India",
+      "views": 224823093,
+      "subs": 74200000,
+      "ratio": 3.0,
+      "age_days": 2276,
+      "seconds": 176,
+      "tags": [
+       "Sony Music India",
+       "Sony Music",
+       "sawan mein lag gayi aag",
+       "ginny weds sunny",
+       "sawan me lag gayi aag",
+       "saawan me lg gayi"
+      ]
+     },
+     {
+      "title": "Best Ringtone 2026 Hindi Ringtone New Song Ringtone Mobile Phone Ringtone #rington #viral #love🕊️",
+      "channel": "Cuitey girl",
+      "views": 112828,
+      "subs": 54500,
+      "ratio": 2.1,
+      "age_days": 4,
+      "seconds": 5,
+      "tags": []
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Sawan Mein Lag Gayi Aag - Ginny Weds Sunny | Yami, Vikrant | Mika, Neha & Badshah | Payal D, Mohsin",
+      "channel": "Sony Music India",
+      "views": 224823093,
+      "subs": 74200000,
+      "ratio": 3.0,
+      "age_days": 2276,
+      "seconds": 176,
+      "tags": [
+       "Sony Music India",
+       "Sony Music",
+       "sawan mein lag gayi aag",
+       "ginny weds sunny",
+       "sawan me lag gayi aag",
+       "saawan me lg gayi"
+      ]
+     },
+     {
+      "title": "Saawan Mein Lag Gayee Aag - Saawan Mein Lag Gayee Aag - Mika Singh | Official Punjabi Pop Song",
+      "channel": "SonyMusicIndiaVEVO",
+      "views": 9886104,
+      "subs": 60200000,
+      "ratio": 0.2,
+      "age_days": 3511,
+      "seconds": 251,
+      "tags": [
+       "Saawan Mein Lag Gayee Aag",
+       "Mika",
+       "Official Punjabi Pop Song",
+       "Pop Songs Hindi",
+       "Hindi Pop Songs",
+       "Hindi 90s pop Songs"
+      ]
+     },
+     {
+      "title": "Aag Lag Gayi New Gharpe 😭 Ye Kya Horha hai ",
+      "channel": "Sourav Joshi Vlogs",
+      "views": 9056917,
+      "subs": 42700000,
+      "ratio": 0.2,
+      "age_days": 354,
+      "seconds": 738,
+      "tags": [
+       "sourav joshi",
+       "sourav joshi vlogs",
+       "family vlogs",
+       "daily vlogs",
+       "piyush joshi",
+       "piyush joshi vlogs"
+      ]
+     },
+     {
+      "title": "Fix Lag Problem In Free Fire 🔥| Fix Lag In 2gb 3gb 4gb Mobile | 100% Working Tricks- Play Smoothly 👽",
+      "channel": "OP GAMEPLAY",
+      "views": 2543024,
+      "subs": 1730000,
+      "ratio": 1.5,
+      "age_days": 1896,
+      "seconds": 375,
+      "tags": [
+       "op gameplay",
+       "free fire lag problem solve",
+       "free fire lag fix 2gb ram",
+       "free fire ping problem solve",
+       "How to fix lag in free fire",
+       "free fire lag fix 3gb ram"
+      ]
+     },
+     {
+      "title": "( LAG FIX ) IN FREE FIRE || FREE FIRE 1GB-2GB-3GB  Phone Lag Fixed || Lag Fix (SECRET) settings ⚙️",
+      "channel": "STORM BROTHERS",
+      "views": 1099186,
+      "subs": 2370000,
+      "ratio": 0.5,
+      "age_days": 1856,
+      "seconds": 430,
+      "tags": [
+       "STORMBROTHERS",
+       "FF",
+       "freefire",
+       "( LAG FIX ) IN FREE FIRE || FREE FIRE 1GB-2GB-3GB Phone Lag Fixed",
+       "Lag Fix (SECRET) settings",
+       "Free fire auto back problem fix"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips in hindi": {
+   "suggest": [
+    {
+     "phrase": "kitchen tips",
+     "score": 11.33
+    },
+    {
+     "phrase": "kitchen टिप्स",
+     "score": 6.13
+    },
+    {
+     "phrase": "kitchen tips in hindi useful information",
+     "score": 4.5
+    },
+    {
+     "phrase": "kitchen tricks",
+     "score": 4.3
+    },
+    {
+     "phrase": "kitchen tips and tricks in hindi",
+     "score": 2.2
+    },
+    {
+     "phrase": "kitchen deep cleaning tips in hindi",
+     "score": 1.67
+    },
+    {
+     "phrase": "kitchen cleaning tips and tricks in hindi",
+     "score": 1.48
+    },
+    {
+     "phrase": "kitchen tips shorts",
+     "score": 1.43
+    },
+    {
+     "phrase": "kitchen cleaning tips in hindi",
+     "score": 1.33
+    },
+    {
+     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "score": 1.0
+    },
+    {
+     "phrase": "kitchen tips and tricks",
+     "score": 0.95
+    },
+    {
+     "phrase": "kitchen ke tips",
+     "score": 0.69
+    },
+    {
+     "phrase": "new kitchen tips",
+     "score": 0.33
+    },
+    {
+     "phrase": "kitchen vastu tips in hindi",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 937,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 100,
+    "recurring_words": [
+     "tips",
+     "kitchen",
+     "hindi",
+     "amazing",
+     "best",
+     "tricks"
+    ],
+    "common_tags": [
+     "kitchen hacks",
+     "cooking hacks",
+     "food hacks",
+     "easy kitchen hacks",
+     "quick cooking ideas",
+     "chhaya rasoi",
+     "time saving kitchen hacks",
+     "kitchen tips"
+    ],
+    "outliers": [
+     {
+      "title": "40 बहुत काम आने वाले किचन टिप्स जो आपको जरूर पसंद आएंगे!",
+      "channel": "ABC Kitchen Hacks ",
+      "views": 184640,
+      "subs": 3550,
+      "ratio": 52.0,
+      "age_days": 12,
+      "seconds": 676,
+      "tags": [
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "easy food ideas"
+      ]
+     },
+     {
+      "title": "40 बहुत काम आने वाले किचन टिप्स जो आपको जरूर पसंद आएंगे!",
+      "channel": "ABC Kitchen Hacks ",
+      "views": 131512,
+      "subs": 3550,
+      "ratio": 37.0,
+      "age_days": 15,
+      "seconds": 1016,
+      "tags": [
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "time saving kitchen hacks"
+      ]
+     },
+     {
+      "title": "90 जादुई Kitchen Hacks! हर काम होगा आधा | Kitchen Tips & Science",
+      "channel": "chef Mohan",
+      "views": 1084966,
+      "subs": 73400,
+      "ratio": 14.8,
+      "age_days": 46,
+      "seconds": 921,
+      "tags": [
+       "Chef Mohan, Chef Mohan Kitchen, kitchen hacks, 90 kitchen hacks, cooking tips, food science hacks, best kitchen tips, masala kitchen tips, how to store flour, prevent weevils in flour, gas saving tips, easy cooking hacks, indian kitchen hacks, smart kitchen tricks, commercial chef secrets, cooking masterclass"
+      ]
+     },
+     {
+      "title": "10 बहुत काम आने वाले किचन टिप्स / 10 Amazing Kitchen Tips and tricks in Hindi / Useful Kitchen Tips ",
+      "channel": "Shaziya's Kitchen Hacks",
+      "views": 66893,
+      "subs": 6610,
+      "ratio": 10.1,
+      "age_days": 18,
+      "seconds": 906,
       "tags": []
      },
      {
-      "title": "The Mukteshwar ManEater: आदमखोर Tiger | ManEaters Of Kumaon | Jim Corbett | #jimcorbett #tiger",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 441361,
-      "subs": 60100,
-      "ratio": 7.3,
-      "age_days": 993,
-      "seconds": 2775,
+      "title": "बहुत काम के वायरल किचन टिप्स |पल -पल काम आने वाले टिप्स | यूजफुल किचन टिप्स |kitchen tips and tricks",
+      "channel": "Chhaya Rasoi",
+      "views": 751538,
+      "subs": 92800,
+      "ratio": 8.1,
+      "age_days": 758,
+      "seconds": 1405,
       "tags": [
-       "mukteshwar maneater",
-       "maneater",
-       "mukteshwar",
-       "mukteshwar man eater",
-       "the mukteshwar man eater tiger",
-       "mukteshwar man eater tiger"
-      ]
-     },
-     {
-      "title": "Thak Man Eater Tigress । ठाक गांव की आदमखोर बाघिन । Jim Corbett Man Eater Tiger Hunting Stories",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 314018,
-      "subs": 45700,
-      "ratio": 6.9,
-      "age_days": 922,
-      "seconds": 9755,
-      "tags": [
-       "km_20240610_1440p_60f_20240610_221631"
-      ]
-     },
-     {
-      "title": "CHAMPAWAT MAN EATER TIGRESS । चंपावत की आदमखोर बाघिन । Jim Corbett Hunting Story । Wildlife Stories",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 220607,
-      "subs": 45700,
-      "ratio": 4.8,
-      "age_days": 955,
-      "seconds": 4759,
-      "tags": [
-       "Jim Corbett",
-       "hunter",
-       "hunting story of Man Eater Tiger",
-       "wildlife stories",
-       "best story",
-       "best story narration"
-      ]
-     },
-     {
-      "title": "मोहान का आदमखोर बाघ । The Mohaan Man Eater । Jim Corbett ।  शिकार कहानी। Best Hunting Story। Tales",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 217509,
-      "subs": 45700,
-      "ratio": 4.8,
-      "age_days": 945,
-      "seconds": 5509,
-      "tags": [
-       "tiger",
-       "hunting",
-       "story",
-       "Jim Corbett",
-       "story narration by Vivek Awasthi",
-       "best story telling"
-      ]
-     },
-     {
-      "title": "The Chuka Man Eater । Man Eaters Of Kumaon। Jim Corbett Hunting Stories। Real-Life Man Eater Tigers",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 185798,
-      "subs": 45700,
-      "ratio": 4.1,
-      "age_days": 895,
-      "seconds": 4438,
-      "tags": [
-       "Jim Corbett",
-       "wildlife stories in hindi",
-       "hunting story",
-       "kahaniya",
-       "kahani",
-       "Vivek Awasthi"
-      ]
-     },
-     {
-      "title": "Jim Corbett vs Devil of Champawat  | Man-Eaters of Kumaon Explained | Shivam Unfolds",
-      "channel": "Shivam Unfolds",
-      "views": 3371,
-      "subs": 457,
-      "ratio": 3.4,
-      "age_days": 194,
-      "seconds": 532,
-      "tags": [
-       "Jim Corbett Book",
-       "Man Eaters of Kumaon",
-       "Jim Corbett Champawat",
-       "Champawat Tiger",
-       "Champawat Tigress",
-       "Kumaon History"
-      ]
-     },
-     {
-      "title": "Kanda Man Eater । Tiger Hunting Stories । Jim Corbett Hunter । Best Wildlife Story । Story Narration",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 150132,
-      "subs": 45700,
-      "ratio": 3.3,
-      "age_days": 938,
-      "seconds": 2840,
-      "tags": [
-       "Jim Corbett",
-       "tiger",
-       "hunter",
-       "wildlife stories",
-       "story narration by Vivek Awasthi",
-       "vivek Awasthi"
+       "Chhaya Rasoi",
+       "kitchen tips",
+       "useful kitchen tips",
+       "kitchen tips in hindi",
+       "kitchen tips and tricks",
+       "kitchen"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "The Mukteshwar ManEater: आदमखोर Tiger | ManEaters Of Kumaon | Jim Corbett | #jimcorbett #tiger",
-      "channel": "ONE MILE AT A TIME....",
-      "views": 441361,
-      "subs": 60100,
-      "ratio": 7.3,
-      "age_days": 993,
-      "seconds": 2775,
+      "title": "90 जादुई Kitchen Hacks! हर काम होगा आधा | Kitchen Tips & Science",
+      "channel": "chef Mohan",
+      "views": 1084966,
+      "subs": 73400,
+      "ratio": 14.8,
+      "age_days": 46,
+      "seconds": 921,
       "tags": [
-       "mukteshwar maneater",
-       "maneater",
-       "mukteshwar",
-       "mukteshwar man eater",
-       "the mukteshwar man eater tiger",
-       "mukteshwar man eater tiger"
+       "Chef Mohan, Chef Mohan Kitchen, kitchen hacks, 90 kitchen hacks, cooking tips, food science hacks, best kitchen tips, masala kitchen tips, how to store flour, prevent weevils in flour, gas saving tips, easy cooking hacks, indian kitchen hacks, smart kitchen tricks, commercial chef secrets, cooking masterclass"
       ]
      },
      {
-      "title": "Thak Man Eater Tigress । ठाक गांव की आदमखोर बाघिन । Jim Corbett Man Eater Tiger Hunting Stories",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 314018,
-      "subs": 45700,
-      "ratio": 6.9,
-      "age_days": 922,
-      "seconds": 9755,
+      "title": "बहुत काम के वायरल किचन टिप्स |पल -पल काम आने वाले टिप्स | यूजफुल किचन टिप्स |kitchen tips and tricks",
+      "channel": "Chhaya Rasoi",
+      "views": 751538,
+      "subs": 92800,
+      "ratio": 8.1,
+      "age_days": 758,
+      "seconds": 1405,
       "tags": [
-       "km_20240610_1440p_60f_20240610_221631"
+       "Chhaya Rasoi",
+       "kitchen tips",
+       "useful kitchen tips",
+       "kitchen tips in hindi",
+       "kitchen tips and tricks",
+       "kitchen"
       ]
      },
      {
-      "title": "CHAMPAWAT MAN EATER TIGRESS । चंपावत की आदमखोर बाघिन । Jim Corbett Hunting Story । Wildlife Stories",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 220607,
-      "subs": 45700,
-      "ratio": 4.8,
-      "age_days": 955,
-      "seconds": 4759,
+      "title": "40 बहुत काम आने वाले किचन टिप्स जो आपको जरूर पसंद आएंगे!",
+      "channel": "ABC Kitchen Hacks ",
+      "views": 184640,
+      "subs": 3550,
+      "ratio": 52.0,
+      "age_days": 12,
+      "seconds": 676,
       "tags": [
-       "Jim Corbett",
-       "hunter",
-       "hunting story of Man Eater Tiger",
-       "wildlife stories",
-       "best story",
-       "best story narration"
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "easy food ideas"
       ]
      },
      {
-      "title": "THE THAK MAN-EATER JIM CORBETT | Man Eater Tiger Jim Corbett | Man Eaters Of Kumaon | Thak Man Eater",
-      "channel": "VIVEK AWASTHI",
-      "views": 218583,
-      "subs": 773000,
-      "ratio": 0.3,
-      "age_days": 1598,
-      "seconds": 4465,
+      "title": "40 बहुत काम आने वाले किचन टिप्स जो आपको जरूर पसंद आएंगे!",
+      "channel": "ABC Kitchen Hacks ",
+      "views": 131512,
+      "subs": 3550,
+      "ratio": 37.0,
+      "age_days": 15,
+      "seconds": 1016,
       "tags": [
-       "Thak man-eater",
-       "jim corbett",
-       "Man-Eaters of Kumaon",
-       "Jim Corbett Books - The skin of the Thak Man-eater",
-       "The Thak Man-Eater Summary & Analysis",
-       "Full text of \"Man Eaters Of Kumaon\""
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "time saving kitchen hacks"
       ]
      },
      {
-      "title": "मोहान का आदमखोर बाघ । The Mohaan Man Eater । Jim Corbett ।  शिकार कहानी। Best Hunting Story। Tales",
-      "channel": "Vivek Awasthi Wildlife Stories",
-      "views": 217509,
-      "subs": 45700,
-      "ratio": 4.8,
-      "age_days": 945,
-      "seconds": 5509,
+      "title": "11 बहुत ही काम आने वाले किचन टिप्स/10 Amazing Kitchen Tips In Hindi/Best Kitchen Tips in Hindi/#tips",
+      "channel": "Healthy kitchen 1M",
+      "views": 121886,
+      "subs": 161000,
+      "ratio": 0.8,
+      "age_days": 50,
+      "seconds": 430,
       "tags": [
-       "tiger",
-       "hunting",
-       "story",
-       "Jim Corbett",
-       "story narration by Vivek Awasthi",
-       "best story telling"
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "time saving kitchen hacks"
       ]
      }
     ]
