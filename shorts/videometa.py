@@ -42,7 +42,7 @@ def update(channel: str, video_id: str, meta: dict) -> dict:
     if meta.get("unschedule"):       # owner, 22 Dec 2026: keep the video but cancel its scheduled release (stays private, no publishAt)
         st = dict(items[0]["status"])
         keep = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia") if k in st}
-        res = yt.videos().update(part="status", body={"id": video_id, "status": {**keep, "privacyStatus": "private"}}).execute()
+        res = yt.videos().update(part="status", body={"id": video_id, "status": {**keep, "privacyStatus": "private", "publishAt": None}}).execute()
         out.update(privacy=res["status"].get("privacyStatus"), publishAt=res["status"].get("publishAt"))
     return out
 
