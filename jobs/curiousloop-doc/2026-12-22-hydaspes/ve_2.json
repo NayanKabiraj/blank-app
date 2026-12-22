@@ -1,0 +1,363 @@
+{
+ "title": "Hydaspes film part 2",
+ "kind": "documentary",
+ "channel": "main",
+ "clips_only": true,
+ "outro": false,
+ "ratio": "16:9",
+ "language": "hi",
+ "domain": "History",
+ "topic": "The Battle of the Hydaspes, 326 BC: Alexander and Porus",
+ "length": 270,
+ "style": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet.",
+ "ambient": true,
+ "music": false,
+ "research": {
+  "lesson": "In 326 BC Alexander crossed the monsoon-swollen Hydaspes (Jhelum) on a stormy night and defeated Porus, who kept his kingdom; army sizes, casualties, the battle site and the famous exchange between the two rest on Greek sources that historians say are exaggerated.",
+  "claims": [
+   {
+    "claim": "Alexander entered India through the Khyber Pass in 327 BC after defeating Spitamenes and Bessus in 328 BC and leaving 10,000 men to fortify Bactria",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1, S4"
+   },
+   {
+    "claim": "Taxiles (Ambhi) of Taxila allied with Alexander against Porus; Abisares submitted, Porus refused",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1, S2"
+   },
+   {
+    "claim": "The page says Alexander had to subdue Porus to keep marching east",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1"
+   },
+   {
+    "claim": "Alexander's boats from the Indus crossing were reused on the Hydaspes",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Alexander spread forces along the river to distract Porus and took a strike force through densely forested headlands; Craterus stayed at the base camp",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "The crossing was unobstructed on a stormy night just before dawn, over a monsoon-swollen river, and is called one of Alexander's masterpieces",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1, S2"
+   },
+   {
+    "claim": "Porus's son led horsemen and chariots against the crossing and Alexander's cavalry repelled them",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Macedonian strength is given as 45,000-47,000; Porus's side as 22,000-54,000 with 85-200 war elephants and 1,000 chariots (Plutarch)",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1"
+   },
+   {
+    "claim": "The page says exact army strengths cannot be determined because of major discrepancies between sources, and that the exact site is unknown",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Porus placed his elephants in the front line among the infantry, with cavalry and chariots on the wings, expecting them to blunt Alexander's cavalry",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Alexander charged Porus's left wing; reinforcements came from the right; Coenus's cavalry hit them from the rear; Porus's cavalry fell back into his infantry",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "The Macedonians used long sarissa spears against the mahouts and panicked elephants were pushed back into Porus's own columns",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Porus was surrounded, his cavalry destroyed and most elephants captured; he fought on from an elephant until wounded and then his force broke",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Macedonian infantry dead are given as 80 (Arrian) to 700 (Diodorus); Porus's side as 12,000 killed and 9,000 captured (Diodorus) or 20,000 infantry and 3,000 cavalry killed (Arrian); the figures do not agree",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1"
+   },
+   {
+    "claim": "Bosworth warns against reading the Greek sources uncritically and calls them highly exaggerated",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Alexander founded Nicaea at the battle site and Bucephala for his horse; the cities have not been identified (the Porus page puts Bucephala at the battleground, the Jhelum page at the crossing site)",
+    "status": "DISPUTED",
+    "source": "S2, S5"
+   },
+   {
+    "claim": "Alexander did not depose Porus; his territory was expanded and he was confirmed as ruler east of the Hydaspes with no European satrap",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Babylonian decadrachm coins show Alexander attacking Indian soldiers on an elephant",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Porus appears only in Greek sources, which differ considerably; Indian sources do not mention him",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Scholars disagree about who Porus was: Witzel suggests the Vedic Puru tribe, others a Shurasena identity",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "Porus was later killed by Eudemus; the page gives his death as about 321-315 BC",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2"
+   },
+   {
+    "claim": "At the Hyphasis (Beas) the monsoon was at its peak and the army refused to go further east; Coenus pleaded that the men missed their families and Alexander agreed and turned south along the Indus",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S2, S3"
+   },
+   {
+    "claim": "The campaign ran 327-325 BC and the army mutinied at the Hyphasis",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S4"
+   },
+   {
+    "claim": "During the siege of the Mallians an arrow pierced Alexander's armour and lung, a near-fatal wound",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S3"
+   },
+   {
+    "claim": "The march through the Gedrosian Desert cost many lives and Alexander reached Susa in 324 BC",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S3"
+   },
+   {
+    "claim": "Alexander died on 10 or 11 June 323 BC in Babylon aged 32; sources differ on the cause (fever in Plutarch, pain after unmixed wine in Diodorus; poisoning mentioned but dismissed by Plutarch)",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S3"
+   },
+   {
+    "claim": "The Greeks called the river the Hydaspes and its Sanskrit name is Vitasta; it is today the Jhelum",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S5"
+   },
+   {
+    "claim": "The main surviving accounts are Arrian's Anabasis (about 150 AD), Diodorus (about 21 BC), Plutarch (about 119 AD) and Strabo (about 23 AD)",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S4"
+   },
+   {
+    "claim": "Heckel puts Porus's infantry at about 30,000 and his mounted troops at about 4,000, and Green calls Porus a stronger opponent than Memnon or Spitamenes",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1, S2"
+   },
+   {
+    "claim": "The infobox dates the battle to May 326 BC; another summary gives July (unconfirmed)",
+    "status": "DISPUTED",
+    "source": "S1, S4"
+   },
+   {
+    "claim": "The well-known reply 'treat me as a king treats another king' appears only in a model summary with a 'citation needed' flag, so the film does not narrate it",
+    "status": "UNVERIFIED",
+    "source": "S1"
+   },
+   {
+    "claim": "One summary says Arrian reports Porus's son was killed, others that he wounded Alexander and killed his horse Bucephalus (summary only)",
+    "status": "UNVERIFIED",
+    "source": "S4"
+   }
+  ]
+ },
+ "notes": "Echoes of Time history film for release 23 Dec 2026. Six Wikipedia pages (one publisher; most read in part, the Hyphasis page was not found), so all claims are PARTIALLY VERIFIED or weaker; the reported exchange between Alexander and Porus and the fate of Porus's son are not narrated because the pages do not settle them.",
+ "upload": {
+  "title": "सिकंदर बनाम पोरस | Battle of the Hydaspes #alexander #porus",
+  "description": "सिकंदर बनाम पोरस: तीन सौ छब्बीस ईसा पूर्व में झेलम के किनारे की लड़ाई, तूफ़ानी रात में नदी पार करना, हाथियों का मोर्चा और उसके बाद का सवाल, यूनानी स्रोतों और इतिहास के आधार पर, स्टिकमैन एनीमेशन में। सेनाओं की गिनती, मौतों के आँकड़े, लड़ाई की जगह और पोरस की पहचान पर इतिहासकार क्या कहते हैं, यह भी बताया गया है। आपके हिसाब से पोरस की असली ताक़त क्या थी? कमेंट में बताइए।\n\n#alexander #porus #hydaspes #",
+  "tags": [
+   "alexander and porus",
+   "battle of the hydaspes",
+   "sikandar aur porus",
+   "porus history in hindi",
+   "alexander the great in hindi",
+   "jhelum ki ladai",
+   "war elephants history",
+   "history documentary hindi"
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Over-the-shoulder shot of a vast battlefield with fine period detail seen from a hill, thousands of tiny stickman soldiers in two opposing colour-coded armies in tight formations, rows of raised spears and shields, cavalry charging in long lines, standard-bearers with banners, drifting dust and smoke, a dramatic sky; no blood and no gore, the fallen are shown only as dropped shields and spears: Indian cavalry in retreat crashing back into their own infantry lines, the ranks breaking, dust and dropped shields. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the two armies advance in tight formation, the banners wave, the cavalry lines gallop across the field and dust rolls over the ground. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Silhouette shot of a vast battlefield with fine period detail seen from a hill, thousands of tiny stickman soldiers in two opposing colour-coded armies in tight formations, rows of raised spears and shields, cavalry charging in long lines, standard-bearers with banners, drifting dust and smoke, a dramatic sky; no blood and no gore, the fallen are shown only as dropped shields and spears: Macedonian infantry with very long spears pointing up at the riders on war elephants, the elephants rearing, dust and banners. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the two armies advance in tight formation, the banners wave, the cavalry lines gallop across the field and dust rolls over the ground. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Wide shot of a vast battlefield with fine period detail seen from a hill, thousands of tiny stickman soldiers in two opposing colour-coded armies in tight formations, rows of raised spears and shields, cavalry charging in long lines, standard-bearers with banners, drifting dust and smoke, a dramatic sky; no blood and no gore, the fallen are shown only as dropped shields and spears: panicked war elephants turning and pushing back into their own infantry columns, shields and spears scattered, dust. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the two armies advance in tight formation, the banners wave, the cavalry lines gallop across the field and dust rolls over the ground. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Low-angle shot of a vast battlefield with fine period detail seen from a hill, thousands of tiny stickman soldiers in two opposing colour-coded armies in tight formations, rows of raised spears and shields, cavalry charging in long lines, standard-bearers with banners, drifting dust and smoke, a dramatic sky; no blood and no gore, the fallen are shown only as dropped shields and spears: Porus on an elephant surrounded by Macedonian infantry and cavalry on the plain, the remaining elephants held by soldiers, dust settling. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the two armies advance in tight formation, the banners wave, the cavalry lines gallop across the field and dust rolls over the ground. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Close-up of a dramatic close-up portrait of one important stickman in detailed period costume and distinctive accessories against a historic backdrop: Porus, a tall stickman king with a gold-banded turban and gold armlets, in a saffron tunic, wounded and slumped on an elephant at the end of the battle, soldiers breaking away in the distance. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the cloak and plume sway in the wind and the light moves slowly across the costume. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Extreme close-up of an extreme close-up of a historic object, such as ancient coins, a sword, a helmet, a carved stone, a clay tablet or a scroll, on a textured surface in raking light; no writing or letters on it: two ancient scrolls unrolled side by side on a table, their lines blank, a bronze lamp between them. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially dust motes drift through the beam of light and a small flame flickers beside the object. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "chapter": "6 · नतीजा"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Extreme close-up of an extreme close-up of a historic object, such as ancient coins, a sword, a helmet, a carved stone, a clay tablet or a scroll, on a textured surface in raking light; no writing or letters on it: a clay tablet and a bronze balance scale on a stone table in raking light, no writing. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially dust motes drift through the beam of light and a small flame flickers beside the object. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Close-up of a dramatic close-up portrait of one important stickman in detailed period costume and distinctive accessories against a historic backdrop: a scholar stickman in a plain robe reading an old scroll by lamplight at a desk, books around him, thoughtful posture. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the cloak and plume sway in the wind and the light moves slowly across the costume. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Aerial shot of a grand panoramic view of a historic city with monumental buildings, streets, markets, walls and a river or harbour, crowded with tiny stickman citizens: a newly founded Greek-style city on a river plain with white stone buildings, scaffolding and tiny stickman builders, a banner on a hill. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the tiny stickman citizens walk through the streets, smoke rises from chimneys and boats move on the water. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Medium shot of a grand panoramic view of a historic city with monumental buildings, streets, markets, walls and a river or harbour, crowded with tiny stickman citizens: a modest river town with a stone monument and a statue of a horse on a hill, tiny stickman citizens, evening light. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the tiny stickman citizens walk through the streets, smoke rises from chimneys and boats move on the water. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Over-the-shoulder shot of a grand royal hall or council chamber with tall columns, banners and rich fabrics, stickman rulers, advisers and guards in period dress: Alexander and Porus standing face to face in a camp pavilion, Alexander, a stickman king in a crested bronze helmet and purple cloak in bronze helmet and purple cloak and Porus, a tall stickman king in a gold-banded turban and saffron tunic in turban and gold armlets, guards on both sides. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the stickman advisers lean toward the ruler, a guard shifts his stance and torch flames flicker across the walls. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "chapter": "7 · पोरस का क्या हुआ?"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. High-angle shot of a top-down view of a large aged parchment map with painted coastlines, rivers, mountain ranges and seas in rich colours, territories shaded in solid colour blocks, tiny stickman armies and small ships travelling along glowing dotted routes; absolutely no writing, no letters, no numbers and no labels on the map: the Punjab plain with Porus's saffron territory spreading east of the river, no foreign colour inside it, glowing borders. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the shaded territory slowly spreads across the map, tiny armies and ships travel along the glowing dotted routes and a soft light sweeps over the parchment. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Extreme close-up of an extreme close-up of a historic object, such as ancient coins, a sword, a helmet, a carved stone, a clay tablet or a scroll, on a textured surface in raking light; no writing or letters on it: a large ancient silver coin on dark cloth in raking light with a rider facing an elephant, no readable letters. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially dust motes drift through the beam of light and a small flame flickers beside the object. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Silhouette shot of a grand royal hall or council chamber with tall columns, banners and rich fabrics, stickman rulers, advisers and guards in period dress: a council tent at night with Macedonian officers around a table lit by an oil lamp, shadows on the canvas. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the stickman advisers lean toward the ruler, a guard shifts his stance and torch flames flicker across the walls. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Extreme close-up of an extreme close-up of a historic object, such as ancient coins, a sword, a helmet, a carved stone, a clay tablet or a scroll, on a textured surface in raking light; no writing or letters on it: an old manuscript page with faint ruled lines and a small bronze seal on a wooden desk by lamplight, no writing. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially dust motes drift through the beam of light and a small flame flickers beside the object. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. High-angle shot of a top-down view of a large aged parchment map with painted coastlines, rivers, mountain ranges and seas in rich colours, territories shaded in solid colour blocks, tiny stickman armies and small ships travelling along glowing dotted routes; absolutely no writing, no letters, no numbers and no labels on the map: the Punjab rivers with Alexander's blue army reaching the easternmost river, a glowing route ending at the bank. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the shaded territory slowly spreads across the map, tiny armies and ships travel along the glowing dotted routes and a soft light sweeps over the parchment. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "chapter": "8 · आगे नहीं बढ़ सके"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Wide shot of a long column of tiny stickman travellers, soldiers or caravans winding through a dramatic landscape of mountains, desert or forest: a tired Macedonian army sitting down on a muddy river bank in heavy rain, stickman soldiers refusing to march, banners drooping. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the long column moves steadily along the road, dust rises and the clouds drift. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Close-up of a dramatic close-up portrait of one important stickman in detailed period costume and distinctive accessories against a historic backdrop: Coenus, a stickman officer in a bronze breastplate, pleading with Alexander in a rain-lashed camp tent, torchlight. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the cloak and plume sway in the wind and the light moves slowly across the costume. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. High-angle shot of a top-down view of a large aged parchment map with painted coastlines, rivers, mountain ranges and seas in rich colours, territories shaded in solid colour blocks, tiny stickman armies and small ships travelling along glowing dotted routes; absolutely no writing, no letters, no numbers and no labels on the map: the Indus river valley with Alexander's army as a blue block moving south along a glowing route. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the shaded territory slowly spreads across the map, tiny armies and ships travel along the glowing dotted routes and a soft light sweeps over the parchment. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Low-angle shot of a detailed siege of a great walled city, tall stone walls and towers, stickman defenders along the battlements, stickman attackers with long ladders, a siege tower, catapults and battering rams, flaming arrows crossing the sky, smoke rising; no blood and no gore: a mud-brick fortress of the Mallians with soldiers climbing ladders and defenders on the walls, arrows crossing the sky, smoke rising. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the siege tower rolls forward, the catapults swing, flaming arrows cross the sky and smoke rises from the walls. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Aerial shot of a long column of tiny stickman travellers, soldiers or caravans winding through a dramatic landscape of mountains, desert or forest: a long weary column of stickman soldiers and pack animals crossing a vast desert of dunes under a harsh sun. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the long column moves steadily along the road, dust rises and the clouds drift. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Medium shot of a grand royal hall or council chamber with tall columns, banners and rich fabrics, stickman rulers, advisers and guards in period dress: a quiet royal bedchamber in Babylon with a bed, curtains and a single lamp, stickman attendants standing silently. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the stickman advisers lean toward the ruler, a guard shifts his stance and torch flames flicker across the walls. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Extreme close-up of an extreme close-up of a historic object, such as ancient coins, a sword, a helmet, a carved stone, a clay tablet or a scroll, on a textured surface in raking light; no writing or letters on it: a bronze cup and a bronze jug on a stone table beside an unrolled scroll in lamplight, no writing. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially dust motes drift through the beam of light and a small flame flickers beside the object. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Close-up of a dramatic close-up portrait of one important stickman in detailed period costume and distinctive accessories against a historic backdrop: the stickman guide in a red cloak and bronze helmet standing on a hill above a wide river valley at golden hour. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the cloak and plume sway in the wind and the light moves slowly across the costume. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "chapter": "9 · एक सबक़"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Close-up of a dramatic close-up portrait of one important stickman in detailed period costume and distinctive accessories against a historic backdrop: the stickman guide in a red cloak and bronze helmet on a hill looking over a river and a line of elephants at dusk. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the cloak and plume sway in the wind and the light moves slowly across the costume. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Over-the-shoulder shot of a grand panoramic view of a historic city with monumental buildings, streets, markets, walls and a river or harbour, crowded with tiny stickman citizens: a calm twilight river valley with tents and elephants in silhouette. Richly detailed, historically accurate architecture, costumes, weapons and geography with no modern objects, dramatic shadows and a clear focal point. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the tiny stickman citizens walk through the streets, smoke rises from chimneys and boats move on the water. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  },
+  {
+   "image_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. Wide shot a calm twilight sky over a wide river with silhouettes of war elephants, tents and horses on the bank, torch flames along the shore, flocks of birds crossing the sky, drifting smoke and a wide dark area of sky above. The scene is rich with period detail: weathered stone, fine architectural carving, drifting dust and distant figures, historically plausible costumes and no modern objects, lit with dramatic shadows and a clear single focal point in the centre of the frame. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet. No text, letters or numbers anywhere in the picture. No gore.",
+   "video_prompt": "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth. A recurring guide stickman wears a red cloak and a bronze crested helmet. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially torch flames flicker along the shore, flocks of birds cross the sky, smoke drifts upward and a few stars appear. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the figures keep exactly the same simple black stickman design, with fine environmental movement such as drifting dust and swaying cloth. The recurring guide figure is ROMAN — a black stickman with a round head wearing a red cloak and a bronze crested helmet.",
+   "seconds": "10",
+   "transition": "time_or_place_jump"
+  }
+ ]
+}

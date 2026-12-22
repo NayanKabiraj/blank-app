@@ -1,0 +1,16 @@
+# Chronology
+
+- **328 BC**: Alexander defeats Spitamenes and Bessus [H1]
+- **327 BC**: Alexander enters India by the Khyber Pass [H1]
+- **327-325 BC**: The Indian campaign [H23]
+- **326 BC (May per infobox)**: Battle of the Hydaspes [H30]
+- **326 BC**: Nicaea and Bucephala founded [H16]
+- **326 BC**: The army refuses to go beyond the Hyphasis [H22]
+- **about 150 AD**: Arrian's Anabasis, the main account [H28]
+- **324 BC**: Alexander reaches Susa after the Gedrosian march [H25]
+- **10-11 Jun 323 BC**: Alexander dies in Babylon [H26]
+- **321-315 BC**: Porus is killed by Eudemus [H21]
+- **about 21 BC**: Diodorus writes his account [H28]
+- **about 119 AD**: Plutarch writes his account [H28]
+- **Modern**: Bosworth warns that the Greek sources are exaggerated [H15]
+- **Modern**: Heckel and Green revisit the sizes of the armies [H29]
