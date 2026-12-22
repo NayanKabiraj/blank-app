@@ -501,7 +501,7 @@ class Runner:
             raise StepError(f"direct: the image {img} did not arrive: {got.get('frames')}")
         log.error("DIRECT image %d ready", i)
         self.page.wait_for_timeout(1500)
-        vid = {**base, "type": itype or "human", "imagePrompt": enh, "prompt": full_video_prompt(scene, getattr(self, "voice", "own")), "uuid": img, "mediaId": "0", "audioMediaId": "0",
+        vid = {**base, "type": itype or "human", "imagePrompt": enh, "prompt": full_video_prompt(scene, getattr(self, "voice", "own"), (getattr(self, "job", None) or {}).get("language")), "uuid": img, "mediaId": "0", "audioMediaId": "0",
                "isShared": "0" if drama else "1", "aspect": ratio, "videoLength": str(int(scene.get("seconds") or 10)), "enhanceHumanFace": "0", "isTalkingVideoFromText": "0", "isNarrationVideo": "0",
                "enhanceVideoPrompt": "0" if drama else "1", "videoOnly": "0", "speed": "", "generatorName": "create_from_prompt", "faceImageMediaId": "0", "faceSwap": "0", "mode": ""}
         for wait_try in range(12):                                 # the site allows only a few videos in flight: wait and ask again (nothing was created by the refusal)
@@ -547,7 +547,7 @@ class Runner:
             self.find("image_prompt_box").fill(scene["image_prompt"])
         self.wait_image(f"image{i}", before)
         self.shot(f"image{i}_ready")
-        self.find("video_prompt_box").fill(full_video_prompt(scene, getattr(self, "voice", "own")))
+        self.find("video_prompt_box").fill(full_video_prompt(scene, getattr(self, "voice", "own"), (getattr(self, "job", None) or {}).get("language")))
         self.set_named("narration_video", False)                  # own voice: see CHECKBOXES
         self.set_named("talking_video", False)
         self.set_named("manual_video_length", True)

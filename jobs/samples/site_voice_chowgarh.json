@@ -1,0 +1,96 @@
+{
+ "title": "Site voice sample - Chowgarh opening (vertical)",
+ "kind": "documentary",
+ "channel": "main",
+ "ratio": "9:16",
+ "language": "hi",
+ "domain": "History",
+ "topic": "The Chowgarh man-eating tigers (Man-Eaters of Kumaon, Jim Corbett, 1944)",
+ "length": 60,
+ "style": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest.",
+ "ambient": true,
+ "music": "mysterious",
+ "outro": false,
+ "research": {
+  "lesson": "Sample only: the opening of the Chowgarh film made directly in VideoExpress, with the repository's own narrator, music and subtitles instead of Videosly.",
+  "claims": [
+   {
+    "claim": "The Chowgarh man-eaters were an old tigress and her sub-adult cub, both Bengal tigers",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1, S2"
+   },
+   {
+    "claim": "They were active in the eastern Kumaon Division of Uttarakhand in the late 1920s",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1"
+   },
+   {
+    "claim": "Official records count 64 deaths between 1925 and 1930",
+    "status": "PARTIALLY VERIFIED",
+    "source": "S1, S2"
+   }
+  ]
+ },
+ "notes": "SAMPLE, not for publishing (publish false). The first six scenes of the Chowgarh film made directly in VideoExpress with the SITE's own narration: each scene's Hindi line is added to the video prompt as 'A calm storyteller narrates in Hindi, \"...\"' and the video model speaks it; no repository (Chatterbox) voice, no Videosly. Quiet code-made music only.",
+ "upload": {
+  "title": "Direct VideoExpress sample",
+  "description": "Sample, not published. This video is AI-generated.",
+  "tags": [
+   "sample",
+   "chowgarh",
+   "jim corbett",
+   "tiger",
+   "documentary",
+   "hindi"
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Wide shot of a dark forest at night under moonlight and mist with distant warm lantern lights: a dark Kumaon hill forest at night under thick mist with a few tiny warm lantern lights of a distant village far below. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, an earthy palette of greens, ambers and deep shadows, and layered depth from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially fireflies glow and the mist drifts through the moonlight. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the with fine environmental movement such as drifting dust and swaying cloth.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "chapter": "1 · सवाल",
+   "narration": "चौंसठ लोग, पाँच साल, और एक बाघिन अपने जवान बच्चे के साथ। कुमाऊँ में इन्हें कौन रोक पाता?"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Low-angle shot of an adult tigress moving through the forest: an adult tigress standing alert on a rocky forest ridge at dusk. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, an earthy palette of greens, ambers and deep shadows, and layered depth from foreground to far background. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented). No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the tigress moves steadily and the leaves and mist move around her. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the with fine environmental movement such as drifting dust and swaying cloth. The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle (a cinematic reconstruction, not documented).",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "narration": "यह चौगढ़ के आदमख़ोर बाघों की कहानी है, जिन्हें जिम कॉर्बेट ने उन्नीस सौ तीस तक ख़त्म कर दिया।"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Close-up of an old leather-bound book, a brass compass and an oil lantern on a rough wooden table in warm light: a worn leather-bound book with gilt edges beside a brass compass and an oil lantern on a rough wooden table in warm light. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, an earthy palette of greens, ambers and deep shadows, and layered depth from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the lantern flame flickers and dust drifts through the light. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the with fine environmental movement such as drifting dust and swaying cloth.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "narration": "कहानी उनकी किताब 'मैन-ईटर्स ऑफ़ कुमाऊँ' में है, जो उन्नीस सौ चौवालीस में ऑक्सफ़ोर्ड से छपी।"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Over-the-shoulder shot of a dense sal forest in the Kumaon foothills with tall dark trunks, mist and shafts of light: steep green Kumaon hill slopes with sal and pine forest in early morning mist. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, an earthy palette of greens, ambers and deep shadows, and layered depth from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the mist drifts slowly between the trunks and leaves sway in the breeze. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the with fine environmental movement such as drifting dust and swaying cloth.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "narration": "बात उत्तराखंड के पूर्वी कुमाऊँ की है, उन्नीस सौ बीस के दशक के आख़िरी सालों की।"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Aerial shot of an old leather-bound book, a brass compass and an oil lantern on a rough wooden table in warm light: a rolled map, a brass compass and a felt hat on a rough wooden table in warm lamplight. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, an earthy palette of greens, ambers and deep shadows, and layered depth from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially the lantern flame flickers and dust drifts through the light. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the with fine environmental movement such as drifting dust and swaying cloth.",
+   "seconds": "10",
+   "transition": "time_or_place_jump",
+   "chapter": "2 · कॉर्बेट और कुमाऊँ",
+   "narration": "जिम कॉर्बेट का जन्म पच्चीस जुलाई अठारह सौ पचहत्तर को नैनीताल में हुआ था।"
+  },
+  {
+   "image_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. Medium shot of a man in 1900s khaki bush clothes and a wide-brimmed hat holding an old double-barrelled rifle, seen only from behind or in silhouette so no face is visible: a lone hunter in a 1920s khaki jacket and felt hat walking a misty forest trail seen from behind. The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. The light is natural and moody with soft contrast, an earthy palette of greens, ambers and deep shadows, and layered depth from foreground to far background. No text, letters, numbers or watermark anywhere in the picture. No blood and no gore. No modern objects.",
+   "video_prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills and sal forest. The camera is completely locked off on a fixed tripod, with no zoom, no pan, no tilt and no camera movement at all; only things inside the frame move. Initially mist drifts through the forest in front of him and he slowly turns his head. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm. The picture stays perfectly steady throughout and the with fine environmental movement such as drifting dust and swaying cloth.",
+   "seconds": "10",
+   "narration": "उन्नीस सौ सात में उन्होंने चम्पावत की आदमख़ोर बाघिन को मारा, जिसके नाम सैकड़ों मौतें दर्ज हैं।"
+  }
+ ],
+ "voice": "site",
+ "native_volume": 1.0,
+ "rain": false,
+ "music_volume": 0.08
+}

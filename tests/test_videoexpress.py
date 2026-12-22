@@ -466,3 +466,10 @@ def test_histdoc_refuses_untagged_disputed_claims_and_fake_verified():
     bad["claims"][0]["sources"] = bad["claims"][0]["sources"][:1]
     problems = " ".join(histdoc.check(bad))
     assert "needs framing" in problems and "VERIFIED needs two opened sources" in problems
+
+
+def test_site_voice_names_the_job_language():
+    sc = {"video_prompt": "A tigress walks through the forest.", "narration": "चौंसठ लोग, पाँच साल, और एक बाघिन अपने जवान बच्चे के साथ।"}
+    assert 'narrates in Hindi, "चौंसठ' in plan.full_video_prompt(sc, "site", "hi")
+    assert "narrates in English" in plan.full_video_prompt(sc, "site")
+    assert plan.dialogue_words(plan.full_video_prompt(sc, "site", "hi"), "hi") == len(sc["narration"].split())

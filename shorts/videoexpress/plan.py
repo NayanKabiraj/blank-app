@@ -59,20 +59,24 @@ def shot_type(image_prompt: str) -> str:
     return min(found)[2] if found else "?"
 
 
-def full_video_prompt(sc: dict, voice: str = "own") -> str:
+LANG_NAMES = {"en": "English", "hi": "Hindi", "bn": "Bengali"}
+
+
+def full_video_prompt(sc: dict, voice: str = "own", lang: str | None = None) -> str:
     """The video prompt as submitted. voice "own" (default): the narration is spoken by the repository's own voice (Chatterbox) and mixed in afterwards, so the clip is asked for ambient sound only;
     voice "site": the narrator line is added to the prompt and the site speaks it (slow and short of the clip: not used since 8 Dec 2026)."""
     vp = (sc.get("video_prompt") or "").strip()
     nar = (sc.get("narration") or "").strip()
     if voice == "site" and nar:
-        return f'{vp} A calm storyteller narrates in English, "{nar}"'
+        return f'{vp} A calm storyteller narrates in {LANG_NAMES.get(lang or "en", "English")}, "{nar}"'
     if '"' not in vp and "no one speaks" not in vp.lower():
         vp = f"{vp} {AMBIENT}"
     return vp
 
 
-def dialogue_words(prompt: str) -> int:
-    return sum(words(q) for q in re.findall(r"[\"“]([^\"”]+)[\"”]", prompt))
+def dialogue_words(prompt: str, lang: str | None = None) -> int:
+    count = (lambda q: len(q.split())) if lang not in (None, "en") else words        # \w splits Hindi and Bengali words at their vowel signs: count them by spaces
+    return sum(count(q) for q in re.findall(r"[\"“]([^\"”]+)[\"”]", prompt))
 
 
 PACE_WORDS = re.compile(r"\b(slowly|gradually|lingers?|pauses?|takes a moment|contemplates?|a long beat)\b", re.I)
@@ -250,9 +254,9 @@ def validate(job: dict) -> list[str]:
                     out.append(f"{w}: {name} contains {why}")
         if NEGATIVE.search(vp):
             out.append(f"{w}: video_prompt uses a negative list; describe the wanted end state instead")
-        fvp = full_video_prompt(sc, voice)
-        if voice == "site" and dialogue_words(fvp) > MAX_DIALOGUE_WORDS:
-            out.append(f"{w}: video_prompt plus narration has {dialogue_words(fvp)} spoken words, at most {MAX_DIALOGUE_WORDS} per 10 s clip")
+        fvp = full_video_prompt(sc, voice, job.get("language"))
+        if voice == "site" and dialogue_words(fvp, job.get("language")) > MAX_DIALOGUE_WORDS:
+            out.append(f"{w}: video_prompt plus narration has {dialogue_words(fvp, job.get('language'))} spoken words, at most {MAX_DIALOGUE_WORDS} per 10 s clip")
         nw = words(sc.get("narration") or "")
         if job.get("language") not in (None, "en"):
             nw = len((sc.get("narration") or "").split())       # \w splits Bengali and Devanagari words at their vowel signs: count spoken words by spaces
