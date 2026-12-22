@@ -14,6 +14,9 @@ script.json: {"slug", "title", "topic", "lesson", "claims": [{"claim","status","
 "job_title": "Rome film part {p}", "packaging": {"title","description","tags"[5-8],"title_card"}, "thumb": {"line1","line2","tag","side"},
 "end": {"channel","line","clip_part","clip_n"}, "lines": [{"line": Hindi line 12-34 words, "chapter": str|null, "label": str|null, "kind": one of KINDS (optional), "shot": "Wide shot" (optional with a kind),
 "subject": "of ..." (no kind) or the specifics of the kind's scene, "motion": "..." (optional with a kind)}]}
+Scene cards (owner, 22 Dec 2026; optional, for films with people AND animals in one frame): script-level "cast": {key: tag of at most 40 words, e.g. CORBETT, TIGRESS, TRACKER, ELDER},
+and per line "cast": [keys] (at most 3), "layout" (who stands where in the frame), "light", "palette", "motion", "shot", "subject". The tags are pasted word for word into every scene
+that names them, so interacting characters share ONE frame and look the same in every scene; `check` flags a missing field, an unknown key or a repeated light+palette+shot.
 Scene kinds: war, siege, map, city, court, portrait, artifact, sea, march (see KINDS). Maps are drawn WITHOUT writing; place names go in the line's `label` (added in the cut).
 Lines are split into two VideoExpress jobs of ceil(n/2) scenes (the end-screen clip is the last scene of job 2) and three Videosly narration videos (each under 300 s).
 """
@@ -99,9 +102,25 @@ def load(p) -> dict:
     return json.loads(Path(p).read_text(encoding="utf-8"))
 
 
-def scene(ln: dict, series: str = "history") -> dict:
+def scene_card(ln: dict, cast: dict, style: str, neg: str) -> dict:
+    """A scene card (owner, 22 Dec 2026): a fixed cast bible (`cast` {key: short identity tag}) pasted word for word into every
+    scene that names those keys in `ln["cast"]`, and the layout of the frame, light and palette written out, so characters that
+    belong together (Corbett and the tigress) share one frame and look the same in every scene."""
+    tags = " ".join(cast[k] for k in ln["cast"])
+    img = (f"{style} {ln.get('shot', 'Wide shot')} {ln['subject']}. {tags} Layout: {ln['layout']} Light: {ln['light']} "
+           f"Palette: {ln['palette']}. Layered depth: foreground, middle, far background. {neg}")
+    vid = f"{style} {LOCK} {tags} {ln['motion']} The picture stays steady throughout."
+    sc = {"image_prompt": img, "video_prompt": vid, "seconds": "10", "transition": "time_or_place_jump"}
+    if ln.get("chapter"):
+        sc["chapter"] = ln["chapter"]
+    return sc
+
+
+def scene(ln: dict, series: str = "history", cast: dict | None = None) -> dict:
     cfg = SERIES[series]
     style, neg = cfg["style"], cfg["neg"]
+    if ln.get("cast") is not None and ln.get("layout"):
+        return scene_card(ln, cast or {}, style, neg)
     k = cfg["kinds"].get(ln.get("kind", ""))
     if series == "jungle":
         tiger = (" " + (JUNGLE_LEOPARD if (ln.get("animal") == "leopard" or (k or {}).get("leopard")) else JUNGLE_TIGER)) if (ln.get("tiger") or (k or {}).get("tiger")) else ""
@@ -111,7 +130,7 @@ def scene(ln: dict, series: str = "history") -> dict:
         img = f"{style} {shot} of {look}{ln['subject']}.{pad}{tiger} {neg}"
         mot = ln.get("motion") or (k or {}).get("motion", "natural movement stirs the scene")
         vid = (f"{style} {LOCK} Initially {mot}. A moment later the light shifts gently across the scene. Then the movement settles into a calm, steady rhythm."
-               f"{PADV.replace('figures keep exactly the same simple black stickman design, ', '')}{tiger}")
+               f" The picture stays perfectly steady throughout, with fine environmental movement such as drifting dust and swaying cloth.{tiger}")
     else:
         if k:      # documentary look from the kind, the specifics from `subject` and `motion`
             shot = ln.get("shot") or k["shot"]
@@ -139,7 +158,7 @@ def jobs(s: dict) -> list[dict]:
     end = dict(scene({"shot": "Wide shot", "subject": s["end"]["subject"], "motion": s["end"]["motion"]}, series))
     out = []
     for p, part in enumerate((lines[:h], lines[h:]), 1):
-        sc = [scene(x, series) for x in part] + ([end] if p == 2 else [])
+        sc = [scene(x, series, s.get("cast")) for x in part] + ([end] if p == 2 else [])
         out.append({"title": s["job_title"].format(p=p), "kind": "documentary", "channel": "main", "clips_only": True, "outro": False, "ratio": "16:9",
                     "language": "hi", "domain": cfg["domain"], "topic": s["topic"], "length": len(sc) * 10, "style": cfg["style"], "ambient": True, "music": False,
                     "research": research, "notes": s.get("notes", "CuriousLoop Hindi history documentary. Locked camera (owner: no zoom or pan)."),
@@ -273,9 +292,34 @@ def research_files(s: dict, out: Path) -> None:
         f"- {v['who']}: {v['what']} [{v.get('claim', '')}]" for v in r["voices"]) + "\n", encoding="utf-8")
 
 
+def card_problems(s: dict) -> list[str]:
+    """Scene-card checks (cast bible, one frame per interacting characters, short tags, repetition)."""
+    out, cast, lines = [], s.get("cast") or {}, s["lines"]
+    for k, t in cast.items():
+        if len(t.split()) > 40:
+            out.append(f"cast '{k}': tag has {len(t.split())} words (at most 40, image prompts are capped near 220 words)")
+    seen = {}
+    for i, ln in enumerate(lines, 1):
+        if ln.get("cast") is None:
+            continue
+        for k in ln["cast"]:
+            if k not in cast:
+                out.append(f"line {i}: cast '{k}' is not in the cast bible")
+        miss = [f for f in ("layout", "light", "palette", "motion") if not ln.get(f)]
+        if miss:
+            out.append(f"line {i}: scene card needs {', '.join(miss)}")
+        if len(ln["cast"]) > 3:
+            out.append(f"line {i}: more than 3 cast members in one frame")
+        key = (ln.get("light"), ln.get("palette"), ln.get("shot"))
+        if key in seen:
+            out.append(f"line {i}: same light, palette and shot as line {seen[key]} (change at least one)")
+        seen[key] = i
+    return out
+
+
 def check(s: dict) -> list[str]:
     """Advisory problems of a script.json: shot and kind variety, documentary scene mix, research depth."""
-    out, lines = research_problems(s), s["lines"]
+    out, lines = research_problems(s) + card_problems(s), s["lines"]
     n = len(lines)
     from collections import Counter
     shots = Counter((ln.get("shot") or KINDS.get(ln.get("kind", ""), {}).get("shot") or "?") for ln in lines)

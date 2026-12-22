@@ -61,3 +61,24 @@ def test_jungle_series_is_photorealistic_with_one_tiger_identity():
     assert len(sc["image_prompt"].split()) >= 120 and "no zoom, no pan" in sc["video_prompt"]
     comp = curiousdoc.compose({"series": "jungle", "lines": [{"line": str(i), "sound": "night-crickets"} for i in range(3)]}, ["lib:1", "lib:2", "lib:3"])
     assert comp[0]["segments"][0]["sounds"] == [{"sound": "night-crickets", "volume": 0.08}]
+
+
+def test_scene_card_pastes_the_cast_and_the_frame_layout():
+    cast = {"A": "A lean man in khaki.", "B": "An old tigress with a scarred muzzle."}
+    ln = {"cast": ["A", "B"], "shot": "Over-the-shoulder shot.", "subject": "A stands before B.", "layout": "A left, B right.",
+          "light": "golden dusk", "palette": "orange", "motion": "dust floats."}
+    sc = curiousdoc.scene(ln, "jungle", cast)
+    for part in (sc["image_prompt"], sc["video_prompt"]):
+        assert cast["A"] in part and cast["B"] in part
+    assert "Layout: A left, B right." in sc["image_prompt"] and "locked off" in sc["video_prompt"]
+    assert len(sc["image_prompt"].split()) < 220
+
+
+def test_card_problems_flag_unknown_cast_and_missing_fields():
+    s = {"cast": {"A": "x"}, "lines": [{"cast": ["Z"], "subject": "s"}]}
+    out = curiousdoc.card_problems(s)
+    assert any("not in the cast bible" in p for p in out) and any("needs" in p for p in out)
+
+
+def test_jungle_video_prompt_has_no_garbled_template_text():
+    assert "the with fine" not in curiousdoc.scene({"kind": "forest", "subject": "x"}, "jungle")["video_prompt"]

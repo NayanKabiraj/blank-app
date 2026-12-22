@@ -64,3 +64,10 @@ Each line of script.json may carry `"kind"`: `war` (huge two-army battlefield, f
 
 ## Hindi documentary editor pass (owner, 22 Dec 2026)
 Before `curiousdoc check`, every script (history and wildlife, and the StorySutra films in `shorts/STORYSUTRA_HISTORY_DOC.md`) goes through the editor pass in `strategy/hindi-doc-editor-prompt.md`: plain spoken Hindi, short lines, a hook inside 20 seconds, the central mystery early, suspense built in steps, historical people and communities as characters, chapter transitions, every statement labelled fact / account / opinion / theory, unsupported claims flagged, no invented events or quotes, irrelevant geography and statistics cut. The pass produces a short **editor note** kept in the job folder (`editor_note.md`: assessment, corrections made, what was flagged) next to `research/`. A sample on the Rudraprayag script is in `strategy/hindi-doc-editor-sample.md`. Camera stays locked (see the prompt).
+
+## Scene cards and a fixed cast (owner, 22 Dec 2026)
+For films where people and animals meet (Corbett and the tigress), write the script with a cast bible and scene cards (`shorts/curiousdoc.py` docstring, `python3 -m shorts.curiousdoc check`):
+- script-level `cast`: 2-4 short identity tags (at most 40 words each; the image prompt is capped near 220 words), repeated word for word in every scene that names them; invented villagers stay unnamed and labelled;
+- per line `cast`, `layout` (who stands where), `light`, `palette`, `motion`, `shot`; characters that interact share ONE frame (tension: the rifle stays lowered, nothing moves, no gore);
+- vary shot, place and light from line to line; a recurring tracker and elder give the villagers a face; longer films are fine.
+Sample job: `jobs/samples/cast_sample_chowgarh.json` (12 scenes). Lesson: never start another VideoExpress run between uploading clips to Videosly and the docfilm run; use a keep-all run to re-fetch clips.
