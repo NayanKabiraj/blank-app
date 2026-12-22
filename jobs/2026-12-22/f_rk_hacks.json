@@ -1,0 +1,257 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "format": "fast",
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  },
+  {
+   "name": "TUKTUK",
+   "tag": "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  },
+  {
+   "name": "BABA",
+   "tag": "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+  }
+ ],
+ "title": "Rupkothar hacks - jhal aloo rosun rajma aagun",
+ "short": "hacks",
+ "length": 70,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles stands holding a steel spoon of red curry up to her lips with her eyes wide and watering, a steel glass of white milk and a bowl of white curd on a brass plate near her, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet beside her laughing with a hand over her mouth, a steel pot of red curry on the clay chulha, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Too-spicy curry, five fixes. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA fans her mouth and laughs as TUKTUK giggles and steam rises from the pot. One continuous action. Sound: a soft bubbling pot and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ঝাল বেশি হয়ে গেছে? জল ঢালবেন না! পাঁচ কৌশলে ঠিক হবে!",
+   "seconds": 10,
+   "label": "Too-spicy curry, five fixes",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face lowering thin round potato slices into a steel bowl of cold water that turns cloudy white, a clean cloth with a few drained slices beside the bowl, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Hack one, soak potato slices. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The slices sink and the water turns cloudy white as starch drifts out. One continuous action. Sound: soft water ripples and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "এক। আলুর পাতলা টুকরো ভাজার আগে ঠান্ডা জলে ডুবিয়ে রাখুন। জল ওপরের স্টার্চ ধুয়ে দেয়।",
+   "seconds": 10,
+   "label": "Hack one, soak potato slices",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face pressing a few unpeeled garlic cloves with a stone pestle in a stone mortar until they crack open, a steel bowl waiting beside it, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hack two, crush the garlic first. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The pestle presses the garlic open and the crushed garlic waits in the mortar. One continuous action. Sound: a soft stone tap and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "দুই। রসুন আগে থেঁতো করে একটু রেখে ফোড়নে দিন। থেঁতো করলে অ্যালিসিন তৈরি হয়, রাঁধলে কমে।",
+   "seconds": 10,
+   "label": "Hack two, crush the garlic first",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face stirring a spoon of thick white curd into a steel pot of red curry, the colour softening to orange, a glass of white milk and a steel jug of plain water standing beside the pot, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hack three, curd not water. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. A spoon of curd melts into the red curry; the water jug stays untouched. One continuous action. Sound: a soft spoon on steel and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "তিন। ঝাল বেশি হলে জল নয়, একটু দই মেশান; জ্বলা মুখে ঠান্ডা দুধ দিন। জল ঝাল কমায় না।",
+   "seconds": 10,
+   "label": "Hack three, curd not water",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face lifting a steel strainer of plump swollen red kidney beans out of a bowl of cloudy water, a second bowl of dry dark red kidney beans beside it, a steel pot of fresh clear water boiling on the clay chulha, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Hack four, soak and boil the kidney beans. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The swollen beans lift out of the soaking water and tip into fresh boiling water. One continuous action. Sound: boiling water and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "চার। রাজমা পাঁচ ঘণ্টার বেশি ভেজান, জল ফেলুন, নতুন জলে জোরে ফোটান। কাঁচায় বিষ থাকে।",
+   "seconds": 10,
+   "label": "Hack four, soak and boil the kidney beans",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face sliding a steel lid over a small steel pan with a flame inside on the clay chulha so the fire goes out, a steel jug of water standing untouched on the ground far away, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Hack five, lid on the oil fire. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The lid slides over the pan and the flame shrinks and disappears; the water jug stays untouched. One continuous action. Sound: a soft hiss and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "পাঁচ। কড়াইয়ের তেলে আগুন লাগলে ঢাকনা চাপা দিন, কখনও জল নয়। জল জ্বলন্ত তেল ছড়িয়ে দেয়।",
+   "seconds": 10,
+   "label": "Hack five, lid on the oil fire",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, a brass plate on a woven mat with golden potato fries, a bowl of orange curry with curd beside it, a bowl of red kidney beans in gravy and a small bowl of garlic tadka, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles smiling beside TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet who reaches for a spoon, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — The finished plate. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam rises and TUKTUK reaches for a spoon while MAA smiles. One continuous action. Sound: a soft spoon on a plate and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আজ কোন কৌশলটা কাজে লাগবে? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "The finished plate",
+   "transition": "dissolve"
+  }
+ ],
+ "segments": [
+  {
+   "narration": "ঝাল বেশি হয়ে গেছে? জল ঢালবেন না! পাঁচ কৌশলে ঠিক হবে!",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "এক। আলুর পাতলা টুকরো ভাজার আগে ঠান্ডা জলে ডুবিয়ে রাখুন। জল ওপরের স্টার্চ ধুয়ে দেয়।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "দুই। রসুন আগে থেঁতো করে একটু রেখে ফোড়নে দিন। থেঁতো করলে অ্যালিসিন তৈরি হয়, রাঁধলে কমে।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "তিন। ঝাল বেশি হলে জল নয়, একটু দই মেশান; জ্বলা মুখে ঠান্ডা দুধ দিন। জল ঝাল কমায় না।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "চার। রাজমা পাঁচ ঘণ্টার বেশি ভেজান, জল ফেলুন, নতুন জলে জোরে ফোটান। কাঁচায় বিষ থাকে।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৫+ ঘণ্টা / 5+ hours",
+     "at": 0.8,
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "narration": "পাঁচ। কড়াইয়ের তেলে আগুন লাগলে ঢাকনা চাপা দিন, কখনও জল নয়। জল জ্বলন্ত তেল ছড়িয়ে দেয়।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "আজ কোন কৌশলটা কাজে লাগবে? কমেন্টে লিখুন।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "end_narration": "পাঁচটা কৌশল স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "ঝাল বেশি? জল নয়!",
+  "label": "জেনে রাখুন",
+  "banner": "5 Smart Kitchen Hacks"
+ },
+ "card": {
+  "title": "রান্নাঘরের ৫টি কৌশল",
+  "ingredients_head": "কৌশল",
+  "ingredients": [
+   "আলুর টুকরো ভাজার আগে ঠান্ডা জলে",
+   "রসুন থেঁতো করে একটু রেখে ফোড়ন",
+   "ঝাল বেশি হলে দই, জ্বলা মুখে ঠান্ডা দুধ",
+   "রাজমা ৫+ ঘণ্টা ভিজিয়ে নতুন জলে ফোটানো",
+   "তেলে আগুন লাগলে ঢাকনা, জল নয়"
+  ],
+  "steps_head": "কেন কাজ করে",
+  "steps": [
+   "১. জল ওপরের স্টার্চ ধুয়ে দেয়",
+   "২. থেঁতো করলে অ্যালিসিন তৈরি হয়, রাঁধলে কমে",
+   "৩. জল ঝাল কমায় না, দুধের কেসিন কমায়",
+   "৪. কাঁচা রাজমায় বিষাক্ত পদার্থ থাকে",
+   "৫. জল জ্বলন্ত তেল ছড়িয়ে আগুন বাড়ায়"
+  ]
+ },
+ "context": [
+  "jhal beshi hole ki korbo",
+  "rajma kivabe sheddho korbo",
+  "aloo chips kora kivabe",
+  "rosun thecho korar upokar",
+  "kitchen tips bangla",
+  "bengali kitchen tips"
+ ],
+ "durations": [
+  5.0,
+  5.0,
+  5.0,
+  5.0,
+  5.0,
+  5.0,
+  5.0,
+  5.0
+ ],
+ "notes": "Same as Hindi 22 Dec 2026 (e_hacks_hi.json): the same 5 hacks, order, reasons and statuses, translated into Bengali; own family-style pictures. 1 soak cut potatoes in cold water before frying; 2 crush garlic first and let it stand a little; 3 too-spicy curry: curd, cold milk for a burning mouth, not water; 4 kidney beans: soak over 5 hours, discard the water, boil hard in fresh water; 5 pan oil fire: lid, never water. Statuses: all five PARTIALLY VERIFIED (Wikipedia pages only: French fries, Potato chip, Allicin, Garlic, Capsaicin, Kidney bean, Phytohaemagglutinin, Fire classification; see the Hindi job notes for the exact lines and what each page does not say; the Bengali Short adds no new claim). Channel check 22 Dec 2026: 48 subscribers, Shorts 40.1 % viewed (brief); Rupkothar Rannaghor is a separate channel. Learning applied: promise-first opening with a counter-intuitive warning, reason with every hack. Gap: few Bengali kitchen-safety Shorts. Growth: watch-to-the-end hook and a card with the reasons. Viral: not copied."
+}

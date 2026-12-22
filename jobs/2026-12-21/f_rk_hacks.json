@@ -1,0 +1,292 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "format": "fast",
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  },
+  {
+   "name": "TUKTUK",
+   "tag": "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  },
+  {
+   "name": "BABA",
+   "tag": "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+  }
+ ],
+ "title": "Rupkothar hacks - dhenros tel doi motorshuti",
+ "short": "hacks",
+ "length": 70,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles stands holding up a sticky green okra with a thin string of slime, her nose wrinkled, a steel pot of curry with an orange oil layer on top on the clay chulha, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet beside her laughing with a hand over her mouth, a bowl of white curd and a bowl of peas on a brass plate near them, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Sticky okra, oily curry, five fixes. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA lifts the sticky okra and the slime string stretches; TUKTUK giggles and steam rises from the pot. One continuous action. Sound: a soft bubbling pot and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ঢেঁড়স কাটলেই আঠা? ঝোলে তেল ভাসছে? পাঁচ কৌশলে ঠিক হবে!",
+   "seconds": 10,
+   "label": "Sticky okra, oily curry, five fixes",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face patting washed green okra dry with a clean cotton cloth on a wooden board, a few dry okra cut into neat rings beside a dry knife, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Hack one, dry the okra before cutting. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The cloth pats the okra dry and the knife cuts clean dry rings. One continuous action. Sound: a soft cloth rub and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "এক। ঢেঁড়স ধুয়ে ভালো করে মুছে শুকিয়ে তারপর কাটুন। ভেজা ঢেঁড়সে আঠা বেশি বেরোয়।",
+   "seconds": 10,
+   "label": "Hack one, dry the okra before cutting",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face lifting a shiny orange layer of oil from the top of a steel pot of red-brown curry with a steel spoon into a small steel bowl, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hack two, rest the curry and skim the oil. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The oil settles into a clear layer and the spoon skims it into the bowl. One continuous action. Sound: a soft bubble settling and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "দুই। ঝোলে তেল ভাসলে আঁচ বন্ধ করে পাঁচ মিনিট রাখুন, তারপর চামচে তেল তুলুন।",
+   "seconds": 10,
+   "label": "Hack two, rest the curry and skim the oil",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face tying the corners of a clean thin cotton cloth holding thick white curd above a steel bowl, thin drops of clear whey dripping into the bowl, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hack three, hang the curd. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Drops of clear whey fall from the cloth into the bowl. One continuous action. Sound: soft water drips and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "তিন। গাঢ় দই কাপড়ে বেঁধে ফ্রিজে দু-চার ঘণ্টা ঝুলান। জল ঝরে দই আরও গাঢ় হয়।",
+   "seconds": 10,
+   "label": "Hack three, hang the curd",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face whisking white curd smooth in a steel bowl, a small ladle of hot orange curry beside it, a pot of curry on a low flame on the clay chulha, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Hack four, whisk the curd, add on low flame. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The whisk smooths the curd and it glides into the pot on a low flame. One continuous action. Sound: a soft whisk on steel and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "চার। দই ফেটিয়ে একটু গরম ঝোল মিশিয়ে কম আঁচে দিন। চড়া আঁচে দই কেটে যায়।",
+   "seconds": 10,
+   "label": "Hack four, whisk the curd, add on low flame",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face lifting bright green fresh peas with a steel strainer from a pot of boiling water into a steel bowl of cold water, vivid green peas glistening with water drops, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Hack five, blanch the peas. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The peas drop into cold water and shine bright green. One continuous action. Sound: boiling water and a splash into cold water. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "পাঁচ। মটরশুঁটি দু মিনিট ফুটন্ত জলে দিয়ে ঠান্ডা জলে ডুবিয়ে ফ্রিজারে রাখুন। রং আর স্বাদ থাকে।",
+   "seconds": 10,
+   "label": "Hack five, blanch the peas",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, a brass plate on a woven mat with crisp green okra, a bowl of clear orange curry, a bowl of thick white curd and a bowl of bright green peas, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles smiling beside TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet who reaches for a spoon, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — The finished plate. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam rises and TUKTUK reaches for a spoon while MAA smiles. One continuous action. Sound: a soft spoon on a plate and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আজ কোন কৌশলটা কাজে লাগবে? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "The finished plate",
+   "transition": "dissolve"
+  }
+ ],
+ "segments": [
+  {
+   "narration": "ঢেঁড়স কাটলেই আঠা? ঝোলে তেল ভাসছে? পাঁচ কৌশলে ঠিক হবে!",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "এক। ঢেঁড়স ধুয়ে ভালো করে মুছে শুকিয়ে তারপর কাটুন। ভেজা ঢেঁড়সে আঠা বেশি বেরোয়।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "দুই। ঝোলে তেল ভাসলে আঁচ বন্ধ করে পাঁচ মিনিট রাখুন, তারপর চামচে তেল তুলুন।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৫ মিনিট / 5 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "তিন। গাঢ় দই কাপড়ে বেঁধে ফ্রিজে দু-চার ঘণ্টা ঝুলান। জল ঝরে দই আরও গাঢ় হয়।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "২-৪ ঘণ্টা / 2-4 hours",
+     "at": 0.8,
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "narration": "চার। দই ফেটিয়ে একটু গরম ঝোল মিশিয়ে কম আঁচে দিন। চড়া আঁচে দই কেটে যায়।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "পাঁচ। মটরশুঁটি দু মিনিট ফুটন্ত জলে দিয়ে ঠান্ডা জলে ডুবিয়ে ফ্রিজারে রাখুন। রং আর স্বাদ থাকে।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "২ মিনিট / 2 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "আজ কোন কৌশলটা কাজে লাগবে? কমেন্টে লিখুন।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "end_narration": "পাঁচটা কৌশল স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "ঢেঁড়সের আঠা কমান!",
+  "label": "জেনে রাখুন",
+  "banner": "5 Smart Kitchen Hacks"
+ },
+ "card": {
+  "title": "রান্নাঘরের ৫টি কৌশল",
+  "ingredients_head": "কৌশল",
+  "ingredients": [
+   "ঢেঁড়স শুকিয়ে তারপর কাটা",
+   "ঝোলের তেল ৫ মিনিট রেখে চামচে তোলা",
+   "গাঢ় দই কাপড়ে বেঁধে ঝুলানো",
+   "দই ফেটিয়ে কম আঁচে ঝোলে দেওয়া",
+   "মটরশুঁটি ২ মিনিট ফুটিয়ে ঠান্ডা জলে, তারপর ফ্রিজারে"
+  ],
+  "steps_head": "কেন কাজ করে",
+  "steps": [
+   "১. ভেজা ঢেঁড়স কাটলে আঠা বেশি বেরোয়",
+   "২. তেল জলের চেয়ে হালকা, ওপরে ভাসে",
+   "৩. জল ঝরে দই গাঢ় হয়",
+   "৪. চড়া আঁচে দইয়ের প্রোটিন কুঁচকে কেটে যায়",
+   "৫. এনজাইম থেমে রং আর স্বাদ টেকে"
+  ]
+ },
+ "context": [
+  "kitchen tips bangla",
+  "dhenros kombhabe kata chotchote na hoy",
+  "jhol e tel beshi hole ki korbo",
+  "doi jhulie ghono kora",
+  "doi kete jay keno",
+  "motorshuti freezer e rakhar upay",
+  "rannaghor tips",
+  "kitchen hacks bengali"
+ ],
+ "upload": {
+  "title": "ঢেঁড়সের আঠা আর ঝোলের তেল কমানোর ৫ কৌশল | 5 Kitchen Hacks",
+  "description": "রান্নাঘরের পাঁচটা কৌশল, কারণ সহ:\n১. ঢেঁড়স ধুয়ে ভালো করে মুছে শুকিয়ে তারপর কাটুন, ভেজা ঢেঁড়সে আঠা বেশি বেরোয়।\n২. ঝোলে তেল ভাসলে আঁচ বন্ধ করে প্রায় পাঁচ মিনিট রাখুন, তারপর চামচে তেল তুলে নিন।\n৩. গাঢ় দই পরিষ্কার কাপড়ে বেঁধে ফ্রিজে দু-চার ঘণ্টা ঝুলান, জল ঝরে দই গাঢ় হয়।\n৪. দই ফেটিয়ে একটু গরম ঝোল মিশিয়ে কম আঁচে দিন, চড়া আঁচে দই কেটে যায়।\n৫. মটরশুঁটি প্রায় দু মিনিট ফুটন্ত জলে দিয়ে ঠান্ডা জলে ডুবিয়ে ফ্রিজারে রাখুন।\nকোন কৌশলটা আপনার কাজে লাগল? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #kitchentipsbangla #kitchenhacks #dhenros #doi",
+  "tags": [
+   "kitchen tips bangla",
+   "kitchen tips and tricks bangla",
+   "kitchen tips in bangla",
+   "bengali kitchen tips",
+   "kitchen hacks",
+   "rannaghor tips",
+   "dhenros kombhabe kata",
+   "doi jhulie ghono kora"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#kitchentipsbangla",
+   "#kitchenhacks",
+   "#dhenros",
+   "#doi"
+  ]
+ },
+ "notes": "Same as Hindi 21 Dec 2026 (e_hacks_hi.json): the same 5 hacks, order, reasons and statuses, translated into Bengali; own family-style pictures. 1 dry okra before cutting; 2 rest the curry about 5 min then skim the oil; 3 hang thick curd in a cloth 2-4 h in the fridge; 4 whisk curd, temper with hot gravy, add on low flame; 5 blanch peas about 2 min, cool, freeze. Statuses: all five PARTIALLY VERIFIED (search results 21 Dec 2026; see the Hindi job notes for the sources; the Bengali Short adds no new claim). Bengali SEO autocomplete found nothing for these hacks (seo-research 21 Dec 2026, hl=bn), so the tags are the context phrases and the generic Bengali kitchen-tips series phrases already used on the channel. Channel check 21 Dec 2026: 48 subscribers, Shorts 1,693 views 28 d, 40.6% viewed (Rasoi ke Nuskhe); Rupkothar Rannaghor is a separate channel. Learning applied: promise-first opening, a finished-dish or problem first frame, a measure on screen as each step happens. Gap: Bengali kitchen-hack Shorts are rare; most Bengali recipe Shorts show prep, not the finished dish first. Growth: watch-to-the-end hook plus a bite as the last cooking shot. Viral: viral digest NOT AVAILABLE today (token expired).",
+ "durations": [
+  4.5,
+  5.6,
+  6,
+  5.7,
+  5.9,
+  7,
+  3.6,
+  6.4
+ ]
+}

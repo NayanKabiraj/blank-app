@@ -1,0 +1,533 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "format": "fast",
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  },
+  {
+   "name": "TUKTUK",
+   "tag": "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  },
+  {
+   "name": "BABA",
+   "tag": "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+  }
+ ],
+ "title": "Rupkothar recipe - nolen gurer dudh puli (family style)",
+ "length": 100,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face lifting a spoonful of small white half-moon rice-dough dumplings (pulis) floating in thick creamy off-white milk with a few green cardamom pods, no rice grains, no curry, no noodles, no other food in the bowl from a white bowl, a bite-sized puli glistening, steam curling up, beside a small bowl of dark brown nolen gur, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — The finished dudh puli. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA lifts a spoonful of milk and a puli as steam curls up. One continuous action. Sound: a soft spoon and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "নলেন গুড়ের দুধ পুলি, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "seconds": 10,
+   "label": "The finished dudh puli",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, a banana leaf with a steel bowl of white rice flour, a small steel glass of warm water and a pinch of salt in a tiny brass dish, laid out neatly, no people, no hands, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Ingredients for the dough. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The bowls settle on the banana leaf. One continuous action. Sound: soft clinks and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "পুলির জন্য লাগবে এক কাপ চালের গুঁড়ো, আধ কাপ গরম জল আর এক চিমটি নুন।",
+   "seconds": 10,
+   "label": "Ingredients for the dough",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, a banana leaf with a brass bowl of fresh grated coconut, a small steel bowl of dark brown nolen gur, a small dish of green cardamom pods and a small steel bowl of ghee, laid out neatly, no people, no hands, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Ingredients for the filling. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The bowls settle on the banana leaf. One continuous action. Sound: soft clinks and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "পুরের জন্য এক কাপ নারকেল কোরা, আধ কাপ নলেন গুড়, আধ চা-চামচ এলাচ।",
+   "seconds": 10,
+   "label": "Ingredients for the filling, cardamom",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face kneading smooth white rice-flour dough in a steel bowl, a covered bowl and a glass of warm water beside it, flour dust in the golden light, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Step one, knead the dough. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The hands knead the dough smooth and cover the bowl with a cloth. One continuous action. Sound: a soft kneading and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ এক। চালের গুঁড়োয় গরম জল আর নুন মিশিয়ে মেখে, দশ মিনিট ঢেকে রাখুন।",
+   "seconds": 10,
+   "label": "Step one, knead the dough",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face stirring grated coconut and dark brown nolen gur with a wooden spoon in a small brass pan on the clay chulha, the filling turning glossy and sticky, a drop of ghee melting, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Step two, cook the filling. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The wooden spoon stirs the coconut and gur into a glossy sticky filling. One continuous action. Sound: a soft sizzle and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ দুই। কড়াইয়ে এক চা-চামচ ঘিয়ে নারকেল, গুড়, এলাচ আট মিনিট নেড়ে মাখামাখা করুন।",
+   "seconds": 10,
+   "label": "Step two, cook the filling",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face pressing a small ball of white dough into a disc, placing a spoon of brown coconut filling in the centre and pinching it closed into a half-moon, a tray of finished white half-moon pulis beside, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Step three, fill and fold the puli. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The fingers fill the disc and pinch it into a half-moon. One continuous action. Sound: soft pressing and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ তিন। ছোট গোল লেচি চেপে পুর ভরে, অর্ধচন্দ্রাকার করে মুড়ে নিন।",
+   "seconds": 10,
+   "label": "Step three, fill and fold the puli",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, a steel pot of milk simmering on the clay chulha with a wide ladle stirring it, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles stirring carefully with a smile, a small bowl of white sugar beside the pot, steam rising, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Step four, thicken the milk. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA stirs the simmering milk as it thickens and she adds the sugar. One continuous action. Sound: a soft bubbling pot and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ চার। এক লিটার দুধ মাঝারি আঁচে পনেরো মিনিট ফুটিয়ে, তিন চামচ চিনি মেশান।",
+   "seconds": 10,
+   "label": "Step four, thicken the milk",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face gently lowering white half-moon pulis one by one into a pot of simmering thick milk with a steel ladle, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Step five, simmer the pulis in the milk. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The pulis slip into the simmering milk and begin to puff. One continuous action. Sound: a gentle simmer and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ পাঁচ। ফুটন্ত দুধে পুলিগুলো ছেড়ে, কম আঁচে দশ মিনিট রান্না করুন।",
+   "seconds": 10,
+   "label": "Step five, simmer the pulis in the milk",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face lifting a plump glistening puli with a spoon from a pot of creamy thick milk, milk dripping from it, the pot beside the clay chulha with the flame off, steam curling up, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — Step six, rest and thicken. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The spoon lifts a plump puli and the creamy milk drips from it. One continuous action. Sound: a soft spoon and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ ছয়। আঁচ বন্ধ করে পাঁচ মিনিট রেখে দিন, দুধ আরও ঘন হবে।",
+   "seconds": 10,
+   "label": "Step six, rest and thicken",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles serving small white half-moon rice-dough dumplings (pulis) floating in thick creamy off-white milk with a few green cardamom pods, no rice grains, no curry, no noodles, no other food in the bowl into a white bowl, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting on a low stool beside her waiting with a delighted smile, steam rising, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Serve the dudh puli. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA hands the bowl to TUKTUK who smiles and holds up her spoon. One continuous action. Sound: a soft ladle and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম বা ঠান্ডা, বাটিতে পরিবেশন করুন। আপনার বাড়িতে দুধ পুলি কীভাবে হয়?",
+   "seconds": 10,
+   "label": "Serve the dudh puli",
+   "transition": "fade"
+  }
+ ],
+ "segments": [
+  {
+   "narration": "নলেন গুড়ের দুধ পুলি, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "পুলির জন্য লাগবে এক কাপ চালের গুঁড়ো, আধ কাপ গরম জল আর এক চিমটি নুন।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ কাপ চালের গুঁড়ো / 1 cup rice flour",
+     "at": 0.3,
+     "dur": 1.4
+    },
+    {
+     "text": "½ কাপ জল / ½ cup water",
+     "at": 1.8,
+     "dur": 1.4
+    },
+    {
+     "text": "১ চিমটি নুন / 1 pinch salt",
+     "at": 3.3,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "narration": "পুরের জন্য এক কাপ নারকেল কোরা, আধ কাপ নলেন গুড়, আধ চা-চামচ এলাচ।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ কাপ নারকেল কোরা / 1 cup coconut",
+     "at": 0.3,
+     "dur": 1.4
+    },
+    {
+     "text": "½ কাপ নলেন গুড় / ½ cup gur",
+     "at": 1.8,
+     "dur": 1.4
+    },
+    {
+     "text": "½ চা-চামচ এলাচ / ½ tsp cardamom",
+     "at": 3.3,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ এক। চালের গুঁড়োয় গরম জল আর নুন মিশিয়ে মেখে, দশ মিনিট ঢেকে রাখুন।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১০ মিনিট / 10 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ দুই। কড়াইয়ে এক চা-চামচ ঘিয়ে নারকেল, গুড়, এলাচ আট মিনিট নেড়ে মাখামাখা করুন।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ চা-চামচ ঘি / 1 tsp ghee",
+     "at": 0.5,
+     "dur": 1.6
+    },
+    {
+     "text": "৮ মিনিট / 8 min",
+     "at": 2.4,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ তিন। ছোট গোল লেচি চেপে পুর ভরে, অর্ধচন্দ্রাকার করে মুড়ে নিন।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "ধাপ চার। এক লিটার দুধ মাঝারি আঁচে পনেরো মিনিট ফুটিয়ে, তিন চামচ চিনি মেশান।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ লিটার দুধ / 1 litre milk",
+     "at": 0.4,
+     "dur": 1.4
+    },
+    {
+     "text": "৩ চামচ চিনি / 3 tbsp sugar",
+     "at": 2.4,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ পাঁচ। ফুটন্ত দুধে পুলিগুলো ছেড়ে, কম আঁচে দশ মিনিট রান্না করুন।",
+   "cuts": [
+    {
+     "clip": 8,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 8,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১০ মিনিট / 10 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ ছয়। আঁচ বন্ধ করে পাঁচ মিনিট রেখে দিন, দুধ আরও ঘন হবে।",
+   "cuts": [
+    {
+     "clip": 9,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 9,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৫ মিনিট / 5 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "গরম বা ঠান্ডা, বাটিতে পরিবেশন করুন। আপনার বাড়িতে দুধ পুলি কীভাবে হয়?",
+   "cuts": [
+    {
+     "clip": 10,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 10,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "end_narration": "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "নলেন গুড়ের দুধ পুলি!",
+  "label": "পৌষ পার্বণ",
+  "banner": "Nolen Gurer Dudh Puli"
+ },
+ "card": {
+  "title": "নলেন গুড়ের দুধ পুলি (৪ জনের জন্য)",
+  "ingredients": [
+   "চালের গুঁড়ো ১ কাপ, গরম জল আধ কাপ, নুন ১ চিমটি",
+   "নারকেল কোরা ১ কাপ, নলেন গুড় আধ কাপ",
+   "এলাচগুঁড়ো আধ চা-চামচ, ঘি ১ চা-চামচ",
+   "দুধ ১ লিটার, চিনি ৩ টেবিল চামচ"
+  ],
+  "steps": [
+   "১. চালের গুঁড়ো গরম জল আর নুনে মেখে ১০ মিনিট ঢেকে রাখুন।",
+   "২. ঘিয়ে নারকেল, গুড়, এলাচ ৮ মিনিট নেড়ে পুর করুন।",
+   "৩. লেচি চেপে পুর ভরে অর্ধচন্দ্র করে মুড়ুন।",
+   "৪. ১ লিটার দুধ ১৫ মিনিট ফুটিয়ে ৩ চামচ চিনি মেশান।",
+   "৫. পুলি ছেড়ে কম আঁচে ১০ মিনিট রান্না করুন।",
+   "৬. আঁচ বন্ধ করে ৫ মিনিট রাখুন, গরম বা ঠান্ডা পরিবেশন করুন।"
+  ]
+ },
+ "context": [
+  "dudh puli recipe bangla",
+  "nolen gurer dudh puli",
+  "dudh puli pitha recipe",
+  "dudh puli recipe bengali",
+  "poush parbon pithe",
+  "bengali pithe recipe",
+  "dudh puli",
+  "rice flour coconut gur pithe"
+ ],
+ "upload": {
+  "title": "নলেন গুড়ের দুধ পুলি রেসিপি | Dudh Puli Recipe",
+  "description": "পৌষ পার্বণের দুধ পুলি, ধাপে ধাপে, মাপ সহ (৪ জনের জন্য):\nপুলি: চালের গুঁড়ো ১ কাপ, গরম জল আধ কাপ, নুন ১ চিমটি।\nপুর: নারকেল কোরা ১ কাপ, নলেন গুড় আধ কাপ, এলাচগুঁড়ো আধ চা-চামচ, ঘি ১ চা-চামচ।\nদুধ ১ লিটার, চিনি ৩ টেবিল চামচ।\nগরম বা ঠান্ডা পরিবেশন করুন। আপনার বাড়িতে দুধ পুলি কীভাবে হয়? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #dudhpuli #bengalirecipe #pithe #poushparbon",
+  "tags": [
+   "dudh puli recipe bangla",
+   "dudh puli pitha recipe bangla",
+   "dudh puli recipe bengali",
+   "dudh puli recipe in bangla",
+   "dudh puli recipe",
+   "nolen gurer dudh puli",
+   "poush parbon pithe",
+   "bengali pithe recipe"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#dudhpuli",
+   "#bengalirecipe",
+   "#pithe",
+   "#poushparbon"
+  ]
+ },
+ "recipe": {
+  "title": "Dudh puli (Bengali rice-flour dumplings with a coconut-gur filling, simmered in milk)",
+  "description": "Rice-flour dough pressed round a cooked coconut and nolen gur filling, folded into half-moons and simmered in thickened sweet milk; a Poush winter sweet.",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 40,
+  "cook_min": 40,
+  "ingredients": [
+   {
+    "name": "rice flour",
+    "qty": 1,
+    "unit": "cup",
+    "note": "about 130 g"
+   },
+   {
+    "name": "warm water",
+    "qty": 0.5,
+    "unit": "cup",
+    "note": "an estimate; add a little more if the dough cracks"
+   },
+   {
+    "name": "salt",
+    "qty": 1,
+    "unit": "pinch"
+   },
+   {
+    "name": "grated coconut",
+    "qty": 1,
+    "unit": "cup",
+    "note": "fresh; sources range 1 to 1.5 cups"
+   },
+   {
+    "name": "nolen gur",
+    "qty": 0.5,
+    "unit": "cup",
+    "note": "grated; sources range about 100 g to 3/4 cup, sugar can replace it"
+   },
+   {
+    "name": "cardamom",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "ghee",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "full-cream milk",
+    "qty": 1,
+    "unit": "l"
+   },
+   {
+    "name": "sugar",
+    "qty": 3,
+    "unit": "tbsp",
+    "note": "for the milk; gur is kept out of the hot milk because it can split it"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Mix the rice flour, a pinch of salt and the warm water into a smooth dough, knead and cover for 10 minutes.",
+    "heat": "none",
+    "minutes": 10,
+    "ingredients": [
+     "rice flour",
+     "warm water",
+     "salt"
+    ]
+   },
+   {
+    "text": "Cook the coconut, nolen gur, cardamom and ghee on a low flame, stirring, until sticky and glossy; cool.",
+    "heat": "low",
+    "minutes": 8,
+    "ingredients": [
+     "grated coconut",
+     "nolen gur",
+     "cardamom",
+     "ghee"
+    ]
+   },
+   {
+    "text": "Press small balls of dough into discs, fill with the coconut filling and pinch closed into half-moons.",
+    "heat": "none",
+    "minutes": 15,
+    "ingredients": []
+   },
+   {
+    "text": "Simmer the milk on medium-low for about 15 minutes, stirring, then stir in the sugar.",
+    "heat": "medium",
+    "minutes": 15,
+    "ingredients": [
+     "full-cream milk",
+     "sugar"
+    ]
+   },
+   {
+    "text": "Slide the pulis into the simmering milk and cook on a low flame for about 10 minutes until they float and plump up.",
+    "heat": "low",
+    "minutes": 10,
+    "ingredients": []
+   },
+   {
+    "text": "Switch off the flame and rest 5 minutes so the milk thickens; serve warm or chilled.",
+    "heat": "none",
+    "minutes": 5,
+    "ingredients": []
+   }
+  ],
+  "serving": "Serve warm, or chilled, in a bowl.",
+  "storage": "Keeps 1 day in the fridge; the pulis soften and the milk thickens, thin with a splash of milk when reheating.",
+  "safety": {
+   "note": "Hot milk, hot water and a hot pan: an adult cooks and TUKTUK stays a few steps away from the flame."
+  }
+ },
+ "notes": "Nolen gurer dudh puli, a NEW Bengali recipe 21 Dec 2026, a Poush (winter) sweet (made so far: kochuri, patishapta, aloo phulkopir dalna, bhoger khichuri, aloo posto, nolen gurer payesh, mishti doi, beguni, cholar dal). Quantities are a middle of the ranges the sources give, PARTIALLY VERIFIED from search-result summaries on 21 Dec 2026 (Down To Earth 'Dudh Puli is a celebration of warmth...' 1 cup rice flour, 1 cup coconut, 3/4 cup gur, 1/2 tsp cardamom; Kitchen of Debjani and Slurrp 200 g flour, 2 cups coconut, 2 litres milk for about 10; The Quint 1.5 litres milk, 1.5 cups coconut, 100 g gur; Tribune/Pushpesh Pant 1 litre milk, 1 coconut, 2 cups flour; Bongeats): the page text was not opened. Estimates: warm water 1/2 cup, milk 1 litre for a half-size batch, sugar 3 tbsp, all times (milk 15 min, puli 10 min). The gur is kept in the filling only and the milk is sweetened with sugar, because sources warn jaggery stirred into hot milk can split it, fresh nolen gur especially. Safety: hot milk and a hot pan, an adult cooks, the child stays away from the flame. Channel check 21 Dec 2026: 48 subscribers, Shorts 1,693 views 28 d, 40.6% viewed (Rasoi ke Nuskhe); Rupkothar Rannaghor is a separate channel. Learning applied: promise-first opening, a finished-dish or problem first frame, a measure on screen as each step happens. Gap: Bengali kitchen-hack Shorts are rare; most Bengali recipe Shorts show prep, not the finished dish first. Growth: watch-to-the-end hook plus a bite as the last cooking shot. Viral: viral digest NOT AVAILABLE today (token expired).",
+ "durations": [
+  6.5,
+  5.9,
+  5.8,
+  5.4,
+  6.4,
+  5.2,
+  5.8,
+  5.3,
+  5.1,
+  5.6,
+  6.2
+ ]
+}

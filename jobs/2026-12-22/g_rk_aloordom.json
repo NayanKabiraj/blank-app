@@ -1,0 +1,587 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "format": "fast",
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  },
+  {
+   "name": "TUKTUK",
+   "tag": "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  },
+  {
+   "name": "BABA",
+   "tag": "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+  }
+ ],
+ "title": "Rupkothar recipe - bengali aloor dom (family style)",
+ "length": 100,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face lifting a spoonful of a white bowl of glossy golden-brown baby potatoes in a thick red-orange tomato gravy with a bay leaf, a little mustard-oil sheen on top, no rice, no noodles, no other food in the bowl with a whole baby potato on the spoon, steam curling up, a plate of hot puffed luchis beside the bowl, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — The finished aloor dom. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA lifts a baby potato in gravy on a spoon as steam curls up. One continuous action. Sound: a soft spoon and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "বাঙালি আলুর দম, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "seconds": 10,
+   "label": "The finished aloor dom",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, a banana leaf with a steel bowl of small baby potatoes, a small steel bowl of mustard oil, a tiny brass dish of salt and a single green-brown bay leaf, laid out neatly, no people, no hands, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Ingredients one. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The bowls settle on the banana leaf. One continuous action. Sound: soft clinks and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "লাগবে পাঁচশো গ্রাম ছোট আলু, চার চামচ সর্ষের তেল, এক চা-চামচ নুন, একটা তেজপাতা।",
+   "seconds": 10,
+   "label": "Ingredients one",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, a banana leaf with a steel bowl of red puree of two ripe tomatoes, a small bowl of ginger paste, and small brass dishes of cumin seeds, cumin powder, coriander powder, yellow turmeric, red chilli powder, sugar and garam masala, laid out neatly, no people, no hands, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Ingredients two. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The bowls settle on the banana leaf. One continuous action. Sound: soft clinks and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ঝোলের জন্য দুটো টমেটো বাটা, এক চামচ আদা বাটা, জিরে-ধনে গুঁড়ো এক চা-চামচ করে।",
+   "seconds": 10,
+   "label": "Ingredients two",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face peeling the skin off boiled baby potatoes and pricking them with a fork, a pot of boiling water and a pile of peeled potatoes beside, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Step one, boil, peel and prick. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The skins slip off the boiled potatoes and the fork pricks them. One continuous action. Sound: a soft boil and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ এক। আলু বারো মিনিট নুন জলে সেদ্ধ করে, খোসা ছাড়িয়ে কাঁটা দিয়ে ফুটো করুন।",
+   "seconds": 10,
+   "label": "Step one, boil, peel and prick",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face turning golden-brown baby potatoes in a black iron kadai of hot mustard oil on the clay chulha with a slotted spoon, a plate lined with paper waiting beside, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Step two, fry the potatoes. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The potatoes turn golden in the oil as the slotted spoon turns them. One continuous action. Sound: a soft sizzle and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ দুই। চার চামচ সর্ষের তেলে আলু ছয় মিনিট ভেজে, সোনালি করে তুলে রাখুন।",
+   "seconds": 10,
+   "label": "Step two, fry the potatoes",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face dropping cumin seeds and a bay leaf into hot oil in a black iron kadai then stirring in a spoon of pale ginger paste, tiny bubbles around the spices, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Step three, temper the spices. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The cumin seeds crackle in the oil and the ginger paste is stirred in. One continuous action. Sound: a crackling tadka and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ তিন। একই তেলে আধ চা-চামচ জিরে, তেজপাতা ফোড়ন দিয়ে আদা বাটা এক মিনিট ভাজুন।",
+   "seconds": 10,
+   "label": "Step three, temper the spices",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face stirring red tomato puree with yellow turmeric and red chilli powder in a black iron kadai on a medium flame, the masala turning thick and glossy with oil separating at the edges, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Step four, cook the masala. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The wooden spoon stirs the red masala until it thickens. One continuous action. Sound: a soft sizzle and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ চার। টমেটো বাটা, জিরে-ধনে গুঁড়ো, আধ চা-চামচ হলুদ, লঙ্কা আর চিনি দিয়ে আট মিনিট কষুন।",
+   "seconds": 10,
+   "label": "Step four, cook the masala",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles lowering fried golden baby potatoes into a black iron kadai of red gravy then pouring in a steel cup of hot water and covering it with a lid, steam rising from the pot, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Step five, simmer the potatoes. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA adds the potatoes and water and covers the pan as steam rises. One continuous action. Sound: a gentle simmer and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ পাঁচ। আলু আর এক কাপ গরম জল দিয়ে ঢেকে, কম আঁচে পনেরো মিনিট ফোটান।",
+   "seconds": 10,
+   "label": "Step five, simmer the potatoes",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face sprinkling garam masala over a bubbling pot of baby potatoes in thick red gravy with the flame off, a lid ready beside the pot, steam curling up, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — Step six, garam masala and rest. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The garam masala falls over the gravy and the lid closes. One continuous action. Sound: a soft spoon and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ ছয়। আধ চা-চামচ গরম মশলা ছড়িয়ে আঁচ বন্ধ করে, পাঁচ মিনিট ঢেকে রাখুন।",
+   "seconds": 10,
+   "label": "Step six, garam masala and rest",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles serving a white bowl of glossy golden-brown baby potatoes in a thick red-orange tomato gravy with a bay leaf, a little mustard-oil sheen on top, no rice, no noodles, no other food in the bowl into a white bowl beside a plate of puffed luchis, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting on a low stool beside her waiting with a delighted smile, steam rising, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Serve the aloor dom. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA hands the bowl to TUKTUK who smiles and holds up her spoon. One continuous action. Sound: a soft ladle and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম লুচি বা ভাতের সঙ্গে পরিবেশন করুন। আপনার বাড়িতে আলুর দম কীভাবে হয়?",
+   "seconds": 10,
+   "label": "Serve the aloor dom",
+   "transition": "fade"
+  }
+ ],
+ "segments": [
+  {
+   "narration": "বাঙালি আলুর দম, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "লাগবে পাঁচশো গ্রাম ছোট আলু, চার চামচ সর্ষের তেল, এক চা-চামচ নুন, একটা তেজপাতা।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৫০০ গ্রাম আলু / 500 g potatoes",
+     "at": 0.3,
+     "dur": 1.4
+    },
+    {
+     "text": "৪ চামচ সর্ষের তেল / 4 tbsp mustard oil",
+     "at": 1.8,
+     "dur": 1.4
+    },
+    {
+     "text": "১ চা-চামচ নুন / 1 tsp salt",
+     "at": 3.3,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "narration": "ঝোলের জন্য দুটো টমেটো বাটা, এক চামচ আদা বাটা, জিরে-ধনে গুঁড়ো এক চা-চামচ করে।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "২ টমেটো বাটা / 2 tomatoes",
+     "at": 0.3,
+     "dur": 1.3
+    },
+    {
+     "text": "১ চামচ আদা বাটা / 1 tbsp ginger",
+     "at": 1.7,
+     "dur": 1.3
+    },
+    {
+     "text": "জিরে, ধনে ১ চা-চামচ / 1 tsp each",
+     "at": 3.1,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ এক। আলু বারো মিনিট নুন জলে সেদ্ধ করে, খোসা ছাড়িয়ে কাঁটা দিয়ে ফুটো করুন।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১২ মিনিট / 12 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ দুই। চার চামচ সর্ষের তেলে আলু ছয় মিনিট ভেজে, সোনালি করে তুলে রাখুন।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৬ মিনিট / 6 min",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ তিন। একই তেলে আধ চা-চামচ জিরে, তেজপাতা ফোড়ন দিয়ে আদা বাটা এক মিনিট ভাজুন।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "½ চা-চামচ জিরে / ½ tsp cumin",
+     "at": 0.5,
+     "dur": 1.6
+    },
+    {
+     "text": "১ মিনিট / 1 min",
+     "at": 2.4,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ চার। টমেটো বাটা, জিরে-ধনে গুঁড়ো, আধ চা-চামচ হলুদ, লঙ্কা আর চিনি দিয়ে আট মিনিট কষুন।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ চা-চামচ লঙ্কা / 1 tsp chilli",
+     "at": 0.4,
+     "dur": 1.4
+    },
+    {
+     "text": "½ চা-চামচ চিনি / ½ tsp sugar",
+     "at": 2.0,
+     "dur": 1.4
+    },
+    {
+     "text": "৮ মিনিট / 8 min",
+     "at": 3.6,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ পাঁচ। আলু আর এক কাপ গরম জল দিয়ে ঢেকে, কম আঁচে পনেরো মিনিট ফোটান।",
+   "cuts": [
+    {
+     "clip": 8,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 8,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ কাপ জল / 1 cup water",
+     "at": 0.5,
+     "dur": 1.7
+    },
+    {
+     "text": "১৫ মিনিট / 15 min",
+     "at": 2.6,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ ছয়। আধ চা-চামচ গরম মশলা ছড়িয়ে আঁচ বন্ধ করে, পাঁচ মিনিট ঢেকে রাখুন।",
+   "cuts": [
+    {
+     "clip": 9,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 9,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "½ চা-চামচ গরম মশলা / ½ tsp garam masala",
+     "at": 0.4,
+     "dur": 2.0
+    },
+    {
+     "text": "৫ মিনিট / 5 min",
+     "at": 2.7,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "narration": "গরম লুচি বা ভাতের সঙ্গে পরিবেশন করুন। আপনার বাড়িতে আলুর দম কীভাবে হয়?",
+   "cuts": [
+    {
+     "clip": 10,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 10,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "end_narration": "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "বাঙালি আলুর দম!",
+  "label": "শীতের রেসিপি",
+  "banner": "Bengali Aloor Dom"
+ },
+ "card": {
+  "title": "বাঙালি আলুর দম (৪ জনের জন্য)",
+  "ingredients": [
+   "ছোট আলু ৫০০ গ্রাম, সর্ষের তেল ৪ চামচ, নুন ১ চা-চামচ, তেজপাতা ১টা",
+   "টমেটো ২টো বাটা, আদা বাটা ১ চামচ, জিরে ½ চা-চামচ",
+   "জিরে-ধনে গুঁড়ো ১ চা-চামচ করে, হলুদ ½ চা-চামচ, লঙ্কাগুঁড়ো ১ চা-চামচ",
+   "চিনি ½ চা-চামচ, গরম মশলা ½ চা-চামচ, গরম জল ১ কাপ"
+  ],
+  "steps": [
+   "১. আলু ১২ মিনিট নুন জলে সেদ্ধ করে খোসা ছাড়িয়ে ফুটো করুন।",
+   "২. ৪ চামচ সর্ষের তেলে আলু ৬ মিনিট সোনালি করে ভাজুন।",
+   "৩. জিরে, তেজপাতা ফোড়ন দিয়ে আদা বাটা ১ মিনিট ভাজুন।",
+   "৪. টমেটো বাটা ও গুঁড়ো মশলা, চিনি দিয়ে ৮ মিনিট কষুন।",
+   "৫. আলু আর ১ কাপ গরম জল দিয়ে ঢেকে ১৫ মিনিট ফোটান।",
+   "৬. গরম মশলা দিয়ে আঁচ বন্ধ করে ৫ মিনিট ঢেকে রাখুন।"
+  ]
+ },
+ "context": [
+  "bengali aloor dom recipe",
+  "aloor dom",
+  "dum aloo bengali style",
+  "alur dom with luchi",
+  "bengali aloo dum recipe",
+  "aloor dom recipe bangla",
+  "winter bengali recipe",
+  "baby potato recipe"
+ ],
+ "durations": [
+  5.5,
+  5.5,
+  5.5,
+  5.5,
+  5.5,
+  5.5,
+  5.5,
+  5.5,
+  5.5,
+  5.5,
+  5.5
+ ],
+ "recipe": {
+  "title": "Aloor dom (Bengali baby potatoes in a tomato masala)",
+  "description": "Boiled baby potatoes pricked, fried golden in mustard oil and simmered in a tomato-ginger masala; the Bengali aloor dom eaten with luchi or rice.",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 20,
+  "cook_min": 50,
+  "serving": "Serve hot with luchi or steamed rice.",
+  "storage": "Keeps 1 day in the fridge; reheat gently with a splash of water.",
+  "safety": {
+   "note": "Hot oil, boiling water and a hot pan: an adult cooks and TUKTUK stays a few steps away from the flame."
+  },
+  "ingredients": [
+   {
+    "name": "baby potatoes",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "name": "mustard oil",
+    "qty": 4,
+    "unit": "tbsp",
+    "note": "sources range 3 to 4 tbsp for this batch"
+   },
+   {
+    "name": "salt",
+    "qty": 1,
+    "unit": "tsp",
+    "note": "half for the boiling water, half for the gravy; adjust to taste"
+   },
+   {
+    "name": "bay leaf",
+    "qty": 1,
+    "unit": "piece"
+   },
+   {
+    "name": "cumin seeds",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "ginger paste",
+    "qty": 1,
+    "unit": "tbsp",
+    "note": "sources range 1 tsp to 1 tbsp"
+   },
+   {
+    "name": "tomatoes",
+    "qty": 2,
+    "unit": "pieces",
+    "note": "pureed, about 200 g"
+   },
+   {
+    "name": "cumin powder",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "coriander powder",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "turmeric",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "red chilli powder",
+    "qty": 1,
+    "unit": "tsp",
+    "note": "Kashmiri chilli for colour, less for mild"
+   },
+   {
+    "name": "sugar",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "hot water",
+    "qty": 1,
+    "unit": "cup"
+   },
+   {
+    "name": "garam masala",
+    "qty": 0.5,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Boil the baby potatoes in salted water for about 12 minutes until just tender, peel them and prick all over with a fork.",
+    "heat": "high",
+    "minutes": 12,
+    "ingredients": [
+     "baby potatoes",
+     "salt"
+    ]
+   },
+   {
+    "text": "Fry the potatoes in the mustard oil on medium heat for about 6 minutes until golden; lift out and set aside.",
+    "heat": "medium",
+    "minutes": 6,
+    "ingredients": [
+     "mustard oil"
+    ]
+   },
+   {
+    "text": "In the same oil temper the cumin seeds and bay leaf, then fry the ginger paste for 1 minute.",
+    "heat": "medium",
+    "minutes": 1,
+    "ingredients": [
+     "cumin seeds",
+     "bay leaf",
+     "ginger paste"
+    ]
+   },
+   {
+    "text": "Add the tomato puree, cumin, coriander, turmeric, chilli powder and sugar and cook on medium for about 8 minutes until thick and the oil separates.",
+    "heat": "medium",
+    "minutes": 8,
+    "ingredients": [
+     "tomatoes",
+     "cumin powder",
+     "coriander powder",
+     "turmeric",
+     "red chilli powder",
+     "sugar"
+    ]
+   },
+   {
+    "text": "Return the potatoes with the hot water, cover and simmer on low for about 15 minutes.",
+    "heat": "low",
+    "minutes": 15,
+    "ingredients": [
+     "hot water"
+    ]
+   },
+   {
+    "text": "Sprinkle the garam masala, switch off the flame and rest covered for 5 minutes; serve hot.",
+    "heat": "none",
+    "minutes": 5,
+    "ingredients": [
+     "garam masala"
+    ]
+   }
+  ]
+ },
+ "upload": {
+  "title": "বাঙালি আলুর দম রেসিপি | Bengali Aloor Dom",
+  "description": "শীতের আলুর দম, ধাপে ধাপে, মাপ সহ (৪ জনের জন্য):\nছোট আলু ৫০০ গ্রাম, সর্ষের তেল ৪ চামচ, নুন ১ চা-চামচ, তেজপাতা ১টা, জিরে ½ চা-চামচ।\nটমেটো ২টো বাটা, আদা বাটা ১ চামচ, জিরে-ধনে গুঁড়ো ১ চা-চামচ করে, হলুদ ½ চা-চামচ, লঙ্কাগুঁড়ো ১ চা-চামচ, চিনি ½ চা-চামচ, গরম মশলা ½ চা-চামচ, গরম জল ১ কাপ।\nগরম লুচি বা ভাতের সঙ্গে পরিবেশন করুন। আপনার বাড়িতে আলুর দম কীভাবে হয়? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #aloordom #bengalirecipe #dumaloo #luchi",
+  "tags": [
+   "aloor dom recipe bangla",
+   "bengali aloor dom",
+   "aloor dom recipe",
+   "dum aloo bengali style",
+   "alur dom with luchi",
+   "bengali aloo dum recipe",
+   "aloor dom",
+   "bengali recipe"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#aloordom",
+   "#bengalirecipe",
+   "#dumaloo",
+   "#luchi"
+  ]
+ },
+ "notes": "Bengali aloor dom, a NEW Bengali recipe 22 Dec 2026, a winter dish served with luchi (made so far: kochuri, patishapta, aloo phulkopir dalna, bhoger khichuri, aloo posto, nolen gurer payesh, mishti doi, beguni, cholar dal, nolen gurer dudh puli). Quantities are a middle of the ranges the sources give, PARTIALLY VERIFIED from search-result summaries on 22 Dec 2026 (Whisk Affair 'Bengali Aloo Dum' 500 g baby potatoes; Vegrecipesofindia 'Alur Dom'; Bongeats 'Niramish Aloo Dum'; My Cooking Journey; Archana's Kitchen; Swiggy Instamart; SBS on mustard oil): pages were not opened. Search summary: most use about 500 g baby potatoes, 3-4 tbsp mustard oil, a tomato base (curd-free is the more traditional Bengali version), ginger paste from 1 tsp to 1 tbsp, simmer in the gravy about 15-30 min. Estimates: salt 1 tsp, spice powders, sugar 1/2 tsp, 1 cup water, all step times. Safety: hot oil, boiling water and a hot kadai, an adult cooks, the child stays away from the flame. Channel check 22 Dec 2026: 48 subscribers, Shorts 40.1 % viewed (brief); Rupkothar Rannaghor is a separate channel. Learning applied: promise-first opening, finished dish first, a measure on screen as each step happens. Gap: few Bengali recipe Shorts show the finished dish first. Growth: watch-to-the-end hook plus a card. Viral: not copied."
+}

@@ -1,0 +1,139 @@
+{
+ "kind": "drama",
+ "ambient": true,
+ "clips_only": true,
+ "outro": false,
+ "music": false,
+ "channel": "storybook",
+ "ratio": "9:16",
+ "length": 100,
+ "language": "hi",
+ "series": "CookingHacks",
+ "playlist": "CookingHacks",
+ "style": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Dida",
+   "tag": "DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none"
+  },
+  {
+   "name": "Tuktuk",
+   "tag": "TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none"
+  },
+  {
+   "name": "Dadu",
+   "tag": "DADU — 74, thin and tall, short white beard, round wire glasses, white kurta and a checked green gamchha over one shoulder; voice: none"
+  }
+ ],
+ "title": "Dadi Ke 5 Nuskhe Bhindi Tel Dahi Matar",
+ "series_hashtag": "#dadikenuskhe",
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/claude-0/s/462806774021/scratchpad/m/seo_hi_copy.json"
+  ]
+ },
+ "scenes": [
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium close-up, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting on a low stool holding up a sticky green okra finger with a long string of clear slime stretching from it, a puzzled scrunched face, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none laughs kindly beside the clay chulha with a steel pot of curry that has a bright orange oil layer floating on top, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Sticky okra and oily curry. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk lifts the sticky okra and the slime string stretches; Dida laughs and stirs the pot as steam rises. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a bubbling pot and a soft fire. No music. No subtitles. No on-screen text.",
+   "narration": "भिंडी चिपचिपी क्यों हो जाती है? सब्ज़ी में तेल तैर गया? आज दादी के पाँच नुस्खे, हर एक कारण के साथ।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium shot, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting on a low stool pointing at a heap of okra and a bowl of white curd, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none nods with a smile beside a wooden chopping board, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Tuktuk's questions. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk points from the okra to the curd and asks; Dida nods and wipes the board with a cloth. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a crackling fire and a pot bubbling softly. No music. No subtitles. No on-screen text.",
+   "narration": "टुकटुक ने पूछा, दादी, भिंडी का लेस कैसे कम होगा, तेल कैसे निकलेगा, और दही गाढ़ा और ग्रेवी में फटे बिना कैसे मिलेगा?",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none patting a heap of washed green okra completely dry with a clean cotton cloth on a wooden board, a dry knife and a dry board beside it, then a few dry okra cut into neat rings with no slime, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hack one: dry the okra before cutting. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The cloth pats the okra dry and the knife cuts clean dry rings that stay crisp instead of stringy. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft cloth rub and a quiet fire. No music. No subtitles. No on-screen text.",
+   "narration": "पहला नुस्खा। भिंडी धोकर पूरी सुखा लीजिए, तब काटिए। गीली भिंडी काटने पर ज़्यादा लेस छोड़ती है, सूखी कम।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. High-angle shot looking down, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none holding a steel spoon that lifts a shiny orange layer of oil off the top of a steel pot of red-brown curry, a small steel bowl with the skimmed oil beside the pot, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hack two: rest the curry and skim the oil. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The flame is off, the oil settles into a clear layer on top and the spoon skims it into the small bowl, leaving a richer curry. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft bubble settling and a quiet fire. No music. No subtitles. No on-screen text.",
+   "narration": "दूसरा नुस्खा। सब्ज़ी में तेल तैर गया? आँच बंद कर पाँच मिनट रुकिए, तेल ऊपर आ जाता है, चम्मच से निकाल लीजिए।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none tying the four corners of a clean thin cotton cloth holding thick white curd and hanging it from a hook above a steel bowl, thin drops of clear whey dripping into the bowl, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Hack three: hang the curd. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Drops of clear whey fall from the cloth into the bowl, the curd bundle slowly firms up. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: soft water drips and a quiet fire. No music. No subtitles. No on-screen text.",
+   "narration": "तीसरा नुस्खा। गाढ़ा दही साफ़ कपड़े में बाँधकर फ्रिज में दो-चार घंटे लटकाइए। पानी निकलकर दही और गाढ़ा बनता है, वही पानी आटे के काम आता है।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none whisking white curd smooth in a steel bowl with a whisk, then a small ladle of hot curry beside it on a low flame, a second pot of orange curry waiting on the clay chulha, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Hack four: whisk the curd and add it on a low flame. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The whisk smooths the curd, a spoon of hot gravy is stirred in, then the curd glides into the pot on a low flame and the gravy stays creamy. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft whisk on steel and a quiet fire. No music. No subtitles. No on-screen text.",
+   "narration": "चौथा नुस्खा। दही को पहले फेंट लीजिए, थोड़ी गरम ग्रेवी मिलाइए, फिर धीमी आँच पर डालिए। तेज़ गरमी में दही का प्रोटीन सिकुड़कर फटता है।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Extreme close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none lifting bright green fresh peas with a steel strainer from a pot of boiling water into a steel bowl of cold water, vivid green peas glistening with water drops, a steel box waiting on the mat, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Hack five: blanch the peas and freeze. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The peas drop into cold water and shine a bright green; the strainer lifts them into a box. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: boiling water and a splash into cold water. No music. No subtitles. No on-screen text.",
+   "narration": "पाँचवाँ नुस्खा। मटर को दो मिनट उबलते पानी में डालिए, फिर ठंडे पानी में, फिर फ्रीज़र में। रंग और स्वाद टिकता है, एंज़ाइम रुक जाते हैं।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium shot, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting on a low stool well away from the fire, wiping okra with a cloth with a smile, a bowl of green peas in his lap, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none carefully holds the pot of boiling water at the clay chulha, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Tuktuk helps. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk wipes the okra and tips peas into a bowl, while Dida lifts the pot; Tuktuk stays seated far from the fire. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft fire and a boiling pot far away. No music. No subtitles. No on-screen text.",
+   "narration": "टुकटुक ने भिंडी पोंछी और मटर छीले। दादी ने उबलता पानी और ग्रेवी सँभाली। टुकटुक चूल्हे से दूर बैठा रहा।",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Wide shot, vertical 9:16 composition. a brass plate on a woven mat with a bowl of crisp green okra sabzi, a bowl of clear orange curry, a bowl of thick white curd and a bowl of bright green peas, TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting happily beside DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none who smiles, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — The finished meal. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Steam rises from the plate and Tuktuk reaches for a spoon while Dida smiles. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft spoon on a plate and a quiet fire. No music. No subtitles. No on-screen text.",
+   "narration": "थाली तैयार है: कुरकुरी भिंडी, साफ़ ग्रेवी, गाढ़ा दही और हरी मटर। आपको इनमें से कौन सा नुस्खा सबसे काम का लगा?",
+   "seconds": 10,
+   "transition": "match_on_action"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Wide shot, vertical 9:16 composition. DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none and TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting together on the veranda steps looking at the sky, kitchen smoke curling from the thatch. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Calm ending. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The camera pulls slowly back as the sun sinks and birds fly home across the sky. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: evening birds and crickets starting. No music. No subtitles. No on-screen text.",
+   "narration": "अगला नुस्खा किस चीज़ का हो? कमेंट में ज़रूर बताइए। कल फिर मिलेंगे, दादी की रसोई में।",
+   "seconds": 10
+  }
+ ],
+ "context": [
+  "bhindi chipchipi ho jaye to kya karen",
+  "bhindi chipchipi na ho uske liye kya karen",
+  "sabji me tel jyada hone par kya kare",
+  "dahi ko fatne se kaise bachaye",
+  "hung curd kaise banaye",
+  "matar ko freeze kaise kare",
+  "kitchen tips in hindi",
+  "dadi ke nuskhe"
+ ],
+ "upload": {
+  "title": "भिंडी चिपचिपी हो जाए तो क्या करें? 5 रसोई नुस्खे #dadikenuskhe #kitchentips",
+  "description": "भिंडी चिपचिपी हो जाती है? सब्ज़ी में तेल तैर गया? दही ग्रेवी में फट जाता है? दादी के 5 नुस्खे, हर एक का कारण सहित:\n1. भिंडी धोकर पूरी सुखा लीजिए, तब काटिए। गीली भिंडी ज़्यादा लेस छोड़ती है।\n2. सब्ज़ी में तेल तैर जाए तो आँच बंद कर करीब पाँच मिनट रुकिए, फिर चम्मच से तेल निकाल लीजिए।\n3. गाढ़ा दही साफ़ कपड़े में बाँधकर फ्रिज में दो-चार घंटे लटकाइए, पानी निकलकर दही गाढ़ा होता है।\n4. दही को फेंटिए, थोड़ी गरम ग्रेवी मिलाइए, फिर धीमी आँच पर डालिए।\n5. मटर को करीब दो मिनट उबलते पानी में डालिए, ठंडे पानी में डालकर फ्रीज़र में रखिए।\nआपको कौन सा नुस्खा सबसे काम का लगा? कमेंट में बताइए। This video is AI-generated (pictures and voice).\n\n#dadikenuskhe #kitchentips #bhindi #hungcurd #matar",
+  "tags": [
+   "bhindi chipchipi ho jaye to kya karen",
+   "hung curd kaise banaye",
+   "dahi ko fatne se kaise bachaye",
+   "matar ko freeze kaise kare",
+   "bhindi chipchipi na ho uske liye kya karen",
+   "sabji me tel jyada hone par kya kare",
+   "kitchen tips in hindi",
+   "dadi ke nuskhe"
+  ],
+  "hashtags": [
+   "#dadikenuskhe",
+   "#kitchentips",
+   "#bhindi",
+   "#hungcurd",
+   "#matar"
+  ]
+ },
+ "notes": "Cooking Hacks Short in Hindi, 21 Dec 2026 (rule 47). Theme: sticky okra, oily curry, curd (hung and in gravy) and winter peas. Weather: clear cool winter morning (no rain). Story beat: Tuktuk wipes the okra and shells peas, stays seated far from the fire and the boiling water; no knife in a child's hand. Hacks (none used before; checked the used table and the daily jobs of 11-20 Dec; the 17 Dec coriander-paper, 18 Dec ginger-garlic cubes, 19 Dec paneer and 20 Dec salty dal are different): 1 TECHNIQUE (the one familiar warm-up, first): dry the okra completely, then cut; why: cutting releases mucilage and moisture makes it spread; saves: a slimy sabzi; PARTIALLY VERIFIED (search results 21 Dec 2026: NPR 'Okra: Love The Veggie, Lose The Slime', Tasting Table, MyFoodStory, ScienceABC; evidence is cooking-site and chef advice, not controlled studies). 2 RESCUE: oily curry, switch the flame off, rest about 5 minutes, skim the oil with a spoon (hot skim; chilling also works); why: oil is lighter than water and rises; saves: a heavy, greasy dish; PARTIALLY VERIFIED (search results: Onmanorama 13 Dec 2024, Sunday Tribune/IOL 2023, a cooking.stackexchange thread; the 5-minute figure is a practical estimate, so the line only says about five minutes). 3 SAVING: thick curd tied in a clean thin cloth and hung in the fridge 2-4 hours; why: whey drips out so the curd thickens; saves: buying thick curd, and the whey goes into atta dough; PARTIALLY VERIFIED (search results: Veg Recipes of India, Indian Healthy Recipes, Tarla Dalal; times vary 2 to 6 hours, sources warn to start with thick, fresh curd). 4 PREVENTION: whisk curd, temper it with a little hot gravy, add on low flame; why: high heat tightens curd proteins and it splits; saves: a curdled gravy; PARTIALLY VERIFIED (search results: NZ Herald 'Ask Peter: yoghurt', NPR dahi aloo recipe and 'Cooking With Yogurt'; full-fat curd helps). 5 STORAGE: blanch shelled peas about 2 minutes in boiling water, cool in cold water, freeze; why: heat stops the enzymes that fade colour and flavour; saves: winter peas for the months ahead; PARTIALLY VERIFIED (search results: University extension pages Illinois, Wisconsin, Clemson, USask and the Wikipedia page 'Blanching (cooking)' in the results; 1.5-2.5 minutes in the extension table). Kinds: technique, rescue, saving, prevention, storage; one rescue. Commonness: hack 1 is familiar (placed first), 2-5 are rescues and reasons not in the top Hindi results as a set. Title checked with python -m shorts.titles check against titles.txt (vidIQ channel Shorts list 21 Dec 2026) and the repo records. Channel check 21 Dec 2026: 48 subscribers, Shorts 1,693 views 28 d, 40.6% viewed. Learning applied: promise-first opening (a question in the first words), one rescue hack, hacks the viewer can see. Gap: top Hindi hacks Shorts are problem-first with a ? in the title. Growth: Hindi hacks Shorts are the only series that holds 40%+ viewers. Viral: viral digest NOT AVAILABLE today (token expired); question title with the autocomplete phrase 'bhindi chipchipi ho jaye to kya karen' (score 16.5)."
+}
