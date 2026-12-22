@@ -55,3 +55,7 @@ Two long Hindi documentaries a week on StorySutra (channel key `storybook`), abo
    - Read `video_id` and `release` from the log. If the thumbnail is refused, verify the channel and run `docfilm.yml` with `thumbnail_for`.
    - If the upload hits `quotaExceeded`, dispatch `docfilm.yml` again the next day.
 7. **Finish.** `python3 -m shorts.cleanup --outputs`, delete scratch MP4s, then `git reflog expire --expire=now --all && git prune --expire=now`. Summarize: topic, title, link, release (IST), hook and insight, sources with statuses, thumbnail, QA, anything skipped.
+
+
+## Editor pass (owner, 22 Dec 2026)
+Every script also goes through the Hindi documentary editor pass in `strategy/hindi-doc-editor-prompt.md` (plain Hindi, 20-second hook, labelled facts, no invented events) before the film is built.
