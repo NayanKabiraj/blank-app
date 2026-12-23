@@ -1,1163 +1,1273 @@
 {
- "generated": "2026-12-22T00:13:40+00:00",
+ "generated": "2026-12-23T00:12:04+00:00",
  "queries": {
-  "aloor dom recipe bangla": {
+  "dal tadka kaise lagaye": {
    "suggest": [
     {
-     "phrase": "aloo dum recipe bengali",
-     "score": 17.58
+     "phrase": "dal tadka kaise banate he",
+     "score": 7.88
     },
     {
-     "phrase": "alur dom er recipe in bengali",
-     "score": 16.67
+     "phrase": "dal tadka kaise banaen",
+     "score": 4.36
     },
     {
-     "phrase": "aloor dum recipe",
-     "score": 4.7
+     "phrase": "dal tadka kaise banaye",
+     "score": 3.13
     },
     {
-     "phrase": "alur dom er recipe",
-     "score": 2.87
+     "phrase": "dal me tadka kaise lagaye",
+     "score": 1.5
     },
     {
-     "phrase": "alur recipe bengali",
-     "score": 2.78
+     "phrase": "dal dhokli me tadka kaise lagaye",
+     "score": 1.5
     },
     {
-     "phrase": "alur dom ranna bengali",
+     "phrase": "dal me hing ka tadka kaise lagaye",
+     "score": 1.44
+    },
+    {
+     "phrase": "dal gosht me tadka kaise lagaye",
+     "score": 1.39
+    },
+    {
+     "phrase": "dal me best tadka kaise lagaye",
+     "score": 1.32
+    },
+    {
+     "phrase": "dal me upar se tadka kaise lagaye",
+     "score": 1.27
+    },
+    {
+     "phrase": "dal ko tadka kaise lagaye",
+     "score": 1.25
+    },
+    {
+     "phrase": "dal me pyaj ka tadka kaise lagaye",
+     "score": 1.2
+    },
+    {
+     "phrase": "arhar dal me tadka kaise lagaye",
+     "score": 1.14
+    },
+    {
+     "phrase": "chana dal me tadka kaise lagaye",
+     "score": 1.1
+    },
+    {
+     "phrase": "dal tadka kaise banate hain",
+     "score": 1.01
+    },
+    {
+     "phrase": "fiki dal me tadka kaise lagaye",
+     "score": 1.0
+    },
+    {
+     "phrase": "lauki ki dal me tadka kaise lagaye",
+     "score": 1.0
+    },
+    {
+     "phrase": "dal me normal tadka kaise lagaye",
+     "score": 1.0
+    },
+    {
+     "phrase": "dal tadka me tadka kaise lagaye",
+     "score": 1.0
+    },
+    {
+     "phrase": "dal m tadka kaise lagaye",
+     "score": 0.83
+    },
+    {
+     "phrase": "dal m hing ka tadka kaise lagaye",
+     "score": 0.75
+    },
+    {
+     "phrase": "dal ka tadka kaise lagaye",
      "score": 0.7
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 387,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 74,
-    "recurring_words": [
-     "recipe",
-     "aloor",
-     "bengali",
-     "alur",
-     "aloo'r",
-     "aloo",
-     "atanur",
-     "rannaghar",
-     "bangla"
-    ],
-    "common_tags": [
-     "আলুর দম",
-     "আলুর দম রেসিপি",
-     "dum aloo",
-     "niramish aloo dum recipe in bengali",
-     "aloo dum",
-     "aloo dum recipe",
-     "আমিষ আলুর দম",
-     "বিয়েবাড়ির স্পেশাল আলুর দম"
-    ],
-    "outliers": [
-     {
-      "title": "শীতের নতুন ছোট আলুর দম | রুটি ,লুচি, পোলাওয়ের সাথে খাবার জন্য আলুর দম |Aloo'r Dom | Dum Aloo Recipe",
-      "channel": "Bong mom india",
-      "views": 3060598,
-      "subs": 191000,
-      "ratio": 16.0,
-      "age_days": 1488,
-      "seconds": 476,
-      "tags": [
-       "ছোট আলু দিয়ে কষা আলুর দম রেসিপি",
-       "আমিষ আলুর দম",
-       "বিয়েবাড়ির স্পেশাল আলুর দম",
-       "Perfect Bengali Aloo'r Dom Recipe",
-       "Bengali Style alur Dum",
-       "#BONGMOMINDIA #ALOODUM #BENGALIDUMALOO"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "নিরামিষ আলুর দম রেসিপি | Niramish aloor dum recipe bengali | Niramish alur recipe in bangla",
-      "channel": "Atanur Rannaghar",
-      "views": 4542681,
-      "subs": 3970000,
-      "ratio": 1.1,
-      "age_days": 1536,
-      "seconds": 339,
-      "tags": [
-       "Niramish aloo dum recipe in bengali",
-       "আলুর দম",
-       "আলুর দম রেসিপি",
-       "aloo dum",
-       "aloo dum recipe",
-       "dum aloo"
-      ]
-     },
-     {
-      "title": "শীতের নতুন ছোট আলুর দম | রুটি ,লুচি, পোলাওয়ের সাথে খাবার জন্য আলুর দম |Aloo'r Dom | Dum Aloo Recipe",
-      "channel": "Bong mom india",
-      "views": 3060598,
-      "subs": 191000,
-      "ratio": 16.0,
-      "age_days": 1488,
-      "seconds": 476,
-      "tags": [
-       "ছোট আলু দিয়ে কষা আলুর দম রেসিপি",
-       "আমিষ আলুর দম",
-       "বিয়েবাড়ির স্পেশাল আলুর দম",
-       "Perfect Bengali Aloo'r Dom Recipe",
-       "Bengali Style alur Dum",
-       "#BONGMOMINDIA #ALOODUM #BENGALIDUMALOO"
-      ]
-     },
-     {
-      "title": "Bengali Aloo'r Dum—winter-special recipe with new potatoes and peas",
-      "channel": "Bong Eats",
-      "views": 2424998,
-      "subs": 1660000,
-      "ratio": 1.5,
-      "age_days": 1796,
-      "seconds": 296,
-      "tags": []
-     },
-     {
-      "title": "শীতের নতুন ছোট আলুর দম সাথে লুচির রেসিপি | Bengali Aloo'r Dum recipe | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 1957286,
-      "subs": 3970000,
-      "ratio": 0.5,
-      "age_days": 1074,
-      "seconds": 606,
-      "tags": [
-       "আমিষ আলুর দম",
-       "বিয়েবাড়ির স্পেশাল আলুর দম",
-       "perfect bengali aloor dom recipe",
-       "bengali style alur dum",
-       "choto aloor dom ki bhabe banay",
-       "perfect aloor dom recipe"
-      ]
-     },
-     {
-      "title": "আলুর দম রেসিপি হাতে ১০ মিনিট থাকলেই বানিয়েনিন | Easy Aloo Dum Recipe Bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 1776895,
-      "subs": 3970000,
-      "ratio": 0.4,
-      "age_days": 826,
-      "seconds": 426,
-      "tags": [
-       "niramish aloo dum recipe in bengali",
-       "আলুর দম",
-       "আলুর দম রেসিপি",
-       "aloo dum",
-       "aloo dum recipe",
-       "dum aloo"
-      ]
-     }
-    ]
-   }
-  },
-  "aloor dom with luchi": {
-   "suggest": [
-    {
-     "phrase": "alur dom er recipe in bengali",
-     "score": 9.67
     },
     {
-     "phrase": "alur dom er recipe",
-     "score": 1.17
+     "phrase": "dal ki sabji me tadka kaise lagaye",
+     "score": 0.67
+    },
+    {
+     "phrase": "arhar ki dal me tadka kaise lagaye",
+     "score": 0.64
+    },
+    {
+     "phrase": "chane ki dal me tadka kaise lagaye",
+     "score": 0.6
+    },
+    {
+     "phrase": "bachi hui dal me tadka kaise lagaye",
+     "score": 0.58
+    },
+    {
+     "phrase": "basi dal me tadka kaise lagaye",
+     "score": 0.5
+    },
+    {
+     "phrase": "dal me dubara tadka kaise lagaye",
+     "score": 0.5
+    },
+    {
+     "phrase": "lal masoor dal me tadka kaise lagaye",
+     "score": 0.5
+    },
+    {
+     "phrase": "dal pithi me tadka kaise lagaye",
+     "score": 0.5
+    },
+    {
+     "phrase": "toor dal me tadka kaise lagaye",
+     "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 438,
-    "share_shorts": 0.0,
+    "median_seconds": 356,
+    "share_shorts": 0.07,
     "share_questions": 0.0,
-    "median_title_chars": 79,
+    "median_title_chars": 98,
     "recurring_words": [
-     "luchi",
+     "tadka",
      "recipe",
-     "bengali",
-     "aloo",
-     "alur",
-     "aloor",
-     "with",
-     "niramish"
+     "style",
+     "dhaba",
+     "chef",
+     "easy",
+     "chana",
+     "moong"
     ],
     "common_tags": [
-     "dum aloo",
-     "আলুর দম রেসিপি",
-     "আলুর দম",
-     "aloo dum",
-     "aloo dum recipe",
-     "niramish aloo dum recipe in bengali"
+     "dal tadka",
+     "dal tadka recipe",
+     "dal fry recipe",
+     "dal fry",
+     "dal",
+     "ढाबे वाली दाल फ्राय",
+     "dal tadka recipe in hindi",
+     "how to make dal tadka"
     ],
     "outliers": [
      {
-      "title": "बंगाली लुची आलू दम बनाने की विधि | Dum aloo Bengali recipe | Bengali Khasta luchi recipe",
-      "channel": "Munmuncookbook ",
-      "views": 123165,
-      "subs": 2920,
-      "ratio": 42.2,
-      "age_days": 2586,
-      "seconds": 596,
+      "title": "होटल जैसी दाल फ्राई तड़का -Dal Tadka Punjabi Style | Authentic Dal Fry Restaurant Style |Tadka Dal",
+      "channel": "Shaluzlovebook Kitchen. ",
+      "views": 36035936,
+      "subs": 3710000,
+      "ratio": 9.7,
+      "age_days": 3275,
+      "seconds": 398,
       "tags": [
-       "dum aloo",
-       "luchi aloo dum",
-       "dum aloo recipe",
-       "kashmiri dum aloo",
-       "bengali",
-       "dum aloo ki recipe"
+       "Dhaba style dal fry recipe",
+       "Dal tadka recipe",
+       "ढाबा स्टाइल दाल फ्राई रेसिपी",
+       "ढाबे वाली दाल फ्राय",
+       "style dal tadka in Hindi",
+       "ढाबा स्टाइल में दाल फ्राई बनाने की विधि"
       ]
      },
      {
-      "title": "নরম তুলতুলে ফুলকো লুচি ও দারুণ মজার আলুর দম রেসিপি এক সাথে | Lucci Alur Dom Ranna Bengali",
-      "channel": "Ranna Banna BD",
-      "views": 3779895,
-      "subs": 734000,
-      "ratio": 5.1,
-      "age_days": 2481,
-      "seconds": 443,
+      "title": "दाल मे तड़का लगाने का बिल्कुल सही तरीका दाल कोई भी हो अगर तड़का इस तरीके से लगाएँगे तो Tasty बनेगी",
+      "channel": "Indu Recipe",
+      "views": 288125,
+      "subs": 64600,
+      "ratio": 4.5,
+      "age_days": 2756,
+      "seconds": 288,
       "tags": [
-       "নরম ফুলকো লুচি",
-       "Soft And Fluffy Luchi",
-       "luchi Recipe Video",
-       "soft Luchi",
-       "phulko Luchi Recipe",
-       "norom Luchi"
+       "Dal fry",
+       "Dal tadka",
+       "Dal fry recipe",
+       "Dal me tadka lagane ka sahi tarika"
       ]
      },
      {
-      "title": "DUM ALOO - Spicy Potato Curry With Luchi - Aloor Dom",
-      "channel": "Milis Vlog",
-      "views": 51791,
-      "subs": 26400,
-      "ratio": 2.0,
-      "age_days": 5109,
-      "seconds": 409,
+      "title": "होटल जैसी असली दाल फ्राई बनाने का सही तरीका/Restaurant Style Dal Fry/Dal Tadka/Dal Fry/Chef Ashok",
+      "channel": "Cooking With Chef Ashok",
+      "views": 13790495,
+      "subs": 4070000,
+      "ratio": 3.4,
+      "age_days": 1303,
+      "seconds": 470,
       "tags": [
-       "Traditional",
-       "Bengali Recipes",
-       "Home",
-       "Cooking",
-       "bangla recipes",
-       "bangali cuisine"
+       "dal tadka",
+       "dal tadka recipe",
+       "restaurant style dal fry",
+       "dal fry recipe",
+       "dal tadka recipe in hindi",
+       "how to make dal tadka"
+      ]
+     },
+     {
+      "title": "Chana Dal Masala | Dhaba Style Chana Dal Tadka | Masala Chana Dal Recipe | चना दाल तड़का ढाबा स्टाइल",
+      "channel": "Ashus Delicacies",
+      "views": 5072241,
+      "subs": 2050000,
+      "ratio": 2.5,
+      "age_days": 1098,
+      "seconds": 206,
+      "tags": [
+       "how to make chana dal masala",
+       "dhaba style chana dal masala recipe",
+       "chana dal masala tadka recipe",
+       "dry chana dal masala recipe",
+       "masala chana dal recipe",
+       "chana dal fry recipe"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "নিরামিষ আলুর দম রেসিপি | Niramish aloor dum recipe bengali | Niramish alur recipe in bangla",
-      "channel": "Atanur Rannaghar",
-      "views": 4542681,
-      "subs": 3970000,
-      "ratio": 1.1,
-      "age_days": 1536,
-      "seconds": 339,
+      "title": "होटल जैसी दाल फ्राई तड़का -Dal Tadka Punjabi Style | Authentic Dal Fry Restaurant Style |Tadka Dal",
+      "channel": "Shaluzlovebook Kitchen. ",
+      "views": 36035936,
+      "subs": 3710000,
+      "ratio": 9.7,
+      "age_days": 3275,
+      "seconds": 398,
       "tags": [
-       "Niramish aloo dum recipe in bengali",
-       "আলুর দম",
-       "আলুর দম রেসিপি",
-       "aloo dum",
-       "aloo dum recipe",
-       "dum aloo"
+       "Dhaba style dal fry recipe",
+       "Dal tadka recipe",
+       "ढाबा स्टाइल दाल फ्राई रेसिपी",
+       "ढाबे वाली दाल फ्राय",
+       "style dal tadka in Hindi",
+       "ढाबा स्टाइल में दाल फ्राई बनाने की विधि"
       ]
      },
      {
-      "title": "নরম তুলতুলে ফুলকো লুচি ও দারুণ মজার আলুর দম রেসিপি এক সাথে | Lucci Alur Dom Ranna Bengali",
-      "channel": "Ranna Banna BD",
-      "views": 3779895,
-      "subs": 734000,
-      "ratio": 5.1,
-      "age_days": 2481,
-      "seconds": 443,
+      "title": "होटल जैसी असली दाल फ्राई बनाने का सही तरीका/Restaurant Style Dal Fry/Dal Tadka/Dal Fry/Chef Ashok",
+      "channel": "Cooking With Chef Ashok",
+      "views": 13790495,
+      "subs": 4070000,
+      "ratio": 3.4,
+      "age_days": 1303,
+      "seconds": 470,
       "tags": [
-       "নরম ফুলকো লুচি",
-       "Soft And Fluffy Luchi",
-       "luchi Recipe Video",
-       "soft Luchi",
-       "phulko Luchi Recipe",
-       "norom Luchi"
+       "dal tadka",
+       "dal tadka recipe",
+       "restaurant style dal fry",
+       "dal fry recipe",
+       "dal tadka recipe in hindi",
+       "how to make dal tadka"
       ]
      },
      {
-      "title": "Bengali Aloo'r Dum—winter-special recipe with new potatoes and peas",
-      "channel": "Bong Eats",
-      "views": 2424998,
-      "subs": 1660000,
-      "ratio": 1.5,
-      "age_days": 1796,
-      "seconds": 296,
-      "tags": []
-     },
-     {
-      "title": "শীতের নতুন ছোট আলুর দম সাথে লুচির রেসিপি | Bengali Aloo'r Dum recipe | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 1957286,
-      "subs": 3970000,
-      "ratio": 0.5,
-      "age_days": 1074,
-      "seconds": 606,
+      "title": "दाल तड़का ऐसे बनकर देखना दाल का ऐसा स्वाद आएगा-पेट भरेगा मन नहीं| Original Dal Tadka Recipe | Dal Fry",
+      "channel": "CookwithParul",
+      "views": 9346301,
+      "subs": 11000000,
+      "ratio": 0.8,
+      "age_days": 1467,
+      "seconds": 644,
       "tags": [
-       "আমিষ আলুর দম",
-       "বিয়েবাড়ির স্পেশাল আলুর দম",
-       "perfect bengali aloor dom recipe",
-       "bengali style alur dum",
-       "choto aloor dom ki bhabe banay",
-       "perfect aloor dom recipe"
+       "dal fry recipe",
+       "dal fry",
+       "dal fry dhaba style",
+       "dal tadka recipe",
+       "dal tadka",
+       "dal tadka dhaba style"
       ]
      },
      {
-      "title": "আলুর দম একদম নতুন ধরনের রেসিপি | Aloo Dum Recipe Bangla | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 509416,
-      "subs": 3970000,
-      "ratio": 0.1,
-      "age_days": 777,
-      "seconds": 438,
+      "title": "Dhaba Style Dal Fry | दाल फ्राई | Easy Dal Fry recipe | traditonal Dal Tadka |Chef Ranveer Brar",
+      "channel": "Chef Ranveer Brar",
+      "views": 7868498,
+      "subs": 9080000,
+      "ratio": 0.9,
+      "age_days": 2665,
+      "seconds": 485,
       "tags": [
-       "Aloo dum recipe in bengali",
-       "আলুর দম",
-       "আলুর দম রেসিপি",
-       "aloo dum",
-       "aloo dum recipe",
-       "dum aloo"
+       "Dhaba style dal fry recipe",
+       "dhaba style dal",
+       "dhaba style food",
+       "ढाबा स्टाइल दाल फ्राई रेसिपी",
+       "dal fry",
+       "dal tadka"
+      ]
+     },
+     {
+      "title": "Dhaba Style Dal Tadka Aur Jeera Rice | ढाबे जैसी दाल तड़का और जीरा राइस | Chef Sanjyot Keer",
+      "channel": "Your Food Lab",
+      "views": 7788248,
+      "subs": 7450000,
+      "ratio": 1.0,
+      "age_days": 1440,
+      "seconds": 770,
+      "tags": [
+       "Recipes",
+       "Comfort food",
+       "Street food",
+       "Indiancuisine"
       ]
      }
     ]
    }
   },
-  "jhal beshi hole ki korbo": {
+  "palak ka rang hara kaise rakhe": {
    "suggest": [
     {
-     "phrase": "torkarite jhal besi hole ki korbo",
+     "phrase": "palak ka kya kya banta hai",
+     "score": 5.0
+    },
+    {
+     "phrase": "palak ko kaise lagate hain",
+     "score": 4.0
+    },
+    {
+     "phrase": "palak ko kaise lagaen",
+     "score": 1.5
+    },
+    {
+     "phrase": "palak ki care kaise kare",
+     "score": 0.5
+    },
+    {
+     "phrase": "palak kaise banaen",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 333,
+    "share_shorts": 0.0,
+    "share_questions": 0.2,
+    "median_title_chars": 86,
+    "recurring_words": [
+     "palak",
+     "paneer",
+     "recipe",
+     "spinach",
+     "blanch",
+     "green",
+     "hindi"
+    ],
+    "common_tags": [
+     "palak paneer",
+     "palak",
+     "paneer",
+     "palak paneer recipe",
+     "blanch palak"
+    ],
+    "outliers": [
+     {
+      "title": "पालक पनीर की सब्जी को हरा हरा कैसे रखें #palak#tipandtricks#Poonamka chulha",
+      "channel": "Poonam Ka Chulha",
+      "views": 4386,
+      "subs": 518,
+      "ratio": 4.4,
+      "age_days": 1555,
+      "seconds": 108,
+      "tags": []
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Healthy Benefits of Spinach | Palak (Spinach) Banane ka Sahe Tarika | Healthy Tips | MasalaTV",
+      "channel": "Masala TV Recipes",
+      "views": 263109,
+      "subs": 1400000,
+      "ratio": 0.2,
+      "age_days": 1073,
+      "seconds": 159,
+      "tags": [
+       "masala tv recipes",
+       "masala tv",
+       "masala tv show",
+       "hum masala tv",
+       "masala recipes",
+       "masala recipe"
+      ]
+     },
+     {
+      "title": "पालक पनीर में  हरा रंग बनाए रखने का सीक्रेट तरीका | Restaurant\"s Secret For Greenish Palak Paneer",
+      "channel": "The last bite official",
+      "views": 36137,
+      "subs": 59300,
+      "ratio": 0.6,
+      "age_days": 2471,
+      "seconds": 326,
+      "tags": [
+       "palak paneer",
+       "paneer",
+       "palak",
+       "how to make palak paneer",
+       "palak paneer kaise banaye",
+       "palak paneer recipe"
+      ]
+     },
+     {
+      "title": "Blanch Palak I How to Blanch Palak I How to store PALAk for long time I Spinch Blanch",
+      "channel": "Food Logix ",
+      "views": 9866,
+      "subs": 7240,
+      "ratio": 1.4,
+      "age_days": 2164,
+      "seconds": 333,
+      "tags": [
+       "blanch palak",
+       "How to Blanch Palak",
+       "How to store PALAk for long time",
+       "perfect way to blanch palak",
+       "palak blanching",
+       "how to store fresh palak"
+      ]
+     },
+     {
+      "title": "पालक पनीर की सब्जी को हरा हरा कैसे रखें #palak#tipandtricks#Poonamka chulha",
+      "channel": "Poonam Ka Chulha",
+      "views": 4386,
+      "subs": 518,
+      "ratio": 4.4,
+      "age_days": 1555,
+      "seconds": 108,
+      "tags": []
+     },
+     {
+      "title": "पालक उबालने का सही तरीका, How to blanch palak",
+      "channel": "Kahani Kitchen Ki",
+      "views": 2162,
+      "subs": 3700,
+      "ratio": 0.6,
+      "age_days": 1773,
+      "seconds": 101,
+      "tags": [
+       "blanch palak",
+       "palak voil karne ka tarika",
+       "palak recipe",
+       "recipe palak",
+       "palak kese uvalen"
+      ]
+     }
+    ]
+   }
+  },
+  "bacha hua chawal fridge me kaise rakhe": {
+   "suggest": [
+    {
+     "phrase": "bacha hua chawal ko kaise fry karen",
+     "score": 21.0
+    },
+    {
+     "phrase": "rat ka bacha hua chawal recipe",
      "score": 3.0
     },
     {
-     "phrase": "gorur mangsho jhal beshi hole ki korbo",
-     "score": 2.0
+     "phrase": "bacha hua chawal ko kaise bhune",
+     "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 185,
-    "share_shorts": 0.07,
-    "share_questions": 0.2,
-    "median_title_chars": 83,
+    "median_seconds": 354,
+    "share_shorts": 0.0,
+    "share_questions": 0.33,
+    "median_title_chars": 90,
     "recurring_words": [
-     "tips",
-     "jhal",
-     "komanor",
-     "upay",
-     "kitchen"
+     "fridge",
+     "rice",
+     "leftover",
+     "food",
+     "fried",
+     "recipe"
     ],
     "common_tags": [
-     "cooking tips",
-     "দুধ"
+     "hindi news",
+     "leftover rice"
     ],
     "outliers": [
      {
-      "title": "রান্নায় নুন ঝাল হলুদ বেশি হলে কি করবেন||10 টা অবাক করা সহজ কিচেন টিপস|| 10 easy kitchen tips",
-      "channel": "Monalisaa Lifestyle ",
-      "views": 223432,
-      "subs": 6650,
-      "ratio": 33.6,
-      "age_days": 1183,
-      "seconds": 562,
+      "title": "बचे हुए चावल के राइस इडली - लेफ्टओवर राइस इडली | leftover rice idli in hindi | पके हुए चावल की इडली",
+      "channel": "Hebbars Kitchen Hindi",
+      "views": 919737,
+      "subs": 164000,
+      "ratio": 5.6,
+      "age_days": 1991,
+      "seconds": 345,
       "tags": [
-       "নুন বেশি তরকারি তে",
-       "কি উপায় তরকারি তে নুন হলুদ ঝাল বেশি হলে",
-       "solution of to much salt mirchi holud",
-       "10kitchen টিপস্",
-       "10 easy kitchen tips",
-       "10টা কিচেন টিপস্"
-      ]
-     },
-     {
-      "title": "রান্নায় আদা বেশি হলে করণীয়।।@recipesandblogsbytomachowd6224",
-      "channel": "Recipes by Toma",
-      "views": 57849,
-      "subs": 1880,
-      "ratio": 30.8,
-      "age_days": 1330,
-      "seconds": 34,
-      "tags": [
-       "kitchen tips",
-       "rannar tips"
-      ]
-     },
-     {
-      "title": "খিচুড়ির লবণ, হলুদ, ঝাল বেশি হলে ঠিক করে নেয়ার সবথেকে নির্ভরযোগ্য পদ্ধতি",
-      "channel": "Pearl's family ",
-      "views": 14924,
-      "subs": 54,
-      "ratio": 14.9,
-      "age_days": 1037,
-      "seconds": 228,
-      "tags": []
-     },
-     {
-      "title": "রান্নায় অতিরিক্ত ঝাল হয়ে গেলে কমানোর সহজ উপায় | rannay jhal komanor upay | bengali home cook",
-      "channel": "Bengali home cook ",
-      "views": 59514,
-      "subs": 4060,
-      "ratio": 14.7,
-      "age_days": 768,
-      "seconds": 142,
-      "tags": [
-       "রান্নার অতিরিক্ত ঝাল কমানোর সহজ ঘরোয়া উপায়",
-       "Bengali home cook",
-       "Bengali cooking",
-       "bangla ranna banna video",
-       "bangla recipes",
-       "cooking tips and tricks"
-      ]
-     },
-     {
-      "title": "ঝাল লাগলে ম্যাজিকের মতো কাজ করে এই চেনা খাবার | jhal lagle ki korbn?",
-      "channel": "Scientific Partner",
-      "views": 21874,
-      "subs": 4260,
-      "ratio": 5.1,
-      "age_days": 2059,
-      "seconds": 213,
-      "tags": [
-       "jhal",
-       "ঝাল",
-       "পানি",
-       "দুধ",
-       "ঝাল লাগলে কী খাব"
-      ]
-     },
-     {
-      "title": "রান্নায় অতিরিক্ত ঝাল কমানোর সহজ উপায় How to reduce spicy from curry || Bangla cooking tips",
-      "channel": "Raiha Raisa Vlog ",
-      "views": 44313,
-      "subs": 16500,
-      "ratio": 2.7,
-      "age_days": 1818,
-      "seconds": 185,
-      "tags": [
-       "রান্নায় অতিরিক্ত ঝাল কমানোর সহজ উপায়",
-       "ঝাল কমানোর সহজ উপায়",
-       "How to reduce spicy from curry",
-       "রান্নায় অতিরিক্ত ঝাল",
-       "cooking tips",
-       "রান্না টিপস"
+       "Leftovers rice idli",
+       "left over rice idli",
+       "left over rice idli recipe",
+       "left over rice recipes",
+       "leftover rice",
+       "leftover rice ideas"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "তরকারীতে অতিরিক্ত  ঝাল হয়ে গেলে তা কমানোর কিছু পদ্ধতি  | torkari te jhal komanor upay । of sour",
-      "channel": "Manha Recipes",
-      "views": 262456,
-      "subs": 831000,
-      "ratio": 0.3,
-      "age_days": 3428,
-      "seconds": 135,
-      "tags": [
-       "recipes",
-       "cooking",
-       "manha recipes",
-       "bangladeshi cookin tips",
-       "cooking tips",
-       "ranna recipes"
-      ]
-     },
-     {
-      "title": "রান্নায় নুন ঝাল হলুদ বেশি হলে কি করবেন||10 টা অবাক করা সহজ কিচেন টিপস|| 10 easy kitchen tips",
-      "channel": "Monalisaa Lifestyle ",
-      "views": 223432,
-      "subs": 6650,
-      "ratio": 33.6,
-      "age_days": 1183,
-      "seconds": 562,
-      "tags": [
-       "নুন বেশি তরকারি তে",
-       "কি উপায় তরকারি তে নুন হলুদ ঝাল বেশি হলে",
-       "solution of to much salt mirchi holud",
-       "10kitchen টিপস্",
-       "10 easy kitchen tips",
-       "10টা কিচেন টিপস্"
-      ]
-     },
-     {
-      "title": "রান্নায় অতিরিক্ত ঝাল কমানোর সহজ ঘরোয়া উপায় | easy cooking tips in bengali | b2utips",
-      "channel": "B2U Tips",
-      "views": 213439,
-      "subs": 257000,
-      "ratio": 0.8,
-      "age_days": 2703,
-      "seconds": 233,
-      "tags": [
-       "রান্নায় অতিরিক্ত ঝাল কমানোর সহজ ঘরোয়া উপায়",
-       "easy cooking tips in bengali",
-       "b2u tips",
-       "cooking tips",
-       "রান্না বান্না",
-       "ranna banna"
-      ]
-     },
-     {
-      "title": "রান্নায় নুন ঝাল বা হলুদ বেশি হয়ে গেলে আর চিন্তা নেই - খুব সহজেই ঠিক করে নাও || Kitchen Tips",
-      "channel": "Rondhon Porichoy",
-      "views": 115593,
-      "subs": 1060000,
+      "title": "जब खाना हो KFC और Burger King वाला नाश्ता - तब सिर्फ 5 min में मजेदार नाश्ता जरूर बनाना | Snacks",
+      "channel": "Masala Kitchen",
+      "views": 1330667,
+      "subs": 8960000,
       "ratio": 0.1,
-      "age_days": 1499,
+      "age_days": 1583,
+      "seconds": 588,
+      "tags": [
+       "rice snacks",
+       "bache chawal ka nashta",
+       "kfc veg strips",
+       "vegetable cutlet",
+       "masala kitchen recipe",
+       "bread cutlet"
+      ]
+     },
+     {
+      "title": "वेज फ्राइड राइस, जो मिनटों में बने । Mixed Veg Fried Rice | Restaurant Style Veg Fried Rice Recipe",
+      "channel": "NishaMadhulika",
+      "views": 1301842,
+      "subs": 15200000,
+      "ratio": 0.1,
+      "age_days": 2093,
       "seconds": 362,
       "tags": [
-       "easy kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips",
-       "smart kitchen tips",
-       "useful kitchen tips",
-       "important kitchen tips"
+       "best chinese fried rice recipe",
+       "Chinese fried reice recipe",
+       "chinese fried rice indian",
+       "chinese fried rice restaurant style",
+       "chinese recipes",
+       "chinese special fried rice"
       ]
      },
      {
-      "title": "JINIA's Tuki Taki # 261 | মাংসের ঝোলে নুন বা ঝাল বেশী হয়ে গেলে কি করবেন? |  2 mni. Solution",
-      "channel": "BENGAL FUSION",
-      "views": 99726,
-      "subs": 2020000,
-      "ratio": 0.0,
-      "age_days": 2909,
-      "seconds": 144,
+      "title": "बचे हुए चावल और 2 चम्मच तेल से बनाये झटपट और आसान डोसा | LeftOver Rice Dosa Healthy Breakfast",
+      "channel": "bharatzkitchen HINDI",
+      "views": 1213317,
+      "subs": 15000000,
+      "ratio": 0.1,
+      "age_days": 950,
+      "seconds": 401,
       "tags": [
-       "Home Remedies",
-       "Easy Solutions",
-       "Homemade Solution",
-       "Easy Tips",
-       "Cooking Tips"
+       "masala dosa",
+       "aloo masala dosa recipe",
+       "dosa recipe",
+       "cookingshooking hindi",
+       "crispy dosa recipe in hindi",
+       "dosa batter kaise banaye"
+      ]
+     },
+     {
+      "title": "बचे हुए चावल के राइस इडली - लेफ्टओवर राइस इडली | leftover rice idli in hindi | पके हुए चावल की इडली",
+      "channel": "Hebbars Kitchen Hindi",
+      "views": 919737,
+      "subs": 164000,
+      "ratio": 5.6,
+      "age_days": 1991,
+      "seconds": 345,
+      "tags": [
+       "Leftovers rice idli",
+       "left over rice idli",
+       "left over rice idli recipe",
+       "left over rice recipes",
+       "leftover rice",
+       "leftover rice ideas"
+      ]
+     },
+     {
+      "title": "बचे हुए चावल से ऐसी मलाईदार खीर बनाएंगे तो सारे पुराने तरीके भूल जायेंगे | Rice Kheer Recipe",
+      "channel": "Masala Kitchen",
+      "views": 811414,
+      "subs": 8960000,
+      "ratio": 0.1,
+      "age_days": 1563,
+      "seconds": 365,
+      "tags": [
+       "chawal ki kheer",
+       "rice kheer",
+       "malai kheer",
+       "pudding recipe",
+       "rice dessert",
+       "basundi recipe"
       ]
      }
     ]
    }
   },
-  "rajma kivabe sheddho korbo": {
+  "aloo hara kyu ho jata hai": {
+   "suggest": [],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 420,
+    "share_shorts": 0.0,
+    "share_questions": 0.13,
+    "median_title_chars": 95,
+    "recurring_words": [
+     "aloo",
+     "paratha",
+     "potato",
+     "sabzi",
+     "recipe",
+     "aaloo"
+    ],
+    "common_tags": [
+     "hindi rhymes",
+     "aloo paratha recipe",
+     "aloo paratha",
+     "aloo ka paratha"
+    ],
+    "outliers": [
+     {
+      "title": "जिस Car को सबने कबाड़ समझा, उसी को Garib Mechanic Aloo ने क्यों खरीदा? 🔥 | Vegetable Story",
+      "channel": "Sabji Ki Duniya Pawan",
+      "views": 2482056,
+      "subs": 92600,
+      "ratio": 26.8,
+      "age_days": 93,
+      "seconds": 1312,
+      "tags": [
+       "vegetable story",
+       "aloo story",
+       "emotional vegetable story",
+       "inspirational story",
+       "storytelling",
+       "garib aloo"
+      ]
+     },
+     {
+      "title": "The second wife became pregnant; her husband attacked her with a pickaxe. The first wife and Ali...",
+      "channel": "@ Reza Original ",
+      "views": 37338,
+      "subs": 2750,
+      "ratio": 13.6,
+      "age_days": 1,
+      "seconds": 3747,
+      "tags": []
+     },
+     {
+      "title": "Aloo Ko Nahi Pasand Hai School | Hindi Rhymes for Children | Infobells",
+      "channel": "Infobells - Hindi",
+      "views": 303793867,
+      "subs": 72900000,
+      "ratio": 4.2,
+      "age_days": 1782,
+      "seconds": 100,
+      "tags": [
+       "Hindi Rhymes for Children",
+       "Hindi Rhymes",
+       "Hindi Rhymes for Kids",
+       "Kids Hindi Rhymes",
+       "Hindi Rhymes Collection",
+       "Rhymes in Hindi"
+      ]
+     },
+     {
+      "title": "इस सीक्रेट को जान कर आपके आलू के पराठे कभी नहीं फटेंगे | Perfect Aloo Paratha No fail Paratha",
+      "channel": "bharatzkitchen HINDI",
+      "views": 38258471,
+      "subs": 15000000,
+      "ratio": 2.6,
+      "age_days": 2959,
+      "seconds": 601,
+      "tags": [
+       "आलू पराठा बनाने के 3 आसान तरीके",
+       "झटपट बनने वाला आलू पराठा",
+       "potato stuffed paratha recipe",
+       "aloo paratha recipe",
+       "aloo paratha",
+       "aloo ka paratha"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Aloo Ko Nahi Pasand Hai School | Hindi Rhymes for Children | Infobells",
+      "channel": "Infobells - Hindi",
+      "views": 303793867,
+      "subs": 72900000,
+      "ratio": 4.2,
+      "age_days": 1782,
+      "seconds": 100,
+      "tags": [
+       "Hindi Rhymes for Children",
+       "Hindi Rhymes",
+       "Hindi Rhymes for Kids",
+       "Kids Hindi Rhymes",
+       "Hindi Rhymes Collection",
+       "Rhymes in Hindi"
+      ]
+     },
+     {
+      "title": "इस सीक्रेट को जान कर आपके आलू के पराठे कभी नहीं फटेंगे | Perfect Aloo Paratha No fail Paratha",
+      "channel": "bharatzkitchen HINDI",
+      "views": 38258471,
+      "subs": 15000000,
+      "ratio": 2.6,
+      "age_days": 2959,
+      "seconds": 601,
+      "tags": [
+       "आलू पराठा बनाने के 3 आसान तरीके",
+       "झटपट बनने वाला आलू पराठा",
+       "potato stuffed paratha recipe",
+       "aloo paratha recipe",
+       "aloo paratha",
+       "aloo ka paratha"
+      ]
+     },
+     {
+      "title": "Aloo Matar Curry Recipe - Potato Peas Curry - Matar Batata Bhaji",
+      "channel": "NishaMadhulika",
+      "views": 11379917,
+      "subs": 15200000,
+      "ratio": 0.7,
+      "age_days": 3611,
+      "seconds": 315,
+      "tags": [
+       "Easy n Quick Aloo Matar",
+       "Watana Batata Bhaji",
+       "Kadai Aloo Matar Subzi",
+       "how to make aloo matar curry",
+       "aloo matar ki sabzi in hindi",
+       "aloo matar recipe"
+      ]
+     },
+     {
+      "title": "Aloo Kachaloo Horror | आलू कचालू | Popular Hindi Rhymes - Zappy Zoo",
+      "channel": "Zappy Zoo",
+      "views": 7880451,
+      "subs": 7750000,
+      "ratio": 1.0,
+      "age_days": 195,
+      "seconds": 157,
+      "tags": [
+       "balgeet",
+       "hindi rhymes",
+       "popular hindi rhymes",
+       "hindi nursery rhymes",
+       "learning videos",
+       "learning videos for kids"
+      ]
+     },
+     {
+      "title": "आलू-मेथी की सब्जी इस 1 ट्रिक से बनाऐंगे तो सब उंगलियां चाट-चाटकर खऐंगे | Perfect Aloo Methi Recipe",
+      "channel": "CookwithParul",
+      "views": 4581587,
+      "subs": 11000000,
+      "ratio": 0.4,
+      "age_days": 1463,
+      "seconds": 531,
+      "tags": [
+       "aloo methi recipe",
+       "aloo methi ki sabji",
+       "aloo methi",
+       "aloo methi ki sabji kaise banti hai",
+       "methi aloo ki sabji",
+       "methi aloo recipe"
+      ]
+     }
+    ]
+   }
+  },
+  "hari mirch katne ke baad aankh me jalan": {
    "suggest": [
     {
-     "phrase": "rajma recipe",
-     "score": 16.73
+     "phrase": "mirch katne se hath me jalan",
+     "score": 16.0
     },
     {
-     "phrase": "rajma chawal recipe",
-     "score": 2.68
+     "phrase": "hari mirch katne se hath me jalan",
+     "score": 5.33
     },
     {
-     "phrase": "rajma",
+     "phrase": "hari mirch katne par hath mein jalan ho to kya karen",
+     "score": 4.0
+    },
+    {
+     "phrase": "hatho me mirch ki jalan ka ilaj",
+     "score": 0.75
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 158,
+    "share_shorts": 0.0,
+    "share_questions": 0.33,
+    "median_title_chars": 86,
+    "recurring_words": [
+     "chili",
+     "burn",
+     "chilli"
+    ],
+    "common_tags": [
+     "eye care",
+     "glaucoma"
+    ],
+    "outliers": [
+     {
+      "title": "आँखों में जलन और चुभन ? | Dry Eyes : क्या है, लक्षण, और इलाज ? | Dr. Tushar Grover",
+      "channel": "Vision Eye Centre",
+      "views": 712690,
+      "subs": 14900,
+      "ratio": 47.8,
+      "age_days": 910,
+      "seconds": 158,
+      "tags": [
+       "आंखों की जलन",
+       "Dry Eyes का इलाज",
+       "Vision Eye Centre",
+       "आंखों की चुभन",
+       "आंसू की कमी",
+       "Eye Care"
+      ]
+     },
+     {
+      "title": "आंखों के ऑपरेशन के बाद हमें क्या-क्या सावधानियां बरतनी चाहिए? Eye care after surgery | SBEH | Raipur",
+      "channel": "Sai Baba Eye Hospital",
+      "views": 404474,
+      "subs": 8950,
+      "ratio": 45.2,
+      "age_days": 1808,
+      "seconds": 282,
+      "tags": [
+       "SaiBaba Eye Hospital",
+       "Chhattisgarh",
+       "Eye Care",
+       "Eye Care Tips",
+       "Glaucoma",
+       "motiyabind operation"
+      ]
+     },
+     {
+      "title": "मिर्च से हाथों में होने वाली जलन को चुटकी में दूर करे- Get Rid Of Chili Burn - Tuber Tip",
+      "channel": "Tuber Tip",
+      "views": 996655,
+      "subs": 81000,
+      "ratio": 12.3,
+      "age_days": 3512,
+      "seconds": 79,
+      "tags": [
+       "Hathoon say mirch ki jalan khtam karny kay liya",
+       "mirch",
+       "jalan",
+       "Hathoon say mirch",
+       "jalan khtam karny kay liya",
+       "Hathoon say mirch ki jalan"
+      ]
+     },
+     {
+      "title": "मिर्च से हाथों में होने वाली जलन को चुटकी में दूर करे | Get Rid Of Chili Burn | CK Kitchen Corner",
+      "channel": "CK Noor Vlogs",
+      "views": 719395,
+      "subs": 205000,
+      "ratio": 3.5,
+      "age_days": 2001,
+      "seconds": 150,
+      "tags": [
+       "CK Kitchen Corner",
+       "Indian Recipes",
+       "Food",
+       "Rasoi",
+       "Quick Recipes",
+       "Easy Recipes"
+      ]
+     },
+     {
+      "title": "क्या आँख में चुभन, जलन और पानी आना मोतियाबिंद सर्जरी के बाद हो रहा है ? यह video देखिये.",
+      "channel": "Dr Sumeet Agrawal's 'EyeHealthForYou'",
+      "views": 283323,
+      "subs": 122000,
+      "ratio": 2.3,
+      "age_days": 1254,
+      "seconds": 224,
+      "tags": [
+       "improve eyesight",
+       "retina",
+       "eye doctor",
+       "eye hospital",
+       "cataract",
+       "glaucoma"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Black Pepper For Eyes: आंखों के लिए काफी फायदेमंद है काली मिर्च का सेवन | Health Tips",
+      "channel": "India.com",
+      "views": 1364850,
+      "subs": 1540000,
+      "ratio": 0.9,
+      "age_days": 1185,
+      "seconds": 84,
+      "tags": [
+       "black pepper",
+       "black pepper benefits",
+       "black pepper for digestion",
+       "benefits of black pepper",
+       "black pepper health benefits",
+       "health benefits of black pepper"
+      ]
+     },
+     {
+      "title": "मिर्च से हाथों में होने वाली जलन को चुटकी में दूर करे- Get Rid Of Chili Burn - Tuber Tip",
+      "channel": "Tuber Tip",
+      "views": 996655,
+      "subs": 81000,
+      "ratio": 12.3,
+      "age_days": 3512,
+      "seconds": 79,
+      "tags": [
+       "Hathoon say mirch ki jalan khtam karny kay liya",
+       "mirch",
+       "jalan",
+       "Hathoon say mirch",
+       "jalan khtam karny kay liya",
+       "Hathoon say mirch ki jalan"
+      ]
+     },
+     {
+      "title": "मिर्च से हाथों में होने वाली जलन को चुटकी में दूर करे | Get Rid Of Chili Burn | CK Kitchen Corner",
+      "channel": "CK Noor Vlogs",
+      "views": 719395,
+      "subs": 205000,
+      "ratio": 3.5,
+      "age_days": 2001,
+      "seconds": 150,
+      "tags": [
+       "CK Kitchen Corner",
+       "Indian Recipes",
+       "Food",
+       "Rasoi",
+       "Quick Recipes",
+       "Easy Recipes"
+      ]
+     },
+     {
+      "title": "आँखों में जलन और चुभन ? | Dry Eyes : क्या है, लक्षण, और इलाज ? | Dr. Tushar Grover",
+      "channel": "Vision Eye Centre",
+      "views": 712690,
+      "subs": 14900,
+      "ratio": 47.8,
+      "age_days": 910,
+      "seconds": 158,
+      "tags": [
+       "आंखों की जलन",
+       "Dry Eyes का इलाज",
+       "Vision Eye Centre",
+       "आंखों की चुभन",
+       "आंसू की कमी",
+       "Eye Care"
+      ]
+     },
+     {
+      "title": "आंखों के ऑपरेशन के बाद हमें क्या-क्या सावधानियां बरतनी चाहिए? Eye care after surgery | SBEH | Raipur",
+      "channel": "Sai Baba Eye Hospital",
+      "views": 404474,
+      "subs": 8950,
+      "ratio": 45.2,
+      "age_days": 1808,
+      "seconds": 282,
+      "tags": [
+       "SaiBaba Eye Hospital",
+       "Chhattisgarh",
+       "Eye Care",
+       "Eye Care Tips",
+       "Glaucoma",
+       "motiyabind operation"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips in hindi": {
+   "suggest": [
+    {
+     "phrase": "kitchen tips",
+     "score": 9.62
+    },
+    {
+     "phrase": "kitchen टिप्स",
+     "score": 8.96
+    },
+    {
+     "phrase": "kitchen tricks",
+     "score": 5.6
+    },
+    {
+     "phrase": "kitchen tips in hindi useful information",
+     "score": 4.5
+    },
+    {
+     "phrase": "kitchen tips and tricks in hindi",
+     "score": 2.2
+    },
+    {
+     "phrase": "kitchen deep cleaning tips in hindi",
+     "score": 1.67
+    },
+    {
+     "phrase": "kitchen cleaning tips and tricks in hindi",
+     "score": 1.48
+    },
+    {
+     "phrase": "kitchen cleaning tips in hindi",
+     "score": 1.33
+    },
+    {
+     "phrase": "kitchen tips shorts",
+     "score": 1.29
+    },
+    {
+     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "score": 1.0
+    },
+    {
+     "phrase": "kitchen tips and tricks",
+     "score": 0.87
+    },
+    {
+     "phrase": "kitchen ke tips",
+     "score": 0.75
+    },
+    {
+     "phrase": "new kitchen tips",
+     "score": 0.33
+    },
+    {
+     "phrase": "kitchen vastu tips in hindi",
      "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
-    "videos": 7,
-    "median_seconds": 354,
-    "share_shorts": 0.0,
-    "share_questions": 0.14,
-    "median_title_chars": 97,
-    "recurring_words": [
-     "recipe",
-     "rajma"
-    ],
-    "common_tags": [],
-    "outliers": [
-     {
-      "title": "পুজো স্পেশাল নিরামিষ ফুলকপির কালিয়া এইভাবে একবার বানিয়ে খেয়ে দেখো মাছ মাংস খাওয়া ভুলে যাবে ||",
-      "channel": "Monisha ranna ghor.401",
-      "views": 499024,
-      "subs": 28800,
-      "ratio": 17.3,
-      "age_days": 70,
-      "seconds": 618,
-      "tags": [
-       "fulkopi Recipe",
-       "aloo fulkopi recipe",
-       "niramish fulkopi recipe",
-       "aloo ki sabji",
-       "aloo potol recipe",
-       "aloo posto recipe"
-      ]
-     },
-     {
-      "title": "ভাজা কলাইয়ের ডাল রেসিপি (সিক্রেট মসলা সহ)/Bhaja Kolai er Dal recipe (with secret masala)",
-      "channel": "Simple Lifestyle & Cooking",
-      "views": 4799,
-      "subs": 1120,
-      "ratio": 4.3,
-      "age_days": 2073,
-      "seconds": 175,
-      "tags": [
-       "Dal recipe",
-       "veg Dal recipe",
-       "Dal tadka",
-       "bhaja kolai er Dal",
-       "biulir Dal",
-       "kolai er Dal"
-      ]
-     },
-     {
-      "title": " ফেনা ভাত রেসিপি || এভাবে বানালে স্বাদ হবে অমৃত এবং মুখে লেগে থাকবে || Fena Bhaat || Phena Bhaat ",
-      "channel": "Basanti Rannaghar",
-      "views": 28441,
-      "subs": 8820,
-      "ratio": 3.2,
-      "age_days": 310,
-      "seconds": 410,
-      "tags": [
-       "fena bhaat recipe",
-       "Bengali traditional phena bhaat recipe",
-       "phena bhaat recipe",
-       "fena bhaat recipe in Bengali style",
-       "niramish recipe basanti Rannaghar",
-       "shivratri special niramish recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "ছোলা খাওয়ার সঠিক  নিয়ম ও উপকারিতা  - Chola Kokhn Kivabe Kotota khaben - Benefits of eating chana",
-      "channel": "Lifestyle With Raj",
-      "views": 1465353,
-      "subs": 943000,
-      "ratio": 1.6,
-      "age_days": 2302,
-      "seconds": 490,
-      "tags": [
-       "bangla health tips",
-       "ছোলার উপকারিতা",
-       "কাঁচা ছোলা",
-       "healthy life & style",
-       "health tips bangla",
-       "chola kokhn khabaen"
-      ]
-     },
-     {
-      "title": "৯ মাসের বেবি কে নুডলস কখন এবং কিভাবে দিবেন? Nutritionist Aysha Siddika | Kids and Mom",
-      "channel": "Kids and Mom",
-      "views": 1327059,
-      "subs": 1320000,
-      "ratio": 1.0,
-      "age_days": 2414,
-      "seconds": 61,
-      "tags": [
-       "kids health videos",
-       "kids health tips",
-       "kids health",
-       "kids nutrition video",
-       "kids nutrition",
-       "child nutrition"
-      ]
-     },
-     {
-      "title": "Yummy Soya Chunks Curry Recipe",
-      "channel": "Banglar Rannaghor",
-      "views": 705468,
-      "subs": 1990000,
-      "ratio": 0.4,
-      "age_days": 2030,
-      "seconds": 194,
-      "tags": [
-       "recipes"
-      ]
-     },
-     {
-      "title": "পুজো স্পেশাল নিরামিষ ফুলকপির কালিয়া এইভাবে একবার বানিয়ে খেয়ে দেখো মাছ মাংস খাওয়া ভুলে যাবে ||",
-      "channel": "Monisha ranna ghor.401",
-      "views": 499024,
-      "subs": 28800,
-      "ratio": 17.3,
-      "age_days": 70,
-      "seconds": 618,
-      "tags": [
-       "fulkopi Recipe",
-       "aloo fulkopi recipe",
-       "niramish fulkopi recipe",
-       "aloo ki sabji",
-       "aloo potol recipe",
-       "aloo posto recipe"
-      ]
-     },
-     {
-      "title": " ফেনা ভাত রেসিপি || এভাবে বানালে স্বাদ হবে অমৃত এবং মুখে লেগে থাকবে || Fena Bhaat || Phena Bhaat ",
-      "channel": "Basanti Rannaghar",
-      "views": 28441,
-      "subs": 8820,
-      "ratio": 3.2,
-      "age_days": 310,
-      "seconds": 410,
-      "tags": [
-       "fena bhaat recipe",
-       "Bengali traditional phena bhaat recipe",
-       "phena bhaat recipe",
-       "fena bhaat recipe in Bengali style",
-       "niramish recipe basanti Rannaghar",
-       "shivratri special niramish recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "kitchen tips bangla": {
-   "suggest": [
-    {
-     "phrase": "kitchen tips",
-     "score": 9.58
-    },
-    {
-     "phrase": "kitchen tips and tricks bangla",
-     "score": 2.5
-    },
-    {
-     "phrase": "kitchen tips in bangla",
-     "score": 1.0
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks bangla",
-     "score": 0.5
-    },
-    {
-     "phrase": "bangla tips",
-     "score": 0.2
-    },
-    {
-     "phrase": "tips bengali",
-     "score": 0.2
-    }
-   ],
-   "outliers": {
-    "available": true,
     "videos": 15,
-    "median_seconds": 515,
+    "median_seconds": 764,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 98,
+    "median_title_chars": 96,
     "recurring_words": [
-     "tips",
      "kitchen",
-     "tricks",
-     "amazing",
-     "bengali",
-     "cooking"
-    ],
-    "common_tags": [
-     "kitchen tips",
      "tips",
-     "kitchen hacks",
-     "kitchen tips and tricks",
-     "kitchen tips bangla",
-     "কিচেন টিপস",
-     "tricks",
-     "15 kitchen tips"
-    ],
-    "outliers": [
-     {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325374,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1209,
-      "seconds": 1166,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "8 AMAZING COOKING TIPS IN BANGLA | TIPS FOR COOKING MORE DELICIOUS",
-      "channel": "Sahojiya-r sohoj Tips",
-      "views": 412499,
-      "subs": 17100,
-      "ratio": 24.1,
-      "age_days": 2030,
-      "seconds": 443,
-      "tags": [
-       "COOKING TIPS",
-       "KITCHEN TIPS",
-       "AMAZING COOKING TIPS",
-       "COOKING TIPS BANGLA",
-       "KITCHEN TIPS BANGLA",
-       "TIPS FOR MORE DELICIOUS RECIPE"
-      ]
-     },
-     {
-      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 120322,
-      "subs": 7750,
-      "ratio": 15.5,
-      "age_days": 1224,
-      "seconds": 1338,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "✨স্মার্ট গৃহিণীদের জন্য অসাধারণ ১২ টি কিচেন টিপস্ যা দেখলে আপনার উপকারে আসবেই😱Kitchen Tips & Tricks ",
-      "channel": "Faria's family vlog ",
-      "views": 61866,
-      "subs": 4210,
-      "ratio": 14.7,
-      "age_days": 219,
-      "seconds": 734,
-      "tags": []
-     },
-     {
-      "title": "🤭সংসারের খরচ বাচাতে অসাধারণ ১০ টি কিচেন টিপস ||10 Smart Kitchen Tips||Easy Kitchen Hacks.",
-      "channel": "Mukta's Daily Vlog",
-      "views": 594384,
-      "subs": 49600,
-      "ratio": 12.0,
-      "age_days": 953,
-      "seconds": 750,
-      "tags": []
-     },
-     {
-      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
-      "channel": "Raiha Raisa Vlog ",
-      "views": 196674,
-      "subs": 16500,
-      "ratio": 11.9,
-      "age_days": 1949,
-      "seconds": 490,
-      "tags": [
-       "৫০ টি কিচেন টিপস",
-       "50 clever kitchen tips",
-       "kitchen tips for the home",
-       "50 kitchen tips",
-       "new kitchen tips",
-       "কিচেন টিপস"
-      ]
-     },
-     {
-      "title": "স্মার্ট গৃহিণীদের জন্য কিচেন টিপস। নতুন জিনিস দিয়ে ঘরটা মনেরমত সাজিয়ে নিলাম#kitchentips #viralvlog",
-      "channel": "Bangladeshi vlogger mum Ruma",
-      "views": 196870,
-      "subs": 23000,
-      "ratio": 8.6,
-      "age_days": 537,
-      "seconds": 1072,
-      "tags": []
-     },
-     {
-      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 139196,
-      "subs": 19400,
-      "ratio": 7.2,
-      "age_days": 493,
-      "seconds": 871,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
-      "channel": "MA MASI KITCHEN",
-      "views": 649978,
-      "subs": 423000,
-      "ratio": 1.5,
-      "age_days": 2223,
-      "seconds": 368,
-      "tags": [
-       "কিচেন টিপস",
-       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
-       "kitchen tips and tricks in Bengali",
-       "bengali kitchen tips",
-       "kitchen hacks",
-       "useful kitchen hacks in bengali"
-      ]
-     },
-     {
-      "title": "🤭সংসারের খরচ বাচাতে অসাধারণ ১০ টি কিচেন টিপস ||10 Smart Kitchen Tips||Easy Kitchen Hacks.",
-      "channel": "Mukta's Daily Vlog",
-      "views": 594384,
-      "subs": 49600,
-      "ratio": 12.0,
-      "age_days": 953,
-      "seconds": 750,
-      "tags": []
-     },
-     {
-      "title": "8 AMAZING COOKING TIPS IN BANGLA | TIPS FOR COOKING MORE DELICIOUS",
-      "channel": "Sahojiya-r sohoj Tips",
-      "views": 412499,
-      "subs": 17100,
-      "ratio": 24.1,
-      "age_days": 2030,
-      "seconds": 443,
-      "tags": [
-       "COOKING TIPS",
-       "KITCHEN TIPS",
-       "AMAZING COOKING TIPS",
-       "COOKING TIPS BANGLA",
-       "KITCHEN TIPS BANGLA",
-       "TIPS FOR MORE DELICIOUS RECIPE"
-      ]
-     },
-     {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325374,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1209,
-      "seconds": 1166,
-      "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
-      ]
-     },
-     {
-      "title": "রান্নাঘরের কাজ অনেকটাই সহজ করবে এই ১০টি কিচেন টিপস | 10 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Rondhon Porichoy",
-      "views": 303107,
-      "subs": 1060000,
-      "ratio": 0.3,
-      "age_days": 2003,
-      "seconds": 404,
-      "tags": [
-       "kitchen tips bangla",
-       "kitchen tips bengali",
-       "কিচেন টিপস বাংলা",
-       "সহজ কিচেন টিপস",
-       "rondhon porichoy"
-      ]
-     }
-    ]
-   }
-  },
-  "aloo chips kora kivabe": {
-   "suggest": [
-    {
-     "phrase": "aloo chips",
-     "score": 25.5
-    },
-    {
-     "phrase": "alur chips recipe bengali",
-     "score": 11.5
-    },
-    {
-     "phrase": "alu chips",
-     "score": 10.58
-    },
-    {
-     "phrase": "alur chips",
-     "score": 5.53
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 375,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 95,
-    "recurring_words": [
-     "chips",
-     "potato",
-     "recipe",
-     "making",
-     "aloo"
+     "hindi",
+     "amazing",
+     "hacks",
+     "best",
+     "tricks"
     ],
     "common_tags": [
-     "potato chips",
-     "alur chips recipe bengali",
-     "chips recipe",
-     "potato chips recipe",
-     "পটেটো চিপস তৈরি রেসিপি"
+     "best kitchen tips",
+     "new kitchen tips",
+     "kitchen hacks",
+     "chhaya rasoi",
+     "latest kitchen tips",
+     "11 kitchen tips",
+     "maa yeh kaise karun",
+     "best kitchen hacks"
     ],
     "outliers": [
      {
-      "title": "আপনি বিশ্বাস করবেননা কাঁচা আলুর ক্রিস্পি পটেটো চিপস তৈরি কত সহজ | Instant Potato Chips Recipe",
-      "channel": "আসুন দেখি রান্না শিখি",
-      "views": 1814075,
-      "subs": 219000,
-      "ratio": 8.3,
-      "age_days": 1318,
-      "seconds": 408,
+      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
+      "channel": "Zaika4U",
+      "views": 1212839,
+      "subs": 39500,
+      "ratio": 30.7,
+      "age_days": 568,
+      "seconds": 764,
       "tags": [
-       "পটেটো চিপস তৈরি রেসিপি",
-       "instant potato chips",
-       "পটেটো চিপস",
-       "alur chips recipe bengali",
-       "alor chips recipe",
-       "alur chips"
+       "Zaika4u",
+       "Health tips",
+       "Kitchen tips",
+       "Beauty tips",
+       "Ache vichar",
+       "Kitchen tips and tricks in hindi"
       ]
      },
      {
-      "title": "আলু রিং চিপস তৈরির মেশিন। অল্প পুজিতে লাভ জনক ব্যবসা। Alu Cutter Machine",
-      "channel": "Machines Bangla",
-      "views": 22658,
-      "subs": 4680,
-      "ratio": 4.8,
-      "age_days": 912,
-      "seconds": 70,
+      "title": "दादी माँ के 26 देसी किचन जुगाड़ | घर के मास्टरशेफ बनें इन टिप्स के साथ | Hindi Kitchen Hacks",
+      "channel": "Picante Curry",
+      "views": 1097178,
+      "subs": 38300,
+      "ratio": 28.6,
+      "age_days": 608,
+      "seconds": 348,
+      "tags": [
+       "picante curry",
+       "time saving breakfast",
+       "desi kitchen tips",
+       "किचन टिप्स",
+       "healthy tips and tricks",
+       "healthy tips"
+      ]
+     },
+     {
+      "title": "61 best tips and hacks #kitchentips #quotes #viral #cookinghacks #suvichar #usefultips #trending ",
+      "channel": "Anaya Education Channel",
+      "views": 1011221,
+      "subs": 47900,
+      "ratio": 21.1,
+      "age_days": 427,
+      "seconds": 629,
       "tags": []
      },
      {
-      "title": "রোদে শুকানো ছাড়াই ইনস্ট্যান্ট আলুর চিপস | Instant Crispy Potato Chips | Quick and Easy Aloo Chips",
-      "channel": "Recipes by Sheza's Mom",
-      "views": 4844467,
-      "subs": 1380000,
-      "ratio": 3.5,
-      "age_days": 2487,
-      "seconds": 375,
+      "title": "8 बहुत कम आने वाले किचन के टिप्स / 8 Amazing Kitchen Tips and Tricks In Hindi /Best Kitchen Tips",
+      "channel": "Chhaya Rasoi",
+      "views": 1933108,
+      "subs": 92800,
+      "ratio": 20.8,
+      "age_days": 934,
+      "seconds": 1232,
       "tags": [
-       "potato chips",
-       "how to make potato chips",
-       "crispy potato chips",
-       "chips recipe",
-       "how to make crispy potato chips",
-       "lays potato chips"
+       "Chhaya Rasoi",
+       "best kitchen tips",
+       "simple kitchen tips",
+       "new kitchen tips",
+       "latest kitchen tips",
+       "11 kitchen tips"
       ]
      },
      {
-      "title": "সিদ্ধ করা রোদে দেওয়ার ঝামেলা ছাড়া দোকানের মতো মুচমুচে আলুর চিপস│potato chips recipe in bangla",
-      "channel": "Barnali Nayan with village food",
-      "views": 1239272,
-      "subs": 372000,
-      "ratio": 3.3,
-      "age_days": 982,
-      "seconds": 668,
+      "title": "90 जादुई Kitchen Hacks! हर काम होगा आधा | Kitchen Tips & Science",
+      "channel": "chef Mohan",
+      "views": 1085509,
+      "subs": 74000,
+      "ratio": 14.7,
+      "age_days": 47,
+      "seconds": 921,
       "tags": [
-       "bengali recipe",
-       "village food",
-       "village cooking",
-       "village cooking chanel",
-       "our village food",
-       "villfood"
+       "Chef Mohan, Chef Mohan Kitchen, kitchen hacks, 90 kitchen hacks, cooking tips, food science hacks, best kitchen tips, masala kitchen tips, how to store flour, prevent weevils in flour, gas saving tips, easy cooking hacks, indian kitchen hacks, smart kitchen tricks, commercial chef secrets, cooking masterclass"
       ]
      },
      {
-      "title": "চিপস এর মসলা রেসিপি,, ,  chips masala   চিপস মসলা",
-      "channel": "9star Khan",
-      "views": 103576,
-      "subs": 39000,
-      "ratio": 2.7,
-      "age_days": 1440,
-      "seconds": 249,
-      "tags": []
+      "title": "11 बहुत ही काम आने वाले किचन टिप्स/10 Amazing Kitchen Tips In Hindi/Best Kitchen Tips in Hindi/#tips",
+      "channel": "Healthy kitchen 1M",
+      "views": 1116005,
+      "subs": 161000,
+      "ratio": 6.9,
+      "age_days": 42,
+      "seconds": 685,
+      "tags": [
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "time saving kitchen hacks"
+      ]
      },
      {
-      "title": "আলুর চিপস (সারাবছর সংরক্ষণ পদ্ধতি সহ) | রোদে শুকিয়ে আলুর চিপস | Sun Dried potato chips",
-      "channel": "Sokher Ranna by Moly",
-      "views": 8394,
-      "subs": 4160,
-      "ratio": 2.0,
-      "age_days": 1033,
-      "seconds": 322,
+      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi /11 Kitchen Tips",
+      "channel": "Kadian's Cooking",
+      "views": 712802,
+      "subs": 250000,
+      "ratio": 2.9,
+      "age_days": 755,
+      "seconds": 895,
       "tags": [
-       "আলুর চিপস",
-       "আলুর চিপস রেসিপি",
-       "রোদে শুকিয়ে আলুর চিপস",
-       "রোদে শুকিয়ে আলুর চিপস তৈরি",
-       "আলুর পাঁপড়",
-       "আলু ফ্রাই"
+       "amazing kitchen tips and tricks in hindi",
+       "11 बहुत काम आने वाले किचन के टिप्स",
+       "11 kitchen tips",
+       "best kitchen tips",
+       "new kitchen tips",
+       "latest kitchen tips"
+      ]
+     },
+     {
+      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi/ Useful Kitchen Tips",
+      "channel": "Kadian's Cooking",
+      "views": 553202,
+      "subs": 250000,
+      "ratio": 2.2,
+      "age_days": 683,
+      "seconds": 988,
+      "tags": [
+       "11 बहुत काम आने वाले किचन के टिप्स",
+       "amazing kitchen tips",
+       "11 amazing kitchen tips in hindi",
+       "best kitchen tips",
+       "useful kitchen tips",
+       "new kitchen tips"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "রোদে শুকানো ছাড়াই ইনস্ট্যান্ট আলুর চিপস | Instant Crispy Potato Chips | Quick and Easy Aloo Chips",
-      "channel": "Recipes by Sheza's Mom",
-      "views": 4844467,
-      "subs": 1380000,
-      "ratio": 3.5,
-      "age_days": 2487,
-      "seconds": 375,
+      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
+      "channel": "Kabita's Kitchen",
+      "views": 16818043,
+      "subs": 14600000,
+      "ratio": 1.2,
+      "age_days": 2475,
+      "seconds": 674,
       "tags": [
-       "potato chips",
-       "how to make potato chips",
-       "crispy potato chips",
-       "chips recipe",
-       "how to make crispy potato chips",
-       "lays potato chips"
+       "kitchen tips and tricks",
+       "cooking hacks",
+       "cooking tips by kabita",
+       "kabitaskitchen",
+       "cooking tips",
+       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
       ]
      },
      {
-      "title": "আপনি বিশ্বাস করবেননা কাঁচা আলুর ক্রিস্পি পটেটো চিপস তৈরি কত সহজ | Instant Potato Chips Recipe",
-      "channel": "আসুন দেখি রান্না শিখি",
-      "views": 1814075,
-      "subs": 219000,
-      "ratio": 8.3,
-      "age_days": 1318,
-      "seconds": 408,
+      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
+      "channel": "Masala Kitchen",
+      "views": 2588583,
+      "subs": 8960000,
+      "ratio": 0.3,
+      "age_days": 1085,
+      "seconds": 1022,
       "tags": [
-       "পটেটো চিপস তৈরি রেসিপি",
-       "instant potato chips",
-       "পটেটো চিপস",
-       "alur chips recipe bengali",
-       "alor chips recipe",
-       "alur chips"
+       "kitchen hacks",
+       "small kitchen hacks",
+       "top 10 kitchen hacks",
+       "best kitchen hacks",
+       "kitchen hacks and tips",
+       "kitchen hacks and tricks"
       ]
      },
      {
-      "title": "সিদ্ধ করা রোদে দেওয়ার ঝামেলা ছাড়া দোকানের মতো মুচমুচে আলুর চিপস│potato chips recipe in bangla",
-      "channel": "Barnali Nayan with village food",
-      "views": 1239272,
-      "subs": 372000,
-      "ratio": 3.3,
-      "age_days": 982,
-      "seconds": 668,
+      "title": "8 बहुत कम आने वाले किचन के टिप्स / 8 Amazing Kitchen Tips and Tricks In Hindi /Best Kitchen Tips",
+      "channel": "Chhaya Rasoi",
+      "views": 1933108,
+      "subs": 92800,
+      "ratio": 20.8,
+      "age_days": 934,
+      "seconds": 1232,
       "tags": [
-       "bengali recipe",
-       "village food",
-       "village cooking",
-       "village cooking chanel",
-       "our village food",
-       "villfood"
+       "Chhaya Rasoi",
+       "best kitchen tips",
+       "simple kitchen tips",
+       "new kitchen tips",
+       "latest kitchen tips",
+       "11 kitchen tips"
       ]
      },
      {
-      "title": "মাত্র 10 মিনিটেই বানিয়ে নিন দোকানের মতো আলুর চিপস | Aloo Chips Recipe In Bengali | Atanur Rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 339917,
-      "subs": 3970000,
-      "ratio": 0.1,
-      "age_days": 75,
-      "seconds": 826,
+      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
+      "channel": "Zaika4U",
+      "views": 1212839,
+      "subs": 39500,
+      "ratio": 30.7,
+      "age_days": 568,
+      "seconds": 764,
       "tags": [
-       "alur chips recipe in bengali",
-       "পটেটো চিপস তৈরি রেসিপি",
-       "instant potato chips in bengali",
-       "alur chips in bengali",
-       "alur chips banana in bengali",
-       "aloor chips in bengali"
+       "Zaika4u",
+       "Health tips",
+       "Kitchen tips",
+       "Beauty tips",
+       "Ache vichar",
+       "Kitchen tips and tricks in hindi"
       ]
      },
      {
-      "title": "সারা বছর সংরহ্মনের জন্য আলুর চিপস তৈরীর টিপস || How to Preserve Homemade Potato Chips || Aloo Chips",
-      "channel": "My Cooking House",
-      "views": 223231,
-      "subs": 1110000,
-      "ratio": 0.2,
-      "age_days": 2836,
-      "seconds": 556,
+      "title": "11 बहुत ही काम आने वाले किचन टिप्स/10 Amazing Kitchen Tips In Hindi/Best Kitchen Tips in Hindi/#tips",
+      "channel": "Healthy kitchen 1M",
+      "views": 1116005,
+      "subs": 161000,
+      "ratio": 6.9,
+      "age_days": 42,
+      "seconds": 685,
       "tags": [
-       "alu chips recipe",
-       "quick potato chips",
-       "fatafat alo chips",
-       "आलू चिप्स बनाने के तरीके",
-       "potato chips recipe in bangla",
-       "potato chips"
+       "kitchen hacks",
+       "cooking hacks",
+       "food hacks",
+       "easy kitchen hacks",
+       "quick cooking ideas",
+       "time saving kitchen hacks"
       ]
      }
     ]
