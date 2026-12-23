@@ -1,0 +1,58 @@
+# Build a vertical teaser Short from a wildlife film's own narrated parts (shorts/echoshort.py) and upload it PRIVATE to the Echoes of Time channel.
+# Then set its release with video-meta.yml (publishAt). No video is committed (rule 41).
+name: echoshort
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "path of the Short spec json, e.g. jobs/shadows-of-the-jungle/003-chowgarh/short_a.json"
+        type: string
+        required: true
+      spec_ref:
+        description: "branch that holds the film job folder (empty = on main)"
+        type: string
+        default: ""
+      yt_channel:
+        description: "channel key (main = Echoes of Time)"
+        type: string
+        default: "main"
+      publish:
+        description: "upload after the build (false = build and check only)"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: echoshort
+  cancel-in-progress: false
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IN_SPEC: ${{ inputs.spec }}
+      IN_REF: ${{ inputs.spec_ref }}
+      IN_CHANNEL: ${{ inputs.yt_channel }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-inter
+      - run: pip install -q -r shorts/requirements.txt
+      - name: Take the film job folder from its branch (rule 7)
+        if: inputs.spec_ref != ''
+        run: |
+          git fetch -q --depth 1 origin "$IN_REF"
+          git checkout FETCH_HEAD -- "$(dirname "$IN_SPEC")"
+          git reset -q
+      - name: Check the Short
+        run: python -m shorts.echoshort check "$IN_SPEC"
+      - name: Build (vertical crop, captions, hook, end card)
+        run: python -m shorts.echoshort build "$IN_SPEC" "$RUNNER_TEMP/short.mp4"
+      - name: Upload (private)
+        if: inputs.publish
+        run: python -m shorts.echoshort publish "$IN_SPEC" "$RUNNER_TEMP/short.mp4" "${IN_CHANNEL:-main}"
