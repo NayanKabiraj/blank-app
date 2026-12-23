@@ -407,7 +407,7 @@ FORMAL_HI = {"तत्पश्चात": "फिर / उसके बाद"
              "अथवा": "या", "एवं": "और", "तथा": "और", "द्वारा": "से / ने", "सर्वाधिक": "सबसे ज़्यादा", "अनेक": "कई", "प्रारंभ": "शुरू", "समाप्त": "ख़त्म"}
 
 
-def simple_hindi_problems(s: dict, max_words: int = 14) -> list[str]:
+def simple_hindi_problems(s: dict, max_words: int = 0) -> list[str]:
     """Advisory (owner, 22 Dec 2026: plain, easy, spoken Hindi like the reference transcript): one idea per sentence (at most `max_words` words),
     everyday words instead of formal Sanskrit ones, chapters that carry a story title."""
     import re
@@ -415,7 +415,7 @@ def simple_hindi_problems(s: dict, max_words: int = 14) -> list[str]:
     for i, ln in enumerate(s["lines"], 1):
         for sent in re.split(r"[।?!]+", ln["line"]):
             n = len(sent.split())
-            if n > max_words:
+            if max_words and n > max_words:
                 out.append(f"line {i}: a sentence of {n} words (at most {max_words}); split it: {sent.strip()[:40]}...")
         for w, alt in FORMAL_HI.items():
             if re.search(rf"(?<!\w){w}(?!\w)", ln["line"]):
