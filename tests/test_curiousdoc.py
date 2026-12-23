@@ -91,3 +91,27 @@ def test_simple_hindi_flags_long_sentences_and_formal_words():
     assert any("sentence of" in p for p in out) and any("परंतु" in p for p in out)
     ok = {"lines": [{"line": "बाघ जंगल में था। लोग डरे हुए थे।", "chapter": f"{i} · y"} for i in range(5)]}
     assert curiousdoc.simple_hindi_problems(ok) == []
+
+
+def test_long_lines_get_extra_clips_so_nothing_freezes():
+    s = curiousdoc.load(REF)
+    n = len(s["lines"])
+    s["lines"][0]["extra"] = [{"subject": "a second view of the same place"}, {"subject": "a third view"}]
+    assert len(curiousdoc.flat_scenes(s)) == n + 2
+    # one VideoExpress job per at most 16 clips once there are extras; every flat scene belongs to exactly one job
+    spans = curiousdoc.parts_of(s)
+    assert spans[0][0] == 0 and spans[-1][1] == n + 2 and all(a[1] == b[0] for a, b in zip(spans, spans[1:]))
+    assert sum(len(j["scenes"]) for j in curiousdoc.jobs(s)) == n + 2 + 1       # + the end clip
+    ids = [f"lib:{i}" for i in range(n + 2)]
+    comps = curiousdoc.compose(s, ids)
+    assert len(comps[0]["segments"][0]["images"]) == 3
+    f = curiousdoc.film(s, [12.0] + [10.0] * (n - 1), ["a", "b", "c"])
+    assert len(f["beats"]) == n + 2 and f["line_beats"][0] == 3 and f["durations"][:3] == [4.0, 4.0, 4.0]
+    assert f["beats"][1]["chapter"] is None and f["beats"][1]["text"] == f["beats"][0]["text"]
+    assert abs(sum(f["durations"]) - (12.0 + 10.0 * (n - 1))) < 0.01
+
+
+def test_freeze_check_flags_a_long_line_with_one_clip():
+    s = {"lines": [{"line": " ".join(["शब्द"] * 40)}, {"line": " ".join(["शब्द"] * 40), "extra": [{}, {}]}]}
+    out = curiousdoc.freeze_problems(s)
+    assert len(out) == 1 and "line 0" in out[0]
