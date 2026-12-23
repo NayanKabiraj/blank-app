@@ -202,34 +202,32 @@ def film(s: dict, durations: list[float], links: list[str]) -> dict:
 
 
 def thumb(s: dict, frame: str, out: str) -> None:
-    from PIL import Image, ImageDraw, ImageEnhance, ImageFont
+    """Reference style (owner, 23 Dec 2026): the animal on the right, never under the text; a big yellow Hindi title (stroke), a white second word, a red tag.
+    script `thumb`: line1, line2, tag, optional shift (px the frame moves right, default 330) and flip (true mirrors the frame so the animal sits on the right)."""
+    from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
     ser = "/usr/share/fonts/truetype/noto/NotoSerifDevanagari-Bold.ttf"
     san = "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf"
     t = s["thumb"]
-    side = t.get("side", "left")
-    im = Image.open(frame).convert("RGB").resize((1280, 720))
-    im = ImageEnhance.Color(ImageEnhance.Contrast(im).enhance(1.15)).enhance(1.1)
-    g = Image.new("L", (1280, 720), 0)
-    d = ImageDraw.Draw(g)
-    for x in range(1280):
-        d.line([(x, 0), (x, 720)], fill=int(190 * max(0, 1 - x / 760)) if side == "left" else int(190 * max(0, (x - 520) / 760)))
-    im = Image.composite(Image.new("RGB", (1280, 720), (0, 0, 0)), im, g)
-    dr = ImageDraw.Draw(im)
     R = ImageFont.Layout.RAQM
-    f1, f2, ft = (ImageFont.truetype(ser, 150, layout_engine=R), ImageFont.truetype(ser, 92, layout_engine=R), ImageFont.truetype(san, 52, layout_engine=R))
-    x, anc = (50, "la") if side == "left" else (1230, "ra")
-
-    def txt(y, text, f, fill):
-        for dx, dy in ((5, 5), (-3, 3), (3, -3)):
-            dr.text((x + dx, y + dy), text, font=f, fill=(0, 0, 0), anchor=anc)
-        dr.text((x, y), text, font=f, fill=fill, anchor=anc)
-    txt(150, t["line1"], f1, (255, 214, 10))
-    txt(335, t["line2"], f2, (255, 255, 255))
-    w = dr.textlength(t["tag"], font=ft) + 60
-    x0 = 50 if side == "left" else 1230 - w
-    dr.rounded_rectangle([x0, 500, x0 + w, 590], radius=14, fill=(200, 20, 20))
-    dr.text((x0 + 30, 513), t["tag"], font=ft, fill=(255, 255, 255))
-    im.save(out, quality=92)
+    im = Image.open(frame).convert("RGB").resize((1280, 720))
+    if t.get("flip"):
+        im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    im = ImageEnhance.Color(ImageEnhance.Contrast(im).enhance(1.2)).enhance(1.15)
+    can = im.crop((0, 0, 40, 720)).resize((1280, 720)).filter(ImageFilter.GaussianBlur(30))
+    can.paste(im, (int(t.get("shift", 330)), 0))
+    g = Image.new("L", (1280, 720), 0)
+    gd = ImageDraw.Draw(g)
+    for x in range(1280):
+        gd.line([(x, 0), (x, 720)], fill=int(215 * max(0, 1 - x / 640)))
+    can = Image.composite(Image.new("RGB", (1280, 720), (0, 0, 0)), can, g)
+    dr = ImageDraw.Draw(can)
+    f1, f2, ft = (ImageFont.truetype(ser, 170, layout_engine=R), ImageFont.truetype(ser, 150, layout_engine=R), ImageFont.truetype(san, 58, layout_engine=R))
+    dr.text((36, 70), t["line1"], font=f1, fill=(255, 221, 0), stroke_width=9, stroke_fill=(0, 0, 0))
+    dr.text((36, 290), t["line2"], font=f2, fill=(255, 255, 255), stroke_width=9, stroke_fill=(0, 0, 0))
+    w = dr.textlength(t["tag"], font=ft) + 56
+    dr.rounded_rectangle([36, 520, 36 + w, 610], radius=16, fill=(215, 20, 20), outline=(255, 255, 255), width=4)
+    dr.text((64, 530), t["tag"], font=ft, fill=(255, 255, 255))
+    can.save(out, quality=93)
 
 
 def poster(s: dict, hero: str, animal: str, out: str) -> None:

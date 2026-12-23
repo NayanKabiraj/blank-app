@@ -89,6 +89,9 @@ Never copy its sentences; write our own for our own topic.
 - Say the doubt plainly ("स्रोत इस पर एकमत नहीं हैं") in the same simple voice; still no invented facts, quotes or dialogue.
 - Length: the same 8 minutes as before, up to 10 minutes at most (about 60-68 lines of 7-9 s); keep each line under about 118 non-space characters.
 
+## Thumbnail style: THE standard (owner, 23 Dec 2026; replaces the Canva and poster styles for every wildlife film, old and new)
+A close-up frame of the animal from the film's own clips (`ffmpeg -ss 4` on a clip whose subject is the animal), the animal on the RIGHT with its face clear of all text, a big yellow Hindi title with a black stroke ("आदमख़ोर"), a white second word ("बाघिन" / "तेंदुआ"), and a red tag with a short hook that is true or marked as a question ("400 मौतें?", "आख़िरी शिकार"). Made by `python3 -m shorts.curiousdoc thumb script.json frame.png thumbnail.jpg`; script `thumb`: line1, line2, tag, optional `shift` (default 330) and `flip` (mirror the frame so the animal faces the right). Look at the result: no text over eyes or nose. Set it with `docfilm.yml` input `thumbnail_for`.
+
 ## Canva thumbnails for every wildlife film (owner, 22 Dec 2026; replaces the Python poster as the first choice)
 The thumbnail is made with the Canva connector, from the film's own story:
 1. `mcp__Canva__create-design` with `format` "YouTube Thumbnail" and a brief written from THIS story: the real people and animal, place and year, a short English hook title (a question or a contrast works: "WHO WAS HUNTING WHOM?"), a banner or tag, one short Hindi line, a dark high-contrast palette, readable at small size. Make 3-4 variants with different layouts (split screen, animal close-up with a small hunter, night village with pawprints, story-title card). Every claim on it must be true or sourced (OFFICIAL, DISPUTED, a date from the script); never invent a title claim like "first man-eater" or a death count.
