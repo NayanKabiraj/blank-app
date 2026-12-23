@@ -60,7 +60,7 @@
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face spreading hot cooked rice thinly on a wide steel plate with steam rising, a steel box with a lid waiting beside it, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
    "video_prompt": "S04 — Hack three, cool the rice fast. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam rises as the rice spreads thin and cools, then the hands lift the box lid ready to store it. One continuous action. Sound: a soft fire and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
-   "narration": "তিন। বাঁচা ভাত দ্রুত ঠান্ডা করে ফ্রিজে রাখুন, বাইরে রাখবেন না। গরম করলেও বিষ যায় না।",
+   "narration": "তিন। বাড়তি ভাত দ্রুত ঠান্ডা করে ফ্রিজে রাখুন, বাইরে রাখবেন না। গরম করলেও বিষ যায় না।",
    "seconds": 10,
    "label": "Hack three, cool the rice fast",
    "transition": "fade"
@@ -68,7 +68,7 @@
   {
    "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face placing round potatoes into a dark woven basket in a shady corner of the verandah, one potato with a green patch set apart on a separate plate, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
    "video_prompt": "S05 — Hack four, potatoes in the dark. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The potatoes settle into the dark basket and a cloth is laid over them while the green-patched potato sits apart. One continuous action. Sound: a quiet courtyard and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
-   "narration": "চার। আলু অন্ধকারে রাখুন। আলোয় আলু সবুজ হয়, সোলানিন বাড়ে। সবুজ আলু বেশি খাবেন না, খোসা ছাড়ান।",
+   "narration": "চার। আলু অন্ধকারে রাখুন, আলোয় সোলানিন বাড়ে। সবুজ আলু বেশি খাবেন না, খোসা ছাড়ান।",
    "seconds": 10,
    "label": "Hack four, potatoes in the dark",
    "transition": "dissolve"
@@ -140,7 +140,7 @@
    "measure": []
   },
   {
-   "narration": "তিন। বাঁচা ভাত দ্রুত ঠান্ডা করে ফ্রিজে রাখুন, বাইরে রাখবেন না। গরম করলেও বিষ যায় না।",
+   "narration": "তিন। বাড়তি ভাত দ্রুত ঠান্ডা করে ফ্রিজে রাখুন, বাইরে রাখবেন না। গরম করলেও বিষ যায় না।",
    "cuts": [
     {
      "clip": 4,
@@ -162,7 +162,7 @@
    ]
   },
   {
-   "narration": "চার। আলু অন্ধকারে রাখুন। আলোয় আলু সবুজ হয়, সোলানিন বাড়ে। সবুজ আলু বেশি খাবেন না, খোসা ছাড়ান।",
+   "narration": "চার। আলু অন্ধকারে রাখুন, আলোয় সোলানিন বাড়ে। সবুজ আলু বেশি খাবেন না, খোসা ছাড়ান।",
    "cuts": [
     {
      "clip": 5,
@@ -222,7 +222,7 @@
   "ingredients": [
    "ডাল হলে শেষে গরম ঘিয়ে ফোড়ন",
    "পালক ফুটন্ত জলে, তারপর ঠান্ডা জলে",
-   "বাঁচা ভাত দ্রুত ঠান্ডা করে ফ্রিজে",
+   "বাড়তি ভাত দ্রুত ঠান্ডা করে ফ্রিজে",
    "আলু অন্ধকারে, সবুজ আলু বেশি নয়",
    "কাঁচা লঙ্কার পর হাত ধোয়া, চোখে নয়"
   ],
@@ -248,7 +248,7 @@
  "notes": "Same as Hindi 23 Dec 2026 (e_hacks_hi.json): the same 5 hacks, order, reasons and statuses, translated into Bengali; own family-style pictures. 1 tadka over the cooked dal at the end (Wikipedia Tempering (spices), PARTIALLY VERIFIED); 2 blanch spinach then cold water (Wikipedia Blanching (cooking), PARTIALLY VERIFIED); 3 cool leftover rice fast and refrigerate, not left out (Wikipedia Bacillus cereus, PARTIALLY VERIFIED; the line does not say reheating makes it safe); 4 potatoes in the dark, green ones not in quantity, peel (Wikipedia Solanine and Potato, PARTIALLY VERIFIED); 5 wash hands after chillies, keep from eyes (Wikipedia Chili pepper and Capsaicin, PARTIALLY VERIFIED). Wikipedia pages only (one publisher); the dal-tadka recipe page returned 403 and was not read.",
  "upload": {
   "title": "ভাত বাইরে রাখবেন না! ৫টি রান্নাঘরের কৌশল | 5 Kitchen Hacks",
-  "description": "রান্নাঘরের পাঁচটা কৌশল, কারণ সহ:\n১. ডাল হয়ে গেলে শেষে গরম ঘিয়ে জিরে-রসুনের ফোড়ন ওপরে দিন, ঘিয়ে মশলার গন্ধ খোলে।\n২. পালক অল্প ফুটন্ত জলে দিয়ে তখনই ঠান্ডা জলে ডুবান, এনজাইম থামে, রং থাকে।\n৩. বাঁচা ভাত দ্রুত ঠান্ডা করে ফ্রিজে রাখুন, বাইরে রাখবেন না, ধীরে ঠান্ডা ভাতে বীজাণু বাড়ে আর বিষ গরম করলে যায় না।\n৪. আলু অন্ধকারে রাখুন, আলোয় আলুতে সোলানিন বাড়ে; সবুজ আলু বেশি খাবেন না, খোসা ছাড়ান।\n৫. কাঁচা লঙ্কা ছোঁয়ার পর হাত ধুন, চোখে হাত দেবেন না, লঙ্কার তেল জ্বালা করে।\nকোন কৌশলটা আপনার কাজে লাগল? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #kitchentipsbangla #kitchenhacks #leftoverrice #daltadka",
+  "description": "রান্নাঘরের পাঁচটা কৌশল, কারণ সহ:\n১. ডাল হয়ে গেলে শেষে গরম ঘিয়ে জিরে-রসুনের ফোড়ন ওপরে দিন, ঘিয়ে মশলার গন্ধ খোলে।\n২. পালক অল্প ফুটন্ত জলে দিয়ে তখনই ঠান্ডা জলে ডুবান, এনজাইম থামে, রং থাকে।\n৩. বাড়তি ভাত দ্রুত ঠান্ডা করে ফ্রিজে রাখুন, বাইরে রাখবেন না, ধীরে ঠান্ডা ভাতে বীজাণু বাড়ে আর বিষ গরম করলে যায় না।\n৪. আলু অন্ধকারে রাখুন, আলোয় আলুতে সোলানিন বাড়ে; সবুজ আলু বেশি খাবেন না, খোসা ছাড়ান।\n৫. কাঁচা লঙ্কা ছোঁয়ার পর হাত ধুন, চোখে হাত দেবেন না, লঙ্কার তেল জ্বালা করে।\nকোন কৌশলটা আপনার কাজে লাগল? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #kitchentipsbangla #kitchenhacks #leftoverrice #daltadka",
   "tags": [
    "bacha bhat fridge e kivabe rakhbo",
    "dal er fouron kokhon debo",
