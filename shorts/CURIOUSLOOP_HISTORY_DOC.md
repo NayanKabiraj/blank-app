@@ -98,6 +98,8 @@ The thumbnail is made with the Canva connector, from the film's own story:
 Fallback when Canva is unavailable: `python3 -m shorts.curiousdoc poster` (above). Example results: Chowgarh used a Canva split screen (design DAHeex5NUHE).
 
 ## Teaser Shorts for every wildlife film (owner, 23 Dec 2026: "shorts of the same videos so it pushes people to watch the long form")
+
+**Links in Shorts are not clickable (found 23 Dec 2026).** YouTube turns off clickable links in a Short's description and comments, so the film link there is plain text. The path to the film is: (1) the end card names the channel; (2) in YouTube Studio set the Short's "Related video" to the film (manual, no API); (3) Facebook link posts stay clickable and carry the film link. Do not promise a clickable link in Short descriptions.
 Two vertical YouTube Shorts per film, on the same channel (Echoes of Time, key `main`, Videosly channel `si0REsRHx1AE` "CuriousLoop"):
 1. **Teaser A** (the hook): 4 film lines with the most surprising numbers or the question, then a closing line "पूरी कहानी ... चैनल पर देखिए, लिंक डिस्क्रिप्शन में।". Released the day the film releases, about 4.5 h before it (14:00 IST for an 18:30 film).
 2. **Teaser B** (the cliffhanger): 4-5 consecutive film lines of the most tense scene (no gore), ending on an open question, then the same closing line. Released the next day at 11:00-12:00 IST.
