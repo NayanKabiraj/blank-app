@@ -1,1273 +1,1087 @@
 {
- "generated": "2026-12-23T00:12:04+00:00",
+ "generated": "2026-12-23T00:16:19+00:00",
  "queries": {
-  "dal tadka kaise lagaye": {
-   "suggest": [
-    {
-     "phrase": "dal tadka kaise banate he",
-     "score": 7.88
-    },
-    {
-     "phrase": "dal tadka kaise banaen",
-     "score": 4.36
-    },
-    {
-     "phrase": "dal tadka kaise banaye",
-     "score": 3.13
-    },
-    {
-     "phrase": "dal me tadka kaise lagaye",
-     "score": 1.5
-    },
-    {
-     "phrase": "dal dhokli me tadka kaise lagaye",
-     "score": 1.5
-    },
-    {
-     "phrase": "dal me hing ka tadka kaise lagaye",
-     "score": 1.44
-    },
-    {
-     "phrase": "dal gosht me tadka kaise lagaye",
-     "score": 1.39
-    },
-    {
-     "phrase": "dal me best tadka kaise lagaye",
-     "score": 1.32
-    },
-    {
-     "phrase": "dal me upar se tadka kaise lagaye",
-     "score": 1.27
-    },
-    {
-     "phrase": "dal ko tadka kaise lagaye",
-     "score": 1.25
-    },
-    {
-     "phrase": "dal me pyaj ka tadka kaise lagaye",
-     "score": 1.2
-    },
-    {
-     "phrase": "arhar dal me tadka kaise lagaye",
-     "score": 1.14
-    },
-    {
-     "phrase": "chana dal me tadka kaise lagaye",
-     "score": 1.1
-    },
-    {
-     "phrase": "dal tadka kaise banate hain",
-     "score": 1.01
-    },
-    {
-     "phrase": "fiki dal me tadka kaise lagaye",
-     "score": 1.0
-    },
-    {
-     "phrase": "lauki ki dal me tadka kaise lagaye",
-     "score": 1.0
-    },
-    {
-     "phrase": "dal me normal tadka kaise lagaye",
-     "score": 1.0
-    },
-    {
-     "phrase": "dal tadka me tadka kaise lagaye",
-     "score": 1.0
-    },
-    {
-     "phrase": "dal m tadka kaise lagaye",
-     "score": 0.83
-    },
-    {
-     "phrase": "dal m hing ka tadka kaise lagaye",
-     "score": 0.75
-    },
-    {
-     "phrase": "dal ka tadka kaise lagaye",
-     "score": 0.7
-    },
-    {
-     "phrase": "dal ki sabji me tadka kaise lagaye",
-     "score": 0.67
-    },
-    {
-     "phrase": "arhar ki dal me tadka kaise lagaye",
-     "score": 0.64
-    },
-    {
-     "phrase": "chane ki dal me tadka kaise lagaye",
-     "score": 0.6
-    },
-    {
-     "phrase": "bachi hui dal me tadka kaise lagaye",
-     "score": 0.58
-    },
-    {
-     "phrase": "basi dal me tadka kaise lagaye",
-     "score": 0.5
-    },
-    {
-     "phrase": "dal me dubara tadka kaise lagaye",
-     "score": 0.5
-    },
-    {
-     "phrase": "lal masoor dal me tadka kaise lagaye",
-     "score": 0.5
-    },
-    {
-     "phrase": "dal pithi me tadka kaise lagaye",
-     "score": 0.5
-    },
-    {
-     "phrase": "toor dal me tadka kaise lagaye",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 356,
-    "share_shorts": 0.07,
-    "share_questions": 0.0,
-    "median_title_chars": 98,
-    "recurring_words": [
-     "tadka",
-     "recipe",
-     "style",
-     "dhaba",
-     "chef",
-     "easy",
-     "chana",
-     "moong"
-    ],
-    "common_tags": [
-     "dal tadka",
-     "dal tadka recipe",
-     "dal fry recipe",
-     "dal fry",
-     "dal",
-     "ढाबे वाली दाल फ्राय",
-     "dal tadka recipe in hindi",
-     "how to make dal tadka"
-    ],
-    "outliers": [
-     {
-      "title": "होटल जैसी दाल फ्राई तड़का -Dal Tadka Punjabi Style | Authentic Dal Fry Restaurant Style |Tadka Dal",
-      "channel": "Shaluzlovebook Kitchen. ",
-      "views": 36035936,
-      "subs": 3710000,
-      "ratio": 9.7,
-      "age_days": 3275,
-      "seconds": 398,
-      "tags": [
-       "Dhaba style dal fry recipe",
-       "Dal tadka recipe",
-       "ढाबा स्टाइल दाल फ्राई रेसिपी",
-       "ढाबे वाली दाल फ्राय",
-       "style dal tadka in Hindi",
-       "ढाबा स्टाइल में दाल फ्राई बनाने की विधि"
-      ]
-     },
-     {
-      "title": "दाल मे तड़का लगाने का बिल्कुल सही तरीका दाल कोई भी हो अगर तड़का इस तरीके से लगाएँगे तो Tasty बनेगी",
-      "channel": "Indu Recipe",
-      "views": 288125,
-      "subs": 64600,
-      "ratio": 4.5,
-      "age_days": 2756,
-      "seconds": 288,
-      "tags": [
-       "Dal fry",
-       "Dal tadka",
-       "Dal fry recipe",
-       "Dal me tadka lagane ka sahi tarika"
-      ]
-     },
-     {
-      "title": "होटल जैसी असली दाल फ्राई बनाने का सही तरीका/Restaurant Style Dal Fry/Dal Tadka/Dal Fry/Chef Ashok",
-      "channel": "Cooking With Chef Ashok",
-      "views": 13790495,
-      "subs": 4070000,
-      "ratio": 3.4,
-      "age_days": 1303,
-      "seconds": 470,
-      "tags": [
-       "dal tadka",
-       "dal tadka recipe",
-       "restaurant style dal fry",
-       "dal fry recipe",
-       "dal tadka recipe in hindi",
-       "how to make dal tadka"
-      ]
-     },
-     {
-      "title": "Chana Dal Masala | Dhaba Style Chana Dal Tadka | Masala Chana Dal Recipe | चना दाल तड़का ढाबा स्टाइल",
-      "channel": "Ashus Delicacies",
-      "views": 5072241,
-      "subs": 2050000,
-      "ratio": 2.5,
-      "age_days": 1098,
-      "seconds": 206,
-      "tags": [
-       "how to make chana dal masala",
-       "dhaba style chana dal masala recipe",
-       "chana dal masala tadka recipe",
-       "dry chana dal masala recipe",
-       "masala chana dal recipe",
-       "chana dal fry recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "होटल जैसी दाल फ्राई तड़का -Dal Tadka Punjabi Style | Authentic Dal Fry Restaurant Style |Tadka Dal",
-      "channel": "Shaluzlovebook Kitchen. ",
-      "views": 36035936,
-      "subs": 3710000,
-      "ratio": 9.7,
-      "age_days": 3275,
-      "seconds": 398,
-      "tags": [
-       "Dhaba style dal fry recipe",
-       "Dal tadka recipe",
-       "ढाबा स्टाइल दाल फ्राई रेसिपी",
-       "ढाबे वाली दाल फ्राय",
-       "style dal tadka in Hindi",
-       "ढाबा स्टाइल में दाल फ्राई बनाने की विधि"
-      ]
-     },
-     {
-      "title": "होटल जैसी असली दाल फ्राई बनाने का सही तरीका/Restaurant Style Dal Fry/Dal Tadka/Dal Fry/Chef Ashok",
-      "channel": "Cooking With Chef Ashok",
-      "views": 13790495,
-      "subs": 4070000,
-      "ratio": 3.4,
-      "age_days": 1303,
-      "seconds": 470,
-      "tags": [
-       "dal tadka",
-       "dal tadka recipe",
-       "restaurant style dal fry",
-       "dal fry recipe",
-       "dal tadka recipe in hindi",
-       "how to make dal tadka"
-      ]
-     },
-     {
-      "title": "दाल तड़का ऐसे बनकर देखना दाल का ऐसा स्वाद आएगा-पेट भरेगा मन नहीं| Original Dal Tadka Recipe | Dal Fry",
-      "channel": "CookwithParul",
-      "views": 9346301,
-      "subs": 11000000,
-      "ratio": 0.8,
-      "age_days": 1467,
-      "seconds": 644,
-      "tags": [
-       "dal fry recipe",
-       "dal fry",
-       "dal fry dhaba style",
-       "dal tadka recipe",
-       "dal tadka",
-       "dal tadka dhaba style"
-      ]
-     },
-     {
-      "title": "Dhaba Style Dal Fry | दाल फ्राई | Easy Dal Fry recipe | traditonal Dal Tadka |Chef Ranveer Brar",
-      "channel": "Chef Ranveer Brar",
-      "views": 7868498,
-      "subs": 9080000,
-      "ratio": 0.9,
-      "age_days": 2665,
-      "seconds": 485,
-      "tags": [
-       "Dhaba style dal fry recipe",
-       "dhaba style dal",
-       "dhaba style food",
-       "ढाबा स्टाइल दाल फ्राई रेसिपी",
-       "dal fry",
-       "dal tadka"
-      ]
-     },
-     {
-      "title": "Dhaba Style Dal Tadka Aur Jeera Rice | ढाबे जैसी दाल तड़का और जीरा राइस | Chef Sanjyot Keer",
-      "channel": "Your Food Lab",
-      "views": 7788248,
-      "subs": 7450000,
-      "ratio": 1.0,
-      "age_days": 1440,
-      "seconds": 770,
-      "tags": [
-       "Recipes",
-       "Comfort food",
-       "Street food",
-       "Indiancuisine"
-      ]
-     }
-    ]
-   }
-  },
-  "palak ka rang hara kaise rakhe": {
-   "suggest": [
-    {
-     "phrase": "palak ka kya kya banta hai",
-     "score": 5.0
-    },
-    {
-     "phrase": "palak ko kaise lagate hain",
-     "score": 4.0
-    },
-    {
-     "phrase": "palak ko kaise lagaen",
-     "score": 1.5
-    },
-    {
-     "phrase": "palak ki care kaise kare",
-     "score": 0.5
-    },
-    {
-     "phrase": "palak kaise banaen",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 333,
-    "share_shorts": 0.0,
-    "share_questions": 0.2,
-    "median_title_chars": 86,
-    "recurring_words": [
-     "palak",
-     "paneer",
-     "recipe",
-     "spinach",
-     "blanch",
-     "green",
-     "hindi"
-    ],
-    "common_tags": [
-     "palak paneer",
-     "palak",
-     "paneer",
-     "palak paneer recipe",
-     "blanch palak"
-    ],
-    "outliers": [
-     {
-      "title": "पालक पनीर की सब्जी को हरा हरा कैसे रखें #palak#tipandtricks#Poonamka chulha",
-      "channel": "Poonam Ka Chulha",
-      "views": 4386,
-      "subs": 518,
-      "ratio": 4.4,
-      "age_days": 1555,
-      "seconds": 108,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Healthy Benefits of Spinach | Palak (Spinach) Banane ka Sahe Tarika | Healthy Tips | MasalaTV",
-      "channel": "Masala TV Recipes",
-      "views": 263109,
-      "subs": 1400000,
-      "ratio": 0.2,
-      "age_days": 1073,
-      "seconds": 159,
-      "tags": [
-       "masala tv recipes",
-       "masala tv",
-       "masala tv show",
-       "hum masala tv",
-       "masala recipes",
-       "masala recipe"
-      ]
-     },
-     {
-      "title": "पालक पनीर में  हरा रंग बनाए रखने का सीक्रेट तरीका | Restaurant\"s Secret For Greenish Palak Paneer",
-      "channel": "The last bite official",
-      "views": 36137,
-      "subs": 59300,
-      "ratio": 0.6,
-      "age_days": 2471,
-      "seconds": 326,
-      "tags": [
-       "palak paneer",
-       "paneer",
-       "palak",
-       "how to make palak paneer",
-       "palak paneer kaise banaye",
-       "palak paneer recipe"
-      ]
-     },
-     {
-      "title": "Blanch Palak I How to Blanch Palak I How to store PALAk for long time I Spinch Blanch",
-      "channel": "Food Logix ",
-      "views": 9866,
-      "subs": 7240,
-      "ratio": 1.4,
-      "age_days": 2164,
-      "seconds": 333,
-      "tags": [
-       "blanch palak",
-       "How to Blanch Palak",
-       "How to store PALAk for long time",
-       "perfect way to blanch palak",
-       "palak blanching",
-       "how to store fresh palak"
-      ]
-     },
-     {
-      "title": "पालक पनीर की सब्जी को हरा हरा कैसे रखें #palak#tipandtricks#Poonamka chulha",
-      "channel": "Poonam Ka Chulha",
-      "views": 4386,
-      "subs": 518,
-      "ratio": 4.4,
-      "age_days": 1555,
-      "seconds": 108,
-      "tags": []
-     },
-     {
-      "title": "पालक उबालने का सही तरीका, How to blanch palak",
-      "channel": "Kahani Kitchen Ki",
-      "views": 2162,
-      "subs": 3700,
-      "ratio": 0.6,
-      "age_days": 1773,
-      "seconds": 101,
-      "tags": [
-       "blanch palak",
-       "palak voil karne ka tarika",
-       "palak recipe",
-       "recipe palak",
-       "palak kese uvalen"
-      ]
-     }
-    ]
-   }
-  },
-  "bacha hua chawal fridge me kaise rakhe": {
-   "suggest": [
-    {
-     "phrase": "bacha hua chawal ko kaise fry karen",
-     "score": 21.0
-    },
-    {
-     "phrase": "rat ka bacha hua chawal recipe",
-     "score": 3.0
-    },
-    {
-     "phrase": "bacha hua chawal ko kaise bhune",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 354,
-    "share_shorts": 0.0,
-    "share_questions": 0.33,
-    "median_title_chars": 90,
-    "recurring_words": [
-     "fridge",
-     "rice",
-     "leftover",
-     "food",
-     "fried",
-     "recipe"
-    ],
-    "common_tags": [
-     "hindi news",
-     "leftover rice"
-    ],
-    "outliers": [
-     {
-      "title": "बचे हुए चावल के राइस इडली - लेफ्टओवर राइस इडली | leftover rice idli in hindi | पके हुए चावल की इडली",
-      "channel": "Hebbars Kitchen Hindi",
-      "views": 919737,
-      "subs": 164000,
-      "ratio": 5.6,
-      "age_days": 1991,
-      "seconds": 345,
-      "tags": [
-       "Leftovers rice idli",
-       "left over rice idli",
-       "left over rice idli recipe",
-       "left over rice recipes",
-       "leftover rice",
-       "leftover rice ideas"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "जब खाना हो KFC और Burger King वाला नाश्ता - तब सिर्फ 5 min में मजेदार नाश्ता जरूर बनाना | Snacks",
-      "channel": "Masala Kitchen",
-      "views": 1330667,
-      "subs": 8960000,
-      "ratio": 0.1,
-      "age_days": 1583,
-      "seconds": 588,
-      "tags": [
-       "rice snacks",
-       "bache chawal ka nashta",
-       "kfc veg strips",
-       "vegetable cutlet",
-       "masala kitchen recipe",
-       "bread cutlet"
-      ]
-     },
-     {
-      "title": "वेज फ्राइड राइस, जो मिनटों में बने । Mixed Veg Fried Rice | Restaurant Style Veg Fried Rice Recipe",
-      "channel": "NishaMadhulika",
-      "views": 1301842,
-      "subs": 15200000,
-      "ratio": 0.1,
-      "age_days": 2093,
-      "seconds": 362,
-      "tags": [
-       "best chinese fried rice recipe",
-       "Chinese fried reice recipe",
-       "chinese fried rice indian",
-       "chinese fried rice restaurant style",
-       "chinese recipes",
-       "chinese special fried rice"
-      ]
-     },
-     {
-      "title": "बचे हुए चावल और 2 चम्मच तेल से बनाये झटपट और आसान डोसा | LeftOver Rice Dosa Healthy Breakfast",
-      "channel": "bharatzkitchen HINDI",
-      "views": 1213317,
-      "subs": 15000000,
-      "ratio": 0.1,
-      "age_days": 950,
-      "seconds": 401,
-      "tags": [
-       "masala dosa",
-       "aloo masala dosa recipe",
-       "dosa recipe",
-       "cookingshooking hindi",
-       "crispy dosa recipe in hindi",
-       "dosa batter kaise banaye"
-      ]
-     },
-     {
-      "title": "बचे हुए चावल के राइस इडली - लेफ्टओवर राइस इडली | leftover rice idli in hindi | पके हुए चावल की इडली",
-      "channel": "Hebbars Kitchen Hindi",
-      "views": 919737,
-      "subs": 164000,
-      "ratio": 5.6,
-      "age_days": 1991,
-      "seconds": 345,
-      "tags": [
-       "Leftovers rice idli",
-       "left over rice idli",
-       "left over rice idli recipe",
-       "left over rice recipes",
-       "leftover rice",
-       "leftover rice ideas"
-      ]
-     },
-     {
-      "title": "बचे हुए चावल से ऐसी मलाईदार खीर बनाएंगे तो सारे पुराने तरीके भूल जायेंगे | Rice Kheer Recipe",
-      "channel": "Masala Kitchen",
-      "views": 811414,
-      "subs": 8960000,
-      "ratio": 0.1,
-      "age_days": 1563,
-      "seconds": 365,
-      "tags": [
-       "chawal ki kheer",
-       "rice kheer",
-       "malai kheer",
-       "pudding recipe",
-       "rice dessert",
-       "basundi recipe"
-      ]
-     }
-    ]
-   }
-  },
-  "aloo hara kyu ho jata hai": {
+  "bacha bhat fridge e kivabe rakhbo": {
    "suggest": [],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 420,
+    "median_seconds": 156,
     "share_shorts": 0.0,
-    "share_questions": 0.13,
-    "median_title_chars": 95,
+    "share_questions": 0.33,
+    "median_title_chars": 79,
     "recurring_words": [
-     "aloo",
-     "paratha",
-     "potato",
-     "sabzi",
-     "recipe",
-     "aaloo"
+     "fridge",
+     "refrigerator",
+     "store",
+     "temperature"
     ],
     "common_tags": [
-     "hindi rhymes",
-     "aloo paratha recipe",
-     "aloo paratha",
-     "aloo ka paratha"
+     "bd news",
+     "bangla news",
+     "nutrition",
+     "kalbela",
+     "কালবেলা",
+     "top news",
+     "kalbela news",
+     "godrej fridge temperature setting"
     ],
     "outliers": [
      {
-      "title": "जिस Car को सबने कबाड़ समझा, उसी को Garib Mechanic Aloo ने क्यों खरीदा? 🔥 | Vegetable Story",
-      "channel": "Sabji Ki Duniya Pawan",
-      "views": 2482056,
-      "subs": 92600,
-      "ratio": 26.8,
-      "age_days": 93,
-      "seconds": 1312,
-      "tags": [
-       "vegetable story",
-       "aloo story",
-       "emotional vegetable story",
-       "inspirational story",
-       "storytelling",
-       "garib aloo"
-      ]
-     },
-     {
-      "title": "The second wife became pregnant; her husband attacked her with a pickaxe. The first wife and Ali...",
-      "channel": "@ Reza Original ",
-      "views": 37338,
-      "subs": 2750,
-      "ratio": 13.6,
-      "age_days": 1,
-      "seconds": 3747,
+      "title": "How to store Chicken 🐓🍗 in Refrigerator || kausar ka kitchen",
+      "channel": "kausar ka kitchen",
+      "views": 145705,
+      "subs": 1600,
+      "ratio": 91.1,
+      "age_days": 2095,
+      "seconds": 156,
       "tags": []
      },
      {
-      "title": "Aloo Ko Nahi Pasand Hai School | Hindi Rhymes for Children | Infobells",
-      "channel": "Infobells - Hindi",
-      "views": 303793867,
-      "subs": 72900000,
-      "ratio": 4.2,
-      "age_days": 1782,
-      "seconds": 100,
+      "title": "Samsung fridge temperature setting | fridge ka temperature kaise set Karen",
+      "channel": "Demo milega",
+      "views": 529581,
+      "subs": 9780,
+      "ratio": 54.1,
+      "age_days": 1409,
+      "seconds": 150,
       "tags": [
-       "Hindi Rhymes for Children",
-       "Hindi Rhymes",
-       "Hindi Rhymes for Kids",
-       "Kids Hindi Rhymes",
-       "Hindi Rhymes Collection",
-       "Rhymes in Hindi"
+       "Samsung fridge temperature setting",
+       "Fridge ka temperature kaise set Karen",
+       "samsung fridge temperature setting",
+       "fridge temperature setting",
+       "samsung convertible refrigerator temperature setting",
+       "samsung fridge"
       ]
      },
      {
-      "title": "इस सीक्रेट को जान कर आपके आलू के पराठे कभी नहीं फटेंगे | Perfect Aloo Paratha No fail Paratha",
-      "channel": "bharatzkitchen HINDI",
-      "views": 38258471,
-      "subs": 15000000,
-      "ratio": 2.6,
-      "age_days": 2959,
-      "seconds": 601,
+      "title": "Godrej fridge temperature setting",
+      "channel": "Demo milega",
+      "views": 170618,
+      "subs": 9780,
+      "ratio": 17.4,
+      "age_days": 1184,
+      "seconds": 112,
       "tags": [
-       "आलू पराठा बनाने के 3 आसान तरीके",
-       "झटपट बनने वाला आलू पराठा",
-       "potato stuffed paratha recipe",
-       "aloo paratha recipe",
-       "aloo paratha",
-       "aloo ka paratha"
+       "Godrej fridge temperature setting",
+       "godrej fridge",
+       "godrej fridge temperature setting",
+       "godrej refrigerator temperature setting",
+       "double door fridge temperature setting",
+       "godrej fridge cooling setting"
+      ]
+     },
+     {
+      "title": "How to Organize a Deep Freezer/Chest Freezer Organization /ডিপ ফ্রিজ গোছানোর সহজ উপায় #banglavlog",
+      "channel": "Mishu's Cuisine & Lifestyle ",
+      "views": 20845,
+      "subs": 1760,
+      "ratio": 11.8,
+      "age_days": 1746,
+      "seconds": 337,
+      "tags": [
+       "deep freezer organization",
+       "organize freezer in the garage",
+       "costco haier 7.1 cu ft",
+       "chest freezer organizing",
+       "organize deep space",
+       "chest freezer"
+      ]
+     },
+     {
+      "title": "রান্না ভাত কতদিন ফ্রিজে রেখে খাওয়া স্বাস্থ্যকর? #frige #rice #fact #viral #food",
+      "channel": "Health & Nutrition Organization",
+      "views": 13449,
+      "subs": 1660,
+      "ratio": 8.1,
+      "age_days": 1193,
+      "seconds": 391,
+      "tags": [
+       "Nutrition",
+       "Diet",
+       "Health",
+       "Clinical",
+       "Medical",
+       "Bangladesh"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Aloo Ko Nahi Pasand Hai School | Hindi Rhymes for Children | Infobells",
-      "channel": "Infobells - Hindi",
-      "views": 303793867,
-      "subs": 72900000,
-      "ratio": 4.2,
-      "age_days": 1782,
-      "seconds": 100,
+      "title": "ফ্রিজ ব্যবহারের যে ৫ বিষয় না জানলে বি'স্ফোরণ ঘটতে পারে | Refrigerator | Kalbela",
+      "channel": "Kalbela News",
+      "views": 2348011,
+      "subs": 3980000,
+      "ratio": 0.6,
+      "age_days": 1045,
+      "seconds": 187,
       "tags": [
-       "Hindi Rhymes for Children",
-       "Hindi Rhymes",
-       "Hindi Rhymes for Kids",
-       "Kids Hindi Rhymes",
-       "Hindi Rhymes Collection",
-       "Rhymes in Hindi"
+       "kalbela",
+       "কালবেলা",
+       "bd news",
+       "bangla news",
+       "top news",
+       "kalbela news"
       ]
      },
      {
-      "title": "इस सीक्रेट को जान कर आपके आलू के पराठे कभी नहीं फटेंगे | Perfect Aloo Paratha No fail Paratha",
-      "channel": "bharatzkitchen HINDI",
-      "views": 38258471,
-      "subs": 15000000,
-      "ratio": 2.6,
-      "age_days": 2959,
-      "seconds": 601,
+      "title": "Detox water কিভাবে বানাবেন। Dr. Jahangir Kabir। JK Lifestyle",
+      "channel": "Dr Jahangir Kabir",
+      "views": 1011922,
+      "subs": 3300000,
+      "ratio": 0.3,
+      "age_days": 2078,
+      "seconds": 151,
       "tags": [
-       "आलू पराठा बनाने के 3 आसान तरीके",
-       "झटपट बनने वाला आलू पराठा",
-       "potato stuffed paratha recipe",
-       "aloo paratha recipe",
-       "aloo paratha",
-       "aloo ka paratha"
+       "detox water",
+       "detox water for weight loss",
+       "dr jahangir kabir",
+       "dr jahangir",
+       "Dr jahangir kabir",
+       "jahangir kabir nutrition"
       ]
      },
      {
-      "title": "Aloo Matar Curry Recipe - Potato Peas Curry - Matar Batata Bhaji",
-      "channel": "NishaMadhulika",
-      "views": 11379917,
-      "subs": 15200000,
-      "ratio": 0.7,
-      "age_days": 3611,
-      "seconds": 315,
+      "title": "How to Store Vegetables in Small Fridge for Long | Vegetable Storage Tips / Hacks | Urban Rasoi",
+      "channel": "Urban Rasoi",
+      "views": 766770,
+      "subs": 890000,
+      "ratio": 0.9,
+      "age_days": 1475,
+      "seconds": 482,
       "tags": [
-       "Easy n Quick Aloo Matar",
-       "Watana Batata Bhaji",
-       "Kadai Aloo Matar Subzi",
-       "how to make aloo matar curry",
-       "aloo matar ki sabzi in hindi",
-       "aloo matar recipe"
+       "how to store vegetables",
+       "storing vegetables",
+       "fresh veggies",
+       "vegetable storage ideas",
+       "how to store veggies in fridge",
+       "vegetable storage for long time"
       ]
      },
      {
-      "title": "Aloo Kachaloo Horror | आलू कचालू | Popular Hindi Rhymes - Zappy Zoo",
-      "channel": "Zappy Zoo",
-      "views": 7880451,
-      "subs": 7750000,
-      "ratio": 1.0,
-      "age_days": 195,
-      "seconds": 157,
+      "title": "Samsung fridge temperature setting | fridge ka temperature kaise set Karen",
+      "channel": "Demo milega",
+      "views": 529581,
+      "subs": 9780,
+      "ratio": 54.1,
+      "age_days": 1409,
+      "seconds": 150,
       "tags": [
-       "balgeet",
-       "hindi rhymes",
-       "popular hindi rhymes",
-       "hindi nursery rhymes",
-       "learning videos",
-       "learning videos for kids"
+       "Samsung fridge temperature setting",
+       "Fridge ka temperature kaise set Karen",
+       "samsung fridge temperature setting",
+       "fridge temperature setting",
+       "samsung convertible refrigerator temperature setting",
+       "samsung fridge"
       ]
      },
      {
-      "title": "आलू-मेथी की सब्जी इस 1 ट्रिक से बनाऐंगे तो सब उंगलियां चाट-चाटकर खऐंगे | Perfect Aloo Methi Recipe",
-      "channel": "CookwithParul",
-      "views": 4581587,
-      "subs": 11000000,
-      "ratio": 0.4,
-      "age_days": 1463,
-      "seconds": 531,
+      "title": "কিভাবে দুধ জ্বাল দিতে পুষ্টিগুন নষ্ট  হবেনা সেটা জেনে নিন!!  দুধ জ্বাল দেওয়ার কিছু নিয়ম রয়েছে!",
+      "channel": "আলোর পথ",
+      "views": 455321,
+      "subs": 9280000,
+      "ratio": 0.0,
+      "age_days": 1847,
+      "seconds": 226,
       "tags": [
-       "aloo methi recipe",
-       "aloo methi ki sabji",
-       "aloo methi",
-       "aloo methi ki sabji kaise banti hai",
-       "methi aloo ki sabji",
-       "methi aloo recipe"
+       "Alor poth",
+       "alor pother notun video",
+       "আলোর পথ",
+       "আলোর পথের নতুন ভিডিও",
+       "আলোর পথে",
+       "islamic video"
       ]
      }
     ]
    }
   },
-  "hari mirch katne ke baad aankh me jalan": {
+  "dal er fouron kokhon debo": {
+   "suggest": [],
+   "outliers": {
+    "available": false,
+    "reason": "no search results returned"
+   }
+  },
+  "palak er rong sobuj rakhar upay": {
    "suggest": [
     {
-     "phrase": "mirch katne se hath me jalan",
-     "score": 16.0
-    },
-    {
-     "phrase": "hari mirch katne se hath me jalan",
-     "score": 5.33
-    },
-    {
-     "phrase": "hari mirch katne par hath mein jalan ho to kya karen",
-     "score": 4.0
-    },
-    {
-     "phrase": "hatho me mirch ki jalan ka ilaj",
-     "score": 0.75
+     "phrase": "skin valo rakhar upay",
+     "score": 0.4
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 158,
-    "share_shorts": 0.0,
-    "share_questions": 0.33,
-    "median_title_chars": 86,
-    "recurring_words": [
-     "chili",
-     "burn",
-     "chilli"
-    ],
+    "median_seconds": 335,
+    "share_shorts": 0.07,
+    "share_questions": 0.4,
+    "median_title_chars": 92,
+    "recurring_words": [],
     "common_tags": [
-     "eye care",
-     "glaucoma"
+     "chinese vegetable recipe bangla",
+     "পাখি পালন"
     ],
     "outliers": [
      {
-      "title": "आँखों में जलन और चुभन ? | Dry Eyes : क्या है, लक्षण, और इलाज ? | Dr. Tushar Grover",
-      "channel": "Vision Eye Centre",
-      "views": 712690,
-      "subs": 14900,
-      "ratio": 47.8,
-      "age_days": 910,
-      "seconds": 158,
+      "title": "এই গানটা শুধু গান নয় প্রতিটি বাঙালির আবেগ 😌❤️💫 || Shreya Ghoshal - Status Video 💞",
+      "channel": "SUBHA CREATION",
+      "views": 1655453,
+      "subs": 4250,
+      "ratio": 389.5,
+      "age_days": 1221,
+      "seconds": 29,
+      "tags": []
+     },
+     {
+      "title": "Kono Rupkothar Deshe  (কোনও রুপকথার দেশে)  I Bojhena Se Bojhena Lyrics Song [Lofi Song]  I  Be Happy",
+      "channel": "Be Happy ♪",
+      "views": 15486283,
+      "subs": 105000,
+      "ratio": 147.5,
+      "age_days": 1689,
+      "seconds": 266,
       "tags": [
-       "आंखों की जलन",
-       "Dry Eyes का इलाज",
-       "Vision Eye Centre",
-       "आंखों की चुभन",
-       "आंसू की कमी",
-       "Eye Care"
+       "#Lyricsvideosong",
+       "#behappy"
       ]
      },
      {
-      "title": "आंखों के ऑपरेशन के बाद हमें क्या-क्या सावधानियां बरतनी चाहिए? Eye care after surgery | SBEH | Raipur",
-      "channel": "Sai Baba Eye Hospital",
-      "views": 404474,
-      "subs": 8950,
-      "ratio": 45.2,
-      "age_days": 1808,
-      "seconds": 282,
+      "title": "৩ টি সহজ পদ্ধতি পুকুরের পানি রং সবুজ।কাপ মিশ্র মাছে পানি সবুজ @bekartoentrepreneur",
+      "channel": "বেকার to Entrepreneur",
+      "views": 320420,
+      "subs": 30600,
+      "ratio": 10.5,
+      "age_days": 1212,
+      "seconds": 492,
       "tags": [
-       "SaiBaba Eye Hospital",
-       "Chhattisgarh",
-       "Eye Care",
-       "Eye Care Tips",
-       "Glaucoma",
-       "motiyabind operation"
+       "৩ টি সহজ পদ্ধতি পুকুরের পানি রং সবুজ",
+       "কাপ মিশ্র মাছে পানি সবুজ",
+       "মাছ চাষ",
+       "মাছ",
+       "পানি সবুজ করার পদ্ধতি",
+       "পুকুরের পানি সবুজ"
       ]
      },
      {
-      "title": "मिर्च से हाथों में होने वाली जलन को चुटकी में दूर करे- Get Rid Of Chili Burn - Tuber Tip",
-      "channel": "Tuber Tip",
-      "views": 996655,
-      "subs": 81000,
-      "ratio": 12.3,
-      "age_days": 3512,
-      "seconds": 79,
+      "title": "পুকুরের জলের রং সবুজ করার কৌশল ( How to Grow Phytoplankton in Pond )",
+      "channel": "AM AQUA",
+      "views": 386328,
+      "subs": 66100,
+      "ratio": 5.8,
+      "age_days": 2034,
+      "seconds": 747,
       "tags": [
-       "Hathoon say mirch ki jalan khtam karny kay liya",
-       "mirch",
-       "jalan",
-       "Hathoon say mirch",
-       "jalan khtam karny kay liya",
-       "Hathoon say mirch ki jalan"
+       "পুকুরের জলের রং সবুজ করার কৌশল",
+       "How to Grow Phytoplankton in Pond",
+       "ফাইটোপ্ল্যাঙ্কটন",
+       "pond culture",
+       "Phytoplankton culture",
+       "fish eating plankton"
       ]
      },
      {
-      "title": "मिर्च से हाथों में होने वाली जलन को चुटकी में दूर करे | Get Rid Of Chili Burn | CK Kitchen Corner",
-      "channel": "CK Noor Vlogs",
-      "views": 719395,
-      "subs": 205000,
-      "ratio": 3.5,
-      "age_days": 2001,
-      "seconds": 150,
+      "title": "সবজির রং ঠিক রেখে যেভাবে চাইনিজ ভেজিটেবল রান্না করবেন । Bangladeshi Chinese Vegetable Recipe",
+      "channel": "andcook bangla",
+      "views": 5684757,
+      "subs": 1140000,
+      "ratio": 5.0,
+      "age_days": 832,
+      "seconds": 578,
       "tags": [
-       "CK Kitchen Corner",
-       "Indian Recipes",
-       "Food",
-       "Rasoi",
-       "Quick Recipes",
-       "Easy Recipes"
-      ]
-     },
-     {
-      "title": "क्या आँख में चुभन, जलन और पानी आना मोतियाबिंद सर्जरी के बाद हो रहा है ? यह video देखिये.",
-      "channel": "Dr Sumeet Agrawal's 'EyeHealthForYou'",
-      "views": 283323,
-      "subs": 122000,
-      "ratio": 2.3,
-      "age_days": 1254,
-      "seconds": 224,
-      "tags": [
-       "improve eyesight",
-       "retina",
-       "eye doctor",
-       "eye hospital",
-       "cataract",
-       "glaucoma"
+       "chinese vegetable recipe",
+       "Chinese Vegetable",
+       "চাইনিজ ভেজিটেবল",
+       "chinese vegetable recipe bangla",
+       "Chinese vegetable recipe Bangla",
+       "Bangladeshi chinese vegetable"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "Black Pepper For Eyes: आंखों के लिए काफी फायदेमंद है काली मिर्च का सेवन | Health Tips",
-      "channel": "India.com",
-      "views": 1364850,
-      "subs": 1540000,
-      "ratio": 0.9,
-      "age_days": 1185,
-      "seconds": 84,
+      "title": "Kono Rupkothar Deshe  (কোনও রুপকথার দেশে)  I Bojhena Se Bojhena Lyrics Song [Lofi Song]  I  Be Happy",
+      "channel": "Be Happy ♪",
+      "views": 15486283,
+      "subs": 105000,
+      "ratio": 147.5,
+      "age_days": 1689,
+      "seconds": 266,
       "tags": [
-       "black pepper",
-       "black pepper benefits",
-       "black pepper for digestion",
-       "benefits of black pepper",
-       "black pepper health benefits",
-       "health benefits of black pepper"
+       "#Lyricsvideosong",
+       "#behappy"
       ]
      },
      {
-      "title": "मिर्च से हाथों में होने वाली जलन को चुटकी में दूर करे- Get Rid Of Chili Burn - Tuber Tip",
-      "channel": "Tuber Tip",
-      "views": 996655,
-      "subs": 81000,
-      "ratio": 12.3,
-      "age_days": 3512,
-      "seconds": 79,
+      "title": "সবজির রং ঠিক রেখে যেভাবে চাইনিজ ভেজিটেবল রান্না করবেন । Bangladeshi Chinese Vegetable Recipe",
+      "channel": "andcook bangla",
+      "views": 5684757,
+      "subs": 1140000,
+      "ratio": 5.0,
+      "age_days": 832,
+      "seconds": 578,
       "tags": [
-       "Hathoon say mirch ki jalan khtam karny kay liya",
-       "mirch",
-       "jalan",
-       "Hathoon say mirch",
-       "jalan khtam karny kay liya",
-       "Hathoon say mirch ki jalan"
+       "chinese vegetable recipe",
+       "Chinese Vegetable",
+       "চাইনিজ ভেজিটেবল",
+       "chinese vegetable recipe bangla",
+       "Chinese vegetable recipe Bangla",
+       "Bangladeshi chinese vegetable"
       ]
      },
      {
-      "title": "मिर्च से हाथों में होने वाली जलन को चुटकी में दूर करे | Get Rid Of Chili Burn | CK Kitchen Corner",
-      "channel": "CK Noor Vlogs",
-      "views": 719395,
-      "subs": 205000,
-      "ratio": 3.5,
-      "age_days": 2001,
-      "seconds": 150,
+      "title": "এই গানটা শুধু গান নয় প্রতিটি বাঙালির আবেগ 😌❤️💫 || Shreya Ghoshal - Status Video 💞",
+      "channel": "SUBHA CREATION",
+      "views": 1655453,
+      "subs": 4250,
+      "ratio": 389.5,
+      "age_days": 1221,
+      "seconds": 29,
+      "tags": []
+     },
+     {
+      "title": "পুকুরের জলের রং সবুজ করার কৌশল ( How to Grow Phytoplankton in Pond )",
+      "channel": "AM AQUA",
+      "views": 386328,
+      "subs": 66100,
+      "ratio": 5.8,
+      "age_days": 2034,
+      "seconds": 747,
       "tags": [
-       "CK Kitchen Corner",
-       "Indian Recipes",
-       "Food",
-       "Rasoi",
-       "Quick Recipes",
-       "Easy Recipes"
+       "পুকুরের জলের রং সবুজ করার কৌশল",
+       "How to Grow Phytoplankton in Pond",
+       "ফাইটোপ্ল্যাঙ্কটন",
+       "pond culture",
+       "Phytoplankton culture",
+       "fish eating plankton"
       ]
      },
      {
-      "title": "आँखों में जलन और चुभन ? | Dry Eyes : क्या है, लक्षण, और इलाज ? | Dr. Tushar Grover",
-      "channel": "Vision Eye Centre",
-      "views": 712690,
-      "subs": 14900,
-      "ratio": 47.8,
-      "age_days": 910,
-      "seconds": 158,
+      "title": "৩ টি সহজ পদ্ধতি পুকুরের পানি রং সবুজ।কাপ মিশ্র মাছে পানি সবুজ @bekartoentrepreneur",
+      "channel": "বেকার to Entrepreneur",
+      "views": 320420,
+      "subs": 30600,
+      "ratio": 10.5,
+      "age_days": 1212,
+      "seconds": 492,
       "tags": [
-       "आंखों की जलन",
-       "Dry Eyes का इलाज",
-       "Vision Eye Centre",
-       "आंखों की चुभन",
-       "आंसू की कमी",
-       "Eye Care"
-      ]
-     },
-     {
-      "title": "आंखों के ऑपरेशन के बाद हमें क्या-क्या सावधानियां बरतनी चाहिए? Eye care after surgery | SBEH | Raipur",
-      "channel": "Sai Baba Eye Hospital",
-      "views": 404474,
-      "subs": 8950,
-      "ratio": 45.2,
-      "age_days": 1808,
-      "seconds": 282,
-      "tags": [
-       "SaiBaba Eye Hospital",
-       "Chhattisgarh",
-       "Eye Care",
-       "Eye Care Tips",
-       "Glaucoma",
-       "motiyabind operation"
+       "৩ টি সহজ পদ্ধতি পুকুরের পানি রং সবুজ",
+       "কাপ মিশ্র মাছে পানি সবুজ",
+       "মাছ চাষ",
+       "মাছ",
+       "পানি সবুজ করার পদ্ধতি",
+       "পুকুরের পানি সবুজ"
       ]
      }
     ]
    }
   },
-  "kitchen tips in hindi": {
+  "sobuj alu khawa jay ki": {
+   "suggest": [],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 320,
+    "share_shorts": 0.0,
+    "share_questions": 0.33,
+    "median_title_chars": 91,
+    "recurring_words": [
+     "bangla",
+     "sobuj",
+     "potatoes"
+    ],
+    "common_tags": [],
+    "outliers": [
+     {
+      "title": "ফুফুর বাড়ি যাওয়ার অভিযান! 🚆🥔🍅 | ট্রেনে করে গ্রামে ঘুরতে গেল পুরো পরিবার | Bangla Vegetable Cartoon ",
+      "channel": "সাধু সবজি",
+      "views": 1737052,
+      "subs": 5130,
+      "ratio": 338.6,
+      "age_days": 74,
+      "seconds": 740,
+      "tags": [
+       "ai",
+       "ai cartoon",
+       "ai story",
+       "ai video",
+       "sobji cartoon",
+       "vegetable"
+      ]
+     },
+     {
+      "title": "#SundaySuspense​ | Saradindu Bandapadhyay | Sobuj Chosma | Mirchi 98.3",
+      "channel": "Bangla Fiction",
+      "views": 164354,
+      "subs": 6900,
+      "ratio": 23.8,
+      "age_days": 2017,
+      "seconds": 1971,
+      "tags": [
+       "sunday suspense",
+       "mirchi bangla",
+       "bangla golpo",
+       "sunday suspense new",
+       "latest sunday suspense",
+       "latest sunday suspense episode"
+      ]
+     },
+     {
+      "title": "सिर्फ 1 छत, कमाई के 4 रास्ते! | Rooftop Integrated Farming Masterplan | sobuj Garden Hindi ",
+      "channel": "Sobuj Garden Hindi ",
+      "views": 499234,
+      "subs": 116000,
+      "ratio": 4.3,
+      "age_days": 294,
+      "seconds": 496,
+      "tags": [
+       "Integrated farming",
+       "Integrated farming masterplan",
+       "Rooftop farming",
+       "Roof garden business ideas",
+       "Business ideas",
+       "chhat par kheti kaise kare"
+      ]
+     },
+     {
+      "title": "করলার রং সবুজ রেখে তিতা ছাড়া সবচেয়ে মজার করলা আলু ভাজি রান্না করার পদ্ধতি টিপস & ট্রিকস সহ",
+      "channel": "Rj Kitchen",
+      "views": 2203701,
+      "subs": 762000,
+      "ratio": 2.9,
+      "age_days": 2670,
+      "seconds": 251,
+      "tags": [
+       "করলা আলু ভাজি রান্না",
+       "‌Korola alu vaji",
+       "তিতা ছাড়া সবচেয়ে বেশি স্বাদের করলা আলু ভাজি রান্না",
+       "Korola Alu vaji Rj kitchen",
+       "Tita sara Korola Alu vaji",
+       "টিপস-এন্ড-ট্রিকস সহ"
+      ]
+     },
+     {
+      "title": "জেনে নিন কোন শাকের কি কি গুণ?  Health Tips Bangla | সুস্থ থাকার উপায়",
+      "channel": "Panvision TV",
+      "views": 6995962,
+      "subs": 2560000,
+      "ratio": 2.7,
+      "age_days": 3238,
+      "seconds": 207,
+      "tags": [
+       "Health Tips Bangla",
+       "কোন শাকের কি কি গুণ",
+       "সুস্থ থাকার উপায়",
+       "health tips in bengali",
+       "health tips and tricks",
+       "health tips videos"
+      ]
+     },
+     {
+      "title": "আলু কুলচা তেল নয় এবার জল দিয়েই বানিয়ে নিন দোকানের মতো|Aloo Kulcha Recipe in bangla|Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 9043261,
+      "subs": 3970000,
+      "ratio": 2.3,
+      "age_days": 883,
+      "seconds": 646,
+      "tags": [
+       "Aloo Kulcha Recipe",
+       "কুলচা রেসিপি",
+       "কুলচা বানানোর রেসিপি",
+       "masala kulcha recipe",
+       "kulcha recipe",
+       "recipe on tawa"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "আলু কুলচা তেল নয় এবার জল দিয়েই বানিয়ে নিন দোকানের মতো|Aloo Kulcha Recipe in bangla|Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 9043261,
+      "subs": 3970000,
+      "ratio": 2.3,
+      "age_days": 883,
+      "seconds": 646,
+      "tags": [
+       "Aloo Kulcha Recipe",
+       "কুলচা রেসিপি",
+       "কুলচা বানানোর রেসিপি",
+       "masala kulcha recipe",
+       "kulcha recipe",
+       "recipe on tawa"
+      ]
+     },
+     {
+      "title": "জেনে নিন কোন শাকের কি কি গুণ?  Health Tips Bangla | সুস্থ থাকার উপায়",
+      "channel": "Panvision TV",
+      "views": 6995962,
+      "subs": 2560000,
+      "ratio": 2.7,
+      "age_days": 3238,
+      "seconds": 207,
+      "tags": [
+       "Health Tips Bangla",
+       "কোন শাকের কি কি গুণ",
+       "সুস্থ থাকার উপায়",
+       "health tips in bengali",
+       "health tips and tricks",
+       "health tips videos"
+      ]
+     },
+     {
+      "title": "করলার রং সবুজ রেখে তিতা ছাড়া সবচেয়ে মজার করলা আলু ভাজি রান্না করার পদ্ধতি টিপস & ট্রিকস সহ",
+      "channel": "Rj Kitchen",
+      "views": 2203701,
+      "subs": 762000,
+      "ratio": 2.9,
+      "age_days": 2670,
+      "seconds": 251,
+      "tags": [
+       "করলা আলু ভাজি রান্না",
+       "‌Korola alu vaji",
+       "তিতা ছাড়া সবচেয়ে বেশি স্বাদের করলা আলু ভাজি রান্না",
+       "Korola Alu vaji Rj kitchen",
+       "Tita sara Korola Alu vaji",
+       "টিপস-এন্ড-ট্রিকস সহ"
+      ]
+     },
+     {
+      "title": "শীতের নতুন ছোট আলুর দম সাথে লুচির রেসিপি | Bengali Aloo'r Dum recipe | Atanur Rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 1961082,
+      "subs": 3970000,
+      "ratio": 0.5,
+      "age_days": 1075,
+      "seconds": 606,
+      "tags": [
+       "আমিষ আলুর দম",
+       "বিয়েবাড়ির স্পেশাল আলুর দম",
+       "perfect bengali aloor dom recipe",
+       "bengali style alur dum",
+       "choto aloor dom ki bhabe banay",
+       "perfect aloor dom recipe"
+      ]
+     },
+     {
+      "title": "ফুফুর বাড়ি যাওয়ার অভিযান! 🚆🥔🍅 | ট্রেনে করে গ্রামে ঘুরতে গেল পুরো পরিবার | Bangla Vegetable Cartoon ",
+      "channel": "সাধু সবজি",
+      "views": 1737052,
+      "subs": 5130,
+      "ratio": 338.6,
+      "age_days": 74,
+      "seconds": 740,
+      "tags": [
+       "ai",
+       "ai cartoon",
+       "ai story",
+       "ai video",
+       "sobji cartoon",
+       "vegetable"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips bangla": {
    "suggest": [
     {
      "phrase": "kitchen tips",
-     "score": 9.62
+     "score": 5.08
     },
     {
-     "phrase": "kitchen टिप्स",
-     "score": 8.96
+     "phrase": "kitchen tips and tricks bangla",
+     "score": 2.5
     },
     {
-     "phrase": "kitchen tricks",
-     "score": 5.6
-    },
-    {
-     "phrase": "kitchen tips in hindi useful information",
-     "score": 4.5
-    },
-    {
-     "phrase": "kitchen tips and tricks in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "kitchen deep cleaning tips in hindi",
-     "score": 1.67
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks in hindi",
-     "score": 1.48
-    },
-    {
-     "phrase": "kitchen cleaning tips in hindi",
-     "score": 1.33
-    },
-    {
-     "phrase": "kitchen tips shorts",
-     "score": 1.29
-    },
-    {
-     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "phrase": "kitchen tips in bangla",
      "score": 1.0
     },
     {
-     "phrase": "kitchen tips and tricks",
-     "score": 0.87
+     "phrase": "kitchen cleaning tips and tricks bangla",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 14,
+    "median_seconds": 742,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 95,
+    "recurring_words": [
+     "kitchen",
+     "tips",
+     "amazing",
+     "tricks",
+     "bengali"
+    ],
+    "common_tags": [
+     "kitchen tips",
+     "tips",
+     "tricks",
+     "kitchen hacks",
+     "15 kitchen tips",
+     "amazing kitchen tips and tricks",
+     "kitchen tips bangla",
+     "কিচেন টিপস"
+    ],
+    "outliers": [
+     {
+      "title": "গৃহিণীদের জেনে রাখা ভালো এই ১৫ টি কিচেন টিপস | 15 Amazing kitchen Tips & Tricks |",
+      "channel": "Tasnim's world ",
+      "views": 333191,
+      "subs": 6390,
+      "ratio": 52.1,
+      "age_days": 1149,
+      "seconds": 912,
+      "tags": [
+       "গৃহিণীদের জেনে রাখা ভালো এই ১৫ টি কিচেন টিপস",
+       "15 Amazing kitchen Tips & Tricks",
+       "kitchen tips",
+       "অবিশ্বাস্য কিচেন টিপস",
+       "tasnim's world"
+      ]
+     },
+     {
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325401,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1210,
+      "seconds": 1166,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 120342,
+      "subs": 7750,
+      "ratio": 15.5,
+      "age_days": 1225,
+      "seconds": 1338,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "✨স্মার্ট গৃহিণীদের জন্য অসাধারণ ১২ টি কিচেন টিপস্ যা দেখলে আপনার উপকারে আসবেই😱Kitchen Tips & Tricks ",
+      "channel": "Faria's family vlog ",
+      "views": 61869,
+      "subs": 4210,
+      "ratio": 14.7,
+      "age_days": 220,
+      "seconds": 734,
+      "tags": []
+     },
+     {
+      "title": "গৃহিনীদের এক্ষুনি জানা জরুরী রান্নাঘরের ৮টি গুরুত্বপূর্ণ টিপস| kitchen tips Bangla| kitchen hacks",
+      "channel": "Smart Health BD",
+      "views": 355999,
+      "subs": 24200,
+      "ratio": 14.7,
+      "age_days": 2560,
+      "seconds": 357,
+      "tags": [
+       "রান্নাঘরের টিপস",
+       "ranna ghorer tips",
+       "কিচেন টিপস",
+       "সেরা ৫ টি রান্না ঘরের টিপস",
+       "kitchen tips bangla",
+       "Kitchen hacks"
+      ]
+     },
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526518,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2348,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "🤭সংসারের খরচ বাচাতে অসাধারণ ১০ টি কিচেন টিপস ||10 Smart Kitchen Tips||Easy Kitchen Hacks.",
+      "channel": "Mukta's Daily Vlog",
+      "views": 594429,
+      "subs": 49700,
+      "ratio": 12.0,
+      "age_days": 954,
+      "seconds": 750,
+      "tags": []
+     },
+     {
+      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 139268,
+      "subs": 19500,
+      "ratio": 7.1,
+      "age_days": 494,
+      "seconds": 871,
+      "tags": []
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526518,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2348,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "স্মার্ট গৃহিণী দের  জন্য কিছু স্মার্ট কিচেন টিপস || cooking tips || Amazing kitchen tips",
+      "channel": "Debjani's Vlog",
+      "views": 625523,
+      "subs": 656000,
+      "ratio": 1.0,
+      "age_days": 1677,
+      "seconds": 586,
+      "tags": [
+       "kitchen tips",
+       "কিচেন টিপস",
+       "রান্নার টিপস",
+       "সহজ টিপস",
+       "স্মার্ট গৃহিণী দের টিপস",
+       "দরকারি টিপস"
+      ]
+     },
+     {
+      "title": "🤭সংসারের খরচ বাচাতে অসাধারণ ১০ টি কিচেন টিপস ||10 Smart Kitchen Tips||Easy Kitchen Hacks.",
+      "channel": "Mukta's Daily Vlog",
+      "views": 594429,
+      "subs": 49700,
+      "ratio": 12.0,
+      "age_days": 954,
+      "seconds": 750,
+      "tags": []
+     },
+     {
+      "title": "গৃহিনীদের এক্ষুনি জানা জরুরী রান্নাঘরের ৮টি গুরুত্বপূর্ণ টিপস| kitchen tips Bangla| kitchen hacks",
+      "channel": "Smart Health BD",
+      "views": 355999,
+      "subs": 24200,
+      "ratio": 14.7,
+      "age_days": 2560,
+      "seconds": 357,
+      "tags": [
+       "রান্নাঘরের টিপস",
+       "ranna ghorer tips",
+       "কিচেন টিপস",
+       "সেরা ৫ টি রান্না ঘরের টিপস",
+       "kitchen tips bangla",
+       "Kitchen hacks"
+      ]
+     },
+     {
+      "title": "গৃহিণীদের জেনে রাখা ভালো এই ১৫ টি কিচেন টিপস | 15 Amazing kitchen Tips & Tricks |",
+      "channel": "Tasnim's world ",
+      "views": 333191,
+      "subs": 6390,
+      "ratio": 52.1,
+      "age_days": 1149,
+      "seconds": 912,
+      "tags": [
+       "গৃহিণীদের জেনে রাখা ভালো এই ১৫ টি কিচেন টিপস",
+       "15 Amazing kitchen Tips & Tricks",
+       "kitchen tips",
+       "অবিশ্বাস্য কিচেন টিপস",
+       "tasnim's world"
+      ]
+     }
+    ]
+   }
+  },
+  "bengali kitchen tips": {
+   "suggest": [
+    {
+     "phrase": "bengali ranna banna",
+     "score": 13.83
     },
     {
-     "phrase": "kitchen ke tips",
-     "score": 0.75
+     "phrase": "bengali recipe",
+     "score": 9.95
     },
     {
-     "phrase": "new kitchen tips",
+     "phrase": "bengali ranna",
+     "score": 9.22
+    },
+    {
+     "phrase": "kitchen cleaning tips in bengali",
+     "score": 2.0
+    },
+    {
+     "phrase": "kitchen tips",
+     "score": 1.33
+    },
+    {
+     "phrase": "bengali cooking recipe",
+     "score": 1.15
+    },
+    {
+     "phrase": "bengali ranna recipe",
+     "score": 0.53
+    },
+    {
+     "phrase": "kitchen tips bangla",
+     "score": 0.5
+    },
+    {
+     "phrase": "kitchen vastu tips in bengali",
      "score": 0.33
-    },
-    {
-     "phrase": "kitchen vastu tips in hindi",
-     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 764,
+    "median_seconds": 451,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 96,
+    "median_title_chars": 87,
     "recurring_words": [
-     "kitchen",
      "tips",
-     "hindi",
-     "amazing",
-     "hacks",
-     "best",
-     "tricks"
+     "kitchen",
+     "bengali",
+     "tricks",
+     "amazing"
     ],
     "common_tags": [
-     "best kitchen tips",
-     "new kitchen tips",
+     "kitchen tips",
      "kitchen hacks",
-     "chhaya rasoi",
-     "latest kitchen tips",
-     "11 kitchen tips",
-     "maa yeh kaise karun",
-     "best kitchen hacks"
+     "tips",
+     "tricks",
+     "15 kitchen tips",
+     "amazing kitchen tips and tricks",
+     "kitchen tips and tricks",
+     "kitchen tips bangla"
     ],
     "outliers": [
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212839,
-      "subs": 39500,
-      "ratio": 30.7,
-      "age_days": 568,
-      "seconds": 764,
+      "title": "এই টিপস গুলো জানলে প্রতিদিনের ঘরোয়া রান্নার স্বাদ বহুগুন বেড়ে যাবে | Usefull Kitchen Tips In Bengali",
+      "channel": " Sattvic Bengali Recipes",
+      "views": 301512,
+      "subs": 3490,
+      "ratio": 86.4,
+      "age_days": 1530,
+      "seconds": 364,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
+       "usefull kitchen tips",
+       "amezing kitchen tips for women",
+       "cooking tips",
+       "kitchen tip"
       ]
      },
      {
-      "title": "दादी माँ के 26 देसी किचन जुगाड़ | घर के मास्टरशेफ बनें इन टिप्स के साथ | Hindi Kitchen Hacks",
-      "channel": "Picante Curry",
-      "views": 1097178,
-      "subs": 38300,
-      "ratio": 28.6,
-      "age_days": 608,
-      "seconds": 348,
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 465464,
+      "subs": 6650,
+      "ratio": 70.0,
+      "age_days": 880,
+      "seconds": 722,
       "tags": [
-       "picante curry",
-       "time saving breakfast",
-       "desi kitchen tips",
-       "किचन टिप्स",
-       "healthy tips and tricks",
-       "healthy tips"
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
       ]
      },
      {
-      "title": "61 best tips and hacks #kitchentips #quotes #viral #cookinghacks #suvichar #usefultips #trending ",
-      "channel": "Anaya Education Channel",
-      "views": 1011221,
-      "subs": 47900,
-      "ratio": 21.1,
-      "age_days": 427,
-      "seconds": 629,
-      "tags": []
-     },
-     {
-      "title": "8 बहुत कम आने वाले किचन के टिप्स / 8 Amazing Kitchen Tips and Tricks In Hindi /Best Kitchen Tips",
-      "channel": "Chhaya Rasoi",
-      "views": 1933108,
-      "subs": 92800,
-      "ratio": 20.8,
-      "age_days": 934,
-      "seconds": 1232,
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325401,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1210,
+      "seconds": 1166,
       "tags": [
-       "Chhaya Rasoi",
-       "best kitchen tips",
-       "simple kitchen tips",
-       "new kitchen tips",
-       "latest kitchen tips",
-       "11 kitchen tips"
-      ]
-     },
-     {
-      "title": "90 जादुई Kitchen Hacks! हर काम होगा आधा | Kitchen Tips & Science",
-      "channel": "chef Mohan",
-      "views": 1085509,
-      "subs": 74000,
-      "ratio": 14.7,
-      "age_days": 47,
-      "seconds": 921,
-      "tags": [
-       "Chef Mohan, Chef Mohan Kitchen, kitchen hacks, 90 kitchen hacks, cooking tips, food science hacks, best kitchen tips, masala kitchen tips, how to store flour, prevent weevils in flour, gas saving tips, easy cooking hacks, indian kitchen hacks, smart kitchen tricks, commercial chef secrets, cooking masterclass"
-      ]
-     },
-     {
-      "title": "11 बहुत ही काम आने वाले किचन टिप्स/10 Amazing Kitchen Tips In Hindi/Best Kitchen Tips in Hindi/#tips",
-      "channel": "Healthy kitchen 1M",
-      "views": 1116005,
-      "subs": 161000,
-      "ratio": 6.9,
-      "age_days": 42,
-      "seconds": 685,
-      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
        "kitchen hacks",
-       "cooking hacks",
-       "food hacks",
-       "easy kitchen hacks",
-       "quick cooking ideas",
-       "time saving kitchen hacks"
+       "amazing kitchen tips and tricks"
       ]
      },
      {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi /11 Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 712802,
-      "subs": 250000,
-      "ratio": 2.9,
-      "age_days": 755,
-      "seconds": 895,
+      "title": "8 AMAZING COOKING TIPS IN BANGLA | TIPS FOR COOKING MORE DELICIOUS",
+      "channel": "Sahojiya-r sohoj Tips",
+      "views": 412501,
+      "subs": 17100,
+      "ratio": 24.1,
+      "age_days": 2031,
+      "seconds": 443,
       "tags": [
-       "amazing kitchen tips and tricks in hindi",
-       "11 बहुत काम आने वाले किचन के टिप्स",
-       "11 kitchen tips",
-       "best kitchen tips",
-       "new kitchen tips",
-       "latest kitchen tips"
+       "COOKING TIPS",
+       "KITCHEN TIPS",
+       "AMAZING COOKING TIPS",
+       "COOKING TIPS BANGLA",
+       "KITCHEN TIPS BANGLA",
+       "TIPS FOR MORE DELICIOUS RECIPE"
       ]
      },
      {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi/ Useful Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 553202,
-      "subs": 250000,
-      "ratio": 2.2,
-      "age_days": 683,
-      "seconds": 988,
+      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 120342,
+      "subs": 7750,
+      "ratio": 15.5,
+      "age_days": 1225,
+      "seconds": 1338,
       "tags": [
-       "11 बहुत काम आने वाले किचन के टिप्स",
-       "amazing kitchen tips",
-       "11 amazing kitchen tips in hindi",
-       "best kitchen tips",
-       "useful kitchen tips",
-       "new kitchen tips"
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
       ]
+     },
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526518,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2348,
+      "seconds": 841,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
+      ]
+     },
+     {
+      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 139265,
+      "subs": 19500,
+      "ratio": 7.1,
+      "age_days": 494,
+      "seconds": 871,
+      "tags": []
      }
     ],
     "top_by_views": [
      {
-      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 16818043,
-      "subs": 14600000,
-      "ratio": 1.2,
-      "age_days": 2475,
-      "seconds": 674,
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526518,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2348,
+      "seconds": 841,
       "tags": [
-       "kitchen tips and tricks",
-       "cooking hacks",
-       "cooking tips by kabita",
-       "kabitaskitchen",
-       "cooking tips",
-       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
       ]
      },
      {
-      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
-      "channel": "Masala Kitchen",
-      "views": 2588583,
-      "subs": 8960000,
-      "ratio": 0.3,
-      "age_days": 1085,
-      "seconds": 1022,
+      "title": "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস | kitchen tips and tricks in Bengali |",
+      "channel": "MA MASI KITCHEN",
+      "views": 649988,
+      "subs": 423000,
+      "ratio": 1.5,
+      "age_days": 2224,
+      "seconds": 368,
       "tags": [
+       "কিচেন টিপস",
+       "আপনার রান্নাঘরের পরিশ্রম অর্ধ্যেক করতে দশটি অজানা কিচেন টিপস",
+       "kitchen tips and tricks in Bengali",
+       "bengali kitchen tips",
        "kitchen hacks",
-       "small kitchen hacks",
-       "top 10 kitchen hacks",
-       "best kitchen hacks",
-       "kitchen hacks and tips",
-       "kitchen hacks and tricks"
+       "useful kitchen hacks in bengali"
       ]
      },
      {
-      "title": "8 बहुत कम आने वाले किचन के टिप्स / 8 Amazing Kitchen Tips and Tricks In Hindi /Best Kitchen Tips",
-      "channel": "Chhaya Rasoi",
-      "views": 1933108,
-      "subs": 92800,
-      "ratio": 20.8,
-      "age_days": 934,
-      "seconds": 1232,
+      "title": "রান্নাঘর ঝা চকচকে করার Cleaning টিপস্ ও সাজিয়ে গুছিয়ে রাখার 15 টা টিপস্ যা না জানলে মিস করবেন ❤️",
+      "channel": "Monalisaa Lifestyle ",
+      "views": 465464,
+      "subs": 6650,
+      "ratio": 70.0,
+      "age_days": 880,
+      "seconds": 722,
       "tags": [
-       "Chhaya Rasoi",
-       "best kitchen tips",
-       "simple kitchen tips",
-       "new kitchen tips",
-       "latest kitchen tips",
-       "11 kitchen tips"
+       "no cost kitchen organiser",
+       "kitchen organization",
+       "kitchen cleaning tips",
+       "new tips and tricks",
+       "home management",
+       "housewife vlog"
       ]
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1212839,
-      "subs": 39500,
-      "ratio": 30.7,
-      "age_days": 568,
-      "seconds": 764,
+      "title": "8 AMAZING COOKING TIPS IN BANGLA | TIPS FOR COOKING MORE DELICIOUS",
+      "channel": "Sahojiya-r sohoj Tips",
+      "views": 412501,
+      "subs": 17100,
+      "ratio": 24.1,
+      "age_days": 2031,
+      "seconds": 443,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
+       "COOKING TIPS",
+       "KITCHEN TIPS",
+       "AMAZING COOKING TIPS",
+       "COOKING TIPS BANGLA",
+       "KITCHEN TIPS BANGLA",
+       "TIPS FOR MORE DELICIOUS RECIPE"
       ]
      },
      {
-      "title": "11 बहुत ही काम आने वाले किचन टिप्स/10 Amazing Kitchen Tips In Hindi/Best Kitchen Tips in Hindi/#tips",
-      "channel": "Healthy kitchen 1M",
-      "views": 1116005,
-      "subs": 161000,
-      "ratio": 6.9,
-      "age_days": 42,
-      "seconds": 685,
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325401,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1210,
+      "seconds": 1166,
       "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
        "kitchen hacks",
-       "cooking hacks",
-       "food hacks",
-       "easy kitchen hacks",
-       "quick cooking ideas",
-       "time saving kitchen hacks"
+       "amazing kitchen tips and tricks"
       ]
      }
     ]
