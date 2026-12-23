@@ -1,0 +1,563 @@
+{
+ "series": "jungle",
+ "slug": "thak",
+ "title": "ठाक की आदमख़ोर बाघिन",
+ "topic": "The Thak man-eating tigress (Jim Corbett, 1938)",
+ "lesson": "The Thak tigress, credited with four deaths in eastern Kumaon, was Jim Corbett's last man-eater, lured by his imitation of a tiger's mating call on 30 November 1938; an old septic wound may have driven her to hunt people.",
+ "notes": "Shadows of the Jungle, for release 24 Dec 2026. Wikipedia pages only (one publisher, three pages), so all claims are PARTIALLY VERIFIED; the Thak man-eater article and Corbett's book were not read; short because the sources are thin.",
+ "clip_name": "Thak_all_part_{p}_clip{n:02d}_final.mp4",
+ "job_title": "Thak part {p}",
+ "packaging": {
+  "title": "ठाक की आदमख़ोर बाघिन | Thak Man-Eater #jimcorbett #tiger",
+  "description": "ठाक की आदमख़ोर बाघिन: जिम कॉर्बेट का आख़िरी शिकार। कई नाकाम कोशिशों के बाद कॉर्बेट ने बाघ की प्रणय-पुकार की नक़ल की, और तीस नवंबर उन्नीस सौ अड़तीस को उसके हमले रुक गए। इतिहास के स्रोतों पर आधारित; गिनती और वजह पर स्रोत साफ़ नहीं हैं, यह भी बताया गया है। आपके हिसाब से ऐसी कहानियों का सबसे ज़रूरी सबक़ क्या है? कमेंट में बताइए।\n\n#jimcorbett #thak #manaters #tiger",
+  "tags": [
+   "thak man eater",
+   "jim corbett",
+   "thak tigress",
+   "man eaters of kumaon",
+   "jim corbett story in hindi",
+   "kumaon history",
+   "bengal tiger",
+   "aadamkhor bagh"
+  ],
+  "title_card": "ठाक की आदमख़ोर बाघिन"
+ },
+ "thumb": {
+  "line1": "ठाक की",
+  "line2": "बाघिन",
+  "tag": "कुमाऊँ, 1938",
+  "side": "left"
+ },
+ "poster": {
+  "title1": "THE THAK",
+  "title2": "MAN-EATER",
+  "num": "",
+  "banner": "CORBETT'S LAST HUNT!",
+  "tag": "KUMAON • 1938",
+  "place": "30 NOVEMBER 1938",
+  "hindi": "ठाक की आदमख़ोर बाघिन",
+  "hero_x": 0.5
+ },
+ "end": {
+  "channel": "Echoes of Time",
+  "line": "शैडोज़ ऑफ़ द जंगल | असली मुठभेड़ें, अनकहा डर",
+  "clip_n": 14,
+  "subject": "a calm blue-hour forest valley with campfire-warm lights of a distant village, drifting mist, fireflies and a lone owl flying across the sky",
+  "motion": "fireflies drift through the mist, an owl flies across the blue sky and the distant village lights flicker"
+ },
+ "cast": {
+  "CORBETT": "JIM CORBETT: lean weathered man of 55, tanned angular face, grey-flecked hair, faded khaki jacket, wide-brimmed felt hat, rifle always held low (period reconstruction).",
+  "TIGRESS": "THE TIGRESS: female Bengal tigress, pale orange coat, narrow black stripes, a healed scar on one flank (cinematic reconstruction, not documented).",
+  "TRACKER": "THE TRACKER: thin barefoot Kumaoni man of 40, white cotton cap, brown wool vest, calm watchful face (invented villager)."
+ },
+ "sources": [
+  "Wikipedia: Man-Eaters of Kumaon",
+  "Wikipedia: Jim Corbett",
+  "Wikipedia: Tiger attack (Thak man-eater section)"
+ ],
+ "research": {
+  "sources": [
+   {
+    "id": "S2",
+    "title": "Man-Eaters of Kumaon",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Man-Eaters_of_Kumaon",
+    "opened": true
+   },
+   {
+    "id": "S3",
+    "title": "Jim Corbett",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jim_Corbett",
+    "opened": true
+   },
+   {
+    "id": "S4",
+    "title": "Tiger attack (Thak man-eater section)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tiger_attack",
+    "opened": true
+   }
+  ],
+  "claims": [
+   {
+    "id": "T1",
+    "text": "The Thak man-eater was a tigress from the eastern Kumaon division",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "id": "T2",
+    "text": "She killed four people (the only victim count in the opened pages, no source given)",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "id": "T3",
+    "text": "She became famous as the last hunt of Jim Corbett",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "id": "T4",
+    "text": "After numerous failed attempts in which she seemed to anticipate every ambush, Corbett resorted to imitating a tiger's mating call",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "id": "T5",
+    "text": "Corbett had noted that the tigress was in heat",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "id": "T6",
+    "text": "The call lured her in, ending the attacks on 30 November 1938",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "id": "T7",
+    "text": "The Man-Eaters of Kumaon contents list: the Thak man-eater, the last man-eater Corbett shot in November 1938 (aged 63)",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S2"
+    ]
+   },
+   {
+    "id": "T8",
+    "text": "Man-Eaters of Kumaon was first published in 1944 by Oxford University Press in India",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S2"
+    ]
+   },
+   {
+    "id": "T9",
+    "text": "Post-mortem: the tigress was in perfect physical condition except for two old buckshot wounds, one of which had become septic; Corbett was born 25 July 1875 in Naini Tal and died 19 April 1955 in Nyeri, Kenya",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "id": "T10",
+    "text": "The septic wound had healed with the skin fused to the flesh beneath, which might have caused intense pain whenever she moved",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "id": "T11",
+    "text": "Corbett said the wound could quite reasonably have been the cause of her becoming a man-eater, but admitted it was difficult to say how debilitating it was",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "id": "T12",
+    "text": "Corbett learned her injuries came from hunters waiting over kills, which he thought explained why she kept seeing through his traps",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S4"
+    ]
+   }
+  ],
+  "chronology": [
+   {
+    "when": "25 Jul 1875",
+    "what": "Corbett is born in Naini Tal",
+    "claims": [
+     "T9"
+    ]
+   },
+   {
+    "when": "30 Nov 1938",
+    "what": "the Thak tigress is lured by the mating call; the attacks end",
+    "claims": [
+     "T6"
+    ]
+   },
+   {
+    "when": "1944",
+    "what": "Man-Eaters of Kumaon is first published",
+    "claims": [
+     "T8"
+    ]
+   },
+   {
+    "when": "19 Apr 1955",
+    "what": "Corbett dies in Nyeri, Kenya",
+    "claims": [
+     "T9"
+    ]
+   }
+  ],
+  "uncertainties": [
+   {
+    "question": "How many people did the Thak tigress kill?",
+    "views": [
+     "Tiger attack page: four, no source",
+     "No other opened page gives a count"
+    ]
+   },
+   {
+    "question": "Did the old wound make her a man-eater?",
+    "views": [
+     "Corbett: could quite reasonably have been the cause",
+     "Corbett also admitted it was difficult to say how debilitating it was"
+    ]
+   },
+   {
+    "question": "Where exactly were the attacks?",
+    "views": [
+     "Only 'eastern Kumaon division'; the Thak, Uttarakhand page does not exist"
+    ]
+   }
+  ],
+  "voices": [
+   {
+    "who": "Jim Corbett (hunter and author)",
+    "what": "his view of the wound and of why she saw through his traps, paraphrased on the Tiger attack page",
+    "claim": "T11"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "line": "कई कोशिशें नाकाम रहीं, क्योंकि बाघिन हर घात को पहले से भाँप लेती थी। कॉर्बेट ने फिर क्या किया?",
+   "kind": "night",
+   "subject": "a dark Kumaon forest at night under thick mist with a few tiny warm lantern lights far below",
+   "chapter": "1 · सवाल",
+   "label": null,
+   "claims": [
+    "T4"
+   ],
+   "sound": "night-crickets",
+   "shot": "Wide shot"
+  },
+  {
+   "line": "यह ठाक की आदमख़ोर बाघिन की कहानी है। वह जिम कॉर्बेट का आख़िरी शिकार थी।",
+   "kind": "tiger",
+   "subject": "a tigress walking through a sal forest in dim morning light",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T1",
+    "T3"
+   ],
+   "sound": "night-crickets",
+   "shot": "Medium shot"
+  },
+  {
+   "line": "कहानी इतिहास के स्रोतों पर आधारित है। जहाँ स्रोत एकमत नहीं, वहाँ हम साफ़ बताएँगे।",
+   "kind": "artifact",
+   "subject": "an old leather-bound book, a brass compass and an oil lantern on a rough wooden table",
+   "chapter": null,
+   "label": null,
+   "claims": [],
+   "sound": "night-crickets",
+   "shot": "Close-up"
+  },
+  {
+   "line": "वह पूर्वी कुमाऊँ की एक बाघिन थी। स्रोत गाँव या ज़िले का नाम नहीं बताते।",
+   "kind": "river",
+   "subject": "a forested river valley in eastern Kumaon with steep slopes and drifting mist",
+   "chapter": "2 · ठाक की बाघिन",
+   "label": null,
+   "claims": [
+    "T1"
+   ],
+   "sound": "night-crickets",
+   "shot": "High-angle shot"
+  },
+  {
+   "line": "एक पन्ने के मुताबिक़ उसने चार लोगों को मारा। इस गिनती का स्रोत वहाँ नहीं दिया गया।",
+   "kind": "artifact",
+   "subject": "a worn village ledger book and an oil lantern on a wooden table in warm light",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T2"
+   ],
+   "sound": "night-crickets",
+   "shot": "Low-angle shot"
+  },
+  {
+   "line": "यही कहानी कॉर्बेट की किताब में भी मिलती है।",
+   "kind": "village",
+   "subject": "a Kumaon hill village with stone houses and slate roofs at morning seen from far away",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T7"
+   ],
+   "sound": "night-crickets",
+   "shot": "Over-the-shoulder shot"
+  },
+  {
+   "line": "किताब 'मैन-ईटर्स ऑफ़ कुमाऊँ' उन्नीस सौ चौवालीस में ऑक्सफ़ोर्ड से छपी।",
+   "kind": "artifact",
+   "subject": "an old leather-bound book and a brass compass on a wooden table beside a lantern",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T8"
+   ],
+   "sound": "night-crickets",
+   "shot": "Extreme close-up"
+  },
+  {
+   "line": "किताब में ठाक की बाघिन का अध्याय है। वह नवंबर उन्नीस सौ अड़तीस का आख़िरी आदमख़ोर शिकार था।",
+   "kind": "hunter",
+   "subject": "a hunter with a rifle held low walking a misty forest trail at dawn seen from behind",
+   "chapter": "3 · आख़िरी शिकार",
+   "label": null,
+   "claims": [
+    "T7"
+   ],
+   "sound": "night-crickets",
+   "shot": "Aerial shot"
+  },
+  {
+   "line": "तब कॉर्बेट तिरसठ साल के थे। जन्म उनका पच्चीस जुलाई अठारह सौ पचहत्तर को नैनीताल में हुआ था।",
+   "kind": "hunter",
+   "subject": "a lone hunter silhouette on a ridge at dusk looking across misty hills",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T7",
+    "T9"
+   ],
+   "sound": "night-crickets",
+   "shot": "Wide shot"
+  },
+  {
+   "line": "स्रोत के मुताबिक़ वह कई घातों में हर जाल पहले से भाँप लेती थी।",
+   "kind": "tiger-close",
+   "subject": "the face of a tigress looking out from deep green foliage",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T4"
+   ],
+   "sound": "night-crickets",
+   "shot": "Medium shot"
+  },
+  {
+   "line": "कॉर्बेट ने नोट किया था कि बाघिन गर्मी में है। यानी वह साथी की तलाश में थी।",
+   "kind": "tiger",
+   "subject": "a tigress moving through a sal forest in the evening light with mist",
+   "chapter": "4 · प्रणय-पुकार",
+   "label": null,
+   "claims": [
+    "T5"
+   ],
+   "sound": "night-crickets",
+   "shot": "Close-up"
+  },
+  {
+   "line": "तब उन्होंने एक नया तरीक़ा आज़माया। उन्होंने बाघ की प्रणय-पुकार की नक़ल की।",
+   "kind": "night",
+   "subject": "a dark forest at night under moonlight and mist",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T4"
+   ],
+   "sound": "night-crickets",
+   "shot": "High-angle shot"
+  },
+  {
+   "line": "पुकार काम कर गई, और बाघिन खिंची चली आई।",
+   "kind": "tiger",
+   "subject": "a tigress moving through a misty forest in the evening light",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T6"
+   ],
+   "sound": "night-crickets",
+   "shot": "Low-angle shot"
+  },
+  {
+   "line": "तीस नवंबर उन्नीस सौ अड़तीस को उसके हमले हमेशा के लिए रुक गए।",
+   "kind": "forest",
+   "subject": "a calm sunrise over a green hill valley with soft mist",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T6"
+   ],
+   "sound": "night-crickets",
+   "shot": "Over-the-shoulder shot"
+  },
+  {
+   "line": "शिकार कैसे ख़त्म हुआ, इसका और ब्योरा हमारे स्रोत में नहीं है। हम उसे गढ़ेंगे नहीं।",
+   "kind": "artifact",
+   "subject": "an empty wooden table with a closed old book and a lantern in warm light",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T6"
+   ],
+   "sound": "night-crickets",
+   "shot": "Extreme close-up"
+  },
+  {
+   "line": "बाघिन के शरीर की जाँच में कुछ अजीब मिला। वह लगभग पूरी तरह स्वस्थ थी।",
+   "kind": "tiger-close",
+   "subject": "the face of a tigress in dim natural light with amber eyes",
+   "chapter": "5 · पुराना घाव",
+   "label": null,
+   "claims": [
+    "T9"
+   ],
+   "sound": "night-crickets",
+   "shot": "Aerial shot"
+  },
+  {
+   "line": "बस दो पुराने छर्रों के घाव थे। उनमें से एक में पाक पड़ गया था।",
+   "kind": "track",
+   "subject": "a tiger pugmark pressed into wet forest mud beside a fallen leaf",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T9"
+   ],
+   "sound": "night-crickets",
+   "shot": "Wide shot"
+  },
+  {
+   "line": "वह घाव भर चुका था, पर त्वचा नीचे के मांस से चिपक गई थी। हर हरकत पर तेज़ दर्द हो सकता था।",
+   "kind": "forest",
+   "subject": "a quiet misty hill forest path at dawn with fallen leaves",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T10"
+   ],
+   "sound": "night-crickets",
+   "shot": "Medium shot"
+  },
+  {
+   "line": "कॉर्बेट ने कहा कि यही घाव शायद उसके आदमख़ोर बनने की वजह रहा हो।",
+   "kind": "hunter",
+   "subject": "a hunter in khaki and a felt hat seen from behind resting on a rock overlooking a valley",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T11"
+   ],
+   "sound": "night-crickets",
+   "shot": "Close-up"
+  },
+  {
+   "line": "पर वे मानते थे कि घाव कितना तकलीफ़देह था, कहना मुश्किल है।",
+   "kind": "artifact",
+   "subject": "an old leather-bound book open on a wooden table next to a brass lantern",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T11"
+   ],
+   "sound": "night-crickets",
+   "shot": "High-angle shot"
+  },
+  {
+   "line": "उन्हें पता चला कि चोटें शिकारियों ने दी थीं। वे मारे शिकार पर घात लगाते थे।",
+   "kind": "village",
+   "subject": "a Kumaon hill village at dusk with smoke from slate roofs and terraced fields",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T12"
+   ],
+   "sound": "night-crickets",
+   "shot": "Low-angle shot"
+  },
+  {
+   "line": "कॉर्बेट के मुताबिक़ इसीलिए वह उनके जाल पहले से पहचान लेती थी।",
+   "kind": "night",
+   "subject": "a dark ridge line at night with distant lantern lights and heavy mist",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T12"
+   ],
+   "sound": "night-crickets",
+   "shot": "Over-the-shoulder shot"
+  },
+  {
+   "line": "कॉर्बेट उन्नीस सौ पचपन में केन्या में गुज़रे। पीछे रह गईं ये कहानियाँ।",
+   "kind": "hunter",
+   "subject": "a hunter silhouette on a ridge at sunset looking across misty hills",
+   "chapter": "6 · सबक़",
+   "label": null,
+   "claims": [
+    "T9"
+   ],
+   "sound": "night-crickets",
+   "shot": "Extreme close-up"
+  },
+  {
+   "line": "सबक़: कॉर्बेट के मुताबिक़ पुरानी चोट अक्सर बाघ को आदमख़ोर बना देती है।",
+   "kind": "tiger-close",
+   "subject": "the face of a tigress looking out from deep green foliage",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "T11"
+   ],
+   "sound": "night-crickets",
+   "shot": "Aerial shot"
+  },
+  {
+   "line": "आपके हिसाब से ऐसी कहानियों में सबसे ज़रूरी सबक़ क्या है? कमेंट में बताइए।",
+   "kind": "village",
+   "subject": "a calm Kumaon hill village at morning with smoke rising and terraced fields",
+   "chapter": null,
+   "label": null,
+   "claims": [],
+   "sound": "night-crickets",
+   "shot": "Wide shot"
+  },
+  {
+   "line": "यह कहानी स्रोतों पर आधारित है। जहाँ स्रोत एकमत नहीं, वहाँ हमने साफ़ बताया है।",
+   "kind": "artifact",
+   "subject": "an old leather-bound book and a brass lantern on a wooden table",
+   "chapter": null,
+   "label": null,
+   "claims": [],
+   "style": true,
+   "sound": "night-crickets",
+   "shot": "Medium shot"
+  },
+  {
+   "line": "वीडियो देखने के लिए धन्यवाद! ऐसे और दिलचस्प वीडियो देखने के लिए लाइक, शेयर और सब्सक्राइब ज़रूर करें।",
+   "kind": "forest",
+   "subject": "a calm blue-hour forest valley with soft mist and the first stars",
+   "chapter": null,
+   "label": null,
+   "claims": [],
+   "style": true,
+   "sound": "forest-morning",
+   "shot": "Close-up"
+  }
+ ]
+}

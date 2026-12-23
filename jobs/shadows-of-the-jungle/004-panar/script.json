@@ -1,0 +1,672 @@
+{
+ "series": "jungle",
+ "slug": "panar",
+ "title": "पनार का आदमख़ोर तेंदुआ",
+ "topic": "The Panar man-eating leopard (Jim Corbett, 1910)",
+ "lesson": "The Panar leopard, reported to have killed at least 400 people in Almora district, was killed by Jim Corbett in 1910; the figure is unsourced and why it hunted people is not settled.",
+ "notes": "Shadows of the Jungle, for release 23 Dec 2026. Wikipedia pages only (one publisher, four pages; Panar_Leopard redirects to Leopard attack), so all claims are PARTIALLY VERIFIED or weaker; hunt details are summary-derived and the film does not invent them; short because the sources are thin.",
+ "clip_name": "Panar_all_part_{p}_clip{n:02d}_final.mp4",
+ "job_title": "Panar part {p}",
+ "packaging": {
+  "title": "पनार का आदमख़ोर तेंदुआ | Panar Man-Eater #jimcorbett #leopard",
+  "description": "पनार का आदमख़ोर तेंदुआ: कहा जाता है कि उसने अल्मोड़ा के पनार इलाक़े में कम से कम चार सौ लोगों की जान ली, और जिम कॉर्बेट ने उसे उन्नीस सौ दस में मारा। इतिहास के स्रोतों पर आधारित; गिनती और वजह पर स्रोत साफ़ नहीं हैं, यह भी बताया गया है। आपके हिसाब से ऐसी कहानियों का सबसे ज़रूरी सबक़ क्या है? कमेंट में बताइए।\n\n#jimcorbett #panar #manaters #leopard",
+  "tags": [
+   "panar man eater",
+   "jim corbett",
+   "panar leopard",
+   "man eating leopard hindi",
+   "jim corbett story in hindi",
+   "kumaon history",
+   "almora history",
+   "aadamkhor tendua"
+  ],
+  "title_card": "पनार का आदमख़ोर तेंदुआ"
+ },
+ "thumb": {
+  "line1": "पनार का",
+  "line2": "आदमख़ोर",
+  "tag": "अल्मोड़ा, 1910",
+  "side": "left"
+ },
+ "poster": {
+  "title1": "THE PANAR",
+  "title2": "MAN-EATER",
+  "num": "400",
+  "banner": "REPORTED DEATHS!",
+  "tag": "JIM CORBETT'S HUNT",
+  "place": "ALMORA • 1910",
+  "hindi": "पनार का आदमख़ोर तेंदुआ",
+  "hero_x": 0.5
+ },
+ "end": {
+  "channel": "Echoes of Time",
+  "line": "शैडोज़ ऑफ़ द जंगल | असली मुठभेड़ें, अनकहा डर",
+  "clip_n": 16,
+  "subject": "a calm blue-hour forest valley with campfire-warm lights of a distant village, drifting mist, fireflies and a lone owl flying across the sky",
+  "motion": "fireflies drift through the mist, an owl flies across the blue sky and the distant village lights flicker"
+ },
+ "cast": {
+  "CORBETT": "JIM CORBETT: lean weathered man of 55, tanned angular face, grey-flecked hair, faded khaki jacket, wide-brimmed felt hat, rifle always held low (period reconstruction).",
+  "LEOPARD": "THE LEOPARD: adult male Indian leopard, golden-tan coat, dark rosettes, broad head (cinematic reconstruction, not documented).",
+  "TRACKER": "THE TRACKER: thin barefoot Kumaoni man of 40, white cotton cap, brown wool vest, calm watchful face (invented villager)."
+ },
+ "sources": [
+  "Wikipedia: Leopard attack (Leopard of Panar section)",
+  "Wikipedia: Man-Eaters of Kumaon",
+  "Wikipedia: Jim Corbett"
+ ],
+ "research": {
+  "sources": [
+   {
+    "id": "S1",
+    "title": "Leopard attack (Leopard of Panar section)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leopard_attack",
+    "opened": true
+   },
+   {
+    "id": "S2",
+    "title": "Man-Eaters of Kumaon",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Man-Eaters_of_Kumaon",
+    "opened": true
+   },
+   {
+    "id": "S3",
+    "title": "Jim Corbett",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jim_Corbett",
+    "opened": true
+   }
+  ],
+  "claims": [
+   {
+    "id": "P1",
+    "text": "The Panar leopard was a male leopard reported to have killed at least 400 people in the Panar region of the Almora district, Kumaon",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "id": "P2",
+    "text": "The page gives no source or breakdown for the 400 figure; it is 'reported'",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "id": "P3",
+    "text": "The page dates the killings only to 'the early 20th century'",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "id": "P4",
+    "text": "It apparently claimed significantly more lives than the Rudraprayag man-eater",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "id": "P5",
+    "text": "It got less attention from the British Indian press; Corbett put this down to Almora's remoteness",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "id": "P6",
+    "text": "Corbett heard of it while hunting the Champawat tiger in 1907 and set out to kill it in 1910; it was killed by him in 1910",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "id": "P7",
+    "text": "It followed on the heels of a very severe cholera outbreak (a timing statement, not a stated cause)",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "id": "P8",
+    "text": "Corbett shot his first man-eater, the Champawat tiger, in 1907",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S3"
+    ]
+   },
+   {
+    "id": "P9",
+    "text": "Corbett's view: leopards that scavenge epidemic corpses acquire a taste for human flesh and turn to killing when normal food is cut off",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "id": "P10",
+    "text": "No opened page states a firm reason why this leopard became a man-eater",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "id": "P11",
+    "text": "The Jim Corbett page says the Panar leopard took hundreds of victims in Kumaon and Garhwal divisions",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S3"
+    ]
+   },
+   {
+    "id": "P12",
+    "text": "Corbett was born in Naini Tal on 25 July 1875 and died in Nyeri, Kenya on 19 April 1955",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S3"
+    ]
+   },
+   {
+    "id": "P13",
+    "text": "Summary-derived: his first attempt in April 1910 was abandoned because of his work at Mokameh Ghat",
+    "status": "UNVERIFIED",
+    "sources": [
+     "S3"
+    ]
+   },
+   {
+    "id": "P14",
+    "text": "Summary-derived: he returned in September 1910 and killed it in a night hunt (no day given; details not in the pages)",
+    "status": "UNVERIFIED",
+    "sources": [
+     "S3"
+    ]
+   },
+   {
+    "id": "P15",
+    "text": "The book's list of ten stories includes Champawat, Chowgarh, Mohan, Kanda, Thak; no Panar entry appears in that list",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S2"
+    ]
+   },
+   {
+    "id": "P16",
+    "text": "Man-Eaters of Kumaon was first published in 1944 by Oxford University Press in India",
+    "status": "PARTIALLY VERIFIED",
+    "sources": [
+     "S2"
+    ]
+   }
+  ],
+  "chronology": [
+   {
+    "when": "25 Jul 1875",
+    "what": "Corbett is born in Naini Tal",
+    "claims": [
+     "P12"
+    ]
+   },
+   {
+    "when": "1907",
+    "what": "Corbett shoots the Champawat tiger and hears of the Panar leopard",
+    "claims": [
+     "P6",
+     "P8"
+    ]
+   },
+   {
+    "when": "Apr 1910",
+    "what": "first attempt abandoned (summary-derived)",
+    "claims": [
+     "P13"
+    ]
+   },
+   {
+    "when": "Sep 1910",
+    "what": "the leopard is killed in a night hunt (summary-derived)",
+    "claims": [
+     "P14"
+    ]
+   },
+   {
+    "when": "1944",
+    "what": "Man-Eaters of Kumaon is first published",
+    "claims": [
+     "P16"
+    ]
+   },
+   {
+    "when": "19 Apr 1955",
+    "what": "Corbett dies in Nyeri, Kenya",
+    "claims": [
+     "P12"
+    ]
+   }
+  ],
+  "uncertainties": [
+   {
+    "question": "How many people did the Panar leopard kill?",
+    "views": [
+     "Leopard attack page: reported at least 400, no source",
+     "Jim Corbett page: hundreds / over four hundred (summary)"
+    ]
+   },
+   {
+    "question": "Why did it become a man-eater?",
+    "views": [
+     "Corbett's view: scavenging epidemic corpses (cholera outbreak came just before)",
+     "No page states a proven cause"
+    ]
+   },
+   {
+    "question": "Exactly when and how was it killed?",
+    "views": [
+     "September 1910, night hunt (summary-derived)",
+     "The pages give no details of the hunt"
+    ]
+   },
+   {
+    "question": "Where is the Panar chapter?",
+    "views": [
+     "The book's list of ten stories shows no Panar entry"
+    ]
+   }
+  ],
+  "voices": [
+   {
+    "who": "Jim Corbett (hunter and author)",
+    "what": "his view that epidemic corpses taught leopards to eat people (as paraphrased on the Leopard attack page)",
+    "claim": "P9"
+   },
+   {
+    "who": "Wikipedia, Leopard attack page",
+    "what": "calls the figure 'reported' and says the leopard 'apparently' killed far more than Rudraprayag's",
+    "claim": "P4"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "line": "कहा जाता है कि एक तेंदुए ने चार सौ से ज़्यादा लोगों की जान ली। कुमाऊँ में उसे कौन रोक पाता?",
+   "kind": "night",
+   "subject": "a dark Kumaon hill village at night under thick mist with a few tiny warm lantern lights",
+   "chapter": "1 · सवाल",
+   "label": null,
+   "claims": [
+    "P1"
+   ],
+   "sound": "night-crickets",
+   "shot": "Wide shot"
+  },
+  {
+   "line": "यह पनार के आदमख़ोर तेंदुए की कहानी है, जिसे जिम कॉर्बेट ने उन्नीस सौ दस में मारा।",
+   "kind": "leopard",
+   "subject": "a male leopard standing on a rocky hillside path at dusk",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P3",
+    "P6"
+   ],
+   "animal": "leopard",
+   "sound": "night-crickets",
+   "shot": "Medium shot"
+  },
+  {
+   "line": "कहानी इतिहास के स्रोतों पर आधारित है। जहाँ स्रोत एकमत नहीं हैं, वहाँ हम साफ़ बताएँगे।",
+   "kind": "artifact",
+   "subject": "an old leather-bound book, a brass compass and an oil lantern on a rough wooden table",
+   "chapter": null,
+   "label": null,
+   "claims": [],
+   "sound": "night-crickets",
+   "shot": "Close-up"
+  },
+  {
+   "line": "पनार इलाक़ा अल्मोड़ा ज़िले में है, जो उत्तराखंड के कुमाऊँ क्षेत्र का हिस्सा है।",
+   "kind": "river",
+   "subject": "a forested river valley in the Kumaon hills with steep slopes and drifting mist",
+   "chapter": "2 · पनार का इलाक़ा",
+   "label": null,
+   "claims": [
+    "P1"
+   ],
+   "sound": "night-crickets",
+   "shot": "High-angle shot"
+  },
+  {
+   "line": "ऊँचे पहाड़, घने जंगल, और बीच-बीच में छोटे गाँव। कुमाऊँ का यह हिस्सा ऐसा ही है।",
+   "kind": "village",
+   "subject": "a Kumaon hill village with stone houses, slate roofs and terraced fields seen from far away",
+   "chapter": null,
+   "label": null,
+   "claims": [],
+   "sound": "night-crickets",
+   "shot": "Low-angle shot"
+  },
+  {
+   "line": "जिम कॉर्बेट का जन्म पच्चीस जुलाई अठारह सौ पचहत्तर को नैनीताल में हुआ था।",
+   "kind": "hunter",
+   "subject": "a lone hunter in a 1900s khaki jacket and felt hat walking a misty forest trail seen from behind",
+   "chapter": "3 · कॉर्बेट की दस्तक",
+   "label": null,
+   "claims": [
+    "P12"
+   ],
+   "sound": "night-crickets",
+   "shot": "Over-the-shoulder shot"
+  },
+  {
+   "line": "उन्नीस सौ सात में उन्होंने अपना पहला आदमख़ोर मारा, चम्पावत की बाघिन।",
+   "kind": "leopard",
+   "subject": "a tigress walking through a sal forest in morning light",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P8"
+   ],
+   "sound": "night-crickets",
+   "shot": "Extreme close-up"
+  },
+  {
+   "line": "चम्पावत के शिकार के दौरान ही उन्होंने पनार के तेंदुए के बारे में सुना।",
+   "kind": "forest",
+   "subject": "a dense sal forest in the Kumaon foothills with tall dark trunks and shafts of light",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P6"
+   ],
+   "sound": "night-crickets",
+   "shot": "Aerial shot"
+  },
+  {
+   "line": "तीन साल बाद, उन्नीस सौ दस में, वे उसे मारने निकल पड़े।",
+   "kind": "hunter",
+   "subject": "a hunter with a rifle held low walking up a steep hill path at dawn seen from behind",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P6"
+   ],
+   "sound": "night-crickets",
+   "shot": "Wide shot"
+  },
+  {
+   "line": "हमारे स्रोत के मुताबिक़ तेंदुआ कम से कम चार सौ लोगों की मौत का ज़िम्मेदार बताया जाता है।",
+   "kind": "leopard-close",
+   "subject": "the face of a male leopard in dim natural light with amber eyes",
+   "chapter": "4 · चार सौ का आँकड़ा",
+   "label": null,
+   "claims": [
+    "P1"
+   ],
+   "animal": "leopard",
+   "sound": "night-crickets",
+   "shot": "Medium shot"
+  },
+  {
+   "line": "लेकिन यह गिनती 'बताई गई' है। पन्नों में उसका कोई ब्योरा या पक्का स्रोत नहीं है।",
+   "kind": "artifact",
+   "subject": "a worn village ledger book and an oil lantern on a wooden table in warm light",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P2"
+   ],
+   "sound": "night-crickets",
+   "shot": "Close-up"
+  },
+  {
+   "line": "पन्ने कहते हैं कि उसने रुद्रप्रयाग के तेंदुए से शायद कहीं ज़्यादा जानें लीं।",
+   "kind": "river",
+   "subject": "a long mountain road winding along a deep river gorge at dusk with mist",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P4"
+   ],
+   "sound": "night-crickets",
+   "shot": "High-angle shot"
+  },
+  {
+   "line": "फिर भी उसे उतनी ख़बरें नहीं मिलीं। कॉर्बेट के मुताबिक़ वजह अल्मोड़ा का दूर-दराज़ होना था।",
+   "kind": "village",
+   "subject": "a remote hill village high on a ridge with smoke from slate roofs and terraced fields far below",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P5"
+   ],
+   "sound": "night-crickets",
+   "shot": "Low-angle shot"
+  },
+  {
+   "line": "सवाल यह है कि इतने बड़े ख़तरे की ख़बर बाहर क्यों नहीं पहुँची?",
+   "kind": "night",
+   "subject": "a dark ridge line at night with distant lantern lights and heavy mist",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P5"
+   ],
+   "sound": "night-crickets",
+   "shot": "Over-the-shoulder shot"
+  },
+  {
+   "line": "पनार का तेंदुआ हैज़े की एक बहुत बड़ी महामारी के ठीक बाद सामने आया।",
+   "kind": "forest",
+   "subject": "a quiet misty hill forest path at dawn with fallen leaves",
+   "chapter": "5 · महामारी के बाद",
+   "label": null,
+   "claims": [
+    "P7"
+   ],
+   "sound": "night-crickets",
+   "shot": "Extreme close-up"
+  },
+  {
+   "line": "ध्यान रहे, पन्ने यह नहीं कहते कि हैज़े ने उसे आदमख़ोर बनाया। वे सिर्फ़ क्रम बताते हैं।",
+   "kind": "artifact",
+   "subject": "an old leather-bound book open on a wooden table next to a brass lantern",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P7"
+   ],
+   "sound": "night-crickets",
+   "shot": "Aerial shot"
+  },
+  {
+   "line": "कॉर्बेट का अपना ख़याल था कि महामारी में लाशें खाने वाले तेंदुए इंसानी मांस के आदी हो जाते हैं।",
+   "kind": "leopard",
+   "subject": "a male leopard moving along a hillside path at dusk through dry grass",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P9"
+   ],
+   "animal": "leopard",
+   "sound": "night-crickets",
+   "shot": "Wide shot"
+  },
+  {
+   "line": "जब आम शिकार नहीं मिलता, तब वे इंसानों को मारने लगते हैं। यह कॉर्बेट की राय है, साबित बात नहीं।",
+   "kind": "night",
+   "subject": "a dark forest at night under moonlight with drifting mist",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P9"
+   ],
+   "sound": "night-crickets",
+   "shot": "Medium shot"
+  },
+  {
+   "line": "पनार के तेंदुए की असली वजह हमारे स्रोतों में कहीं साफ़ नहीं लिखी।",
+   "kind": "forest",
+   "subject": "a lone misty valley at dawn with layered ridges",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P10"
+   ],
+   "sound": "night-crickets",
+   "shot": "Close-up"
+  },
+  {
+   "line": "एक स्रोत-सार के मुताबिक़ कॉर्बेट अप्रैल उन्नीस सौ दस में पहली बार उसके पीछे निकले।",
+   "kind": "hunter",
+   "subject": "a hunter in khaki and a felt hat seen from behind climbing a narrow trail in a spring forest",
+   "chapter": "6 · रात का शिकार",
+   "label": null,
+   "claims": [
+    "P13"
+   ],
+   "sound": "night-crickets",
+   "shot": "High-angle shot"
+  },
+  {
+   "line": "लेकिन मोकामा घाट के अपने काम की वजह से उन्हें वह अभियान छोड़ना पड़ा।",
+   "kind": "river",
+   "subject": "a wide river with a distant ferry landing at golden hour",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P13"
+   ],
+   "sound": "night-crickets",
+   "shot": "Low-angle shot"
+  },
+  {
+   "line": "वे सितंबर में लौटे, और रात के एक शिकार में उन्होंने उस तेंदुए को मार गिराया।",
+   "kind": "night",
+   "subject": "a dark forest trail at night lit by a thin moon with mist between the trees",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P14"
+   ],
+   "shot": "Wide shot",
+   "sound": "night-crickets"
+  },
+  {
+   "line": "शिकार कैसे हुआ, इसका ब्योरा हमारे स्रोतों में नहीं है। हम उसे गढ़ेंगे नहीं।",
+   "kind": "artifact",
+   "subject": "an empty wooden table with a closed old book and a lantern in warm light",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P14"
+   ],
+   "sound": "night-crickets",
+   "shot": "Extreme close-up"
+  },
+  {
+   "line": "इसके साथ पनार के आदमख़ोर तेंदुए का अंत हो गया।",
+   "kind": "forest",
+   "subject": "a calm sunrise over a green hill valley with soft mist",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P6"
+   ],
+   "sound": "night-crickets",
+   "shot": "Aerial shot"
+  },
+  {
+   "line": "कॉर्बेट की किताब 'मैन-ईटर्स ऑफ़ कुमाऊँ' उन्नीस सौ चौवालीस में ऑक्सफ़ोर्ड से छपी।",
+   "kind": "artifact",
+   "subject": "an old leather-bound book, a brass compass and an oil lantern on a rough wooden table in warm light",
+   "chapter": "7 · किताब और सबक़",
+   "label": null,
+   "claims": [
+    "P16"
+   ],
+   "sound": "night-crickets",
+   "shot": "Wide shot"
+  },
+  {
+   "line": "उसकी दस कहानियों की सूची में पनार का अध्याय नहीं दिखता, इसलिए हम उसका ब्योरा नहीं बताते।",
+   "kind": "track",
+   "subject": "a tiger pugmark pressed into wet forest mud beside a fallen leaf",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P15"
+   ],
+   "sound": "night-crickets",
+   "shot": "Medium shot"
+  },
+  {
+   "line": "कॉर्बेट उन्नीस सौ पचपन में केन्या में गुज़रे। पीछे रह गईं ये कहानियाँ।",
+   "kind": "hunter",
+   "subject": "a lone hunter silhouette on a ridge at dusk looking across misty hills",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P12"
+   ],
+   "sound": "night-crickets",
+   "shot": "Close-up"
+  },
+  {
+   "line": "सबक़ यह है कि कॉर्बेट की नज़र में आदमख़ोर बनना अक्सर हालात की मजबूरी होता है।",
+   "kind": "forest",
+   "subject": "a still green forest clearing with soft morning light",
+   "chapter": null,
+   "label": null,
+   "claims": [
+    "P9"
+   ],
+   "sound": "night-crickets",
+   "shot": "High-angle shot"
+  },
+  {
+   "line": "आपके हिसाब से ऐसी कहानियों में सबसे ज़रूरी सबक़ क्या है? कमेंट में बताइए।",
+   "kind": "village",
+   "subject": "a calm Kumaon hill village at morning with smoke rising and terraced fields",
+   "chapter": null,
+   "label": null,
+   "claims": [],
+   "sound": "night-crickets",
+   "shot": "Low-angle shot"
+  },
+  {
+   "line": "यह कहानी इतिहास के स्रोतों पर आधारित है, और जहाँ स्रोत एकमत नहीं हैं, वहाँ हमने साफ़ बताया है।",
+   "kind": "artifact",
+   "subject": "an old leather-bound book and a brass lantern on a wooden table",
+   "chapter": null,
+   "label": null,
+   "claims": [],
+   "style": true,
+   "sound": "night-crickets",
+   "shot": "Over-the-shoulder shot"
+  },
+  {
+   "line": "वीडियो देखने के लिए धन्यवाद! ऐसे और दिलचस्प वीडियो देखने के लिए लाइक, शेयर और सब्सक्राइब ज़रूर करें।",
+   "kind": "forest",
+   "subject": "a calm blue-hour forest valley with soft mist and the first stars",
+   "chapter": null,
+   "label": null,
+   "claims": [],
+   "style": true,
+   "sound": "forest-morning",
+   "shot": "Extreme close-up"
+  }
+ ]
+}
