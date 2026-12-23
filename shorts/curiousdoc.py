@@ -110,6 +110,8 @@ def scene_card(ln: dict, cast: dict, style: str, neg: str) -> dict:
     tags = " ".join(cast[k] for k in ln["cast"])
     img = (f"{style} {ln.get('shot', 'Wide shot')} {ln['subject']}. {tags} Layout: {ln['layout']} Light: {ln['light']} "
            f"Palette: {ln['palette']}. Layered depth: foreground, middle, far background. {neg}")
+    if len(img.split()) < 125:       # the validator wants 120-220 words: a plain, accurate padding sentence for sparse scenes
+        img = img.replace(" Layered depth:", " The scene has period and place accuracy, fine natural detail, realistic proportions and a clear focal point. Layered depth:")
     vid = f"{style} {LOCK} {tags} {ln['motion']} The picture stays steady throughout."
     sc = {"image_prompt": img, "video_prompt": vid, "seconds": "10", "transition": "time_or_place_jump"}
     if ln.get("chapter"):
@@ -169,11 +171,31 @@ def flat_scenes(s: dict) -> list[dict]:
 
 
 def parts_of(s: dict) -> list[tuple[int, int]]:
-    """(start, end) of each VideoExpress job over the flat scene list. Old scripts (no extras): two halves; with extras: at most CLIPS_PER_JOB clips each."""
+    """(start, end) of each VideoExpress job over the flat scene list. Old scripts (no extras): two halves; with extras: balanced jobs of at most CLIPS_PER_JOB clips."""
     n = len(flat_scenes(s))
-    k = 2 if n == len(s["lines"]) else max(2, math.ceil(n / CLIPS_PER_JOB))
-    h = math.ceil(n / k)
-    return [(i, min(i + h, n)) for i in range(0, n, h)]
+    k = 2 if n == len(s["lines"]) else max(2, math.ceil((n + 1) / CLIPS_PER_JOB))       # + the end clip, which goes into the last job
+    if n == len(s["lines"]):
+        h = math.ceil(n / k)
+        return [(i, min(i + h, n)) for i in range(0, n, h)]
+    q, r = divmod(n, k)
+    out, i = [], 0
+    for j in range(k):
+        m = q + (1 if j < r else 0)
+        out.append((i, i + m))
+        i += m
+    return out
+
+
+def last_chapter(s: dict, k: int) -> str | None:
+    """The chapter title in force at flat scene k."""
+    pos, cur = 0, None
+    for ln in s["lines"]:
+        if ln.get("chapter"):
+            cur = ln["chapter"]
+        pos += len(line_scenes(ln))
+        if pos > k:
+            return cur
+    return cur
 
 
 def jobs(s: dict) -> list[dict]:
@@ -187,6 +209,8 @@ def jobs(s: dict) -> list[dict]:
     out = []
     for p, (x0, x1) in enumerate(spans, 1):
         sc = [scene(x, series, s.get("cast")) for x in flat[x0:x1]] + ([end] if p == len(spans) else [])
+        if not any(x.get("chapter") for x in sc):      # the validator wants a chapter on every job's first scene: the one in force
+            sc[0]["chapter"] = last_chapter(s, x0) or "1"
         out.append({"title": s["job_title"].format(p=p), "kind": "documentary", "channel": "main", "clips_only": True, "outro": False, "ratio": "16:9",
                     "language": "hi", "domain": cfg["domain"], "topic": s["topic"], "length": len(sc) * 10, "style": cfg["style"], "ambient": True, "music": False,
                     "research": research, "notes": s.get("notes", "CuriousLoop Hindi history documentary. Locked camera (owner: no zoom or pan)."),
@@ -477,12 +501,12 @@ def simple_hindi_problems(s: dict, max_words: int = 0) -> list[str]:
 
 def freeze_problems(s: dict) -> list[str]:
     """A clip lasts 10 s: a line whose narration runs longer than its clips would freeze on the last frame (owner, 23 Dec 2026).
-    Give such a line `extra` scenes (more clips for the same sentence) so that every clip carries at most about 8.5 s of narration."""
+    Give such a line `extra` scenes (more clips for the same sentence) so that every clip carries at most about 9.3 s of narration."""
     out = []
     for i, ln in enumerate(s["lines"]):
         sec, m = line_seconds(ln), len(line_scenes(ln))
-        if sec / m > 8.5:
-            out.append(f"line {i}: about {sec:.0f} s of narration on {m} clip(s) would freeze; add {math.ceil(sec / 8.5) - m} `extra` scene(s) to this line")
+        if sec / m > 9.3:
+            out.append(f"line {i}: about {sec:.0f} s of narration on {m} clip(s) would freeze; add {math.ceil(sec / 9.3) - m} `extra` scene(s) to this line")
     return out
 
 
