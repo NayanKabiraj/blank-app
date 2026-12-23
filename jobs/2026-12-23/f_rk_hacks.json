@@ -1,0 +1,270 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "format": "fast",
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  },
+  {
+   "name": "TUKTUK",
+   "tag": "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  },
+  {
+   "name": "BABA",
+   "tag": "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+  }
+ ],
+ "title": "Rupkothar hacks - dal tadka palak chawal aloo lonka",
+ "short": "hacks",
+ "length": 70,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles standing in the courtyard raising one hand gently with a smile to stop TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet who reaches for a steel bowl of cooked white rice left on a woven mat beside a steel pot of yellow dal, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Cooked rice left out. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. MAA raises her hand and shakes her head kindly as TUKTUK pulls his hand back and steam rises from the dal pot. One continuous action. Sound: birds and a soft fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ভাত বাইরে রেখে দিয়েছেন? একটু দাঁড়ান! পাঁচ কৌশল জেনে নিন!",
+   "seconds": 10,
+   "label": "Cooked rice left out",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face pouring a small steel ladle of sizzling hot ghee with cumin seeds, sliced garlic and a red chilli over a steel bowl of cooked yellow dal, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Hack one, tadka at the end. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The sizzling ghee with cumin, garlic and chilli pours over the dal and spreads in golden swirls. One continuous action. Sound: sizzling ghee and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "এক। ডাল হয়ে গেলে শেষে গরম ঘিয়ে জিরে-রসুনের ফোড়ন ওপরে দিন। ঘিয়ে মশলার গন্ধ খোলে।",
+   "seconds": 10,
+   "label": "Hack one, tadka at the end",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face lifting bright green spinach leaves with a steel strainer from boiling water and dropping them into a steel bowl of cold water, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hack two, blanch the spinach. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The spinach lifts out of the boiling water, drops into the cold bowl and stays bright green as the water ripples. One continuous action. Sound: water splashing and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "দুই। পালক অল্প ফুটন্ত জলে দিয়ে তখনই ঠান্ডা জলে ডুবান। এনজাইম থামে, রং থাকে।",
+   "seconds": 10,
+   "label": "Hack two, blanch the spinach",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face spreading hot cooked rice thinly on a wide steel plate with steam rising, a steel box with a lid waiting beside it, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hack three, cool the rice fast. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam rises as the rice spreads thin and cools, then the hands lift the box lid ready to store it. One continuous action. Sound: a soft fire and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "তিন। বাঁচা ভাত দ্রুত ঠান্ডা করে ফ্রিজে রাখুন, বাইরে রাখবেন না। গরম করলেও বিষ যায় না।",
+   "seconds": 10,
+   "label": "Hack three, cool the rice fast",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Over-the-shoulder shot, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face placing round potatoes into a dark woven basket in a shady corner of the verandah, one potato with a green patch set apart on a separate plate, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Hack four, potatoes in the dark. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The potatoes settle into the dark basket and a cloth is laid over them while the green-patched potato sits apart. One continuous action. Sound: a quiet courtyard and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "চার। আলু অন্ধকারে রাখুন। আলোয় আলু সবুজ হয়, সোলানিন বাড়ে। সবুজ আলু বেশি খাবেন না, খোসা ছাড়ান।",
+   "seconds": 10,
+   "label": "Hack four, potatoes in the dark",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA with white-and-red shakha-pola bangles and the edge of a white saree with a broad red border, no face being rinsed under water poured from a brass jug over a steel basin, a plate of fresh green chillies beside the basin, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Hack five, wash hands after chillies. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Water pours over the hands into the basin while the green chillies stay on their plate. One continuous action. Sound: pouring water and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "পাঁচ। কাঁচা লঙ্কা ছোঁয়ার পর হাত ধুন, চোখে হাত দেবেন না। লঙ্কার তেল জ্বালা করে।",
+   "seconds": 10,
+   "label": "Hack five, wash hands after chillies",
+   "transition": "fade"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, a brass plate on a woven mat with a bowl of yellow dal with a golden tadka on top, a bowl of bright green spinach, a steel bowl of fresh white rice and a small heap of potatoes, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles and TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting happily beside it, smiling, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — The finished plate. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam rises from the dal and the golden tadka shimmers while TUKTUK reaches for a spoon and MAA smiles. One continuous action. Sound: a soft fire and gentle steam. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আজ কোন কৌশলটা কাজে লাগবে? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "The finished plate",
+   "transition": "dissolve"
+  }
+ ],
+ "segments": [
+  {
+   "narration": "ভাত বাইরে রেখে দিয়েছেন? একটু দাঁড়ান! পাঁচ কৌশল জেনে নিন!",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "এক। ডাল হয়ে গেলে শেষে গরম ঘিয়ে জিরে-রসুনের ফোড়ন ওপরে দিন। ঘিয়ে মশলার গন্ধ খোলে।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "দুই। পালক অল্প ফুটন্ত জলে দিয়ে তখনই ঠান্ডা জলে ডুবান। এনজাইম থামে, রং থাকে।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "তিন। বাঁচা ভাত দ্রুত ঠান্ডা করে ফ্রিজে রাখুন, বাইরে রাখবেন না। গরম করলেও বিষ যায় না।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৫°C-এর নিচে / below 5 °C",
+     "at": 3.0,
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "narration": "চার। আলু অন্ধকারে রাখুন। আলোয় আলু সবুজ হয়, সোলানিন বাড়ে। সবুজ আলু বেশি খাবেন না, খোসা ছাড়ান।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "পাঁচ। কাঁচা লঙ্কা ছোঁয়ার পর হাত ধুন, চোখে হাত দেবেন না। লঙ্কার তেল জ্বালা করে।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "আজ কোন কৌশলটা কাজে লাগবে? কমেন্টে লিখুন।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "end_narration": "পাঁচটা কৌশল স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "ভাত বাইরে নয়!",
+  "label": "জেনে রাখুন",
+  "banner": "5 Smart Kitchen Hacks"
+ },
+ "card": {
+  "title": "রান্নাঘরের ৫টি কৌশল",
+  "ingredients_head": "কৌশল",
+  "ingredients": [
+   "ডাল হলে শেষে গরম ঘিয়ে ফোড়ন",
+   "পালক ফুটন্ত জলে, তারপর ঠান্ডা জলে",
+   "বাঁচা ভাত দ্রুত ঠান্ডা করে ফ্রিজে",
+   "আলু অন্ধকারে, সবুজ আলু বেশি নয়",
+   "কাঁচা লঙ্কার পর হাত ধোয়া, চোখে নয়"
+  ],
+  "steps_head": "কেন কাজ করে",
+  "steps": [
+   "১. গরম ঘিয়ে মশলার গন্ধ খোলে",
+   "২. এনজাইম থামে, রং থাকে",
+   "৩. ধীরে ঠান্ডা ভাতে বীজাণু বাড়ে, বিষ গরমে যায় না",
+   "৪. আলোয় আলুতে সোলানিন বাড়ে",
+   "৫. লঙ্কার তেল ত্বকে ও চোখে জ্বালা করে"
+  ]
+ },
+ "context": [
+  "bacha bhat fridge e kivabe rakhbo",
+  "dal er fouron kokhon debo",
+  "palak er rong sobuj rakhar upay",
+  "sobuj alu khawa jay ki",
+  "kancha lonka chuyar por haat dhuye nin",
+  "kitchen tips bangla",
+  "bengali kitchen tips"
+ ],
+ "durations": [],
+ "notes": "Same as Hindi 23 Dec 2026 (e_hacks_hi.json): the same 5 hacks, order, reasons and statuses, translated into Bengali; own family-style pictures. 1 tadka over the cooked dal at the end (Wikipedia Tempering (spices), PARTIALLY VERIFIED); 2 blanch spinach then cold water (Wikipedia Blanching (cooking), PARTIALLY VERIFIED); 3 cool leftover rice fast and refrigerate, not left out (Wikipedia Bacillus cereus, PARTIALLY VERIFIED; the line does not say reheating makes it safe); 4 potatoes in the dark, green ones not in quantity, peel (Wikipedia Solanine and Potato, PARTIALLY VERIFIED); 5 wash hands after chillies, keep from eyes (Wikipedia Chili pepper and Capsaicin, PARTIALLY VERIFIED). Wikipedia pages only (one publisher); the dal-tadka recipe page returned 403 and was not read.",
+ "upload": {
+  "title": "ভাত বাইরে রাখবেন না! ৫টি রান্নাঘরের কৌশল | 5 Kitchen Hacks",
+  "description": "রান্নাঘরের পাঁচটা কৌশল, কারণ সহ:\n১. ডাল হয়ে গেলে শেষে গরম ঘিয়ে জিরে-রসুনের ফোড়ন ওপরে দিন, ঘিয়ে মশলার গন্ধ খোলে।\n২. পালক অল্প ফুটন্ত জলে দিয়ে তখনই ঠান্ডা জলে ডুবান, এনজাইম থামে, রং থাকে।\n৩. বাঁচা ভাত দ্রুত ঠান্ডা করে ফ্রিজে রাখুন, বাইরে রাখবেন না, ধীরে ঠান্ডা ভাতে বীজাণু বাড়ে আর বিষ গরম করলে যায় না।\n৪. আলু অন্ধকারে রাখুন, আলোয় আলুতে সোলানিন বাড়ে; সবুজ আলু বেশি খাবেন না, খোসা ছাড়ান।\n৫. কাঁচা লঙ্কা ছোঁয়ার পর হাত ধুন, চোখে হাত দেবেন না, লঙ্কার তেল জ্বালা করে।\nকোন কৌশলটা আপনার কাজে লাগল? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #kitchentipsbangla #kitchenhacks #leftoverrice #daltadka",
+  "tags": [
+   "bacha bhat fridge e kivabe rakhbo",
+   "dal er fouron kokhon debo",
+   "palak er rong sobuj rakhar upay",
+   "kitchen tips and tricks bangla",
+   "kitchen tips in bangla",
+   "bengali kitchen tips",
+   "kitchen hacks",
+   "rannaghor tips"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#kitchentipsbangla",
+   "#kitchenhacks",
+   "#leftoverrice",
+   "#daltadka"
+  ]
+ }
+}
