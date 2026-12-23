@@ -28,11 +28,28 @@ HINDI = "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf"
 def locate(film: dict, i: int) -> tuple[int, float, float]:
     """(part index, start second inside the part, duration) of film line i."""
     from .curiousdoc import groups
-    d = film["durations"]
+    d = line_durations(film)
     for p, (a, b) in enumerate(groups(len(d))):
         if a <= i < b:
             return p, round(sum(d[a:i]), 3), float(d[i])
     raise IndexError(i)
+
+
+def line_durations(film: dict) -> list[float]:
+    """Seconds per narration line (a film with `line_beats` has one duration per beat, several beats per line)."""
+    d, lb = film["durations"], film.get("line_beats")
+    if not lb:
+        return list(d)
+    out, k = [], 0
+    for m in lb:
+        out.append(round(sum(d[k:k + m]), 3))
+        k += m
+    return out
+
+
+def line_text(film: dict, i: int) -> str:
+    lb = film.get("line_beats") or [1] * len(film["beats"])
+    return film["beats"][sum(lb[:i])]["text"]
 
 
 def check(spec: dict, film: dict) -> list[str]:
@@ -40,7 +57,8 @@ def check(spec: dict, film: dict) -> list[str]:
     lines = spec["lines"]
     if not 3 <= len(lines) <= 6:
         out.append(f"{len(lines)} lines (3-6)")
-    total = sum(film["durations"][x["i"]] for x in lines)
+    ld = line_durations(film)
+    total = sum(ld[x["i"]] for x in lines)
     if total > 52:
         out.append(f"{total:.1f} s of narration (a Short with the end card must stay under 60 s)")
     for x in lines:
@@ -128,7 +146,7 @@ def build(spec: dict, out: str | Path) -> Path:
                         "-af", "aresample=48000", "-c:v", "libx264", "-crf", "22", "-preset", "veryfast", "-c:a", "aac", "-ar", "48000", str(seg)], check=True)
         segs.append(seg)
         cap = tmp / f"c{n}.png"
-        caption_png(film["beats"][x["i"]]["text"], cap)
+        caption_png(line_text(film, x["i"]), cap)
         caps.append((cap, t, t + dur))
         t += dur
     lst = tmp / "l.txt"

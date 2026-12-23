@@ -149,17 +149,44 @@ def scene(ln: dict, series: str = "history", cast: dict | None = None) -> dict:
     return sc
 
 
+CLIPS_PER_JOB = 16
+WORDS_PER_SECOND = 2.9      # Videosly narration pace (measured with Arjun on 23 Dec 2026: about 7 s per 20 words)
+
+
+def line_seconds(ln: dict) -> float:
+    return len(ln["line"].split()) / WORDS_PER_SECOND
+
+
+def line_scenes(ln: dict) -> list[dict]:
+    """The pictures of one narration line: the line itself plus its `extra` scenes (owner, 23 Dec 2026): a long sentence gets
+    several clips so no clip freezes while the narrator is still speaking. Each extra scene inherits the line's fields."""
+    base = {k: v for k, v in ln.items() if k not in ("extra", "line", "label")}
+    return [ln] + [{**base, **e} for e in ln.get("extra", [])]
+
+
+def flat_scenes(s: dict) -> list[dict]:
+    return [x for ln in s["lines"] for x in line_scenes(ln)]
+
+
+def parts_of(s: dict) -> list[tuple[int, int]]:
+    """(start, end) of each VideoExpress job over the flat scene list. Old scripts (no extras): two halves; with extras: at most CLIPS_PER_JOB clips each."""
+    n = len(flat_scenes(s))
+    k = 2 if n == len(s["lines"]) else max(2, math.ceil(n / CLIPS_PER_JOB))
+    h = math.ceil(n / k)
+    return [(i, min(i + h, n)) for i in range(0, n, h)]
+
+
 def jobs(s: dict) -> list[dict]:
     series = s.get("series", "history")
     cfg = SERIES[series]
-    lines = s["lines"]
-    h = math.ceil(len(lines) / 2)
     rc = s.get("research", {}).get("claims")
     research = {"lesson": s["lesson"], "claims": ([{"claim": c["text"], "status": c["status"], "source": ", ".join(c["sources"])} for c in rc] if rc else s["claims"])}
     end = dict(scene({"shot": "Wide shot", "subject": s["end"]["subject"], "motion": s["end"]["motion"]}, series))
+    flat = flat_scenes(s)
+    spans = parts_of(s)
     out = []
-    for p, part in enumerate((lines[:h], lines[h:]), 1):
-        sc = [scene(x, series, s.get("cast")) for x in part] + ([end] if p == 2 else [])
+    for p, (x0, x1) in enumerate(spans, 1):
+        sc = [scene(x, series, s.get("cast")) for x in flat[x0:x1]] + ([end] if p == len(spans) else [])
         out.append({"title": s["job_title"].format(p=p), "kind": "documentary", "channel": "main", "clips_only": True, "outro": False, "ratio": "16:9",
                     "language": "hi", "domain": cfg["domain"], "topic": s["topic"], "length": len(sc) * 10, "style": cfg["style"], "ambient": True, "music": False,
                     "research": research, "notes": s.get("notes", "CuriousLoop Hindi history documentary. Locked camera (owner: no zoom or pan)."),
@@ -174,31 +201,53 @@ def groups(n: int) -> list[tuple[int, int]]:
 
 
 def compose(s: dict, ids: list[str]) -> list[dict]:
-    assert len(ids) == len(s["lines"]), f"{len(ids)} clip ids for {len(s['lines'])} lines"
-    def seg(i):
-        ln = s["lines"][i]
-        x = {"narration": ln["line"], "images": [{"media": ids[i], "volume": 0.05 if s.get("series") == "jungle" else 0.1}]}
+    """ids: one lib:<id> per scene in flat order (a line with extras takes several; Videosly spreads a segment's pictures over its narration)."""
+    n_scenes = len(flat_scenes(s))
+    assert len(ids) == n_scenes, f"{len(ids)} clip ids for {n_scenes} scenes"
+    vol = 0.05 if s.get("series") == "jungle" else 0.1
+    pos, segs = 0, []
+    for ln in s["lines"]:
+        m = len(line_scenes(ln))
+        x = {"narration": ln["line"], "images": [{"media": ids[pos + j], "volume": vol} for j in range(m)]}
+        pos += m
         if ln.get("sound"):                     # a looping ambience at a low explicit volume (rule 47 style: narration must stay audible)
             x["sounds"] = [{"sound": ln["sound"], "volume": 0.08}]
-        return x
-    return [{"language": "hi", "segments": [seg(i) for i in range(a, b)]} for a, b in groups(len(ids))]
+        segs.append(x)
+    return [{"language": "hi", "segments": segs[a:b]} for a, b in groups(len(segs))]
 
 
-def clip_url(s: dict, i: int) -> str:
-    h = math.ceil(len(s["lines"]) / 2)
-    return B + (s["clip_name"].format(p=1, n=i + 1) if i < h else s["clip_name"].format(p=2, n=i - h + 1))
+def clip_url(s: dict, k: int) -> str:
+    """URL of flat scene k (0-based) on videoexpress-out."""
+    for p, (x0, x1) in enumerate(parts_of(s), 1):
+        if x0 <= k < x1:
+            return B + s["clip_name"].format(p=p, n=k - x0 + 1)
+    raise IndexError(k)
 
 
 def film(s: dict, durations: list[float], links: list[str]) -> dict:
+    """durations: seconds per narration LINE. A line with extra scenes becomes several beats (the line's seconds split evenly); film.json
+    `durations` is per beat, `line_beats` says how many beats each line has (echoshort and the narration parts work on lines)."""
     n = len(s["lines"])
     assert len(durations) == n, f"{len(durations)} durations for {n} lines"
     pk = s["packaging"]
     e = s["end"]
-    return {"title": pk["title"], "description": pk["description"], "tags": pk["tags"], "lang": "hi", "privacy": s.get("privacy", "public"),
-            "topic": s["topic"], "motion": "none", "narration": links, "durations": durations,
-            "beats": [{"clip": clip_url(s, i), "text": x["line"], "chapter": x.get("chapter"), "label": x.get("label")} for i, x in enumerate(s["lines"])],
-            "title_card": pk["title_card"], "end": {"clip": B + s["clip_name"].format(p=2, n=e["clip_n"]), "channel": e["channel"], "line": e["line"]},
-            "thumbnail": "thumbnail.jpg", "sources": s.get("sources") or [f"{x['title']} ({x['publisher']})" for x in s["research"]["sources"] if x.get("opened")]}
+    beats, bd, lb, k = [], [], [], 0
+    for ln, d in zip(s["lines"], durations):
+        m = len(line_scenes(ln))
+        lb.append(m)
+        for j in range(m):
+            beats.append({"clip": clip_url(s, k), "text": ln["line"], "chapter": ln.get("chapter") if j == 0 else None, "label": ln.get("label") if j == 0 else None})
+            bd.append(round(d / m, 3))
+            k += 1
+    spans = parts_of(s)
+    f = {"title": pk["title"], "description": pk["description"], "tags": pk["tags"], "lang": "hi", "privacy": s.get("privacy", "public"),
+         "topic": s["topic"], "motion": "none", "narration": links, "durations": bd,
+         "beats": beats,
+         "title_card": pk["title_card"], "end": {"clip": B + s["clip_name"].format(p=len(spans), n=spans[-1][1] - spans[-1][0] + 1), "channel": e["channel"], "line": e["line"]},
+         "thumbnail": "thumbnail.jpg", "sources": s.get("sources") or [f"{x['title']} ({x['publisher']})" for x in s["research"]["sources"] if x.get("opened")]}
+    if any(m > 1 for m in lb):
+        f["line_beats"] = lb
+    return f
 
 
 def thumb(s: dict, frame: str, out: str) -> None:
@@ -426,9 +475,20 @@ def simple_hindi_problems(s: dict, max_words: int = 0) -> list[str]:
     return out
 
 
+def freeze_problems(s: dict) -> list[str]:
+    """A clip lasts 10 s: a line whose narration runs longer than its clips would freeze on the last frame (owner, 23 Dec 2026).
+    Give such a line `extra` scenes (more clips for the same sentence) so that every clip carries at most about 8.5 s of narration."""
+    out = []
+    for i, ln in enumerate(s["lines"]):
+        sec, m = line_seconds(ln), len(line_scenes(ln))
+        if sec / m > 8.5:
+            out.append(f"line {i}: about {sec:.0f} s of narration on {m} clip(s) would freeze; add {math.ceil(sec / 8.5) - m} `extra` scene(s) to this line")
+    return out
+
+
 def check(s: dict) -> list[str]:
     """Advisory problems of a script.json: shot and kind variety, documentary scene mix, research depth."""
-    out, lines = research_problems(s) + card_problems(s) + simple_hindi_problems(s), s["lines"]
+    out, lines = research_problems(s) + card_problems(s) + simple_hindi_problems(s) + freeze_problems(s), s["lines"]
     n = len(lines)
     from collections import Counter
     shots = Counter((ln.get("shot") or KINDS.get(ln.get("kind", ""), {}).get("shot") or "?") for ln in lines)
