@@ -222,11 +222,16 @@ def thumb(s: dict, frame: str, out: str) -> None:
     can = Image.composite(Image.new("RGB", (1280, 720), (0, 0, 0)), can, g)
     dr = ImageDraw.Draw(can)
     f1, f2, ft = (ImageFont.truetype(ser, 170, layout_engine=R), ImageFont.truetype(ser, 150, layout_engine=R), ImageFont.truetype(san, 58, layout_engine=R))
-    dr.text((36, 70), t["line1"], font=f1, fill=(255, 221, 0), stroke_width=9, stroke_fill=(0, 0, 0))
-    dr.text((36, 290), t["line2"], font=f2, fill=(255, 255, 255), stroke_width=9, stroke_fill=(0, 0, 0))
+    dr.text((36, 40), t["line1"], font=f1, fill=(255, 221, 0), stroke_width=9, stroke_fill=(0, 0, 0))
+    dr.text((36, 235), t["line2"], font=f2, fill=(255, 255, 255), stroke_width=9, stroke_fill=(0, 0, 0))
     w = dr.textlength(t["tag"], font=ft) + 56
-    dr.rounded_rectangle([36, 520, 36 + w, 610], radius=16, fill=(215, 20, 20), outline=(255, 255, 255), width=4)
-    dr.text((64, 530), t["tag"], font=ft, fill=(255, 255, 255))
+    dr.rounded_rectangle([36, 440, 36 + w, 530], radius=16, fill=(215, 20, 20), outline=(255, 255, 255), width=4)
+    dr.text((64, 450), t["tag"], font=ft, fill=(255, 255, 255))
+    if t.get("chip"):                                     # place, year and the person: more to read at a glance
+        fc = ImageFont.truetype(san, 44, layout_engine=R)
+        cw = dr.textlength(t["chip"], font=fc) + 44
+        dr.rounded_rectangle([36, 560, 36 + cw, 632], radius=12, fill=(0, 0, 0), outline=(255, 221, 0), width=3)
+        dr.text((58, 566), t["chip"], font=fc, fill=(255, 221, 0))
     can.save(out, quality=93)
 
 
