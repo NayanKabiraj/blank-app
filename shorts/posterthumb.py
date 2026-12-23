@@ -42,14 +42,17 @@ def background(frame: str, cfg: dict) -> Image.Image:
         w2, h2 = int(W / zoom), int(H / zoom)
         x0 = (W - w2) // 2 if cfg.get("flip") else (W - w2) // 2
         im = im.crop((x0, (H - h2) // 3, x0 + w2, (H - h2) // 3 + h2)).resize((W, H))
-    im = grade(im)
+    if not cfg.get("gen"):
+        im = grade(im)
     can = im.crop((0, 0, 40, H)).resize((W, H)).filter(ImageFilter.GaussianBlur(30))
     can.paste(im, (int(cfg.get("shift", 300)), 0))
     return can
 
 
-def atmosphere(can: Image.Image, seed: int = 7) -> Image.Image:
+def atmosphere(can: Image.Image, seed: int = 7, gen: bool = False) -> Image.Image:
     rnd = random.Random(seed)
+    if gen:                                                  # an AI-generated plate already has its light, fog and grade: only particles, left shade, vignette
+        return finish(can, rnd, 150)
     # warm light shaft from the top right
     shaft = Image.new("L", (W, H), 0)
     d = ImageDraw.Draw(shaft)
@@ -61,6 +64,10 @@ def atmosphere(can: Image.Image, seed: int = 7) -> Image.Image:
     ramp = Image.linear_gradient("L").resize((W, H))        # black top, white bottom
     fog = ImageChops.multiply(noise, ramp).point(lambda v: min(110, v // 2))
     can = Image.composite(Image.new("RGB", (W, H), (200, 210, 200)), can, fog.filter(ImageFilter.GaussianBlur(20)))
+    return finish(can, rnd, 235)
+
+
+def finish(can: Image.Image, rnd, shade: int) -> Image.Image:
     # floating particles
     p = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     pd = ImageDraw.Draw(p)
@@ -72,7 +79,7 @@ def atmosphere(can: Image.Image, seed: int = 7) -> Image.Image:
     sh = Image.new("L", (W, H), 0)
     sd = ImageDraw.Draw(sh)
     for x in range(W):
-        sd.line([(x, 0), (x, H)], fill=int(235 * max(0, 1 - x / 720) ** 1.15))
+        sd.line([(x, 0), (x, H)], fill=int(shade * max(0, 1 - x / 720) ** 1.15))
     can = Image.composite(Image.new("RGB", (W, H), (0, 4, 2)), can, sh)
     bot = Image.linear_gradient("L").resize((W, H)).point(lambda v: max(0, v - 150) * 2)
     can = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), can, bot)
@@ -96,7 +103,7 @@ def grunge_mask(size, seed=3, strength=0.18) -> Image.Image:
     return m.filter(ImageFilter.GaussianBlur(0.6))
 
 
-def word(text: str, fnt, fill, angle=0.0, grunge=False, seed=3, stroke=7) -> Image.Image:
+def word(text: str, fnt, fill, angle=0.0, grunge=False, seed=3, stroke=7, shear=0.0) -> Image.Image:
     """A title word as an RGBA layer with a black stroke and shadow, optionally distressed and rotated."""
     tmp = ImageDraw.Draw(Image.new("L", (1, 1)))
     l, t, r, b = tmp.textbbox((0, 0), text, font=fnt, stroke_width=stroke)
@@ -108,7 +115,27 @@ def word(text: str, fnt, fill, angle=0.0, grunge=False, seed=3, stroke=7) -> Ima
     if grunge:
         a = ImageChops.multiply(lay.split()[3], grunge_mask(lay.size, seed))
         lay.putalpha(a)
+    if shear:                                                # italic / slanted movie-poster lettering
+        w, h = lay.size
+        lay = lay.transform((w + int(abs(shear) * h), h), Image.AFFINE, (1, shear, -shear * h if shear > 0 else 0, 0, 1, 0), resample=Image.BICUBIC)
     return lay.rotate(angle, resample=Image.BICUBIC, expand=True) if angle else lay
+
+
+def brush_banner(text: str, fnt, x: int, y: int, fill=RED, color=WHITE, seed=9) -> Image.Image:
+    """A painted brush-stroke bar with ragged ends carrying the tagline (like the reference posters)."""
+    rnd = random.Random(seed)
+    d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
+    tw = int(d0.textlength(text, font=fnt)) + 70
+    th = fnt.size + 30
+    lay = Image.new("RGBA", (tw + 40, th + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    top = [(20 + rnd.randint(0, 14) + k * (tw // 12), 10 + rnd.randint(-4, 6)) for k in range(13)]
+    bot = [(20 + rnd.randint(0, 14) + k * (tw // 12), 10 + th + rnd.randint(-6, 4)) for k in range(13)][::-1]
+    d.polygon(top + bot, fill=fill + (255,))
+    d.text((55, 10 + (th - fnt.size) // 2 - 6), text, font=fnt, fill=color)
+    a = ImageChops.multiply(lay.split()[3], grunge_mask(lay.size, seed, 0.10))
+    lay.putalpha(a)
+    return lay.rotate(-1.5, resample=Image.BICUBIC, expand=True)
 
 
 def spaced(dr, xy, text, fnt, fill, gap=8):
@@ -120,20 +147,20 @@ def spaced(dr, xy, text, fnt, fill, gap=8):
 
 
 def render(frame: str, out: str, cfg: dict) -> None:
-    can = atmosphere(background(frame, cfg))
+    can = atmosphere(background(frame, cfg), gen=bool(cfg.get("gen")))
     # the title stack (left column, never over the animal's face)
     can = can.convert("RGBA")
     if cfg.get("small"):
         can.alpha_composite(word(cfg["small"], font("Oswald-Latin-Bold.ttf", 54), WHITE, stroke=4), (34, 34))
-    A = word(cfg["a"], font("Anton-Latin.ttf", int(cfg.get("a_size", 215))), YELLOW, angle=2.0, grunge=True, seed=5, stroke=8)
-    can.alpha_composite(A, (22, 70))
-    B = word(cfg["b"], font("Anton-Latin.ttf", int(cfg.get("b_size", 128))), RED, angle=-3.0, grunge=True, seed=11, stroke=7)
-    can.alpha_composite(B, (14, 70 + A.size[1] - 48))
-    y = 70 + A.size[1] - 48 + B.size[1] - 30
+    A = word(cfg["a"], font("Anton-Latin.ttf", int(cfg.get("a_size", 215))), YELLOW, angle=0.0, grunge=True, seed=5, stroke=8, shear=0.18)
+    can.alpha_composite(A, (22, 84))
+    B = word(cfg["b"], font("Anton-Latin.ttf", int(cfg.get("b_size", 128))), RED, angle=0.0, grunge=True, seed=11, stroke=7, shear=0.18)
+    can.alpha_composite(B, (14, 84 + A.size[1] - 48))
+    y = 84 + A.size[1] - 48 + B.size[1] - 30
     d = ImageDraw.Draw(can)
     tf = font("Oswald-Latin-Bold.ttf", 34)
-    x2 = spaced(d, (44, y), cfg["tagline"], tf, WHITE, 7)
-    d.line([(44, y + 52), (x2 - 6, y + 52)], fill=RED, width=5)
+    can.alpha_composite(brush_banner(cfg["tagline"], tf, 40, y), (30, y - 8))
+    y += 36
     hin = cfg.get("hindi")
     if hin:
         hf = font("Khand-Devanagari-Bold.ttf", 66)
