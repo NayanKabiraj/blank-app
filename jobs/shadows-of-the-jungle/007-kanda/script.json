@@ -1,6 +1,7 @@
 {
  "series": "jungle",
  "slug": "kanda",
+ "rules_v2": true,
  "title": "कांडा का आदमख़ोर बाघ",
  "topic": "The Kanda man-eater (Man-Eaters of Kumaon, Jim Corbett, 1944), a 10-minute story from Corbett's own chapter",
  "lesson": "The Kanda man-eating tiger of Garhwal, the last of the three man-eaters Corbett promised to kill; the chapter ends with a father's night search for his son. Single primary account.",
@@ -199,24 +200,22 @@
    "line": "रात। एक छोटी, धुएँ से काली लालटेन। और एक घाटी, जिसमें पूरे साल भर से किसी ने पैर नहीं रखा था। एक आदमी, बिना बंदूक़, बिना साथी, उसी घाटी में उतर गया।",
    "chapter": "1 · लालटेन की रात",
    "label": null,
-   "subject": "a lone elderly hill man in a worn army-style coat carrying a small smoky lantern, walking down a steep forest path into a dark valley at night, seen from behind",
-   "cast": [
-    "FATHER"
-   ],
+   "subject": "a vast dark Himalayan valley at night under a clear starry sky, one tiny lantern glow moving far below among the huge black trees, a lone tiny figure barely visible",
+   "cast": [],
    "layout": "the main subject stands left of centre with open landscape to the right",
    "light": "flat bright late-afternoon light on the cliffs",
    "palette": "muted earth greens and grey rock",
    "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-   "shot": "Wide shot",
+   "shot": "Aerial shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "a dark forested Himalayan valley at night with the tiny glow of one lantern far below among tall trees and boulders, deep blue shadows",
+     "subject": "a tiny lone man with a lantern descending a very steep forest slope into a deep valley at night, towering trees all around him",
      "cast": [],
      "layout": "the subject is centred and symmetrical with strong depth behind it",
      "light": "cold blue dusk light",
      "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-     "shot": "Low-angle shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -227,27 +226,27 @@
    "line": "रात भर वह भटकता रहा, पुकारता रहा। चार बार वह मवेशियों की पगडंडी पर उस जगह से सिर्फ़ दस फ़ुट दूर से गुज़रा, जहाँ एक आदमख़ोर बाघ अपना शिकार खा रहा था।",
    "chapter": null,
    "label": null,
-   "subject": "the old man with the lantern walking along a narrow cattle-track through dense forest at night, cupping his hand to his mouth to call",
+   "subject": "a tiny lantern light moving along a long cattle track through dense night forest, seen from a high ridge above the valley",
    "cast": [
     "FATHER"
    ],
    "layout": "the main subject sits right of centre with open space to the left",
-   "light": "cold blue dusk light",
+   "light": "golden low sun raking across the rock",
    "palette": "cool slate blue and dusty ochre",
    "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
    "shot": "High-angle shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "a big tiger lying low and half hidden in thick bushes beside a forest track at night, its eyes catching the faint lantern light, the old man's lantern small in the distance",
+     "subject": "a wide forest clearing at night where a big tiger lies low hidden in thick bushes by a cattle track, eating a kill, while a tiny lantern passes at a distance of about ten feet along the track, the man unaware, tense and dangerous",
      "cast": [
       "TIGER",
       "FATHER"
      ],
      "layout": "a low horizon with a big sky and the subject small in the lower third",
-     "light": "golden low sun raking across the rock",
+     "light": "overcast soft light",
      "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-     "shot": "Aerial shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -258,24 +257,24 @@
    "line": "वह जानता था कि इस घाटी में आदमख़ोर घूमता है। फिर भी वह रुका नहीं। क्यों? जवाब इसी कहानी के आख़िर में है, जिम कॉर्बेट की अपनी किताब से।",
    "chapter": null,
    "label": null,
-   "subject": "close-up of the old man's tired determined face in lantern light, deep lines, white stubble, eyes fixed ahead",
+   "subject": "a lantern glow vanishing into the trees on a dark hillside, mist in the valley, vast silent forest",
    "cast": [
     "FATHER"
    ],
    "layout": "the subject is centred and symmetrical with strong depth behind it",
-   "light": "golden low sun raking across the rock",
+   "light": "deep shadow with a single warm rim of light",
    "palette": "muted earth greens and grey rock",
    "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-   "shot": "Extreme close-up",
+   "shot": "Wide shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "an old brown book with a worn cover lying open on a wooden table beside a kerosene lamp, pages of text, warm light",
+     "subject": "an old brown book lying open beside a kerosene lamp on a wooden table in a bungalow veranda, night moths around the flame, the dark forest beyond",
      "cast": [],
      "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-     "light": "overcast soft light",
+     "light": "flat bright late-afternoon light on the cliffs",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "Close-up"
+     "shot": "Medium shot"
     }
    ],
    "claims": [
@@ -286,24 +285,24 @@
    "line": "यह कांडा के आदमख़ोर की कहानी है, उन तीन बाघों में आख़िरी, जिन्हें मारने का वादा कॉर्बेट ने कुमाऊँ और गढ़वाल के लोगों से किया था।",
    "chapter": "2 · गढ़वाल की चिट्ठी",
    "label": null,
-   "subject": "Jim Corbett standing on a forest ridge at dawn looking out over wide forested hills, rifle held low",
+   "subject": "wide sunrise view of the folded forested Garhwal foothills near Kanda with mist in every valley, one tiny figure on a distant ridge",
    "cast": [
     "CORBETT"
    ],
    "layout": "a low horizon with a big sky and the subject small in the lower third",
-   "light": "lamplit interior glow",
-   "palette": "ochre, slate and muted green",
+   "light": "soft haze, mid-day",
+   "palette": "pale browns, soft greens and river grey",
    "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-   "shot": "Medium shot",
+   "shot": "Aerial shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "wide view of the Garhwal foothills near Kanda, forested ridges folding into each other under a pale morning sky",
+     "subject": "a vast sal and bamboo forest valley in early light with a river glinting far below and birds lifting off the canopy",
      "cast": [],
      "layout": "the subject on the left third with a tree trunk framing the right edge",
-     "light": "grey overcast light",
+     "light": "amber late-afternoon light",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-     "shot": "Over-the-shoulder shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -315,22 +314,22 @@
    "line": "गढ़वाल की तीन पट्टियों के लोगों ने उन्हें चिट्ठी लिखी। तारीख़ थी अठारह फ़रवरी, उन्नीस सौ तैंतीस। चालीस दस्तख़त, चार अँगूठों के निशान। लिखा था: बाघ पाँच आदमी मार चुका है, दो को घायल कर चुका है।",
    "chapter": null,
    "label": null,
-   "subject": "a hill village headman writing a petition by lamplight at a low wooden desk, a small group of anxious villagers standing behind him",
-   "cast": [
-    "VILLAGER"
-   ],
+   "subject": "a small hill village of stone houses on a ridge at dusk with a few people gathered in a courtyard, ridges receding into blue haze, seen from far",
+   "cast": [],
    "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-   "light": "grey overcast light",
-   "palette": "pale browns, soft greens and river grey",
+   "light": "lamplit interior glow",
+   "palette": "ochre, slate and muted green",
    "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-   "shot": "Low-angle shot",
+   "shot": "Aerial shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "close-up of a handwritten paper petition with many signatures and several ink thumb-prints lying on a table, lamp light, no readable words",
-     "cast": [],
+     "subject": "a hill village headman writing a letter by lamplight on a veranda, seen small in a wide framing of the house and the dark valley beyond, villagers standing a little way off",
+     "cast": [
+      "VILLAGER"
+     ],
      "layout": "the main subject stands left of centre with open landscape to the right",
-     "light": "pale winter morning light",
+     "light": "grey overcast light",
      "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
      "shot": "Wide shot"
     }
@@ -344,21 +343,24 @@
    "line": "पंद्रह दिन की थकाऊ खोज के बाद, पंद्रहवीं शाम वे बंगले लौटे, तो गाँव वाले इंतज़ार में थे: बाघ आज गाँव के किनारे दिखा है। उस गाँव ने बाक़ी सबसे ज़्यादा सहा था, और ताज़ा शिकार थे दो औरतें और एक आदमी।",
    "chapter": null,
    "label": null,
-   "subject": "a small group of hill villagers waiting at the gate of a two-room forest bungalow at dusk, one holding a lantern, as Corbett arrives tired",
+   "subject": "a lonely hill village at the very end of a forested ridge at dusk, thin smoke from a few houses, dense dark forest on every side, a tiny group of people waiting at the bungalow gate in the distance",
    "cast": [
-    "CORBETT",
-    "VILLAGER"
+    "VILLAGER",
+    "CORBETT"
    ],
    "layout": "the subject on the left third with a tree trunk framing the right edge",
    "light": "pale winter morning light",
-   "palette": "ochre, slate and muted green",
+   "palette": "pale browns, soft greens and river grey",
    "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
    "shot": "Aerial shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "a lonely hill village at the end of a forested ridge at dusk with thin smoke from a few houses and thick dark forest all around",
-     "cast": [],
+     "subject": "a wide view of a two-room forest bungalow at dusk with a lantern lit on the veranda and villagers gathered at the gate, the forest dark behind",
+     "cast": [
+      "VILLAGER",
+      "CORBETT"
+     ],
      "layout": "the main subject sits right of centre with open space to the left",
      "light": "soft haze, mid-day",
      "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
@@ -374,24 +376,24 @@
    "line": "कॉर्बेट का एक निजी अंधविश्वास था: जब तक वे पहले एक साँप न मार लें, आदमख़ोर के पीछे उनकी कोई कोशिश कामयाब नहीं होगी।",
    "chapter": "3 · साँप का शगुन",
    "label": null,
-   "subject": "Jim Corbett sitting alone on a rock at night by a small lamp, thoughtful, rifle across his knees, forest dark behind",
+   "subject": "a lone forest bungalow on a hillside at night with one lit window, the black forest all around, owls and fireflies in the dark",
    "cast": [
     "CORBETT"
    ],
    "layout": "the main subject stands left of centre with open landscape to the right",
-   "light": "moonlight with deep blue shadows",
+   "light": "warm evening light",
    "palette": "sun-bleached browns and dry greens",
    "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-   "shot": "Close-up",
+   "shot": "Silhouette shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "a coiled snake lying on a forest stone in soft light, calm composition",
+     "subject": "a snake coiled on a sunlit forest stone beside a small mountain stream with ferns and butterflies, quiet nature scene",
      "cast": [],
      "layout": "the subject is centred and symmetrical with strong depth behind it",
-     "light": "warm evening light",
+     "light": "dim torchlight",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "Extreme close-up"
+     "shot": "Medium shot"
     }
    ],
    "claims": [
@@ -403,24 +405,24 @@
    "line": "अगली सुबह गाँव का दूसरा चक्कर लगाते हुए वे एक छोटे नाले पर पहुँचे। पच्चीस फ़ुट आगे, एक छोटे पानी के गड्ढे के पार, एक साँप ने सिर उठाया, और फन फैला दिया।",
    "chapter": null,
    "label": null,
-   "subject": "Corbett stepping carefully across a steep shale scree towards a small rain-cut gully on a forest hillside, wary",
+   "subject": "wide view of a steep forest hillside with a shale scree slope and a small rain-cut gully, a tiny Corbett crossing the scree with his rifle",
    "cast": [
     "CORBETT"
    ],
    "layout": "the main subject sits right of centre with open space to the left",
-   "light": "warm evening light",
+   "light": "bright morning sun with long shadows",
    "palette": "deep blues and warm amber",
    "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-   "shot": "Over-the-shoulder shot",
+   "shot": "Top-down shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "a small bathtub-sized pool of water at the bottom of a gully with a raised snake head and flared hood on the far side, seen from the front",
+     "subject": "a bathtub-sized pool of clear water at the bottom of a small gully with a king cobra raising its flared hood on the far bank, mid-distance, bright forest light",
      "cast": [
       "COBRA"
      ],
      "layout": "a low horizon with a big sky and the subject small in the lower third",
-     "light": "dim torchlight",
+     "light": "harsh white midday sun",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
      "shot": "Medium shot"
     }
@@ -434,26 +436,26 @@
    "line": "हैमाड्रायड, यानी किंग कोबरा। गला गहरा नारंगी-लाल, पीठ जैतूनी हरी, उस पर हाथीदाँत जैसी धारियाँ। तेरह-चौदह फ़ुट लंबा। कॉर्बेट के शब्दों में, उनका देखा सबसे ख़ूबसूरत साँप।",
    "chapter": null,
    "label": null,
-   "subject": "a large king cobra with flared hood facing the camera, deep orange-red throat, olive green back with ivory chevron bands, close portrait",
+   "subject": "a huge king cobra with flared hood facing the camera on a forest floor, deep orange-red throat and olive back with ivory bands, full body visible, wildlife-documentary view",
    "cast": [
     "COBRA"
    ],
    "layout": "the subject is centred and symmetrical with strong depth behind it",
-   "light": "dim torchlight",
+   "light": "moonlight with deep blue shadows",
    "palette": "sun-bleached browns and dry greens",
    "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
    "shot": "Wide shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "the full length of a thirteen-foot king cobra raised on the ground showing its olive body banded in ivory and a shiny black tail",
+     "subject": "the long body of a thirteen-foot king cobra gliding across dry leaves with its black banded tail trailing, seen from above",
      "cast": [
       "COBRA"
      ],
      "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-     "light": "bright morning sun with long shadows",
+     "light": "warm evening light",
      "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-     "shot": "Low-angle shot"
+     "shot": "High-angle shot"
     }
    ],
    "claims": [
@@ -465,36 +467,38 @@
    "line": "एक लंबे मिनट बाद साँप फन समेटकर ढलान पर चढ़ने लगा। कॉर्बेट ने नज़र हटाए बिना पत्थर उठाया और फेंका। सिर पर चोट लगी, पर साँप पलटकर उनकी ओर आया। दूसरा, बड़ा पत्थर उसकी गर्दन पर लगा, और बाक़ी काम आसान हो गया।",
    "chapter": null,
    "label": null,
-   "subject": "Corbett picking up a stone from the hillside without looking away, arm drawn back to throw",
+   "subject": "a king cobra lowering its hood and sliding away up a clay hillside between boulders, wide forest slope, a tiny Corbett watching from far below",
    "cast": [
+    "COBRA",
     "CORBETT"
    ],
    "layout": "a low horizon with a big sky and the subject small in the lower third",
-   "light": "bright morning sun with long shadows",
-   "palette": "deep blues and warm amber",
+   "light": "dim torchlight",
+   "palette": "sun-bleached browns and dry greens",
    "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-   "shot": "High-angle shot",
+   "shot": "Wide shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "a king cobra whipping round and gliding fast across shale straight towards the camera, dust rising",
+     "subject": "a king cobra whipping round and gliding fast across a shale scree directly at a tiny Corbett who has just thrown a stone, dust rising, wide view of the slope",
      "cast": [
-      "COBRA"
+      "COBRA",
+      "CORBETT"
      ],
      "layout": "the subject on the left third with a tree trunk framing the right edge",
-     "light": "harsh white midday sun",
+     "light": "bright morning sun with long shadows",
      "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-     "shot": "Aerial shot"
+     "shot": "Wide shot"
     },
     {
-     "subject": "Corbett lowering his arm and breathing out with relief on the shale slope, a still shape on the ground beyond",
+     "subject": "a still dark shape on the shale slope and a tiny Corbett standing a long way off breathing out in relief, vast forest hillside",
      "cast": [
       "CORBETT"
      ],
      "layout": "the main subject sits right of centre with open space to the left",
-     "light": "moonlight with deep blue shadows",
+     "light": "harsh white midday sun",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "High-angle shot"
+     "shot": "Aerial shot"
     }
    ],
    "claims": [
@@ -506,15 +510,13 @@
    "line": "उसी शाम खेत के किनारे बाघ के ताज़ा पंजे मिले। कॉर्बेट चार मील अकेले, पैदल, बंगले की तरफ़ चल पड़े।",
    "chapter": "4 · घाटी का पीछा",
    "label": null,
-   "subject": "close view of fresh tiger pug-marks in soft soil at the edge of a ploughed hill field above a village, evening light",
-   "cast": [
-    "TIGER"
-   ],
+   "subject": "a ploughed hill field above a village at sunset with a line of fresh tiger pug-marks crossing the soft soil, long shadows, the forest edge dark beyond",
+   "cast": [],
    "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-   "light": "moonlit night",
-   "palette": "dark greens, wet browns and slate",
+   "light": "heavy rain light, dark and grey",
+   "palette": "bright washed greens and golden brown",
    "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-   "shot": "Extreme close-up",
+   "shot": "High-angle shot",
    "sound": "forest-morning",
    "claims": [
     "K6",
@@ -525,26 +527,24 @@
    "line": "सुबह गाँव में भीड़ मिली: रात एक भैंसा मारा गया है, जिसे घसीटकर घाटी में ले जाया गया। सीधे उतरना ख़तरनाक था, तो कॉर्बेट ने लंबा चक्कर काटा, और घाटी में नीचे से ऊपर चढ़े।",
    "chapter": null,
    "label": null,
-   "subject": "an eager crowd of hill villagers waiting on the edge of a village in the early morning light, pointing down into the valley",
+   "subject": "a wide view of a hill village on a ridge at first light with a crowd of villagers on the edge pointing down into a deep wooded valley",
    "cast": [
     "VILLAGER"
    ],
    "layout": "the subject on the left third with a tree trunk framing the right edge",
-   "light": "dappled forest light",
-   "palette": "bright washed greens and golden brown",
+   "light": "moonlit night",
+   "palette": "dark greens, wet browns and slate",
    "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-   "shot": "Medium shot",
+   "shot": "Wide shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "Corbett looking down from a projecting rock on a ridge into a narrow deep heavily wooded valley, studying the drag line",
-     "cast": [
-      "CORBETT"
-     ],
+     "subject": "an aerial view of a narrow deep heavily wooded valley on the north face of a hill, a drag-line of broken undergrowth running down through the trees",
+     "cast": [],
      "layout": "the main subject sits right of centre with open space to the left",
-     "light": "pale dawn mist",
+     "light": "dappled forest light",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-     "shot": "Over-the-shoulder shot"
+     "shot": "Aerial shot"
     }
    ],
    "claims": [
@@ -556,24 +556,24 @@
    "line": "भैंसा फ़र्न की झाड़ी के नीचे दिखा, बाघ नहीं। कॉर्बेट पत्थर पर तीन-चार मिनट बिल्कुल नहीं हिले। और तभी एक अजीब एहसास हुआ: बाघ मुझे देख रहा है।",
    "chapter": null,
    "label": null,
-   "subject": "a dead buffalo tucked under a bank of ferns at the foot of a steep hill, seen from a distance across boulders",
+   "subject": "a wide view of a boulder-strewn forest valley with a tiny stream and a dead buffalo tucked under a bank of ferns, tiny Corbett standing very still on a flat boulder",
    "cast": [],
    "layout": "the main subject stands left of centre with open landscape to the right",
    "light": "pale dawn mist",
    "palette": "dark greens, wet browns and slate",
    "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-   "shot": "Low-angle shot",
+   "shot": "Wide shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "Corbett standing perfectly still on a flat boulder scanning the hillside, tense, his shadow long",
+     "subject": "a big tiger waking in thick bushes and looking straight up at the camera through leaves, only its head and shoulders visible, alert and dangerous",
      "cast": [
-      "CORBETT"
+      "TIGER"
      ],
      "layout": "the subject is centred and symmetrical with strong depth behind it",
      "light": "dusk with the last orange light",
      "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-     "shot": "Wide shot"
+     "shot": "Medium shot"
     }
    ],
    "claims": [
@@ -585,27 +585,27 @@
    "line": "बाईं ओर की झाड़ियाँ हिलीं, और अगले पल बाघ पूरी रफ़्तार से खड़ी पहाड़ी चढ़ रहा था। गोली चली, बाघ पीछे गिरा, दहाड़ता हुआ पत्थरों के साथ लुढ़का। फिर दहाड़ थमी, और वह घाटी के पार भाग गया।",
    "chapter": null,
    "label": null,
-   "subject": "a big tiger bursting out of dense bushes and racing up a very steep hillside at full speed, seen from the side",
+   "subject": "a big tiger bursting out of dense bushes and racing up a very steep hillside at full speed, wide view of the whole hillside, a tiny Corbett far below on a boulder",
    "cast": [
-    "TIGER"
+    "TIGER",
+    "CORBETT"
    ],
    "layout": "the main subject sits right of centre with open space to the left",
-   "light": "dusk with the last orange light",
+   "light": "heavy rain light, dark and grey",
    "palette": "bright washed greens and golden brown",
    "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-   "shot": "Aerial shot",
+   "shot": "Top-down shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "Corbett firing his rifle from a boulder, smoke at the muzzle, tiger far up the slope",
+     "subject": "an avalanche of loose stones and dust tumbling down a steep valley side as a tiger falls back roaring, wide documentary view",
      "cast": [
-      "CORBETT",
       "TIGER"
      ],
      "layout": "a low horizon with a big sky and the subject small in the lower third",
-     "light": "heavy rain light, dark and grey",
+     "light": "washed bright morning after rain",
      "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-     "shot": "High-angle shot"
+     "shot": "Silhouette shot"
     }
    ],
    "claims": [
@@ -617,26 +617,24 @@
    "line": "बाद में पता चला: गोली बाघ की बाईं कोहनी में लगी थी, फिर लौटकर जबड़े की नोक पर चोट कर गई। ज़ख़्म दर्दनाक थे, पर जानलेवा नहीं। घनी झाड़ी से गुर्राहट आई, और वहाँ घुसना ख़ुदकुशी होती।",
    "chapter": null,
    "label": null,
-   "subject": "a wounded tiger limping away along a hillside among rocks, favouring its left foreleg, seen from behind",
+   "subject": "a wounded tiger limping slowly along a rocky hillside favouring its left foreleg, wide view, lone animal",
    "cast": [
     "TIGER"
    ],
    "layout": "the subject is centred and symmetrical with strong depth behind it",
-   "light": "heavy rain light, dark and grey",
+   "light": "moonlit night",
    "palette": "dark greens, wet browns and slate",
    "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-   "shot": "Close-up",
+   "shot": "Top-down shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "Corbett standing at the edge of a dense thorn thicket listening to a low growl from inside, rifle ready, light blood trail on the ground",
-     "cast": [
-      "CORBETT"
-     ],
+     "subject": "a dense wall of thorn thicket on a hillside with a tiny Corbett standing far back at its edge listening, rifle ready",
+     "cast": [],
      "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-     "light": "washed bright morning after rain",
+     "light": "dappled forest light",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "Extreme close-up"
+     "shot": "High-angle shot"
     }
    ],
    "claims": [
@@ -648,26 +646,22 @@
    "line": "अगले दिन बाघ रात में लौटकर भैंसे से थोड़ा खा गया था। अब एक ही रास्ता था: शिकार के ऊपर बैठना। तभी घाटी में बाघ की पुकार सुनाई दी। कॉर्बेट बाघ की आवाज़ की नक़ल कर सकते थे।",
    "chapter": "5 · पेड़ की डाल पर",
    "label": null,
-   "subject": "Corbett crouching beside a half-eaten buffalo under ferns in morning light, studying drag marks",
-   "cast": [
-    "CORBETT"
-   ],
+   "subject": "a half-eaten buffalo under ferns on a forest floor in morning light, vultures waiting in the nearby trees, no person in view",
+   "cast": [],
    "layout": "a low horizon with a big sky and the subject small in the lower third",
    "light": "wet green dappled morning light",
-   "palette": "emerald, bracken gold and soft shadow",
+   "palette": "wet greens, deep shadow and tiger orange",
    "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-   "shot": "Over-the-shoulder shot",
+   "shot": "Medium shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "Corbett cupping his hands to his mouth to imitate a tiger's call in a forest valley, head tilted listening",
-     "cast": [
-      "CORBETT"
-     ],
+     "subject": "a misty forest valley at dawn with a faint tiger roar suggested by startled birds rising from the canopy, wide view",
+     "cast": [],
      "layout": "the subject on the left third with a tree trunk framing the right edge",
      "light": "hot bright sun breaking through leaves",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-     "shot": "Medium shot"
+     "shot": "Aerial shot"
     }
    ],
    "claims": [
@@ -679,34 +673,32 @@
    "line": "घंटे भर वह पुकार का जवाब देता रहा, पर पास नहीं आया। आख़िर कॉर्बेट ने एक पेड़ चुना, एक सीधे कगार के किनारे, आठ फ़ुट ऊपर एक डाल, और नीचे तीस फ़ुट गहरा पथरीला नाला। शाम चार बजे वे डाल पर बैठ गए।",
    "chapter": null,
    "label": null,
-   "subject": "a tall tree growing on the very edge of a sheer bank above a boulder-strewn ravine with a convenient branch eight feet up, late afternoon",
+   "subject": "a tiny Corbett climbing onto a branch of the tall tree thirty feet above a rocky ravine, wide view showing the drop",
    "cast": [],
    "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-   "light": "hot bright sun breaking through leaves",
-   "palette": "wet greens, deep shadow and tiger orange",
+   "light": "deep shade with shafts of light",
+   "palette": "emerald, bracken gold and soft shadow",
    "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-   "shot": "Wide shot",
+   "shot": "High-angle shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "Corbett climbing up onto a branch of the tree with his rifle slung, thirty feet above a rocky ravine",
-     "cast": [
-      "CORBETT"
-     ],
+     "subject": "a tall tree growing on the very edge of a sheer bank above a boulder-strewn ravine, branch eight feet up, late afternoon light, wide view",
+     "cast": [],
      "layout": "the main subject stands left of centre with open landscape to the right",
-     "light": "deep shade with shafts of light",
+     "light": "tense still light under thick leaves",
      "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-     "shot": "Low-angle shot"
+     "shot": "Wide shot"
     },
     {
-     "subject": "Corbett seated comfortably on a big tree branch above a ravine with golden late-afternoon light through leaves",
+     "subject": "the ravine and the forest valley at golden late afternoon with the tree on its edge and a small figure on a branch, aerial view",
      "cast": [
       "CORBETT"
      ],
      "layout": "the subject is centred and symmetrical with strong depth behind it",
-     "light": "tense still light under thick leaves",
+     "light": "warm mid-morning sun",
      "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-     "shot": "Wide shot"
+     "shot": "Aerial shot"
     }
    ],
    "claims": [
@@ -718,24 +710,24 @@
    "line": "सूरज ढलते ही लंगूर ने चेतावनी की पुकार दी। फिर अँधेरा। घंटों बाद एक पत्थर लुढ़ककर पेड़ से टकराया, और उसके पीछे एक भारी, नरम पंजों वाले जानवर की आहट। बाघ।",
    "chapter": null,
    "label": null,
-   "subject": "a grey langur monkey on a distant treetop at sunset calling an alarm, golden hills behind",
-   "cast": [],
+   "subject": "a forest valley at dusk going dark, the tree on the bank with a tiny silhouette on its branch, a small stone bouncing down the slope",
+   "cast": [
+    "CORBETT"
+   ],
    "layout": "the subject on the left third with a tree trunk framing the right edge",
-   "light": "deep shade with shafts of light",
-   "palette": "emerald, bracken gold and soft shadow",
+   "light": "warm mid-morning sun",
+   "palette": "wet greens, deep shadow and tiger orange",
    "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-   "shot": "High-angle shot",
+   "shot": "Silhouette",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "Corbett on the branch in near darkness, only his silhouette against a faint sky, listening, a small stone bouncing down the slope",
-     "cast": [
-      "CORBETT"
-     ],
+     "subject": "a grey langur on a distant treetop at sunset calling an alarm, golden hills behind, wide documentary view",
+     "cast": [],
      "layout": "the main subject sits right of centre with open space to the left",
-     "light": "tense still light under thick leaves",
+     "light": "wet green dappled morning light",
      "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-     "shot": "Aerial shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -747,27 +739,28 @@
    "line": "कॉर्बेट ने सोचा, शायद संयोग है। पर तभी ठीक उनके पीछे गहरी गुर्राहट गूँजी। बाघ सुबह ही घाटी में आकर पहाड़ी से उन्हें पेड़ पर चढ़ते देख चुका था।",
    "chapter": null,
    "label": null,
-   "subject": "Corbett on the tree branch at night turning his head slightly, frozen, eyes wide, faint moonlight on his face",
+   "subject": "moonlit wide view of the hillside and the tree with the tiger as a dark shape and a tiny faint silhouette on the branch far away",
    "cast": [
+    "TIGER",
     "CORBETT"
    ],
    "layout": "the main subject stands left of centre with open landscape to the right",
-   "light": "tense still light under thick leaves",
+   "light": "hot bright sun breaking through leaves",
    "palette": "wet greens, deep shadow and tiger orange",
    "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-   "shot": "Extreme close-up",
+   "shot": "High-angle shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "a tiger standing on the hillside directly behind a tree at night, only glowing eyes and a heavy head visible, near the branch",
+     "subject": "a tiger standing on a hillside directly behind a large tree at night, its eyes glinting, a tiny silhouette on a branch of the tree above it, wide tense view",
      "cast": [
       "TIGER",
       "CORBETT"
      ],
      "layout": "the subject is centred and symmetrical with strong depth behind it",
-     "light": "warm mid-morning sun",
+     "light": "deep shade with shafts of light",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "Close-up"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -779,24 +772,24 @@
    "line": "वह कूद नहीं सकता था, नीचे तीस फ़ुट की चट्टानें थीं। पर कूदने की ज़रूरत ही नहीं थी: पिछले पैरों पर खड़ा होकर वह आराम से उन तक पहुँच सकता था।",
    "chapter": null,
    "label": null,
-   "subject": "a big tiger rearing up on its hind legs against a tree trunk at night, one paw reaching up towards a branch above, side view",
-   "cast": [
-    "TIGER"
-   ],
+   "subject": "a steep thirty-foot drop from a tree branch to a ravine of rocks at night, seen from above looking down, deep shadow",
+   "cast": [],
    "layout": "the main subject sits right of centre with open space to the left",
-   "light": "warm mid-morning sun",
+   "light": "tense still light under thick leaves",
    "palette": "emerald, bracken gold and soft shadow",
    "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-   "shot": "Medium shot",
+   "shot": "High-angle shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "the drop of thirty feet from the branch to a rocky ravine, deep shadow, seen from the branch looking down",
-     "cast": [],
+     "subject": "a big tiger rearing up on its hind legs against the trunk of a tree at night, one paw reaching up towards a branch, wide view with the whole tree",
+     "cast": [
+      "TIGER"
+     ],
      "layout": "a low horizon with a big sky and the subject small in the lower third",
-     "light": "wet green dappled morning light",
+     "light": "warm mid-morning sun",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-     "shot": "Over-the-shoulder shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -808,7 +801,7 @@
    "line": "कॉर्बेट ने गोद से राइफ़ल उठाई, उलटी की, नली बाँह और पसली के बीच से नीचे की तरफ़ की, और सेफ़्टी-कैच चढ़ाया। जवाब में गुर्राहट और गहरी हो गई। अगर बाघ ऊपर आता, तो सीधा राइफ़ल से टकराता।",
    "chapter": null,
    "label": null,
-   "subject": "close view of Corbett's hands turning a heavy rifle upside down in his lap on a dark tree branch, fingers curled round the triggers",
+   "subject": "tiny Corbett on a dark tree branch turning a heavy rifle upside down in his lap, seen from below in a wide night view of the tree against the sky",
    "cast": [
     "CORBETT"
    ],
@@ -820,8 +813,9 @@
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "Corbett pressing the rifle barrel down between his left arm and ribs, jaw clenched, night forest around him",
+     "subject": "the glowing eyes of a tiger in the dark below the branch of a tree, seen from far, wide night view",
      "cast": [
+      "TIGER",
       "CORBETT"
      ],
      "layout": "the subject fills the lower right with a leading line of path or rock towards it",
@@ -839,26 +833,26 @@
    "line": "वक़्त सीसे के पैरों पर घिसटता रहा। आख़िर बाघ थककर नाले के पार कूद गया, और थोड़ी देर बाद शिकार पर हड्डी चटकने की आवाज़ आई। उस रात बस वही आवाज़ें आती रहीं।",
    "chapter": null,
    "label": null,
-   "subject": "a tiger leaping across a small ravine in the dark, a dim shape against pale rocks",
+   "subject": "the first stars over a quiet night valley with a tiny silhouette on a tree branch, bones cracking somewhere below, still forest",
    "cast": [
-    "TIGER"
+    "CORBETT"
    ],
    "layout": "a low horizon with a big sky and the subject small in the lower third",
-   "light": "hot bright sun breaking through leaves",
-   "palette": "emerald, bracken gold and soft shadow",
+   "light": "deep shade with shafts of light",
+   "palette": "wet greens, deep shadow and tiger orange",
    "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
    "shot": "Aerial shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "Corbett on his branch finally relaxing his shoulders in the faint starlight, exhausted but alive, forest quiet",
+     "subject": "a tiger leaping across a small ravine in the dark, a dim shape against pale rocks, wide view",
      "cast": [
-      "CORBETT"
+      "TIGER"
      ],
      "layout": "the subject on the left third with a tree trunk framing the right edge",
-     "light": "deep shade with shafts of light",
+     "light": "tense still light under thick leaves",
      "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-     "shot": "High-angle shot"
+     "shot": "Silhouette shot"
     }
    ],
    "claims": [
@@ -870,24 +864,24 @@
    "line": "भोर होते, घाटी अब भी छाया में थी, पहाड़ी पर आदमियों की पुकार गूँजी। और उसी पल बाघ तेज़ चाल से पहाड़ी पर चढ़ता दिखा। धुँधली रोशनी, रात भर जागी आँखें, बहुत मुश्किल निशाना। गोली चली, और लगी।",
    "chapter": null,
    "label": null,
-   "subject": "first grey light in a forest valley still in deep shadow with hill tops catching gold above, mist in the trees",
+   "subject": "first grey light in a forest valley still in deep shadow with hilltops catching gold above, mist in the trees, aerial view",
    "cast": [],
    "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-   "light": "deep shade with shafts of light",
-   "palette": "wet greens, deep shadow and tiger orange",
+   "light": "warm mid-morning sun",
+   "palette": "emerald, bracken gold and soft shadow",
    "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-   "shot": "Close-up",
+   "shot": "Aerial shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "a tiger moving at a fast canter up and across a steep hillside in uncertain dawn light, seen from a branch",
+     "subject": "a tiger moving at a fast canter up and across a steep hillside in uncertain dawn light, wide view",
      "cast": [
       "TIGER"
      ],
      "layout": "the main subject stands left of centre with open landscape to the right",
-     "light": "tense still light under thick leaves",
+     "light": "wet green dappled morning light",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "Extreme close-up"
+     "shot": "Top-down shot"
     }
    ],
    "claims": [
@@ -899,36 +893,37 @@
    "line": "बाघ घूमा, और भयानक दहाड़ के साथ सीधा पेड़ की ओर आया। कूदते हुए उसकी छाती में दूसरी गोली धँसी। वह पेड़ से टकराकर उछला, और घाटी के एक पानी के गड्ढे में जा गिरा, जो उसके ख़ून से लाल हो गया।",
    "chapter": null,
    "label": null,
-   "subject": "a tiger turning with a huge roar and charging straight towards the camera down a steep slope, dust flying",
+   "subject": "a tiger falling into a small forest pool among rocks sending up a heavy splash, water darkened, wide view, no gore",
    "cast": [
     "TIGER"
    ],
    "layout": "the subject on the left third with a tree trunk framing the right edge",
-   "light": "tense still light under thick leaves",
-   "palette": "emerald, bracken gold and soft shadow",
+   "light": "hot bright sun breaking through leaves",
+   "palette": "wet greens, deep shadow and tiger orange",
    "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-   "shot": "Over-the-shoulder shot",
+   "shot": "High-angle shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "a tiger in mid-spring striking the trunk of a tree just below the branch and ricocheting away, fur and bark flying",
+     "subject": "a tiger turning with a huge roar and charging down a steep slope straight towards a lone tree with a tiny figure in it, dust flying, wide view",
      "cast": [
-      "TIGER"
+      "TIGER",
+      "CORBETT"
      ],
      "layout": "the main subject sits right of centre with open space to the left",
-     "light": "warm mid-morning sun",
+     "light": "deep shade with shafts of light",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-     "shot": "Medium shot"
+     "shot": "Wide shot"
     },
     {
-     "subject": "a tiger falling into a small forest pool among rocks sending up a heavy splash, water tinted dark red, bloodless stylised depiction",
+     "subject": "a tiger in mid-spring striking the trunk of a tree just below the branch and ricocheting away, fur and bark flying, wide view",
      "cast": [
       "TIGER"
      ],
      "layout": "a low horizon with a big sky and the subject small in the lower third",
-     "light": "wet green dappled morning light",
+     "light": "tense still light under thick leaves",
      "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-     "shot": "Over-the-shoulder shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -940,26 +935,22 @@
    "line": "पंद्रह घंटे की कठोर डाल पर अकड़े हाथ-पैर लेकर कॉर्बेट उतरे, और उसके पीछे गए। एक चट्टान के नीचे, पानी के दूसरे गड्ढे में, वह मरा पड़ा था। कांडा का आदमख़ोर ख़त्म हो चुका था।",
    "chapter": null,
    "label": null,
-   "subject": "Corbett stiffly climbing down the tree trunk at dawn, stained clothes, tired face, rifle in hand",
-   "cast": [
-    "CORBETT"
-   ],
+   "subject": "a wide quiet dawn valley with mist lifting from the pools and birds returning to the trees, as if the forest breathes out",
+   "cast": [],
    "layout": "the main subject stands left of centre with open landscape to the right",
-   "light": "warm mid-morning sun",
+   "light": "tense still light under thick leaves",
    "palette": "wet greens, deep shadow and tiger orange",
    "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-   "shot": "Wide shot",
+   "shot": "Aerial shot",
    "sound": "night-crickets",
    "extra": [
     {
-     "subject": "a still tiger lying at the foot of a rock in a shallow forest pool in soft morning light, peaceful and quiet",
-     "cast": [
-      "TIGER"
-     ],
+     "subject": "tiny Corbett stiffly climbing down the trunk of a large tree at dawn, wide view of the tree and the quiet valley",
+     "cast": [],
      "layout": "the subject is centred and symmetrical with strong depth behind it",
-     "light": "wet green dappled morning light",
+     "light": "warm mid-morning sun",
      "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-     "shot": "Low-angle shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -971,7 +962,7 @@
    "line": "ऊपर आदमियों ने गोलियाँ और दहाड़ सुन ली थी, और आदेश के उलट सब नीचे दौड़े। ख़ून से सना पेड़, और उसके नीचे कॉर्बेट की नरम टोपी। उन्होंने मान लिया कि बाघ उन्हें ले गया।",
    "chapter": "6 · गाँव की वापसी",
    "label": null,
-   "subject": "a crowd of hill men running down a steep forested hillside shouting in alarm, ropes and axes in their hands",
+   "subject": "a soft felt hat lying at the foot of a blood-stained tree trunk, villagers stopping short in shock at a distance around it, seen from above",
    "cast": [
     "VILLAGER"
    ],
@@ -983,14 +974,14 @@
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "a soft felt hat lying at the foot of a blood-stained tree trunk, the villagers stopping short in shock around it",
+     "subject": "a crowd of tiny hill men running down a steep forested hillside shouting, ropes and axes in their hands, wide view of the whole slope",
      "cast": [
       "VILLAGER"
      ],
      "layout": "a low horizon with a big sky and the subject small in the lower third",
      "light": "soft shade under a wide tree",
      "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-     "shot": "Aerial shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -1001,28 +992,28 @@
    "line": "वे चीख़ते हुए दौड़े। कॉर्बेट ने जवाब दिया। फिर उनके ख़ून-सने कपड़े देखकर लोग ठिठक गए, जब तक पता नहीं चला कि ख़ून बाघ का है। फिर एक डंडे पर बाघ को बाँधकर, शोर मचाते, उसे चढ़ाई पर गाँव ले गए।",
    "chapter": null,
    "label": null,
-   "subject": "villagers crowding joyfully around Jim Corbett who calls back to them from the valley floor, relief on every face",
+   "subject": "a joyful crowd of hill villagers running to Corbett who calls back to them from the valley floor, seen from high on the slope",
    "cast": [
     "CORBETT",
     "VILLAGER"
    ],
    "layout": "the subject is centred and symmetrical with strong depth behind it",
-   "light": "soft shade under a wide tree",
+   "light": "quiet lamp-like evening light",
    "palette": "earth tones and quiet warm light",
    "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-   "shot": "Extreme close-up",
+   "shot": "High-angle shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "villagers carrying a tiger lashed to a stout sapling carried on shoulders up a steep forest hill, shouting and cheering",
+     "subject": "a long line of villagers carrying a dead tiger lashed to a stout sapling up a steep forest hill, shouting and cheering, wide view",
      "cast": [
       "VILLAGER",
       "TIGER"
      ],
      "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-     "light": "quiet lamp-like evening light",
+     "light": "bright flat noon",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "Close-up"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -1033,20 +1024,20 @@
    "line": "अब वह जवाब, जो शुरू में रह गया था। उसी गाँव में एक बूढ़ा आदमी और उसका इकलौता बेटा रहते थे। बूढ़ा पहले विश्वयुद्ध में फ़ौज में रहा था, और चाहता था कि बेटा रॉयल गढ़वाल राइफ़ल्स में भर्ती हो।",
    "chapter": "7 · बेटे की ख़ातिर",
    "label": null,
-   "subject": "an elderly hill man in a worn military greatcoat standing proudly beside his tall eighteen-year-old son in front of their stone house",
+   "subject": "the hill village and its terraced fields in morning light with two small figures in a yard, aerial view",
    "cast": [
     "FATHER",
     "LAD"
    ],
    "layout": "a low horizon with a big sky and the subject small in the lower third",
    "light": "first light of dawn, soft gold",
-   "palette": "pale pink, slate and green",
+   "palette": "soft gold, mist grey and green",
    "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-   "shot": "Medium shot",
+   "shot": "Aerial shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "the old man teaching his young son to salute with military precision in a village yard, early morning light",
+     "subject": "a stone house and a small yard at the edge of a hill village in the morning, an old man in a worn army-style coat and his tall young son in the yard, wide view",
      "cast": [
       "FATHER",
       "LAD"
@@ -1054,7 +1045,7 @@
      "layout": "the subject on the left third with a tree trunk framing the right edge",
      "light": "pink and grey pre-dawn mist",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-     "shot": "Over-the-shoulder shot"
+     "shot": "Top-down shot"
     }
    ],
    "claims": [
@@ -1066,26 +1057,22 @@
    "line": "लड़का अठारह का हुआ, तो लैंसडाउन गया, और पिता की सिखाई सलामी के दम पर भर्ती हो गया। पाँच दिन बाद वह छुट्टी लेकर घर लौटा। पिता खेत जोत रहे थे, रात से पहले आने वाले नहीं थे।",
    "chapter": null,
    "label": null,
-   "subject": "a young Garhwali man of eighteen saluting smartly in front of a recruiting officer's desk, hill town of Lansdowne",
-   "cast": [
-    "LAD"
-   ],
+   "subject": "a young man walking home along a long mountain path in bright daylight, tiny against huge forested ridges, aerial view",
+   "cast": [],
    "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-   "light": "pink and grey pre-dawn mist",
-   "palette": "soft gold, mist grey and green",
+   "light": "quiet clear morning light",
+   "palette": "pale pink, slate and green",
    "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-   "shot": "Low-angle shot",
+   "shot": "Aerial shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "the young recruit walking home along a mountain path in the daylight, bright with pride, a small bundle in his hand",
-     "cast": [
-      "LAD"
-     ],
+     "subject": "the hill town of Lansdowne with a parade ground and a tiny young recruit saluting a recruiting officer, wide view",
+     "cast": [],
      "layout": "the main subject stands left of centre with open landscape to the right",
-     "light": "quiet clear morning light",
+     "light": "first light of dawn, soft gold",
      "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-     "shot": "Wide shot"
+     "shot": "Silhouette shot"
     }
    ],
    "claims": [
@@ -1097,27 +1084,27 @@
    "line": "घाटी के मुहाने पर सब अलग-अलग पेड़ों पर चढ़े, और गट्ठर बाँधकर दो-दो, तीन-तीन के झुंड में लौटे। उधर आधा मील नीचे लेटे बाघ ने उनकी आवाज़ें सुन ली थीं।",
    "chapter": null,
    "label": null,
-   "subject": "hill men sitting high in different trees cutting leafy branches for fodder at the head of a forest valley, midday",
+   "subject": "a tiger lying up in dense cover half a mile down a forest valley, ears raised, listening, wide view with the valley and distant trees",
    "cast": [
-    "VILLAGER",
-    "LAD"
+    "TIGER"
    ],
    "layout": "the subject on the left third with a tree trunk framing the right edge",
-   "light": "quiet clear morning light",
-   "palette": "pale pink, slate and green",
+   "light": "pink and grey pre-dawn mist",
+   "palette": "soft gold, mist grey and green",
    "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-   "shot": "Aerial shot",
+   "shot": "High-angle shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "a tiger lying up in dense cover half a mile down a forest valley, ears raised, listening towards distant voices",
+     "subject": "hill men sitting high in different trees cutting leafy branches for fodder at the head of a forest valley, midday, wide view",
      "cast": [
-      "TIGER"
+      "VILLAGER",
+      "LAD"
      ],
      "layout": "the main subject sits right of centre with open space to the left",
-     "light": "first light of dawn, soft gold",
+     "light": "quiet clear morning light",
      "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-     "shot": "High-angle shot"
+     "shot": "Top-down shot"
     }
    ],
    "claims": [
@@ -1129,7 +1116,7 @@
    "line": "बाघ मवेशियों की पगडंडी से ऊपर आया, और एक गिरे पेड़ के पीछे छिपकर लड़के को पत्तियाँ काटते देखता रहा। लड़का नीचे उतरा, और नाले में गिरी दो डालियाँ उठाने गया। वही उसका आख़िरी क़दम था।",
    "chapter": null,
    "label": null,
-   "subject": "a tiger crouched behind a huge fallen silk-cotton tree trunk watching a young man in a tree in the distance",
+   "subject": "a tiger crouched behind a huge fallen silk-cotton tree trunk, watching a tiny figure in a tree far across the clearing, wide view",
    "cast": [
     "TIGER",
     "LAD"
@@ -1138,18 +1125,16 @@
    "light": "first light of dawn, soft gold",
    "palette": "soft gold, mist grey and green",
    "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-   "shot": "Close-up",
+   "shot": "Wide shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "a young man in a leafy tree cutting branches, two cut branches falling into a small ravine between two big rocks below him",
-     "cast": [
-      "LAD"
-     ],
+     "subject": "a young man in a tree cutting branches, two cut branches falling into a small ravine between two big rocks, seen from far across the clearing",
+     "cast": [],
      "layout": "the subject is centred and symmetrical with strong depth behind it",
      "light": "pink and grey pre-dawn mist",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "Extreme close-up"
+     "shot": "High-angle shot"
     }
    ],
    "claims": [
@@ -1161,27 +1146,27 @@
    "line": "शाम को पिता लौटा, तो उसे ख़ुशख़बरी मिली: बेटा भर्ती होकर आया है। पर बेटा घर पर नहीं था। हर घर में पूछा। सबने कहा, घाटी के मुहाने पर बिछड़े थे, उसके बाद किसी ने उसे नहीं देखा।",
    "chapter": null,
    "label": null,
-   "subject": "an old man returning home at sunset along the village path, tired from the ploughing, bullocks beside him",
+   "subject": "a hill village at dusk with a tiny old man moving from door to door and neighbours standing in doorways, aerial view",
    "cast": [
-    "FATHER"
+    "FATHER",
+    "VILLAGER"
    ],
    "layout": "the main subject sits right of centre with open space to the left",
-   "light": "pink and grey pre-dawn mist",
+   "light": "quiet clear morning light",
    "palette": "pale pink, slate and green",
    "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-   "shot": "Over-the-shoulder shot",
+   "shot": "Aerial shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "the old man going from door to door in the dusk asking neighbours in a hill village, worried faces",
+     "subject": "an old man returning home at sunset along a hill path from the fields with his bullocks, tiny in a wide golden landscape",
      "cast": [
-      "FATHER",
-      "VILLAGER"
+      "FATHER"
      ],
      "layout": "a low horizon with a big sky and the subject small in the lower third",
-     "light": "quiet clear morning light",
+     "light": "first light of dawn, soft gold",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-     "shot": "Medium shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -1193,28 +1178,27 @@
    "line": "रात घिर आई थी। बूढ़े ने धुएँ से काली लालटेन जलाई, और कहा कि वह बेटे को ढूँढ़ने जा रहा है। लोगों ने पूछा, आदमख़ोर को भूल गए? उसने कहा, इसीलिए तो जाना है।",
    "chapter": null,
    "label": null,
-   "subject": "the old man lighting a small smoky lantern in his doorway at night as neighbours stare in disbelief",
+   "subject": "close view of a smoke-blackened lantern flame in an old man's hand at the edge of the village, forest dark beyond",
    "cast": [
-    "FATHER",
-    "VILLAGER"
+    "FATHER"
    ],
    "layout": "the subject is centred and symmetrical with strong depth behind it",
-   "light": "quiet clear morning light",
+   "light": "pink and grey pre-dawn mist",
    "palette": "soft gold, mist grey and green",
    "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-   "shot": "Wide shot",
+   "shot": "Close-up",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "close view of the lantern flame and the old man's resolute face while a villager grips his sleeve",
+     "subject": "a hill village at night with a single small lantern being lit at a doorway and neighbours gathered in a small circle, wide view",
      "cast": [
       "FATHER",
       "VILLAGER"
      ],
      "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-     "light": "first light of dawn, soft gold",
+     "light": "quiet clear morning light",
      "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-     "shot": "Low-angle shot"
+     "shot": "Wide shot"
     }
    ],
    "claims": [
@@ -1226,20 +1210,20 @@
    "line": "शायद वह पेड़ से गिरकर घायल पड़ा हो, और बाघ के डर से जवाब न दे रहा हो। उसने किसी को साथ चलने को नहीं कहा, और किसी ने साथ चलने की पेशकश नहीं की। सारी रात वह उस घाटी में भटकता रहा।",
    "chapter": null,
    "label": null,
-   "subject": "the old man walking alone with his lantern past the last houses of the village into the dark forest, villagers watching from doorways",
+   "subject": "a tiny old man with a lantern walking alone past the last houses of a village into the dark forest, wide view, villagers watching from doorways far behind",
    "cast": [
     "FATHER",
     "VILLAGER"
    ],
    "layout": "a low horizon with a big sky and the subject small in the lower third",
    "light": "first light of dawn, soft gold",
-   "palette": "pale pink, slate and green",
+   "palette": "soft gold, mist grey and green",
    "motion": "Wind moves the grass and branches softly, a few leaves fall and light shifts slowly.",
-   "shot": "High-angle shot",
+   "shot": "Wide shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "a tiny lantern light moving through a vast dark forest valley at night",
+     "subject": "a tiny lantern light moving through a vast dark forest valley at night, seen from high above",
      "cast": [
       "FATHER"
      ],
@@ -1249,14 +1233,14 @@
      "shot": "Aerial shot"
     },
     {
-     "subject": "the old man calling his son's name into the dark with cupped hands, lantern raised, tall trees all around",
+     "subject": "deer and a night owl in the dark forest, the old man's lantern a faint glow among the trees far in the distance",
      "cast": [
       "FATHER"
      ],
      "layout": "the main subject sits right of centre with open space to the left",
      "light": "quiet clear morning light",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "High-angle shot"
+     "shot": "Silhouette shot"
     }
    ],
    "claims": [
@@ -1268,35 +1252,30 @@
    "line": "भोर होते वह थककर पहाड़ी पर बैठा, तो ऊपर से उसे दो बड़ी चट्टानों पर ख़ून की चमक दिखी। वहाँ उसे वही मिला, जो बाघ ने उसके बेटे का छोड़ा था। वह उसे घर ले आया, और कफ़न में लपेटकर मंडल नदी के श्मशान ले गया।",
    "chapter": null,
    "label": null,
-   "subject": "the old man sitting exhausted on a rocky hillside at first light with the lantern burned low beside him",
-   "cast": [
-    "FATHER"
-   ],
+   "subject": "two big rocks in a small ravine seen from high on the hillside in the pale dawn, a faint dark glint on the stone, no person in the ravine",
+   "cast": [],
    "layout": "the subject fills the lower right with a leading line of path or rock towards it",
-   "light": "pink and grey pre-dawn mist",
-   "palette": "soft gold, mist grey and green",
+   "light": "quiet clear morning light",
+   "palette": "pale pink, slate and green",
    "motion": "Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements.",
-   "shot": "Extreme close-up",
+   "shot": "High-angle shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "two big rocks in a small ravine seen from above in the pale dawn, a faint dark glint on the stone",
+     "subject": "a tiny old man sitting exhausted on a rocky hillside at first light with a burned-low lantern beside him, wide view of the valley",
      "cast": [],
      "layout": "the main subject stands left of centre with open landscape to the right",
-     "light": "quiet clear morning light",
+     "light": "first light of dawn, soft gold",
      "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-     "shot": "Close-up"
+     "shot": "Top-down shot"
     },
     {
-     "subject": "a small procession of villagers carrying a shrouded form on a bamboo stretcher beside a river bank at dawn, seen from far away in respectful silence",
-     "cast": [
-      "FATHER",
-      "VILLAGER"
-     ],
+     "subject": "a small procession of villagers carrying a shrouded form on a bamboo stretcher beside a river bank at dawn, tiny and far away in a wide quiet landscape",
+     "cast": [],
      "layout": "the subject is centred and symmetrical with strong depth behind it",
-     "light": "first light of dawn, soft gold",
+     "light": "pink and grey pre-dawn mist",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-     "shot": "Extreme close-up"
+     "shot": "Aerial shot"
     }
    ],
    "claims": [
@@ -1308,28 +1287,28 @@
    "line": "जब कॉर्बेट ने तस्वीर के लिए उसे बाघ के पास बैठाया, तो उसने शांत आवाज़ में कहा: अब मैं संतुष्ट हूँ, साहब, क्योंकि आपने मेरे बेटे का बदला ले लिया।",
    "chapter": null,
    "label": null,
-   "subject": "the old man sitting quietly beside the dead tiger in the shade of a wide tree, calm tired face, Corbett holding a camera near him",
+   "subject": "a quiet hill landscape in afternoon light with a few small figures under a wide tree, aerial view",
    "cast": [
-    "FATHER",
-    "CORBETT",
-    "TIGER"
+    "VILLAGER"
    ],
    "layout": "the subject on the left third with a tree trunk framing the right edge",
-   "light": "quiet clear morning light",
-   "palette": "pale pink, slate and green",
+   "light": "pink and grey pre-dawn mist",
+   "palette": "soft gold, mist grey and green",
    "motion": "Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly.",
-   "shot": "Medium shot",
+   "shot": "Aerial shot",
    "sound": "forest-morning",
    "extra": [
     {
-     "subject": "close-up of the old man looking up at Corbett with calm eyes saying a few quiet words",
+     "subject": "a wide view of the dead tiger lying on the grass in the shade of a broad tree with villagers gathered quietly at a respectful distance around it and one old man standing apart",
      "cast": [
-      "FATHER"
+      "VILLAGER",
+      "FATHER",
+      "TIGER"
      ],
      "layout": "the main subject sits right of centre with open space to the left",
-     "light": "first light of dawn, soft gold",
+     "light": "quiet clear morning light",
      "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-     "shot": "Over-the-shoulder shot"
+     "shot": "Silhouette shot"
     }
    ],
    "claims": [
@@ -1341,13 +1320,13 @@
    "line": "साहस वह नहीं, जो डर के बिना हो; साहस वह है, जो डर को साथ लेकर एक छोटी लालटेन उठा ले।",
    "chapter": null,
    "label": null,
-   "subject": "a single small lantern glowing in the first light of dawn on the edge of a misty forest valley, peaceful and quiet",
+   "subject": "a single small lantern glowing in the first light of dawn at the edge of a misty forest valley, peaceful and wide",
    "cast": [],
    "layout": "the main subject stands left of centre with open landscape to the right",
    "light": "first light of dawn, soft gold",
    "palette": "soft gold, mist grey and green",
    "motion": "Mist drifts slowly, leaves sway a little and the figures breathe and shift gently.",
-   "shot": "Low-angle shot",
+   "shot": "Top-down shot",
    "sound": "forest-morning",
    "extra": [],
    "style": true
