@@ -115,3 +115,17 @@ def test_freeze_check_flags_a_long_line_with_one_clip():
     s = {"lines": [{"line": " ".join(["शब्द"] * 40)}, {"line": " ".join(["शब्द"] * 40), "extra": [{}, {}]}]}
     out = curiousdoc.freeze_problems(s)
     assert len(out) == 1 and "line 0" in out[0]
+
+
+def _scene(shot, cast, subject):
+    return {"line": "x", "shot": shot, "cast": cast, "subject": subject}
+
+
+def test_wildlife_rules_v2_wide_nature_and_no_calm_tiger_pairing():
+    good = {"rules_v2": True, "lines": [_scene("Wide shot", [], "a valley"), _scene("Aerial shot", [], "a river"), _scene("High-angle shot", ["CORBETT"], "a tiny figure on a ridge"),
+                                        _scene("Wide shot", ["TIGER", "CORBETT"], "a tiger crouched in bushes while a tiny hunter walks by, unaware")]}
+    assert curiousdoc.wildlife_rules_problems(good) == []
+    bad = {"rules_v2": True, "lines": [_scene("Medium shot", ["TIGER", "CORBETT"], "a tiger sitting beside a man, calm"), _scene("Close-up", ["CORBETT"], "his face"),
+                                       _scene("Close-up", ["CORBETT"], "his hands"), _scene("Wide shot", ["CORBETT"], "a man")]}
+    msgs = " | ".join(curiousdoc.wildlife_rules_problems(bad))
+    assert "at least 60%" in msgs and "at most 12%" in msgs and "at most 55%" in msgs and "wide, aerial or high-angle" in msgs and "'sitting'" in msgs
