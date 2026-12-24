@@ -224,6 +224,9 @@ def groups(n: int) -> list[tuple[int, int]]:
     return [(0, a), (a, b), (b, n)]
 
 
+JUNGLE_LOOK = {"voice": "hin-arjun-male", "captions": {"preset": "none"}, "music": {"track": "none"}, "motion": "still", "soundEffects": False}   # videosly_generate_video `look` for every Shadows of the Jungle narration (owner, 24 Dec 2026)
+
+
 def compose(s: dict, ids: list[str]) -> list[dict]:
     """ids: one lib:<id> per scene in flat order (a line with extras takes several; Videosly spreads a segment's pictures over its narration)."""
     n_scenes = len(flat_scenes(s))
@@ -235,7 +238,9 @@ def compose(s: dict, ids: list[str]) -> list[dict]:
         x = {"narration": ln["line"], "images": [{"media": ids[pos + j], "volume": vol} for j in range(m)]}
         pos += m
         if ln.get("sound"):                     # a looping ambience at a low explicit volume (rule 47 style: narration must stay audible)
-            x["sounds"] = [{"sound": ln["sound"], "volume": 0.08}]
+            x["sounds"] = [{"sound": ln["sound"], "volume": 0.10 if s.get("series") == "jungle" else 0.08}]
+            if s.get("series") == "jungle":     # owner, 24 Dec 2026: no music, only a low creeping jungle ambience: the line's ambience plus a dark low drone
+                x["sounds"].append({"sound": "low-drone", "volume": 0.05})
         segs.append(x)
     return [{"language": "hi", "segments": segs[a:b]} for a, b in groups(len(segs))]
 
