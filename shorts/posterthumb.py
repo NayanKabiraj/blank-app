@@ -6,6 +6,9 @@ The frame is a close-up of the animal from the film's own clips (ffmpeg -ss 4 on
 type; the left column holds the title stack: condensed uppercase (Anton / Bebas Neue / Oswald) in YELLOW, RED and WHITE, a slight rotation, a distressed (grunge) texture on the red
 words, a tagline, the Hindi title in Khand Bold. Fonts live in assets/fonts (all SIL OFL; fontsource builds of Anton, Oswald, Khand, Teko; Bebas Neue from the Debian package).
 cfg keys: small, a, b, tagline, hindi, chip (all text), flip (mirror the frame), shift (px the frame moves right, default 300), zoom (default 1.12).
+Language swap (owner, 24 Dec 2026): `swap` true puts the title stack, tagline and chip in HINDI (Khand Devanagari, ASCII digits and punctuation from Khand Latin) and the second line (`hindi` key) in ENGLISH
+(Oswald); `from_poster` true takes a finished poster thumbnail as the picture (keeps its clean right part from `keep_from`, default 730, and rebuilds the left column), so a published
+thumbnail can be re-lettered without its source frame. The animal is ALONE in the frame: never a person beside a tiger or leopard (strict wildlife rules).
 """
 import json
 import random
@@ -121,21 +124,54 @@ def word(text: str, fnt, fill, angle=0.0, grunge=False, seed=3, stroke=7, shear=
     return lay.rotate(angle, resample=Image.BICUBIC, expand=True) if angle else lay
 
 
-def brush_banner(text: str, fnt, x: int, y: int, fill=RED, color=WHITE, seed=9) -> Image.Image:
+def brush_banner(text: str, fnt, x: int, y: int, fill=RED, color=WHITE, seed=9, latin=None) -> Image.Image:
     """A painted brush-stroke bar with ragged ends carrying the tagline (like the reference posters)."""
     rnd = random.Random(seed)
     d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
-    tw = int(d0.textlength(text, font=fnt)) + 70
+    tw = (mixed_len(d0, text, fnt, latin) if latin else int(d0.textlength(text, font=fnt))) + 70
     th = fnt.size + 30
     lay = Image.new("RGBA", (tw + 40, th + 20), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     top = [(20 + rnd.randint(0, 14) + k * (tw // 12), 10 + rnd.randint(-4, 6)) for k in range(13)]
     bot = [(20 + rnd.randint(0, 14) + k * (tw // 12), 10 + th + rnd.randint(-6, 4)) for k in range(13)][::-1]
     d.polygon(top + bot, fill=fill + (255,))
-    d.text((55, 10 + (th - fnt.size) // 2 - 6), text, font=fnt, fill=color)
+    if latin:
+        mixed_text(d, (55, 10 + (th - fnt.size) // 2 - 6), text, fnt, latin, fill=color)
+    else:
+        d.text((55, 10 + (th - fnt.size) // 2 - 6), text, font=fnt, fill=color)
     a = ImageChops.multiply(lay.split()[3], grunge_mask(lay.size, seed, 0.10))
     lay.putalpha(a)
     return lay.rotate(-1.5, resample=Image.BICUBIC, expand=True)
+
+
+def _runs(text: str):
+    """Split into (chunk, latin) runs: ASCII letters, digits and punctuation use the Latin font, everything else the Devanagari font (Khand Devanagari has no ASCII glyphs)."""
+    out, cur, kind = [], "", None
+    for ch in text:
+        k = ord(ch) < 128 and ch != " "
+        if ch == " ":
+            k = kind if kind is not None else False
+        if kind is None or k == kind:
+            cur += ch
+        else:
+            out.append((cur, kind))
+            cur = ch
+        kind = k
+    if cur:
+        out.append((cur, kind))
+    return out
+
+
+def mixed_len(d, text, fd, fl) -> int:
+    return int(sum(d.textlength(c, font=(fl if lat else fd)) for c, lat in _runs(text)))
+
+
+def mixed_text(d, xy, text, fd, fl, **kw) -> None:
+    x, y = xy
+    for c, lat in _runs(text):
+        f = fl if lat else fd
+        d.text((x, y), c, font=f, **kw)
+        x += d.textlength(c, font=f)
 
 
 def spaced(dr, xy, text, fnt, fill, gap=8):
@@ -146,27 +182,52 @@ def spaced(dr, xy, text, fnt, fill, gap=8):
     return x
 
 
+def rebuild(poster: str, cfg: dict) -> Image.Image:
+    """Re-use a finished poster thumbnail as the picture: keep its clean right part (x >= keep_from, default 660: the animal, never under type), rebuild the left
+    column from that part's edge with the same shade, so new text can replace the old (used to swap the two languages of every published thumbnail, 24 Dec 2026)."""
+    x0 = int(cfg.get("keep_from", 730))
+    prev = Image.open(poster).convert("RGB").resize((W, H))
+    right = prev.crop((x0, 0, W, H))
+    strip = right.crop((0, H - 74, right.size[0], H - 70)).resize((right.size[0], 74)).filter(ImageFilter.GaussianBlur(8)).point(lambda v: int(v * 0.5))
+    right.paste(strip, (0, H - 70))
+    col = right.crop((0, 0, 140, H)).resize((1, H), Image.BOX).resize((W, H), Image.BILINEAR).filter(ImageFilter.GaussianBlur(40))
+    can = col
+    can.paste(right, (x0, 0))
+    shaded = finish(can, random.Random(7), 235)
+    mask = Image.new("L", (W, H), 255)                       # keep the finished picture on the right, a soft seam over 70 px
+    md = ImageDraw.Draw(mask)
+    for x in range(x0 + 70):
+        md.line([(x, 0), (x, H)], fill=0 if x < x0 - 1 else int(255 * (x - x0 + 1) / 71))
+    return Image.composite(can, shaded, mask)
+
+
 def render(frame: str, out: str, cfg: dict) -> None:
-    can = atmosphere(background(frame, cfg), gen=bool(cfg.get("gen")))
+    """cfg `swap`: the title stack in HINDI (Devanagari, Khand Bold) and the second line in ENGLISH (Oswald), i.e. the two languages swapped; `from_poster`: frame is a finished poster (see rebuild)."""
+    can = rebuild(frame, cfg) if cfg.get("from_poster") else atmosphere(background(frame, cfg), gen=bool(cfg.get("gen")))
+    sw = bool(cfg.get("swap"))
+    DEV = "Khand-Devanagari-Bold.ttf"
     # the title stack (left column, never over the animal's face)
     can = can.convert("RGBA")
     if cfg.get("small"):
-        can.alpha_composite(word(cfg["small"], font("Oswald-Latin-Bold.ttf", 54), WHITE, stroke=4), (34, 34))
-    A = word(cfg["a"], font("Anton-Latin.ttf", int(cfg.get("a_size", 215))), YELLOW, angle=0.0, grunge=True, seed=5, stroke=8, shear=0.18)
+        can.alpha_composite(word(cfg["small"], font(DEV if sw else "Oswald-Latin-Bold.ttf", 60 if sw else 54), WHITE, stroke=4), (34, 34))
+    A = word(cfg["a"], font(DEV if sw else "Anton-Latin.ttf", int(cfg.get("a_size", 200 if sw else 215))), YELLOW, angle=0.0, grunge=True, seed=5, stroke=8, shear=0.18)
     can.alpha_composite(A, (22, 84))
-    B = word(cfg["b"], font("Anton-Latin.ttf", int(cfg.get("b_size", 128))), RED, angle=0.0, grunge=True, seed=11, stroke=7, shear=0.18)
+    B = word(cfg["b"], font(DEV if sw else "Anton-Latin.ttf", int(cfg.get("b_size", 118 if sw else 128))), RED, angle=0.0, grunge=True, seed=11, stroke=7, shear=0.18)
     can.alpha_composite(B, (14, 84 + A.size[1] - 48))
     y = 84 + A.size[1] - 48 + B.size[1] - 30
     d = ImageDraw.Draw(can)
-    tf = font("Oswald-Latin-Bold.ttf", 34)
-    can.alpha_composite(brush_banner(cfg["tagline"], tf, 40, y), (30, y - 8))
+    tf = font(DEV, 40) if sw else font("Oswald-Latin-Bold.ttf", 34)
+    can.alpha_composite(brush_banner(cfg["tagline"], tf, 40, y, latin=font("Khand-Latin-Bold.ttf", 40) if sw else None), (30, y - 8))
     y += 36
     hin = cfg.get("hindi")
     if hin:
-        hf = font("Khand-Devanagari-Bold.ttf", 66)
+        hf = font("Oswald-Latin-Bold.ttf", 58) if sw else font("Khand-Devanagari-Bold.ttf", 66)
         d.text((44, y + 66), hin, font=hf, fill=GOLD, stroke_width=4, stroke_fill=(0, 0, 0))
     if cfg.get("chip"):
-        spaced(d, (44, H - 52), cfg["chip"], font("Oswald-Latin-Bold.ttf", 28), (210, 210, 200), 6)
+        if sw:
+            mixed_text(d, (44, H - 58), cfg["chip"], font(DEV, 32), font("Khand-Latin-Bold.ttf", 32), fill=(210, 210, 200))
+        else:
+            spaced(d, (44, H - 52), cfg["chip"], font("Oswald-Latin-Bold.ttf", 28), (210, 210, 200), 6)
     can.convert("RGB").save(out, quality=94)
 
 
