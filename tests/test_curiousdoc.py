@@ -60,7 +60,7 @@ def test_jungle_series_is_photorealistic_with_one_tiger_identity():
     assert "pale orange coat" not in curiousdoc.scene({"kind": "forest", "subject": "x"}, "jungle")["image_prompt"]
     assert len(sc["image_prompt"].split()) >= 120 and "no zoom, no pan" in sc["video_prompt"]
     comp = curiousdoc.compose({"series": "jungle", "lines": [{"line": str(i), "sound": "night-crickets"} for i in range(3)]}, ["lib:1", "lib:2", "lib:3"])
-    assert comp[0]["segments"][0]["sounds"] == [{"sound": "night-crickets", "volume": 0.08}]
+    assert comp[0]["segments"][0]["sounds"] == [{"sound": "night-crickets", "volume": 0.10}, {"sound": "low-drone", "volume": 0.05}]   # ambience only, no music (owner, 24 Dec 2026)
 
 
 def test_scene_card_pastes_the_cast_and_the_frame_layout():
@@ -129,3 +129,11 @@ def test_wildlife_rules_v2_wide_nature_and_no_calm_tiger_pairing():
                                        _scene("Close-up", ["CORBETT"], "his hands"), _scene("Wide shot", ["CORBETT"], "a man")]}
     msgs = " | ".join(curiousdoc.wildlife_rules_problems(bad))
     assert "at least 60%" in msgs and "at most 12%" in msgs and "at most 55%" in msgs and "wide, aerial or high-angle" in msgs and "'sitting'" in msgs
+
+
+def test_jungle_compose_is_ambience_only():
+    s = {"series": "jungle", "lines": [{"line": "x", "sound": "night-crickets"}, {"line": "y", "sound": "forest-morning"}]}
+    comp = curiousdoc.compose(s, ["lib:1", "lib:2"])[0]
+    assert all([x["sound"] for x in seg["sounds"]] == [seg_s, "low-drone"] for seg, seg_s in zip(comp["segments"], ["night-crickets", "forest-morning"]))
+    assert comp["segments"][0]["sounds"][0]["volume"] == 0.10 and comp["segments"][0]["sounds"][1]["volume"] == 0.05
+    assert curiousdoc.JUNGLE_LOOK["music"] == {"track": "none"} and curiousdoc.JUNGLE_LOOK["voice"] == "hin-arjun-male"
