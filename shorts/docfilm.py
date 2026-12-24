@@ -191,13 +191,35 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
     got = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(voice)]))
     if abs(got - total) > 1.5:
         raise ValueError(f"the narration lasts {got:.1f} s but the line durations add up to {total:.1f} s: re-read the Videosly scene list")
+    # Chunked cross-fades (24 Dec 2026): one xfade chain over 139 inputs exhausted the runner (shutdown signal, twice), so the segments are
+    # joined in groups of CH into intermediate files first; the groups are then cross-faded with the same global offsets.
+    n, CH = len(segs), 12
+
+    def _off(i: int) -> float:
+        return S[i] - T / 2 if i < len(d) else total + T / 2
+
+    chunks = []
+    for a in range(0, n, CH):
+        b = min(a + CH, n)
+        if b - a == 1:
+            chunks.append((_off(a) if a else 0.0, segs[a]))
+            continue
+        origin = _off(a) if a else 0.0
+        fcc, prev = [], "[0:v]"
+        for j in range(1, b - a):
+            fcc.append(f"{prev}[{j}:v]xfade=transition=fade:duration={T}:offset={_off(a + j) - origin:.3f}[y{j}]")
+            prev = f"[y{j}]"
+        cf = work / f"chunk{a:03d}.mp4"
+        _ff(*sum((["-i", sg] for sg in segs[a:b]), []), "-filter_complex", ";".join(fcc), "-map", prev, "-an",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", cf)
+        chunks.append((origin, cf))
+        print(f"chunk {a // CH + 1}/{(n + CH - 1) // CH}", flush=True)
     fc, prev = [], "[0:v]"
-    for i in range(1, len(segs)):
-        off = S[i] - T / 2 if i < len(d) else total + T / 2
-        fc.append(f"{prev}[{i}:v]xfade=transition=fade:duration={T}:offset={off:.3f}[x{i}]")
-        prev = f"[x{i}]"
-    fc += [f"{prev}ass={work / 'labels.ass'}[vo]", f"[{len(segs)}:a]loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]"]
-    _ff(*sum((["-i", s] for s in segs), []), "-i", voice, "-filter_complex", ";".join(fc), "-map", "[vo]", "-map", "[ao]",
+    for k in range(1, len(chunks)):
+        fc.append(f"{prev}[{k}:v]xfade=transition=fade:duration={T}:offset={chunks[k][0]:.3f}[x{k}]")
+        prev = f"[x{k}]"
+    fc += [f"{prev}ass={work / 'labels.ass'}[vo]", f"[{len(chunks)}:a]loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]"]
+    _ff(*sum((["-i", cf] for _, cf in chunks), []), "-i", voice, "-filter_complex", ";".join(fc), "-map", "[vo]", "-map", "[ao]",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
         "-t", f"{total + END:.2f}", out)
     return Path(out)
