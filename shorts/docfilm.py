@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import time
 import subprocess
 import sys
 import tempfile
@@ -137,7 +138,15 @@ def motion(i: int, L: float) -> str:
 
 
 def _ff(*args):
-    subprocess.check_call(["ffmpeg", "-v", "error", "-y", *map(str, args)])
+    for attempt in range(6):                    # raw.githubusercontent.com answers 429 under load (24 Dec 2026): wait and retry
+        try:
+            subprocess.check_call(["ffmpeg", "-v", "error", "-y", *map(str, args)])
+            return
+        except subprocess.CalledProcessError:
+            if attempt == 5:
+                raise
+            print(f"ffmpeg failed (attempt {attempt + 1}), retrying", flush=True)
+            time.sleep(30 * (attempt + 1))
 
 
 def segment(i: int, url: str, L: float, out: Path, static: bool = False) -> Path:
