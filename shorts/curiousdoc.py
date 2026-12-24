@@ -509,10 +509,57 @@ def freeze_problems(s: dict) -> list[str]:
             out.append(f"line {i}: about {sec:.0f} s of narration on {m} clip(s) would freeze; add {math.ceil(sec / 9.3) - m} `extra` scene(s) to this line")
     return out
 
+WIDE_SHOTS = ("Wide shot", "Aerial shot", "High-angle shot", "Top-down shot")
+CLOSE_SHOTS = ("Close-up", "Extreme close-up", "Close shot", "Medium close")
+ANIMAL_WORDS = ("TIGER", "TIGRESS", "LEOPARD", "COBRA", "BEAR")
+PREDATOR_WORDS = ("TIGER", "TIGRESS", "LEOPARD")
+SIDE_BY_SIDE = ("sitting", "seated", "beside", "next to", "side by side", "together", "posing", "pose ", "standing over", "kneeling", "touching", "petting", "calm", "relaxed", "friendly")
+
+
+def wildlife_rules_problems(s: dict) -> list[str]:
+    """STRICT wildlife-documentary rules (owner, 24 Dec 2026), enforced for scripts with "rules_v2": true. Messages start with RULE:.
+    1 at least 60% of the scenes are wide-family shots (Wide, Aerial, High-angle) and at most 12% are close shots;
+    2 not human-focused: at most 55% of the scenes have a person in the cast and at least 30% show only nature or animals doing something;
+    3 a live predator and a person never share a calm frame: such a scene must be a wide-family shot, show the person tiny, far or unaware, and never say
+      sitting, beside, next to, side by side, together, posing, standing over, kneeling, touching, calm (no trophy pose, no friendly pairing)."""
+    out, scenes = [], []
+    for ln in s["lines"]:
+        scenes.append(ln)
+        scenes += [dict(e, line=ln["line"]) for e in ln.get("extra", [])]
+    n = len(scenes)
+    shot = lambda sc: sc.get("shot") or "?"
+    human = lambda sc: [c for c in sc.get("cast", []) if not any(w in c for w in ANIMAL_WORDS)]
+    wide = sum(1 for sc in scenes if shot(sc) in WIDE_SHOTS)
+    close = sum(1 for sc in scenes if shot(sc) in CLOSE_SHOTS)
+    people = sum(1 for sc in scenes if human(sc))
+    nature = sum(1 for sc in scenes if not human(sc))
+    if wide < 0.6 * n:
+        out.append(f"RULE: only {wide} of {n} scenes are wide, aerial or high-angle shots (at least 60%)")
+    if close > 0.12 * n:
+        out.append(f"RULE: {close} of {n} scenes are close shots (at most 12%)")
+    if people > 0.55 * n:
+        out.append(f"RULE: {people} of {n} scenes have a person in the cast (at most 55%: show the land, the animals and what happens)")
+    if nature < 0.30 * n:
+        out.append(f"RULE: only {nature} of {n} scenes show no person (at least 30%)")
+    for k, sc in enumerate(scenes, 1):
+        pred = [c for c in sc.get("cast", []) if any(w in c for w in PREDATOR_WORDS)]
+        if pred and human(sc):
+            sub = sc.get("subject", "").lower()
+            if shot(sc) not in WIDE_SHOTS and shot(sc) != "Silhouette shot":
+                out.append(f"RULE: scene {k}: a tiger or leopard and a person in one frame must be a wide, aerial or high-angle shot (not {shot(sc)})")
+            bad = [w for w in SIDE_BY_SIDE if w in sub]
+            if bad:
+                out.append(f"RULE: scene {k}: predator and person together must not be '{bad[0]}' (no calm pairing, no pose)")
+            if "dead" not in sub and not any(w in sub for w in ("tiny", "far", "distance", "distant", "unaware", "small figure")):
+                out.append(f"RULE: scene {k}: the person must be tiny, far, distant or unaware beside the predator")
+    return out
+
 
 def check(s: dict) -> list[str]:
     """Advisory problems of a script.json: shot and kind variety, documentary scene mix, research depth."""
     out, lines = research_problems(s) + card_problems(s) + simple_hindi_problems(s) + freeze_problems(s), s["lines"]
+    if s.get("rules_v2"):
+        out = wildlife_rules_problems(s) + out
     n = len(lines)
     from collections import Counter
     shots = Counter((ln.get("shot") or KINDS.get(ln.get("kind", ""), {}).get("shot") or "?") for ln in lines)
@@ -542,8 +589,8 @@ def main(argv: list[str]) -> int:
         return 0
     if len(argv) >= 2 and argv[0] == "check":
         problems = check(load(argv[1]))
-        print("\n".join(f"NOTE: {p}" for p in problems) or "SCRIPT OK")
-        return 0
+        print("\n".join((p if p.startswith("RULE:") else f"NOTE: {p}") for p in problems) or "SCRIPT OK")
+        return 1 if any(p.startswith("RULE:") for p in problems) else 0
     if len(argv) >= 5 and argv[0] == "poster":
         poster(load(argv[1]), argv[2], argv[3], argv[4])
         return 0
@@ -554,6 +601,9 @@ def main(argv: list[str]) -> int:
     if argv[0] == "build":
         out = Path(argv[2])
         out.mkdir(parents=True, exist_ok=True)
+        hard = [p for p in wildlife_rules_problems(s) if s.get("rules_v2")]
+        if hard:
+            raise SystemExit("\n".join(hard))
         for i, j in enumerate(jobs(s), 1):
             (out / f"ve_{i}.json").write_text(json.dumps(j, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"ve_{i}.json: {len(j['scenes'])} scenes")
