@@ -224,7 +224,7 @@ def groups(n: int) -> list[tuple[int, int]]:
     return [(0, a), (a, b), (b, n)]
 
 
-JUNGLE_LOOK = {"voice": "hin-arjun-male", "captions": {"preset": "none"}, "music": {"track": "none"}, "motion": "still", "soundEffects": False}   # videosly_generate_video `look` for every Shadows of the Jungle narration (owner, 24 Dec 2026)
+JUNGLE_LOOK = {"voice": "Sanjay Patel", "captions": {"preset": "none"}, "music": {"track": "none"}, "motion": "still", "soundEffects": False}   # videosly_generate_video `look` for every Shadows of the Jungle narration (owner, 24 Dec 2026)   # Sanjay Patel from 25 Dec 2026 (owner); Arjun before
 
 
 def compose(s: dict, ids: list[str]) -> list[dict]:
