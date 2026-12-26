@@ -30,6 +30,7 @@ import tempfile
 from pathlib import Path
 from types import SimpleNamespace
 
+REPO = Path(__file__).resolve().parent.parent
 T = 0.6                       # crossfade
 END = 20.0                    # end screen
 W, H, FPS = 1920, 1080, 30
@@ -81,6 +82,12 @@ def check(film: dict) -> list[str]:
             out.append(f"beat {i}: text (the narration line) is required")
     if not str(film["end"].get("clip", "")).startswith(CLIP_PREFIX):
         out.append("end.clip must be a videoexpress-out link")
+    m = film.get("music")
+    if m:
+        if not (REPO / str(m.get("file", ""))).is_file():
+            out.append(f"music file not found: {m.get('file')}")
+        if not 0 < float(m.get("volume", 0)) <= 0.4:
+            out.append("music volume must be above 0 and at most 0.4 (the narration must stay audible)")
     chapters = chapter_lines(film)
     if len(chapters) < 3 or not chapters[0].startswith("0:00 "):
         out.append("at least 3 chapters, the first on beat 1 (YouTube shows chapters only then)")
@@ -227,8 +234,17 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
     for k in range(1, len(chunks)):
         fc.append(f"{prev}[{k}:v]xfade=transition=fade:duration={T}:offset={chunks[k][0]:.3f}[x{k}]")
         prev = f"[x{k}]"
-    fc += [f"{prev}ass={work / 'labels.ass'}[vo]", f"[{len(chunks)}:a]loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]"]
-    _ff(*sum((["-i", cf] for _, cf in chunks), []), "-i", voice, "-filter_complex", ";".join(fc), "-map", "[vo]", "-map", "[ao]",
+    mus = film.get("music")
+    fc.append(f"{prev}ass={work / 'labels.ass'}[vo]")
+    if mus:          # owner's music bed (26 Dec 2026): mixed under the narration BEFORE loudnorm, so its level relative to the voice is the one the samples had
+        dur = total + END
+        fc.append(f"[{len(chunks) + 1}:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,volume={float(mus['volume'])},afade=t=in:st=0:d={float(mus.get('fade_in', 3))},"
+                  f"afade=t=out:st={dur - float(mus.get('fade_out', 4)):.2f}:d={float(mus.get('fade_out', 4))}[mus]")
+        fc.append(f"[{len(chunks)}:a][mus]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
+    else:
+        fc.append(f"[{len(chunks)}:a]loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
+    _ff(*sum((["-i", cf] for _, cf in chunks), []), "-i", voice, *(["-i", str(REPO / mus["file"])] if mus else []),
+        "-filter_complex", ";".join(fc), "-map", "[vo]", "-map", "[ao]",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
         "-t", f"{total + END:.2f}", out)
     return Path(out)
