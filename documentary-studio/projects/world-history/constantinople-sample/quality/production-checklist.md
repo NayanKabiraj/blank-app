@@ -1,0 +1,15 @@
+# Production checklist: <PROJECT>
+- [ ] Research: 8+ sources / 3+ publishers / 25+ claims / 12+ events / 4+ uncertainties / 2+ voices (`curiousdoc check`)
+- [ ] Fact check: every number, date, name matched to a claim
+- [ ] Script: hook in 30 s, coherent, no repetition, word count in budget, spoken language
+- [ ] Narration: clean + annotated files, pronunciation guide, runtime estimate
+- [ ] Scenes: one per line, shot variety (no type over a third), prompts complete (`videoexpress validate`)
+- [ ] CHECKPOINT: cost estimate shown, approval recorded for paid generation
+- [ ] Clips generated (log shows every `CLIP n`), contact sheets viewed, remakes decided
+- [ ] Voice rendered, durations saved, no line over 11 s
+- [ ] Sound: music 0.06, ambience 0.08, `mixcheck` OK
+- [ ] Cut: freeze gate passed, labels, chapters, end screen
+- [ ] CHECKPOINT: approval for final export
+- [ ] Quality report written; delivery report written
+- [ ] YouTube package complete
+- [ ] CHECKPOINT: explicit approval for publishing (never automatic)

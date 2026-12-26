@@ -1,0 +1,40 @@
+name: Documentary studio new project
+
+# Creates an empty project folder on a branch via pull request. Manual dispatch only; no media is generated and nothing is published.
+on:
+  workflow_dispatch:
+    inputs:
+      series:
+        description: "jim-corbett, indian-history or world-history"
+        required: true
+      slug:
+        description: "folder name, e.g. constantinople-15"
+        required: true
+      tier:
+        description: "runtime minutes: 10, 15, 20, 30, 45 or 60"
+        default: "10"
+      lang:
+        description: "hi or en"
+        default: "hi"
+
+permissions:
+  contents: write
+
+jobs:
+  scaffold:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python3 documentary-studio/automation/scripts/new_project.py "${{ inputs.series }}" "${{ inputs.slug }}" --tier "${{ inputs.tier }}" --lang "${{ inputs.lang }}"
+      - name: Commit the scaffold to a branch
+        run: |
+          git config user.name "documentary-studio"
+          git config user.email "documentary-studio@users.noreply.github.com"
+          git checkout -b "docs/studio-${{ inputs.slug }}"
+          git add documentary-studio/projects
+          git commit -m "Documentary studio: new project ${{ inputs.slug }}"
+          git push origin "docs/studio-${{ inputs.slug }}"

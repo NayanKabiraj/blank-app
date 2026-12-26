@@ -1,0 +1,17 @@
+# Narration settings, MEASURED from a real Videosly render of Arjun (Hindi) on 21 Dec 2026: 12 lines, 290 words, 136 s => about 125 words per minute, and line length
+# follows characters better than words: about 8.6 non-space characters per second plus 0.3 s (a 24-word line took 12 s, which is why a word cap of 24 was not enough).
+languages:
+  hi:
+    voice: hin-arjun-male
+    words_per_minute: 125
+    characters_per_second: 8.6
+    style: "natural spoken Hindi, short sentences, no textbook phrasing, numbers and years spoken as words"
+  en:
+    voice: english-documentary-male    # choose with videosly_find_options before use
+    words_per_minute: 150
+    style: "clear, authoritative documentary English"
+performance_tags: ["[PAUSE]", "[LONG PAUSE]", "[WHISPER]", "[LOW VOICE]", "[EMPHASIS]", "[SLOW]", "[BUILD INTENSITY]", "[EMOTIONAL]", "[SILENCE]"]
+pause_seconds: {"[PAUSE]": 0.6, "[LONG PAUSE]": 1.2, "[SILENCE]": 2.0}
+max_line_seconds: 11
+line_pad_seconds: 0.3
+outputs: [narration_clean.txt, narration_annotated.txt]
