@@ -3,7 +3,12 @@
     "allow": [
       "Bash(git push origin main)",
       "Bash(git push -u origin main)",
-      "Bash(git push origin HEAD:main)"
+      "Bash(git push origin HEAD:main)",
+      "mcp__Windsor_ai__execute_action",
+      "mcp__Windsor_ai__get_connectors",
+      "mcp__Windsor_ai__list_actions",
+      "mcp__Windsor_ai__get_action_history",
+      "mcp__Windsor_ai__upload_files"
     ]
   }
 }
