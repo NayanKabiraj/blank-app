@@ -1,0 +1,16 @@
+{
+ "status": "waiting",
+ "state": "FJUx1gI1Vse8CxCou9J09ZdriNppIEccllDLiYcwSR0",
+ "created_at": "2026-12-26T15:48:35+00:00",
+ "expires_at": "2026-12-27T15:48:35+00:00",
+ "redirect_uri": "https://nayankabiraj.github.io/blank-app/oauth/callback.html",
+ "reason": "Google authorization was requested by hand.",
+ "auth_url": "https://accounts.google.com/o/oauth2/v2/auth?client_id=142817673035-iqkr84gp636v99btpalpsinsvn4nttig.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fnayankabiraj.github.io%2Fblank-app%2Foauth%2Fcallback.html&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyt-analytics.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube&access_type=offline&prompt=consent&include_granted_scopes=true&state=FJUx1gI1Vse8CxCou9J09ZdriNppIEccllDLiYcwSR0&code_challenge=vPn3yLYMziPnB4YCgX38iN1zHj2niL426DTiWzwezj0&code_challenge_method=S256",
+ "channel": "storybook",
+ "verifier_enc": "gAAAAABrL-HTGINF32e45f0HbN195nPXI81-Ki0B5-mFG4HSuSdigrNfrz6GRJorP6yV9382NkyNj14_e67zF8vzargZdtBMnszqKvoZN4y6gm9Nbao8bqvtrGn3R7QJ8rayICP8Seg2O5HelabZ5Y-SUgQA7eFx20pGsrD7LtnXskLg3JoSjgnQsqKmTCzRvAvQYZXGZ5bm",
+ "operation": {
+  "kind": "youtube_upload",
+  "queued": [],
+  "resume": "python -m shorts.pending flush"
+ }
+}
