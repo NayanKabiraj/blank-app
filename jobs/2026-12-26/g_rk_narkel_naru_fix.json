@@ -1,0 +1,495 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  },
+  {
+   "name": "TUKTUK",
+   "tag": "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  },
+  {
+   "name": "BABA",
+   "tag": "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+  }
+ ],
+ "format": "fast",
+ "title": "Rupkothar recipe - gurer narkel naru (family style) fix",
+ "length": 100,
+ "context": [
+  "narkel naru recipe",
+  "gurer narkel naru",
+  "narkel naru bangla",
+  "bengali sweet recipe",
+  "narkel naru banano"
+ ],
+ "recipe": {
+  "title": "Narkel Naru (Bengali jaggery coconut laddu)",
+  "description": "Fresh grated coconut cooked in melted jaggery with ghee and cardamom until it leaves the sides of the pan, then shaped into laddus while warm.",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 10,
+  "cook_min": 12,
+  "ingredients": [
+   {
+    "name": "fresh grated coconut",
+    "qty": 2,
+    "unit": "cup",
+    "note": "about 160 g; fresh coconut, not dry"
+   },
+   {
+    "name": "jaggery",
+    "qty": 1,
+    "unit": "cup",
+    "note": "crushed or grated; sources use between half and a full cup per 2 cups coconut, so the sweetness is a choice"
+   },
+   {
+    "name": "ghee",
+    "qty": 1,
+    "unit": "tbsp"
+   },
+   {
+    "name": "cardamom",
+    "qty": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "name": "water",
+    "qty": 2,
+    "unit": "tbsp",
+    "note": "only to melt the jaggery"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Grate the fresh coconut.",
+    "heat": "none",
+    "minutes": 4,
+    "ingredients": [
+     "fresh grated coconut"
+    ]
+   },
+   {
+    "text": "Melt the jaggery with the water in a kadhai on low heat, stirring until it dissolves into a glossy syrup.",
+    "heat": "low",
+    "minutes": 3,
+    "ingredients": [
+     "jaggery",
+     "water"
+    ]
+   },
+   {
+    "text": "Add the grated coconut and ghee and cook on low to medium heat, stirring all the time (high heat burns the jaggery and turns it bitter).",
+    "heat": "medium-low",
+    "minutes": 7,
+    "ingredients": [
+     "fresh grated coconut",
+     "ghee"
+    ]
+   },
+   {
+    "text": "When the mixture holds together and leaves the sides of the pan, stir in the cardamom powder and take it off the heat.",
+    "heat": "none",
+    "minutes": 1,
+    "ingredients": [
+     "cardamom"
+    ]
+   },
+   {
+    "text": "Let it cool a little until warm, not hot, then shape it into round laddus with wet palms.",
+    "heat": "none",
+    "minutes": 5,
+    "ingredients": []
+   },
+   {
+    "text": "Cool completely and serve.",
+    "heat": "none",
+    "minutes": 10,
+    "ingredients": []
+   }
+  ],
+  "serving": "Serve at room temperature once the laddus have set.",
+  "storage": "Keep in an airtight box; fresh-coconut sweets keep best in the fridge for a few days (an estimate; no source page opened).",
+  "safety": {
+   "note": "Hot jaggery syrup and the kadhai: an adult only; the child stays away from the fire and shapes nothing hot. Shape only when warm, not hot."
+  }
+ },
+ "end_narration": "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "গুড়ের নারকেল নাড়ু, ঠিক মাপে!",
+  "label": "মিষ্টি",
+  "banner": "Narkel Naru"
+ },
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "card": {
+  "title": "গুড়ের নারকেল নাড়ু (৪ জনের জন্য)",
+  "ingredients": [
+   "কুরোনো নারকেল ২ কাপ",
+   "গুড় ১ কাপ",
+   "ঘি ১ টেবিল চামচ",
+   "এলাচ গুঁড়ো ¼ চা-চামচ",
+   "জল ২ টেবিল চামচ"
+  ],
+  "steps": [
+   "১. তাজা নারকেল কুরিয়ে নিন।",
+   "২. কড়াইয়ে গুড় আর জল কম আঁচে গলান।",
+   "৩. নারকেল আর ঘি দিয়ে কম-মাঝারি আঁচে নাড়ুন।",
+   "৪. মিশ্রণ কড়াই ছাড়লে এলাচ মিশিয়ে নামান।",
+   "৫. একটু ঠান্ডা হলে ভেজা হাতে গোল করুন।",
+   "৬. ঠান্ডা হলে পরিবেশন করুন।"
+  ]
+ },
+ "upload": {
+  "title": "গুড়ের নারকেল নাড়ু রেসিপি | Narkel Naru Recipe",
+  "description": "ঘরে গুড়ের নারকেল নাড়ু, ধাপে ধাপে, মাপ সহ (৪ জনের জন্য, আনুমানিক ৮-১০টি নাড়ু):\nউপকরণ: কুরোনো নারকেল ২ কাপ, গুড় ১ কাপ, ঘি ১ টেবিল চামচ, এলাচ গুঁড়ো ¼ চা-চামচ, জল ২ টেবিল চামচ।\nগুড় গলিয়ে নারকেল আর ঘি দিয়ে কম-মাঝারি আঁচে নাড়ুন; মিশ্রণ কড়াই ছাড়লে এলাচ মিশিয়ে নামান, একটু ঠান্ডা হলে ভেজা হাতে গড়ুন। গরম গুড়ের কাজ বড়রা করবেন।\nআপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #narkelnarurecipe #gurernarkelnaru #narkelnaru #bengalisweet",
+  "tags": [
+   "narkel naru recipe",
+   "narkel naru recipe bangla",
+   "narkel naru recipe bengali",
+   "narkeler naru recipe",
+   "narkel naru banano recipe",
+   "gurer narkel naru recipe bengali",
+   "how to make gurer narkel naru",
+   "bengali sweet recipe"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#narkelnarurecipe",
+   "#gurernarkelnaru",
+   "#narkelnaru",
+   "#bengalisweet"
+  ]
+ },
+ "notes": "Gurer Narkel Naru, a NEW Bengali recipe (made so far: kochuri, patishapta, aloo phulkopir dalna, bhoger khichuri, aloo posto, nolen gurer payesh, mishti doi, beguni, cholar dal, nolen gurer dudh puli, aloor dom). Quantities: 2 cups fresh grated coconut (about 160 g), 1 cup jaggery, 1 tbsp ghee, 1/4 tsp cardamom powder, 2 tbsp water, serves 4 (about 8-10 laddus, an estimate): PARTIALLY VERIFIED from search-result snippets only, no page opened (vegrecipesofindia.com returned 403 and was not read; Food Network Kitchen; Swiggy Instamart; Cook with Kushi: 3 tbsp ghee for a bigger batch, 1/2 tsp cardamom, about 6-7 min on low-medium heat; eatreadandcook: 2 coconuts + 1 cup jaggery for 20-25 laddus). The sources disagree on the coconut:jaggery ratio (2:1 by volume in vegrecipesofindia) and on the ghee, so the amounts here are one consistent small batch, not a quote; cook time is 'until it leaves the sides' with 6-7 min as the guide; shape while warm with wet palms; high heat burns jaggery. Hot jaggery handled by MAA only. Learning applied (rule 51 style): first line a promise ending in !, clip 1 the finished naru, last cooking shot the mixture leaving the sides, then the serve shot. Channel check: see summary.",
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles lifting a round golden-brown jaggery coconut laddu from a brass plate of fresh narkel naru, steam-free and shiny, while TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet reaches up with a delighted open-mouthed smile, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — The finished narkel naru. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The laddu lifts from the plate as Tuktuk gasps happily and the camera pushes in. One continuous action. Sound: birds and a soft breeze. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গুড়ের নারকেল নাড়ু, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "seconds": 10,
+   "label": "The finished narkel naru",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, a brass plate on a swept courtyard mat with a heap of freshly grated white coconut, golden-brown jaggery pieces in a steel bowl and a small steel bowl of ghee, no people, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — The ingredients. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Soft light shifts over the coconut and jaggery as a gentle breeze moves the banana leaves. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "উপকরণ: দুই কাপ কুরোনো নারকেল, এক কাপ গুড়, এক চামচ ঘি।",
+   "seconds": 10,
+   "label": "The ingredients",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, a small steel bowl of green cardamom pods and a spoon of cardamom powder beside a steel cup of water, no people, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — More ingredients. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The cardamom powder shifts slightly in the spoon in the warm light. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আরও লাগবে সিকি চামচ এলাচ গুঁড়ো আর দু'চামচ জল।",
+   "seconds": 10,
+   "label": "More ingredients",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting on a low stool watching while MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles grates a fresh brown coconut half over a steel plate with a heap of white shreds, no knife in the picture, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Step one, grate the coconut. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The white coconut shreds fall in a soft heap as Maa grates and Tuktuk watches. One continuous action. Sound: a soft scraping and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ এক। তাজা নারকেল কুরিয়ে নিন।",
+   "seconds": 10,
+   "label": "Step one, grate the coconut",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, the hands of MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles with white-and-red shakha-pola bangles, no face, stirring golden jaggery pieces melting with water in a steel kadhai on the clay chulha, glossy syrup bubbling gently, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Step two, melt the jaggery. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The jaggery melts into glossy bubbling syrup as the spoon stirs. One continuous action. Sound: soft bubbling and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ দুই। কড়াইয়ে গুড় আর জল কম আঁচে গলিয়ে নিন।",
+   "seconds": 10,
+   "label": "Step two, melt the jaggery",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Over-the-shoulder shot from behind, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles seen from behind stirring white grated coconut and a spoon of ghee into glossy jaggery syrup in a steel kadhai on the clay chulha, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting far away on a mat in the background watching, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Step three, add the coconut. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The coconut folds into the syrup and the mixture thickens as the spoon stirs. One continuous action. Sound: a soft sizzle and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. Nothing is written anywhere in the picture, no letters, no words, no captions. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ তিন। কুরোনো নারকেল আর ঘি দিয়ে কম থেকে মাঝারি আঁচে নাড়ুন।",
+   "seconds": 10,
+   "label": "Step three, add the coconut",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, a steel kadhai of thick golden-brown coconut jaggery mixture that holds together and leaves the sides of the pan, a spoon dusting ground cardamom over it, no people, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Step four, the mixture leaves the sides. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The thick mixture gathers together, leaves the sides of the kadhai and the cardamom powder is stirred in. One continuous action. Sound: a soft sizzle. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ চার। মিশ্রণ কড়াই ছাড়লে এলাচ গুঁড়ো মিশিয়ে নামান।",
+   "seconds": 10,
+   "label": "Step four, the mixture leaves the sides",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Low-angle shot, vertical 9:16 composition, the hands of MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles with white-and-red shakha-pola bangles, no face, shaping warm coconut jaggery mixture into a round ball between wet palms over a brass plate of finished round laddus, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Step five, shape the laddu. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The palms roll the warm mixture into a smooth round laddu and set it on the plate. One continuous action. Sound: a soft pat of hands and birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ পাঁচ। একটু ঠান্ডা হলে ভেজা হাতে গোল নাড়ু গড়ুন।",
+   "seconds": 10,
+   "label": "Step five, shape the laddu",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium two-shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles arranging round narkel naru on a brass plate while TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet points at them with a delighted smile, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only these two people, MAA and TUKTUK, are in the picture, no other person anywhere, not even far in the background. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — Step six, arrange and serve. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Maa sets the last laddu on the plate as Tuktuk claps and the camera pulls back a little. One continuous action. Sound: birds and soft laughter. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. The camera stays close on MAA and TUKTUK for the whole clip and no other person ever enters the picture. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ ছয়। ঠান্ডা হলে থালায় সাজিয়ে পরিবেশন করুন।",
+   "seconds": 10,
+   "label": "Step six, arrange and serve",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet and BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi sitting together on the veranda step sharing a brass plate of round narkel naru at golden hour, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Sharing the naru. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The family laughs and passes the plate as the camera pulls slowly back. One continuous action. Sound: birds and soft laughter. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গুড়ের নারকেল নাড়ু। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "Sharing the naru"
+  }
+ ],
+ "segments": [
+  {
+   "narration": "গুড়ের নারকেল নাড়ু, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "উপকরণ: দুই কাপ কুরোনো নারকেল, এক কাপ গুড়, এক চামচ ঘি।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "২ কাপ কুরোনো নারকেল / 2 cups grated coconut",
+     "at": 0.3,
+     "dur": 1.6
+    },
+    {
+     "text": "১ কাপ গুড় / 1 cup jaggery",
+     "at": 2.0,
+     "dur": 1.4
+    },
+    {
+     "text": "১ টেবিল চামচ ঘি / 1 tbsp ghee",
+     "at": 3.5,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "narration": "আরও লাগবে সিকি চামচ এলাচ গুঁড়ো আর দু'চামচ জল।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "¼ চা-চামচ এলাচ গুঁড়ো / ¼ tsp cardamom powder",
+     "at": 0.2,
+     "dur": 1.8
+    },
+    {
+     "text": "২ টেবিল চামচ জল / 2 tbsp water",
+     "at": 2.1,
+     "dur": 1.7
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ এক। তাজা নারকেল কুরিয়ে নিন।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "ধাপ দুই। কড়াইয়ে গুড় আর জল কম আঁচে গলিয়ে নিন।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৩ মিনিট / 3 min",
+     "at": 0.5,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ তিন। কুরোনো নারকেল আর ঘি দিয়ে কম থেকে মাঝারি আঁচে নাড়ুন।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ চামচ ঘি / 1 tbsp ghee",
+     "at": 0.5,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ চার। মিশ্রণ কড়াই ছাড়লে এলাচ গুঁড়ো মিশিয়ে নামান।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৬-৭ মিনিট / 6-7 min",
+     "at": 0.6,
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ পাঁচ। একটু ঠান্ডা হলে ভেজা হাতে গোল নাড়ু গড়ুন।",
+   "cuts": [
+    {
+     "clip": 8,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 8,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "ধাপ ছয়। ঠান্ডা হলে থালায় সাজিয়ে পরিবেশন করুন।",
+   "cuts": [
+    {
+     "clip": 9,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 9,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "গুড়ের নারকেল নাড়ু। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "cuts": [
+    {
+     "clip": 10,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 10,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "durations": [
+  6.3,
+  5.3,
+  4.1,
+  4.2,
+  5.0,
+  5.0,
+  4.3,
+  5.5,
+  4.6,
+  4.8,
+  6.2
+ ],
+ "contextual": {
+  "seo_available": true,
+  "seo_files": [
+   "/tmp/seo_bn26.json"
+  ]
+ },
+ "keep_clips": {
+  "1": 54924935,
+  "2": 54924990,
+  "3": 54925012,
+  "4": 54925041,
+  "5": 54925079,
+  "7": 54925214,
+  "8": 54925253,
+  "10": 54925352
+ }
+}
