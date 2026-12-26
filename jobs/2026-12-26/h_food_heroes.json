@@ -1,0 +1,68 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "format": "sample",
+ "title": "Rupkothar food hero shots 26 Dec",
+ "length": 40,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, a brass plate of round golden-brown narkel naru coconut jaggery laddus heaped in a small pile with a few white coconut shreds and a green cardamom pod beside it, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Naru close. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Soft light glints on the laddus and a few shreds drift slightly in a breeze. The food stays exactly as in the start image. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food and cookware identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "seconds": 10,
+   "label": "Naru close",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, a brass plate of round narkel naru laddus beside a steel kadhai of fresh grated white coconut and a bowl of golden jaggery pieces, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Naru ingredients overhead. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. A gentle breeze moves the banana leaves and light shifts over the coconut. The food stays exactly as in the start image. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food and cookware identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "seconds": 10,
+   "label": "Naru ingredients overhead",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Low-angle shot, vertical 9:16 composition, a brass thali with a bowl of yellow dal, a steel bowl of fresh white rice, a bowl of peeled red tomato pieces with green coriander and a small heap of crisp golden namkeen, thin steam rising, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hacks thali close. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam curls up and a glint of light moves across the food. The food stays exactly as in the start image. One continuous action. Sound: a soft bubbling and birds. The motion continues smoothly to the very last frame. Keep the food and cookware identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "seconds": 10,
+   "label": "Hacks thali close",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, a steel bowl of peeled red tomatoes beside a steel airtight box of green curry leaves wrapped in white tissue and a plate of crisp golden namkeen, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hacks table medium. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. A glint of light moves across the tomatoes and the namkeen as a breeze stirs the leaves. The food stays exactly as in the start image. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food and cookware identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "seconds": 10,
+   "label": "Hacks table medium"
+  }
+ ],
+ "context": [
+  "food hero",
+  "narkel naru",
+  "thali"
+ ],
+ "upload": {
+  "title": "Food hero sample",
+  "description": "Food-only hero pictures for post cards, not for publishing.",
+  "tags": [
+   "sample",
+   "food",
+   "narkel naru",
+   "thali",
+   "bengali",
+   "recipe"
+  ]
+ },
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  }
+ ]
+}
