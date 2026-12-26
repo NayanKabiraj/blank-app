@@ -1,0 +1,16 @@
+{
+ "status": "waiting",
+ "state": "IeTGmsibeohOPcwv0QpwKZzhnDaFebvpk1nEW-k_c1c",
+ "created_at": "2026-12-26T13:16:11+00:00",
+ "expires_at": "2026-12-27T13:16:11+00:00",
+ "redirect_uri": "https://nayankabiraj.github.io/blank-app/oauth/callback.html",
+ "reason": "Google authorization was requested by hand.",
+ "auth_url": "https://accounts.google.com/o/oauth2/v2/auth?client_id=142817673035-iqkr84gp636v99btpalpsinsvn4nttig.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fnayankabiraj.github.io%2Fblank-app%2Foauth%2Fcallback.html&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyt-analytics.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube&access_type=offline&prompt=consent&include_granted_scopes=true&state=IeTGmsibeohOPcwv0QpwKZzhnDaFebvpk1nEW-k_c1c&code_challenge=h-BmQqXsxEe8jx0K6k3lBvYJYALIuEfdF98FcSshUSE&code_challenge_method=S256",
+ "channel": "account2",
+ "verifier_enc": "gAAAAABrL74bEnDT-Nv_pe-YZ8cesP-mhsd2vfMNZf5VC3kVzKPKtdJ9X5n-jqSebZOtTPFvogBgo8TW4LHKafQT230irk41Fk7FBgTTzknq_7_xd5PFKMQfeUCHL5QWDMgOUCLW646i7OzSK5aQrs23JlsLU7JYGq14JdlJgmLLcLfEamlm6DaRUtpigFu7avWuobc7pVNH",
+ "operation": {
+  "kind": "youtube_upload",
+  "queued": [],
+  "resume": "python -m shorts.pending flush"
+ }
+}
