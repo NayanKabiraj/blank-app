@@ -71,6 +71,22 @@ KINDS = {
 # photorealistic documentary look, one fixed tigress identity (a labelled reconstruction), no stickmen.
 JUNGLE_STYLE = ("Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, "
                 "authentic Kumaon Himalayan foothills and sal forest.")
+# Visual style switch (owner, 26 Dec 2026): every Shadows of the Jungle film is PHOTOREAL by default; set `"visual_style": "graphic_novel"` in script.json to draw the
+# same film as a semi-realistic graphic-novel illustration (sample approved 26 Dec 2026). Prompts, cast tags, strict rules and the music bed stay the same.
+GRAPHIC_NOVEL_STYLE = ("Semi-realistic cinematic graphic-novel illustration, detailed digital painting with fine ink outlines, muted earthy palette of forest green, "
+                       "ochre, sepia and tiger orange, Kumaon sal forest.")
+VISUAL_STYLES = {"photoreal": JUNGLE_STYLE, "graphic_novel": GRAPHIC_NOVEL_STYLE}
+# Music bed (owner, 26 Dec 2026): the owner's own track "Shadow of Kumaon", mixed under the narration by docfilm at a low level; "none" in script.json switches it off.
+MUSIC_BEDS = {"shadow_of_kumaon": {"file": "assets/music/shadow-of-kumaon.mp3", "volume": 0.14, "fade_in": 3, "fade_out": 4}}
+
+
+def visual_style(s: dict) -> str:
+    """The style sentence for a script: the series default, or for the jungle series the script's `visual_style` (photoreal unless it says otherwise)."""
+    if s.get("series") == "jungle":
+        return VISUAL_STYLES[s.get("visual_style", "photoreal")]
+    return SERIES[s.get("series", "history")]["style"]
+
+
 JUNGLE_TIGER = ("The tiger is an adult female Bengal tigress with a pale orange coat, narrow dense black stripes and a slightly scarred right muzzle "
                 "(a cinematic reconstruction, not documented).")
 JUNGLE_LEOPARD = ("The leopard is an adult male Indian leopard with a golden-tan coat, dark rosettes and a broad head, a little over two metres long "
@@ -119,9 +135,9 @@ def scene_card(ln: dict, cast: dict, style: str, neg: str) -> dict:
     return sc
 
 
-def scene(ln: dict, series: str = "history", cast: dict | None = None) -> dict:
+def scene(ln: dict, series: str = "history", cast: dict | None = None, style: str | None = None) -> dict:
     cfg = SERIES[series]
-    style, neg = cfg["style"], cfg["neg"]
+    style, neg = style or cfg["style"], cfg["neg"]
     if ln.get("cast") is not None and ln.get("layout"):
         return scene_card(ln, cast or {}, style, neg)
     k = cfg["kinds"].get(ln.get("kind", ""))
@@ -203,16 +219,17 @@ def jobs(s: dict) -> list[dict]:
     cfg = SERIES[series]
     rc = s.get("research", {}).get("claims")
     research = {"lesson": s["lesson"], "claims": ([{"claim": c["text"], "status": c["status"], "source": ", ".join(c["sources"])} for c in rc] if rc else s["claims"])}
-    end = dict(scene({"shot": "Wide shot", "subject": s["end"]["subject"], "motion": s["end"]["motion"]}, series))
+    style = visual_style(s)
+    end = dict(scene({"shot": "Wide shot", "subject": s["end"]["subject"], "motion": s["end"]["motion"]}, series, None, style))
     flat = flat_scenes(s)
     spans = parts_of(s)
     out = []
     for p, (x0, x1) in enumerate(spans, 1):
-        sc = [scene(x, series, s.get("cast")) for x in flat[x0:x1]] + ([end] if p == len(spans) else [])
+        sc = [scene(x, series, s.get("cast"), style) for x in flat[x0:x1]] + ([end] if p == len(spans) else [])
         if not any(x.get("chapter") for x in sc):      # the validator wants a chapter on every job's first scene: the one in force
             sc[0]["chapter"] = last_chapter(s, x0) or "1"
         out.append({"title": s["job_title"].format(p=p), "kind": "documentary", "channel": "main", "clips_only": True, "outro": False, "ratio": "16:9",
-                    "language": "hi", "domain": cfg["domain"], "topic": s["topic"], "length": len(sc) * 10, "style": cfg["style"], "ambient": True, "music": False,
+                    "language": "hi", "domain": cfg["domain"], "topic": s["topic"], "length": len(sc) * 10, "style": style, "ambient": True, "music": False,
                     "research": research, "notes": s.get("notes", "CuriousLoop Hindi history documentary. Locked camera (owner: no zoom or pan)."),
                     "upload": {"title": s["packaging"]["title"][:90], "description": s["packaging"]["description"][:400], "tags": s["packaging"]["tags"]},
                     "scenes": sc})
@@ -238,9 +255,9 @@ def compose(s: dict, ids: list[str]) -> list[dict]:
         x = {"narration": ln["line"], "images": [{"media": ids[pos + j], "volume": vol} for j in range(m)]}
         pos += m
         if ln.get("sound"):                     # a looping ambience at a low explicit volume (rule 47 style: narration must stay audible)
-            x["sounds"] = [{"sound": ln["sound"], "volume": 0.10 if s.get("series") == "jungle" else 0.08}]
+            x["sounds"] = [{"sound": ln["sound"], "volume": 0.06 if s.get("series") == "jungle" else 0.08}]
             if s.get("series") == "jungle":     # owner, 24 Dec 2026: no music, only a low creeping jungle ambience: the line's ambience plus a dark low drone
-                x["sounds"].append({"sound": "low-drone", "volume": 0.05})
+                x["sounds"].append({"sound": "low-drone", "volume": 0.03})
         segs.append(x)
     return [{"language": "hi", "segments": segs[a:b]} for a, b in groups(len(segs))]
 
@@ -276,6 +293,9 @@ def film(s: dict, durations: list[float], links: list[str]) -> dict:
          "thumbnail": "thumbnail.jpg", "sources": s.get("sources") or [f"{x['title']} ({x['publisher']})" for x in s["research"]["sources"] if x.get("opened")]}
     if any(m > 1 for m in lb):
         f["line_beats"] = lb
+    bed = s.get("music", "shadow_of_kumaon" if s.get("series") == "jungle" else "none")
+    if bed != "none":
+        f["music"] = dict(MUSIC_BEDS[bed])
     return f
 
 
@@ -563,6 +583,10 @@ def wildlife_rules_problems(s: dict) -> list[str]:
 def check(s: dict) -> list[str]:
     """Advisory problems of a script.json: shot and kind variety, documentary scene mix, research depth."""
     out, lines = research_problems(s) + card_problems(s) + simple_hindi_problems(s) + freeze_problems(s), s["lines"]
+    if s.get("visual_style", "photoreal") not in VISUAL_STYLES:
+        out.append(f"visual_style must be one of {', '.join(VISUAL_STYLES)}")
+    if s.get("music", "none") not in ("none", *MUSIC_BEDS):
+        out.append(f"music must be none or one of {', '.join(MUSIC_BEDS)}")
     if s.get("rules_v2"):
         out = wildlife_rules_problems(s) + out
     n = len(lines)

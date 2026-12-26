@@ -60,7 +60,7 @@ def test_jungle_series_is_photorealistic_with_one_tiger_identity():
     assert "pale orange coat" not in curiousdoc.scene({"kind": "forest", "subject": "x"}, "jungle")["image_prompt"]
     assert len(sc["image_prompt"].split()) >= 120 and "no zoom, no pan" in sc["video_prompt"]
     comp = curiousdoc.compose({"series": "jungle", "lines": [{"line": str(i), "sound": "night-crickets"} for i in range(3)]}, ["lib:1", "lib:2", "lib:3"])
-    assert comp[0]["segments"][0]["sounds"] == [{"sound": "night-crickets", "volume": 0.10}, {"sound": "low-drone", "volume": 0.05}]   # ambience only, no music (owner, 24 Dec 2026)
+    assert comp[0]["segments"][0]["sounds"] == [{"sound": "night-crickets", "volume": 0.06}, {"sound": "low-drone", "volume": 0.03}]   # ambience only, lighter from 26 Dec 2026 (owner)
 
 
 def test_scene_card_pastes_the_cast_and_the_frame_layout():
@@ -135,5 +135,43 @@ def test_jungle_compose_is_ambience_only():
     s = {"series": "jungle", "lines": [{"line": "x", "sound": "night-crickets"}, {"line": "y", "sound": "forest-morning"}]}
     comp = curiousdoc.compose(s, ["lib:1", "lib:2"])[0]
     assert all([x["sound"] for x in seg["sounds"]] == [seg_s, "low-drone"] for seg, seg_s in zip(comp["segments"], ["night-crickets", "forest-morning"]))
-    assert comp["segments"][0]["sounds"][0]["volume"] == 0.10 and comp["segments"][0]["sounds"][1]["volume"] == 0.05
+    assert comp["segments"][0]["sounds"][0]["volume"] == 0.06 and comp["segments"][0]["sounds"][1]["volume"] == 0.03
     assert curiousdoc.JUNGLE_LOOK["music"] == {"track": "none"} and curiousdoc.JUNGLE_LOOK["voice"] == "Sanjay Patel"
+
+
+def _jungle_script(**extra):
+    base = {"series": "jungle", "slug": "t", "title": "t", "topic": "t", "lesson": "t", "clip_name": "T_all_part_{p}_clip{n:02d}_final.mp4", "job_title": "T all part {p}",
+            "packaging": {"title": "t", "description": "d", "tags": list("abcde"), "title_card": "t"}, "research": {"sources": [], "claims": []}, "claims": [],
+            "end": {"channel": "c", "line": "l", "subject": "a valley", "motion": "mist drifts"},
+            "lines": [{"line": "सुबह।", "subject": "a valley", "kind": "forest", "shot": "Wide shot", "motion": "mist drifts", "chapter": f"{i} · x"} for i in range(3)]}
+    base.update(extra)
+    return base
+
+
+def test_visual_style_switch_photoreal_default_graphic_novel_option():
+    s = _jungle_script()
+    assert curiousdoc.visual_style(s) == curiousdoc.JUNGLE_STYLE and "Photorealistic" in curiousdoc.visual_style(s)
+    g = _jungle_script(visual_style="graphic_novel")
+    assert curiousdoc.visual_style(g) == curiousdoc.GRAPHIC_NOVEL_STYLE
+    for sc, expect in ((s, "Photorealistic"), (g, "graphic-novel")):
+        job = curiousdoc.jobs(sc)[0]
+        assert expect in job["style"] and all(expect in x["image_prompt"] and expect in x["video_prompt"] for x in job["scenes"])
+    assert "photorealistic" not in json.dumps(curiousdoc.jobs(g)).lower()
+    assert any("visual_style" in m for m in curiousdoc.check(_jungle_script(visual_style="comic")))
+
+
+def test_music_bed_is_the_default_for_the_jungle_series_and_can_be_switched_off(tmp_path):
+    s = _jungle_script()
+    f = curiousdoc.film(s, [8.0, 8.0, 8.0], ["l1", "l2", "l3"])
+    assert f["music"]["file"] == "assets/music/shadow-of-kumaon.mp3" and f["music"]["volume"] == 0.14
+    assert (docfilm.REPO / f["music"]["file"]).is_file()
+    assert "music" not in curiousdoc.film(_jungle_script(music="none"), [8.0, 8.0, 8.0], ["l1", "l2", "l3"])
+    assert any("music" in m for m in curiousdoc.check(_jungle_script(music="jazz")))
+    assert any("music file not found" in m for m in docfilm.check({**_film_stub(), "music": {"file": "assets/music/nope.mp3", "volume": 0.14}}))
+    assert any("music volume" in m for m in docfilm.check({**_film_stub(), "music": {"file": "assets/music/shadow-of-kumaon.mp3", "volume": 0.9}}))
+
+
+def _film_stub():
+    c = docfilm.CLIP_PREFIX + "x.mp4"
+    return {"title": "t", "description": "d", "tags": list("abcde"), "narration": [docfilm.VOICE_PREFIX + "x.mp4"], "durations": [8.0] * 3,
+            "beats": [{"clip": c, "text": "t", "chapter": f"c{i}"} for i in range(3)], "title_card": "t", "end": {"clip": c}}
