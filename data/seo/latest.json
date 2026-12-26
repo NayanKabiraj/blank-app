@@ -1,964 +1,1430 @@
 {
- "generated": "2026-12-26T12:14:25+00:00",
+ "generated": "2026-12-26T17:29:18+00:00",
  "queries": {
-  "narkel naru recipe bangla": {
+  "jasoosi kahani hindi": {
    "suggest": [
     {
-     "phrase": "narkel naru recipe",
-     "score": 19.33
+     "phrase": "jasoosi kahaniyan hindi mein",
+     "score": 11.5
     },
     {
-     "phrase": "narkeler naru recipe",
-     "score": 9.08
+     "phrase": "jasusi kahani hindi mein",
+     "score": 5.08
     },
     {
-     "phrase": "narkel naru recipe bengali",
-     "score": 7.0
+     "phrase": "jasoosi story in hindi",
+     "score": 2.87
+    },
+    {
+     "phrase": "jasusi story in hindi",
+     "score": 2.45
+    },
+    {
+     "phrase": "jasusi kahani",
+     "score": 2.0
+    },
+    {
+     "phrase": "detective story in hindi",
+     "score": 1.45
+    },
+    {
+     "phrase": "jasoosi paheliyan",
+     "score": 0.5
+    },
+    {
+     "phrase": "jasusi paheliyan in hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "jasoosi kahani",
+     "score": 0.33
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 351,
+    "median_seconds": 1364,
     "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 90,
+    "share_questions": 0.07,
+    "median_title_chars": 93,
     "recurring_words": [
-     "naru",
-     "narkel",
-     "recipe",
-     "bengali",
-     "coconut",
-     "diye"
+     "hindi",
+     "kahani",
+     "detective",
+     "story",
+     "jasoosi",
+     "kahaniyan",
+     "suno",
+     "stories",
+     "animation",
+     "sherlock"
     ],
     "common_tags": [
-     "narkel naru recipe",
-     "narkel naru",
-     "gur diye narkel naru",
-     "gurer naru",
-     "easy naru recipe",
-     "narkel naru recipe bangla",
-     "coconut naru",
-     "naru recipe"
+     "detective stories in hindi",
+     "detective stories",
+     "suno kahani horror",
+     "sherlock holmes stories in hindi",
+     "jasoosi kahaniyan",
+     "hindi detective stories"
     ],
     "outliers": [
      {
-      "title": "চিনির নারকেল নাড়ু | Chinir Narkel Naru | Bengali Style Coconut Laddo | Sweet Coconut Balls",
-      "channel": "Simple and Sizzling Recipes",
-      "views": 4346630,
-      "subs": 855000,
-      "ratio": 5.1,
-      "age_days": 3352,
-      "seconds": 216,
+      "title": "कैसे एक सब्ज़ीवाली के तराज़ू से पकड़ा गया खतरनाक ISI जासूस? | 2D Animation",
+      "channel": "The Intel Files",
+      "views": 495468,
+      "subs": 2980,
+      "ratio": 166.3,
+      "age_days": 45,
+      "seconds": 625,
+      "tags": []
+     },
+     {
+      "title": "भारतीय सेना में छुपा था पाकिस्तानी जासूस! | एक गलती ने खोली पहचान | 2D Animation",
+      "channel": "The Intel Files",
+      "views": 120518,
+      "subs": 2980,
+      "ratio": 40.4,
+      "age_days": 95,
+      "seconds": 1063,
+      "tags": []
+     },
+     {
+      "title": "सफ़ेद बटन वाला दर्ज़ी — 1965 | एक अनसुनी जासूसी कहानी | Full Hindi Spy Documentary",
+      "channel": "mic_speak_videos",
+      "views": 17048,
+      "subs": 126,
+      "ratio": 17.0,
+      "age_days": 3,
+      "seconds": 1469,
+      "tags": []
+     },
+     {
+      "title": "नाई निकला ISI का जासूस! 4 साल तक किसी को शक नहीं हुआ | Barber ISI Secret | 2D Animation",
+      "channel": "Farhan Files",
+      "views": 56170,
+      "subs": 6870,
+      "ratio": 8.2,
+      "age_days": 146,
+      "seconds": 812,
       "tags": [
-       "bengali cooking channel",
-       "chinir narkel naru",
-       "simple and sizzling",
-       "sada narkel naru",
-       "coconut ladoo recipe",
-       "coconut laddu recipe"
+       "2D ANIMATION documentry video",
+       "2d animation",
+       "farhan Files",
+       "documentry video",
+       "army video",
+       "isi agent video"
+      ]
+     },
+     {
+      "title": "जासूसी कहानी- मालगोदाम में चोरी । गोपाल राम गहमरी । Manjit Thakur #detective #kahani #kahaniyan #yt",
+      "channel": "Kissa Kahani",
+      "views": 29494,
+      "subs": 5970,
+      "ratio": 4.9,
+      "age_days": 690,
+      "seconds": 2670,
+      "tags": [
+       "success story english",
+       "dare to do stories",
+       "chariot festival live",
+       "real crime stories",
+       "crime stories",
+       "orissa latest"
+      ]
+     },
+     {
+      "title": "Detective Story- Mystery By Sherlock Holmes | Jasoosi Kahaniyan | Detective Stories in Hindi.",
+      "channel": "Suno Kahani Horror Podcast",
+      "views": 173153,
+      "subs": 46700,
+      "ratio": 3.7,
+      "age_days": 1299,
+      "seconds": 1941,
+      "tags": [
+       "sherlock holmes new story",
+       "sherlock holmes mysteries",
+       "sherlock holmes stories in hindi",
+       "detective stories",
+       "detective stories in hindi",
+       "jasoosi kahaniyan"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "চিনির নারকেল নাড়ু | Chinir Narkel Naru | Bengali Style Coconut Laddo | Sweet Coconut Balls",
-      "channel": "Simple and Sizzling Recipes",
-      "views": 4346630,
-      "subs": 855000,
-      "ratio": 5.1,
-      "age_days": 3352,
-      "seconds": 216,
+      "title": "Spying Scandal: कहानी उस जासूसी स्कैंडल की जिसने भारत सरकार को हिलाकर रख दिया- विवेचना (BBC Hindi)",
+      "channel": "BBC News Hindi",
+      "views": 764827,
+      "subs": 22100000,
+      "ratio": 0.0,
+      "age_days": 776,
+      "seconds": 1039,
       "tags": [
-       "bengali cooking channel",
-       "chinir narkel naru",
-       "simple and sizzling",
-       "sada narkel naru",
-       "coconut ladoo recipe",
-       "coconut laddu recipe"
+       "BBC Hindi",
+       "hindi news",
+       "news in hindi",
+       "Spying Scandal",
+       "Rajiv Gandhi",
+       "PM"
       ]
      },
      {
-      "title": "নারকেলের নাড়ু ( গুড়ের নারকেল নাড়ুর টিপসসহ পারফেক্ট রেসিপি ) ॥ Narkel Naru Recipe ॥ Gur Diye Naru",
-      "channel": "Mukti's Cooking World",
-      "views": 3029148,
-      "subs": 2450000,
-      "ratio": 1.2,
-      "age_days": 1546,
-      "seconds": 320,
-      "tags": [
-       "Narkel Naru Recipe",
-       "Gur Diye Narkel Naru",
-       "narkel naru",
-       "easy naru recipe",
-       "narkel naru recipe bangla",
-       "coconut naru"
-      ]
-     },
-     {
-      "title": "নারকেল নাড়ু রেসিপি লক্ষী পুজো স্পেশাল | Narkel naru recipe in Bengali | Atanur rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 2699237,
-      "subs": 3970000,
-      "ratio": 0.7,
-      "age_days": 1157,
-      "seconds": 353,
-      "tags": [
-       "narkel naru recipe",
-       "gur diye narkel naru",
-       "narkel naru",
-       "easy naru recipe",
-       "narkel naru recipe bangla",
-       "coconut naru"
-      ]
-     },
-     {
-      "title": "চিনির নারকেল নাড়ু|সহজ ভাবে পারফেক্ট সাদা ধবধবে নারকেল নাড়ু|Narkel naru|Bengali Style Coconut Laddu",
-      "channel": "Tanhir Paakshala",
-      "views": 1903151,
-      "subs": 2170000,
-      "ratio": 0.9,
-      "age_days": 2269,
-      "seconds": 433,
+      "title": "कैसे एक सब्ज़ीवाली के तराज़ू से पकड़ा गया खतरनाक ISI जासूस? | 2D Animation",
+      "channel": "The Intel Files",
+      "views": 495468,
+      "subs": 2980,
+      "ratio": 166.3,
+      "age_days": 45,
+      "seconds": 625,
       "tags": []
      },
      {
-      "title": "নারকেল নাড়ু|পারফেক্ট ভাবে বানিয়ে ফেলুন গুড়ের নারকেল নাড়ু|Gurer narkol naru  Special Bengali recipe",
-      "channel": "Tanhir Paakshala",
-      "views": 1028131,
-      "subs": 2170000,
-      "ratio": 0.5,
-      "age_days": 2264,
-      "seconds": 361,
+      "title": "Meet India’s Best Private Detective | Mr. Naman Jain Tells Untold Stories| Ep 113",
+      "channel": "The Motor Mouth",
+      "views": 469673,
+      "subs": 6810000,
+      "ratio": 0.1,
+      "age_days": 430,
+      "seconds": 3408,
+      "tags": [
+       "The motormouth",
+       "Bollywood mystery",
+       "Bollywood detective story",
+       "6 crore necklace case",
+       "Detective Naman Jain",
+       "Bollywood theft investigation"
+      ]
+     },
+     {
+      "title": "Detective Story- Mystery By Sherlock Holmes | Jasoosi Kahaniyan | Detective Stories in Hindi.",
+      "channel": "Suno Kahani Horror Podcast",
+      "views": 173153,
+      "subs": 46700,
+      "ratio": 3.7,
+      "age_days": 1299,
+      "seconds": 1941,
+      "tags": [
+       "sherlock holmes new story",
+       "sherlock holmes mysteries",
+       "sherlock holmes stories in hindi",
+       "detective stories",
+       "detective stories in hindi",
+       "jasoosi kahaniyan"
+      ]
+     },
+     {
+      "title": "भारतीय सेना में छुपा था पाकिस्तानी जासूस! | एक गलती ने खोली पहचान | 2D Animation",
+      "channel": "The Intel Files",
+      "views": 120518,
+      "subs": 2980,
+      "ratio": 40.4,
+      "age_days": 95,
+      "seconds": 1063,
       "tags": []
      }
     ]
    }
   },
-  "gurer narkel naru": {
+  "detective story in hindi": {
    "suggest": [
     {
-     "phrase": "how to make gurer narkel naru",
+     "phrase": "detective stories in hindi",
+     "score": 4.25
+    },
+    {
+     "phrase": "detective story in hindi audio",
      "score": 4.0
     },
     {
-     "phrase": "gurer narkel naru recipe",
-     "score": 2.0
+     "phrase": "detective story",
+     "score": 3.16
     },
     {
-     "phrase": "gurer chini diye narkel naru",
-     "score": 2.0
+     "phrase": "detective story in hindi animation",
+     "score": 3.0
     },
     {
-     "phrase": "narkel naru recipe",
-     "score": 1.88
+     "phrase": "detective story in hindi movie",
+     "score": 2.83
     },
     {
-     "phrase": "gurer narkel naru recipe bengali",
-     "score": 1.83
+     "phrase": "story in hindi fairy tales new detective ace",
+     "score": 2.83
     },
     {
-     "phrase": "gurer narkel naru recipe atanur rannaghar",
-     "score": 1.58
+     "phrase": "the dying detective story in hindi",
+     "score": 2.2
     },
     {
-     "phrase": "khejur gurer narkel naru",
-     "score": 1.1
+     "phrase": "a detective is born story in hindi",
+     "score": 1.68
     },
     {
-     "phrase": "gurer narkel er naru",
-     "score": 1.0
+     "phrase": "detective mehul horror story in hindi",
+     "score": 1.64
     },
     {
-     "phrase": "nolen gurer narkel naru",
-     "score": 1.0
+     "phrase": "detective kahani in hindi",
+     "score": 1.26
     },
     {
-     "phrase": "patali gurer narkel naru",
-     "score": 1.0
+     "phrase": "real detective story in hindi",
+     "score": 1.25
     },
     {
-     "phrase": "nolen gurer narkel naru recipe",
-     "score": 0.75
-    },
-    {
-     "phrase": "akher gurer narkel naru",
-     "score": 0.61
-    },
-    {
-     "phrase": "narkel pitha recipe",
-     "score": 0.5
-    },
-    {
-     "phrase": "gurer narkel naru গুড়ের নারকেল নাড়ু coconut laddu jaggery laddu",
-     "score": 0.2
-    },
-    {
-     "phrase": "narkeler naru recipe",
-     "score": 0.2
-    },
-    {
-     "phrase": "veli gurer narkel naru recipe",
-     "score": 0.2
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 320,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 93,
-    "recurring_words": [
-     "naru",
-     "narkel",
-     "gurer",
-     "recipe",
-     "bengali",
-     "coconut",
-     "diye",
-     "laddu"
-    ],
-    "common_tags": [
-     "narkel naru recipe",
-     "narkel naru",
-     "gur diye narkel naru",
-     "gurer narkel naru recipe",
-     "easy naru recipe",
-     "narkel naru recipe bangla",
-     "coconut naru",
-     "naru"
-    ],
-    "outliers": [],
-    "top_by_views": [
-     {
-      "title": "নারকেলের নাড়ু ( গুড়ের নারকেল নাড়ুর টিপসসহ পারফেক্ট রেসিপি ) ॥ Narkel Naru Recipe ॥ Gur Diye Naru",
-      "channel": "Mukti's Cooking World",
-      "views": 3029148,
-      "subs": 2450000,
-      "ratio": 1.2,
-      "age_days": 1546,
-      "seconds": 320,
-      "tags": [
-       "Narkel Naru Recipe",
-       "Gur Diye Narkel Naru",
-       "narkel naru",
-       "easy naru recipe",
-       "narkel naru recipe bangla",
-       "coconut naru"
-      ]
-     },
-     {
-      "title": "নারকেল নাড়ু রেসিপি লক্ষী পুজো স্পেশাল | Narkel naru recipe in Bengali | Atanur rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 2699237,
-      "subs": 3970000,
-      "ratio": 0.7,
-      "age_days": 1157,
-      "seconds": 353,
-      "tags": [
-       "narkel naru recipe",
-       "gur diye narkel naru",
-       "narkel naru",
-       "easy naru recipe",
-       "narkel naru recipe bangla",
-       "coconut naru"
-      ]
-     },
-     {
-      "title": "নারকেল নাড়ু|পারফেক্ট ভাবে বানিয়ে ফেলুন গুড়ের নারকেল নাড়ু|Gurer narkol naru  Special Bengali recipe",
-      "channel": "Tanhir Paakshala",
-      "views": 1028131,
-      "subs": 2170000,
-      "ratio": 0.5,
-      "age_days": 2264,
-      "seconds": 361,
-      "tags": []
-     },
-     {
-      "title": "Narkel'er naru recipe gur diye—coconut sweet with sugarcane jaggery—Bijoya special mishti",
-      "channel": "Bong Eats",
-      "views": 662595,
-      "subs": 1660000,
-      "ratio": 0.4,
-      "age_days": 2633,
-      "seconds": 289,
-      "tags": [
-       "naru recipe bengali",
-       "naru recipe in hindi",
-       "naru recipe video",
-       "narkel naru recipe",
-       "coconut naru recipe",
-       "narkeler naru recipe bengali"
-      ]
-     },
-     {
-      "title": "গুড়ের নারকেল নাড়ু | গুড় দিয়ে নারকেল নাড়ু | Bengali Gurer Narkel Naru Recipe | Narkel Naru Recipe",
-      "channel": "Bong mom india",
-      "views": 153618,
-      "subs": 191000,
-      "ratio": 0.8,
-      "age_days": 2259,
-      "seconds": 359,
-      "tags": [
-       "NARKEL NARU GUR DIYE",
-       "GURER NARU KIBHABE BANAY",
-       "SOKTO GURER NARU",
-       "PERFECT NARKEL NARU RECIPE",
-       "LAL NARU RECIPE",
-       "GUR DIYE NARKEL NARU KI BHABE BANAY"
-      ]
-     }
-    ]
-   }
-  },
-  "narkel naru banano": {
-   "suggest": [
-    {
-     "phrase": "narkel naru recipe",
-     "score": 19.14
-    },
-    {
-     "phrase": "narkeler naru recipe",
-     "score": 14.5
-    },
-    {
-     "phrase": "narkel er naru banano",
-     "score": 2.25
-    },
-    {
-     "phrase": "narkel naru banano recipe",
-     "score": 1.5
-    },
-    {
-     "phrase": "narkel diye naru banano",
+     "phrase": "detective conan love story in hindi",
      "score": 1.2
     },
     {
-     "phrase": "narkel naru",
-     "score": 0.67
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 353,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 91,
-    "recurring_words": [
-     "naru",
-     "narkel",
-     "recipe",
-     "coconut",
-     "bengali",
-     "laddu",
-     "sweet",
-     "diye"
-    ],
-    "common_tags": [
-     "narkel naru",
-     "narkel naru recipe",
-     "chinir narkel naru",
-     "coconut ladoo recipe",
-     "gur diye narkel naru",
-     "narkel naru recipe bangla",
-     "coconut naru",
-     "bengali cooking channel"
-    ],
-    "outliers": [
-     {
-      "title": "সঠিক নিয়মে নারকেল নাড়ুর পাক ও সংরক্ষণ  পদ্ধতি।Narkel naru. How  to make coconut ladoo",
-      "channel": "Meghali's cooking",
-      "views": 18494,
-      "subs": 435,
-      "ratio": 18.5,
-      "age_days": 1200,
-      "seconds": 249,
-      "tags": [
-       "narkel naru recipe",
-       "narkel naru recipe bangla",
-       "narkel naru",
-       "naru recipe",
-       "narkel naru recipe in bangla",
-       "gurer narkel naru recipe"
-      ]
-     },
-     {
-      "title": "চিনির নারকেল নাড়ু | Chinir Narkel Naru | Bengali Style Coconut Laddo | Sweet Coconut Balls",
-      "channel": "Simple and Sizzling Recipes",
-      "views": 4346630,
-      "subs": 855000,
-      "ratio": 5.1,
-      "age_days": 3352,
-      "seconds": 216,
-      "tags": [
-       "bengali cooking channel",
-       "chinir narkel naru",
-       "simple and sizzling",
-       "sada narkel naru",
-       "coconut ladoo recipe",
-       "coconut laddu recipe"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "চিনির নারকেল নাড়ু | Chinir Narkel Naru | Bengali Style Coconut Laddo | Sweet Coconut Balls",
-      "channel": "Simple and Sizzling Recipes",
-      "views": 4346630,
-      "subs": 855000,
-      "ratio": 5.1,
-      "age_days": 3352,
-      "seconds": 216,
-      "tags": [
-       "bengali cooking channel",
-       "chinir narkel naru",
-       "simple and sizzling",
-       "sada narkel naru",
-       "coconut ladoo recipe",
-       "coconut laddu recipe"
-      ]
-     },
-     {
-      "title": "নারকেলের নাড়ু ( গুড়ের নারকেল নাড়ুর টিপসসহ পারফেক্ট রেসিপি ) ॥ Narkel Naru Recipe ॥ Gur Diye Naru",
-      "channel": "Mukti's Cooking World",
-      "views": 3029148,
-      "subs": 2450000,
-      "ratio": 1.2,
-      "age_days": 1546,
-      "seconds": 320,
-      "tags": [
-       "Narkel Naru Recipe",
-       "Gur Diye Narkel Naru",
-       "narkel naru",
-       "easy naru recipe",
-       "narkel naru recipe bangla",
-       "coconut naru"
-      ]
-     },
-     {
-      "title": "নারকেল নাড়ু রেসিপি লক্ষী পুজো স্পেশাল | Narkel naru recipe in Bengali | Atanur rannaghar",
-      "channel": "Atanur Rannaghar",
-      "views": 2699237,
-      "subs": 3970000,
-      "ratio": 0.7,
-      "age_days": 1157,
-      "seconds": 353,
-      "tags": [
-       "narkel naru recipe",
-       "gur diye narkel naru",
-       "narkel naru",
-       "easy naru recipe",
-       "narkel naru recipe bangla",
-       "coconut naru"
-      ]
-     },
-     {
-      "title": "চিনির নারকেল নাড়ু|সহজ ভাবে পারফেক্ট সাদা ধবধবে নারকেল নাড়ু|Narkel naru|Bengali Style Coconut Laddu",
-      "channel": "Tanhir Paakshala",
-      "views": 1903164,
-      "subs": 2170000,
-      "ratio": 0.9,
-      "age_days": 2269,
-      "seconds": 433,
-      "tags": []
-     },
-     {
-      "title": "নারকেল নাড়ু|পারফেক্ট ভাবে বানিয়ে ফেলুন গুড়ের নারকেল নাড়ু|Gurer narkol naru  Special Bengali recipe",
-      "channel": "Tanhir Paakshala",
-      "views": 1028131,
-      "subs": 2170000,
-      "ratio": 0.5,
-      "age_days": 2264,
-      "seconds": 361,
-      "tags": []
-     }
-    ]
-   }
-  },
-  "kitchen tips bangla": {
-   "suggest": [
-    {
-     "phrase": "kitchen tips",
-     "score": 9.08
+     "phrase": "pocket fm story in hindi detective vikrant",
+     "score": 1.2
     },
     {
-     "phrase": "kitchen tips and tricks bangla",
-     "score": 2.5
+     "phrase": "detective byomkesh bakshy story in hindi",
+     "score": 1.17
     },
     {
-     "phrase": "kitchen tips in bangla",
+     "phrase": "detective story explained in hindi",
+     "score": 1.12
+    },
+    {
+     "phrase": "the dying detective story in hindi animation",
+     "score": 1.08
+    },
+    {
+     "phrase": "the dying detective story in hindi class 8",
+     "score": 1.08
+    },
+    {
+     "phrase": "the dying detective story in hindi class 10",
      "score": 1.0
     },
     {
-     "phrase": "kitchen cleaning tips and tricks bangla",
+     "phrase": "sheep detective story in hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "sherlock holmes detective story in hindi",
+     "score": 0.83
+    },
+    {
+     "phrase": "pocket fm story in hindi detective",
+     "score": 0.67
+    },
+    {
+     "phrase": "tenali raman the detective story in hindi",
+     "score": 0.64
+    },
+    {
+     "phrase": "detective horror story in hindi",
+     "score": 0.61
+    },
+    {
+     "phrase": "best detective story in hindi",
      "score": 0.5
     },
     {
-     "phrase": "bangla tips",
-     "score": 0.2
+     "phrase": "expert detective story in hindi",
+     "score": 0.5
     },
     {
-     "phrase": "tips bengali",
-     "score": 0.2
+     "phrase": "true detective story explained in hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "feluda detective story in hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "story in hindi fairy tales detective ace",
+     "score": 0.38
+    },
+    {
+     "phrase": "detective mehul stories in hindi",
+     "score": 0.35
+    },
+    {
+     "phrase": "detective horror stories in hindi",
+     "score": 0.34
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 711,
+    "median_seconds": 2431,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 98,
+    "median_title_chars": 87,
     "recurring_words": [
-     "tips",
-     "kitchen",
-     "tricks",
-     "bangla",
-     "amazing",
-     "cooking",
-     "bengali",
-     "useful"
+     "detective",
+     "hindi",
+     "story",
+     "stories",
+     "crime",
+     "holmes",
+     "mystery",
+     "jasusi",
+     "kahaniyan",
+     "sherlock"
     ],
     "common_tags": [
-     "kitchen tips",
-     "tips",
-     "kitchen tips and tricks",
-     "tricks",
-     "kitchen hacks",
-     "kitchen tips in bangla",
-     "15 kitchen tips",
-     "amazing kitchen tips and tricks"
+     "crime stories",
+     "murder mystery",
+     "audio book hindi by neelima",
+     "ऑडियो बुक्स इन हिंदी",
+     "best hindi audiobooks",
+     "detective stories in hindi",
+     "hindi audiobook",
+     "khooni monday"
     ],
     "outliers": [
      {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325536,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1213,
-      "seconds": 1166,
+      "title": "ज़हरीली मूर्ति का राज़ | बंद कमरे की मर्डर मिस्ट्री | #byomkeshbakshi | Hindi Detective Mystery",
+      "channel": "Jasoosi Kahani Audiobooks",
+      "views": 87200,
+      "subs": 594,
+      "ratio": 87.2,
+      "age_days": 38,
+      "seconds": 3603,
+      "tags": []
+     },
+     {
+      "title": "RAW Agent's Secret Mission: The Phantom Network Exposed | Untold Spy Story |2D Animation",
+      "channel": "Ujjwalogy\n\n",
+      "views": 682163,
+      "subs": 7970,
+      "ratio": 85.6,
+      "age_days": 75,
+      "seconds": 2742,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
+       "RAW agent",
+       "Intelligence Bureau India",
+       "Spy Thriller",
+       "2D Animation Story",
+       "Crime story Hindi",
+       "Secret agent mission"
       ]
      },
      {
-      "title": "8 AMAZING COOKING TIPS IN BANGLA | TIPS FOR COOKING MORE DELICIOUS",
-      "channel": "Sahojiya-r sohoj Tips",
-      "views": 412517,
-      "subs": 17100,
-      "ratio": 24.1,
-      "age_days": 2034,
-      "seconds": 443,
+      "title": "Detective Story- क़त्ल का रहस्य| Detective Mystery Of Malvika| Detective Stories In Hindi| Jasus",
+      "channel": "Suno Kahani Horror Podcast",
+      "views": 374569,
+      "subs": 46700,
+      "ratio": 8.0,
+      "age_days": 578,
+      "seconds": 1765,
       "tags": [
-       "COOKING TIPS",
-       "KITCHEN TIPS",
-       "AMAZING COOKING TIPS",
-       "COOKING TIPS BANGLA",
-       "KITCHEN TIPS BANGLA",
-       "TIPS FOR MORE DELICIOUS RECIPE"
+       "Sherlock Holmes Stories in hindi",
+       "detective stories in hindi",
+       "hindi jasusi kahaniya",
+       "jasus raman",
+       "bedtime stories in hindi",
+       "hindi audiobook"
       ]
      },
      {
-      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 120381,
-      "subs": 7750,
-      "ratio": 15.5,
-      "age_days": 1228,
-      "seconds": 1338,
+      "title": "Byomkesh Bakshi - Khoon Ki Lakeer | Detective Story | Sherlok Holmes |",
+      "channel": "Rj Facts",
+      "views": 29822,
+      "subs": 4280,
+      "ratio": 7.0,
+      "age_days": 412,
+      "seconds": 2431,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
+       "sherlok holmes",
+       "detective story",
+       "murder mystery",
+       "jasoosi kahani",
+       "hindi audiobook",
+       "sherlok holmes book in hindi"
       ]
      },
      {
-      "title": "✨স্মার্ট গৃহিণীদের জন্য অসাধারণ ১২ টি কিচেন টিপস্ যা দেখলে আপনার উপকারে আসবেই😱Kitchen Tips & Tricks ",
-      "channel": "Faria's family vlog ",
-      "views": 61890,
-      "subs": 4210,
-      "ratio": 14.7,
+      "title": "EP: 4074 | उम्र कैद की सज़ा के बाद पत्नी ने पलट दिया पूरा मर्डर केस",
+      "channel": "Realcrime",
+      "views": 64230,
+      "subs": 11400,
+      "ratio": 5.6,
+      "age_days": 161,
+      "seconds": 2807,
+      "tags": []
+     },
+     {
+      "title": "Byomkesh Bakshi - Room Number 2 | Detective Story in Hindi | Raat Raja",
+      "channel": "Raat Raja",
+      "views": 37990,
+      "subs": 8440,
+      "ratio": 4.5,
+      "age_days": 409,
+      "seconds": 3334,
+      "tags": [
+       "Raat Raja",
+       "podcast hindi",
+       "podcast hindi horror story",
+       "audio story",
+       "audio story in hindi horror",
+       "audio story in hindi"
+      ]
+     },
+     {
+      "title": "Top Lady Detective reveals REAL cases of Extra Marital Affairs, Family Conspiracy & Corporate Frauds",
+      "channel": "WONE",
+      "views": 129478,
+      "subs": 59200,
+      "ratio": 2.2,
       "age_days": 223,
-      "seconds": 734,
-      "tags": []
-     },
-     {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526590,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2351,
-      "seconds": 841,
+      "seconds": 4631,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
+       "richa jain kalra",
+       "podcast",
+       "wone social",
+       "detective",
+       "crime stories",
+       "crime cases"
       ]
-     },
-     {
-      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
-      "channel": "Raiha Raisa Vlog ",
-      "views": 196928,
-      "subs": 16500,
-      "ratio": 11.9,
-      "age_days": 1953,
-      "seconds": 490,
-      "tags": [
-       "৫০ টি কিচেন টিপস",
-       "50 clever kitchen tips",
-       "kitchen tips for the home",
-       "50 kitchen tips",
-       "new kitchen tips",
-       "কিচেন টিপস"
-      ]
-     },
-     {
-      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 219109,
-      "subs": 19500,
-      "ratio": 11.2,
-      "age_days": 89,
-      "seconds": 1004,
-      "tags": []
-     },
-     {
-      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 139440,
-      "subs": 19500,
-      "ratio": 7.2,
-      "age_days": 497,
-      "seconds": 871,
-      "tags": []
      }
     ],
     "top_by_views": [
      {
-      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
-      "channel": "Gulsan's Cooking House",
-      "views": 2526590,
-      "subs": 193000,
-      "ratio": 13.1,
-      "age_days": 2351,
-      "seconds": 841,
+      "title": "RAW Agent's Secret Mission: The Phantom Network Exposed | Untold Spy Story |2D Animation",
+      "channel": "Ujjwalogy\n\n",
+      "views": 682163,
+      "subs": 7970,
+      "ratio": 85.6,
+      "age_days": 75,
+      "seconds": 2742,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "12 Kitchen tips",
-       "12 useful kitchen tips and tricks",
-       "12 cleaver kitchen tips"
+       "RAW agent",
+       "Intelligence Bureau India",
+       "Spy Thriller",
+       "2D Animation Story",
+       "Crime story Hindi",
+       "Secret agent mission"
       ]
      },
      {
-      "title": "8 AMAZING COOKING TIPS IN BANGLA | TIPS FOR COOKING MORE DELICIOUS",
-      "channel": "Sahojiya-r sohoj Tips",
-      "views": 412517,
-      "subs": 17100,
-      "ratio": 24.1,
-      "age_days": 2034,
-      "seconds": 443,
+      "title": "Detective Story- क़त्ल का रहस्य| Detective Mystery Of Malvika| Detective Stories In Hindi| Jasus",
+      "channel": "Suno Kahani Horror Podcast",
+      "views": 374569,
+      "subs": 46700,
+      "ratio": 8.0,
+      "age_days": 578,
+      "seconds": 1765,
       "tags": [
-       "COOKING TIPS",
-       "KITCHEN TIPS",
-       "AMAZING COOKING TIPS",
-       "COOKING TIPS BANGLA",
-       "KITCHEN TIPS BANGLA",
-       "TIPS FOR MORE DELICIOUS RECIPE"
+       "Sherlock Holmes Stories in hindi",
+       "detective stories in hindi",
+       "hindi jasusi kahaniya",
+       "jasus raman",
+       "bedtime stories in hindi",
+       "hindi audiobook"
       ]
      },
      {
-      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
-      "channel": "Bangladeshi blogger Tripti",
-      "views": 325536,
-      "subs": 7750,
-      "ratio": 42.0,
-      "age_days": 1213,
-      "seconds": 1166,
+      "title": "Top Lady Detective reveals REAL cases of Extra Marital Affairs, Family Conspiracy & Corporate Frauds",
+      "channel": "WONE",
+      "views": 129478,
+      "subs": 59200,
+      "ratio": 2.2,
+      "age_days": 223,
+      "seconds": 4631,
       "tags": [
-       "kitchen tips",
-       "tips",
-       "tricks",
-       "15 Kitchen tips",
-       "kitchen hacks",
-       "amazing kitchen tips and tricks"
+       "richa jain kalra",
+       "podcast",
+       "wone social",
+       "detective",
+       "crime stories",
+       "crime cases"
       ]
      },
      {
-      "title": "রান্নাঘরের কাজ অনেকটাই সহজ করবে এই ১০টি কিচেন টিপস | 10 Amazing Kitchen Tips and Tricks in bengali",
-      "channel": "Rondhon Porichoy",
-      "views": 303206,
-      "subs": 1060000,
-      "ratio": 0.3,
-      "age_days": 2007,
-      "seconds": 404,
+      "title": "Cyanide Curry Serial Killer | Crime Stories in Hindi | The Crime Show E67🔥🔥",
+      "channel": "The Crime Show by Khooni Monday",
+      "views": 99943,
+      "subs": 540000,
+      "ratio": 0.2,
+      "age_days": 6,
+      "seconds": 682,
       "tags": [
-       "kitchen tips bangla",
-       "kitchen tips bengali",
-       "কিচেন টিপস বাংলা",
-       "সহজ কিচেন টিপস",
-       "rondhon porichoy"
+       "khooni monday",
+       "horror stories",
+       "the crime show km",
+       "crime stories",
+       "murder mystery",
+       "detective stories hindi"
       ]
      },
      {
-      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
-      "channel": "S Mukta's Lifestyle vlog",
-      "views": 219109,
-      "subs": 19500,
-      "ratio": 11.2,
-      "age_days": 89,
-      "seconds": 1004,
+      "title": "ज़हरीली मूर्ति का राज़ | बंद कमरे की मर्डर मिस्ट्री | #byomkeshbakshi | Hindi Detective Mystery",
+      "channel": "Jasoosi Kahani Audiobooks",
+      "views": 87200,
+      "subs": 594,
+      "ratio": 87.2,
+      "age_days": 38,
+      "seconds": 3603,
       "tags": []
      }
     ]
    }
   },
-  "tomato er khosha kivabe chharabo": {
+  "mystery story hindi": {
    "suggest": [
     {
-     "phrase": "tomato tok bengali recipe",
-     "score": 13.33
+     "phrase": "mystery story in hindi",
+     "score": 10.45
     },
     {
-     "phrase": "tomato tok recipe",
-     "score": 6.5
+     "phrase": "mysterious story in hindi",
+     "score": 5.87
     },
     {
-     "phrase": "kacha tomato recipe",
+     "phrase": "mystery in hindi",
+     "score": 2.38
+    },
+    {
+     "phrase": "mystery story in hindi real",
+     "score": 2.0
+    },
+    {
+     "phrase": "mystery story in hindi dhruv rathee",
+     "score": 1.83
+    },
+    {
+     "phrase": "mysterious story",
+     "score": 1.72
+    },
+    {
+     "phrase": "mystery story in hindi movie",
+     "score": 1.67
+    },
+    {
+     "phrase": "mystery story",
+     "score": 1.56
+    },
+    {
+     "phrase": "horror mystery story hindi",
+     "score": 1.25
+    },
+    {
+     "phrase": "mystery story in hindi short",
+     "score": 1.24
+    },
+    {
+     "phrase": "crime mystery story hindi",
+     "score": 1.2
+    },
+    {
+     "phrase": "mysteries in hindi",
+     "score": 1.13
+    },
+    {
+     "phrase": "mystery story audiobook hindi",
+     "score": 1.1
+    },
+    {
+     "phrase": "mystery story explained in hindi",
+     "score": 1.1
+    },
+    {
+     "phrase": "best mystery story in hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "mystery story in hindi for sleep",
+     "score": 1.0
+    },
+    {
+     "phrase": "hindi story kahani mystery",
+     "score": 1.0
+    },
+    {
+     "phrase": "plane 914 mystery hindi story",
+     "score": 1.0
+    },
+    {
+     "phrase": "world mystery story in hindi",
+     "score": 1.0
+    },
+    {
+     "phrase": "mystery story in hindi cartoon",
+     "score": 0.79
+    },
+    {
+     "phrase": "sleep mystery story hindi",
+     "score": 0.62
+    },
+    {
+     "phrase": "mystery story in hindi audio",
+     "score": 0.61
+    },
+    {
+     "phrase": "flight mystery story in hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "minecraft mystery story in hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "mystery story podcast hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "ai story hindi mystery",
+     "score": 0.33
+    },
+    {
+     "phrase": "roblox mystery story in hindi",
+     "score": 0.33
+    },
+    {
+     "phrase": "horror mystery story in hindi",
      "score": 0.25
-    }
-   ],
-   "outliers": {
-    "available": false,
-    "reason": "no search results returned"
-   }
-  },
-  "curry pata kivabe rakhbo": {
-   "suggest": [
+    },
     {
-     "phrase": "kari pata",
-     "score": 2.1
+     "phrase": "crime mystery story in hindi",
+     "score": 0.2
+    },
+    {
+     "phrase": "mysterious hindi",
+     "score": 0.17
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 314,
-    "share_shorts": 0.07,
-    "share_questions": 0.0,
-    "median_title_chars": 98,
+    "median_seconds": 1533,
+    "share_shorts": 0.0,
+    "share_questions": 0.13,
+    "median_title_chars": 71,
     "recurring_words": [
-     "recipe",
-     "curry",
-     "store",
-     "leaves",
-     "bengali"
+     "hindi",
+     "story",
+     "stories",
+     "crime",
+     "mystery",
+     "real",
+     "most",
+     "case"
     ],
-    "common_tags": [],
+    "common_tags": [
+     "crime stories",
+     "dhruv rathee",
+     "dhruv",
+     "rathee",
+     "dhruv rathee latest video",
+     "indian youtuber",
+     "khan sir",
+     "hindi"
+    ],
     "outliers": [
      {
-      "title": "চিকেন কষা রেসিপি বাঙালি স্টাইলে|chicken kosha recipe bangla|chicken kosha bengali style easy recipe",
-      "channel": "Cooking with Anusuya",
-      "views": 778809,
-      "subs": 3500,
-      "ratio": 222.5,
-      "age_days": 1446,
-      "seconds": 338,
+      "title": "34 Saal Baad Khula Sabse Bada Raaz | Hindi Crime Story ",
+      "channel": "Project X",
+      "views": 692667,
+      "subs": 2390,
+      "ratio": 289.8,
+      "age_days": 141,
+      "seconds": 1613,
       "tags": [
-       "চিকেন কষা রেসিপি বাঙালি স্টাইলে",
-       "chicken kosha recipe Bangla",
-       "chicken kosha Bengali style easy recipe",
-       "chicken kosha recipe cooking with Anusuya",
-       "chicken Kaushal recipe in Bengali",
-       "chicken recipe in Bengali in style"
+       "1992 Ki Sachchi Crime Story Jo 2026 Mein Hui Expose | 34 Saal Baad Khula Sabse Bada Raaz",
+       "Hindi crime Story",
+       "34 Saal Baad Khula Sabse Bada Raaz | Hindi Crime Story",
+       "crime petrol hindi",
+       "Hindi",
+       "crime petrol"
       ]
      },
      {
-      "title": "অনুষ্ঠান বাড়ির স্বাদে বাঁধাকপির তরকারি / Cabbage Dum Aloo / Bandhakopi Recipe / Cabbage Curry",
-      "channel": "MouTina's kitchen",
-      "views": 637527,
-      "subs": 14300,
-      "ratio": 44.6,
-      "age_days": 1494,
-      "seconds": 320,
+      "title": "Bhopal 1991 Terrifying Story| What Happened To The Wife| Fiction Thriller| The Urban Kahanikar",
+      "channel": "The Urban Kahanikar",
+      "views": 742370,
+      "subs": 7360,
+      "ratio": 100.9,
+      "age_days": 110,
+      "seconds": 2044,
       "tags": [
-       "Cabbage dum aloo",
-       "Cabbage sabji",
-       "Cabbage recipe",
-       "Cabbage curry recipe",
-       "Badhakopi recipe",
-       "Cabbage curry with potato"
+       "Stories",
+       "Bed Time stories",
+       "Audio Stories",
+       "Real Life Stories",
+       "Crazy Crime Stories",
+       "Crazy Horror Stories"
       ]
      },
      {
-      "title": "থোড় বাটা। Thor Bata / Recipe of Banana Stemi Thor Bharta/ নিরামিষ থোড় রান্না @sadhana Biswas-hg7iy",
-      "channel": "Sadhana Biswas",
-      "views": 1196279,
-      "subs": 101000,
-      "ratio": 11.8,
-      "age_days": 815,
-      "seconds": 484,
+      "title": "Duniya Ke 5 Sabse Darawne Unsolved Rahasya | Real Horror Stories in Hindi",
+      "channel": "@ZENVORA",
+      "views": 14688,
+      "subs": 484,
+      "ratio": 14.7,
+      "age_days": 1,
+      "seconds": 1166,
       "tags": [
-       "#shorts#",
-       "banana stem recipe",
-       "bengali recipe",
-       "ferari mon today episode",
-       "niramish recipe",
-       "sadhana biswas -hg7iy"
+       "unsolved mysteries in hindi, real life horror mysteries, duniya ke 5 sabse khaufnak rahasya, dyatlov pass incident hindi, kuldhara village mystery, ss ourang medan ghost ship, the watcher house mystery, flannan isles lighthouse mystery, horror documentary hindi, unsolved horror cases, mysterious events in history, scary true stories hindi, real ghost ship story, unexplained mysteries hindi, zenvora mysteries",
+       "​#UnsolvedMysteries",
+       "#HorrorMysteries",
+       "#RealHorrorStories",
+       "#Kuldhara"
       ]
      },
      {
-      "title": "এভাবে একবার এই নিরামিষ লাউঘন্ট রান্না করে খেয়ে দেখুন সাধারন লাউ ঘন্ট খেতে হবে অসাধারন | Lau Recipe",
-      "channel": "cook with sikha",
-      "views": 1169490,
-      "subs": 129000,
-      "ratio": 9.1,
-      "age_days": 1417,
-      "seconds": 259,
+      "title": "The Most Mysterious Disappearance Ever | Story No - 79",
+      "channel": "1 AM Show",
+      "views": 218365,
+      "subs": 38900,
+      "ratio": 5.6,
+      "age_days": 59,
+      "seconds": 2940,
       "tags": [
-       "lau recipe",
-       "lau diye chana dal",
-       "lau diye bori recipe",
-       "lau diye moong dal",
-       "lau chingri recipe bengali",
-       "lau recipe bengali"
+       "mystery",
+       "unsolved mystery",
+       "Story No - 79",
+       "true crime documentary",
+       "true story",
+       "story time"
       ]
      },
      {
-      "title": "নরমাল ফ্রিজে মাসের পর মাস ধরে তাজা ধনেপাতা সংরক্ষণ করার সহজ উপায়",
-      "channel": "Randhunir Rannabati",
-      "views": 2729,
-      "subs": 1110,
-      "ratio": 2.5,
-      "age_days": 1354,
-      "seconds": 319,
+      "title": "FINLAND’s MOST HORRIFIC MURD€R CASE | HINDI TRUECRIME DOCUMANTERY ",
+      "channel": "HINDI CRIME EXPOSE®",
+      "views": 137909,
+      "subs": 45900,
+      "ratio": 3.0,
+      "age_days": 57,
+      "seconds": 1757,
       "tags": [
-       "best way to store coriander fresh in fridge",
-       "how to store dhania leaves for long time",
-       "vegetable storing idea in fridge",
-       "store coriander leaves fresh for long time",
-       "how to make coriander fresh for long time",
-       "how to store fresh coriander in fridge"
-      ]
-     },
-     {
-      "title": "करी पत्ती/मीठी नीम को लंबे समय तक स्टोर करने का आसान तरीका || How to Store Curry Leaves/Meethi Neem",
-      "channel": "Cook with hema ",
-      "views": 136862,
-      "subs": 59600,
-      "ratio": 2.3,
-      "age_days": 2278,
-      "seconds": 314,
-      "tags": [
-       "meethi neem ko kaise store kare",
-       "kari patta ko kaise store karein",
-       "curry patte ko kaise store kare",
-       "how to store curry patta",
-       "how to store meethi neem",
-       "kari patte ko saal bhar ke liye surakshit kaise rakhen"
+       "hindi",
+       "crime",
+       "truecrime",
+       "horror",
+       "real story",
+       "podcast"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "থোড় বাটা। Thor Bata / Recipe of Banana Stemi Thor Bharta/ নিরামিষ থোড় রান্না @sadhana Biswas-hg7iy",
-      "channel": "Sadhana Biswas",
-      "views": 1196279,
-      "subs": 101000,
-      "ratio": 11.8,
-      "age_days": 815,
-      "seconds": 484,
+      "title": "India's GHOST Village | How 80,000 People Vanished in Kuldhara? | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "views": 17701561,
+      "subs": 33500000,
+      "ratio": 0.5,
+      "age_days": 202,
+      "seconds": 1409,
       "tags": [
-       "#shorts#",
-       "banana stem recipe",
-       "bengali recipe",
-       "ferari mon today episode",
-       "niramish recipe",
-       "sadhana biswas -hg7iy"
+       "Dhruv Rathee",
+       "Dhruv",
+       "Rathee",
+       "Dhruv Rathee latest video",
+       "indian youtuber",
+       "khan sir"
       ]
      },
      {
-      "title": "এভাবে একবার এই নিরামিষ লাউঘন্ট রান্না করে খেয়ে দেখুন সাধারন লাউ ঘন্ট খেতে হবে অসাধারন | Lau Recipe",
-      "channel": "cook with sikha",
-      "views": 1169490,
-      "subs": 129000,
-      "ratio": 9.1,
-      "age_days": 1417,
-      "seconds": 259,
+      "title": "World’s Most HAUNTED Doll | Real Story of Annabelle | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "views": 17666865,
+      "subs": 33500000,
+      "ratio": 0.5,
+      "age_days": 36,
+      "seconds": 1216,
       "tags": [
-       "lau recipe",
-       "lau diye chana dal",
-       "lau diye bori recipe",
-       "lau diye moong dal",
-       "lau chingri recipe bengali",
-       "lau recipe bengali"
+       "Dhruv Rathee",
+       "Dhruv",
+       "Rathee",
+       "Dhruv Rathee latest video",
+       "indian youtuber",
+       "khan sir"
       ]
      },
      {
-      "title": "কসা মাংসের স্বাদে দারুন টেস্টি পেঁপে আলুর তরকারি || Pepe Alu'r Torkari || Papaya /Papita Tasty Curry",
-      "channel": "Lipi's Kitchen",
-      "views": 1088197,
-      "subs": 922000,
-      "ratio": 1.2,
-      "age_days": 1569,
-      "seconds": 429,
+      "title": "*KOLHAPUR Sisters* Mysterious CASE 1990s- 4K",
+      "channel": "BADMASH icON",
+      "views": 1673476,
+      "subs": 4200000,
+      "ratio": 0.4,
+      "age_days": 239,
+      "seconds": 1812,
       "tags": [
-       "কসা মাংসের স্বাদে",
-       "পেঁপে আলুর তরকারি",
-       "পেঁপে আলুর ডালনা",
-       "পেঁপের রেসিপি",
-       "pepe alu'r torkari",
-       "pepe alur dalna"
+       "Documentary",
+       "In Hindi",
+       "India's biggest case",
+       "Mysterious case",
+       "Maharashtra",
+       "Kolahpur sisters case"
       ]
      },
      {
-      "title": "চিকেন কষা রেসিপি বাঙালি স্টাইলে|chicken kosha recipe bangla|chicken kosha bengali style easy recipe",
-      "channel": "Cooking with Anusuya",
-      "views": 778809,
-      "subs": 3500,
-      "ratio": 222.5,
-      "age_days": 1446,
-      "seconds": 338,
-      "tags": [
-       "চিকেন কষা রেসিপি বাঙালি স্টাইলে",
-       "chicken kosha recipe Bangla",
-       "chicken kosha Bengali style easy recipe",
-       "chicken kosha recipe cooking with Anusuya",
-       "chicken Kaushal recipe in Bengali",
-       "chicken recipe in Bengali in style"
-      ]
-     },
-     {
-      "title": "পুর ভরার ঝামেলা ছাড়াই কড়াইশুঁটির কচুরি সাথে নিরামিষ আলুর দম | koraishutir kachori recipe in bengali",
-      "channel": "Atanur Rannaghar",
-      "views": 685253,
-      "subs": 3970000,
+      "title": "WHO IS BTK? : A Real-Life Monster Story | Dennis Rader [4K]",
+      "channel": "BADMASH icON",
+      "views": 912856,
+      "subs": 4200000,
       "ratio": 0.2,
-      "age_days": 681,
-      "seconds": 705,
+      "age_days": 132,
+      "seconds": 2564,
       "tags": [
-       "koraishutir kochuri",
-       "koraishutir kochuri recipe",
-       "recipe of koraishutir kochuri",
-       "motorshutir kochuri",
-       "peas kochuri recipe",
-       "kochuri recipe"
+       "BTK",
+       "Who is BTK?",
+       "Dennis Rader",
+       "BTK Case",
+       "BTK Documentary",
+       "Mystery Documentary"
+      ]
+     },
+     {
+      "title": "Bhopal 1991 Terrifying Story| What Happened To The Wife| Fiction Thriller| The Urban Kahanikar",
+      "channel": "The Urban Kahanikar",
+      "views": 742370,
+      "subs": 7360,
+      "ratio": 100.9,
+      "age_days": 110,
+      "seconds": 2044,
+      "tags": [
+       "Stories",
+       "Bed Time stories",
+       "Audio Stories",
+       "Real Life Stories",
+       "Crazy Crime Stories",
+       "Crazy Horror Stories"
+      ]
+     }
+    ]
+   }
+  },
+  "kolkata mystery story": {
+   "suggest": [
+    {
+     "phrase": "kolkata museum",
+     "score": 14.5
+    },
+    {
+     "phrase": "kolkata new town",
+     "score": 8.5
+    },
+    {
+     "phrase": "indian museum kolkata",
+     "score": 0.83
+    },
+    {
+     "phrase": "kolkata gana",
+     "score": 0.5
+    },
+    {
+     "phrase": "kolkata building",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 1209,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 73,
+    "recurring_words": [
+     "kolkata",
+     "mystery",
+     "story",
+     "case",
+     "murder",
+     "house",
+     "horror",
+     "places"
+    ],
+    "common_tags": [
+     "kolkata"
+    ],
+    "outliers": [
+     {
+      "title": "Kolkata's House of Horrors: The Most Disturbing Real Story Ever Told | Robinson Street Case",
+      "channel": "Dark Bungalow By Zain Anwar",
+      "views": 774354,
+      "subs": 266000,
+      "ratio": 2.9,
+      "age_days": 752,
+      "seconds": 1643,
+      "tags": [
+       "case analysis",
+       "crime documentary",
+       "criminal psychology",
+       "detective stories",
+       "documentaries",
+       "indian true crime"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "মালিককে গিয়ে বল \"আসল খোকা\" এসেছে! | Kolkata Psycho K*iller | Sujoyneel",
+      "channel": "Sujoyneel",
+      "views": 1254934,
+      "subs": 940000,
+      "ratio": 1.3,
+      "age_days": 789,
+      "seconds": 813,
+      "tags": [
+       "Sujoyneel",
+       "Ultimad Motivation",
+       "Sujoynil",
+       "sujayneel",
+       "research",
+       "truth"
+      ]
+     },
+     {
+      "title": "The Horrifying Story of The Black Hole of Calcutta",
+      "channel": "Scary Interesting",
+      "views": 1074845,
+      "subs": 2080000,
+      "ratio": 0.5,
+      "age_days": 265,
+      "seconds": 1209,
+      "tags": []
+     },
+     {
+      "title": "Kurla Horror Story l Mystery of Mumbai office",
+      "channel": "Amaan parkar",
+      "views": 929717,
+      "subs": 1210000,
+      "ratio": 0.8,
+      "age_days": 578,
+      "seconds": 985,
+      "tags": [
+       "Kurla Horror Story",
+       "mumbai horror story",
+       "horror story",
+       "kurla horror places",
+       "haunted places in mumbai",
+       "haunted stories of mumbai"
+      ]
+     },
+     {
+      "title": "Kolkata's House of Horrors: The Most Disturbing Real Story Ever Told | Robinson Street Case",
+      "channel": "Dark Bungalow By Zain Anwar",
+      "views": 774354,
+      "subs": 266000,
+      "ratio": 2.9,
+      "age_days": 752,
+      "seconds": 1643,
+      "tags": [
+       "case analysis",
+       "crime documentary",
+       "criminal psychology",
+       "detective stories",
+       "documentaries",
+       "indian true crime"
+      ]
+     },
+     {
+      "title": "Kolkata SHAKCHUNI Horror Story | Amaan Parkar ",
+      "channel": "Amaan parkar",
+      "views": 465831,
+      "subs": 1210000,
+      "ratio": 0.4,
+      "age_days": 9,
+      "seconds": 1021,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "locked room mystery hindi": {
+   "suggest": [
+    {
+     "phrase": "locked movie",
+     "score": 8.0
+    },
+    {
+     "phrase": "mysterious story in hindi",
+     "score": 4.67
+    },
+    {
+     "phrase": "mystery case movie",
+     "score": 3.5
+    },
+    {
+     "phrase": "rahasya book in hindi",
+     "score": 3.5
+    },
+    {
+     "phrase": "mysterious movie explained in hindi",
+     "score": 1.0
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 787,
+    "share_shorts": 0.07,
+    "share_questions": 0.13,
+    "median_title_chars": 87,
+    "recurring_words": [
+     "room",
+     "locked",
+     "mystery",
+     "hindi",
+     "crime",
+     "murder",
+     "story",
+     "full",
+     "episode",
+     "thriller"
+    ],
+    "common_tags": [
+     "crime patrol",
+     "crime patrol full episode",
+     "crime patrol new episode",
+     "crime patrol hindi",
+     "cid full episode",
+     "abhijeet",
+     "locked room murder"
+    ],
+    "outliers": [
+     {
+      "title": "Locked Room Crime का Impossible Mystery | Crime Patrol 2.0 #क्राइमपेट्रोल | Full Episode 4K #missing",
+      "channel": "Crime TV India",
+      "views": 171736,
+      "subs": 4410,
+      "ratio": 38.9,
+      "age_days": 99,
+      "seconds": 4749,
+      "tags": [
+       "crime patrol 2.0",
+       "crime patrol",
+       "crime patrol full episode",
+       "crime patrol 2.0 full episode",
+       "crime patrol new episode",
+       "crime patrol hindi"
+      ]
+     },
+     {
+      "title": "Locked Room Crime का Impossible Mystery | Best Of Crime Patrol 2026 | Crime Ka World | 4K",
+      "channel": "Crime Ka World",
+      "views": 366651,
+      "subs": 11300,
+      "ratio": 32.4,
+      "age_days": 108,
+      "seconds": 3861,
+      "tags": [
+       "Crime Patrol",
+       "Crime Patrol Full Episode",
+       "Crime Patrol Latest Episode",
+       "Crime Patrol New Episode",
+       "Crime Patrol Hindi",
+       "Crime Story"
+      ]
+     },
+     {
+      "title": "The Hollow Man (English Audiobook | Locked-Room Mystery Classic)",
+      "channel": "Harry Pender",
+      "views": 13331,
+      "subs": 1230,
+      "ratio": 10.8,
+      "age_days": 456,
+      "seconds": 36682,
+      "tags": []
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Locked Room Crime का Impossible Mystery | Best Of Crime Patrol 2026 | Crime Ka World | 4K",
+      "channel": "Crime Ka World",
+      "views": 366651,
+      "subs": 11300,
+      "ratio": 32.4,
+      "age_days": 108,
+      "seconds": 3861,
+      "tags": [
+       "Crime Patrol",
+       "Crime Patrol Full Episode",
+       "Crime Patrol Latest Episode",
+       "Crime Patrol New Episode",
+       "Crime Patrol Hindi",
+       "Crime Story"
+      ]
+     },
+     {
+      "title": "एक Panic Room में कैसे Trap हुए Officer Abhijeet? | CID | Full Episode",
+      "channel": "SET India",
+      "views": 265486,
+      "subs": 191000000,
+      "ratio": 0.0,
+      "age_days": 720,
+      "seconds": 2623,
+      "tags": [
+       "cid abhijeet",
+       "abhijeet",
+       "tarika",
+       "abhijeet and tarika fight",
+       "cid full episode",
+       "cid new episodes"
+      ]
+     },
+     {
+      "title": "Locked Room Crime का Impossible Mystery | Crime Patrol 2.0 #क्राइमपेट्रोल | Full Episode 4K #missing",
+      "channel": "Crime TV India",
+      "views": 171736,
+      "subs": 4410,
+      "ratio": 38.9,
+      "age_days": 99,
+      "seconds": 4749,
+      "tags": [
+       "crime patrol 2.0",
+       "crime patrol",
+       "crime patrol full episode",
+       "crime patrol 2.0 full episode",
+       "crime patrol new episode",
+       "crime patrol hindi"
+      ]
+     },
+     {
+      "title": "Best locked room mystery ever | The mystery of the yellow room Part 01 | audiobook neelima",
+      "channel": "audio book hindi by neelima",
+      "views": 21144,
+      "subs": 47800,
+      "ratio": 0.4,
+      "age_days": 488,
+      "seconds": 3513,
+      "tags": [
+       "audio book hindi by neelima",
+       "ऑडियो बुक्स इन हिंदी",
+       "हिंदी ऑडियोबुक्स",
+       "world famous kahaniyan in hindi",
+       "best hindi audiobooks",
+       "bedtime stories"
+      ]
+     },
+     {
+      "title": "Locked Room Mystery को कैसे Solve करेगी CID? | CID | Full Episode 1177 | 14 Oct 2026",
+      "channel": "Sony PAL",
+      "views": 20021,
+      "subs": 47400000,
+      "ratio": 0.0,
+      "age_days": 73,
+      "seconds": 2726,
+      "tags": [
+       "CID",
+       "CID Full Episode",
+       "CID Case",
+       "ACP Pradyuman",
+       "Daya",
+       "Abhijeet"
+      ]
+     }
+    ]
+   }
+  },
+  "bengali detective story hindi": {
+   "suggest": [
+    {
+     "phrase": "bengali detective audio story",
+     "score": 17.0
+    },
+    {
+     "phrase": "detective story in hindi",
+     "score": 2.0
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 4284,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 89,
+    "recurring_words": [
+     "story",
+     "detective",
+     "audio",
+     "bengali",
+     "thriller",
+     "suspense",
+     "byomkesh",
+     "bakshi",
+     "crime",
+     "mystery"
+    ],
+    "common_tags": [
+     "bengali audio story",
+     "detective story",
+     "goyenda golpo",
+     "detective story in bengali",
+     "kahon",
+     "sunday suspense",
+     "goyenda golpo new",
+     "new bengali audio story"
+    ],
+    "outliers": [
+     {
+      "title": " Byomkesh Bakshi - Purane Khajane Ka Rahasya | Detective Story | Byomkesh Bakshi | ",
+      "channel": "Rj Facts",
+      "views": 90335,
+      "subs": 4280,
+      "ratio": 21.1,
+      "age_days": 474,
+      "seconds": 3161,
+      "tags": [
+       "sherlok holmes",
+       "byomkesh bakshi",
+       "byomkesh bakshi jasoosi kahani",
+       "byomkesh bakshi hindi",
+       "sherlok holmes hindi",
+       "murder mystery"
+      ]
+     },
+     {
+      "title": "Prothom Khuner Pandulipi | Bengali Audio Story | Murder Mystery | Goyenda Golpo | Thriller Night",
+      "channel": "Thriller Night",
+      "views": 36497,
+      "subs": 2590,
+      "ratio": 14.1,
+      "age_days": 6,
+      "seconds": 6696,
+      "tags": [
+       "byomkesh bakshi",
+       "bengali audiostory",
+       "bengali detective audiostory",
+       "goyenda golpo",
+       "detective story in bengali",
+       "detective story"
+      ]
+     },
+     {
+      "title": "Byomkesh Bakshi | শিবাঙ্গী হত্যা রহস্য | Detective Audio Story | Bengali Audio Story",
+      "channel": "Rahasyer Asor",
+      "views": 25615,
+      "subs": 2900,
+      "ratio": 8.8,
+      "age_days": 3,
+      "seconds": 3440,
+      "tags": [
+       "bengali audio story",
+       "bengali detective audio story",
+       "goyenda golpo",
+       "detective story in bengali",
+       "audio story",
+       "detective golpo"
+      ]
+     },
+     {
+      "title": "Byomkesh Bakshi - Banhi Patanga | Indian Detective Story in Hindi | Raat Raja",
+      "channel": "Raat Raja",
+      "views": 29193,
+      "subs": 8440,
+      "ratio": 3.5,
+      "age_days": 506,
+      "seconds": 3124,
+      "tags": [
+       "Raat Raja",
+       "detective story in hindi",
+       "detective audio novel in hindi",
+       "podcast hindi",
+       "podcast hindi horror story",
+       "audio story"
+      ]
+     },
+     {
+      "title": "DU NUMBER CHAABI | Colonel detective story | Thriller/Suspense Story | 3D Audio/Binaural |",
+      "channel": "Thriller Station",
+      "views": 614442,
+      "subs": 222000,
+      "ratio": 2.8,
+      "age_days": 796,
+      "seconds": 9714,
+      "tags": [
+       "du number chaabi",
+       "olokkhir goyna",
+       "raybarir pratima rahasya",
+       "pretatma o bhaluk rahasya",
+       "mannequin rahasya",
+       "rajbarir chitra rahasya"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "DU NUMBER CHAABI | Colonel detective story | Thriller/Suspense Story | 3D Audio/Binaural |",
+      "channel": "Thriller Station",
+      "views": 614442,
+      "subs": 222000,
+      "ratio": 2.8,
+      "age_days": 796,
+      "seconds": 9714,
+      "tags": [
+       "du number chaabi",
+       "olokkhir goyna",
+       "raybarir pratima rahasya",
+       "pretatma o bhaluk rahasya",
+       "mannequin rahasya",
+       "rajbarir chitra rahasya"
+      ]
+     },
+     {
+      "title": "Neel Mrityu Ujagar | Somaja Das | Crime Thriller | Detective | Bengali Audio Story | Kahon",
+      "channel": "Kahon",
+      "views": 292074,
+      "subs": 227000,
+      "ratio": 1.3,
+      "age_days": 98,
+      "seconds": 4916,
+      "tags": [
+       "bengali audio story",
+       "kahon",
+       "Detective Story",
+       "Sunday Suspense",
+       "Goyenda Golpo New",
+       "New Bengali audio Story"
+      ]
+     },
+     {
+      "title": "Psyche | Siddhartha Pal | Psychological Thriller | Bengali Audio Story | Kahon",
+      "channel": "Kahon",
+      "views": 287801,
+      "subs": 227000,
+      "ratio": 1.3,
+      "age_days": 84,
+      "seconds": 7654,
+      "tags": [
+       "bengali audio story",
+       "kahon",
+       "Detective Story",
+       "Sunday Suspense",
+       "Goyenda Golpo New",
+       "New Bengali audio Story"
+      ]
+     },
+     {
+      "title": "Stories By Rabindranath Tagore | Full Episode 6 | Detective | Mystery, Suspicion & Comedy",
+      "channel": "EPIC TV",
+      "views": 258302,
+      "subs": 1730000,
+      "ratio": 0.1,
+      "age_days": 225,
+      "seconds": 2651,
+      "tags": [
+       "epic tv",
+       "the epic channel",
+       "stories by rabindranath tagore",
+       "detective",
+       "episode 6",
+       "detective story by tagore"
+      ]
+     },
+     {
+      "title": "Happy Ending | RJ Arnab | Psychological Thriller | Mystery | Suspense | Bengali Audio Story | Kahon",
+      "channel": "Kahon",
+      "views": 215556,
+      "subs": 227000,
+      "ratio": 0.9,
+      "age_days": 7,
+      "seconds": 5777,
+      "tags": [
+       "bengali audio story",
+       "kahon",
+       "Detective Story",
+       "Sunday Suspense",
+       "Goyenda Golpo New",
+       "New Bengali audio Story"
       ]
      }
     ]
