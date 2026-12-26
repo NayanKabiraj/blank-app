@@ -1,1231 +1,964 @@
 {
- "generated": "2026-12-26T12:10:59+00:00",
+ "generated": "2026-12-26T12:14:25+00:00",
  "queries": {
-  "tomato ka chilka kaise utare": {
+  "narkel naru recipe bangla": {
    "suggest": [
     {
-     "phrase": "tamatar ka chilka kaise utare",
-     "score": 20.0
+     "phrase": "narkel naru recipe",
+     "score": 19.33
     },
     {
-     "phrase": "tamatar ka chilka kaise nikale",
-     "score": 8.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 134,
-    "share_shorts": 0.13,
-    "share_questions": 0.0,
-    "median_title_chars": 86,
-    "recurring_words": [
-     "tomato",
-     "peel",
-     "chilka",
-     "tomatoes",
-     "tamatar",
-     "tarika",
-     "utarne",
-     "remove",
-     "skin",
-     "asan"
-    ],
-    "common_tags": [
-     "tomato ka chilka utarne ka asan tarik",
-     "how to peel tomatoes"
-    ],
-    "outliers": [
-     {
-      "title": "How To Remove Tomato Skin in 30 Seconds | 30 सेकेंड में टमाटर का छिलका हटाने का आसान तरीका",
-      "channel": "Mehrotra's Kitchen",
-      "views": 17327,
-      "subs": 1000,
-      "ratio": 17.3,
-      "age_days": 2935,
-      "seconds": 134,
-      "tags": [
-       "How To Remove Tomato Skin in 30 Seconds"
-      ]
-     },
-     {
-      "title": "How to peel tomato cover just in 2 mint||tomatoes ka chilka utarne ka sb se asan tarkia",
-      "channel": "Healthy Food",
-      "views": 6607,
-      "subs": 1070,
-      "ratio": 6.2,
-      "age_days": 2064,
-      "seconds": 92,
-      "tags": [
-       "Cheap kitchen recipes",
-       "cheap kitchen recipe",
-       "kitchen special",
-       "easy recipes",
-       "Tomato ka chilka utarne ka asan tarik",
-       "how to remove tomato cover"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "How To Remove Tomato Skin in 30 Seconds | 30 सेकेंड में टमाटर का छिलका हटाने का आसान तरीका",
-      "channel": "Mehrotra's Kitchen",
-      "views": 17327,
-      "subs": 1000,
-      "ratio": 17.3,
-      "age_days": 2935,
-      "seconds": 134,
-      "tags": [
-       "How To Remove Tomato Skin in 30 Seconds"
-      ]
-     },
-     {
-      "title": "टमाटर का छिलका उतारने का आसान तरीका । Tamatar Ka Chilka Utarne Ka Asan Tarika ।",
-      "channel": "Boldsky",
-      "views": 8426,
-      "subs": 7210000,
-      "ratio": 0.0,
-      "age_days": 1471,
-      "seconds": 127,
-      "tags": [
-       "kaise utarte hai tamatar ka chilka",
-       "tamartar ka chika baraf ke dal kar utara",
-       "tamatar ka chilka",
-       "tamatar ka chilka in english",
-       "tamatar ka chilka in hindi",
-       "tamatar ka chilka kaise nikale"
-      ]
-     },
-     {
-      "title": "Tomato Peel Good Or Bad: टमाटर का छिलका खाने से पेट में जमा हो जाता है, Expert Advice|Boldsky",
-      "channel": "Boldsky",
-      "views": 7885,
-      "subs": 7210000,
-      "ratio": 0.0,
-      "age_days": 931,
-      "seconds": 123,
-      "tags": [
-       "tamatar chilkar khana chahiye ya nahi",
-       "tamatar ka chilka khane se kya hota hai",
-       "tomato peel eating benefits",
-       "tomato peel good or bad",
-       "tomato skin eating benefits",
-       "tomato skin eating side effects"
-      ]
-     },
-     {
-      "title": "How to peel tomato cover just in 2 mint||tomatoes ka chilka utarne ka sb se asan tarkia",
-      "channel": "Healthy Food",
-      "views": 6607,
-      "subs": 1070,
-      "ratio": 6.2,
-      "age_days": 2064,
-      "seconds": 92,
-      "tags": [
-       "Cheap kitchen recipes",
-       "cheap kitchen recipe",
-       "kitchen special",
-       "easy recipes",
-       "Tomato ka chilka utarne ka asan tarik",
-       "how to remove tomato cover"
-      ]
-     },
-     {
-      "title": "How to Peel tomato skin | टमाटर का छिलका आसानी से कैसे उतारें | A MINUTE RECIPES",
-      "channel": "Sheeba Chef",
-      "views": 6096,
-      "subs": 22900,
-      "ratio": 0.3,
-      "age_days": 2928,
-      "seconds": 60,
-      "tags": [
-       "how to peel tomato skin easily",
-       "how to peel tomato skin fast",
-       "how to peel tomato skins off",
-       "how to peel tomato skins",
-       "NISHA MADHULIKA",
-       "tomato"
-      ]
-     }
-    ]
-   }
-  },
-  "chawal kachcha reh jaye to kya kare": {
-   "suggest": [
-    {
-     "phrase": "chawal chipak jaye to kya kare",
-     "score": 15.67
+     "phrase": "narkeler naru recipe",
+     "score": 9.08
     },
     {
-     "phrase": "chawal agar kacha reh jaye to kya karen",
-     "score": 13.95
-    },
-    {
-     "phrase": "chawal kaccha reh jaye to kya kare",
+     "phrase": "narkel naru recipe bengali",
      "score": 7.0
-    },
-    {
-     "phrase": "chawal me ghun ho jaye to kya kare",
-     "score": 3.58
-    },
-    {
-     "phrase": "chawal kache reh jaye to kya kare",
-     "score": 2.75
-    },
-    {
-     "phrase": "chawal jal jaye to kya kare",
-     "score": 1.17
-    },
-    {
-     "phrase": "chawal gila ho jaye to kya kare",
-     "score": 0.5
-    },
-    {
-     "phrase": "chawal naram ho jaye to kya kare",
-     "score": 0.33
-    },
-    {
-     "phrase": "chawal kharab hone se kaise bachaye",
-     "score": 0.33
-    },
-    {
-     "phrase": "chawal me namak kam ho jaye to kya kare",
-     "score": 0.25
-    },
-    {
-     "phrase": "chawal khane ke nuksan",
-     "score": 0.25
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 383,
+    "median_seconds": 351,
     "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 98,
+    "share_questions": 0.0,
+    "median_title_chars": 90,
     "recurring_words": [
-     "rice",
-     "chawal",
+     "naru",
+     "narkel",
      "recipe",
-     "perfect",
-     "food",
-     "kheer"
+     "bengali",
+     "coconut",
+     "diye"
     ],
     "common_tags": [
-     "baba food rrc",
-     "chef rizwan",
-     "chawal ki kheer"
+     "narkel naru recipe",
+     "narkel naru",
+     "gur diye narkel naru",
+     "gurer naru",
+     "easy naru recipe",
+     "narkel naru recipe bangla",
+     "coconut naru",
+     "naru recipe"
     ],
     "outliers": [
      {
-      "title": "न देखा होगा न बनाया होगा बचे हुए चावल का इतना Tasty नाश्ता कि सब खाते ही जाएं Leftover rice nashta",
-      "channel": "Kitchen Magic by Vanisha",
-      "views": 2472957,
-      "subs": 748000,
-      "ratio": 3.3,
-      "age_days": 1256,
-      "seconds": 208,
+      "title": "চিনির নারকেল নাড়ু | Chinir Narkel Naru | Bengali Style Coconut Laddo | Sweet Coconut Balls",
+      "channel": "Simple and Sizzling Recipes",
+      "views": 4346630,
+      "subs": 855000,
+      "ratio": 5.1,
+      "age_days": 3352,
+      "seconds": 216,
       "tags": [
-       "breakfast recipe",
-       "breakfast recipes",
-       "chawal ke aate ka nashta",
-       "chawal ke aate ka nasta",
-       "easy breakfast recipe",
-       "easy breakfast recipes"
-      ]
-     },
-     {
-      "title": "agar aapkay chawal kachay reh jain to yeh asan tip kar lain aapkay chawal naram ho jain ge |",
-      "channel": "JOLLY AZEEM",
-      "views": 99436,
-      "subs": 34000,
-      "ratio": 2.9,
-      "age_days": 1458,
-      "seconds": 140,
-      "tags": [
-       "meethay chawal kachat reh jain isko thek karnay ka triqa",
-       "kachay gurr walay chawal sahi karnay ka asan triqa",
-       "kachay kharab chawal thek karnay ka asan triqa",
-       "kachay chawal thek karnay ka asan hal in urdu/hindi by jolly azeem",
-       "agar chawal hard aor kachay reh jain to is kay liye konsa triqa ikhtiar karain",
-       "kachay chawal thek karnay ka asan triqa in urdu/hindi by jolly azeem"
-      ]
-     },
-     {
-      "title": "चॉवल के पापड़ टूटते फटते या चटक जाते है तो जानिए कारण और उपाय/चावल के पापड़ कैसे बनाए/पापड़ रेसिपी",
-      "channel": "ANYBODY CAN COOK WITH ARCHNA",
-      "views": 460088,
-      "subs": 192000,
-      "ratio": 2.4,
-      "age_days": 1065,
-      "seconds": 298,
-      "tags": [
-       "चॉवल के पापड़ टूटते फटते या चटक जाते है तो जानिए कारण और उपाय",
-       "चावल के पापड़ कैसे बनाए",
-       "पापड़ रेसिपी",
-       "चावल के पापड़",
-       "चावल के पापड़ टूटते है तो क्या करें",
-       "पापड़ फटते क्यों है"
+       "bengali cooking channel",
+       "chinir narkel naru",
+       "simple and sizzling",
+       "sada narkel naru",
+       "coconut ladoo recipe",
+       "coconut laddu recipe"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "न भिगाना, न उबालना - बस १ कप कच्चे चावल से जब हलवाई जैसी यह रेसिपी घर में बनाएंगे, सभी फेन हो जाएंगे",
-      "channel": "Papa Mummy Kitchen - Specials",
-      "views": 8772758,
-      "subs": 5510000,
-      "ratio": 1.6,
-      "age_days": 1206,
-      "seconds": 653,
+      "title": "চিনির নারকেল নাড়ু | Chinir Narkel Naru | Bengali Style Coconut Laddo | Sweet Coconut Balls",
+      "channel": "Simple and Sizzling Recipes",
+      "views": 4346630,
+      "subs": 855000,
+      "ratio": 5.1,
+      "age_days": 3352,
+      "seconds": 216,
       "tags": [
-       "papa mummy kitchen",
-       "papa mummy kitchen recipes",
-       "recipes",
-       "Indian recipes",
-       "Indian food",
-       "papa mummy kitchen hindi"
+       "bengali cooking channel",
+       "chinir narkel naru",
+       "simple and sizzling",
+       "sada narkel naru",
+       "coconut ladoo recipe",
+       "coconut laddu recipe"
       ]
      },
      {
-      "title": "How to Cook Rice खिले खिले चावल बनाने के सबसे आसान पर्फेक्ट ३ तरीके बिना चिपके Perfect Rice - Rice",
-      "channel": "CookwithParul",
-      "views": 2696600,
-      "subs": 11000000,
-      "ratio": 0.2,
-      "age_days": 2602,
-      "seconds": 747,
+      "title": "নারকেলের নাড়ু ( গুড়ের নারকেল নাড়ুর টিপসসহ পারফেক্ট রেসিপি ) ॥ Narkel Naru Recipe ॥ Gur Diye Naru",
+      "channel": "Mukti's Cooking World",
+      "views": 3029148,
+      "subs": 2450000,
+      "ratio": 1.2,
+      "age_days": 1546,
+      "seconds": 320,
       "tags": [
-       "खिले खिले चावल कैसे बनाये",
-       "How to cook rice perfectly",
-       "Useful Tips To Make Perfect White Rice",
-       "कुकर में खिले खिले चावल बनाने के बेस्ट टिप्स",
-       "Best Tips for Cooking Rice in Cooker",
-       "परफेक्ट खिले खिले चावल बनाये आसानी"
+       "Narkel Naru Recipe",
+       "Gur Diye Narkel Naru",
+       "narkel naru",
+       "easy naru recipe",
+       "narkel naru recipe bangla",
+       "coconut naru"
       ]
      },
      {
-      "title": "न देखा होगा न बनाया होगा बचे हुए चावल का इतना Tasty नाश्ता कि सब खाते ही जाएं Leftover rice nashta",
-      "channel": "Kitchen Magic by Vanisha",
-      "views": 2472957,
-      "subs": 748000,
-      "ratio": 3.3,
-      "age_days": 1256,
-      "seconds": 208,
-      "tags": [
-       "breakfast recipe",
-       "breakfast recipes",
-       "chawal ke aate ka nashta",
-       "chawal ke aate ka nasta",
-       "easy breakfast recipe",
-       "easy breakfast recipes"
-      ]
-     },
-     {
-      "title": "Chawal ki Pinni | Chawal ke Ladoo Recipe | Rice Flour Laddu | Atta ke Ladoo Recipe | BaBa Food RRC",
-      "channel": "BaBa Food RRC",
-      "views": 1649874,
-      "subs": 5360000,
-      "ratio": 0.3,
-      "age_days": 2205,
-      "seconds": 511,
-      "tags": [
-       "Chawal ki Pinni",
-       "baba food rrc",
-       "Chef Rizwan",
-       "Chawal ke Ladoo Recipe",
-       "Rice Flour Laddu",
-       "Grandma's Style"
-      ]
-     },
-     {
-      "title": "Raat Ke Chawal Se Subha Ka Tasty Nashta Aise Banaye | Crispy Rice Vada | Chawal Ke Medu Vade",
-      "channel": "Street Food Zaika",
-      "views": 1264092,
-      "subs": 1930000,
+      "title": "নারকেল নাড়ু রেসিপি লক্ষী পুজো স্পেশাল | Narkel naru recipe in Bengali | Atanur rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 2699237,
+      "subs": 3970000,
       "ratio": 0.7,
-      "age_days": 1458,
-      "seconds": 850,
+      "age_days": 1157,
+      "seconds": 353,
       "tags": [
-       "Chawal Ke Medu Vade",
-       "Crispy Rice Vada",
-       "Chawal Ke Vade Kaise Banate Hai",
-       "Chawal Ke Vade Banane Ka Tarika",
-       "Crispy Rice Vada Kaise Banate Hai",
-       "Crispy Rice Vada Banane Ka Tarika"
+       "narkel naru recipe",
+       "gur diye narkel naru",
+       "narkel naru",
+       "easy naru recipe",
+       "narkel naru recipe bangla",
+       "coconut naru"
       ]
+     },
+     {
+      "title": "চিনির নারকেল নাড়ু|সহজ ভাবে পারফেক্ট সাদা ধবধবে নারকেল নাড়ু|Narkel naru|Bengali Style Coconut Laddu",
+      "channel": "Tanhir Paakshala",
+      "views": 1903151,
+      "subs": 2170000,
+      "ratio": 0.9,
+      "age_days": 2269,
+      "seconds": 433,
+      "tags": []
+     },
+     {
+      "title": "নারকেল নাড়ু|পারফেক্ট ভাবে বানিয়ে ফেলুন গুড়ের নারকেল নাড়ু|Gurer narkol naru  Special Bengali recipe",
+      "channel": "Tanhir Paakshala",
+      "views": 1028131,
+      "subs": 2170000,
+      "ratio": 0.5,
+      "age_days": 2264,
+      "seconds": 361,
+      "tags": []
      }
     ]
    }
   },
-  "kadi patta kaise store kare": {
+  "gurer narkel naru": {
    "suggest": [
     {
-     "phrase": "kadi patta ko store karne ka tarika",
-     "score": 5.14
+     "phrase": "how to make gurer narkel naru",
+     "score": 4.0
     },
     {
-     "phrase": "kari patta kaise store kare",
-     "score": 4.25
+     "phrase": "gurer narkel naru recipe",
+     "score": 2.0
     },
     {
-     "phrase": "kadi patta kaise store karen fridge mein",
-     "score": 3.33
+     "phrase": "gurer chini diye narkel naru",
+     "score": 2.0
     },
     {
-     "phrase": "bina fridge ke kadi patta kaise store kare",
-     "score": 3.0
+     "phrase": "narkel naru recipe",
+     "score": 1.88
     },
     {
-     "phrase": "kadi patta ko lambe samay tak kaise store kare",
-     "score": 3.0
+     "phrase": "gurer narkel naru recipe bengali",
+     "score": 1.83
     },
     {
-     "phrase": "kadi patta kaise store karen",
+     "phrase": "gurer narkel naru recipe atanur rannaghar",
+     "score": 1.58
+    },
+    {
+     "phrase": "khejur gurer narkel naru",
+     "score": 1.1
+    },
+    {
+     "phrase": "gurer narkel er naru",
      "score": 1.0
     },
     {
-     "phrase": "kadi patta ko kaise store kare",
-     "score": 0.25
+     "phrase": "nolen gurer narkel naru",
+     "score": 1.0
     },
     {
-     "phrase": "kadi patta ko sukha kar kaise store karen",
+     "phrase": "patali gurer narkel naru",
+     "score": 1.0
+    },
+    {
+     "phrase": "nolen gurer narkel naru recipe",
+     "score": 0.75
+    },
+    {
+     "phrase": "akher gurer narkel naru",
+     "score": 0.61
+    },
+    {
+     "phrase": "narkel pitha recipe",
+     "score": 0.5
+    },
+    {
+     "phrase": "gurer narkel naru গুড়ের নারকেল নাড়ু coconut laddu jaggery laddu",
      "score": 0.2
     },
     {
-     "phrase": "kadi patta ko jyada din ke liye store kaise karen",
-     "score": 0.17
+     "phrase": "narkeler naru recipe",
+     "score": 0.2
+    },
+    {
+     "phrase": "veli gurer narkel naru recipe",
+     "score": 0.2
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 207,
-    "share_shorts": 0.0,
-    "share_questions": 0.13,
-    "median_title_chars": 96,
-    "recurring_words": [
-     "store",
-     "curry",
-     "leaves",
-     "patta",
-     "long",
-     "kitchen",
-     "time",
-     "kadi",
-     "tips"
-    ],
-    "common_tags": [
-     "curry leaves",
-     "how to store curry leaves",
-     "how to store kadi patta",
-     "how to store curry leaves for long time",
-     "kadi patta"
-    ],
-    "outliers": [
-     {
-      "title": "करी पत्ता 6 महीने तक फ्रेश कैसे रखें 😱 | Curry Leaves Storage Secret | Kitchen Hack | VN - 98",
-      "channel": "Jabalpur Zaika Junction ",
-      "views": 22658,
-      "subs": 504,
-      "ratio": 22.7,
-      "age_days": 234,
-      "seconds": 258,
-      "tags": [
-       "curry leaves storage secret",
-       "secret to store curry leaves",
-       "secret to store curry leaves fresh",
-       "secret to store curry leaves for one month",
-       "curry leaves storage",
-       "curry leaves storage idea"
-      ]
-     },
-     {
-      "title": "Kadi patta store karke rakhne ki asaan vidhi-कढी पत्ता store करने का आसान तरीका-curry leaves storage",
-      "channel": "Taste it",
-      "views": 14648,
-      "subs": 1690,
-      "ratio": 8.7,
-      "age_days": 2795,
-      "seconds": 563,
-      "tags": [
-       "nisha madhulika",
-       "kabita's kitchen",
-       "cookingshooking hindi",
-       "curry patta storage",
-       "curry patta preservation",
-       "कढी पत्ता स्टोर करने की विधि"
-      ]
-     },
-     {
-      "title": "How to store curry leaves for long time/how to save kadi patta/how to freeze and dry curry leaves",
-      "channel": "Nupur's Indian Kitchen",
-      "views": 103274,
-      "subs": 18600,
-      "ratio": 5.6,
-      "age_days": 2016,
-      "seconds": 185,
-      "tags": [
-       "How to store curry leaves for long time",
-       "how to save kadi patta",
-       "tips to store fresh curry leaves",
-       "how to dry curry leaves in microwave",
-       "preserve fresh curry leaves",
-       "what is the best way to store curry leaves"
-      ]
-     },
-     {
-      "title": "कैसे करें करी पत्ते को महीनों तक स्टोर ? FlavourSpoon Official",
-      "channel": "FlavourSpoon Official ",
-      "views": 5758,
-      "subs": 1460,
-      "ratio": 3.9,
-      "age_days": 547,
-      "seconds": 224,
-      "tags": []
-     },
-     {
-      "title": "करी पत्ती/मीठी नीम को लंबे समय तक स्टोर करने का आसान तरीका || How to Store Curry Leaves/Meethi Neem",
-      "channel": "Cook with hema ",
-      "views": 136869,
-      "subs": 59600,
-      "ratio": 2.3,
-      "age_days": 2278,
-      "seconds": 314,
-      "tags": [
-       "meethi neem ko kaise store kare",
-       "kari patta ko kaise store karein",
-       "curry patte ko kaise store kare",
-       "how to store curry patta",
-       "how to store meethi neem",
-       "kari patte ko saal bhar ke liye surakshit kaise rakhen"
-      ]
-     },
-     {
-      "title": "करी पत्ते को महीनो तक हरा और ताजा रखने का अनोखा तरीका/how to store curry leaves fresh for 1 month",
-      "channel": "Easy Recipes with Priya (ccc by priya)",
-      "views": 527135,
-      "subs": 257000,
-      "ratio": 2.1,
-      "age_days": 2940,
-      "seconds": 493,
-      "tags": [
-       "priya",
-       "Curry Leaves",
-       "how to store curry leaves\\\\/kadi patta fresh",
-       "curry leaves",
-       "how to store kadi patta",
-       "kadi patta"
-      ]
-     },
-     {
-      "title": "कढ़ी पत्ता कैसे स्टोर करे सिर्फ़ पांच मिनट में |Tip Of The Day| Kitchen Tips And Tricks by NS3 Tips ",
-      "channel": "NS3 TiPs & LiFeStYlE",
-      "views": 3683,
-      "subs": 1770,
-      "ratio": 2.1,
-      "age_days": 1975,
-      "seconds": 196,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "करी पत्ते को महीनो तक हरा और ताजा रखने का अनोखा तरीका/how to store curry leaves fresh for 1 month",
-      "channel": "Easy Recipes with Priya (ccc by priya)",
-      "views": 527135,
-      "subs": 257000,
-      "ratio": 2.1,
-      "age_days": 2940,
-      "seconds": 493,
-      "tags": [
-       "priya",
-       "Curry Leaves",
-       "how to store curry leaves\\\\/kadi patta fresh",
-       "curry leaves",
-       "how to store kadi patta",
-       "kadi patta"
-      ]
-     },
-     {
-      "title": "करी पत्ती/मीठी नीम को लंबे समय तक स्टोर करने का आसान तरीका || How to Store Curry Leaves/Meethi Neem",
-      "channel": "Cook with hema ",
-      "views": 136869,
-      "subs": 59600,
-      "ratio": 2.3,
-      "age_days": 2278,
-      "seconds": 314,
-      "tags": [
-       "meethi neem ko kaise store kare",
-       "kari patta ko kaise store karein",
-       "curry patte ko kaise store kare",
-       "how to store curry patta",
-       "how to store meethi neem",
-       "kari patte ko saal bhar ke liye surakshit kaise rakhen"
-      ]
-     },
-     {
-      "title": "How to store curry leaves for long time/how to save kadi patta/how to freeze and dry curry leaves",
-      "channel": "Nupur's Indian Kitchen",
-      "views": 103274,
-      "subs": 18600,
-      "ratio": 5.6,
-      "age_days": 2016,
-      "seconds": 185,
-      "tags": [
-       "How to store curry leaves for long time",
-       "how to save kadi patta",
-       "tips to store fresh curry leaves",
-       "how to dry curry leaves in microwave",
-       "preserve fresh curry leaves",
-       "what is the best way to store curry leaves"
-      ]
-     },
-     {
-      "title": "करी पत्ता को लंबे समय तक कैसे करे स्टोर || how to store Curry Leaves / kadi patta ||",
-      "channel": "Simple Life By Renu Indian Vlogger",
-      "views": 61519,
-      "subs": 126000,
-      "ratio": 0.5,
-      "age_days": 3060,
-      "seconds": 192,
-      "tags": []
-     },
-     {
-      "title": "कैसे करे करी पत्ता/ मीठा नीम को लम्बे समय तक स्टोर | How To use Curry Leaves Fresh For Long Time",
-      "channel": "Sweety's Kitchen",
-      "views": 42716,
-      "subs": 106000,
-      "ratio": 0.4,
-      "age_days": 2711,
-      "seconds": 177,
-      "tags": [
-       "meetha neem store trick in hindi",
-       "मीठा नीम स्टोर करे",
-       "Meetha Neem Store kaise kare",
-       "Preserve Kadi Patta",
-       "How to Store Curry Leaves",
-       "curry leaves"
-      ]
-     }
-    ]
-   }
-  },
-  "gas bachane ke tarike kitchen": {
-   "suggest": [
-    {
-     "phrase": "gas kaise banaye",
-     "score": 1.0
-    },
-    {
-     "phrase": "gas bachane ka tarika",
-     "score": 0.5
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 484,
-    "share_shorts": 0.13,
-    "share_questions": 0.33,
-    "median_title_chars": 80,
-    "recurring_words": [
-     "bachane",
-     "hacks",
-     "tips",
-     "kitchen",
-     "cylinder",
-     "tarike",
-     "khatam",
-     "smart",
-     "saving"
-    ],
-    "common_tags": [
-     "gas bachane ke tarike",
-     "gas saving tips",
-     "gas cylinder jaldi khatam",
-     "gas kaise bachaye",
-     "kitchen tips hindi",
-     "lpg saving tips",
-     "lpg gas saving tips"
-    ],
-    "outliers": [
-     {
-      "title": "70 Rasoi Hacks Jo Roz Ka Gas Aur Time Bachayenge (Hotel Chef Secrets) #core",
-      "channel": "Chef Ismile Tips",
-      "views": 299056,
-      "subs": 24000,
-      "ratio": 12.5,
-      "age_days": 25,
-      "seconds": 870,
-      "tags": [
-       "Chef mohon",
-       "rasoi hacks",
-       "kitchen hacks",
-       "kitchen tips and tricks",
-       "gas bachane ke tarike",
-       "gas saving tips"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "सिर्फ 8 रूपए के Eno से गैस साफ़ करें मिनटों मे | Gas Burner Cleaning Tips | Diwali Cleaning Hacks",
-      "channel": "Maa, yeh kaise karun?",
-      "views": 3269988,
-      "subs": 8340000,
-      "ratio": 0.4,
-      "age_days": 2330,
-      "seconds": 266,
-      "tags": [
-       "kitchen cleaning",
-       "gas stove burner cleaning",
-       "gas burner cleaning",
-       "kitchen cleaning tips",
-       "home cleaning tips",
-       "house cleaning"
-      ]
-     },
-     {
-      "title": "Gas Chulhe ki Pili Aag ko Theek kaisey krain? Stove Repair | गैस चूल्हे के पीली आग को ठीक कैसे करें",
-      "channel": "BaBa Food RRC",
-      "views": 389686,
-      "subs": 5360000,
-      "ratio": 0.1,
-      "age_days": 1512,
-      "seconds": 518,
-      "tags": [
-       "stove repair",
-       "stove repair at home",
-       "stove fire repair",
-       "stove cleaning",
-       "stove burner not working properly",
-       "gas stove flame adjustment"
-      ]
-     },
-     {
-      "title": "70 Rasoi Hacks Jo Roz Ka Gas Aur Time Bachayenge (Hotel Chef Secrets) #core",
-      "channel": "Chef Ismile Tips",
-      "views": 299056,
-      "subs": 24000,
-      "ratio": 12.5,
-      "age_days": 25,
-      "seconds": 870,
-      "tags": [
-       "Chef mohon",
-       "rasoi hacks",
-       "kitchen hacks",
-       "kitchen tips and tricks",
-       "gas bachane ke tarike",
-       "gas saving tips"
-      ]
-     },
-     {
-      "title": "2026 की सबसे बड़ी राहत! गैस खत्म होने की टेंशन छोड़िये, अपनाएं ये 26 Smart Kitchen Hacks",
-      "channel": "Masala Kitchen",
-      "views": 187992,
-      "subs": 8960000,
-      "ratio": 0.0,
-      "age_days": 278,
-      "seconds": 776,
-      "tags": [
-       "lpg saving tricks",
-       "lpg saving",
-       "lpg saving tips",
-       "lpg saving hacks",
-       "gas saving tricks",
-       "lpg saving tandoor"
-      ]
-     },
-     {
-      "title": "Gas Kaise Bachaye | Kitchen Me Gas Bachane Ke 12 Asaan Tarike",
-      "channel": "Roz Ke Kitchen Hacks",
-      "views": 364,
-      "subs": 5,
-      "ratio": 0.4,
-      "age_days": 3,
-      "seconds": 901,
-      "tags": [
-       "gas kaise bachaye",
-       "gas bachane ke tarike",
-       "kitchen me gas bachat kaise karein",
-       "gas cylinder jaldi khatm",
-       "kitchen tips hindi",
-       "cooking tips hindi"
-      ]
-     }
-    ]
-   }
-  },
-  "namkeen biscuit narm ho jaye to kya kare": {
-   "suggest": [
-    {
-     "phrase": "namkeen biscuit recipe",
-     "score": 19.75
-    },
-    {
-     "phrase": "namkeen me kya kya dale",
-     "score": 4.2
-    },
-    {
-     "phrase": "gehu ke aate se namkeen kaise banaen",
-     "score": 3.43
-    },
-    {
-     "phrase": "namkeen khane se kya hota hai",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 608,
+    "median_seconds": 320,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 99,
+    "median_title_chars": 93,
     "recurring_words": [
+     "naru",
+     "narkel",
+     "gurer",
      "recipe",
-     "biscuits",
-     "biscuit",
-     "perfect",
-     "nankhatai",
-     "oven",
-     "cookies",
-     "atta",
-     "easy"
+     "bengali",
+     "coconut",
+     "diye",
+     "laddu"
     ],
     "common_tags": [
-     "biscuit recipe",
-     "atta biscuit recipe",
-     "atta biscuit",
-     "whole wheat biscuits",
-     "atta biscuit ki recipe",
-     "crispy whole wheat biscuits",
-     "masala kitchen",
-     "suji biscuit recipe"
+     "narkel naru recipe",
+     "narkel naru",
+     "gur diye narkel naru",
+     "gurer narkel naru recipe",
+     "easy naru recipe",
+     "narkel naru recipe bangla",
+     "coconut naru",
+     "naru"
     ],
-    "outliers": [
-     {
-      "title": "Karachi Biscuits Recipe | Atta Biscuits Recipe | हैदराबाद के प्रसिद्ध कराची बिस्कुट | Easy Biscuits",
-      "channel": "Cumin Curry",
-      "views": 4295784,
-      "subs": 291000,
-      "ratio": 14.8,
-      "age_days": 1953,
-      "seconds": 993,
-      "tags": [
-       "cumin curry",
-       "karachi biscuits recipe without oven",
-       "karachi biscuits recipe",
-       "tutti frutti cookies recipe",
-       "tutti frutti cookies vegetarian",
-       "tutti frutti cookies 3 ingredients"
-      ]
-     },
-     {
-      "title": "₹30 के खर्च में पूरे खानदान के लिए बिस्किट इडली स्टैंड में बनाएं Naankhatai Biscuit In Idli Stand",
-      "channel": "Maa Beti Kitchen Star",
-      "views": 7865549,
-      "subs": 926000,
-      "ratio": 8.5,
-      "age_days": 1561,
-      "seconds": 496,
-      "tags": [
-       "idli stand me cake biscuit",
-       "idli stand me naan khatai",
-       "naan khatai bina oven ke",
-       "idli stand me naan khatai banaye",
-       "bina butter bina doodh biscuit banaye",
-       "30 rs me naan khatai banaye"
-      ]
-     },
-     {
-      "title": "Without Oven! Zeera Biscuit Recipe No Butter No Beater No Oven| Jeera Biscuit Bnane Ka Tarika | Easy",
-      "channel": "Recipes By Sidra Waqar",
-      "views": 551170,
-      "subs": 191000,
-      "ratio": 2.9,
-      "age_days": 510,
-      "seconds": 649,
-      "tags": [
-       "Without Oven! Zeera Biscuit Recipe No Butter No Beater No Oven| Jeera Biscuit Bnane Ka Tarika | Easy",
-       "Recipes By Sidra Waqar",
-       "Zeera biscuit recipe",
-       "Jeera biscuit recipe",
-       "How to make Zeera biscuits without oven",
-       "Bakery style Zeera biscuit recipe at home"
-      ]
-     }
-    ],
+    "outliers": [],
     "top_by_views": [
      {
-      "title": "₹30 के खर्च में पूरे खानदान के लिए बिस्किट इडली स्टैंड में बनाएं Naankhatai Biscuit In Idli Stand",
-      "channel": "Maa Beti Kitchen Star",
-      "views": 7865549,
-      "subs": 926000,
-      "ratio": 8.5,
-      "age_days": 1561,
-      "seconds": 496,
+      "title": "নারকেলের নাড়ু ( গুড়ের নারকেল নাড়ুর টিপসসহ পারফেক্ট রেসিপি ) ॥ Narkel Naru Recipe ॥ Gur Diye Naru",
+      "channel": "Mukti's Cooking World",
+      "views": 3029148,
+      "subs": 2450000,
+      "ratio": 1.2,
+      "age_days": 1546,
+      "seconds": 320,
       "tags": [
-       "idli stand me cake biscuit",
-       "idli stand me naan khatai",
-       "naan khatai bina oven ke",
-       "idli stand me naan khatai banaye",
-       "bina butter bina doodh biscuit banaye",
-       "30 rs me naan khatai banaye"
+       "Narkel Naru Recipe",
+       "Gur Diye Narkel Naru",
+       "narkel naru",
+       "easy naru recipe",
+       "narkel naru recipe bangla",
+       "coconut naru"
       ]
      },
      {
-      "title": "अब बाजार से क्यों लाये, सिर्फ पैन मे घर पर ही इस तरह से बनाये स्वादिष्ट आटा बिस्कुट l Jeera Biscuits",
-      "channel": "Masala Kitchen",
-      "views": 5677365,
-      "subs": 8960000,
-      "ratio": 0.6,
-      "age_days": 2114,
-      "seconds": 648,
+      "title": "নারকেল নাড়ু রেসিপি লক্ষী পুজো স্পেশাল | Narkel naru recipe in Bengali | Atanur rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 2699237,
+      "subs": 3970000,
+      "ratio": 0.7,
+      "age_days": 1157,
+      "seconds": 353,
       "tags": [
-       "#newrecipevideos",
-       "masala kitchen",
-       "recipe by poonam devnani",
-       "jeera biscuits",
-       "biscuit recipe",
-       "biscuit banane ka tarika"
+       "narkel naru recipe",
+       "gur diye narkel naru",
+       "narkel naru",
+       "easy naru recipe",
+       "narkel naru recipe bangla",
+       "coconut naru"
       ]
      },
      {
-      "title": "कढ़ाई मे आटे से आजतक के सबसे स्वदिष्ट और हेल्दी खस्ता बिस्किट-नयीट्रिक| Perfect Atta Biscuits Recipe",
-      "channel": "CookwithParul",
-      "views": 4991681,
-      "subs": 11000000,
+      "title": "নারকেল নাড়ু|পারফেক্ট ভাবে বানিয়ে ফেলুন গুড়ের নারকেল নাড়ু|Gurer narkol naru  Special Bengali recipe",
+      "channel": "Tanhir Paakshala",
+      "views": 1028131,
+      "subs": 2170000,
       "ratio": 0.5,
-      "age_days": 1297,
-      "seconds": 611,
-      "tags": [
-       "atta biscuit recipe",
-       "atta biscuit",
-       "atta biscuit ki recipe",
-       "whole wheat biscuits",
-       "crispy whole wheat biscuits",
-       "biscuit recipe"
-      ]
+      "age_days": 2264,
+      "seconds": 361,
+      "tags": []
      },
      {
-      "title": "Karachi Biscuits Recipe | Atta Biscuits Recipe | हैदराबाद के प्रसिद्ध कराची बिस्कुट | Easy Biscuits",
-      "channel": "Cumin Curry",
-      "views": 4295784,
-      "subs": 291000,
-      "ratio": 14.8,
-      "age_days": 1953,
-      "seconds": 993,
-      "tags": [
-       "cumin curry",
-       "karachi biscuits recipe without oven",
-       "karachi biscuits recipe",
-       "tutti frutti cookies recipe",
-       "tutti frutti cookies vegetarian",
-       "tutti frutti cookies 3 ingredients"
-      ]
-     },
-     {
-      "title": "न ओवन न मैदा, गेहूं के आटे से बनायें टेस्टी बिस्किट्स आसानी से | Homemade Cookies",
-      "channel": "Masala Kitchen",
-      "views": 3345232,
-      "subs": 8960000,
+      "title": "Narkel'er naru recipe gur diye—coconut sweet with sugarcane jaggery—Bijoya special mishti",
+      "channel": "Bong Eats",
+      "views": 662595,
+      "subs": 1660000,
       "ratio": 0.4,
-      "age_days": 2352,
-      "seconds": 697,
+      "age_days": 2633,
+      "seconds": 289,
       "tags": [
-       "atta biscuit",
-       "biscuit recipe",
-       "aate ka biscuit",
-       "gehu ke aate ke biscuit",
-       "whole wheat biscuit recipe",
-       "आटा बिस्किट"
+       "naru recipe bengali",
+       "naru recipe in hindi",
+       "naru recipe video",
+       "narkel naru recipe",
+       "coconut naru recipe",
+       "narkeler naru recipe bengali"
+      ]
+     },
+     {
+      "title": "গুড়ের নারকেল নাড়ু | গুড় দিয়ে নারকেল নাড়ু | Bengali Gurer Narkel Naru Recipe | Narkel Naru Recipe",
+      "channel": "Bong mom india",
+      "views": 153618,
+      "subs": 191000,
+      "ratio": 0.8,
+      "age_days": 2259,
+      "seconds": 359,
+      "tags": [
+       "NARKEL NARU GUR DIYE",
+       "GURER NARU KIBHABE BANAY",
+       "SOKTO GURER NARU",
+       "PERFECT NARKEL NARU RECIPE",
+       "LAL NARU RECIPE",
+       "GUR DIYE NARKEL NARU KI BHABE BANAY"
       ]
      }
     ]
    }
   },
-  "kitchen tips in hindi": {
+  "narkel naru banano": {
+   "suggest": [
+    {
+     "phrase": "narkel naru recipe",
+     "score": 19.14
+    },
+    {
+     "phrase": "narkeler naru recipe",
+     "score": 14.5
+    },
+    {
+     "phrase": "narkel er naru banano",
+     "score": 2.25
+    },
+    {
+     "phrase": "narkel naru banano recipe",
+     "score": 1.5
+    },
+    {
+     "phrase": "narkel diye naru banano",
+     "score": 1.2
+    },
+    {
+     "phrase": "narkel naru",
+     "score": 0.67
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 353,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 91,
+    "recurring_words": [
+     "naru",
+     "narkel",
+     "recipe",
+     "coconut",
+     "bengali",
+     "laddu",
+     "sweet",
+     "diye"
+    ],
+    "common_tags": [
+     "narkel naru",
+     "narkel naru recipe",
+     "chinir narkel naru",
+     "coconut ladoo recipe",
+     "gur diye narkel naru",
+     "narkel naru recipe bangla",
+     "coconut naru",
+     "bengali cooking channel"
+    ],
+    "outliers": [
+     {
+      "title": "সঠিক নিয়মে নারকেল নাড়ুর পাক ও সংরক্ষণ  পদ্ধতি।Narkel naru. How  to make coconut ladoo",
+      "channel": "Meghali's cooking",
+      "views": 18494,
+      "subs": 435,
+      "ratio": 18.5,
+      "age_days": 1200,
+      "seconds": 249,
+      "tags": [
+       "narkel naru recipe",
+       "narkel naru recipe bangla",
+       "narkel naru",
+       "naru recipe",
+       "narkel naru recipe in bangla",
+       "gurer narkel naru recipe"
+      ]
+     },
+     {
+      "title": "চিনির নারকেল নাড়ু | Chinir Narkel Naru | Bengali Style Coconut Laddo | Sweet Coconut Balls",
+      "channel": "Simple and Sizzling Recipes",
+      "views": 4346630,
+      "subs": 855000,
+      "ratio": 5.1,
+      "age_days": 3352,
+      "seconds": 216,
+      "tags": [
+       "bengali cooking channel",
+       "chinir narkel naru",
+       "simple and sizzling",
+       "sada narkel naru",
+       "coconut ladoo recipe",
+       "coconut laddu recipe"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "চিনির নারকেল নাড়ু | Chinir Narkel Naru | Bengali Style Coconut Laddo | Sweet Coconut Balls",
+      "channel": "Simple and Sizzling Recipes",
+      "views": 4346630,
+      "subs": 855000,
+      "ratio": 5.1,
+      "age_days": 3352,
+      "seconds": 216,
+      "tags": [
+       "bengali cooking channel",
+       "chinir narkel naru",
+       "simple and sizzling",
+       "sada narkel naru",
+       "coconut ladoo recipe",
+       "coconut laddu recipe"
+      ]
+     },
+     {
+      "title": "নারকেলের নাড়ু ( গুড়ের নারকেল নাড়ুর টিপসসহ পারফেক্ট রেসিপি ) ॥ Narkel Naru Recipe ॥ Gur Diye Naru",
+      "channel": "Mukti's Cooking World",
+      "views": 3029148,
+      "subs": 2450000,
+      "ratio": 1.2,
+      "age_days": 1546,
+      "seconds": 320,
+      "tags": [
+       "Narkel Naru Recipe",
+       "Gur Diye Narkel Naru",
+       "narkel naru",
+       "easy naru recipe",
+       "narkel naru recipe bangla",
+       "coconut naru"
+      ]
+     },
+     {
+      "title": "নারকেল নাড়ু রেসিপি লক্ষী পুজো স্পেশাল | Narkel naru recipe in Bengali | Atanur rannaghar",
+      "channel": "Atanur Rannaghar",
+      "views": 2699237,
+      "subs": 3970000,
+      "ratio": 0.7,
+      "age_days": 1157,
+      "seconds": 353,
+      "tags": [
+       "narkel naru recipe",
+       "gur diye narkel naru",
+       "narkel naru",
+       "easy naru recipe",
+       "narkel naru recipe bangla",
+       "coconut naru"
+      ]
+     },
+     {
+      "title": "চিনির নারকেল নাড়ু|সহজ ভাবে পারফেক্ট সাদা ধবধবে নারকেল নাড়ু|Narkel naru|Bengali Style Coconut Laddu",
+      "channel": "Tanhir Paakshala",
+      "views": 1903164,
+      "subs": 2170000,
+      "ratio": 0.9,
+      "age_days": 2269,
+      "seconds": 433,
+      "tags": []
+     },
+     {
+      "title": "নারকেল নাড়ু|পারফেক্ট ভাবে বানিয়ে ফেলুন গুড়ের নারকেল নাড়ু|Gurer narkol naru  Special Bengali recipe",
+      "channel": "Tanhir Paakshala",
+      "views": 1028131,
+      "subs": 2170000,
+      "ratio": 0.5,
+      "age_days": 2264,
+      "seconds": 361,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "kitchen tips bangla": {
    "suggest": [
     {
      "phrase": "kitchen tips",
-     "score": 11.78
+     "score": 9.08
     },
     {
-     "phrase": "kitchen टिप्स",
-     "score": 5.66
+     "phrase": "kitchen tips and tricks bangla",
+     "score": 2.5
     },
     {
-     "phrase": "kitchen tricks",
-     "score": 5.17
-    },
-    {
-     "phrase": "kitchen tips in hindi useful information",
-     "score": 4.5
-    },
-    {
-     "phrase": "kitchen tips and tricks in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "kitchen deep cleaning tips in hindi",
-     "score": 1.67
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks in hindi",
-     "score": 1.48
-    },
-    {
-     "phrase": "kitchen tips shorts",
-     "score": 1.43
-    },
-    {
-     "phrase": "kitchen cleaning tips in hindi",
-     "score": 1.33
-    },
-    {
-     "phrase": "kitchen tips and tricks",
-     "score": 1.28
-    },
-    {
-     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "phrase": "kitchen tips in bangla",
      "score": 1.0
     },
     {
-     "phrase": "kitchen ke tips",
-     "score": 0.36
+     "phrase": "kitchen cleaning tips and tricks bangla",
+     "score": 0.5
     },
     {
-     "phrase": "new kitchen tips",
-     "score": 0.33
+     "phrase": "bangla tips",
+     "score": 0.2
     },
     {
-     "phrase": "kitchen vastu tips in hindi",
-     "score": 0.25
+     "phrase": "tips bengali",
+     "score": 0.2
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 764,
+    "median_seconds": 711,
     "share_shorts": 0.0,
     "share_questions": 0.0,
     "median_title_chars": 98,
     "recurring_words": [
-     "kitchen",
      "tips",
-     "hacks",
-     "hindi",
-     "amazing",
-     "best",
+     "kitchen",
      "tricks",
-     "viral",
-     "kitchentips",
-     "trending"
+     "bangla",
+     "amazing",
+     "cooking",
+     "bengali",
+     "useful"
     ],
     "common_tags": [
-     "best kitchen tips",
-     "new kitchen tips",
      "kitchen tips",
-     "latest kitchen tips",
+     "tips",
+     "kitchen tips and tricks",
+     "tricks",
      "kitchen hacks",
-     "maa yeh kaise karun",
-     "best kitchen hacks",
-     "kitchen hacks and tips"
+     "kitchen tips in bangla",
+     "15 kitchen tips",
+     "amazing kitchen tips and tricks"
     ],
     "outliers": [
      {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2786933,
-      "subs": 18800,
-      "ratio": 148.2,
-      "age_days": 615,
-      "seconds": 289,
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325536,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1213,
+      "seconds": 1166,
       "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
        "kitchen tips",
-       "viral kitchen tips"
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
       ]
      },
      {
-      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
-      "channel": "Anaya Education Channel",
-      "views": 2504253,
-      "subs": 48000,
-      "ratio": 52.2,
-      "age_days": 475,
-      "seconds": 645,
+      "title": "8 AMAZING COOKING TIPS IN BANGLA | TIPS FOR COOKING MORE DELICIOUS",
+      "channel": "Sahojiya-r sohoj Tips",
+      "views": 412517,
+      "subs": 17100,
+      "ratio": 24.1,
+      "age_days": 2034,
+      "seconds": 443,
+      "tags": [
+       "COOKING TIPS",
+       "KITCHEN TIPS",
+       "AMAZING COOKING TIPS",
+       "COOKING TIPS BANGLA",
+       "KITCHEN TIPS BANGLA",
+       "TIPS FOR MORE DELICIOUS RECIPE"
+      ]
+     },
+     {
+      "title": "😱অবাক করা ১৫টি কিচেন টিপস যা গৃহিনীদের কাজকে সহজ করবে🤔/15 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 120381,
+      "subs": 7750,
+      "ratio": 15.5,
+      "age_days": 1228,
+      "seconds": 1338,
+      "tags": [
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "✨স্মার্ট গৃহিণীদের জন্য অসাধারণ ১২ টি কিচেন টিপস্ যা দেখলে আপনার উপকারে আসবেই😱Kitchen Tips & Tricks ",
+      "channel": "Faria's family vlog ",
+      "views": 61890,
+      "subs": 4210,
+      "ratio": 14.7,
+      "age_days": 223,
+      "seconds": 734,
       "tags": []
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1213031,
-      "subs": 39500,
-      "ratio": 30.7,
-      "age_days": 571,
-      "seconds": 764,
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526590,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2351,
+      "seconds": 841,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
       ]
      },
      {
-      "title": "8 बहुत कम आने वाले किचन के टिप्स / 8 Amazing Kitchen Tips and Tricks In Hindi /Best Kitchen Tips",
-      "channel": "Chhaya Rasoi",
-      "views": 1936294,
-      "subs": 92800,
-      "ratio": 20.9,
-      "age_days": 937,
-      "seconds": 1232,
+      "title": "রান্নার জন্য সহজ ৫০ ‍টি গুরুত্বপূর্ণ টিপস Bangla Cooking Tips and Tricks || prianka islam",
+      "channel": "Raiha Raisa Vlog ",
+      "views": 196928,
+      "subs": 16500,
+      "ratio": 11.9,
+      "age_days": 1953,
+      "seconds": 490,
       "tags": [
-       "Chhaya Rasoi",
-       "best kitchen tips",
-       "simple kitchen tips",
+       "৫০ টি কিচেন টিপস",
+       "50 clever kitchen tips",
+       "kitchen tips for the home",
+       "50 kitchen tips",
        "new kitchen tips",
-       "latest kitchen tips",
-       "11 kitchen tips"
+       "কিচেন টিপস"
       ]
      },
      {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips and Tricks in Hindi/Best Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 1421472,
-      "subs": 250000,
-      "ratio": 5.7,
-      "age_days": 918,
-      "seconds": 1037,
+      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 219109,
+      "subs": 19500,
+      "ratio": 11.2,
+      "age_days": 89,
+      "seconds": 1004,
+      "tags": []
+     },
+     {
+      "title": "রান্নাঘরের কাজ সহজ করার দারুন সব টিপস্ এবং আইডিয়া || একজন গৃহিণী হয়ে অবশ্যই জেনে রাখুন।",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 139440,
+      "subs": 19500,
+      "ratio": 7.2,
+      "age_days": 497,
+      "seconds": 871,
+      "tags": []
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "কিচেনের কষ্ট কমাতে সব গৃহিনীদের জন‍্য অসাধারন ১২টি কিচেন টিপস || 12 Amazing Kitchen Tips and Tricks",
+      "channel": "Gulsan's Cooking House",
+      "views": 2526590,
+      "subs": 193000,
+      "ratio": 13.1,
+      "age_days": 2351,
+      "seconds": 841,
       "tags": [
-       "11amazing kitchen tips",
-       "new kitchen tips",
-       "best kitchen tips",
-       "latest kitchen tips",
-       "simple kitchen tips",
-       "unique kitchen tips"
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "12 Kitchen tips",
+       "12 useful kitchen tips and tricks",
+       "12 cleaver kitchen tips"
       ]
      },
      {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi /11 Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 713220,
-      "subs": 250000,
-      "ratio": 2.9,
-      "age_days": 758,
-      "seconds": 895,
+      "title": "8 AMAZING COOKING TIPS IN BANGLA | TIPS FOR COOKING MORE DELICIOUS",
+      "channel": "Sahojiya-r sohoj Tips",
+      "views": 412517,
+      "subs": 17100,
+      "ratio": 24.1,
+      "age_days": 2034,
+      "seconds": 443,
       "tags": [
-       "amazing kitchen tips and tricks in hindi",
-       "11 बहुत काम आने वाले किचन के टिप्स",
-       "11 kitchen tips",
-       "best kitchen tips",
-       "new kitchen tips",
-       "latest kitchen tips"
+       "COOKING TIPS",
+       "KITCHEN TIPS",
+       "AMAZING COOKING TIPS",
+       "COOKING TIPS BANGLA",
+       "KITCHEN TIPS BANGLA",
+       "TIPS FOR MORE DELICIOUS RECIPE"
       ]
      },
      {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi/ Useful Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 553590,
-      "subs": 250000,
-      "ratio": 2.2,
-      "age_days": 686,
-      "seconds": 988,
+      "title": "😱সেরা ১০ টি কিচেন টিপস যা গৃহিণীদের কাজকে সহজ করবে || 🤔10 Amazing Kitchen Tips and Tricks in Bengali",
+      "channel": "Bangladeshi blogger Tripti",
+      "views": 325536,
+      "subs": 7750,
+      "ratio": 42.0,
+      "age_days": 1213,
+      "seconds": 1166,
       "tags": [
-       "11 बहुत काम आने वाले किचन के टिप्स",
-       "amazing kitchen tips",
-       "11 amazing kitchen tips in hindi",
-       "best kitchen tips",
-       "useful kitchen tips",
-       "new kitchen tips"
+       "kitchen tips",
+       "tips",
+       "tricks",
+       "15 Kitchen tips",
+       "kitchen hacks",
+       "amazing kitchen tips and tricks"
+      ]
+     },
+     {
+      "title": "রান্নাঘরের কাজ অনেকটাই সহজ করবে এই ১০টি কিচেন টিপস | 10 Amazing Kitchen Tips and Tricks in bengali",
+      "channel": "Rondhon Porichoy",
+      "views": 303206,
+      "subs": 1060000,
+      "ratio": 0.3,
+      "age_days": 2007,
+      "seconds": 404,
+      "tags": [
+       "kitchen tips bangla",
+       "kitchen tips bengali",
+       "কিচেন টিপস বাংলা",
+       "সহজ কিচেন টিপস",
+       "rondhon porichoy"
+      ]
+     },
+     {
+      "title": "✨২০ টি সেরা কিচেন টিপস! রান্নার কাজ সহজ এবং কিচেন সবসময় পরিষ্কার রাখার ইউনিক গোপন রহস্য জেনে নিন! ",
+      "channel": "S Mukta's Lifestyle vlog",
+      "views": 219109,
+      "subs": 19500,
+      "ratio": 11.2,
+      "age_days": 89,
+      "seconds": 1004,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "tomato er khosha kivabe chharabo": {
+   "suggest": [
+    {
+     "phrase": "tomato tok bengali recipe",
+     "score": 13.33
+    },
+    {
+     "phrase": "tomato tok recipe",
+     "score": 6.5
+    },
+    {
+     "phrase": "kacha tomato recipe",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": false,
+    "reason": "no search results returned"
+   }
+  },
+  "curry pata kivabe rakhbo": {
+   "suggest": [
+    {
+     "phrase": "kari pata",
+     "score": 2.1
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 314,
+    "share_shorts": 0.07,
+    "share_questions": 0.0,
+    "median_title_chars": 98,
+    "recurring_words": [
+     "recipe",
+     "curry",
+     "store",
+     "leaves",
+     "bengali"
+    ],
+    "common_tags": [],
+    "outliers": [
+     {
+      "title": "চিকেন কষা রেসিপি বাঙালি স্টাইলে|chicken kosha recipe bangla|chicken kosha bengali style easy recipe",
+      "channel": "Cooking with Anusuya",
+      "views": 778809,
+      "subs": 3500,
+      "ratio": 222.5,
+      "age_days": 1446,
+      "seconds": 338,
+      "tags": [
+       "চিকেন কষা রেসিপি বাঙালি স্টাইলে",
+       "chicken kosha recipe Bangla",
+       "chicken kosha Bengali style easy recipe",
+       "chicken kosha recipe cooking with Anusuya",
+       "chicken Kaushal recipe in Bengali",
+       "chicken recipe in Bengali in style"
+      ]
+     },
+     {
+      "title": "অনুষ্ঠান বাড়ির স্বাদে বাঁধাকপির তরকারি / Cabbage Dum Aloo / Bandhakopi Recipe / Cabbage Curry",
+      "channel": "MouTina's kitchen",
+      "views": 637527,
+      "subs": 14300,
+      "ratio": 44.6,
+      "age_days": 1494,
+      "seconds": 320,
+      "tags": [
+       "Cabbage dum aloo",
+       "Cabbage sabji",
+       "Cabbage recipe",
+       "Cabbage curry recipe",
+       "Badhakopi recipe",
+       "Cabbage curry with potato"
+      ]
+     },
+     {
+      "title": "থোড় বাটা। Thor Bata / Recipe of Banana Stemi Thor Bharta/ নিরামিষ থোড় রান্না @sadhana Biswas-hg7iy",
+      "channel": "Sadhana Biswas",
+      "views": 1196279,
+      "subs": 101000,
+      "ratio": 11.8,
+      "age_days": 815,
+      "seconds": 484,
+      "tags": [
+       "#shorts#",
+       "banana stem recipe",
+       "bengali recipe",
+       "ferari mon today episode",
+       "niramish recipe",
+       "sadhana biswas -hg7iy"
+      ]
+     },
+     {
+      "title": "এভাবে একবার এই নিরামিষ লাউঘন্ট রান্না করে খেয়ে দেখুন সাধারন লাউ ঘন্ট খেতে হবে অসাধারন | Lau Recipe",
+      "channel": "cook with sikha",
+      "views": 1169490,
+      "subs": 129000,
+      "ratio": 9.1,
+      "age_days": 1417,
+      "seconds": 259,
+      "tags": [
+       "lau recipe",
+       "lau diye chana dal",
+       "lau diye bori recipe",
+       "lau diye moong dal",
+       "lau chingri recipe bengali",
+       "lau recipe bengali"
+      ]
+     },
+     {
+      "title": "নরমাল ফ্রিজে মাসের পর মাস ধরে তাজা ধনেপাতা সংরক্ষণ করার সহজ উপায়",
+      "channel": "Randhunir Rannabati",
+      "views": 2729,
+      "subs": 1110,
+      "ratio": 2.5,
+      "age_days": 1354,
+      "seconds": 319,
+      "tags": [
+       "best way to store coriander fresh in fridge",
+       "how to store dhania leaves for long time",
+       "vegetable storing idea in fridge",
+       "store coriander leaves fresh for long time",
+       "how to make coriander fresh for long time",
+       "how to store fresh coriander in fridge"
+      ]
+     },
+     {
+      "title": "करी पत्ती/मीठी नीम को लंबे समय तक स्टोर करने का आसान तरीका || How to Store Curry Leaves/Meethi Neem",
+      "channel": "Cook with hema ",
+      "views": 136862,
+      "subs": 59600,
+      "ratio": 2.3,
+      "age_days": 2278,
+      "seconds": 314,
+      "tags": [
+       "meethi neem ko kaise store kare",
+       "kari patta ko kaise store karein",
+       "curry patte ko kaise store kare",
+       "how to store curry patta",
+       "how to store meethi neem",
+       "kari patte ko saal bhar ke liye surakshit kaise rakhen"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
-      "channel": "Kabita's Kitchen",
-      "views": 16821031,
-      "subs": 14600000,
+      "title": "থোড় বাটা। Thor Bata / Recipe of Banana Stemi Thor Bharta/ নিরামিষ থোড় রান্না @sadhana Biswas-hg7iy",
+      "channel": "Sadhana Biswas",
+      "views": 1196279,
+      "subs": 101000,
+      "ratio": 11.8,
+      "age_days": 815,
+      "seconds": 484,
+      "tags": [
+       "#shorts#",
+       "banana stem recipe",
+       "bengali recipe",
+       "ferari mon today episode",
+       "niramish recipe",
+       "sadhana biswas -hg7iy"
+      ]
+     },
+     {
+      "title": "এভাবে একবার এই নিরামিষ লাউঘন্ট রান্না করে খেয়ে দেখুন সাধারন লাউ ঘন্ট খেতে হবে অসাধারন | Lau Recipe",
+      "channel": "cook with sikha",
+      "views": 1169490,
+      "subs": 129000,
+      "ratio": 9.1,
+      "age_days": 1417,
+      "seconds": 259,
+      "tags": [
+       "lau recipe",
+       "lau diye chana dal",
+       "lau diye bori recipe",
+       "lau diye moong dal",
+       "lau chingri recipe bengali",
+       "lau recipe bengali"
+      ]
+     },
+     {
+      "title": "কসা মাংসের স্বাদে দারুন টেস্টি পেঁপে আলুর তরকারি || Pepe Alu'r Torkari || Papaya /Papita Tasty Curry",
+      "channel": "Lipi's Kitchen",
+      "views": 1088197,
+      "subs": 922000,
       "ratio": 1.2,
-      "age_days": 2478,
-      "seconds": 674,
+      "age_days": 1569,
+      "seconds": 429,
       "tags": [
-       "kitchen tips and tricks",
-       "cooking hacks",
-       "cooking tips by kabita",
-       "kabitaskitchen",
-       "cooking tips",
-       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
+       "কসা মাংসের স্বাদে",
+       "পেঁপে আলুর তরকারি",
+       "পেঁপে আলুর ডালনা",
+       "পেঁপের রেসিপি",
+       "pepe alu'r torkari",
+       "pepe alur dalna"
       ]
      },
      {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2786933,
-      "subs": 18800,
-      "ratio": 148.2,
-      "age_days": 615,
-      "seconds": 289,
+      "title": "চিকেন কষা রেসিপি বাঙালি স্টাইলে|chicken kosha recipe bangla|chicken kosha bengali style easy recipe",
+      "channel": "Cooking with Anusuya",
+      "views": 778809,
+      "subs": 3500,
+      "ratio": 222.5,
+      "age_days": 1446,
+      "seconds": 338,
       "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
-       "kitchen tips",
-       "viral kitchen tips"
+       "চিকেন কষা রেসিপি বাঙালি স্টাইলে",
+       "chicken kosha recipe Bangla",
+       "chicken kosha Bengali style easy recipe",
+       "chicken kosha recipe cooking with Anusuya",
+       "chicken Kaushal recipe in Bengali",
+       "chicken recipe in Bengali in style"
       ]
      },
      {
-      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
-      "channel": "Masala Kitchen",
-      "views": 2590868,
-      "subs": 8960000,
-      "ratio": 0.3,
-      "age_days": 1088,
-      "seconds": 1022,
+      "title": "পুর ভরার ঝামেলা ছাড়াই কড়াইশুঁটির কচুরি সাথে নিরামিষ আলুর দম | koraishutir kachori recipe in bengali",
+      "channel": "Atanur Rannaghar",
+      "views": 685253,
+      "subs": 3970000,
+      "ratio": 0.2,
+      "age_days": 681,
+      "seconds": 705,
       "tags": [
-       "kitchen hacks",
-       "small kitchen hacks",
-       "top 10 kitchen hacks",
-       "best kitchen hacks",
-       "kitchen hacks and tips",
-       "kitchen hacks and tricks"
-      ]
-     },
-     {
-      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
-      "channel": "Anaya Education Channel",
-      "views": 2504253,
-      "subs": 48000,
-      "ratio": 52.2,
-      "age_days": 475,
-      "seconds": 645,
-      "tags": []
-     },
-     {
-      "title": "8 बहुत कम आने वाले किचन के टिप्स / 8 Amazing Kitchen Tips and Tricks In Hindi /Best Kitchen Tips",
-      "channel": "Chhaya Rasoi",
-      "views": 1936294,
-      "subs": 92800,
-      "ratio": 20.9,
-      "age_days": 937,
-      "seconds": 1232,
-      "tags": [
-       "Chhaya Rasoi",
-       "best kitchen tips",
-       "simple kitchen tips",
-       "new kitchen tips",
-       "latest kitchen tips",
-       "11 kitchen tips"
+       "koraishutir kochuri",
+       "koraishutir kochuri recipe",
+       "recipe of koraishutir kochuri",
+       "motorshutir kochuri",
+       "peas kochuri recipe",
+       "kochuri recipe"
       ]
      }
     ]
