@@ -189,3 +189,7 @@ Every Rupkothar Short (hacks and recipe) also gets ONE still card posted next to
 - **Card:** `python3 -m shorts.postcards from-job job.json hero.jpg card.jpg` (the text comes from the job's `card`, `recipe` and `upload`, so nothing is typed twice); pass the cover_anchor that keeps the dish in the picture (0.8-0.95).
 - **Facebook:** the card is a single photo post. Put the JPG on the image-only branch `postcards-out` (create it as an orphan branch the first time; only small JPGs, never a video) at `<date>_<short>.jpg`, then `create_photo_post` (connector facebook_organic, account 1432406899965112) with `image_url` = its raw.githubusercontent.com link, `caption` = the title, the ingredients and steps as plain text and the description's hashtags, and `scheduled_publish_time` = the Short's YouTube release + 20 minutes, in UTC (10 minutes to 29 days ahead). Windsor's own file upload needs mcp.windsor.ai, which this environment blocks.
 - **YouTube Posts:** YouTube has no API for Posts (the Community tab). Send the owner the card (`SendUserFile`) and its caption in the daily summary so they can post it by hand; never claim it was posted.
+
+
+## Older-video link and richer hashtag SEO (owner, 26 Dec 2026, CLAUDE.md rule 53)
+Every new video (and its Facebook post) carries the link of an older PUBLIC video of the same channel or Page, and tags and hashtags come from two seo-research runs plus vidiq_keyword_research: read `strategy/crosslink-and-seo.md` and apply it to every upload.

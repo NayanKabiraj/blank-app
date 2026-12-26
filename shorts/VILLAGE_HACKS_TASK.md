@@ -85,3 +85,7 @@ Never use a generic tag set. For every video:
    - 5-8 tags
    If the SEO run failed it says "SEO data NOT AVAILABLE" and uses the context phrases only.
 4. The validator rejects a series job without them. For a Videosly post, pass the same title, description, tags and hashtags (`python -m shorts.contextual show ...`).
+
+
+## Older-video link and richer hashtag SEO (owner, 26 Dec 2026, CLAUDE.md rule 53)
+Every new video (and its Facebook post) carries the link of an older PUBLIC video of the same channel or Page, and tags and hashtags come from two seo-research runs plus vidiq_keyword_research: read `strategy/crosslink-and-seo.md` and apply it to every upload.

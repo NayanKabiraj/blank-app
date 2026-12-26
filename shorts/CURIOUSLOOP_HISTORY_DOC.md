@@ -145,3 +145,7 @@ Windsor connector `facebook_organic`, account `1547541811773430` (the Rupkothar 
 - **Narrator Sanjay Patel** (since 25 Dec 2026), unchanged.
 - **Richer tiger motion prompts** (sample, not yet the default): scenes with the tiger can carry a specific action in `motion` (the emerging, the walk through the herd, the stream crossing) with a slow camera move and "the tiger stays exactly the same size in the frame"; see the 26 Dec 2026 samples; check four frames per clip for size jumps and stripe smear.
 
+
+
+## Older-video link and richer hashtag SEO (owner, 26 Dec 2026, CLAUDE.md rule 53)
+Every new video (and its Facebook post) carries the link of an older PUBLIC video of the same channel or Page, and tags and hashtags come from two seo-research runs plus vidiq_keyword_research: read `strategy/crosslink-and-seo.md` and apply it to every upload.
