@@ -5,9 +5,9 @@ From 28 Dec 2026 the only things made and posted are the Echoes of Time (YouTube
 Source: `strategy/sources/jim-corbett-omnibus.pdf` (page index in `strategy/sources/README.md`). Never repeat a story: before choosing a chapter read the "Status" column below and `jobs/shadows-of-the-jungle/`; after a film is uploaded the routine sets its row to "made" with the video id.
 
 ## Production standard (the Pipal Pani v2 film, 27 Dec 2026)
-- Narration: new Hindi retelling that reads as ONE continuous story (`strategy/narration-continuity-prompt.md`), about 1,400-1,500 words; narrator Vikram Khanna; no sentence-length limit; line limits: two clips carry at most about 54 words, three clips about 81 (`curiousdoc check`).
+- Narration: new Hindi retelling that reads as ONE continuous story (`strategy/narration-continuity-prompt.md`), 10-15 minutes (owner, 27 Dec 2026: longer is fine to cover more detail, never cut narration), about 1,700-2,400 words in about 45-65 lines (3-5 VideoExpress jobs of at most 16 clips, 3-5 narration videos); narrator Vikram Khanna; no sentence-length limit; line limits: two clips carry at most about 54 words, three clips about 81 (`curiousdoc check`).
 - Pictures: photoreal, VideoExpress image-to-video clips (animated), 10 s each. The shot-mix quotas of the old strict rules (60% wide, 12% close, tiny-speck people) are dropped. Still in force: no dead or wounded animal pictured, no blood, the mandatory 4-frame screen check of every clip, and a live tiger or leopard and a person never share a calm frame, until the owner lifts them.
-- Film settings in `film.json`: `voice_tempo` 0.92 (voice 8% slower), `slowmo` 1.25 (clips at 0.8x), music "Shadow of Kumaon" at 0.14, unchanged (the build now loops the 2:56 track across the whole film). Total length at most 10:30 including the end screen (`docfilm check`).
+- Film settings in `film.json`: `voice_tempo` 0.92 (voice 8% slower), `slowmo` 1.25 (clips at 0.8x), music "Shadow of Kumaon" at 0.14, unchanged (the build now loops the 2:56 track across the whole film). Total length 10-15 minutes including the end screen.
 - Videosly: `curiousdoc.JUNGLE_LOOK` with voice "Vikram Khanna"; videos are narration only (captions none, music none).
 - Upload private first when a film changes an earlier decision; otherwise public at 18:30 IST.
 

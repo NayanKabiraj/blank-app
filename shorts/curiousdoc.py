@@ -19,7 +19,7 @@ Scene cards (owner, 22 Dec 2026; optional, for films with people AND animals in 
 and per line "cast": [keys] (at most 3), "layout" (who stands where in the frame), "light", "palette", "motion", "shot", "subject". The tags are pasted word for word into every scene
 that names them, so interacting characters share ONE frame and look the same in every scene; `check` flags a missing field, an unknown key or a repeated light+palette+shot.
 Scene kinds: war, siege, map, city, court, portrait, artifact, sea, march (see KINDS). Maps are drawn WITHOUT writing; place names go in the line's `label` (added in the cut).
-Lines are split into two VideoExpress jobs of ceil(n/2) scenes (the end-screen clip is the last scene of job 2) and three Videosly narration videos (each under 300 s).
+Lines are split into two VideoExpress jobs of ceil(n/2) scenes (the end-screen clip is the last scene of job 2) and three to five Videosly narration videos (each under 300 s).
 """
 from __future__ import annotations
 
@@ -237,8 +237,10 @@ def jobs(s: dict) -> list[dict]:
 
 
 def groups(n: int) -> list[tuple[int, int]]:
-    a, b = round(n / 3), round(2 * n / 3)
-    return [(0, a), (a, b), (b, n)]
+    """Narration videos: three for up to 45 lines, one more for every further 15 lines (10-15 minute films, owner 27 Dec 2026), each under 300 s."""
+    k = max(3, math.ceil(n / 15))
+    cuts = [round(i * n / k) for i in range(k + 1)]
+    return [(cuts[i], cuts[i + 1]) for i in range(k)]
 
 
 JUNGLE_LOOK = {"voice": "Sanjay Patel", "captions": {"preset": "none"}, "music": {"track": "none"}, "motion": "still", "soundEffects": False}   # videosly_generate_video `look` for every Shadows of the Jungle narration (owner, 24 Dec 2026)   # Sanjay Patel from 25 Dec 2026 (owner); Arjun before
@@ -520,7 +522,7 @@ def simple_hindi_problems(s: dict, max_words: int = 0) -> list[str]:
                 out.append(f"line {i}: formal word '{w}', say '{alt}'")
     ch = [ln.get("chapter") for ln in s["lines"] if ln.get("chapter")]
     if len(ch) < 5:
-        out.append(f"only {len(ch)} chapters (a 8-10 minute film has 6-9, each with a story title, not a topic label)")
+        out.append(f"only {len(ch)} chapters (a 10-15 minute film has 7-12, each with a story title, not a topic label)")
     return out
 
 
