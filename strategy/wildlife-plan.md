@@ -45,3 +45,59 @@ Jungle Lore (Book Five, owner added it on 27 Dec 2026): twelve chapters of Corbe
 Not planned as films (not predator stories, needs the owner's OK): Robin (a dog), The Fish of My Dreams (fishing), Just Tigers (a 3-page essay), Rudraprayag "Fishing Interlude" (pp. 464-477) and the My India stories (Book Four).
 
 Each film chapter is long. Compress the chapter to about 1,450 words keeping Corbett's order; label facts PARTIALLY VERIFIED (single primary account) and never invent dialogue or motives.
+
+## Kenneth Anderson Omnibus (owner added it on 27 Dec 2026): 47 films, 18 Jan to 5 Mar 2027
+Source: the owner's link, downloaded from archive.org: `https://archive.org/download/the-kenneth-anderson-omnibus/The%20Kenneth%20Anderson%20Omnibus%20-%20Kenneth%20Anderson.pdf` (12 MB, 1,895 pages, twelve books by Kenneth Anderson; the PDF is NOT stored in the repo, the routine downloads it each time with curl -L and reads it with `pdftotext -f <page> -l <page>`). Page numbers below are PDF pages. The page index of every chapter is in `strategy/sources/kenneth-anderson-index.md`.
+Rights: Anderson died in 1974 and his books are still in copyright in India and the US; this plan assumes the owner's earlier statement "I hold the rights" covers it. Retell in new words, Anderson's account is the only source (label facts PARTIALLY VERIFIED), no invented dialogue. Chapters were chosen from the titles (man-eaters, panthers, tigers, rogue elephants, bison); the routine reads the whole chapter first, and if it turns out not to be a predator or animal story it swaps it for the next row and tells the owner. Anderson's places are southern India (Karnataka, Tamil Nadu), so keep the scenery of that region (dry deciduous forest, hills, thorn scrub) and not the Himalayan foothills of the Corbett films.
+
+| Release (IST) | Film | Book and PDF pages | Status |
+|---|---|---|---|
+| 18 Jan | The Man-Eater of Jowlagiri | Nine Man-Eaters and One Rogue, pp. 10-25 | planned |
+| 19 Jan | The Spotted Devil of Gummalapur | Nine Man-Eaters and One Rogue, pp. 26-36 | planned |
+| 20 Jan | The Striped Terror of Chamala Valley | Nine Man-Eaters and One Rogue, pp. 37-56 | planned |
+| 21 Jan | The Hosdurga-Holalkere Man-Eater | Nine Man-Eaters and One Rogue, pp. 57-78 | planned |
+| 22 Jan | The Rogue-Elephant of Panapatti | Nine Man-Eaters and One Rogue, pp. 79-85 | planned |
+| 23 Jan | The Man-Eater of Segur | Nine Man-Eaters and One Rogue, pp. 86-104 | planned |
+| 24 Jan | The Man-Eater of Yemmaydoddi | Nine Man-Eaters and One Rogue, pp. 105-122 | planned |
+| 25 Jan | The Killer of Jalahalli | Nine Man-Eaters and One Rogue, pp. 123-131 | planned |
+| 26 Jan | The Hermit of Devarayandurga | Nine Man-Eaters and One Rogue, pp. 132-140 | planned |
+| 27 Jan | Byra, the Poojaree | Nine Man-Eaters and One Rogue, pp. 141-166 | planned |
+| 28 Jan | The Tigers of Tagarthy | Nine Man-Eaters and One Rogue, pp. 167-179 | planned |
+| 29 Jan | The Marauder of Kempekarai | Man-Eaters and Jungle Killers, pp. 184-209 | planned |
+| 30 Jan | Alam Bux and the Big Black Bear | Man-Eaters and Jungle Killers, pp. 210-219 | planned |
+| 31 Jan | The Mamandur Man-Eater | Man-Eaters and Jungle Killers, pp. 220-233 | planned |
+| 1 Feb | The Crossed-Tusker of Gerhetti | Man-Eaters and Jungle Killers, pp. 234-248 | planned |
+| 2 Feb | The Sangam Panther | Man-Eaters and Jungle Killers, pp. 249-264 | planned |
+| 3 Feb | The Ramapuram Tiger | Man-Eaters and Jungle Killers, pp. 265-278 | planned |
+| 4 Feb | The Great Panther of Mudiyanoor | Man-Eaters and Jungle Killers, pp. 279-289 | planned |
+| 5 Feb | The Mauler of Rajnagara | Man-Eaters and Jungle Killers, pp. 290-301 | planned |
+| 6 Feb | The Man-eating Panther of the Yellagiri Hills | The Black Panther of Sivanipalli, pp. 317-345 | planned |
+| 7 Feb | Old Munuswamy and the Panther of Magadi | The Black Panther of Sivanipalli, pp. 346-361 | planned |
+| 8 Feb | The Black Panther of Sivanipalli | The Black Panther of Sivanipalli, pp. 362-387 | planned |
+| 9 Feb | The Killer From Hyderabad | The Black Panther of Sivanipalli, pp. 407-452 | planned |
+| 10 Feb | The Big Bull Bison of Gedesal | The Black Panther of Sivanipalli, pp. 453-461 | planned |
+| 11 Feb | The Maned Tiger of Chordi | The Black Panther of Sivanipalli, pp. 462-492 | planned |
+| 12 Feb | Man-eater of Pegepalyam | The Black Panther of Sivanipalli, pp. 493-498 | planned |
+| 13 Feb | The Call of the Man-Eater | The Call of the Man-Eater, pp. 503-535 | planned |
+| 14 Feb | The Evil One of Umbalmeru | The Call of the Man-Eater, pp. 536-573 | planned |
+| 15 Feb | The Black Rogue of the Moyar Valley | The Call of the Man-Eater, pp. 604-622 | planned |
+| 16 Feb | The Sulekunta Panther | The Call of the Man-Eater, pp. 687-704 | planned |
+| 17 Feb | From Mauler to Man-Eater | The Call of the Man-Eater, pp. 705-729 | planned |
+| 18 Feb | The Novice of Manchi | The Tiger Roars, pp. 736-764 | planned |
+| 19 Feb | The Lame Horror of Peddacheruvu | The Tiger Roars, pp. 765-793 | planned |
+| 20 Feb | The Dumb Man-eater of Talavadi | The Tiger Roars, pp. 826-855 | planned |
+| 21 Feb | The Killer of the Wynaad | The Tiger Roars, pp. 856-876 | planned |
+| 22 Feb | The Man-Hater of Talainovu | The Tiger Roars, pp. 877-900 | planned |
+| 23 Feb | Sher Khan and the Bettamugalam Man-eater | The Tiger Roars, pp. 901-917 | planned |
+| 24 Feb | The Bellundur Ogre | Tales from Indian Jungles, pp. 931-962 | planned |
+| 25 Feb | The Aristocrat of Amligola | Tales from Indian Jungles, pp. 963-980 | planned |
+| 26 Feb | The Assassin of Diguvametta | Tales from Indian Jungles, pp. 981-1001 | planned |
+| 27 Feb | The Strange Case of The Gerhetti Leopard | Tales from Indian Jungles, pp. 1030-1048 | planned |
+| 28 Feb | The Lakkavalli Man-Eater | Tales from Indian Jungles, pp. 1049-1063 | planned |
+| 1 Mar | The Anaibiddahalla Tigress | Jungles Long Ago, pp. 1199-1208 | planned |
+| 2 Mar | The Man-Eater of the Crescent Mountains | This is the Jungle, pp. 1239-1271 | planned |
+| 3 Mar | Bagh the Tiger | This is the Jungle, pp. 1324-1364 | planned |
+| 4 Mar | The Villain of Windy Valley | This is the Jungle, pp. 1365-1386 | planned |
+| 5 Mar | The Lonely Panther of Kuppa Gudda Hill | This is the Jungle, pp. 1387-1401 | planned |
+
+Left out of the Anderson plan (not predator stories, the owner decides): the introductions, "A Panther's Way", "Snakes and Other Jungle Creatures", "A Night by the Camp Fire", "Jungle Days and Nights", "The Creatures of the Jungle", "The Queer Side of Things", "Ghooming at Dawn", "Tales of the Supernatural", "What the Thunderstorm Brought", the lore chapters of Jungles Long Ago, "This is the Jungle", "Ghooming by Night and Tracking by Day", "The Swami of Valaithothu", "The One-legged Dutchman of Wild Heritage", Jungle Tales For Children, Tales of Man Singh, The Fires of Passion and The Bond of Love (fiction and people stories).
