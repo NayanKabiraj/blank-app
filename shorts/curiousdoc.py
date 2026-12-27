@@ -646,7 +646,7 @@ def main(argv: list[str]) -> int:
             (out / f"comp{i}.json").write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
             print(f"comp{i}.json: {len(c['segments'])} lines, {sum(len(x['narration'].split()) for x in c['segments'])} words")
     elif argv[0] == "film":
-        f = film(s, load(argv[2]), argv[4:7])
+        f = film(s, load(argv[2]), argv[4:])
         Path(argv[3]).mkdir(parents=True, exist_ok=True)
         (Path(argv[3]) / "film.json").write_text(json.dumps(f, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"film.json: {len(f['beats'])} lines, {sum(f['durations']):.0f} s of narration")
