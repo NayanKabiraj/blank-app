@@ -33,3 +33,5 @@ Page index (PDF page numbers, found by reading the file; check the first page of
 Already made as Shadows of the Jungle films: Champawat, Chowgarh, Mohan, Thak, Kanda, Bachelor of Powalgarh, Pipal Pani. Not yet made: The Temple Tiger, Muktesar, Panar, Chuka, Talla Des (Book Two) and the Rudraprayag leopard (Book Three).
 
 Rules that still apply (CLAUDE.md rule 4): films retell the chapter in new words; the narration is original, never a copy of the book's text, and the facts are labelled PARTIALLY VERIFIED when Corbett's own account is the only source.
+
+The same retelling rule applies to every source book (owner, 27 Dec 2026): inspired by the story, new narration in our own words and structure, never the author's sentences.
