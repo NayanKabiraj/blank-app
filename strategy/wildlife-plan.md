@@ -16,7 +16,7 @@ Source: `strategy/sources/jim-corbett-omnibus.pdf` (page index in `strategy/sour
 |---|---|---|---|
 | 20-26 Dec | Champawat, Chowgarh, Mohan, Thak, Kanda, Bachelor of Powalgarh | Book One | made |
 | 27 Dec | The Pipal Pani Tiger | Book One, p. 167 | made (old film live; v2 built, private `AdOo5nzklr8`, owner decides) |
-| 29 Dec | The Temple Tiger | Book Two, pp. 229-262 | next (animated sample in progress, 12 clips) |
+| 29 Dec | The Temple Tiger | Book Two, pp. 229-262 | in production (interactive session 27 Dec; branch docs/2026-12-27-temple-tiger; the daily run must skip it) |
 | 30 Dec | The Muktesar Man-Eater | Book Two, pp. 263-284 | planned |
 | 31 Dec | The Panar Man-Eater | Book Two, pp. 285-304 | planned |
 | 1 Jan | The Chuka Man-Eater | Book Two, pp. 305-330 | planned |
