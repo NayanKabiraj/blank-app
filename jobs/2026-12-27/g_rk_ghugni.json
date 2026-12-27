@@ -1,0 +1,553 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  },
+  {
+   "name": "TUKTUK",
+   "tag": "TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet"
+  },
+  {
+   "name": "BABA",
+   "tag": "BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi"
+  }
+ ],
+ "format": "fast",
+ "title": "Rupkothar recipe - ghugni (family style)",
+ "length": 100,
+ "context": [
+  "ghugni recipe",
+  "ghugni recipe bengali",
+  "kolkata ghugni",
+  "ghugni bangla",
+  "bengali street food recipe"
+ ],
+ "recipe": {
+  "title": "Ghugni (Bengali dried yellow peas curry)",
+  "description": "Dried yellow peas soaked overnight, pressure cooked with potato, then simmered in an onion-tomato masala and finished with garam masala, coriander and lemon.",
+  "cuisine": "Bengali",
+  "servings": 4,
+  "prep_min": 20,
+  "cook_min": 40,
+  "ingredients": [
+   {
+    "name": "dried yellow peas",
+    "qty": 1,
+    "unit": "cup",
+    "note": "soaked in plenty of water overnight, about 8 hours, water drained"
+   },
+   {
+    "name": "potato",
+    "qty": 1,
+    "unit": "piece",
+    "note": "medium, diced"
+   },
+   {
+    "name": "onion",
+    "qty": 1,
+    "unit": "piece",
+    "note": "medium, chopped"
+   },
+   {
+    "name": "tomato",
+    "qty": 1,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "name": "mustard oil",
+    "qty": 1,
+    "unit": "tbsp"
+   },
+   {
+    "name": "ginger paste",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "turmeric",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "cumin powder",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "garam masala",
+    "qty": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "name": "bay leaf",
+    "qty": 1,
+    "unit": "piece"
+   },
+   {
+    "name": "salt",
+    "qty": 1,
+    "unit": "to taste"
+   },
+   {
+    "name": "water",
+    "qty": 2,
+    "unit": "cup",
+    "note": "for pressure cooking, an estimate; more later to loosen the gravy"
+   },
+   {
+    "name": "coriander leaves",
+    "qty": 1,
+    "unit": "to taste"
+   },
+   {
+    "name": "lemon",
+    "qty": 1,
+    "unit": "to taste"
+   }
+  ],
+  "steps": [
+   {
+    "text": "Pressure cook the soaked yellow peas with the salt and water for 3-4 whistles until tender but not mushy; let the pressure fall.",
+    "heat": "medium",
+    "minutes": 20,
+    "ingredients": [
+     "dried yellow peas",
+     "salt",
+     "water"
+    ]
+   },
+   {
+    "text": "Open the cooker, add the diced potato and give it one more whistle.",
+    "heat": "medium",
+    "minutes": 8,
+    "ingredients": [
+     "potato"
+    ]
+   },
+   {
+    "text": "Heat the mustard oil on medium with the bay leaf and fry the onion and ginger paste until golden.",
+    "heat": "medium",
+    "minutes": 6,
+    "ingredients": [
+     "mustard oil",
+     "bay leaf",
+     "onion",
+     "ginger paste"
+    ]
+   },
+   {
+    "text": "Add the tomato, turmeric and cumin powder and cook until the tomato is soft and the oil separates.",
+    "heat": "medium",
+    "minutes": 5,
+    "ingredients": [
+     "tomato",
+     "turmeric",
+     "cumin powder"
+    ]
+   },
+   {
+    "text": "Add the cooked peas and potato with a little of their water and simmer until the gravy thickens.",
+    "heat": "medium-low",
+    "minutes": 10,
+    "ingredients": []
+   },
+   {
+    "text": "Finish with the garam masala, coriander leaves and a squeeze of lemon, and serve hot.",
+    "heat": "none",
+    "minutes": 1,
+    "ingredients": [
+     "garam masala",
+     "coriander leaves",
+     "lemon"
+    ]
+   }
+  ],
+  "serving": "Serve hot, topped with coriander and a squeeze of lemon.",
+  "storage": "Keep in the fridge for a day or two (an estimate; no source page opened).",
+  "safety": {
+   "note": "Pressure cooker and hot masala: an adult only; let the pressure fall before opening; the child stays far from the fire."
+  }
+ },
+ "end_narration": "পুরো রেসিপি স্ক্রিনে রইল। ভিডিওটা ভালো লাগলে লাইক, শেয়ার আর সাবস্ক্রাইব করুন।",
+ "hook": {
+  "text": "গরম গরম ঘুগনি!",
+  "label": "শীতের স্বাদ",
+  "banner": "Hot Ghugni"
+ },
+ "bed": {
+  "track": "bengali",
+  "volume": 0.14
+ },
+ "card": {
+  "title": "ঘুগনি (৪ জনের জন্য)",
+  "ingredients": [
+   "হলুদ মটর ১ কাপ (সারারাত ভেজানো)",
+   "আলু ১টি, পেঁয়াজ ১টি, টমেটো ১টি",
+   "সর্ষের তেল ১ টেবিল চামচ",
+   "আদা বাটা ১ চা-চামচ",
+   "হলুদ ½, জিরেগুঁড়ো ১ চা-চামচ",
+   "গরম মশলা ½ চা-চামচ, নুন, ধনেপাতা"
+  ],
+  "steps": [
+   "১. মটর নুন-জলে ৩-৪ সিটি দিন।",
+   "২. আলু দিয়ে আরও ১ সিটি দিন।",
+   "৩. তেলে পেঁয়াজ-আদা ভাজুন।",
+   "৪. টমেটো, হলুদ, জিরে কষান।",
+   "৫. মটর-আলু দিয়ে ১০ মিনিট ফুটান।",
+   "৬. গরম মশলা, ধনেপাতা, লেবু দিন।"
+  ]
+ },
+ "upload": {
+  "title": "গরম গরম ঘুগনি রেসিপি | Ghugni Recipe",
+  "description": "▶ আরও দেখুন / More: https://youtu.be/tTLRqu4ZXzA\nঘরে ঘুগনি, ধাপে ধাপে, মাপ সহ (৪ জনের জন্য):\nউপকরণ: হলুদ মটর ১ কাপ (সারারাত ভেজানো), আলু ১টি, পেঁয়াজ ১টি, টমেটো ১টি, সর্ষের তেল ১ টেবিল চামচ, আদা বাটা ১ চা-চামচ, হলুদ আধ চা-চামচ, জিরেগুঁড়ো ১ চা-চামচ, গরম মশলা আধ চা-চামচ, তেজপাতা ১টি, নুন, ধনেপাতা, লেবু।\nপ্রেশার কুকার আর গরম মশলার কাজ বড়রা করবেন।\nআপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।\nThis video is AI-generated (pictures and voice).\n\n#rupkotharrannaghor #ghugnirecipe #kolkataghugni #bengalistreetfood #ghugni",
+  "tags": [
+   "ghugni recipe bengali",
+   "ghugni recipe bengali style",
+   "ghugni recipe",
+   "kolkata style ghugni recipe",
+   "ghugni banano recipe",
+   "ghugni recipe bangla",
+   "kolkata ghugni chaat recipe",
+   "bengali street food recipe"
+  ],
+  "hashtags": [
+   "#rupkotharrannaghor",
+   "#ghugnirecipe",
+   "#kolkataghugni",
+   "#bengalistreetfood",
+   "#ghugni"
+  ]
+ },
+ "notes": "Ghugni, a NEW Bengali recipe (made so far: kochuri, patishapta, aloo phulkopir dalna, bhoger khichuri, aloo posto, nolen gurer payesh, mishti doi, beguni, cholar dal, nolen gurer dudh puli, aloor dom, narkel naru). Quantities: 1 cup dried yellow peas soaked overnight, 1 medium potato, 1 onion, 1 tomato, 1 tbsp mustard oil, 1 tsp ginger paste, 1/2 tsp turmeric, 1 tsp cumin powder, 1/2 tsp garam masala, 1 bay leaf, serves 4: PARTIALLY VERIFIED from search-result snippets only, no page opened (Bongeats: 1 cup yellow peas, 1 tbsp mustard oil, 1 bay leaf; Archana's Kitchen; Veg Recipes of India (403, not read); Sanjeev Kapoor; Cookpad; Wikipedia 'Ghugni'). The sources disagree on the peas quantity (1/2 to 2 cups), the whistle count (2 to 5) and the spices, so the amounts are one consistent batch, not a quote; times are estimates. Pressure cooker and hot masala handled by MAA only. Learning applied (rule 51 style): first line a promise ending in !, clip 1 the finished ghugni, last cooking shot the gravy simmering, then the serve shot. Channel check: see summary.",
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles holding a steaming brass bowl of Bengali ghugni yellow peas curry topped with chopped onion, green coriander and a lemon wedge, while TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet reaches up with a delighted open-mouthed smile, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — The finished ghugni. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The steam curls up as Tuktuk gasps happily and the camera pushes in. One continuous action. Sound: birds and a soft breeze. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম গরম ঘুগনি, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "seconds": 10,
+   "label": "The finished ghugni",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, a brass plate on a swept courtyard mat with a heap of dried yellow peas soaked in water, one potato, one onion and one tomato beside it, no people, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — The ingredients. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Soft light shifts over the dried yellow peas and the vegetables as a breeze moves the banana leaves. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "উপকরণ: এক কাপ হলুদ মটর, একটা আলু, একটা পেঁয়াজ, একটা টমেটো।",
+   "seconds": 10,
+   "label": "The ingredients",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Extreme close-up, vertical 9:16 composition, small steel bowls of mustard oil, ginger paste, yellow turmeric, ground cumin powder and garam masala with a bay leaf, no people, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — More ingredients. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. A faint breeze lifts the bay leaf and light glints on the oil. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "আরও লাগবে সর্ষের তেল, আদা বাটা, হলুদ, জিরেগুঁড়ো আর গরম মশলা।",
+   "seconds": 10,
+   "label": "More ingredients",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting on a low stool watching while MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles closes the lid of a steel pressure cooker holding soaked yellow peas and water on the clay chulha, a pinch of salt in her hand, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Step one, pressure cook the peas. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The lid is locked and the first steam hisses from the cooker. One continuous action. Sound: a soft hiss and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ এক। ভেজানো মটর নুন আর জল দিয়ে প্রেশার কুকারে তিন-চার সিটি দিন।",
+   "seconds": 10,
+   "label": "Step one, pressure cook the peas",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. High-angle shot looking down, vertical 9:16 composition, the hands of MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles with white-and-red shakha-pola bangles, no face, dropping diced potato into an opened steel pressure cooker of boiled yellow peas, steam rising, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Step two, add the potato. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The potato cubes drop into the peas as steam rises from the cooker. One continuous action. Sound: soft bubbling and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ দুই। চাপ কমলে কাটা আলু দিয়ে আরেক সিটি দিন।",
+   "seconds": 10,
+   "label": "Step two, add the potato",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Over-the-shoulder shot from behind, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles seen from behind frying chopped onion and ginger paste in mustard oil in a steel kadhai on the clay chulha, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet sitting far away on a mat in the background watching, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Step three, fry the onion. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The onion turns golden as the spoon stirs. One continuous action. Sound: a soft sizzle and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ তিন। কড়াইয়ে সর্ষের তেলে পেঁয়াজ আর আদা মাঝারি আঁচে ভাজুন।",
+   "seconds": 10,
+   "label": "Step three, fry the onion",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, the hands of MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles with white-and-red shakha-pola bangles, no face, stirring chopped red tomato, yellow turmeric and ground cumin powder into golden onions in a steel kadhai, thick red masala, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Step four, cook the masala. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The tomato softens into a thick red masala as the spoon stirs. One continuous action. Sound: a soft sizzle. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ চার। টমেটো, হলুদ, জিরেগুঁড়ো দিয়ে পাঁচ মিনিট কষান।",
+   "seconds": 10,
+   "label": "Step four, cook the masala",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Low-angle shot, vertical 9:16 composition, the hands of MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles with white-and-red shakha-pola bangles, no face, pouring boiled yellow peas and potato into a steel kadhai of thick red masala which simmers gently with bubbles, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Step five, simmer the ghugni. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The peas and potato slide into the masala and the gravy bubbles and thickens. One continuous action. Sound: soft bubbling and a quiet fire. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ পাঁচ। সেদ্ধ মটর আলু দিয়ে দশ মিনিট ফুটিয়ে ঘন করুন।",
+   "seconds": 10,
+   "label": "Step five, simmer the ghugni",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium two-shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles sprinkling garam masala and fresh green coriander leaves over a brass bowl of ghugni with a lemon wedge on the side while TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet smiles beside her, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — Step six, finish and serve. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. A pinch of garam masala falls over the curry and steam rises. One continuous action. Sound: birds and soft laughter. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "ধাপ ছয়। গরম মশলা, ধনেপাতা আর লেবুর রস দিয়ে পরিবেশ করুন।",
+   "seconds": 10,
+   "label": "Step six, finish and serve",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Wide shot, vertical 9:16 composition, MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles, TUKTUK — a cheerful six-year-old girl with short black bob hair, a red hairclip and a cream frock with small red flowers, bare feet and BABA — a smiling man of about 40 with a black moustache, a white sleeveless vest and a blue check lungi sitting together on the veranda step sharing brass bowls of ghugni at golden hour, in the sunlit mud-plastered courtyard with a clay-tile roof, a hanging lantern, a bamboo fence and banana leaves softly painted behind, a clay chulha with burning firewood nearby. Only the people named here are in the picture, no one else. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Sharing the ghugni. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. The family laughs and passes the bowls as the camera pulls slowly back. One continuous action. Sound: birds and soft laughter. The motion continues smoothly to the very last frame. Keep the food, cookware and people identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "narration": "গরম গরম ঘুগনি। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "seconds": 10,
+   "label": "Sharing the ghugni"
+  }
+ ],
+ "segments": [
+  {
+   "narration": "গরম গরম ঘুগনি, ঠিক মাপে! পুরো রেসিপি আর সব ধাপ জানতে, শেষ পর্যন্ত দেখুন।",
+   "cuts": [
+    {
+     "clip": 1,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 1,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "উপকরণ: এক কাপ হলুদ মটর, একটা আলু, একটা পেঁয়াজ, একটা টমেটো।",
+   "cuts": [
+    {
+     "clip": 2,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 2,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ কাপ হলুদ মটর / 1 cup yellow peas",
+     "at": 0.3,
+     "dur": 1.5
+    },
+    {
+     "text": "১টি আলু / 1 potato",
+     "at": 1.9,
+     "dur": 1.1
+    },
+    {
+     "text": "১টি পেঁয়াজ / 1 onion",
+     "at": 3.1,
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "narration": "আরও লাগবে সর্ষের তেল, আদা বাটা, হলুদ, জিরেগুঁড়ো আর গরম মশলা।",
+   "cuts": [
+    {
+     "clip": 3,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 3,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ টেবিল চামচ সর্ষের তেল / 1 tbsp mustard oil",
+     "at": 0.2,
+     "dur": 1.5
+    },
+    {
+     "text": "১ চা-চামচ আদা বাটা / 1 tsp ginger paste",
+     "at": 1.8,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ এক। ভেজানো মটর নুন আর জল দিয়ে প্রেশার কুকারে তিন-চার সিটি দিন।",
+   "cuts": [
+    {
+     "clip": 4,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 4,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৩-৪ সিটি / 3-4 whistles",
+     "at": 0.8,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ দুই। চাপ কমলে কাটা আলু দিয়ে আরেক সিটি দিন।",
+   "cuts": [
+    {
+     "clip": 5,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 5,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১ সিটি / 1 whistle",
+     "at": 0.6,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ তিন। কড়াইয়ে সর্ষের তেলে পেঁয়াজ আর আদা মাঝারি আঁচে ভাজুন।",
+   "cuts": [
+    {
+     "clip": 6,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 6,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "মাঝারি আঁচ / medium heat 5 মিনিট",
+     "at": 0.6,
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ চার। টমেটো, হলুদ, জিরেগুঁড়ো দিয়ে পাঁচ মিনিট কষান।",
+   "cuts": [
+    {
+     "clip": 7,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 7,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "৫ মিনিট / 5 min",
+     "at": 0.5,
+     "dur": 1.8
+    },
+    {
+     "text": "½ চা-চামচ হলুদ / ½ tsp turmeric",
+     "at": 2.4,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ পাঁচ। সেদ্ধ মটর আলু দিয়ে দশ মিনিট ফুটিয়ে ঘন করুন।",
+   "cuts": [
+    {
+     "clip": 8,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 8,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": [
+    {
+     "text": "১০ মিনিট / 10 min",
+     "at": 0.7,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "narration": "ধাপ ছয়। গরম মশলা, ধনেপাতা আর লেবুর রস দিয়ে পরিবেশ করুন।",
+   "cuts": [
+    {
+     "clip": 9,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 9,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  },
+  {
+   "narration": "গরম গরম ঘুগনি। আপনার বাড়িতে কীভাবে হয়? কমেন্টে লিখুন।",
+   "cuts": [
+    {
+     "clip": 10,
+     "start": 0,
+     "end": 4
+    },
+    {
+     "clip": 10,
+     "start": 4,
+     "end": 8
+    }
+   ],
+   "measure": []
+  }
+ ],
+ "durations": [
+  6.3,
+  5.3,
+  4.5,
+  5.2,
+  3.6,
+  4.6,
+  4.4,
+  4.5,
+  4.6,
+  4.8,
+  6.2
+ ]
+}

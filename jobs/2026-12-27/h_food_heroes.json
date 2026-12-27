@@ -1,0 +1,68 @@
+{
+ "kind": "drama",
+ "channel": "rupkotha",
+ "ratio": "9:16",
+ "clips_only": true,
+ "outro": false,
+ "language": "bn",
+ "series": "RupkotharRannaghor",
+ "style": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16.",
+ "ambient": true,
+ "music": false,
+ "series_hashtag": "#rupkotharrannaghor",
+ "format": "sample",
+ "title": "Rupkothar food hero shots 27 Dec",
+ "length": 40,
+ "scenes": [
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Close-up, vertical 9:16 composition, a brass bowl of Bengali ghugni yellow peas curry topped with chopped onion, green coriander and a lemon wedge, thin steam rising, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Ghugni close. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam curls up and a glint of light moves across the curry. The food stays exactly as in the start image. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food and cookware identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "seconds": 10,
+   "label": "Ghugni close",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Top-down shot, vertical 9:16 composition, a brass bowl of ghugni beside a steel plate of green coriander and a lemon wedge and a small bowl of chopped onion, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Ghugni overhead. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. A gentle breeze moves the banana leaves and light shifts over the food. The food stays exactly as in the start image. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food and cookware identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "seconds": 10,
+   "label": "Ghugni overhead",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Low-angle shot, vertical 9:16 composition, a brass thali with a bowl of yellow dal, a steel bowl of white rice, a peeled boiled egg, a few white garlic cloves, a lemon wedge and fresh green coriander, thin steam rising, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hacks thali low. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. Steam curls up and a glint of light moves across the food. The food stays exactly as in the start image. One continuous action. Sound: a soft bubbling and birds. The motion continues smoothly to the very last frame. Keep the food and cookware identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "seconds": 10,
+   "label": "Hacks thali low",
+   "transition": "dissolve"
+  },
+  {
+   "image_prompt": "Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Medium shot, vertical 9:16 composition, a steel bowl of whole yellow lemons beside a steel airtight box and a bowl of fresh green coriander in cold water, on a swept earth courtyard floor beside a mud-plastered cottage wall with a hanging lantern, a bamboo fence and banana leaves softly painted behind. No people, no hands and no faces anywhere in the picture, only the food. No text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hacks table medium. Hand-painted storybook illustration, bold ink outlines, rich saturated colours, golden-hour light, Bengali village courtyard, clay-tile cottage, vertical 9:16. Motion starts on the very first frame. A glint of light moves across the lemons as a breeze stirs the leaves. The food stays exactly as in the start image. One continuous action. Sound: birds. The motion continues smoothly to the very last frame. Keep the food and cookware identical to the start image. No one speaks. No subtitles, no captions, no words or letters on screen.",
+   "seconds": 10,
+   "label": "Hacks table medium"
+  }
+ ],
+ "context": [
+  "food hero",
+  "ghugni",
+  "thali"
+ ],
+ "upload": {
+  "title": "Food hero sample",
+  "description": "Food-only hero pictures for post cards, not for publishing.",
+  "tags": [
+   "sample",
+   "food",
+   "ghugni",
+   "thali",
+   "bengali",
+   "recipe"
+  ]
+ },
+ "characters": [
+  {
+   "name": "MAA",
+   "tag": "MAA — a smiling Bengali mother of about 35 with a round face, black hair in a low bun, red sindoor in her parting and a small red bindi, a white saree with a broad red border and a red blouse, white-and-red shakha-pola bangles"
+  }
+ ]
+}
