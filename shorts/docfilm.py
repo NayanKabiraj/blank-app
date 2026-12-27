@@ -267,7 +267,7 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
         dur = total + END
         fc.append(f"[{len(chunks) + 1}:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,volume={float(mus['volume'])},afade=t=in:st=0:d={float(mus.get('fade_in', 3))},"
                   f"afade=t=out:st={dur - float(mus.get('fade_out', 4)):.2f}:d={float(mus.get('fade_out', 4))}[mus]")
-        fc.append(f"[{len(chunks)}:a][mus]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
+        fc.append(f"[{len(chunks)}:a][mus]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
     else:
         fc.append(f"[{len(chunks)}:a]loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
     _ff(*sum((["-i", cf] for _, cf in chunks), []), "-i", voice, *(["-i", str(_loop_bed(REPO / mus["file"], total + END, work))] if mus else []),
