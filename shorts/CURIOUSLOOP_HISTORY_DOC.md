@@ -163,3 +163,7 @@ Source: the owner's "Master production prompt, cinematic graphic-novel wildlife 
 5. **Fact register split.** In `research/fact_check.md` every claim row carries three columns: *Author says* (Corbett's own words or paraphrase), *Independently confirmed* (a second publisher opened, or NOT AVAILABLE) and *Status* (VERIFIED only when two independent publishers say it; single primary account = PARTIALLY VERIFIED). Estimates stay estimates (the tiger's length is "measured by the author, unwitnessed"). Never silently correct the author: write the correction in the register.
 
 Also from the same prompt, already in force here: locked camera, evidence close-ups as deliberate inset shots (pugmarks, hair on a thorn), no speech bubbles or embedded text, no children's-cartoon look, an honest conservation-minded close that does not rewrite history. NOT adopted: split-frame comic panels, one folder per scene, the seven-stage 'never skip' flow (the daily routine keeps its own order).
+
+
+## Source books (27 Dec 2026)
+Corbett's books are in `strategy/sources/jim-corbett-omnibus.pdf`; the page index is `strategy/sources/README.md`.
