@@ -1,0 +1,152 @@
+{
+ "kind": "drama",
+ "ambient": true,
+ "clips_only": true,
+ "outro": false,
+ "music": false,
+ "channel": "storybook",
+ "ratio": "9:16",
+ "length": 100,
+ "language": "hi",
+ "series": "CookingHacks",
+ "playlist": "CookingHacks",
+ "style": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16.",
+ "characters": [
+  {
+   "name": "Dida",
+   "tag": "DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none"
+  },
+  {
+   "name": "Tuktuk",
+   "tag": "TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none"
+  },
+  {
+   "name": "Dadu",
+   "tag": "DADU — 74, thin and tall, short white beard, round wire glasses, white kurta and a checked green gamchha over one shoulder; voice: none"
+  }
+ ],
+ "title": "Dadi Ke 5 Nuskhe Nimbu Lahsun Anda Dhaniya fix",
+ "series_hashtag": "#dadikenuskhe",
+ "scenes": [
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Wide shot, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting on a low stool pointing at a steel bowl of yellow lemons beside a steel plate of garlic bulbs, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none raises one hand gently to say wait with a kind smile, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S01 — Lemons and garlic. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk reaches toward the lemons; Dida gently lifts her hand and smiles as steam rises from a pot. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft fire and a bubbling pot. No music. No subtitles. No on-screen text.",
+   "narration": "नींबू से रस कम निकलता है? रुकिए! आज दादी के पाँच नुस्खे, हर एक कारण के साथ।",
+   "seconds": 10,
+   "transition": "match_on_action",
+   "label": "Lemons and garlic"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium shot, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting on a low stool pointing at a bowl of yellow lemons, a steel pot of boiled eggs and a bunch of green coriander, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none nods with a smile beside a small steel ladle, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S02 — Tuktuk's questions. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk points from the lemons to the garlic to the boiled eggs while Dida nods and smiles. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a quiet fire and soft steam. No music. No subtitles. No on-screen text. No text, letters, captions or subtitles anywhere in the picture.",
+   "narration": "टुकटुक ने पूछा, दादी, नींबू से ज़्यादा रस कैसे निकले, लहसुन जल्दी कैसे छिले, और उबले अंडे का छिलका कैसे उतरे?",
+   "seconds": 10,
+   "transition": "match_on_action",
+   "label": "Tuktuk's questions"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none pressing and rolling a whole yellow lemon under her palm on a wooden board, a steel bowl beside it, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S03 — Hack one: roll the lemon. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The lemon rolls back and forth under the pressing palm as a little steam drifts by. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft rolling on wood and a quiet fire. No music. No subtitles. No on-screen text.",
+   "narration": "पहला नुस्खा। नींबू को बिना काटे हथेली से दबाकर मेज़ पर खूब घुमाइए। माइक्रोवेव हो तो पंद्रह सेकंड गरम कीजिए। रेशे ढीले पड़ते हैं, रस ज़्यादा निकलता है।",
+   "seconds": 10,
+   "transition": "match_on_action",
+   "label": "Hack one: roll the lemon"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Extreme close-up, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none holding two matching steel bowls rim to rim with white garlic cloves inside, papery skins flying loose, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S04 — Hack two: shake the garlic. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The two bowls shake together and loosened papery skins drift out. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a rattling of steel bowls. No music. No subtitles. No on-screen text.",
+   "narration": "दूसरा नुस्खा। लहसुन की कलियाँ दो एक जैसे स्टील के कटोरों के बीच रखकर तीस सेकंड ज़ोर से हिलाइए। छिलके अक्सर खुद ढीले होकर निकल जाते हैं।",
+   "seconds": 10,
+   "transition": "match_on_action",
+   "label": "Hack two: shake the garlic"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. High-angle shot looking down, vertical 9:16 composition. the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none lowering a boiled egg with a steel ladle from a pot into a big steel bowl of cold water, several eggs already in the water, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S05 — Hack three: cold water for eggs. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The egg slips into the cold water and ripples spread over the bowl. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft splash and bubbling pot. No music. No subtitles. No on-screen text.",
+   "narration": "तीसरा नुस्खा। उबला अंडा तुरंत ठंडे पानी में पाँच मिनट रखिए, फिर छीलिए। ठंडक से सफ़ेदी सिकुड़कर झिल्ली से अलग होती है, छिलका आसानी से उतरता है।",
+   "seconds": 10,
+   "transition": "match_on_action",
+   "label": "Hack three: cold water for eggs"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Low-angle shot, vertical 9:16 composition. a limp wilted bunch of green coriander lying in a steel bowl of cold water, the hands of DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none gently pressing the stems under the water, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S06 — Hack four: revive the coriander. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The wilted leaves slowly lift and stand up in the cold water. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: gentle water and a quiet fire. No music. No subtitles. No on-screen text.",
+   "narration": "चौथा नुस्खा। मुरझाया हरा धनिया डंठल का सिरा तोड़कर पंद्रह-बीस मिनट ठंडे पानी में रखिए। पानी लौटने से पत्ते फिर तन जाते हैं।",
+   "seconds": 10,
+   "transition": "match_on_action",
+   "label": "Hack four: revive the coriander"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Over-the-shoulder shot from behind, vertical 9:16 composition. DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none seen from behind placing whole yellow lemons into a steel airtight box beside a white refrigerator, TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting far away on a mat in the background watching, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S07 — Hack five: store the lemons. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The lemons are laid in the box and the lid is closed. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a lid clicking and a fridge hum. No music. No subtitles. No on-screen text.",
+   "narration": "पाँचवाँ नुस्खा। साबुत नींबू हवाबंद डिब्बे या बंद थैली में फ्रिज में रखिए। खुली मेज़ पर हफ़्ते भर में सख़्त हो जाते हैं, बंद डिब्बे में तीन-चार हफ़्ते टिकते हैं।",
+   "seconds": 10,
+   "transition": "match_on_action",
+   "label": "Hack five: store the lemons"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Medium two-shot, vertical 9:16 composition. TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting on the mat shaking two steel bowls with garlic cloves and a bowl of cold water with green coriander beside him, while DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none stands beside the clay chulha stirring a pot, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S08 — Tuktuk helps. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Tuktuk shakes the two bowls while Dida stirs the pot. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a quiet fire and rattling bowls. No music. No subtitles. No on-screen text.",
+   "narration": "टुकटुक ने लहसुन दो कटोरों में हिलाया और हरा धनिया पानी में रखा। आग और उबलता पानी दादी ने सँभाला। टुकटुक दूर बैठा रहा।",
+   "seconds": 10,
+   "transition": "match_on_action",
+   "label": "Tuktuk helps"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Top-down shot, vertical 9:16 composition. a brass plate on a woven mat with a steel bowl of yellow dal, a steel bowl of white rice, a peeled boiled egg, a few white garlic cloves, a lemon wedge and fresh green coriander, TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none and DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none seated at the edges of the picture smiling, inside a mud-walled village kitchen with a small wooden window, a clay chulha stove with burning firewood, brass and steel pots on a wooden shelf, a woven mat on the floor. Indoors only: the brown mud wall and the small wooden window with soft clear cool winter morning light outside are directly behind, no trees, no sky and no open courtyard in the frame. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S09 — The finished meal. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. Steam rises from the dal and rice; Tuktuk reaches for a spoon and Dida smiles. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: a soft fire and gentle steam. No music. No subtitles. No on-screen text.",
+   "narration": "थाली तैयार है: दाल-चावल, उबला अंडा, छिले लहसुन, नींबू की फाँक और हरा धनिया। आपको कौन सा नुस्खा सबसे काम का लगा? कमेंट में बताइए।",
+   "seconds": 10,
+   "transition": "match_on_action",
+   "label": "The finished meal"
+  },
+  {
+   "image_prompt": "Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Wide shot, vertical 9:16 composition. DIDA — 70, kind round wrinkled face, silver hair in a low bun, white cotton saree with a thin red border, one thin gold bangle on each wrist; voice: none and TUKTUK — 7-year-old boy, big curious eyes, messy black hair, faded sky-blue half-sleeve shirt and brown shorts, barefoot; voice: none sitting together on the veranda steps looking at the sky, kitchen smoke curling from the thatch. Rich detail in every texture, soft painterly shading, gentle depth of field, the subject fills the frame, no text, letters or numbers anywhere in the picture.",
+   "video_prompt": "S10 — Calm ending. Hand-drawn Japanese anime-film look, lush watercolour backgrounds with soft brush texture, soft cel-shaded characters with simple gentle faces, big soft clouds and dappled sunlight through leaves, warm pastel-green and golden colours, nostalgic 1990s Bengal village, vertical 9:16. Motion starts on the very first frame. The camera pulls slowly back as the sun sinks and birds fly home across the sky. The clip keeps one calm continuous movement for the whole ten seconds. Keep faces, hands, clothes, food and props identical to the start image. No one speaks. Sound: evening birds and crickets starting. No music. No subtitles. No on-screen text.",
+   "narration": "अगला नुस्खा किस चीज़ का हो? कमेंट में ज़रूर बताइए। कल फिर मिलेंगे, दादी की रसोई में।",
+   "seconds": 10,
+   "label": "Calm ending"
+  }
+ ],
+ "context": [
+  "nimbu se zyada ras kaise nikale",
+  "lahsun jaldi kaise chhile",
+  "ubla anda chhilne ka tarika",
+  "hara dhaniya murjha jaye to kya kare",
+  "nimbu fridge me kaise rakhe",
+  "kitchen tips in hindi"
+ ],
+ "upload": {
+  "title": "नींबू से ज़्यादा रस कैसे निकालें? 5 रसोई नुस्खे #dadikenuskhe #nimburas",
+  "description": "▶ पिछला वीडियो: https://youtu.be/MoKrbqVN_6U\nनींबू से रस कैसे ज़्यादा निकले? लहसुन जल्दी कैसे छिले? उबले अंडे का छिलका कैसे उतरे? दादी के 5 नुस्खे, हर एक का कारण सहित:\n1. नींबू को बिना काटे हथेली से दबाकर मेज़ पर खूब घुमाइए। माइक्रोवेव हो तो पंद्रह सेकंड गरम कीजिए। रेशे ढीले पड़ते हैं, रस ज़्यादा निकलता है।\n2. लहसुन की कलियाँ दो एक जैसे स्टील के कटोरों के बीच रखकर तीस सेकंड ज़ोर से हिलाइए। छिलके अक्सर खुद ढीले होकर निकल जाते हैं।\n3. उबला अंडा तुरंत ठंडे पानी में पाँच मिनट रखिए, फिर छीलिए। ठंडक से सफ़ेदी सिकुड़कर झिल्ली से अलग होती है।\n4. मुरझाया हरा धनिया पंद्रह-बीस मिनट ठंडे पानी में रखिए, पानी लौटने से पत्ते फिर तन जाते हैं।\n5. साबुत नींबू हवाबंद डिब्बे या बंद थैली में फ्रिज में रखिए, तीन-चार हफ़्ते टिकते हैं।\nआपको कौन सा नुस्खा सबसे काम का लगा? कमेंट में बताइए। This video is AI-generated (pictures and voice).\n\n#dadikenuskhe #nimburas #lahsunchhilna #ubleande #haradhaniya",
+  "tags": [
+   "nimbu se jyada ras kaise nikale",
+   "lahsun ko jaldi kaise chile",
+   "garlic chilne ka tarika",
+   "uble ande chilne ka tarika",
+   "hara dhaniya ko fresh kaise rakhe",
+   "nimbu fridge mein kaise rakhen",
+   "kitchen tips in hindi",
+   "kitchen life hacks"
+  ],
+  "hashtags": [
+   "#dadikenuskhe",
+   "#nimburas",
+   "#lahsunchhilna",
+   "#ubleande",
+   "#haradhaniya"
+  ]
+ },
+ "notes": "Cooking Hacks Short in Hindi, 27 Dec 2026 (rule 47). Theme: lemons, garlic, boiled eggs, wilted coriander. Weather: clear cool winter morning. Story beat: Tuktuk only shakes the garlic bowls and puts the coriander in cold water; fire, boiling water and eggs handled by Dida, Tuktuk sits far; no knife in any picture. Hacks (none used before; checked every earlier daily job 13-26 Dec): 1 familiar: roll the whole lemon under the palm (or microwave 15 s); loosens the membranes so more juice; PARTIALLY VERIFIED from search results only, no page opened (The Takeout, Tasting Table, Well+Good, AOL/EatingWell; yield claims 20-25 % more are anecdotal, not stated). 2 TECHNIQUE: garlic cloves between two matching steel bowls, shake 30 s; skins loosen; PARTIALLY VERIFIED from search results (America's Test Kitchen/Cook's Illustrated, Tasting Table, Chowhound, The Takeout; testers disagree, so the line says 'often'). 3 TECHNIQUE: boiled egg into cold water 5 min then peel; the white contracts from the membrane; PARTIALLY VERIFIED from search results (America's Test Kitchen, Chowhound, Food Republic, Tasting Table; explanations differ, contraction is the most common). 4 RESCUE: wilted coriander 15-20 min in cold water; water returns to the cells (turgor); PARTIALLY VERIFIED from search results (America's Test Kitchen, Food52, The Clever Carrot; basil is the exception, coriander and mint fine). 5 STORAGE: whole lemons in an airtight box or sealed bag in the fridge last 3-4 weeks versus about a week on the counter; PARTIALLY VERIFIED from search results (Cook's Illustrated, Glad, MasterClass, The Kitchn). Commonness: none on the too-common list. Learning applied: promise-first opening, unique title, rescue and storage hacks. Rule 53: older-video link to the previous StorySutra hacks Short MoKrbqVN_6U. Viral: none used.",
+ "keep_clips": {
+  "1": 55021369,
+  "3": 55021497,
+  "4": 55021521,
+  "5": 55021547,
+  "6": 55021597,
+  "7": 55021726,
+  "8": 55021759,
+  "9": 55021779,
+  "10": 55021795
+ }
+}
