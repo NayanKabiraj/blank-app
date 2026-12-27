@@ -1,1430 +1,1340 @@
 {
- "generated": "2026-12-26T17:29:18+00:00",
+ "generated": "2026-12-27T00:10:33+00:00",
  "queries": {
-  "jasoosi kahani hindi": {
+  "nimbu se zyada ras kaise nikale": {
    "suggest": [
     {
-     "phrase": "jasoosi kahaniyan hindi mein",
-     "score": 11.5
-    },
-    {
-     "phrase": "jasusi kahani hindi mein",
-     "score": 5.08
-    },
-    {
-     "phrase": "jasoosi story in hindi",
-     "score": 2.87
-    },
-    {
-     "phrase": "jasusi story in hindi",
-     "score": 2.45
-    },
-    {
-     "phrase": "jasusi kahani",
-     "score": 2.0
-    },
-    {
-     "phrase": "detective story in hindi",
-     "score": 1.45
-    },
-    {
-     "phrase": "jasoosi paheliyan",
-     "score": 0.5
-    },
-    {
-     "phrase": "jasusi paheliyan in hindi",
-     "score": 0.5
-    },
-    {
-     "phrase": "jasoosi kahani",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 1364,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 93,
-    "recurring_words": [
-     "hindi",
-     "kahani",
-     "detective",
-     "story",
-     "jasoosi",
-     "kahaniyan",
-     "suno",
-     "stories",
-     "animation",
-     "sherlock"
-    ],
-    "common_tags": [
-     "detective stories in hindi",
-     "detective stories",
-     "suno kahani horror",
-     "sherlock holmes stories in hindi",
-     "jasoosi kahaniyan",
-     "hindi detective stories"
-    ],
-    "outliers": [
-     {
-      "title": "कैसे एक सब्ज़ीवाली के तराज़ू से पकड़ा गया खतरनाक ISI जासूस? | 2D Animation",
-      "channel": "The Intel Files",
-      "views": 495468,
-      "subs": 2980,
-      "ratio": 166.3,
-      "age_days": 45,
-      "seconds": 625,
-      "tags": []
-     },
-     {
-      "title": "भारतीय सेना में छुपा था पाकिस्तानी जासूस! | एक गलती ने खोली पहचान | 2D Animation",
-      "channel": "The Intel Files",
-      "views": 120518,
-      "subs": 2980,
-      "ratio": 40.4,
-      "age_days": 95,
-      "seconds": 1063,
-      "tags": []
-     },
-     {
-      "title": "सफ़ेद बटन वाला दर्ज़ी — 1965 | एक अनसुनी जासूसी कहानी | Full Hindi Spy Documentary",
-      "channel": "mic_speak_videos",
-      "views": 17048,
-      "subs": 126,
-      "ratio": 17.0,
-      "age_days": 3,
-      "seconds": 1469,
-      "tags": []
-     },
-     {
-      "title": "नाई निकला ISI का जासूस! 4 साल तक किसी को शक नहीं हुआ | Barber ISI Secret | 2D Animation",
-      "channel": "Farhan Files",
-      "views": 56170,
-      "subs": 6870,
-      "ratio": 8.2,
-      "age_days": 146,
-      "seconds": 812,
-      "tags": [
-       "2D ANIMATION documentry video",
-       "2d animation",
-       "farhan Files",
-       "documentry video",
-       "army video",
-       "isi agent video"
-      ]
-     },
-     {
-      "title": "जासूसी कहानी- मालगोदाम में चोरी । गोपाल राम गहमरी । Manjit Thakur #detective #kahani #kahaniyan #yt",
-      "channel": "Kissa Kahani",
-      "views": 29494,
-      "subs": 5970,
-      "ratio": 4.9,
-      "age_days": 690,
-      "seconds": 2670,
-      "tags": [
-       "success story english",
-       "dare to do stories",
-       "chariot festival live",
-       "real crime stories",
-       "crime stories",
-       "orissa latest"
-      ]
-     },
-     {
-      "title": "Detective Story- Mystery By Sherlock Holmes | Jasoosi Kahaniyan | Detective Stories in Hindi.",
-      "channel": "Suno Kahani Horror Podcast",
-      "views": 173153,
-      "subs": 46700,
-      "ratio": 3.7,
-      "age_days": 1299,
-      "seconds": 1941,
-      "tags": [
-       "sherlock holmes new story",
-       "sherlock holmes mysteries",
-       "sherlock holmes stories in hindi",
-       "detective stories",
-       "detective stories in hindi",
-       "jasoosi kahaniyan"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Spying Scandal: कहानी उस जासूसी स्कैंडल की जिसने भारत सरकार को हिलाकर रख दिया- विवेचना (BBC Hindi)",
-      "channel": "BBC News Hindi",
-      "views": 764827,
-      "subs": 22100000,
-      "ratio": 0.0,
-      "age_days": 776,
-      "seconds": 1039,
-      "tags": [
-       "BBC Hindi",
-       "hindi news",
-       "news in hindi",
-       "Spying Scandal",
-       "Rajiv Gandhi",
-       "PM"
-      ]
-     },
-     {
-      "title": "कैसे एक सब्ज़ीवाली के तराज़ू से पकड़ा गया खतरनाक ISI जासूस? | 2D Animation",
-      "channel": "The Intel Files",
-      "views": 495468,
-      "subs": 2980,
-      "ratio": 166.3,
-      "age_days": 45,
-      "seconds": 625,
-      "tags": []
-     },
-     {
-      "title": "Meet India’s Best Private Detective | Mr. Naman Jain Tells Untold Stories| Ep 113",
-      "channel": "The Motor Mouth",
-      "views": 469673,
-      "subs": 6810000,
-      "ratio": 0.1,
-      "age_days": 430,
-      "seconds": 3408,
-      "tags": [
-       "The motormouth",
-       "Bollywood mystery",
-       "Bollywood detective story",
-       "6 crore necklace case",
-       "Detective Naman Jain",
-       "Bollywood theft investigation"
-      ]
-     },
-     {
-      "title": "Detective Story- Mystery By Sherlock Holmes | Jasoosi Kahaniyan | Detective Stories in Hindi.",
-      "channel": "Suno Kahani Horror Podcast",
-      "views": 173153,
-      "subs": 46700,
-      "ratio": 3.7,
-      "age_days": 1299,
-      "seconds": 1941,
-      "tags": [
-       "sherlock holmes new story",
-       "sherlock holmes mysteries",
-       "sherlock holmes stories in hindi",
-       "detective stories",
-       "detective stories in hindi",
-       "jasoosi kahaniyan"
-      ]
-     },
-     {
-      "title": "भारतीय सेना में छुपा था पाकिस्तानी जासूस! | एक गलती ने खोली पहचान | 2D Animation",
-      "channel": "The Intel Files",
-      "views": 120518,
-      "subs": 2980,
-      "ratio": 40.4,
-      "age_days": 95,
-      "seconds": 1063,
-      "tags": []
-     }
-    ]
-   }
-  },
-  "detective story in hindi": {
-   "suggest": [
-    {
-     "phrase": "detective stories in hindi",
-     "score": 4.25
-    },
-    {
-     "phrase": "detective story in hindi audio",
-     "score": 4.0
-    },
-    {
-     "phrase": "detective story",
-     "score": 3.16
-    },
-    {
-     "phrase": "detective story in hindi animation",
-     "score": 3.0
-    },
-    {
-     "phrase": "detective story in hindi movie",
-     "score": 2.83
-    },
-    {
-     "phrase": "story in hindi fairy tales new detective ace",
-     "score": 2.83
-    },
-    {
-     "phrase": "the dying detective story in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "a detective is born story in hindi",
-     "score": 1.68
-    },
-    {
-     "phrase": "detective mehul horror story in hindi",
-     "score": 1.64
-    },
-    {
-     "phrase": "detective kahani in hindi",
-     "score": 1.26
-    },
-    {
-     "phrase": "real detective story in hindi",
-     "score": 1.25
-    },
-    {
-     "phrase": "detective conan love story in hindi",
-     "score": 1.2
-    },
-    {
-     "phrase": "pocket fm story in hindi detective vikrant",
-     "score": 1.2
-    },
-    {
-     "phrase": "detective byomkesh bakshy story in hindi",
-     "score": 1.17
-    },
-    {
-     "phrase": "detective story explained in hindi",
-     "score": 1.12
-    },
-    {
-     "phrase": "the dying detective story in hindi animation",
-     "score": 1.08
-    },
-    {
-     "phrase": "the dying detective story in hindi class 8",
-     "score": 1.08
-    },
-    {
-     "phrase": "the dying detective story in hindi class 10",
-     "score": 1.0
-    },
-    {
-     "phrase": "sheep detective story in hindi",
-     "score": 1.0
-    },
-    {
-     "phrase": "sherlock holmes detective story in hindi",
-     "score": 0.83
-    },
-    {
-     "phrase": "pocket fm story in hindi detective",
-     "score": 0.67
-    },
-    {
-     "phrase": "tenali raman the detective story in hindi",
-     "score": 0.64
-    },
-    {
-     "phrase": "detective horror story in hindi",
-     "score": 0.61
-    },
-    {
-     "phrase": "best detective story in hindi",
-     "score": 0.5
-    },
-    {
-     "phrase": "expert detective story in hindi",
-     "score": 0.5
-    },
-    {
-     "phrase": "true detective story explained in hindi",
-     "score": 0.5
-    },
-    {
-     "phrase": "feluda detective story in hindi",
-     "score": 0.5
-    },
-    {
-     "phrase": "story in hindi fairy tales detective ace",
-     "score": 0.38
-    },
-    {
-     "phrase": "detective mehul stories in hindi",
-     "score": 0.35
-    },
-    {
-     "phrase": "detective horror stories in hindi",
-     "score": 0.34
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 2431,
-    "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 87,
-    "recurring_words": [
-     "detective",
-     "hindi",
-     "story",
-     "stories",
-     "crime",
-     "holmes",
-     "mystery",
-     "jasusi",
-     "kahaniyan",
-     "sherlock"
-    ],
-    "common_tags": [
-     "crime stories",
-     "murder mystery",
-     "audio book hindi by neelima",
-     "ऑडियो बुक्स इन हिंदी",
-     "best hindi audiobooks",
-     "detective stories in hindi",
-     "hindi audiobook",
-     "khooni monday"
-    ],
-    "outliers": [
-     {
-      "title": "ज़हरीली मूर्ति का राज़ | बंद कमरे की मर्डर मिस्ट्री | #byomkeshbakshi | Hindi Detective Mystery",
-      "channel": "Jasoosi Kahani Audiobooks",
-      "views": 87200,
-      "subs": 594,
-      "ratio": 87.2,
-      "age_days": 38,
-      "seconds": 3603,
-      "tags": []
-     },
-     {
-      "title": "RAW Agent's Secret Mission: The Phantom Network Exposed | Untold Spy Story |2D Animation",
-      "channel": "Ujjwalogy\n\n",
-      "views": 682163,
-      "subs": 7970,
-      "ratio": 85.6,
-      "age_days": 75,
-      "seconds": 2742,
-      "tags": [
-       "RAW agent",
-       "Intelligence Bureau India",
-       "Spy Thriller",
-       "2D Animation Story",
-       "Crime story Hindi",
-       "Secret agent mission"
-      ]
-     },
-     {
-      "title": "Detective Story- क़त्ल का रहस्य| Detective Mystery Of Malvika| Detective Stories In Hindi| Jasus",
-      "channel": "Suno Kahani Horror Podcast",
-      "views": 374569,
-      "subs": 46700,
-      "ratio": 8.0,
-      "age_days": 578,
-      "seconds": 1765,
-      "tags": [
-       "Sherlock Holmes Stories in hindi",
-       "detective stories in hindi",
-       "hindi jasusi kahaniya",
-       "jasus raman",
-       "bedtime stories in hindi",
-       "hindi audiobook"
-      ]
-     },
-     {
-      "title": "Byomkesh Bakshi - Khoon Ki Lakeer | Detective Story | Sherlok Holmes |",
-      "channel": "Rj Facts",
-      "views": 29822,
-      "subs": 4280,
-      "ratio": 7.0,
-      "age_days": 412,
-      "seconds": 2431,
-      "tags": [
-       "sherlok holmes",
-       "detective story",
-       "murder mystery",
-       "jasoosi kahani",
-       "hindi audiobook",
-       "sherlok holmes book in hindi"
-      ]
-     },
-     {
-      "title": "EP: 4074 | उम्र कैद की सज़ा के बाद पत्नी ने पलट दिया पूरा मर्डर केस",
-      "channel": "Realcrime",
-      "views": 64230,
-      "subs": 11400,
-      "ratio": 5.6,
-      "age_days": 161,
-      "seconds": 2807,
-      "tags": []
-     },
-     {
-      "title": "Byomkesh Bakshi - Room Number 2 | Detective Story in Hindi | Raat Raja",
-      "channel": "Raat Raja",
-      "views": 37990,
-      "subs": 8440,
-      "ratio": 4.5,
-      "age_days": 409,
-      "seconds": 3334,
-      "tags": [
-       "Raat Raja",
-       "podcast hindi",
-       "podcast hindi horror story",
-       "audio story",
-       "audio story in hindi horror",
-       "audio story in hindi"
-      ]
-     },
-     {
-      "title": "Top Lady Detective reveals REAL cases of Extra Marital Affairs, Family Conspiracy & Corporate Frauds",
-      "channel": "WONE",
-      "views": 129478,
-      "subs": 59200,
-      "ratio": 2.2,
-      "age_days": 223,
-      "seconds": 4631,
-      "tags": [
-       "richa jain kalra",
-       "podcast",
-       "wone social",
-       "detective",
-       "crime stories",
-       "crime cases"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "RAW Agent's Secret Mission: The Phantom Network Exposed | Untold Spy Story |2D Animation",
-      "channel": "Ujjwalogy\n\n",
-      "views": 682163,
-      "subs": 7970,
-      "ratio": 85.6,
-      "age_days": 75,
-      "seconds": 2742,
-      "tags": [
-       "RAW agent",
-       "Intelligence Bureau India",
-       "Spy Thriller",
-       "2D Animation Story",
-       "Crime story Hindi",
-       "Secret agent mission"
-      ]
-     },
-     {
-      "title": "Detective Story- क़त्ल का रहस्य| Detective Mystery Of Malvika| Detective Stories In Hindi| Jasus",
-      "channel": "Suno Kahani Horror Podcast",
-      "views": 374569,
-      "subs": 46700,
-      "ratio": 8.0,
-      "age_days": 578,
-      "seconds": 1765,
-      "tags": [
-       "Sherlock Holmes Stories in hindi",
-       "detective stories in hindi",
-       "hindi jasusi kahaniya",
-       "jasus raman",
-       "bedtime stories in hindi",
-       "hindi audiobook"
-      ]
-     },
-     {
-      "title": "Top Lady Detective reveals REAL cases of Extra Marital Affairs, Family Conspiracy & Corporate Frauds",
-      "channel": "WONE",
-      "views": 129478,
-      "subs": 59200,
-      "ratio": 2.2,
-      "age_days": 223,
-      "seconds": 4631,
-      "tags": [
-       "richa jain kalra",
-       "podcast",
-       "wone social",
-       "detective",
-       "crime stories",
-       "crime cases"
-      ]
-     },
-     {
-      "title": "Cyanide Curry Serial Killer | Crime Stories in Hindi | The Crime Show E67🔥🔥",
-      "channel": "The Crime Show by Khooni Monday",
-      "views": 99943,
-      "subs": 540000,
-      "ratio": 0.2,
-      "age_days": 6,
-      "seconds": 682,
-      "tags": [
-       "khooni monday",
-       "horror stories",
-       "the crime show km",
-       "crime stories",
-       "murder mystery",
-       "detective stories hindi"
-      ]
-     },
-     {
-      "title": "ज़हरीली मूर्ति का राज़ | बंद कमरे की मर्डर मिस्ट्री | #byomkeshbakshi | Hindi Detective Mystery",
-      "channel": "Jasoosi Kahani Audiobooks",
-      "views": 87200,
-      "subs": 594,
-      "ratio": 87.2,
-      "age_days": 38,
-      "seconds": 3603,
-      "tags": []
-     }
-    ]
-   }
-  },
-  "mystery story hindi": {
-   "suggest": [
-    {
-     "phrase": "mystery story in hindi",
-     "score": 10.45
-    },
-    {
-     "phrase": "mysterious story in hindi",
-     "score": 5.87
-    },
-    {
-     "phrase": "mystery in hindi",
-     "score": 2.38
-    },
-    {
-     "phrase": "mystery story in hindi real",
-     "score": 2.0
-    },
-    {
-     "phrase": "mystery story in hindi dhruv rathee",
-     "score": 1.83
-    },
-    {
-     "phrase": "mysterious story",
-     "score": 1.72
-    },
-    {
-     "phrase": "mystery story in hindi movie",
-     "score": 1.67
-    },
-    {
-     "phrase": "mystery story",
-     "score": 1.56
-    },
-    {
-     "phrase": "horror mystery story hindi",
-     "score": 1.25
-    },
-    {
-     "phrase": "mystery story in hindi short",
-     "score": 1.24
-    },
-    {
-     "phrase": "crime mystery story hindi",
-     "score": 1.2
-    },
-    {
-     "phrase": "mysteries in hindi",
-     "score": 1.13
-    },
-    {
-     "phrase": "mystery story audiobook hindi",
-     "score": 1.1
-    },
-    {
-     "phrase": "mystery story explained in hindi",
-     "score": 1.1
-    },
-    {
-     "phrase": "best mystery story in hindi",
-     "score": 1.0
-    },
-    {
-     "phrase": "mystery story in hindi for sleep",
-     "score": 1.0
-    },
-    {
-     "phrase": "hindi story kahani mystery",
-     "score": 1.0
-    },
-    {
-     "phrase": "plane 914 mystery hindi story",
-     "score": 1.0
-    },
-    {
-     "phrase": "world mystery story in hindi",
-     "score": 1.0
-    },
-    {
-     "phrase": "mystery story in hindi cartoon",
-     "score": 0.79
-    },
-    {
-     "phrase": "sleep mystery story hindi",
-     "score": 0.62
-    },
-    {
-     "phrase": "mystery story in hindi audio",
-     "score": 0.61
-    },
-    {
-     "phrase": "flight mystery story in hindi",
-     "score": 0.5
-    },
-    {
-     "phrase": "minecraft mystery story in hindi",
-     "score": 0.5
-    },
-    {
-     "phrase": "mystery story podcast hindi",
-     "score": 0.5
-    },
-    {
-     "phrase": "ai story hindi mystery",
-     "score": 0.33
-    },
-    {
-     "phrase": "roblox mystery story in hindi",
-     "score": 0.33
-    },
-    {
-     "phrase": "horror mystery story in hindi",
-     "score": 0.25
-    },
-    {
-     "phrase": "crime mystery story in hindi",
-     "score": 0.2
-    },
-    {
-     "phrase": "mysterious hindi",
-     "score": 0.17
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 1533,
-    "share_shorts": 0.0,
-    "share_questions": 0.13,
-    "median_title_chars": 71,
-    "recurring_words": [
-     "hindi",
-     "story",
-     "stories",
-     "crime",
-     "mystery",
-     "real",
-     "most",
-     "case"
-    ],
-    "common_tags": [
-     "crime stories",
-     "dhruv rathee",
-     "dhruv",
-     "rathee",
-     "dhruv rathee latest video",
-     "indian youtuber",
-     "khan sir",
-     "hindi"
-    ],
-    "outliers": [
-     {
-      "title": "34 Saal Baad Khula Sabse Bada Raaz | Hindi Crime Story ",
-      "channel": "Project X",
-      "views": 692667,
-      "subs": 2390,
-      "ratio": 289.8,
-      "age_days": 141,
-      "seconds": 1613,
-      "tags": [
-       "1992 Ki Sachchi Crime Story Jo 2026 Mein Hui Expose | 34 Saal Baad Khula Sabse Bada Raaz",
-       "Hindi crime Story",
-       "34 Saal Baad Khula Sabse Bada Raaz | Hindi Crime Story",
-       "crime petrol hindi",
-       "Hindi",
-       "crime petrol"
-      ]
-     },
-     {
-      "title": "Bhopal 1991 Terrifying Story| What Happened To The Wife| Fiction Thriller| The Urban Kahanikar",
-      "channel": "The Urban Kahanikar",
-      "views": 742370,
-      "subs": 7360,
-      "ratio": 100.9,
-      "age_days": 110,
-      "seconds": 2044,
-      "tags": [
-       "Stories",
-       "Bed Time stories",
-       "Audio Stories",
-       "Real Life Stories",
-       "Crazy Crime Stories",
-       "Crazy Horror Stories"
-      ]
-     },
-     {
-      "title": "Duniya Ke 5 Sabse Darawne Unsolved Rahasya | Real Horror Stories in Hindi",
-      "channel": "@ZENVORA",
-      "views": 14688,
-      "subs": 484,
-      "ratio": 14.7,
-      "age_days": 1,
-      "seconds": 1166,
-      "tags": [
-       "unsolved mysteries in hindi, real life horror mysteries, duniya ke 5 sabse khaufnak rahasya, dyatlov pass incident hindi, kuldhara village mystery, ss ourang medan ghost ship, the watcher house mystery, flannan isles lighthouse mystery, horror documentary hindi, unsolved horror cases, mysterious events in history, scary true stories hindi, real ghost ship story, unexplained mysteries hindi, zenvora mysteries",
-       "​#UnsolvedMysteries",
-       "#HorrorMysteries",
-       "#RealHorrorStories",
-       "#Kuldhara"
-      ]
-     },
-     {
-      "title": "The Most Mysterious Disappearance Ever | Story No - 79",
-      "channel": "1 AM Show",
-      "views": 218365,
-      "subs": 38900,
-      "ratio": 5.6,
-      "age_days": 59,
-      "seconds": 2940,
-      "tags": [
-       "mystery",
-       "unsolved mystery",
-       "Story No - 79",
-       "true crime documentary",
-       "true story",
-       "story time"
-      ]
-     },
-     {
-      "title": "FINLAND’s MOST HORRIFIC MURD€R CASE | HINDI TRUECRIME DOCUMANTERY ",
-      "channel": "HINDI CRIME EXPOSE®",
-      "views": 137909,
-      "subs": 45900,
-      "ratio": 3.0,
-      "age_days": 57,
-      "seconds": 1757,
-      "tags": [
-       "hindi",
-       "crime",
-       "truecrime",
-       "horror",
-       "real story",
-       "podcast"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "India's GHOST Village | How 80,000 People Vanished in Kuldhara? | Dhruv Rathee",
-      "channel": "Dhruv Rathee",
-      "views": 17701561,
-      "subs": 33500000,
-      "ratio": 0.5,
-      "age_days": 202,
-      "seconds": 1409,
-      "tags": [
-       "Dhruv Rathee",
-       "Dhruv",
-       "Rathee",
-       "Dhruv Rathee latest video",
-       "indian youtuber",
-       "khan sir"
-      ]
-     },
-     {
-      "title": "World’s Most HAUNTED Doll | Real Story of Annabelle | Dhruv Rathee",
-      "channel": "Dhruv Rathee",
-      "views": 17666865,
-      "subs": 33500000,
-      "ratio": 0.5,
-      "age_days": 36,
-      "seconds": 1216,
-      "tags": [
-       "Dhruv Rathee",
-       "Dhruv",
-       "Rathee",
-       "Dhruv Rathee latest video",
-       "indian youtuber",
-       "khan sir"
-      ]
-     },
-     {
-      "title": "*KOLHAPUR Sisters* Mysterious CASE 1990s- 4K",
-      "channel": "BADMASH icON",
-      "views": 1673476,
-      "subs": 4200000,
-      "ratio": 0.4,
-      "age_days": 239,
-      "seconds": 1812,
-      "tags": [
-       "Documentary",
-       "In Hindi",
-       "India's biggest case",
-       "Mysterious case",
-       "Maharashtra",
-       "Kolahpur sisters case"
-      ]
-     },
-     {
-      "title": "WHO IS BTK? : A Real-Life Monster Story | Dennis Rader [4K]",
-      "channel": "BADMASH icON",
-      "views": 912856,
-      "subs": 4200000,
-      "ratio": 0.2,
-      "age_days": 132,
-      "seconds": 2564,
-      "tags": [
-       "BTK",
-       "Who is BTK?",
-       "Dennis Rader",
-       "BTK Case",
-       "BTK Documentary",
-       "Mystery Documentary"
-      ]
-     },
-     {
-      "title": "Bhopal 1991 Terrifying Story| What Happened To The Wife| Fiction Thriller| The Urban Kahanikar",
-      "channel": "The Urban Kahanikar",
-      "views": 742370,
-      "subs": 7360,
-      "ratio": 100.9,
-      "age_days": 110,
-      "seconds": 2044,
-      "tags": [
-       "Stories",
-       "Bed Time stories",
-       "Audio Stories",
-       "Real Life Stories",
-       "Crazy Crime Stories",
-       "Crazy Horror Stories"
-      ]
-     }
-    ]
-   }
-  },
-  "kolkata mystery story": {
-   "suggest": [
-    {
-     "phrase": "kolkata museum",
-     "score": 14.5
-    },
-    {
-     "phrase": "kolkata new town",
-     "score": 8.5
-    },
-    {
-     "phrase": "indian museum kolkata",
-     "score": 0.83
-    },
-    {
-     "phrase": "kolkata gana",
-     "score": 0.5
-    },
-    {
-     "phrase": "kolkata building",
-     "score": 0.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 1209,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 73,
-    "recurring_words": [
-     "kolkata",
-     "mystery",
-     "story",
-     "case",
-     "murder",
-     "house",
-     "horror",
-     "places"
-    ],
-    "common_tags": [
-     "kolkata"
-    ],
-    "outliers": [
-     {
-      "title": "Kolkata's House of Horrors: The Most Disturbing Real Story Ever Told | Robinson Street Case",
-      "channel": "Dark Bungalow By Zain Anwar",
-      "views": 774354,
-      "subs": 266000,
-      "ratio": 2.9,
-      "age_days": 752,
-      "seconds": 1643,
-      "tags": [
-       "case analysis",
-       "crime documentary",
-       "criminal psychology",
-       "detective stories",
-       "documentaries",
-       "indian true crime"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "মালিককে গিয়ে বল \"আসল খোকা\" এসেছে! | Kolkata Psycho K*iller | Sujoyneel",
-      "channel": "Sujoyneel",
-      "views": 1254934,
-      "subs": 940000,
-      "ratio": 1.3,
-      "age_days": 789,
-      "seconds": 813,
-      "tags": [
-       "Sujoyneel",
-       "Ultimad Motivation",
-       "Sujoynil",
-       "sujayneel",
-       "research",
-       "truth"
-      ]
-     },
-     {
-      "title": "The Horrifying Story of The Black Hole of Calcutta",
-      "channel": "Scary Interesting",
-      "views": 1074845,
-      "subs": 2080000,
-      "ratio": 0.5,
-      "age_days": 265,
-      "seconds": 1209,
-      "tags": []
-     },
-     {
-      "title": "Kurla Horror Story l Mystery of Mumbai office",
-      "channel": "Amaan parkar",
-      "views": 929717,
-      "subs": 1210000,
-      "ratio": 0.8,
-      "age_days": 578,
-      "seconds": 985,
-      "tags": [
-       "Kurla Horror Story",
-       "mumbai horror story",
-       "horror story",
-       "kurla horror places",
-       "haunted places in mumbai",
-       "haunted stories of mumbai"
-      ]
-     },
-     {
-      "title": "Kolkata's House of Horrors: The Most Disturbing Real Story Ever Told | Robinson Street Case",
-      "channel": "Dark Bungalow By Zain Anwar",
-      "views": 774354,
-      "subs": 266000,
-      "ratio": 2.9,
-      "age_days": 752,
-      "seconds": 1643,
-      "tags": [
-       "case analysis",
-       "crime documentary",
-       "criminal psychology",
-       "detective stories",
-       "documentaries",
-       "indian true crime"
-      ]
-     },
-     {
-      "title": "Kolkata SHAKCHUNI Horror Story | Amaan Parkar ",
-      "channel": "Amaan parkar",
-      "views": 465831,
-      "subs": 1210000,
-      "ratio": 0.4,
-      "age_days": 9,
-      "seconds": 1021,
-      "tags": []
-     }
-    ]
-   }
-  },
-  "locked room mystery hindi": {
-   "suggest": [
-    {
-     "phrase": "locked movie",
-     "score": 8.0
-    },
-    {
-     "phrase": "mysterious story in hindi",
-     "score": 4.67
-    },
-    {
-     "phrase": "mystery case movie",
-     "score": 3.5
-    },
-    {
-     "phrase": "rahasya book in hindi",
-     "score": 3.5
-    },
-    {
-     "phrase": "mysterious movie explained in hindi",
-     "score": 1.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 787,
-    "share_shorts": 0.07,
-    "share_questions": 0.13,
-    "median_title_chars": 87,
-    "recurring_words": [
-     "room",
-     "locked",
-     "mystery",
-     "hindi",
-     "crime",
-     "murder",
-     "story",
-     "full",
-     "episode",
-     "thriller"
-    ],
-    "common_tags": [
-     "crime patrol",
-     "crime patrol full episode",
-     "crime patrol new episode",
-     "crime patrol hindi",
-     "cid full episode",
-     "abhijeet",
-     "locked room murder"
-    ],
-    "outliers": [
-     {
-      "title": "Locked Room Crime का Impossible Mystery | Crime Patrol 2.0 #क्राइमपेट्रोल | Full Episode 4K #missing",
-      "channel": "Crime TV India",
-      "views": 171736,
-      "subs": 4410,
-      "ratio": 38.9,
-      "age_days": 99,
-      "seconds": 4749,
-      "tags": [
-       "crime patrol 2.0",
-       "crime patrol",
-       "crime patrol full episode",
-       "crime patrol 2.0 full episode",
-       "crime patrol new episode",
-       "crime patrol hindi"
-      ]
-     },
-     {
-      "title": "Locked Room Crime का Impossible Mystery | Best Of Crime Patrol 2026 | Crime Ka World | 4K",
-      "channel": "Crime Ka World",
-      "views": 366651,
-      "subs": 11300,
-      "ratio": 32.4,
-      "age_days": 108,
-      "seconds": 3861,
-      "tags": [
-       "Crime Patrol",
-       "Crime Patrol Full Episode",
-       "Crime Patrol Latest Episode",
-       "Crime Patrol New Episode",
-       "Crime Patrol Hindi",
-       "Crime Story"
-      ]
-     },
-     {
-      "title": "The Hollow Man (English Audiobook | Locked-Room Mystery Classic)",
-      "channel": "Harry Pender",
-      "views": 13331,
-      "subs": 1230,
-      "ratio": 10.8,
-      "age_days": 456,
-      "seconds": 36682,
-      "tags": []
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "Locked Room Crime का Impossible Mystery | Best Of Crime Patrol 2026 | Crime Ka World | 4K",
-      "channel": "Crime Ka World",
-      "views": 366651,
-      "subs": 11300,
-      "ratio": 32.4,
-      "age_days": 108,
-      "seconds": 3861,
-      "tags": [
-       "Crime Patrol",
-       "Crime Patrol Full Episode",
-       "Crime Patrol Latest Episode",
-       "Crime Patrol New Episode",
-       "Crime Patrol Hindi",
-       "Crime Story"
-      ]
-     },
-     {
-      "title": "एक Panic Room में कैसे Trap हुए Officer Abhijeet? | CID | Full Episode",
-      "channel": "SET India",
-      "views": 265486,
-      "subs": 191000000,
-      "ratio": 0.0,
-      "age_days": 720,
-      "seconds": 2623,
-      "tags": [
-       "cid abhijeet",
-       "abhijeet",
-       "tarika",
-       "abhijeet and tarika fight",
-       "cid full episode",
-       "cid new episodes"
-      ]
-     },
-     {
-      "title": "Locked Room Crime का Impossible Mystery | Crime Patrol 2.0 #क्राइमपेट्रोल | Full Episode 4K #missing",
-      "channel": "Crime TV India",
-      "views": 171736,
-      "subs": 4410,
-      "ratio": 38.9,
-      "age_days": 99,
-      "seconds": 4749,
-      "tags": [
-       "crime patrol 2.0",
-       "crime patrol",
-       "crime patrol full episode",
-       "crime patrol 2.0 full episode",
-       "crime patrol new episode",
-       "crime patrol hindi"
-      ]
-     },
-     {
-      "title": "Best locked room mystery ever | The mystery of the yellow room Part 01 | audiobook neelima",
-      "channel": "audio book hindi by neelima",
-      "views": 21144,
-      "subs": 47800,
-      "ratio": 0.4,
-      "age_days": 488,
-      "seconds": 3513,
-      "tags": [
-       "audio book hindi by neelima",
-       "ऑडियो बुक्स इन हिंदी",
-       "हिंदी ऑडियोबुक्स",
-       "world famous kahaniyan in hindi",
-       "best hindi audiobooks",
-       "bedtime stories"
-      ]
-     },
-     {
-      "title": "Locked Room Mystery को कैसे Solve करेगी CID? | CID | Full Episode 1177 | 14 Oct 2026",
-      "channel": "Sony PAL",
-      "views": 20021,
-      "subs": 47400000,
-      "ratio": 0.0,
-      "age_days": 73,
-      "seconds": 2726,
-      "tags": [
-       "CID",
-       "CID Full Episode",
-       "CID Case",
-       "ACP Pradyuman",
-       "Daya",
-       "Abhijeet"
-      ]
-     }
-    ]
-   }
-  },
-  "bengali detective story hindi": {
-   "suggest": [
-    {
-     "phrase": "bengali detective audio story",
+     "phrase": "nimbu se jyada ras kaise nikale",
      "score": 17.0
     },
     {
-     "phrase": "detective story in hindi",
+     "phrase": "nimbu ka ras kaise nikale",
+     "score": 3.82
+    },
+    {
+     "phrase": "nimbu mein se jyada ras kaise nikale",
+     "score": 3.5
+    },
+    {
+     "phrase": "nimbu ko kaise pakaye",
+     "score": 3.5
+    },
+    {
+     "phrase": "nimbu ka ras jyada kaise nikale",
+     "score": 1.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 14,
+    "median_seconds": 147,
+    "share_shorts": 0.14,
+    "share_questions": 0.14,
+    "median_title_chars": 86,
+    "recurring_words": [
+     "lemon",
+     "juice",
+     "store",
+     "nikalne",
+     "tarika"
+    ],
+    "common_tags": [
+     "lemon juice",
+     "lemon"
+    ],
+    "outliers": [
+     {
+      "title": "Lemon se ziada ras nikalne aur mehfooz karne ka tarika | How to store lemon Juice | #allfoodzaika",
+      "channel": "Allfoodzaika",
+      "views": 37347,
+      "subs": 789,
+      "ratio": 37.3,
+      "age_days": 1491,
+      "seconds": 279,
+      "tags": [
+       "lemon Juice recipe",
+       "How to make lemon Juice",
+       "How to store lemon Juice",
+       "summer drinks",
+       "drinks recipes",
+       "lemon Juice"
+      ]
+     },
+     {
+      "title": "नींबू के रस (Lemon Juice )को स्टोर कैसे करें । सालों तक चले बिना खराब हुए ।Lemon Juice Store .",
+      "channel": "DT4U - Think Different",
+      "views": 22923,
+      "subs": 3120,
+      "ratio": 7.3,
+      "age_days": 2571,
+      "seconds": 303,
+      "tags": [
+       "nimbu",
+       "lemon",
+       "lemon juice",
+       "juice",
+       "store",
+       "how to store"
+      ]
+     },
+     {
+      "title": "नींबू का रस 5 साल तक स्टोर करें  बिना फ्रिज,बिना प्रिजर्वेटिव || Lemon juice concentrate in Hindi||",
+      "channel": "Live Up Life",
+      "views": 96371,
+      "subs": 40900,
+      "ratio": 2.4,
+      "age_days": 1413,
+      "seconds": 380,
+      "tags": [
+       "nimbu ka ras store karne ka Tarika",
+       "how to store lemon juice at home",
+       "lemon preserve in Hindi",
+       "lemon concentrate at home",
+       "nibu ka sarpanch banane ka tarika",
+       "nimbu ka squash kaise banaen"
+      ]
+     },
+     {
+      "title": "Metallic lemon squeezers:नींबू पानी का अब मजा",
+      "channel": "Paise Vasool",
+      "views": 59297,
+      "subs": 30000,
+      "ratio": 2.0,
+      "age_days": 2850,
+      "seconds": 157,
+      "tags": [
+       "lemonsqueezer",
+       "anjali lemon juicer",
+       "Glare lemon knife",
+       "rose lemon squeezer",
+       "Paise Vasool"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "क्या एक-दो दिन मे ही सूख जाते है नींबू? इस तरह रखेंगे तो 6-8 महीने खराब नही होंगे How To Store Lemon",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 1057707,
+      "subs": 8340000,
+      "ratio": 0.1,
+      "age_days": 1607,
+      "seconds": 348,
+      "tags": [
+       "masala kitchen",
+       "poonam devnani",
+       "maa yeh kaise karun",
+       "neebu ko sal bhar ke liye surakshit kaise rakhe",
+       "how to keep lemon fresh long in hindi",
+       "preserve lemon juice video."
+      ]
+     },
+     {
+      "title": "Stop Lemon Water Mistakes! | Dr. Zee | डॉक्टर ज़ी",
+      "channel": "Dr. Zee",
+      "views": 933665,
+      "subs": 1000000,
+      "ratio": 0.9,
+      "age_days": 1330,
+      "seconds": 243,
+      "tags": [
+       "dr zee",
+       "lemon dr zee",
+       "the 4 mistakes people make with drinking lemon water",
+       "lemon water",
+       "lemon",
+       "lemon juice"
+      ]
+     },
+     {
+      "title": "How To Store Lemon juice At Home For Long Time🍋🥰| नींबू के रस को कैसे सुरक्षित रखें |Tips & Tricks",
+      "channel": "Farhana Cooking",
+      "views": 127501,
+      "subs": 439000,
+      "ratio": 0.3,
+      "age_days": 68,
+      "seconds": 125,
+      "tags": []
+     },
+     {
+      "title": "नींबू का रस 5 साल तक स्टोर करें  बिना फ्रिज,बिना प्रिजर्वेटिव || Lemon juice concentrate in Hindi||",
+      "channel": "Live Up Life",
+      "views": 96371,
+      "subs": 40900,
+      "ratio": 2.4,
+      "age_days": 1413,
+      "seconds": 380,
+      "tags": [
+       "nimbu ka ras store karne ka Tarika",
+       "how to store lemon juice at home",
+       "lemon preserve in Hindi",
+       "lemon concentrate at home",
+       "nibu ka sarpanch banane ka tarika",
+       "nimbu ka squash kaise banaen"
+      ]
+     },
+     {
+      "title": "Metallic lemon squeezers:नींबू पानी का अब मजा",
+      "channel": "Paise Vasool",
+      "views": 59297,
+      "subs": 30000,
+      "ratio": 2.0,
+      "age_days": 2850,
+      "seconds": 157,
+      "tags": [
+       "lemonsqueezer",
+       "anjali lemon juicer",
+       "Glare lemon knife",
+       "rose lemon squeezer",
+       "Paise Vasool"
+      ]
+     }
+    ]
+   }
+  },
+  "lahsun jaldi kaise chhile": {
+   "suggest": [
+    {
+     "phrase": "lahsun ko jaldi kaise chile",
+     "score": 17.08
+    },
+    {
+     "phrase": "lahsun ko jaldi kaise chil sakte hain",
+     "score": 1.83
+    },
+    {
+     "phrase": "lahsun ko bahut jaldi kaise chhile",
+     "score": 1.3
+    },
+    {
+     "phrase": "lahsun ko jaldi kaise chhile",
+     "score": 1.25
+    },
+    {
+     "phrase": "lahsun jaldi mein kaise chhile",
+     "score": 1.12
+    },
+    {
+     "phrase": "barish mein lahsun jaldi kaise chhile",
+     "score": 1.0
+    },
+    {
+     "phrase": "lahsun ko kaise jaldi se chhile",
+     "score": 1.0
+    },
+    {
+     "phrase": "lahsun ko sabse jaldi kaise chhile",
+     "score": 0.69
+    },
+    {
+     "phrase": "lahsun ko jaldi se kaise chhile",
+     "score": 0.67
+    },
+    {
+     "phrase": "lahsun chilne ka asan tarika",
+     "score": 0.64
+    },
+    {
+     "phrase": "lahsun ko jaldi mein kaise chhile",
+     "score": 0.5
+    },
+    {
+     "phrase": "lahsun jaldi kaise chile",
+     "score": 0.5
+    },
+    {
+     "phrase": "lahsun jaldi se kaise chhile",
+     "score": 0.25
+    },
+    {
+     "phrase": "jyada lahsun jaldi kaise chhile",
+     "score": 0.14
+    },
+    {
+     "phrase": "lahsun chilne ka tarika",
+     "score": 0.14
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 423,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 99,
+    "recurring_words": [
+     "garlic",
+     "peel",
+     "lahsun",
+     "chilne",
+     "tarika"
+    ],
+    "common_tags": [
+     "lahsun chilne ka tarika",
+     "how to peel garlic",
+     "लहसुन छिलने का आसान तरीका",
+     "lahsun chilne",
+     "garlic chilne ka tarika",
+     "lahsun chilne ka asan tarika",
+     "garlic peeling",
+     "लहसुन छिलने का आसान तरीका बताए"
+    ],
+    "outliers": [
+     {
+      "title": "3 ways to Peel Garlic Fast | peel off Garlic in 5 minutes | How to peel Garlic easily| lahsun chilna",
+      "channel": "Rafia's Recipes",
+      "views": 1089564,
+      "subs": 8140,
+      "ratio": 133.9,
+      "age_days": 1190,
+      "seconds": 419,
+      "tags": [
+       "desi lehsan ko shelny ka tarika",
+       "5mint me desi lehsan ko peel krn",
+       "easy way to peel garlic",
+       "lahsun chilne ka tarika",
+       "how to peel garlic easy",
+       "how to peel garlic quickly"
+      ]
+     },
+     {
+      "title": "लेहेसून छीलने के 2-आसान तरिके जिस्से आप 1- किलो लेहेसुं भी 10- मिनट में चील लोगे Garlic Peel Trick",
+      "channel": "chahar cooking",
+      "views": 4049101,
+      "subs": 101000,
+      "ratio": 40.1,
+      "age_days": 1591,
+      "seconds": 423,
+      "tags": [
+       "how to peel garlic fast",
+       "how to peel garlic fast and easy",
+       "how to peel off garlic skin fast and easy thin slice",
+       "lahsun chilne ka asan tarika",
+       "lahsun chilne ka asan tarika bataen",
+       "lahsun chilne ka asan tarika batao"
+      ]
+     },
+     {
+      "title": "1kg क्या 10kg लहसुन 10 मिनट में छीले|Lahsun Chilne Ka Asan Tarika|How To Peel Garlic|Garlic Peeling",
+      "channel": "Rashmi’s Editz",
+      "views": 146376,
+      "subs": 18000,
+      "ratio": 8.1,
+      "age_days": 1572,
+      "seconds": 419,
+      "tags": [
+       "Lahsun Chilne Ka Asan Tarika",
+       "How To Peel Garlic",
+       "Garlic Peeling",
+       "lahsun chilne ka tarika",
+       "lahsun chilne ka tarika bataen",
+       "lahsun chilne ka trick"
+      ]
+     },
+     {
+      "title": "वाशिंग मशीन से लहसुन छीले अब घंटों का काम होगा मिनटों में लहसुन छिलना हुआ बच्चों का खेल kitchen tips",
+      "channel": "Vardan Pakwan",
+      "views": 8380754,
+      "subs": 1500000,
+      "ratio": 5.6,
+      "age_days": 1474,
+      "seconds": 542,
+      "tags": [
+       "kitchen tips",
+       "kitchen hack",
+       "useful kitchen tips",
+       "kitchen orgation idea",
+       "zero cost kitchen tips",
+       "easy kitchen tips"
+      ]
+     },
+     {
+      "title": "सिर्फ एक चुटकी में 5 किलो लहसुन 2 मिनट में छिलने का सबसे आसान तरिका जानकर हो जाओगे हैरान | Peel luss",
+      "channel": "Samjho Zindagi",
+      "views": 462641,
+      "subs": 126000,
+      "ratio": 3.7,
+      "age_days": 2028,
+      "seconds": 304,
+      "tags": [
+       "lahsun chilne ka asan tarika",
+       "lahsun chilne ka tarika",
+       "lahsun chilne",
+       "lahsun chilne ki machine",
+       "lahsun chilne ka sahi tarika",
+       "lahsun kaise chile"
+      ]
+     },
+     {
+      "title": "सिर्फ 2 मिनट में 5 किलो लहसुन छिलने का नया तरीका | how to peel garlic | lahsun chilne ka tarika.",
+      "channel": "Anjali Rai Kitchen",
+      "views": 74346,
+      "subs": 38100,
+      "ratio": 2.0,
+      "age_days": 1667,
+      "seconds": 236,
+      "tags": [
+       "lahsun chilne ka tarika",
+       "लहसुन छिलने का आसान तरीका",
+       "लहसुन छिलने का आसान तरीका बताए",
+       "lahsun chilne",
+       "lahsun ka chilka nikalne ka tarika",
+       "garlic chilne ka tarika"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "वाशिंग मशीन से लहसुन छीले अब घंटों का काम होगा मिनटों में लहसुन छिलना हुआ बच्चों का खेल kitchen tips",
+      "channel": "Vardan Pakwan",
+      "views": 8380754,
+      "subs": 1500000,
+      "ratio": 5.6,
+      "age_days": 1474,
+      "seconds": 542,
+      "tags": [
+       "kitchen tips",
+       "kitchen hack",
+       "useful kitchen tips",
+       "kitchen orgation idea",
+       "zero cost kitchen tips",
+       "easy kitchen tips"
+      ]
+     },
+     {
+      "title": "2 किलो लहसुन सिर्फ 2 मिनिट में छिलने के तीन बहुत ही नये और आसान तरीके। how to Peel garlic |...",
+      "channel": "Creative class @ SARIKA",
+      "views": 5574885,
+      "subs": 3470000,
+      "ratio": 1.6,
+      "age_days": 2392,
+      "seconds": 523,
+      "tags": [
+       "lahsun chilne ka tarika",
+       "लहसुन छिलने का आसान तरीका",
+       "लहसुन छिलने का आसान तरीका बताए",
+       "lahsun chilne",
+       "lahsun ka chilka nikalne ka tarika",
+       "garlic chilne ka tarika"
+      ]
+     },
+     {
+      "title": "लेहेसून छीलने के 2-आसान तरिके जिस्से आप 1- किलो लेहेसुं भी 10- मिनट में चील लोगे Garlic Peel Trick",
+      "channel": "chahar cooking",
+      "views": 4049101,
+      "subs": 101000,
+      "ratio": 40.1,
+      "age_days": 1591,
+      "seconds": 423,
+      "tags": [
+       "how to peel garlic fast",
+       "how to peel garlic fast and easy",
+       "how to peel off garlic skin fast and easy thin slice",
+       "lahsun chilne ka asan tarika",
+       "lahsun chilne ka asan tarika bataen",
+       "lahsun chilne ka asan tarika batao"
+      ]
+     },
+     {
+      "title": "3 ways to Peel Garlic Fast | peel off Garlic in 5 minutes | How to peel Garlic easily| lahsun chilna",
+      "channel": "Rafia's Recipes",
+      "views": 1089564,
+      "subs": 8140,
+      "ratio": 133.9,
+      "age_days": 1190,
+      "seconds": 419,
+      "tags": [
+       "desi lehsan ko shelny ka tarika",
+       "5mint me desi lehsan ko peel krn",
+       "easy way to peel garlic",
+       "lahsun chilne ka tarika",
+       "how to peel garlic easy",
+       "how to peel garlic quickly"
+      ]
+     },
+     {
+      "title": "अचार बनाने के लिये ज्यादा लहसुन छीलना हो तो इस तकनीक से छीलें। How to peel garlic at once.",
+      "channel": "Asan Zindagi",
+      "views": 752390,
+      "subs": 2000000,
+      "ratio": 0.4,
+      "age_days": 2023,
+      "seconds": 735,
+      "tags": []
+     }
+    ]
+   }
+  },
+  "ubla anda chhilne ka tarika": {
+   "suggest": [
+    {
+     "phrase": "ubla hua anda kaise chhile",
+     "score": 4.25
+    },
+    {
+     "phrase": "uble ande chilne ka tarika",
+     "score": 4.17
+    },
+    {
+     "phrase": "egg ubalne ka sahi tarika",
+     "score": 3.5
+    },
+    {
+     "phrase": "uble hue ande ke chilke utarne ka tarika",
+     "score": 2.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 202,
+    "share_shorts": 0.07,
+    "share_questions": 0.07,
+    "median_title_chars": 92,
+    "recurring_words": [
+     "eggs",
+     "boiled",
+     "boil",
+     "anda",
+     "peel",
+     "kaise",
+     "hard",
+     "tarika",
+     "chilka"
+    ],
+    "common_tags": [
+     "egg",
+     "how to boil eggs",
+     "egg recipe",
+     "hard boiled eggs",
+     "perfect hard boiled eggs",
+     "how to boil eggs perfectly",
+     "how to boil egg",
+     "egg boil"
+    ],
+    "outliers": [
+     {
+      "title": "अंडा उबालने का सही तरीका/How to boil eggs/Anda kaise ubalate hain/Anda ubalne ka Sahi tarika",
+      "channel": "RINKOO KA KITCHEN",
+      "views": 240962,
+      "subs": 21400,
+      "ratio": 11.3,
+      "age_days": 1315,
+      "seconds": 207,
+      "tags": [
+       "Anda ubalne ki vidhi",
+       "how to boil eggs",
+       "Anda kaise ubalte hain",
+       "egg recipe",
+       "egg recipes",
+       "Anda ubalne ka tarika"
+      ]
+     },
+     {
+      "title": "1 मिनट में अंडे छीलने का सरल और शानदार तरीका/How to Peel Eggs Easily in 1 Minute / Tips & Tricks",
+      "channel": "Adiba Foodz India",
+      "views": 53182,
+      "subs": 9760,
+      "ratio": 5.4,
+      "age_days": 2586,
+      "seconds": 157,
+      "tags": [
+       "Peel eggs in 1 minutes",
+       "how to peel eggs fast",
+       "peel eggs",
+       "anda chilne ka tarika",
+       "peel eggs easily",
+       "anda chilne ka upay"
+      ]
+     },
+     {
+      "title": "Easiest Way To Peel Hard Boiled Eggs Shell!",
+      "channel": "Dished",
+      "views": 576958,
+      "subs": 114000,
+      "ratio": 5.1,
+      "age_days": 1373,
+      "seconds": 77,
+      "tags": [
+       "easiest way to peel hard boiled eggs shell",
+       "how to to peel hard boiled eggs",
+       "peeling hard boiled eggs",
+       "hard boiled eggs",
+       "easy peel hard boiled eggs",
+       "perfect hard boiled eggs"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "How To Boil Eggs | Perfect Boiled Eggs | Hard Boiled Eggs + Soft Boiled Eggs | BaBa Food RRC",
+      "channel": "BaBa Food RRC",
+      "views": 1246742,
+      "subs": 5360000,
+      "ratio": 0.2,
+      "age_days": 1861,
+      "seconds": 386,
+      "tags": [
+       "baba food rrc",
+       "Chef Rizwan",
+       "how to boil egg",
+       "egg boil",
+       "egg",
+       "boil"
+      ]
+     },
+     {
+      "title": "99% लोगों को अंडा उबालने का सही तरीका तो पता ही नहीं है 😱 | How to boil eggs| Anda kaise ubalte hain",
+      "channel": "APNA KITCHEN",
+      "views": 587326,
+      "subs": 2080000,
+      "ratio": 0.3,
+      "age_days": 71,
+      "seconds": 204,
+      "tags": [
+       "how to boil eggs",
+       "Anda kaise ubalate hain",
+       "Anda kaise ubale",
+       "Anda recipe",
+       "egg recipe",
+       "अंडा कैसे उबालते हैं"
+      ]
+     },
+     {
+      "title": "Easiest Way To Peel Hard Boiled Eggs Shell!",
+      "channel": "Dished",
+      "views": 576958,
+      "subs": 114000,
+      "ratio": 5.1,
+      "age_days": 1373,
+      "seconds": 77,
+      "tags": [
+       "easiest way to peel hard boiled eggs shell",
+       "how to to peel hard boiled eggs",
+       "peeling hard boiled eggs",
+       "hard boiled eggs",
+       "easy peel hard boiled eggs",
+       "perfect hard boiled eggs"
+      ]
+     },
+     {
+      "title": "अंडा कैसे उबाला जाता है | जानिए अंडा उबालने का सही तरीका | Boldsky *health",
+      "channel": "Boldsky",
+      "views": 556928,
+      "subs": 7210000,
+      "ratio": 0.1,
+      "age_days": 1454,
+      "seconds": 122,
+      "tags": [
+       "adana kitni der tak ubalna chahiye",
+       "anda kaise ubala",
+       "anda kaise ubala jaaye",
+       "anda kaise ubala jata hai",
+       "anda kaise ubala jata hai bataiye",
+       "anda kese ubalen"
+      ]
+     },
+     {
+      "title": "How To Boil Egg By ijaz Ansari | انڈہ ابالنے کا اصل طریقہ | Easy Snacks |",
+      "channel": "Ijaz Ansari Food Secrets",
+      "views": 341173,
+      "subs": 8320000,
+      "ratio": 0.0,
+      "age_days": 2227,
+      "seconds": 179,
+      "tags": [
+       "how to boil egg",
+       "egg boil",
+       "egg",
+       "boil",
+       "Snacks",
+       "10 minutes"
+      ]
+     }
+    ]
+   }
+  },
+  "hara dhaniya murjha jaye to kya kare": {
+   "suggest": [
+    {
+     "phrase": "hara dhaniya ko fresh kaise rakhe",
+     "score": 21.5
+    },
+    {
+     "phrase": "hara dhaniya kaise ugaye",
+     "score": 6.0
+    },
+    {
+     "phrase": "hara dhaniya khane ke fayde",
+     "score": 1.83
+    },
+    {
+     "phrase": "dhaniya ko sukhne se kaise bachaye",
+     "score": 0.33
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 374,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 95,
+    "recurring_words": [
+     "care",
+     "plant",
+     "tulsi",
+     "dhaniya",
+     "fertilizer"
+    ],
+    "common_tags": [
+     "तुलसी का पौधा"
+    ],
+    "outliers": [
+     {
+      "title": "Asi tahaniyon tutte phul vangra tere viah picho murjha jana Davinder kohinoor 2026",
+      "channel": "Real_Music_Studio195",
+      "views": 136209,
+      "subs": 295,
+      "ratio": 136.2,
+      "age_days": 327,
+      "seconds": 227,
+      "tags": []
+     },
+     {
+      "title": "Curry Leaf Plant Care 🌿बार-बार मर जाता है करी पत्ते का पौधा और लग जाते हैं कीड़े तो करें ये काम",
+      "channel": "Green Paradise ",
+      "views": 93677,
+      "subs": 2790,
+      "ratio": 33.6,
+      "age_days": 1575,
+      "seconds": 292,
+      "tags": [
+       "curry leaf plant",
+       "curry leaf plant growing tips",
+       "curry leaf plant from cutting",
+       "curry leaf plant from seed",
+       "curry leaf plant care",
+       "curry leaf plant pruning"
+      ]
+     },
+     {
+      "title": "धनिया में पीलापन आने के मुख्य कारण और निवारण | Dhaniya me peelapan kaise dur kare | dhaniya peeli",
+      "channel": "Gardening With Prince",
+      "views": 54011,
+      "subs": 2350,
+      "ratio": 23.0,
+      "age_days": 1153,
+      "seconds": 329,
+      "tags": [
+       "dhaniya me peelapan",
+       "dhaniya me pilapan ki dawa",
+       "dhaniya me pilapan kaise roke",
+       "dhaniya me polapan kaise roke",
+       "dhaniya me pilapan kaise hataye",
+       "dhaniya me pahla pani"
+      ]
+     },
+     {
+      "title": "एक चम्मच यह आपके सूखी हुई तुलसी को हरा भरा कर देगा|HOW TO TAKE CARE OF TULSI PLANT| TULSI FERTILIZER",
+      "channel": "RV Garden",
+      "views": 3881256,
+      "subs": 239000,
+      "ratio": 16.2,
+      "age_days": 926,
+      "seconds": 649,
+      "tags": []
+     },
+     {
+      "title": "kia wja poda murjha geya hy or patte sokh rhy hen or is ko Bchane Kase | Urdu, hindi |",
+      "channel": "Green Garden Life",
+      "views": 109171,
+      "subs": 13500,
+      "ratio": 8.1,
+      "age_days": 1224,
+      "seconds": 374,
+      "tags": [
+       "Zohan Kitchen Garden",
+       "Zohan Kitchen Garden, Plant withered",
+       "Drying leaves",
+       "Drying leaves, treatment plant",
+       "Drying leaves, treatment plant,"
+      ]
+     },
+     {
+      "title": "Sukhe podon ko hara bhara banane ka asaan tarika | Make dry plants green from organic fungicide",
+      "channel": "Organic Plants Garden",
+      "views": 219600,
+      "subs": 50500,
+      "ratio": 4.3,
+      "age_days": 253,
+      "seconds": 574,
+      "tags": [
+       "Best homemade fertilizer for plants",
+       "garden plants care",
+       "podon ke patte kiyun murr jate hain",
+       "how to make organic liquid fertilizer for plants",
+       "Best organic fungicide for plants",
+       "kitchen gardening ideas"
+      ]
+     },
+     {
+      "title": "Best orgenic fertilizer for money plant || Money plant care and tips.",
+      "channel": "HR Home Garden",
+      "views": 662046,
+      "subs": 177000,
+      "ratio": 3.7,
+      "age_days": 508,
+      "seconds": 391,
+      "tags": [
+       "best fertilizer for money plant",
+       "orgenic fertilizer for money plant",
+       "money plant ugane ka tarika",
+       "money plant ki cutting lagane ka time",
+       "how to grow money plant at home",
+       "how to grow money plant from cutting"
+      ]
+     },
+     {
+      "title": "Chemical free homemade liquid fertilizer for coriander ",
+      "channel": "Gardening Tv",
+      "views": 140161,
+      "subs": 43900,
+      "ratio": 3.2,
+      "age_days": 426,
+      "seconds": 376,
+      "tags": [
+       "Chemical free homemade liquid fertilizer for coriander"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "एक चम्मच यह आपके सूखी हुई तुलसी को हरा भरा कर देगा|HOW TO TAKE CARE OF TULSI PLANT| TULSI FERTILIZER",
+      "channel": "RV Garden",
+      "views": 3881256,
+      "subs": 239000,
+      "ratio": 16.2,
+      "age_days": 926,
+      "seconds": 649,
+      "tags": []
+     },
+     {
+      "title": "फिटकिरी का एक टुकड़ा पौधे को सूखने से बचाए | फंगस का घरेलू इलाज | फंगस का जड़ से सफाया",
+      "channel": "RN Kushwaha",
+      "views": 1789262,
+      "subs": 674000,
+      "ratio": 2.7,
+      "age_days": 1872,
+      "seconds": 421,
+      "tags": [
+       "फिटकरी के फायदे",
+       "alum uses",
+       "alum in hindi",
+       "alum benefits",
+       "rnkushwaha"
+      ]
+     },
+     {
+      "title": "🔴TULSI PLANT CARE 10 MISTAKES WE DO IN TULSI / तुलसी को सालो हरा भरा रखें / #tulsiplant #gardening",
+      "channel": "Voice of plant",
+      "views": 842231,
+      "subs": 482000,
+      "ratio": 1.7,
+      "age_days": 1123,
+      "seconds": 817,
+      "tags": [
+       "tulsi plant care in winter",
+       "tulsi plant care tips",
+       "how to care tulsi plant in winter",
+       "winter care for tulsi plant",
+       "best fertilizer for tulsi plant",
+       "तुलसी का पौधा"
+      ]
+     },
+     {
+      "title": "Best orgenic fertilizer for money plant || Money plant care and tips.",
+      "channel": "HR Home Garden",
+      "views": 662046,
+      "subs": 177000,
+      "ratio": 3.7,
+      "age_days": 508,
+      "seconds": 391,
+      "tags": [
+       "best fertilizer for money plant",
+       "orgenic fertilizer for money plant",
+       "money plant ugane ka tarika",
+       "money plant ki cutting lagane ka time",
+       "how to grow money plant at home",
+       "how to grow money plant from cutting"
+      ]
+     },
+     {
+      "title": "सूखी तुलसी को हरा भरा करने का आसान तरीका | Tulsi Na Sukhne ke Upay | Boldsky *Lifestyle",
+      "channel": "Boldsky",
+      "views": 327110,
+      "subs": 7210000,
+      "ratio": 0.0,
+      "age_days": 1505,
+      "seconds": 133,
+      "tags": [
+       "Sukhi hui tulsi ko kaise hara bhara karein",
+       "aisa kya karein ki tusli na sukhe",
+       "basil plants",
+       "home remedies",
+       "home remedies in hindi",
+       "kaise Tulsi ko banaye hara bhara"
+      ]
+     }
+    ]
+   }
+  },
+  "nimbu fridge me kaise rakhe": {
+   "suggest": [
+    {
+     "phrase": "nimbu fridge mein kaise rakhen",
+     "score": 19.5
+    },
+    {
+     "phrase": "nimbu ko store karne ka tarika",
      "score": 2.0
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 4284,
+    "median_seconds": 348,
     "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 89,
+    "share_questions": 0.07,
+    "median_title_chars": 95,
     "recurring_words": [
-     "story",
-     "detective",
-     "audio",
-     "bengali",
-     "thriller",
-     "suspense",
-     "byomkesh",
-     "bakshi",
-     "crime",
-     "mystery"
+     "lemon",
+     "store",
+     "fridge",
+     "long",
+     "time",
+     "juice"
     ],
     "common_tags": [
-     "bengali audio story",
-     "detective story",
-     "goyenda golpo",
-     "detective story in bengali",
-     "kahon",
-     "sunday suspense",
-     "goyenda golpo new",
-     "new bengali audio story"
+     "maa yeh kaise karun"
     ],
     "outliers": [
      {
-      "title": " Byomkesh Bakshi - Purane Khajane Ka Rahasya | Detective Story | Byomkesh Bakshi | ",
-      "channel": "Rj Facts",
-      "views": 90335,
-      "subs": 4280,
-      "ratio": 21.1,
-      "age_days": 474,
-      "seconds": 3161,
+      "title": "फ्रिज में भूलकर भी ना रखें ये 13 चीजें | fridge mein kya nahin rakhna chahie |healthtips | vastutips",
+      "channel": "Nishi Voice",
+      "views": 2039393,
+      "subs": 195000,
+      "ratio": 10.5,
+      "age_days": 1048,
+      "seconds": 682,
       "tags": [
-       "sherlok holmes",
-       "byomkesh bakshi",
-       "byomkesh bakshi jasoosi kahani",
-       "byomkesh bakshi hindi",
-       "sherlok holmes hindi",
-       "murder mystery"
+       "फ्रिज में भूलकर भी ना रखें ये 13 चीजें",
+       "health tips",
+       "healthy lifestyle",
+       "vastu Shastra",
+       "vastu tips",
+       "nishi voice"
       ]
      },
      {
-      "title": "Prothom Khuner Pandulipi | Bengali Audio Story | Murder Mystery | Goyenda Golpo | Thriller Night",
-      "channel": "Thriller Night",
-      "views": 36497,
-      "subs": 2590,
-      "ratio": 14.1,
-      "age_days": 6,
-      "seconds": 6696,
+      "title": "नींबू का रस 5 साल तक स्टोर करें  बिना फ्रिज,बिना प्रिजर्वेटिव || Lemon juice concentrate in Hindi||",
+      "channel": "Live Up Life",
+      "views": 96371,
+      "subs": 40900,
+      "ratio": 2.4,
+      "age_days": 1413,
+      "seconds": 380,
       "tags": [
-       "byomkesh bakshi",
-       "bengali audiostory",
-       "bengali detective audiostory",
-       "goyenda golpo",
-       "detective story in bengali",
-       "detective story"
-      ]
-     },
-     {
-      "title": "Byomkesh Bakshi | শিবাঙ্গী হত্যা রহস্য | Detective Audio Story | Bengali Audio Story",
-      "channel": "Rahasyer Asor",
-      "views": 25615,
-      "subs": 2900,
-      "ratio": 8.8,
-      "age_days": 3,
-      "seconds": 3440,
-      "tags": [
-       "bengali audio story",
-       "bengali detective audio story",
-       "goyenda golpo",
-       "detective story in bengali",
-       "audio story",
-       "detective golpo"
-      ]
-     },
-     {
-      "title": "Byomkesh Bakshi - Banhi Patanga | Indian Detective Story in Hindi | Raat Raja",
-      "channel": "Raat Raja",
-      "views": 29193,
-      "subs": 8440,
-      "ratio": 3.5,
-      "age_days": 506,
-      "seconds": 3124,
-      "tags": [
-       "Raat Raja",
-       "detective story in hindi",
-       "detective audio novel in hindi",
-       "podcast hindi",
-       "podcast hindi horror story",
-       "audio story"
-      ]
-     },
-     {
-      "title": "DU NUMBER CHAABI | Colonel detective story | Thriller/Suspense Story | 3D Audio/Binaural |",
-      "channel": "Thriller Station",
-      "views": 614442,
-      "subs": 222000,
-      "ratio": 2.8,
-      "age_days": 796,
-      "seconds": 9714,
-      "tags": [
-       "du number chaabi",
-       "olokkhir goyna",
-       "raybarir pratima rahasya",
-       "pretatma o bhaluk rahasya",
-       "mannequin rahasya",
-       "rajbarir chitra rahasya"
+       "nimbu ka ras store karne ka Tarika",
+       "how to store lemon juice at home",
+       "lemon preserve in Hindi",
+       "lemon concentrate at home",
+       "nibu ka sarpanch banane ka tarika",
+       "nimbu ka squash kaise banaen"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "DU NUMBER CHAABI | Colonel detective story | Thriller/Suspense Story | 3D Audio/Binaural |",
-      "channel": "Thriller Station",
-      "views": 614442,
-      "subs": 222000,
-      "ratio": 2.8,
-      "age_days": 796,
-      "seconds": 9714,
+      "title": "फ्रिज में भूलकर भी ना रखें ये 13 चीजें | fridge mein kya nahin rakhna chahie |healthtips | vastutips",
+      "channel": "Nishi Voice",
+      "views": 2039393,
+      "subs": 195000,
+      "ratio": 10.5,
+      "age_days": 1048,
+      "seconds": 682,
       "tags": [
-       "du number chaabi",
-       "olokkhir goyna",
-       "raybarir pratima rahasya",
-       "pretatma o bhaluk rahasya",
-       "mannequin rahasya",
-       "rajbarir chitra rahasya"
+       "फ्रिज में भूलकर भी ना रखें ये 13 चीजें",
+       "health tips",
+       "healthy lifestyle",
+       "vastu Shastra",
+       "vastu tips",
+       "nishi voice"
       ]
      },
      {
-      "title": "Neel Mrityu Ujagar | Somaja Das | Crime Thriller | Detective | Bengali Audio Story | Kahon",
-      "channel": "Kahon",
-      "views": 292074,
-      "subs": 227000,
-      "ratio": 1.3,
-      "age_days": 98,
-      "seconds": 4916,
-      "tags": [
-       "bengali audio story",
-       "kahon",
-       "Detective Story",
-       "Sunday Suspense",
-       "Goyenda Golpo New",
-       "New Bengali audio Story"
-      ]
-     },
-     {
-      "title": "Psyche | Siddhartha Pal | Psychological Thriller | Bengali Audio Story | Kahon",
-      "channel": "Kahon",
-      "views": 287801,
-      "subs": 227000,
-      "ratio": 1.3,
-      "age_days": 84,
-      "seconds": 7654,
-      "tags": [
-       "bengali audio story",
-       "kahon",
-       "Detective Story",
-       "Sunday Suspense",
-       "Goyenda Golpo New",
-       "New Bengali audio Story"
-      ]
-     },
-     {
-      "title": "Stories By Rabindranath Tagore | Full Episode 6 | Detective | Mystery, Suspicion & Comedy",
-      "channel": "EPIC TV",
-      "views": 258302,
-      "subs": 1730000,
+      "title": "नमक को फ्रिज में रखने से हुआ चमत्कार, हर महिला को ये जादुई ट्रिक पता होनी चाहिए Indian Kitchen Tips",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 1168801,
+      "subs": 8340000,
       "ratio": 0.1,
-      "age_days": 225,
-      "seconds": 2651,
+      "age_days": 542,
+      "seconds": 558,
       "tags": [
-       "epic tv",
-       "the epic channel",
-       "stories by rabindranath tagore",
-       "detective",
-       "episode 6",
-       "detective story by tagore"
+       "how to store mint leaves",
+       "how to make pudina powder",
+       "maa yeh kaise karun",
+       "how to make mint powder at home in hindi",
+       "pudina ka powder kaise banae",
+       "सूखा पुदीना पाउडर"
       ]
      },
      {
-      "title": "Happy Ending | RJ Arnab | Psychological Thriller | Mystery | Suspense | Bengali Audio Story | Kahon",
-      "channel": "Kahon",
-      "views": 215556,
-      "subs": 227000,
-      "ratio": 0.9,
-      "age_days": 7,
-      "seconds": 5777,
+      "title": "क्या एक-दो दिन मे ही सूख जाते है नींबू? इस तरह रखेंगे तो 6-8 महीने खराब नही होंगे How To Store Lemon",
+      "channel": "Maa, yeh kaise karun?",
+      "views": 1057707,
+      "subs": 8340000,
+      "ratio": 0.1,
+      "age_days": 1607,
+      "seconds": 348,
       "tags": [
-       "bengali audio story",
-       "kahon",
-       "Detective Story",
-       "Sunday Suspense",
-       "Goyenda Golpo New",
-       "New Bengali audio Story"
+       "masala kitchen",
+       "poonam devnani",
+       "maa yeh kaise karun",
+       "neebu ko sal bhar ke liye surakshit kaise rakhe",
+       "how to keep lemon fresh long in hindi",
+       "preserve lemon juice video."
+      ]
+     },
+     {
+      "title": "कैसे करें नींबू के रस को फ्रिज में स्टोर व छिलकों का करें उपयोग || How To Store Lemon Juice ||",
+      "channel": "Masala Kitchen",
+      "views": 579394,
+      "subs": 8960000,
+      "ratio": 0.1,
+      "age_days": 3208,
+      "seconds": 595,
+      "tags": [
+       "how to keep lemon fresh for long time in the fridge",
+       "how to store lemons for 1 year easily",
+       "simple and easy way to keep lemon fresh in fridge",
+       "Tips for Storing Lemon",
+       "नींबू के छिलके",
+       "leftover lemon skin recipe"
+      ]
+     },
+     {
+      "title": "How To STORE LEMON, CHILLI, & GINGER FOR UP TO 2 MONTHS | निम्बू, मिर्ची, अदरक स्टोर करें २ महीने तक",
+      "channel": "Aarti Madan",
+      "views": 168596,
+      "subs": 828000,
+      "ratio": 0.2,
+      "age_days": 2042,
+      "seconds": 466,
+      "tags": [
+       "store lemon",
+       "store chilli",
+       "store ginger",
+       "store lemons",
+       "store green chillies",
+       "store chillies"
+      ]
+     }
+    ]
+   }
+  },
+  "kitchen tips in hindi": {
+   "suggest": [
+    {
+     "phrase": "kitchen tips",
+     "score": 10.67
+    },
+    {
+     "phrase": "kitchen टिप्स",
+     "score": 9.29
+    },
+    {
+     "phrase": "kitchen tricks",
+     "score": 5.93
+    },
+    {
+     "phrase": "kitchen tips in hindi useful information",
+     "score": 4.5
+    },
+    {
+     "phrase": "kitchen tips and tricks in hindi",
+     "score": 2.2
+    },
+    {
+     "phrase": "kitchen deep cleaning tips in hindi",
+     "score": 1.67
+    },
+    {
+     "phrase": "kitchen tips shorts",
+     "score": 1.49
+    },
+    {
+     "phrase": "kitchen cleaning tips and tricks in hindi",
+     "score": 1.48
+    },
+    {
+     "phrase": "kitchen cleaning tips in hindi",
+     "score": 1.33
+    },
+    {
+     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "score": 1.0
+    },
+    {
+     "phrase": "kitchen ke tips",
+     "score": 0.75
+    },
+    {
+     "phrase": "new kitchen tips",
+     "score": 0.33
+    },
+    {
+     "phrase": "kitchen vastu tips in hindi",
+     "score": 0.25
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 988,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 97,
+    "recurring_words": [
+     "kitchen",
+     "tips",
+     "hacks",
+     "hindi",
+     "best",
+     "amazing",
+     "suvichar",
+     "viral",
+     "tricks",
+     "kitchentips"
+    ],
+    "common_tags": [
+     "kitchen hacks",
+     "kitchen tips",
+     "best kitchen tips",
+     "new kitchen tips",
+     "zaika4u",
+     "health tips",
+     "beauty tips",
+     "kitchen tips and tricks"
+    ],
+    "outliers": [
+     {
+      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
+      "channel": "Anu The Homemaker",
+      "views": 2787079,
+      "subs": 18800,
+      "ratio": 148.2,
+      "age_days": 616,
+      "seconds": 289,
+      "tags": [
+       "anu the homemaker",
+       "viral video",
+       "trending",
+       "motivational video",
+       "kitchen tips",
+       "viral kitchen tips"
+      ]
+     },
+     {
+      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
+      "channel": "Anaya Education Channel",
+      "views": 2504376,
+      "subs": 48000,
+      "ratio": 52.2,
+      "age_days": 476,
+      "seconds": 645,
+      "tags": []
+     },
+     {
+      "title": "Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
+      "channel": "Zaika4U",
+      "views": 1286825,
+      "subs": 39500,
+      "ratio": 32.6,
+      "age_days": 641,
+      "seconds": 1078,
+      "tags": [
+       "Zaika4u",
+       "Zaika",
+       "4u",
+       "Health tips",
+       "Kitchen tips",
+       "Beauty tips"
+      ]
+     },
+     {
+      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
+      "channel": "Zaika4U",
+      "views": 1213066,
+      "subs": 39500,
+      "ratio": 30.7,
+      "age_days": 572,
+      "seconds": 764,
+      "tags": [
+       "Zaika4u",
+       "Health tips",
+       "Kitchen tips",
+       "Beauty tips",
+       "Ache vichar",
+       "Kitchen tips and tricks in hindi"
+      ]
+     },
+     {
+      "title": "दादी माँ के 26 देसी किचन जुगाड़ | घर के मास्टरशेफ बनें इन टिप्स के साथ | Hindi Kitchen Hacks",
+      "channel": "Picante Curry",
+      "views": 1097570,
+      "subs": 38400,
+      "ratio": 28.6,
+      "age_days": 612,
+      "seconds": 348,
+      "tags": [
+       "picante curry",
+       "time saving breakfast",
+       "desi kitchen tips",
+       "किचन टिप्स",
+       "healthy tips and tricks",
+       "healthy tips"
+      ]
+     },
+     {
+      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips and Tricks in Hindi/Best Kitchen Tips",
+      "channel": "Kadian's Cooking",
+      "views": 1421530,
+      "subs": 250000,
+      "ratio": 5.7,
+      "age_days": 919,
+      "seconds": 1037,
+      "tags": [
+       "11amazing kitchen tips",
+       "new kitchen tips",
+       "best kitchen tips",
+       "latest kitchen tips",
+       "simple kitchen tips",
+       "unique kitchen tips"
+      ]
+     },
+     {
+      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi /11 Kitchen Tips",
+      "channel": "Kadian's Cooking",
+      "views": 713308,
+      "subs": 250000,
+      "ratio": 2.9,
+      "age_days": 759,
+      "seconds": 895,
+      "tags": [
+       "amazing kitchen tips and tricks in hindi",
+       "11 बहुत काम आने वाले किचन के टिप्स",
+       "11 kitchen tips",
+       "best kitchen tips",
+       "new kitchen tips",
+       "latest kitchen tips"
+      ]
+     },
+     {
+      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips And Tricks In Hindi/ Useful Kitchen Tips",
+      "channel": "Kadian's Cooking",
+      "views": 553655,
+      "subs": 250000,
+      "ratio": 2.2,
+      "age_days": 687,
+      "seconds": 988,
+      "tags": [
+       "11 बहुत काम आने वाले किचन के टिप्स",
+       "amazing kitchen tips",
+       "11 amazing kitchen tips in hindi",
+       "best kitchen tips",
+       "useful kitchen tips",
+       "new kitchen tips"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
+      "channel": "Anu The Homemaker",
+      "views": 2787079,
+      "subs": 18800,
+      "ratio": 148.2,
+      "age_days": 616,
+      "seconds": 289,
+      "tags": [
+       "anu the homemaker",
+       "viral video",
+       "trending",
+       "motivational video",
+       "kitchen tips",
+       "viral kitchen tips"
+      ]
+     },
+     {
+      "title": "ये 24 ट्रिक जान जायेंगे तो साल भर किसी भी काम के लिए परेशान नहीं होंगे | 24 Amazing Trick, Hacks",
+      "channel": "Masala Kitchen",
+      "views": 2591270,
+      "subs": 8960000,
+      "ratio": 0.3,
+      "age_days": 1089,
+      "seconds": 1022,
+      "tags": [
+       "kitchen hacks",
+       "small kitchen hacks",
+       "top 10 kitchen hacks",
+       "best kitchen hacks",
+       "kitchen hacks and tips",
+       "kitchen hacks and tricks"
+      ]
+     },
+     {
+      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
+      "channel": "Anaya Education Channel",
+      "views": 2504376,
+      "subs": 48000,
+      "ratio": 52.2,
+      "age_days": 476,
+      "seconds": 645,
+      "tags": []
+     },
+     {
+      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips and Tricks in Hindi/Best Kitchen Tips",
+      "channel": "Kadian's Cooking",
+      "views": 1421530,
+      "subs": 250000,
+      "ratio": 5.7,
+      "age_days": 919,
+      "seconds": 1037,
+      "tags": [
+       "11amazing kitchen tips",
+       "new kitchen tips",
+       "best kitchen tips",
+       "latest kitchen tips",
+       "simple kitchen tips",
+       "unique kitchen tips"
+      ]
+     },
+     {
+      "title": "Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
+      "channel": "Zaika4U",
+      "views": 1286825,
+      "subs": 39500,
+      "ratio": 32.6,
+      "age_days": 641,
+      "seconds": 1078,
+      "tags": [
+       "Zaika4u",
+       "Zaika",
+       "4u",
+       "Health tips",
+       "Kitchen tips",
+       "Beauty tips"
       ]
      }
     ]
