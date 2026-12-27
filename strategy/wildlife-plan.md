@@ -27,6 +27,21 @@ Source: `strategy/sources/jim-corbett-omnibus.pdf` (page index in `strategy/sour
 | 6 Jan | Rudraprayag, part 4: My Night of Terror, Leopard Fights Leopard, A Shot in the Dark, Epilogue | pp. 517-551 | planned |
 | 7 Jan | Tree Tops (the 1952 evening at the Kenya tree hotel) | Book Six, pp. 856-877 | planned |
 
-Not planned as films (not predator stories, needs the owner's OK): Robin (a dog), The Fish of My Dreams (fishing), Just Tigers (a 3-page essay), Rudraprayag "Fishing Interlude" (pp. 464-477) and the My India and Jungle Lore chapters. Jungle Lore chapters 1-12 (pp. 712-855) are memoir and nature lore that could become a later series; the owner decides.
+Jungle Lore (Book Five, owner added it on 27 Dec 2026): twelve chapters of Corbett's boyhood and nature lore, pp. 712-855. Planned as films after Tree Tops, grouped by content. Topics are taken from each chapter's opening and from keyword counts, NOT from a full reading: the routine reads the whole chapter first and may move a row or ask the owner if a chapter is not a story.
+
+| Release (IST) | Film | Book and PDF pages | Status |
+|---|---|---|---|
+| 8 Jan | Jungle Lore 1: the ghost stories at the Boar river bridge and the bear incident (chapters 1 and 2) | pp. 716-731 | planned |
+| 9 Jan | Jungle Lore 2: the three lessons with the gun, tigers, leopards and birds (chapter 3) | pp. 732-740 | planned |
+| 10 Jan | Jungle Lore 3: holidays in the Kaladhungi jungles and the tigers there (chapters 4 and 5) | pp. 741-753 | planned |
+| 11 Jan | Jungle Lore 4: the pellet bow and what the book of Nature teaches (chapters 6 and 7) | pp. 754-766 | planned |
+| 12 Jan | Jungle Lore 5: learning the calls of the jungle folk, tiger, leopard, sambhar and birds (chapter 8) | pp. 767-781 | planned |
+| 13 Jan | Jungle Lore 6: the cadet company and the leopards (chapter 9) | pp. 782-798 | planned |
+| 14 Jan | Jungle Lore 7: Kunwar Singh the poacher and the tigers, part 1 (chapter 10) | pp. 799-813 | planned |
+| 15 Jan | Jungle Lore 8: Kunwar Singh, part 2 | pp. 814-828 | planned |
+| 16 Jan | Jungle Lore 9: the foothills from November to March, birds and leopards (chapter 11) | pp. 829-850 | planned |
+| 17 Jan | Jungle Lore 10: Jungle Sensitiveness, the sense of danger (chapter 12) | pp. 851-855 | planned |
+
+Not planned as films (not predator stories, needs the owner's OK): Robin (a dog), The Fish of My Dreams (fishing), Just Tigers (a 3-page essay), Rudraprayag "Fishing Interlude" (pp. 464-477) and the My India stories (Book Four).
 
 Each film chapter is long. Compress the chapter to about 1,450 words keeping Corbett's order; label facts PARTIALLY VERIFIED (single primary account) and never invent dialogue or motives.
