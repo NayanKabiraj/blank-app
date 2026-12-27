@@ -166,6 +166,24 @@ def segment(i: int, url: str, L: float, out: Path, static: bool = False) -> Path
     return out
 
 
+def _loop_bed(src: Path, dur: float, work: Path, xf: float = 6.0) -> Path:
+    """The music bed repeated, with crossfaded seams, until it covers `dur` seconds (a 3 min track under a 9 min film
+    used to stop after the first pass: owner, 27 Dec 2026)."""
+    import math
+    length = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)],
+                                  capture_output=True, text=True).stdout.strip())
+    if length >= dur:
+        return src
+    n = 1 + math.ceil((dur - length) / (length - xf))
+    out = work / "bed_loop.wav"
+    fc, prev = [], "[0:a]"
+    for k in range(1, n):
+        fc.append(f"{prev}[{k}:a]acrossfade=d={xf}:c1=tri:c2=tri[b{k}]")
+        prev = f"[b{k}]"
+    _ff(*sum((["-i", str(src)] for _ in range(n)), []), "-filter_complex", ";".join(fc), "-map", prev, "-ac", "2", "-ar", "48000", out)
+    return out
+
+
 def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
     problems = check(film)
     if problems:
@@ -243,7 +261,7 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
         fc.append(f"[{len(chunks)}:a][mus]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
     else:
         fc.append(f"[{len(chunks)}:a]loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
-    _ff(*sum((["-i", cf] for _, cf in chunks), []), "-i", voice, *(["-i", str(REPO / mus["file"])] if mus else []),
+    _ff(*sum((["-i", cf] for _, cf in chunks), []), "-i", voice, *(["-i", str(_loop_bed(REPO / mus["file"], total + END, work))] if mus else []),
         "-filter_complex", ";".join(fc), "-map", "[vo]", "-map", "[ao]",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
         "-t", f"{total + END:.2f}", out)
