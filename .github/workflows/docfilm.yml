@@ -68,6 +68,14 @@ jobs:
       - name: Quality gate (no frozen stretch of 0.5 s or more)
         if: inputs.thumbnail_for == ''
         run: python -c "import json,sys; q=json.loads(open(sys.argv[1]).read().splitlines()[-1]); print(q); sys.exit(1 if q['freezes'] else 0)" "$RUNNER_TEMP/qa.json"
+      - name: Keep the built film for review (artifact, 2 days; never committed)
+        if: always() && inputs.thumbnail_for == ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: film
+          path: ${{ runner.temp }}/film.mp4
+          retention-days: 2
+          if-no-files-found: ignore
       - name: Upload
         if: inputs.publish && inputs.thumbnail_for == ''
         run: python -m shorts.docfilm publish "$IN_FILM" "$RUNNER_TEMP/film.mp4" "${IN_CHANNEL:-account2}"
