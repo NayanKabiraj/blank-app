@@ -52,7 +52,12 @@ STYLES = [
 
 
 def load(path) -> dict:
-    return json.loads(Path(path).read_text(encoding="utf-8"))
+    film = json.loads(Path(path).read_text(encoding="utf-8"))
+    tempo = float(film.get("voice_tempo", 1.0))        # owner, 27 Dec 2026: "slow down the narration a bit more" (0.92 = 8% slower)
+    if tempo != 1.0 and not film.get("_tempo_applied"):
+        film["durations"] = [x / tempo for x in film["durations"]]       # the Videosly line lengths, stretched the same way as the voice
+        film["_tempo_applied"] = True
+    return film
 
 
 def check(film: dict) -> list[str]:
@@ -156,8 +161,8 @@ def _ff(*args):
             time.sleep(30 * (attempt + 1))
 
 
-def segment(i: int, url: str, L: float, out: Path, static: bool = False) -> Path:
-    f = max(1.0, L / 9.9)                       # slow the clip just enough that it lasts the whole line
+def segment(i: int, url: str, L: float, out: Path, static: bool = False, slow: float = 1.0) -> Path:
+    f = max(slow, L / 9.9)                       # slow the clip just enough that it lasts the whole line
     # static: film.json "motion": "none" (owner, 20 Dec 2026, CuriousLoop: no zoom or pan added in the cut)
     mv = f"scale={W}:{H}" if static else f"scale={W * 3 // 2}:{H * 3 // 2},{motion(i, L)}"
     vf = (f"setpts=PTS*{f:.4f},fps={FPS},{mv},"
@@ -195,7 +200,7 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
     segs = []
     for i, b in enumerate(beats):
         L = d[i] + (T / 2 if i == 0 else T * 1.5 if i == len(d) - 1 else T)
-        segs.append(segment(i, b["clip"], L, work / f"s{i:02d}.mp4", film.get("motion") == "none"))
+        segs.append(segment(i, b["clip"], L, work / f"s{i:02d}.mp4", film.get("motion") == "none", float(film.get("slowmo", 1.0))))
         print(f"segment {i + 1}/{len(beats)}", flush=True)
     end = film["end"]
     (work / "end.ass").write_text(_ass([
@@ -222,6 +227,10 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
         parts.append(p)
     _ff(*sum((["-i", p] for p in parts), []), "-filter_complex", "".join(f"[{j}:a]" for j in range(len(parts))) + f"concat=n={len(parts)}:v=0:a=1",
         "-c:a", "pcm_s16le", voice)
+    if float(film.get("voice_tempo", 1.0)) != 1.0:        # slower narration without a pitch change (atempo)
+        slowed = work / "voice_slow.wav"
+        _ff("-i", voice, "-filter:a", f"atempo={float(film['voice_tempo'])}", "-c:a", "pcm_s16le", slowed)
+        voice = slowed
     got = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(voice)]))
     if abs(got - total) > 1.5:
         raise ValueError(f"the narration lasts {got:.1f} s but the line durations add up to {total:.1f} s: re-read the Videosly scene list")
