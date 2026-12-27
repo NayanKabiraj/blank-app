@@ -1,306 +1,71 @@
 {
- "generated": "2026-12-27T00:10:33+00:00",
+ "generated": "2026-12-27T00:14:11+00:00",
  "queries": {
-  "nimbu se zyada ras kaise nikale": {
+  "garlic peel hack hindi": {
    "suggest": [
     {
-     "phrase": "nimbu se jyada ras kaise nikale",
-     "score": 17.0
+     "phrase": "garlic peeler",
+     "score": 16.0
     },
     {
-     "phrase": "nimbu ka ras kaise nikale",
-     "score": 3.82
+     "phrase": "garlic peeling machine",
+     "score": 4.67
     },
     {
-     "phrase": "nimbu mein se jyada ras kaise nikale",
-     "score": 3.5
-    },
-    {
-     "phrase": "nimbu ko kaise pakaye",
-     "score": 3.5
-    },
-    {
-     "phrase": "nimbu ka ras jyada kaise nikale",
-     "score": 1.33
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 14,
-    "median_seconds": 147,
-    "share_shorts": 0.14,
-    "share_questions": 0.14,
-    "median_title_chars": 86,
-    "recurring_words": [
-     "lemon",
-     "juice",
-     "store",
-     "nikalne",
-     "tarika"
-    ],
-    "common_tags": [
-     "lemon juice",
-     "lemon"
-    ],
-    "outliers": [
-     {
-      "title": "Lemon se ziada ras nikalne aur mehfooz karne ka tarika | How to store lemon Juice | #allfoodzaika",
-      "channel": "Allfoodzaika",
-      "views": 37347,
-      "subs": 789,
-      "ratio": 37.3,
-      "age_days": 1491,
-      "seconds": 279,
-      "tags": [
-       "lemon Juice recipe",
-       "How to make lemon Juice",
-       "How to store lemon Juice",
-       "summer drinks",
-       "drinks recipes",
-       "lemon Juice"
-      ]
-     },
-     {
-      "title": "नींबू के रस (Lemon Juice )को स्टोर कैसे करें । सालों तक चले बिना खराब हुए ।Lemon Juice Store .",
-      "channel": "DT4U - Think Different",
-      "views": 22923,
-      "subs": 3120,
-      "ratio": 7.3,
-      "age_days": 2571,
-      "seconds": 303,
-      "tags": [
-       "nimbu",
-       "lemon",
-       "lemon juice",
-       "juice",
-       "store",
-       "how to store"
-      ]
-     },
-     {
-      "title": "नींबू का रस 5 साल तक स्टोर करें  बिना फ्रिज,बिना प्रिजर्वेटिव || Lemon juice concentrate in Hindi||",
-      "channel": "Live Up Life",
-      "views": 96371,
-      "subs": 40900,
-      "ratio": 2.4,
-      "age_days": 1413,
-      "seconds": 380,
-      "tags": [
-       "nimbu ka ras store karne ka Tarika",
-       "how to store lemon juice at home",
-       "lemon preserve in Hindi",
-       "lemon concentrate at home",
-       "nibu ka sarpanch banane ka tarika",
-       "nimbu ka squash kaise banaen"
-      ]
-     },
-     {
-      "title": "Metallic lemon squeezers:नींबू पानी का अब मजा",
-      "channel": "Paise Vasool",
-      "views": 59297,
-      "subs": 30000,
-      "ratio": 2.0,
-      "age_days": 2850,
-      "seconds": 157,
-      "tags": [
-       "lemonsqueezer",
-       "anjali lemon juicer",
-       "Glare lemon knife",
-       "rose lemon squeezer",
-       "Paise Vasool"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "क्या एक-दो दिन मे ही सूख जाते है नींबू? इस तरह रखेंगे तो 6-8 महीने खराब नही होंगे How To Store Lemon",
-      "channel": "Maa, yeh kaise karun?",
-      "views": 1057707,
-      "subs": 8340000,
-      "ratio": 0.1,
-      "age_days": 1607,
-      "seconds": 348,
-      "tags": [
-       "masala kitchen",
-       "poonam devnani",
-       "maa yeh kaise karun",
-       "neebu ko sal bhar ke liye surakshit kaise rakhe",
-       "how to keep lemon fresh long in hindi",
-       "preserve lemon juice video."
-      ]
-     },
-     {
-      "title": "Stop Lemon Water Mistakes! | Dr. Zee | डॉक्टर ज़ी",
-      "channel": "Dr. Zee",
-      "views": 933665,
-      "subs": 1000000,
-      "ratio": 0.9,
-      "age_days": 1330,
-      "seconds": 243,
-      "tags": [
-       "dr zee",
-       "lemon dr zee",
-       "the 4 mistakes people make with drinking lemon water",
-       "lemon water",
-       "lemon",
-       "lemon juice"
-      ]
-     },
-     {
-      "title": "How To Store Lemon juice At Home For Long Time🍋🥰| नींबू के रस को कैसे सुरक्षित रखें |Tips & Tricks",
-      "channel": "Farhana Cooking",
-      "views": 127501,
-      "subs": 439000,
-      "ratio": 0.3,
-      "age_days": 68,
-      "seconds": 125,
-      "tags": []
-     },
-     {
-      "title": "नींबू का रस 5 साल तक स्टोर करें  बिना फ्रिज,बिना प्रिजर्वेटिव || Lemon juice concentrate in Hindi||",
-      "channel": "Live Up Life",
-      "views": 96371,
-      "subs": 40900,
-      "ratio": 2.4,
-      "age_days": 1413,
-      "seconds": 380,
-      "tags": [
-       "nimbu ka ras store karne ka Tarika",
-       "how to store lemon juice at home",
-       "lemon preserve in Hindi",
-       "lemon concentrate at home",
-       "nibu ka sarpanch banane ka tarika",
-       "nimbu ka squash kaise banaen"
-      ]
-     },
-     {
-      "title": "Metallic lemon squeezers:नींबू पानी का अब मजा",
-      "channel": "Paise Vasool",
-      "views": 59297,
-      "subs": 30000,
-      "ratio": 2.0,
-      "age_days": 2850,
-      "seconds": 157,
-      "tags": [
-       "lemonsqueezer",
-       "anjali lemon juicer",
-       "Glare lemon knife",
-       "rose lemon squeezer",
-       "Paise Vasool"
-      ]
-     }
-    ]
-   }
-  },
-  "lahsun jaldi kaise chhile": {
-   "suggest": [
-    {
-     "phrase": "lahsun ko jaldi kaise chile",
-     "score": 17.08
-    },
-    {
-     "phrase": "lahsun ko jaldi kaise chil sakte hain",
+     "phrase": "garlic chilne ka tarika",
      "score": 1.83
     },
     {
-     "phrase": "lahsun ko bahut jaldi kaise chhile",
-     "score": 1.3
+     "phrase": "garlic",
+     "score": 1.58
     },
     {
-     "phrase": "lahsun ko jaldi kaise chhile",
-     "score": 1.25
+     "phrase": "garlic peeling business",
+     "score": 0.33
     },
     {
-     "phrase": "lahsun jaldi mein kaise chhile",
-     "score": 1.12
+     "phrase": "garlic ki chatni",
+     "score": 0.33
     },
     {
-     "phrase": "barish mein lahsun jaldi kaise chhile",
-     "score": 1.0
-    },
-    {
-     "phrase": "lahsun ko kaise jaldi se chhile",
-     "score": 1.0
-    },
-    {
-     "phrase": "lahsun ko sabse jaldi kaise chhile",
-     "score": 0.69
-    },
-    {
-     "phrase": "lahsun ko jaldi se kaise chhile",
-     "score": 0.67
-    },
-    {
-     "phrase": "lahsun chilne ka asan tarika",
-     "score": 0.64
-    },
-    {
-     "phrase": "lahsun ko jaldi mein kaise chhile",
-     "score": 0.5
-    },
-    {
-     "phrase": "lahsun jaldi kaise chile",
-     "score": 0.5
-    },
-    {
-     "phrase": "lahsun jaldi se kaise chhile",
-     "score": 0.25
-    },
-    {
-     "phrase": "jyada lahsun jaldi kaise chhile",
-     "score": 0.14
-    },
-    {
-     "phrase": "lahsun chilne ka tarika",
-     "score": 0.14
+     "phrase": "garlic ka bhav",
+     "score": 0.33
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 423,
+    "median_seconds": 293,
     "share_shorts": 0.0,
-    "share_questions": 0.0,
-    "median_title_chars": 99,
+    "share_questions": 0.07,
+    "median_title_chars": 87,
     "recurring_words": [
      "garlic",
      "peel",
+     "peeling",
+     "tarika",
+     "trick",
      "lahsun",
      "chilne",
-     "tarika"
+     "asan",
+     "minutes",
+     "machine"
     ],
     "common_tags": [
-     "lahsun chilne ka tarika",
      "how to peel garlic",
-     "लहसुन छिलने का आसान तरीका",
-     "lahsun chilne",
-     "garlic chilne ka tarika",
+     "how to peel garlic the easy way",
+     "how to peel garlic in 10 seconds",
+     "garlic peeling hack",
+     "how to peel garlic fast",
      "lahsun chilne ka asan tarika",
-     "garlic peeling",
-     "लहसुन छिलने का आसान तरीका बताए"
+     "lahsun chilne ka tarika",
+     "garlic peeling"
     ],
     "outliers": [
      {
-      "title": "3 ways to Peel Garlic Fast | peel off Garlic in 5 minutes | How to peel Garlic easily| lahsun chilna",
-      "channel": "Rafia's Recipes",
-      "views": 1089564,
-      "subs": 8140,
-      "ratio": 133.9,
-      "age_days": 1190,
-      "seconds": 419,
-      "tags": [
-       "desi lehsan ko shelny ka tarika",
-       "5mint me desi lehsan ko peel krn",
-       "easy way to peel garlic",
-       "lahsun chilne ka tarika",
-       "how to peel garlic easy",
-       "how to peel garlic quickly"
-      ]
-     },
-     {
       "title": "लेहेसून छीलने के 2-आसान तरिके जिस्से आप 1- किलो लेहेसुं भी 10- मिनट में चील लोगे Garlic Peel Trick",
       "channel": "chahar cooking",
-      "views": 4049101,
+      "views": 4049109,
       "subs": 101000,
       "ratio": 40.1,
       "age_days": 1591,
@@ -315,9 +80,26 @@
       ]
      },
      {
+      "title": "Indian How to PEEL GARLIC Fastest & Easiest Way and Perfect",
+      "channel": "STREET FOOD NOW",
+      "views": 2716378,
+      "subs": 69500,
+      "ratio": 39.1,
+      "age_days": 3768,
+      "seconds": 120,
+      "tags": [
+       "peel",
+       "garlic",
+       "tricks",
+       "peel garlic",
+       "peeling",
+       "garlic peeling"
+      ]
+     },
+     {
       "title": "1kg क्या 10kg लहसुन 10 मिनट में छीले|Lahsun Chilne Ka Asan Tarika|How To Peel Garlic|Garlic Peeling",
       "channel": "Rashmi’s Editz",
-      "views": 146376,
+      "views": 146374,
       "subs": 18000,
       "ratio": 8.1,
       "age_days": 1572,
@@ -332,79 +114,28 @@
       ]
      },
      {
-      "title": "वाशिंग मशीन से लहसुन छीले अब घंटों का काम होगा मिनटों में लहसुन छिलना हुआ बच्चों का खेल kitchen tips",
-      "channel": "Vardan Pakwan",
-      "views": 8380754,
-      "subs": 1500000,
-      "ratio": 5.6,
-      "age_days": 1474,
-      "seconds": 542,
-      "tags": [
-       "kitchen tips",
-       "kitchen hack",
-       "useful kitchen tips",
-       "kitchen orgation idea",
-       "zero cost kitchen tips",
-       "easy kitchen tips"
-      ]
-     },
-     {
-      "title": "सिर्फ एक चुटकी में 5 किलो लहसुन 2 मिनट में छिलने का सबसे आसान तरिका जानकर हो जाओगे हैरान | Peel luss",
-      "channel": "Samjho Zindagi",
-      "views": 462641,
-      "subs": 126000,
-      "ratio": 3.7,
-      "age_days": 2028,
-      "seconds": 304,
-      "tags": [
-       "lahsun chilne ka asan tarika",
-       "lahsun chilne ka tarika",
-       "lahsun chilne",
-       "lahsun chilne ki machine",
-       "lahsun chilne ka sahi tarika",
-       "lahsun kaise chile"
-      ]
-     },
-     {
-      "title": "सिर्फ 2 मिनट में 5 किलो लहसुन छिलने का नया तरीका | how to peel garlic | lahsun chilne ka tarika.",
-      "channel": "Anjali Rai Kitchen",
-      "views": 74346,
-      "subs": 38100,
+      "title": "One Paring Knife Move Reveals Perfectly Peeled Garlic Cloves",
+      "channel": "Glen And Friends Cooking",
+      "views": 1321908,
+      "subs": 673000,
       "ratio": 2.0,
-      "age_days": 1667,
-      "seconds": 236,
+      "age_days": 2747,
+      "seconds": 246,
       "tags": [
-       "lahsun chilne ka tarika",
-       "लहसुन छिलने का आसान तरीका",
-       "लहसुन छिलने का आसान तरीका बताए",
-       "lahsun chilne",
-       "lahsun ka chilka nikalne ka tarika",
-       "garlic chilne ka tarika"
+       "Glen & Friends Cooking",
+       "Le Gourmet TV Recipes",
+       "food",
+       "recipe",
+       "Life Changing #GarlicHack Secret Revealed",
+       "garlichack"
       ]
      }
     ],
     "top_by_views": [
      {
-      "title": "वाशिंग मशीन से लहसुन छीले अब घंटों का काम होगा मिनटों में लहसुन छिलना हुआ बच्चों का खेल kitchen tips",
-      "channel": "Vardan Pakwan",
-      "views": 8380754,
-      "subs": 1500000,
-      "ratio": 5.6,
-      "age_days": 1474,
-      "seconds": 542,
-      "tags": [
-       "kitchen tips",
-       "kitchen hack",
-       "useful kitchen tips",
-       "kitchen orgation idea",
-       "zero cost kitchen tips",
-       "easy kitchen tips"
-      ]
-     },
-     {
       "title": "2 किलो लहसुन सिर्फ 2 मिनिट में छिलने के तीन बहुत ही नये और आसान तरीके। how to Peel garlic |...",
       "channel": "Creative class @ SARIKA",
-      "views": 5574885,
+      "views": 5574896,
       "subs": 3470000,
       "ratio": 1.6,
       "age_days": 2392,
@@ -421,7 +152,7 @@
      {
       "title": "लेहेसून छीलने के 2-आसान तरिके जिस्से आप 1- किलो लेहेसुं भी 10- मिनट में चील लोगे Garlic Peel Trick",
       "channel": "chahar cooking",
-      "views": 4049101,
+      "views": 4049109,
       "subs": 101000,
       "ratio": 40.1,
       "age_days": 1591,
@@ -436,121 +167,175 @@
       ]
      },
      {
-      "title": "3 ways to Peel Garlic Fast | peel off Garlic in 5 minutes | How to peel Garlic easily| lahsun chilna",
-      "channel": "Rafia's Recipes",
-      "views": 1089564,
-      "subs": 8140,
-      "ratio": 133.9,
-      "age_days": 1190,
-      "seconds": 419,
+      "title": "Indian How to PEEL GARLIC Fastest & Easiest Way and Perfect",
+      "channel": "STREET FOOD NOW",
+      "views": 2716378,
+      "subs": 69500,
+      "ratio": 39.1,
+      "age_days": 3768,
+      "seconds": 120,
       "tags": [
-       "desi lehsan ko shelny ka tarika",
-       "5mint me desi lehsan ko peel krn",
-       "easy way to peel garlic",
-       "lahsun chilne ka tarika",
-       "how to peel garlic easy",
-       "how to peel garlic quickly"
+       "peel",
+       "garlic",
+       "tricks",
+       "peel garlic",
+       "peeling",
+       "garlic peeling"
       ]
      },
      {
-      "title": "अचार बनाने के लिये ज्यादा लहसुन छीलना हो तो इस तकनीक से छीलें। How to peel garlic at once.",
-      "channel": "Asan Zindagi",
-      "views": 752390,
-      "subs": 2000000,
-      "ratio": 0.4,
-      "age_days": 2023,
-      "seconds": 735,
-      "tags": []
+      "title": "One Paring Knife Move Reveals Perfectly Peeled Garlic Cloves",
+      "channel": "Glen And Friends Cooking",
+      "views": 1321908,
+      "subs": 673000,
+      "ratio": 2.0,
+      "age_days": 2747,
+      "seconds": 246,
+      "tags": [
+       "Glen & Friends Cooking",
+       "Le Gourmet TV Recipes",
+       "food",
+       "recipe",
+       "Life Changing #GarlicHack Secret Revealed",
+       "garlichack"
+      ]
+     },
+     {
+      "title": "Viral Garlic Peeling Machine Review | आलू, लहसुन, फल छीलें मिनटों में |Potato, Garlic & Fruit Peeler",
+      "channel": "Home 'n' Much More",
+      "views": 646800,
+      "subs": 346000,
+      "ratio": 1.9,
+      "age_days": 377,
+      "seconds": 458,
+      "tags": [
+       "garlic peeling machine review",
+       "electric garlic peeler machine review",
+       "automatic small fruit garlic peeler machine",
+       "automatic garlic peeler machine",
+       "fruit peeling machine automatic",
+       "garlic peeler machine small"
+      ]
      }
     ]
    }
   },
-  "ubla anda chhilne ka tarika": {
+  "egg peel tips hindi": {
    "suggest": [
     {
-     "phrase": "ubla hua anda kaise chhile",
-     "score": 4.25
+     "phrase": "egg hack",
+     "score": 16.0
     },
     {
-     "phrase": "uble ande chilne ka tarika",
-     "score": 4.17
+     "phrase": "egg rakhne ka tarika",
+     "score": 2.0
     },
     {
-     "phrase": "egg ubalne ka sahi tarika",
-     "score": 3.5
-    },
-    {
-     "phrase": "uble hue ande ke chilke utarne ka tarika",
-     "score": 2.5
+     "phrase": "egg peel off mask",
+     "score": 0.5
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 202,
-    "share_shorts": 0.07,
-    "share_questions": 0.07,
-    "median_title_chars": 92,
+    "median_seconds": 133,
+    "share_shorts": 0.2,
+    "share_questions": 0.0,
+    "median_title_chars": 81,
     "recurring_words": [
+     "peel",
      "eggs",
      "boiled",
-     "boil",
-     "anda",
-     "peel",
-     "kaise",
      "hard",
-     "tarika",
-     "chilka"
+     "easy",
+     "peeling",
+     "shell",
+     "make",
+     "boil"
     ],
     "common_tags": [
-     "egg",
-     "how to boil eggs",
-     "egg recipe",
-     "hard boiled eggs",
      "perfect hard boiled eggs",
-     "how to boil eggs perfectly",
-     "how to boil egg",
-     "egg boil"
+     "hard boiled eggs",
+     "easy peel hard boiled eggs",
+     "how to",
+     "easy",
+     "how to make hard boiled eggs",
+     "cook",
+     "cooking"
     ],
     "outliers": [
      {
-      "title": "अंडा उबालने का सही तरीका/How to boil eggs/Anda kaise ubalate hain/Anda ubalne ka Sahi tarika",
-      "channel": "RINKOO KA KITCHEN",
-      "views": 240962,
-      "subs": 21400,
-      "ratio": 11.3,
-      "age_days": 1315,
-      "seconds": 207,
+      "title": "How to Quickly Peel a Boiled Egg in a Glass of Water",
+      "channel": "MicahMedia",
+      "views": 33331413,
+      "subs": 9490,
+      "ratio": 3512.3,
+      "age_days": 4352,
+      "seconds": 28,
       "tags": [
-       "Anda ubalne ki vidhi",
-       "how to boil eggs",
-       "Anda kaise ubalte hain",
-       "egg recipe",
-       "egg recipes",
-       "Anda ubalne ka tarika"
+       "How to",
+       "Boiled",
+       "Egg",
+       "Water",
+       "Easy",
+       "glass"
       ]
      },
      {
-      "title": "1 मिनट में अंडे छीलने का सरल और शानदार तरीका/How to Peel Eggs Easily in 1 Minute / Tips & Tricks",
-      "channel": "Adiba Foodz India",
-      "views": 53182,
-      "subs": 9760,
-      "ratio": 5.4,
-      "age_days": 2586,
-      "seconds": 157,
+      "title": "HARD BOILED EGGS - How to BOIL EGGS so they PEEL EASY and NO Eggshells Stick/Sticking! - HomeyCircle",
+      "channel": "HomeyCircle",
+      "views": 15623151,
+      "subs": 132000,
+      "ratio": 118.4,
+      "age_days": 4587,
+      "seconds": 402,
       "tags": [
-       "Peel eggs in 1 minutes",
-       "how to peel eggs fast",
-       "peel eggs",
-       "anda chilne ka tarika",
-       "peel eggs easily",
-       "anda chilne ka upay"
+       "hard boiled eggs",
+       "how to cook boiled eggs",
+       "easy to peel eggs",
+       "perfect hard boiled eggs",
+       "perfect hard boiled egg",
+       "how to boil the perfect egg"
+      ]
+     },
+     {
+      "title": "NO PEELING EGG SHELL HACK!  How to Remove Boiled Egg Shell WITHOUT Any Peeling! (No-Peel Egg Trick)",
+      "channel": "Good Foods Good Mood",
+      "views": 991779,
+      "subs": 10900,
+      "ratio": 91.0,
+      "age_days": 2094,
+      "seconds": 177,
+      "tags": [
+       "Egg shell",
+       "boiled egg",
+       "boiled eggs",
+       "remove egg shell",
+       "egg shells",
+       "peel egg shell"
+      ]
+     },
+     {
+      "title": "How To Make Easy-Peeling Hard-Boiled Eggs - Perfect for Easter! || Hard Boil Eggs The Easy Way!",
+      "channel": "RVgeeks",
+      "views": 2872934,
+      "subs": 201000,
+      "ratio": 14.3,
+      "age_days": 5373,
+      "seconds": 182,
+      "tags": [
+       "hard boil",
+       "eggs",
+       "hard boil eggs",
+       "cook",
+       "cooking",
+       "how to"
       ]
      },
      {
       "title": "Easiest Way To Peel Hard Boiled Eggs Shell!",
       "channel": "Dished",
-      "views": 576958,
+      "views": 576953,
       "subs": 114000,
       "ratio": 5.1,
       "age_days": 1373,
@@ -567,660 +352,371 @@
     ],
     "top_by_views": [
      {
-      "title": "How To Boil Eggs | Perfect Boiled Eggs | Hard Boiled Eggs + Soft Boiled Eggs | BaBa Food RRC",
-      "channel": "BaBa Food RRC",
-      "views": 1246742,
-      "subs": 5360000,
-      "ratio": 0.2,
-      "age_days": 1861,
-      "seconds": 386,
+      "title": "How to Quickly Peel a Boiled Egg in a Glass of Water",
+      "channel": "MicahMedia",
+      "views": 33331413,
+      "subs": 9490,
+      "ratio": 3512.3,
+      "age_days": 4352,
+      "seconds": 28,
       "tags": [
-       "baba food rrc",
-       "Chef Rizwan",
-       "how to boil egg",
-       "egg boil",
-       "egg",
-       "boil"
+       "How to",
+       "Boiled",
+       "Egg",
+       "Water",
+       "Easy",
+       "glass"
       ]
      },
      {
-      "title": "99% लोगों को अंडा उबालने का सही तरीका तो पता ही नहीं है 😱 | How to boil eggs| Anda kaise ubalte hain",
-      "channel": "APNA KITCHEN",
-      "views": 587326,
-      "subs": 2080000,
-      "ratio": 0.3,
-      "age_days": 71,
-      "seconds": 204,
+      "title": "HARD BOILED EGGS - How to BOIL EGGS so they PEEL EASY and NO Eggshells Stick/Sticking! - HomeyCircle",
+      "channel": "HomeyCircle",
+      "views": 15623151,
+      "subs": 132000,
+      "ratio": 118.4,
+      "age_days": 4587,
+      "seconds": 402,
       "tags": [
-       "how to boil eggs",
-       "Anda kaise ubalate hain",
-       "Anda kaise ubale",
-       "Anda recipe",
-       "egg recipe",
-       "अंडा कैसे उबालते हैं"
-      ]
-     },
-     {
-      "title": "Easiest Way To Peel Hard Boiled Eggs Shell!",
-      "channel": "Dished",
-      "views": 576958,
-      "subs": 114000,
-      "ratio": 5.1,
-      "age_days": 1373,
-      "seconds": 77,
-      "tags": [
-       "easiest way to peel hard boiled eggs shell",
-       "how to to peel hard boiled eggs",
-       "peeling hard boiled eggs",
        "hard boiled eggs",
+       "how to cook boiled eggs",
+       "easy to peel eggs",
+       "perfect hard boiled eggs",
+       "perfect hard boiled egg",
+       "how to boil the perfect egg"
+      ]
+     },
+     {
+      "title": "How To Make Easy-Peeling Hard-Boiled Eggs - Perfect for Easter! || Hard Boil Eggs The Easy Way!",
+      "channel": "RVgeeks",
+      "views": 2872934,
+      "subs": 201000,
+      "ratio": 14.3,
+      "age_days": 5373,
+      "seconds": 182,
+      "tags": [
+       "hard boil",
+       "eggs",
+       "hard boil eggs",
+       "cook",
+       "cooking",
+       "how to"
+      ]
+     },
+     {
+      "title": "How to Make Hard-Cooked Eggs So Easy to Peel That the Shells Practically Fall Off",
+      "channel": "America's Test Kitchen",
+      "views": 2724383,
+      "subs": 3100000,
+      "ratio": 0.9,
+      "age_days": 3188,
+      "seconds": 112,
+      "tags": [
        "easy peel hard boiled eggs",
-       "perfect hard boiled eggs"
+       "hard boiled eggs",
+       "hard boiled eggs time",
+       "how to make hard boiled eggs",
+       "perfect hard boiled eggs",
+       "boil eggs"
       ]
      },
      {
-      "title": "अंडा कैसे उबाला जाता है | जानिए अंडा उबालने का सही तरीका | Boldsky *health",
-      "channel": "Boldsky",
-      "views": 556928,
-      "subs": 7210000,
-      "ratio": 0.1,
-      "age_days": 1454,
-      "seconds": 122,
+      "title": "NO PEELING EGG SHELL HACK!  How to Remove Boiled Egg Shell WITHOUT Any Peeling! (No-Peel Egg Trick)",
+      "channel": "Good Foods Good Mood",
+      "views": 991779,
+      "subs": 10900,
+      "ratio": 91.0,
+      "age_days": 2094,
+      "seconds": 177,
       "tags": [
-       "adana kitni der tak ubalna chahiye",
-       "anda kaise ubala",
-       "anda kaise ubala jaaye",
-       "anda kaise ubala jata hai",
-       "anda kaise ubala jata hai bataiye",
-       "anda kese ubalen"
-      ]
-     },
-     {
-      "title": "How To Boil Egg By ijaz Ansari | انڈہ ابالنے کا اصل طریقہ | Easy Snacks |",
-      "channel": "Ijaz Ansari Food Secrets",
-      "views": 341173,
-      "subs": 8320000,
-      "ratio": 0.0,
-      "age_days": 2227,
-      "seconds": 179,
-      "tags": [
-       "how to boil egg",
-       "egg boil",
-       "egg",
-       "boil",
-       "Snacks",
-       "10 minutes"
+       "Egg shell",
+       "boiled egg",
+       "boiled eggs",
+       "remove egg shell",
+       "egg shells",
+       "peel egg shell"
       ]
      }
     ]
    }
   },
-  "hara dhaniya murjha jaye to kya kare": {
+  "nimbu ke fayde ghar ke nuskhe": {
    "suggest": [
     {
-     "phrase": "hara dhaniya ko fresh kaise rakhe",
-     "score": 21.5
+     "phrase": "nimbu ke fayde",
+     "score": 12.67
     },
     {
-     "phrase": "hara dhaniya kaise ugaye",
-     "score": 6.0
+     "phrase": "nimbu ke upay",
+     "score": 3.33
     },
     {
-     "phrase": "hara dhaniya khane ke fayde",
-     "score": 1.83
+     "phrase": "nimbu ka fayda",
+     "score": 2.5
     },
     {
-     "phrase": "dhaniya ko sukhne se kaise bachaye",
-     "score": 0.33
+     "phrase": "nimbu ke totke",
+     "score": 0.83
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 374,
+    "median_seconds": 318,
     "share_shorts": 0.0,
     "share_questions": 0.07,
-    "median_title_chars": 95,
-    "recurring_words": [
-     "care",
-     "plant",
-     "tulsi",
-     "dhaniya",
-     "fertilizer"
-    ],
-    "common_tags": [
-     "तुलसी का पौधा"
-    ],
-    "outliers": [
-     {
-      "title": "Asi tahaniyon tutte phul vangra tere viah picho murjha jana Davinder kohinoor 2026",
-      "channel": "Real_Music_Studio195",
-      "views": 136209,
-      "subs": 295,
-      "ratio": 136.2,
-      "age_days": 327,
-      "seconds": 227,
-      "tags": []
-     },
-     {
-      "title": "Curry Leaf Plant Care 🌿बार-बार मर जाता है करी पत्ते का पौधा और लग जाते हैं कीड़े तो करें ये काम",
-      "channel": "Green Paradise ",
-      "views": 93677,
-      "subs": 2790,
-      "ratio": 33.6,
-      "age_days": 1575,
-      "seconds": 292,
-      "tags": [
-       "curry leaf plant",
-       "curry leaf plant growing tips",
-       "curry leaf plant from cutting",
-       "curry leaf plant from seed",
-       "curry leaf plant care",
-       "curry leaf plant pruning"
-      ]
-     },
-     {
-      "title": "धनिया में पीलापन आने के मुख्य कारण और निवारण | Dhaniya me peelapan kaise dur kare | dhaniya peeli",
-      "channel": "Gardening With Prince",
-      "views": 54011,
-      "subs": 2350,
-      "ratio": 23.0,
-      "age_days": 1153,
-      "seconds": 329,
-      "tags": [
-       "dhaniya me peelapan",
-       "dhaniya me pilapan ki dawa",
-       "dhaniya me pilapan kaise roke",
-       "dhaniya me polapan kaise roke",
-       "dhaniya me pilapan kaise hataye",
-       "dhaniya me pahla pani"
-      ]
-     },
-     {
-      "title": "एक चम्मच यह आपके सूखी हुई तुलसी को हरा भरा कर देगा|HOW TO TAKE CARE OF TULSI PLANT| TULSI FERTILIZER",
-      "channel": "RV Garden",
-      "views": 3881256,
-      "subs": 239000,
-      "ratio": 16.2,
-      "age_days": 926,
-      "seconds": 649,
-      "tags": []
-     },
-     {
-      "title": "kia wja poda murjha geya hy or patte sokh rhy hen or is ko Bchane Kase | Urdu, hindi |",
-      "channel": "Green Garden Life",
-      "views": 109171,
-      "subs": 13500,
-      "ratio": 8.1,
-      "age_days": 1224,
-      "seconds": 374,
-      "tags": [
-       "Zohan Kitchen Garden",
-       "Zohan Kitchen Garden, Plant withered",
-       "Drying leaves",
-       "Drying leaves, treatment plant",
-       "Drying leaves, treatment plant,"
-      ]
-     },
-     {
-      "title": "Sukhe podon ko hara bhara banane ka asaan tarika | Make dry plants green from organic fungicide",
-      "channel": "Organic Plants Garden",
-      "views": 219600,
-      "subs": 50500,
-      "ratio": 4.3,
-      "age_days": 253,
-      "seconds": 574,
-      "tags": [
-       "Best homemade fertilizer for plants",
-       "garden plants care",
-       "podon ke patte kiyun murr jate hain",
-       "how to make organic liquid fertilizer for plants",
-       "Best organic fungicide for plants",
-       "kitchen gardening ideas"
-      ]
-     },
-     {
-      "title": "Best orgenic fertilizer for money plant || Money plant care and tips.",
-      "channel": "HR Home Garden",
-      "views": 662046,
-      "subs": 177000,
-      "ratio": 3.7,
-      "age_days": 508,
-      "seconds": 391,
-      "tags": [
-       "best fertilizer for money plant",
-       "orgenic fertilizer for money plant",
-       "money plant ugane ka tarika",
-       "money plant ki cutting lagane ka time",
-       "how to grow money plant at home",
-       "how to grow money plant from cutting"
-      ]
-     },
-     {
-      "title": "Chemical free homemade liquid fertilizer for coriander ",
-      "channel": "Gardening Tv",
-      "views": 140161,
-      "subs": 43900,
-      "ratio": 3.2,
-      "age_days": 426,
-      "seconds": 376,
-      "tags": [
-       "Chemical free homemade liquid fertilizer for coriander"
-      ]
-     }
-    ],
-    "top_by_views": [
-     {
-      "title": "एक चम्मच यह आपके सूखी हुई तुलसी को हरा भरा कर देगा|HOW TO TAKE CARE OF TULSI PLANT| TULSI FERTILIZER",
-      "channel": "RV Garden",
-      "views": 3881256,
-      "subs": 239000,
-      "ratio": 16.2,
-      "age_days": 926,
-      "seconds": 649,
-      "tags": []
-     },
-     {
-      "title": "फिटकिरी का एक टुकड़ा पौधे को सूखने से बचाए | फंगस का घरेलू इलाज | फंगस का जड़ से सफाया",
-      "channel": "RN Kushwaha",
-      "views": 1789262,
-      "subs": 674000,
-      "ratio": 2.7,
-      "age_days": 1872,
-      "seconds": 421,
-      "tags": [
-       "फिटकरी के फायदे",
-       "alum uses",
-       "alum in hindi",
-       "alum benefits",
-       "rnkushwaha"
-      ]
-     },
-     {
-      "title": "🔴TULSI PLANT CARE 10 MISTAKES WE DO IN TULSI / तुलसी को सालो हरा भरा रखें / #tulsiplant #gardening",
-      "channel": "Voice of plant",
-      "views": 842231,
-      "subs": 482000,
-      "ratio": 1.7,
-      "age_days": 1123,
-      "seconds": 817,
-      "tags": [
-       "tulsi plant care in winter",
-       "tulsi plant care tips",
-       "how to care tulsi plant in winter",
-       "winter care for tulsi plant",
-       "best fertilizer for tulsi plant",
-       "तुलसी का पौधा"
-      ]
-     },
-     {
-      "title": "Best orgenic fertilizer for money plant || Money plant care and tips.",
-      "channel": "HR Home Garden",
-      "views": 662046,
-      "subs": 177000,
-      "ratio": 3.7,
-      "age_days": 508,
-      "seconds": 391,
-      "tags": [
-       "best fertilizer for money plant",
-       "orgenic fertilizer for money plant",
-       "money plant ugane ka tarika",
-       "money plant ki cutting lagane ka time",
-       "how to grow money plant at home",
-       "how to grow money plant from cutting"
-      ]
-     },
-     {
-      "title": "सूखी तुलसी को हरा भरा करने का आसान तरीका | Tulsi Na Sukhne ke Upay | Boldsky *Lifestyle",
-      "channel": "Boldsky",
-      "views": 327110,
-      "subs": 7210000,
-      "ratio": 0.0,
-      "age_days": 1505,
-      "seconds": 133,
-      "tags": [
-       "Sukhi hui tulsi ko kaise hara bhara karein",
-       "aisa kya karein ki tusli na sukhe",
-       "basil plants",
-       "home remedies",
-       "home remedies in hindi",
-       "kaise Tulsi ko banaye hara bhara"
-      ]
-     }
-    ]
-   }
-  },
-  "nimbu fridge me kaise rakhe": {
-   "suggest": [
-    {
-     "phrase": "nimbu fridge mein kaise rakhen",
-     "score": 19.5
-    },
-    {
-     "phrase": "nimbu ko store karne ka tarika",
-     "score": 2.0
-    }
-   ],
-   "outliers": {
-    "available": true,
-    "videos": 15,
-    "median_seconds": 348,
-    "share_shorts": 0.0,
-    "share_questions": 0.07,
-    "median_title_chars": 95,
+    "median_title_chars": 90,
     "recurring_words": [
      "lemon",
-     "store",
-     "fridge",
-     "long",
-     "time",
-     "juice"
+     "benefits",
+     "water",
+     "health"
     ],
     "common_tags": [
-     "maa yeh kaise karun"
+     "lemon",
+     "lemon water in the morning",
+     "benefits of drinking lemon water",
+     "saaol"
     ],
     "outliers": [
      {
-      "title": "फ्रिज में भूलकर भी ना रखें ये 13 चीजें | fridge mein kya nahin rakhna chahie |healthtips | vastutips",
-      "channel": "Nishi Voice",
-      "views": 2039393,
-      "subs": 195000,
-      "ratio": 10.5,
-      "age_days": 1048,
-      "seconds": 682,
-      "tags": [
-       "फ्रिज में भूलकर भी ना रखें ये 13 चीजें",
-       "health tips",
-       "healthy lifestyle",
-       "vastu Shastra",
-       "vastu tips",
-       "nishi voice"
-      ]
+      "title": "घर में नींबू क्यों रखा जाता है? जानिए इसका आध्यात्मिक रहस्य | Osho",
+      "channel": "Deep Talks",
+      "views": 77067,
+      "subs": 1010,
+      "ratio": 76.3,
+      "age_days": 101,
+      "seconds": 990,
+      "tags": []
      },
      {
-      "title": "नींबू का रस 5 साल तक स्टोर करें  बिना फ्रिज,बिना प्रिजर्वेटिव || Lemon juice concentrate in Hindi||",
-      "channel": "Live Up Life",
-      "views": 96371,
-      "subs": 40900,
-      "ratio": 2.4,
-      "age_days": 1413,
-      "seconds": 380,
-      "tags": [
-       "nimbu ka ras store karne ka Tarika",
-       "how to store lemon juice at home",
-       "lemon preserve in Hindi",
-       "lemon concentrate at home",
-       "nibu ka sarpanch banane ka tarika",
-       "nimbu ka squash kaise banaen"
-      ]
+      "title": "यह नींबू 🍋 बाजार में मिले तो छोड़ना मत, राजा बनकर रहोगे..!Vasant Vijay Ji Maharaj!",
+      "channel": "ThoughtYoga",
+      "views": 5525817,
+      "subs": 2450000,
+      "ratio": 2.3,
+      "age_days": 2184,
+      "seconds": 1004,
+      "tags": []
      }
     ],
     "top_by_views": [
      {
-      "title": "फ्रिज में भूलकर भी ना रखें ये 13 चीजें | fridge mein kya nahin rakhna chahie |healthtips | vastutips",
-      "channel": "Nishi Voice",
-      "views": 2039393,
-      "subs": 195000,
-      "ratio": 10.5,
-      "age_days": 1048,
-      "seconds": 682,
+      "title": "यह नींबू 🍋 बाजार में मिले तो छोड़ना मत, राजा बनकर रहोगे..!Vasant Vijay Ji Maharaj!",
+      "channel": "ThoughtYoga",
+      "views": 5525817,
+      "subs": 2450000,
+      "ratio": 2.3,
+      "age_days": 2184,
+      "seconds": 1004,
+      "tags": []
+     },
+     {
+      "title": "नीम्बू पानी के फायदे | 6 Reasons Why You Should Drink Lemon Water Daily | Lemon Water Benefits",
+      "channel": "Healthy Hamesha",
+      "views": 3686506,
+      "subs": 11000000,
+      "ratio": 0.3,
+      "age_days": 1830,
+      "seconds": 517,
       "tags": [
-       "फ्रिज में भूलकर भी ना रखें ये 13 चीजें",
-       "health tips",
-       "healthy lifestyle",
-       "vastu Shastra",
-       "vastu tips",
-       "nishi voice"
+       "lemon water benefits",
+       "benefits of lemon water",
+       "lemon water detox",
+       "nimbu pani ke fayde",
+       "lemon water for skin",
+       "lemon water in the morning"
       ]
      },
      {
-      "title": "नमक को फ्रिज में रखने से हुआ चमत्कार, हर महिला को ये जादुई ट्रिक पता होनी चाहिए Indian Kitchen Tips",
-      "channel": "Maa, yeh kaise karun?",
-      "views": 1168801,
-      "subs": 8340000,
-      "ratio": 0.1,
+      "title": "Lemon - Know the health benefits | By Dr. Bimal Chhajer | Saaol",
+      "channel": "SAAOL Heart Center",
+      "views": 3200313,
+      "subs": 4800000,
+      "ratio": 0.7,
+      "age_days": 2178,
+      "seconds": 270,
+      "tags": [
+       "Lemon",
+       "Benefits of lemon",
+       "Saaol",
+       "DrChhajer",
+       "BimalChhajer"
+      ]
+     },
+     {
+      "title": "रोज खाली पेट नींबू पानी पीने के 7 फायदे | Lemon Water Benefits",
+      "channel": "Healthy Hamesha",
+      "views": 3111880,
+      "subs": 11000000,
+      "ratio": 0.3,
       "age_days": 542,
-      "seconds": 558,
+      "seconds": 543,
       "tags": [
-       "how to store mint leaves",
-       "how to make pudina powder",
-       "maa yeh kaise karun",
-       "how to make mint powder at home in hindi",
-       "pudina ka powder kaise banae",
-       "सूखा पुदीना पाउडर"
+       "lemon water",
+       "nimbu pani peene ke fayde",
+       "lemon water in the morning",
+       "lemon water for weight loss",
+       "nimbu pani peene se kya hota hai",
+       "benefits of drinking lemon water"
       ]
      },
      {
-      "title": "क्या एक-दो दिन मे ही सूख जाते है नींबू? इस तरह रखेंगे तो 6-8 महीने खराब नही होंगे How To Store Lemon",
-      "channel": "Maa, yeh kaise karun?",
-      "views": 1057707,
-      "subs": 8340000,
-      "ratio": 0.1,
-      "age_days": 1607,
-      "seconds": 348,
-      "tags": [
-       "masala kitchen",
-       "poonam devnani",
-       "maa yeh kaise karun",
-       "neebu ko sal bhar ke liye surakshit kaise rakhe",
-       "how to keep lemon fresh long in hindi",
-       "preserve lemon juice video."
-      ]
-     },
-     {
-      "title": "कैसे करें नींबू के रस को फ्रिज में स्टोर व छिलकों का करें उपयोग || How To Store Lemon Juice ||",
-      "channel": "Masala Kitchen",
-      "views": 579394,
-      "subs": 8960000,
-      "ratio": 0.1,
-      "age_days": 3208,
-      "seconds": 595,
-      "tags": [
-       "how to keep lemon fresh for long time in the fridge",
-       "how to store lemons for 1 year easily",
-       "simple and easy way to keep lemon fresh in fridge",
-       "Tips for Storing Lemon",
-       "नींबू के छिलके",
-       "leftover lemon skin recipe"
-      ]
-     },
-     {
-      "title": "How To STORE LEMON, CHILLI, & GINGER FOR UP TO 2 MONTHS | निम्बू, मिर्ची, अदरक स्टोर करें २ महीने तक",
-      "channel": "Aarti Madan",
-      "views": 168596,
-      "subs": 828000,
+      "title": "3 दिन लौंग में नींबू डालकर पी लो - फिर जो होगा देखकर हैरान रह जाओगे | Lemon & Clove Remedy",
+      "channel": "Healthy Hamesha",
+      "views": 1659384,
+      "subs": 11000000,
       "ratio": 0.2,
-      "age_days": 2042,
-      "seconds": 466,
+      "age_days": 808,
+      "seconds": 585,
       "tags": [
-       "store lemon",
-       "store chilli",
-       "store ginger",
-       "store lemons",
-       "store green chillies",
-       "store chillies"
+       "Healthy Hamesha",
+       "Dr Saleem Zaidi"
       ]
      }
     ]
    }
   },
-  "kitchen tips in hindi": {
+  "kitchen hacks hindi": {
    "suggest": [
     {
-     "phrase": "kitchen tips",
-     "score": 10.67
+     "phrase": "kitchen life hacks",
+     "score": 13.0
     },
     {
-     "phrase": "kitchen टिप्स",
-     "score": 9.29
+     "phrase": "123 go hindi kitchen hacks",
+     "score": 5.5
     },
     {
-     "phrase": "kitchen tricks",
-     "score": 5.93
+     "phrase": "kitchen.hacks",
+     "score": 3.95
     },
     {
-     "phrase": "kitchen tips in hindi useful information",
-     "score": 4.5
+     "phrase": "kitchen cleaning hacks in hindi",
+     "score": 1.5
     },
     {
-     "phrase": "kitchen tips and tricks in hindi",
-     "score": 2.2
-    },
-    {
-     "phrase": "kitchen deep cleaning tips in hindi",
-     "score": 1.67
-    },
-    {
-     "phrase": "kitchen tips shorts",
-     "score": 1.49
-    },
-    {
-     "phrase": "kitchen cleaning tips and tricks in hindi",
-     "score": 1.48
-    },
-    {
-     "phrase": "kitchen cleaning tips in hindi",
+     "phrase": "kitchen life hacks hindi",
      "score": 1.33
     },
     {
-     "phrase": "50 amazing cooking tips in hindi #suvichar #gharelunuskhe #kitchentips",
+     "phrase": "khane ke hacks",
+     "score": 1.33
+    },
+    {
+     "phrase": "kitchen hacks 123 go hindi",
      "score": 1.0
     },
     {
-     "phrase": "kitchen ke tips",
-     "score": 0.75
+     "phrase": "kitchen hacks in hindi",
+     "score": 1.0
     },
     {
-     "phrase": "new kitchen tips",
+     "phrase": "49 best kitchen tips and hacks #hindi#kitchentips#healthtips#lessonable#suvichar#trending",
+     "score": 1.0
+    },
+    {
+     "phrase": "123 go kitchen hacks hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "123 go kitchen hacks in hindi",
+     "score": 0.5
+    },
+    {
+     "phrase": "68 best kitchen tips and hacks #hindi#kitchentips#healthtips#lessonable#suvichar#trending",
+     "score": 0.5
+    },
+    {
+     "phrase": "hacks hindi",
      "score": 0.33
     },
     {
-     "phrase": "kitchen vastu tips in hindi",
-     "score": 0.25
+     "phrase": "kitchen life hacks in hindi",
+     "score": 0.33
+    },
+    {
+     "phrase": "123 go kitchen life hacks in hindi",
+     "score": 0.2
     }
    ],
    "outliers": {
     "available": true,
     "videos": 15,
-    "median_seconds": 988,
+    "median_seconds": 874,
     "share_shorts": 0.0,
     "share_questions": 0.0,
-    "median_title_chars": 97,
+    "median_title_chars": 93,
     "recurring_words": [
      "kitchen",
      "tips",
      "hacks",
-     "hindi",
-     "best",
-     "amazing",
-     "suvichar",
-     "viral",
      "tricks",
-     "kitchentips"
+     "hindi",
+     "amazing",
+     "useful",
+     "cooking",
+     "cleaning"
     ],
     "common_tags": [
      "kitchen hacks",
      "kitchen tips",
-     "best kitchen tips",
-     "new kitchen tips",
-     "zaika4u",
-     "health tips",
-     "beauty tips",
-     "kitchen tips and tricks"
+     "kitchen tips and tricks",
+     "diy",
+     "crafts",
+     "#kitchentips",
+     "#kitchenhacks",
+     "cooking hacks"
     ],
     "outliers": [
      {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2787079,
-      "subs": 18800,
-      "ratio": 148.2,
-      "age_days": 616,
-      "seconds": 289,
+      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
+      "channel": "kitchen Tips and tricks",
+      "views": 2149700,
+      "subs": 39300,
+      "ratio": 54.7,
+      "age_days": 741,
+      "seconds": 1439,
       "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
-       "kitchen tips",
-       "viral kitchen tips"
+       "Kitchen tips and tricks",
+       "Kitchen tips in Hindi",
+       "कीचन टिप्स",
+       "Kitchen hacks cleaning",
+       "Kitchen storage hacks",
+       "Kitchen hacks in Hindi"
       ]
      },
      {
-      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
-      "channel": "Anaya Education Channel",
-      "views": 2504376,
-      "subs": 48000,
-      "ratio": 52.2,
-      "age_days": 476,
-      "seconds": 645,
-      "tags": []
-     },
-     {
-      "title": "Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1286825,
-      "subs": 39500,
-      "ratio": 32.6,
-      "age_days": 641,
-      "seconds": 1078,
+      "title": "35 BRILLIANT TIPS For 24*7 NEAT & CLEAN KITCHEN",
+      "channel": "Nurturing Homes",
+      "views": 756620,
+      "subs": 61000,
+      "ratio": 12.4,
+      "age_days": 768,
+      "seconds": 1550,
       "tags": [
-       "Zaika4u",
-       "Zaika",
-       "4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips"
+       "#nurturinghomes",
+       "#tips",
+       "#kitchentips",
+       "#hacks",
+       "#kitchenhacks",
+       "#organisedkitchen"
       ]
      },
      {
-      "title": "90 Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1213066,
-      "subs": 39500,
-      "ratio": 30.7,
-      "age_days": 572,
-      "seconds": 764,
+      "title": "मस्त किचन के हैक्स जो आपकी ज़िन्दगी को आसान कर देंगे || 123 GO! पर मज़ेदार खाना बनाने की ट्रिक्स!",
+      "channel": "123 GO! Hindi",
+      "views": 79078255,
+      "subs": 10900000,
+      "ratio": 7.3,
+      "age_days": 2367,
+      "seconds": 601,
       "tags": [
-       "Zaika4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips",
-       "Ache vichar",
-       "Kitchen tips and tricks in hindi"
-      ]
-     },
-     {
-      "title": "दादी माँ के 26 देसी किचन जुगाड़ | घर के मास्टरशेफ बनें इन टिप्स के साथ | Hindi Kitchen Hacks",
-      "channel": "Picante Curry",
-      "views": 1097570,
-      "subs": 38400,
-      "ratio": 28.6,
-      "age_days": 612,
-      "seconds": 348,
-      "tags": [
-       "picante curry",
-       "time saving breakfast",
-       "desi kitchen tips",
-       "किचन टिप्स",
-       "healthy tips and tricks",
-       "healthy tips"
-      ]
-     },
-     {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips and Tricks in Hindi/Best Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 1421530,
-      "subs": 250000,
-      "ratio": 5.7,
-      "age_days": 919,
-      "seconds": 1037,
-      "tags": [
-       "11amazing kitchen tips",
-       "new kitchen tips",
-       "best kitchen tips",
-       "latest kitchen tips",
-       "simple kitchen tips",
-       "unique kitchen tips"
+       "DIY",
+       "craft",
+       "crafts",
+       "prank",
+       "pranks",
+       "challenge"
       ]
      },
      {
@@ -1260,20 +756,37 @@
     ],
     "top_by_views": [
      {
-      "title": "21 best kitchen tips and hack #suvichar #hindi #achchitips #lessonable#viral  #kitchentip#healthtips",
-      "channel": "Anu The Homemaker",
-      "views": 2787079,
-      "subs": 18800,
-      "ratio": 148.2,
-      "age_days": 616,
-      "seconds": 289,
+      "title": "मस्त किचन के हैक्स जो आपकी ज़िन्दगी को आसान कर देंगे || 123 GO! पर मज़ेदार खाना बनाने की ट्रिक्स!",
+      "channel": "123 GO! Hindi",
+      "views": 79078255,
+      "subs": 10900000,
+      "ratio": 7.3,
+      "age_days": 2367,
+      "seconds": 601,
       "tags": [
-       "anu the homemaker",
-       "viral video",
-       "trending",
-       "motivational video",
-       "kitchen tips",
-       "viral kitchen tips"
+       "DIY",
+       "craft",
+       "crafts",
+       "prank",
+       "pranks",
+       "challenge"
+      ]
+     },
+     {
+      "title": "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा | 10 Amazing Cooking Hacks | KabitasKitchen",
+      "channel": "Kabita's Kitchen",
+      "views": 16821535,
+      "subs": 14600000,
+      "ratio": 1.2,
+      "age_days": 2479,
+      "seconds": 674,
+      "tags": [
+       "kitchen tips and tricks",
+       "cooking hacks",
+       "cooking tips by kabita",
+       "kabitaskitchen",
+       "cooking tips",
+       "१० कुकिंग टिप्स जो आपने पहले नहीं सुना होगा"
       ]
      },
      {
@@ -1294,48 +807,465 @@
       ]
      },
      {
-      "title": "59 best tips and hacks #kitchentips #usefultips #cookinghacks #achhitips #trending #viral #suvichar",
-      "channel": "Anaya Education Channel",
-      "views": 2504376,
-      "subs": 48000,
-      "ratio": 52.2,
-      "age_days": 476,
-      "seconds": 645,
+      "title": "महिलाओं के लिए जुगाड़ू टिप्स।kitchen Tips।time saving kitchen tips।cleaning hacks।",
+      "channel": "kitchen Tips and tricks",
+      "views": 2149700,
+      "subs": 39300,
+      "ratio": 54.7,
+      "age_days": 741,
+      "seconds": 1439,
+      "tags": [
+       "Kitchen tips and tricks",
+       "Kitchen tips in Hindi",
+       "कीचन टिप्स",
+       "Kitchen hacks cleaning",
+       "Kitchen storage hacks",
+       "Kitchen hacks in Hindi"
+      ]
+     },
+     {
+      "title": "Awesome Kitchen Tips and Tricks in Hindi-Kitchen Hacks India-13 New Time & Money Saving Kitchen Tips",
+      "channel": "Harjeet ki Rasoi & Home",
+      "views": 1482395,
+      "subs": 978000,
+      "ratio": 1.5,
+      "age_days": 3361,
+      "seconds": 644,
+      "tags": [
+       "kitchen tips",
+       "most useful kitchen hacks",
+       "kitchen hacks",
+       "storage ideas",
+       "basic kitchen tips",
+       "cooking tips"
+      ]
+     }
+    ]
+   }
+  },
+  "ghar ke nuskhe kitchen": {
+   "suggest": [
+    {
+     "phrase": "ghar ki respi",
+     "score": 10.5
+    },
+    {
+     "phrase": "ghar ki recipe",
+     "score": 4.67
+    },
+    {
+     "phrase": "ghar ke saman ki recipe",
+     "score": 4.57
+    },
+    {
+     "phrase": "ghar ka kitchen",
+     "score": 0.75
+    },
+    {
+     "phrase": "ghar ke kam karne ka tarika",
+     "score": 0.5
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 486,
+    "share_shorts": 0.0,
+    "share_questions": 0.0,
+    "median_title_chars": 97,
+    "recurring_words": [
+     "kitchen",
+     "tips",
+     "ideas"
+    ],
+    "common_tags": [],
+    "outliers": [
+     {
+      "title": "छोटे छोटे मगर कमाल के नुस्खे I suvichar I lessonable quotes I kitchen tips",
+      "channel": "healthful life 1.5M",
+      "views": 8418668,
+      "subs": 28900,
+      "ratio": 291.3,
+      "age_days": 1167,
+      "seconds": 486,
+      "tags": [
+       "kitchen tips",
+       "kitchen tips and tricks",
+       "kitchen hacks",
+       "suvichar",
+       "suvichar in hindi",
+       "achhe vichar"
+      ]
+     },
+     {
+      "title": "मूंगफली के छिलके भूलकर भी मत फेंकना 😱 | Peanut Shell Reuse Ideas | Kitchen Tips by Soniya kitchen ",
+      "channel": "soniya kitchen",
+      "views": 128687,
+      "subs": 8100,
+      "ratio": 15.9,
+      "age_days": 2,
+      "seconds": 875,
+      "tags": [
+       "peanuts ki chat",
+       "peanuts ki recipe",
+       "peanuts ke chilke se hath clean karne ki vidhi",
+       "peanuts special recipe",
+       "Mumphali dis"
+      ]
+     },
+     {
+      "title": "10 किलो मटर मिंटो में छीले😱सिर्फ 2 चूड़ियों से देसी जुगाड़ पहले नहीं देखा होगा | Matar Peeling Trick",
+      "channel": "Manju Tasty Kitchen",
+      "views": 33401,
+      "subs": 2210,
+      "ratio": 15.1,
+      "age_days": 3,
+      "seconds": 492,
       "tags": []
      },
      {
-      "title": "11 बहुत काम आने वाले किचन के टिप्स /11 Amazing Kitchen Tips and Tricks in Hindi/Best Kitchen Tips",
-      "channel": "Kadian's Cooking",
-      "views": 1421530,
-      "subs": 250000,
-      "ratio": 5.7,
-      "age_days": 919,
-      "seconds": 1037,
+      "title": "10 किलो मटर छीलो सिर्फ 1 चूड़ी से 😱 | मटर छीलने का सबसे आसान देसी जुगाड़ | Peas Peeling Trick",
+      "channel": "Creative  Pasu ",
+      "views": 16496,
+      "subs": 2200,
+      "ratio": 7.5,
+      "age_days": 2,
+      "seconds": 439,
+      "tags": []
+     },
+     {
+      "title": "दादी मां के छोटे-छोटे घरेलू नुस्खे | Dadi Nani K gharelu Nuskhe |Lessonable Thoughts | Kitchen Tips",
+      "channel": "The Real Voice",
+      "views": 254904,
+      "subs": 42000,
+      "ratio": 6.1,
+      "age_days": 1272,
+      "seconds": 121,
       "tags": [
-       "11amazing kitchen tips",
-       "new kitchen tips",
-       "best kitchen tips",
-       "latest kitchen tips",
-       "simple kitchen tips",
-       "unique kitchen tips"
+       "dadi nani ke gharelu nuskhe",
+       "gharelu totke",
+       "dadi nani ke gharelu upay",
+       "dadi nani ke nuskhe gharelu",
+       "dadi nani ke gharelu totke",
+       "dadi nani ke gharelu title upay"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "छोटे छोटे मगर कमाल के नुस्खे I suvichar I lessonable quotes I kitchen tips",
+      "channel": "healthful life 1.5M",
+      "views": 8418668,
+      "subs": 28900,
+      "ratio": 291.3,
+      "age_days": 1167,
+      "seconds": 486,
+      "tags": [
+       "kitchen tips",
+       "kitchen tips and tricks",
+       "kitchen hacks",
+       "suvichar",
+       "suvichar in hindi",
+       "achhe vichar"
       ]
      },
      {
-      "title": "Best kitchen tips and hacks#suvichar​#kitchentips​#healthtips​#hindi #lessonable​#trending​#viral",
-      "channel": "Zaika4U",
-      "views": 1286825,
-      "subs": 39500,
-      "ratio": 32.6,
-      "age_days": 641,
-      "seconds": 1078,
+      "title": "दादी मां के छोटे-छोटे घरेलू नुस्खे | Dadi Nani K gharelu Nuskhe |Lessonable Thoughts | Kitchen Tips",
+      "channel": "The Real Voice",
+      "views": 254904,
+      "subs": 42000,
+      "ratio": 6.1,
+      "age_days": 1272,
+      "seconds": 121,
       "tags": [
-       "Zaika4u",
-       "Zaika",
-       "4u",
-       "Health tips",
-       "Kitchen tips",
-       "Beauty tips"
+       "dadi nani ke gharelu nuskhe",
+       "gharelu totke",
+       "dadi nani ke gharelu upay",
+       "dadi nani ke nuskhe gharelu",
+       "dadi nani ke gharelu totke",
+       "dadi nani ke gharelu title upay"
       ]
+     },
+     {
+      "title": "मूंगफली के छिलके भूलकर भी मत फेंकना 😱 | Peanut Shell Reuse Ideas | Kitchen Tips by Soniya kitchen ",
+      "channel": "soniya kitchen",
+      "views": 128687,
+      "subs": 8100,
+      "ratio": 15.9,
+      "age_days": 2,
+      "seconds": 875,
+      "tags": [
+       "peanuts ki chat",
+       "peanuts ki recipe",
+       "peanuts ke chilke se hath clean karne ki vidhi",
+       "peanuts special recipe",
+       "Mumphali dis"
+      ]
+     },
+     {
+      "title": "10 Useful Daily Tips Part 1 | कमाल के घरेलु टिप्स उपाय नुस्खे | Useful Kitchen Tips",
+      "channel": "Upchar Nuskhe",
+      "views": 121544,
+      "subs": 5890000,
+      "ratio": 0.0,
+      "age_days": 2826,
+      "seconds": 173,
+      "tags": [
+       "new kitchen tips in hindi",
+       "10 useful easy kitchen tips",
+       "indian kitchen tips in hindi",
+       "kitchen hacks in hindi",
+       "most important kitchen tips",
+       "most useful kitchen tips at home"
+      ]
+     },
+     {
+      "title": "5 मिनट मे मक्खी-मच्छर-कॉकरोच-चूहे-छिपकली भगाने का रामबाण नुस्खा | Homemade Remedy",
+      "channel": "Mr Singh Kitchen",
+      "views": 95240,
+      "subs": 1030000,
+      "ratio": 0.1,
+      "age_days": 1666,
+      "seconds": 362,
+      "tags": [
+       "Mr Singh kitchen",
+       "Homemade remedies",
+       "मक्खी-मच्छर-कॉकरोच-चूहे-छिपकली भगाने का रामबाण नुस्खा",
+       "machhar bhagane Ka Tarika",
+       "chuhe bhagane Ka Tarika",
+       "chhipkali bhagane Ka Tarika"
+      ]
+     }
+    ]
+   }
+  },
+  "dadi ke nuskhe": {
+   "suggest": [
+    {
+     "phrase": "dadi ke nuskhe chehre ke liye",
+     "score": 2.31
+    },
+    {
+     "phrase": "dadi nani ke nuskhe",
+     "score": 2.0
+    },
+    {
+     "phrase": "dadi ke nuskhe for hair",
+     "score": 1.92
+    },
+    {
+     "phrase": "dadi maa ke nuskhe khansi ka ilaj",
+     "score": 1.67
+    },
+    {
+     "phrase": "dadi maa ke nuskhe",
+     "score": 1.58
+    },
+    {
+     "phrase": "dadi ke nuskhe ai",
+     "score": 1.5
+    },
+    {
+     "phrase": "dadi maa ke nuskhe hair growth",
+     "score": 1.45
+    },
+    {
+     "phrase": "dadi ke nuskhe gharelu",
+     "score": 1.3
+    },
+    {
+     "phrase": "dadi nani ke nuskhe for hair growth",
+     "score": 1.1
+    },
+    {
+     "phrase": "dadi ke nuskhe bataiye",
+     "score": 1.0
+    },
+    {
+     "phrase": "dadi ke nuskhe dikhao",
+     "score": 1.0
+    },
+    {
+     "phrase": "dadima ke nuskhe english mein",
+     "score": 1.0
+    },
+    {
+     "phrase": "dadi ke nuskhe khansi ke liye",
+     "score": 1.0
+    },
+    {
+     "phrase": "dadi maa nuskhe",
+     "score": 1.0
+    },
+    {
+     "phrase": "dadi ke purane nuskhe",
+     "score": 1.0
+    },
+    {
+     "phrase": "dadi ke nuskhe short video",
+     "score": 1.0
+    },
+    {
+     "phrase": "dadi ke nuskhe wala video",
+     "score": 1.0
+    },
+    {
+     "phrase": "dadi ke nuskhe for skin",
+     "score": 0.95
+    },
+    {
+     "phrase": "dadi maa ke nuskhe for cold and cough",
+     "score": 0.93
+    },
+    {
+     "phrase": "dadi maa ke nuskhe pet dard",
+     "score": 0.89
+    },
+    {
+     "phrase": "dadi ke nuskhe for cold",
+     "score": 0.88
+    },
+    {
+     "phrase": "dadi maa ke nuskhe face ke liye",
+     "score": 0.87
+    },
+    {
+     "phrase": "dadi maa ke nuskhe for pimples in hindi",
+     "score": 0.81
+    },
+    {
+     "phrase": "dadi nani ke gharelu nuskhe",
+     "score": 0.75
+    },
+    {
+     "phrase": "dadi maa ke nuskhe bacho ke liye",
+     "score": 0.71
+    },
+    {
+     "phrase": "dadi nani ke nuskhe weight loss",
+     "score": 0.7
+    },
+    {
+     "phrase": "dadi ke nuskhe balon ke liye",
+     "score": 0.62
+    },
+    {
+     "phrase": "dadi nani ke nuskhe for baby",
+     "score": 0.61
+    },
+    {
+     "phrase": "dadi ke nuskhe for pregnancy",
+     "score": 0.6
+    },
+    {
+     "phrase": "dadi maa ke nuskhe balo ke liye",
+     "score": 0.59
+    }
+   ],
+   "outliers": {
+    "available": true,
+    "videos": 15,
+    "median_seconds": 243,
+    "share_shorts": 0.0,
+    "share_questions": 0.07,
+    "median_title_chars": 65,
+    "recurring_words": [
+     "dadi",
+     "nuskhe",
+     "wellness"
+    ],
+    "common_tags": [
+     "dadi maa ke nuskhe",
+     "health tips",
+     "tab ke totke"
+    ],
+    "outliers": [
+     {
+      "title": "Ghar Ke Kaam Se Thakan Aur Kamzori? Dadi Amma Ka Khaas Nuskha | Dadi Ke Totkay",
+      "channel": "Dadi Ky Totkay",
+      "views": 724082,
+      "subs": 7910,
+      "ratio": 91.5,
+      "age_days": 83,
+      "seconds": 248,
+      "tags": [
+       "dadi ke totkay",
+       "dadi ke totke",
+       "thakan aur kamzori",
+       "kamzori ka nuskha",
+       "thakan ka gharelu nuskha",
+       "gharelu nuskha"
+      ]
+     }
+    ],
+    "top_by_views": [
+     {
+      "title": "Ghar Ke Kaam Se Thakan Aur Kamzori? Dadi Amma Ka Khaas Nuskha | Dadi Ke Totkay",
+      "channel": "Dadi Ky Totkay",
+      "views": 724082,
+      "subs": 7910,
+      "ratio": 91.5,
+      "age_days": 83,
+      "seconds": 248,
+      "tags": [
+       "dadi ke totkay",
+       "dadi ke totke",
+       "thakan aur kamzori",
+       "kamzori ka nuskha",
+       "thakan ka gharelu nuskha",
+       "gharelu nuskha"
+      ]
+     },
+     {
+      "title": "Dadi Maa ke Nuskhe - Adark ....Wellness TV",
+      "channel": "WELLNESSTV",
+      "views": 42156,
+      "subs": 26000,
+      "ratio": 1.6,
+      "age_days": 3665,
+      "seconds": 129,
+      "tags": []
+     },
+     {
+      "title": "दादी माँ के घरेलु नुस्खे | dadi maa ke nuskhe | health tips | Healthy lifestyle | health |sani story",
+      "channel": "The Interesting Quotes",
+      "views": 36963,
+      "subs": 20800,
+      "ratio": 1.8,
+      "age_days": 1291,
+      "seconds": 220,
+      "tags": [
+       "health tips",
+       "Healthy lifestyle",
+       "dadima ke gharelu nuskhe",
+       "dadi maa ke nuskhe",
+       "Healthy food",
+       "the interesting quotes"
+      ]
+     },
+     {
+      "title": "Dadi Maa ke Nuskhe: Here’s how to Get Strong Teeth and Gums",
+      "channel": "Speaking Tree",
+      "views": 26510,
+      "subs": 1640000,
+      "ratio": 0.0,
+      "age_days": 3344,
+      "seconds": 226,
+      "tags": [
+       "colgate vedshakti",
+       "daadi ma ke nushke",
+       "health and wellness videos"
+      ]
+     },
+     {
+      "title": "Dadi Maa ke Nuskhe - Aam ...Wellness TV",
+      "channel": "WELLNESSTV",
+      "views": 13338,
+      "subs": 26000,
+      "ratio": 0.5,
+      "age_days": 3665,
+      "seconds": 285,
+      "tags": []
      }
     ]
    }
