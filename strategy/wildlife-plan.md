@@ -15,7 +15,7 @@ Source: `strategy/sources/jim-corbett-omnibus.pdf` (page index in `strategy/sour
 The owner created a second YouTube channel, **jungleNama** (channel key `junglenama`, own sign-in token `data/yt_token_junglenama.enc`, authorize with `ytauth.yml` and choose jungleNama on Google's account screen). It carries the SAME stories as Echoes of Time, drawn as a comic novel. So every story gets TWO films: (1) the photoreal cinematic film on Echoes of Time (`main`), (2) its comic twin on jungleNama.
 - The twin reuses the photoreal film's script, narration videos (links) and durations: copy the folder to `jobs/shadows-of-the-jungle/<n>-<slug>-comic/`, set `"visual_style": "graphic_novel"`, `clip_name` `<Name>_comic_part_{p}_clip{n:02d}_final.mp4`, `job_title` `<Name> comic part {p}` in script.json, `curiousdoc build`, validate, dispatch `videoexpress.yml` (one run at a time), the same 4-frame check of every clip, remake bad clips in one keep-all run, then `curiousdoc film` with the SAME narration links and durations, `voice_tempo` 0.92, `slowmo` 1.25, the same music bed, `privacy` private, title/description/tags written for jungleNama (comic novel wording), a comic-style thumbnail, and `docfilm.yml` with `yt_channel` `junglenama`. No new Videosly narration is needed.
 - Order each day (one VideoExpress run at a time, and `videoexpress-out` keeps only the last run's files): photoreal clips -> QA -> Videosly -> narration -> `docfilm.yml` for Echoes of Time -> THEN the comic clips -> QA -> `docfilm.yml` for jungleNama.
-- Both uploads are private; the owner decides when each goes public. First twin: The Temple Tiger (`jobs/shadows-of-the-jungle/013-temple-tiger-comic/`, branch docs/2026-12-28-temple-tiger-comic).
+- Both uploads are private; the owner decides when each goes public. First twin: The Temple Tiger (`jobs/shadows-of-the-jungle/013-temple-tiger-comic/`, branch docs/2026-12-28-temple-tiger-comic; in production 28 Dec). Muktesar comic twin comes next.
 
 ## Schedule
 | Release (IST) | Film | Book and PDF pages | Status |
@@ -23,7 +23,7 @@ The owner created a second YouTube channel, **jungleNama** (channel key `junglen
 | 20-26 Dec | Champawat, Chowgarh, Mohan, Thak, Kanda, Bachelor of Powalgarh | Book One | made |
 | 27 Dec | The Pipal Pani Tiger | Book One, p. 167 | made (old film live; v2 built, private `AdOo5nzklr8`, owner decides) |
 | 29 Dec | The Temple Tiger | Book Two, pp. 229-262 | made: SD1K0iSOgzg (uploaded PRIVATE on 28 Dec by owner request, not scheduled; teaser Shorts and Facebook posts not made; branch docs/2026-12-27-temple-tiger) |
-| 30 Dec | The Muktesar Man-Eater | Book Two, pp. 263-284 | in production (interactive session 28 Dec; branch docs/2026-12-28-muktesar; the daily run must skip it) |
+| 30 Dec | The Muktesar Man-Eater | Book Two, pp. 263-284 | made: Echoes of Time tFSxnithN_I (uploaded PRIVATE 28 Dec, not scheduled; branch docs/2026-12-28-muktesar). jungleNama comic twin: not made yet |
 | 31 Dec | The Panar Man-Eater | Book Two, pp. 285-304 | planned |
 | 1 Jan | The Chuka Man-Eater | Book Two, pp. 305-330 | planned |
 | 2 Jan | The Talla Des Man-Eater | Book Two, pp. 331-389 (check the length; split in two if needed) | planned |
