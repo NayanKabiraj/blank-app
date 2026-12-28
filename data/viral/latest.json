@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T02:52:42+00:00",
+ "generated": "2026-12-28T03:20:49+00:00",
  "errors": [
   "Nat Geo Wild: handle not found",
   "Discovery India: handle not found"
@@ -16,9 +16,9 @@
   "en: ids/videos/short+recent": [
    196,
    196,
-   31
+   32
   ],
-  "क्यों होता है विज्ञान #shorts": 2,
+  "क्यों होता है विज्ञान #shorts": 25,
   "दिमाग़ का रहस्य क्यों #shorts": 25,
   "रोज़ की चीज़ों का विज्ञान क्यो": 25,
   "शरीर के बारे में रोचक तथ्य क्य": 25,
@@ -27,9 +27,9 @@
   "ये ऐसा क्यों होता है science i": 25,
   "मिथक सच क्या है #shorts": 25,
   "hi: ids/videos/short+recent": [
-   176,
-   176,
-   5
+   198,
+   198,
+   4
   ]
  },
  "digest": {
@@ -37,160 +37,137 @@
   "videos": 36,
   "langs": {
    "en": {
-    "videos": 31,
+    "videos": 32,
     "median_seconds": 32,
-    "share_questions": 0.74,
-    "median_title_chars": 52,
+    "share_questions": 0.75,
+    "median_title_chars": 51,
     "top_openers": [
-     "why"
+     "why",
+     "what"
     ],
     "recurring_words": [
-     "you",
      "why",
+     "you",
      "asleep",
      "falling",
      "your",
      "jerk",
      "fall",
-     "you're"
+     "body"
     ],
     "leaders": [
      {
       "title": "Tại sao lúc sắp ngủ lại hay giật mình",
-      "views": 37199,
-      "vph": 995.5,
+      "views": 37916,
+      "vph": 613.2,
       "seconds": 35,
       "subs": 221000,
       "ratio": 0.2,
-      "hours_old": 37.4
+      "hours_old": 61.8
      },
      {
       "title": "Why Does Your Body Jerk When You Fall Asleep?",
-      "views": 24802,
-      "vph": 332.0,
+      "views": 24813,
+      "vph": 250.2,
       "seconds": 20,
       "subs": 241000,
       "ratio": 0.1,
-      "hours_old": 74.7
+      "hours_old": 99.2
      },
      {
-      "title": "Bi anda düşerek uyanmanın sebebi",
-      "views": 6944,
-      "vph": 206.0,
-      "seconds": 35,
-      "subs": 317000,
+      "title": "This Is Why Your Body Suddenly Jerks When You're Falling Asleep 😱🤯",
+      "views": 10583,
+      "vph": 133.4,
+      "seconds": 23,
+      "subs": 393000,
       "ratio": 0.0,
-      "hours_old": 33.7
+      "hours_old": 79.3
      },
      {
       "title": "Why Your Body Suddenly JERKS When You're Falling Asleep!",
-      "views": 9464,
-      "vph": 163.5,
+      "views": 9994,
+      "vph": 121.4,
       "seconds": 32,
       "subs": 599000,
       "ratio": 0.0,
-      "hours_old": 57.9
+      "hours_old": 82.3
      },
      {
-      "title": "Why You Feel Like You're Falling Before Sleep 😳#howitworks    #facts  #3danimation  #scien",
-      "views": 25065,
-      "vph": 162.3,
-      "seconds": 32,
-      "subs": 32,
-      "ratio": 25.1,
-      "hours_old": 154.4
+      "title": "Bi anda düşerek uyanmanın sebebi",
+      "views": 7035,
+      "vph": 120.9,
+      "seconds": 35,
+      "subs": 317000,
+      "ratio": 0.0,
+      "hours_old": 58.2
      },
      {
       "title": "Why You Jerk Awake Before Sleeping #shorts",
       "views": 12026,
-      "vph": 155.4,
+      "vph": 118.1,
       "seconds": 37,
-      "subs": 25,
+      "subs": 28,
       "ratio": 12.0,
-      "hours_old": 77.4
-     },
-     {
-      "title": "This Is Why Your Body Suddenly Jerks When You're Falling Asleep 😱🤯",
-      "views": 7682,
-      "vph": 140.0,
-      "seconds": 23,
-      "subs": 393000,
-      "ratio": 0.0,
-      "hours_old": 54.9
+      "hours_old": 101.8
      },
      {
       "title": "Why Do You Jump When You Fall Asleep? 😴 #shorts",
-      "views": 12944,
-      "vph": 109.2,
+      "views": 14685,
+      "vph": 102.7,
       "seconds": 27,
-      "subs": 929,
-      "ratio": 12.9,
-      "hours_old": 118.6
+      "subs": 1110,
+      "ratio": 13.2,
+      "hours_old": 143.0
+     },
+     {
+      "title": "Why Do You Jerk Awake Just as You're Falling Asleep? 😳🧠",
+      "views": 8675,
+      "vph": 82.6,
+      "seconds": 21,
+      "subs": 3530,
+      "ratio": 2.5,
+      "hours_old": 105.0
      }
     ],
     "breakouts": [
      {
-      "title": "Why You Feel Like You're Falling Before Sleep 😳#howitworks    #facts  #3danimation  #scien",
-      "views": 25065,
-      "subs": 32,
-      "ratio": 25.1
-     },
-     {
       "title": "Why Do You Jump When You Fall Asleep? 😴 #shorts",
-      "views": 12944,
-      "subs": 929,
-      "ratio": 12.9
+      "views": 14685,
+      "subs": 1110,
+      "ratio": 13.2
      },
      {
       "title": "Why You Jerk Awake Before Sleeping #shorts",
       "views": 12026,
-      "subs": 25,
+      "subs": 28,
       "ratio": 12.0
      },
      {
       "title": "Why You Suddenly Feel Like Falling While Sleeping! 🛌",
-      "views": 10464,
+      "views": 10474,
       "subs": 376,
       "ratio": 10.5
      }
     ]
    },
    "hi": {
-    "videos": 5,
-    "median_seconds": 40,
-    "share_questions": 1.0,
-    "median_title_chars": 75,
+    "videos": 4,
+    "median_seconds": 37,
+    "share_questions": 0.75,
+    "median_title_chars": 67,
     "top_openers": [],
     "recurring_words": [
      "रहस"
     ],
     "leaders": [
      {
-      "title": "Why Are Carrots Orange? 🥕🧡 #shorts",
-      "views": 235563,
-      "vph": 1473.5,
-      "seconds": 28,
-      "subs": 31300,
-      "ratio": 7.5,
-      "hours_old": 159.9
-     },
-     {
-      "title": "समंदर के अंधेरे में ये रहस्यमयी रोशनी कहाँ से आती है? #shorts #shortvideo #shortsfeed",
-      "views": 28,
-      "vph": 0.4,
-      "seconds": 90,
-      "subs": 19,
+      "title": "इंद्रधनुष में 7 रंग ही क्यों होते हैं? | 3D Science Shorts Hindi",
+      "views": 7,
+      "vph": 0.1,
+      "seconds": 35,
+      "subs": 2,
       "ratio": 0.0,
-      "hours_old": 62.8
-     },
-     {
-      "title": "प्रकाश-संश्लेषण कैसे होता है? 🌱☀️ | पौधे अपना भोजन कैसे बनाते हैं? #Shorts #Science #Hindi",
-      "views": 15,
-      "vph": 0.3,
-      "seconds": 11,
-      "subs": 9,
-      "ratio": 0.0,
-      "hours_old": 45.4
+      "hours_old": 109.5
      },
      {
       "title": "दिमाग को दर्द क्यों नहीं होता? 😱 | इंसानी शरीर का अद्भुत रहस्य #Shorts",
@@ -199,7 +176,16 @@
       "seconds": 40,
       "subs": 0,
       "ratio": 0.0,
-      "hours_old": 7.0
+      "hours_old": 31.5
+     },
+     {
+      "title": "3. Amazing Human Body Facts | शरीर के रहस्य जो होश उड़ा दें!",
+      "views": 0,
+      "vph": 0.0,
+      "seconds": 11,
+      "subs": 453,
+      "ratio": 0.0,
+      "hours_old": 32.8
      },
      {
       "title": "Space का रहस्य NASA के Astronaut पेंसिल की जगह पेन क्यों इस्तेमाल करते हैं?",
@@ -208,7 +194,7 @@
       "seconds": 45,
       "subs": 9,
       "ratio": 0.0,
-      "hours_old": 37.9
+      "hours_old": 62.3
      }
     ],
     "breakouts": []
@@ -220,31 +206,31 @@
    "name": "StudyIQ IAS",
    "kind": "study",
    "subs": 20600000,
-   "median_views": 13387,
+   "median_views": 13416,
    "leaders": [
     {
+     "title": "Capturing Cuba? Wave of US military aircraft positioned | Ankit Agrawal Study IQ",
+     "views": 266173,
+     "hours": 18.4,
+     "vph": 14468.3,
+     "seconds": 817,
+     "x_median": 19.8
+    },
+    {
      "title": "Bharat Forge selected for India's AMCA programme | Ankit Agrawal Study IQ",
-     "views": 379645,
-     "hours": 24.4,
-     "vph": 15574.4,
+     "views": 480245,
+     "hours": 48.8,
+     "vph": 9832.0,
      "seconds": 1095,
-     "x_median": 28.4
+     "x_median": 35.8
     },
     {
      "title": "Bangladesh Halts Indian Cargo Trains Amid Hasina Return Tensions | Ankit Agrawal Study IQ",
-     "views": 400766,
-     "hours": 43.9,
-     "vph": 9128.2,
+     "views": 409405,
+     "hours": 68.4,
+     "vph": 5987.8,
      "seconds": 811,
-     "x_median": 29.9
-    },
-    {
-     "title": "Lakshadweep Crisis: Priyanka Gandhi's big allegation | Ankit Agrawal Study IQ",
-     "views": 162461,
-     "hours": 19.8,
-     "vph": 8185.8,
-     "seconds": 808,
-     "x_median": 12.1
+     "x_median": 30.5
     }
    ]
   },
@@ -252,31 +238,31 @@
    "name": "Khan GS Research Centre (Khan Sir)",
    "kind": "study",
    "subs": 6350000,
-   "median_views": 58996,
+   "median_views": 60363,
    "leaders": [
     {
      "title": "🥹 खुद अस्पताल में हैं, फिर भी बच्चों की फिक्र! खान सर का दिल छू लेने वाला संदेश! ❤️ #khansir #kgs",
-     "views": 1487758,
-     "hours": 260.6,
-     "vph": 5709.1,
+     "views": 1489767,
+     "hours": 285.1,
+     "vph": 5226.1,
      "seconds": 60,
-     "x_median": 25.2
+     "x_median": 24.7
     },
     {
      "title": "Khan Sir x Alakh Sir | Two Teachers, One Powerful Conversation | Khan Global Studies",
-     "views": 181234,
-     "hours": 38.9,
-     "vph": 4655.7,
+     "views": 186193,
+     "hours": 63.4,
+     "vph": 2937.0,
      "seconds": 99,
      "x_median": 3.1
     },
     {
      "title": "🚨 1986 Chernobyl Disaster: वो परमाणु हादसा जिसने पूरी दुनिया को हिला दिया! 😱 #khansir #chernobyl",
-     "views": 994404,
-     "hours": 478.4,
-     "vph": 2078.7,
+     "views": 999283,
+     "hours": 502.8,
+     "vph": 1987.3,
      "seconds": 154,
-     "x_median": 16.9
+     "x_median": 16.6
     }
    ]
   },
@@ -284,29 +270,29 @@
    "name": "Physics Wallah",
    "kind": "study",
    "subs": 14500000,
-   "median_views": 602484,
+   "median_views": 602611,
    "leaders": [
     {
      "title": "How to SPEAK ENGLISH ?? by Alakh Sir | @PWEarnersMobile",
-     "views": 2528519,
-     "hours": 372.3,
-     "vph": 6791.7,
+     "views": 2551099,
+     "hours": 396.8,
+     "vph": 6429.8,
      "seconds": 2204,
      "x_median": 4.2
     },
     {
      "title": "Saleem Sir Interview in PW 😱",
-     "views": 2136405,
-     "hours": 470.7,
-     "vph": 4539.1,
+     "views": 2137823,
+     "hours": 495.1,
+     "vph": 4317.6,
      "seconds": 46,
      "x_median": 3.5
     },
     {
      "title": "Samapti Ma'am And Gang ☠️",
-     "views": 991523,
-     "hours": 423.0,
-     "vph": 2344.2,
+     "views": 992554,
+     "hours": 447.4,
+     "vph": 2218.3,
      "seconds": 40,
      "x_median": 1.6
     }
@@ -316,31 +302,31 @@
    "name": "Drishti IAS",
    "kind": "study",
    "subs": 13000000,
-   "median_views": 18408,
+   "median_views": 21823,
    "leaders": [
     {
-     "title": "Permutation and Combination for UPSC | CSAT Pathshala – Lecture 6 | UPSC Prelims 2027 | Part 2",
-     "views": 19819,
-     "hours": 6.9,
-     "vph": 2873.7,
-     "seconds": 8431,
-     "x_median": 1.1
+     "title": "Why Is the Jain Community So Prosperous? | Dr. Vikas Divyakirti #jainism #shorts #drishtiias",
+     "views": 158673,
+     "hours": 20.8,
+     "vph": 7614.7,
+     "seconds": 72,
+     "x_median": 7.3
+    },
+    {
+     "title": "Permutation and Combination for UPSC | CSAT Pathshala – Lecture 7 | UPSC Prelims 2027 | Part 3",
+     "views": 33671,
+     "hours": 6.7,
+     "vph": 4990.6,
+     "seconds": 10625,
+     "x_median": 1.5
     },
     {
      "title": "Indian Polity Current Affairs 2026 | Complete Yearly Revision | Drishti 360 | UPSC Prelims 2027",
-     "views": 37452,
-     "hours": 13.4,
-     "vph": 2801.2,
+     "views": 85234,
+     "hours": 37.8,
+     "vph": 2252.6,
      "seconds": 20501,
-     "x_median": 2.0
-    },
-    {
-     "title": "An IPS Officer Who Stood Up for His Subordinates | A Story of Leadership & Integrity",
-     "views": 88599,
-     "hours": 37.3,
-     "vph": 2375.3,
-     "seconds": 139,
-     "x_median": 4.8
+     "x_median": 3.9
     }
    ]
   },
@@ -348,63 +334,63 @@
    "name": "Vigyan Recharge",
    "kind": "science-hi",
    "subs": 4790000,
-   "median_views": 2144706,
+   "median_views": 2453094,
    "leaders": [
     {
      "title": "Racer ke kapdon mein airbag kyun? #airbagsuit #motorcycle #science #fun #shorts #entertainment",
-     "views": 2990656,
-     "hours": 40.4,
-     "vph": 73966.0,
+     "views": 3265311,
+     "hours": 64.9,
+     "vph": 50311.7,
      "seconds": 41,
-     "x_median": 1.4
+     "x_median": 1.3
     },
     {
      "title": "Uchhalne wala tank kyun banaya? #jumpingtank #tank #science #fun #shorts #entertainment",
-     "views": 3128214,
-     "hours": 83.4,
-     "vph": 37507.5,
+     "views": 3205354,
+     "hours": 107.9,
+     "vph": 29714.7,
      "seconds": 38,
-     "x_median": 1.5
+     "x_median": 1.3
     },
     {
-     "title": "Electric truck #science #fun #shorts #entertainment",
-     "views": 8878057,
-     "hours": 288.6,
-     "vph": 30761.9,
-     "seconds": 31,
-     "x_median": 4.1
+     "title": "Bina sadak khode pipe kaise daalte hain? #drilling #pipeline #science #fun #shorts #entertainment",
+     "views": 2790378,
+     "hours": 97.1,
+     "vph": 28740.2,
+     "seconds": 38,
+     "x_median": 1.1
     }
    ]
   },
   {
    "name": "Gyrus Sulcus",
    "kind": "science-hi",
-   "subs": 3030000,
-   "median_views": 967787,
+   "subs": 3040000,
+   "median_views": 988422,
    "leaders": [
     {
      "title": "How to use Eye drop in eyes #gyrussulcus #science #dharmendrasir #facts #education #neet",
-     "views": 914727,
-     "hours": 12.0,
-     "vph": 75915.8,
+     "views": 2332231,
+     "hours": 36.5,
+     "vph": 63865.2,
      "seconds": 113,
-     "x_median": 0.9
+     "x_median": 2.4
     },
     {
      "title": "Nipah Virus #dharmendrasir #gyrussulcus #nipahvirus #health #science",
-     "views": 11025167,
-     "hours": 277.2,
-     "vph": 39772.8,
+     "views": 11229580,
+     "hours": 301.7,
+     "vph": 37224.4,
      "seconds": 167,
      "x_median": 11.4
     },
     {
-     "title": "Cortisol Difference in siblings #gyrussulcus #dharmendrasir #science #health #facts #neet",
-     "views": 1827999,
-     "hours": 82.3,
-     "vph": 22222.4,
-     "seconds": 161,
-     "x_median": 1.9
+     "title": "Cavity causes #gyrussulcus #dharmendrasir #science #health #facts #education",
+     "views": 2405394,
+     "hours": 133.2,
+     "vph": 18060.7,
+     "seconds": 108,
+     "x_median": 2.4
     }
    ]
   },
@@ -412,29 +398,29 @@
    "name": "Dhruv Rathee (non-political videos only)",
    "kind": "explainer",
    "subs": 33500000,
-   "median_views": 14277854,
+   "median_views": 14802784,
    "leaders": [
     {
      "title": "2027 Will Be Brutal. You Need To Be Ready!",
-     "views": 15377384,
-     "hours": 33.3,
-     "vph": 461705.4,
+     "views": 20144967,
+     "hours": 57.8,
+     "vph": 348683.2,
      "seconds": 1452,
-     "x_median": 1.1
+     "x_median": 1.4
     },
     {
      "title": "The DARK Reality of Neem Karoli Baba | Dhruv Rathee",
-     "views": 14257674,
-     "hours": 85.4,
-     "vph": 167033.6,
+     "views": 15281104,
+     "hours": 109.8,
+     "vph": 139138.1,
      "seconds": 1559,
      "x_median": 1.0
     },
     {
      "title": "Reality of Bigg Boss DRAMA!",
-     "views": 7134503,
-     "hours": 65.5,
-     "vph": 108962.9,
+     "views": 7303581,
+     "hours": 89.9,
+     "vph": 81200.3,
      "seconds": 120,
      "x_median": 0.5
     }
@@ -444,29 +430,29 @@
    "name": "Veritasium",
    "kind": "science-en",
    "subs": 21500000,
-   "median_views": 1728936,
+   "median_views": 1731580,
    "leaders": [
     {
      "title": "Stealth is so much weirder than I thought...",
-     "views": 10939088,
-     "hours": 466.1,
-     "vph": 23467.0,
+     "views": 11086604,
+     "hours": 490.6,
+     "vph": 22597.3,
      "seconds": 2248,
-     "x_median": 6.3
+     "x_median": 6.4
     },
     {
      "title": "Why does everything important run on Linux?",
-     "views": 610502,
-     "hours": 276.9,
-     "vph": 2205.0,
+     "views": 616968,
+     "hours": 301.3,
+     "vph": 2047.4,
      "seconds": 65,
      "x_median": 0.4
     },
     {
      "title": "What produces most of the oxygen on Earth?",
-     "views": 565784,
-     "hours": 420.2,
-     "vph": 1346.4,
+     "views": 567481,
+     "hours": 444.7,
+     "vph": 1276.1,
      "seconds": 62,
      "x_median": 0.3
     }
@@ -476,21 +462,21 @@
    "name": "Kurzgesagt",
    "kind": "science-en",
    "subs": 25900000,
-   "median_views": 1619619,
+   "median_views": 1620721,
    "leaders": [
     {
      "title": "The Most Terrifying Virus on Earth",
-     "views": 10228511,
-     "hours": 275.9,
-     "vph": 37076.4,
+     "views": 10564045,
+     "hours": 300.3,
+     "vph": 35173.0,
      "seconds": 959,
-     "x_median": 6.3
+     "x_median": 6.5
     },
     {
      "title": "Could You Have Two Hearts?",
-     "views": 1447727,
-     "hours": 467.9,
-     "vph": 3094.2,
+     "views": 1455485,
+     "hours": 492.3,
+     "vph": 2956.2,
      "seconds": 74,
      "x_median": 0.9
     }
@@ -500,31 +486,31 @@
    "name": "Zack D. Films",
    "kind": "shorts-viral",
    "subs": 30100000,
-   "median_views": 2863213,
+   "median_views": 3018954,
    "leaders": [
     {
      "title": "How Spider-Man’s Tray Scene Was Filmed 🤔",
-     "views": 9425078,
-     "hours": 37.4,
-     "vph": 252211.2,
+     "views": 10956013,
+     "hours": 61.8,
+     "vph": 177171.1,
      "seconds": 32,
-     "x_median": 3.3
+     "x_median": 3.6
+    },
+    {
+     "title": "What If Every Dead Person Came Back? 😱",
+     "views": 1909366,
+     "hours": 11.8,
+     "vph": 161234.1,
+     "seconds": 46,
+     "x_median": 0.6
     },
     {
      "title": "Why Airplane Bathrooms Have Ashtrays 🤔",
-     "views": 13902454,
-     "hours": 76.4,
-     "vph": 182043.3,
+     "views": 14311756,
+     "hours": 100.8,
+     "vph": 141928.5,
      "seconds": 31,
-     "x_median": 4.9
-    },
-    {
-     "title": "Her Nose Ring Got Stuck In A Chair 😨",
-     "views": 1322590,
-     "hours": 8.4,
-     "vph": 157935.7,
-     "seconds": 34,
-     "x_median": 0.5
+     "x_median": 4.7
     }
    ]
   },
@@ -532,31 +518,31 @@
    "name": "National Geographic",
    "kind": "wildlife",
    "subs": 26700000,
-   "median_views": 106367,
+   "median_views": 112658,
    "leaders": [
     {
      "title": "Doctor Strange vs. Black Widow: Who Survives Bear Grylls Better? | National Geographic",
-     "views": 5710708,
-     "hours": 204.9,
-     "vph": 27874.1,
+     "views": 6023005,
+     "hours": 229.3,
+     "vph": 26261.9,
      "seconds": 7946,
-     "x_median": 53.7
+     "x_median": 53.5
     },
     {
      "title": "How a Texas Football Player Became A Cartel Boss in Mexico",
-     "views": 2775222,
-     "hours": 180.9,
-     "vph": 15343.1,
+     "views": 2985633,
+     "hours": 205.3,
+     "vph": 14539.5,
      "seconds": 2643,
-     "x_median": 26.1
+     "x_median": 26.5
     },
     {
      "title": "What Makes Pizza from Italy so Special?",
-     "views": 110959,
-     "hours": 12.9,
-     "vph": 8623.2,
+     "views": 398565,
+     "hours": 37.3,
+     "vph": 10675.0,
      "seconds": 2661,
-     "x_median": 1.0
+     "x_median": 3.5
     }
    ]
   },
@@ -564,29 +550,29 @@
    "name": "BBC Earth",
    "kind": "wildlife",
    "subs": 14600000,
-   "median_views": 162737,
+   "median_views": 166401,
    "leaders": [
     {
      "title": "The Monkeys That Hold Humans to Ransom | Planet Earth III | BBC Earth",
-     "views": 51226,
-     "hours": 34.9,
-     "vph": 1469.0,
+     "views": 66311,
+     "hours": 59.3,
+     "vph": 1117.5,
      "seconds": 200,
-     "x_median": 0.3
+     "x_median": 0.4
     },
     {
-     "title": "The Remarkable Secrets Of How Animals Survive The Winter | BBC Earth",
-     "views": 53055,
-     "hours": 52.0,
-     "vph": 1019.5,
-     "seconds": 4418,
-     "x_median": 0.3
+     "title": "Nature's Most Spectacular Moments in 4K | BBC Earth",
+     "views": 384646,
+     "hours": 417.5,
+     "vph": 921.4,
+     "seconds": 7231,
+     "x_median": 2.3
     },
     {
      "title": "Mugger Crocodile Ambushes Deer | Planet Earth III | BBC Earth",
-     "views": 161930,
-     "hours": 174.8,
-     "vph": 926.3,
+     "views": 169167,
+     "hours": 199.3,
+     "vph": 848.9,
      "seconds": 197,
      "x_median": 1.0
     }
@@ -596,31 +582,31 @@
    "name": "Animal Planet",
    "kind": "wildlife",
    "subs": 5750000,
-   "median_views": 4851,
+   "median_views": 5203,
    "leaders": [
     {
      "title": "Jeremy Wades Through Asia | River Monsters | Animal Planet",
-     "views": 188134,
-     "hours": 249.9,
-     "vph": 752.9,
+     "views": 202831,
+     "hours": 274.3,
+     "vph": 739.3,
      "seconds": 3566,
-     "x_median": 38.8
+     "x_median": 39.0
+    },
+    {
+     "title": "Tanks That Seem Absolutely IMPOSSIBLE | Tanked | Animal Planet",
+     "views": 34746,
+     "hours": 298.8,
+     "vph": 116.3,
+     "seconds": 3225,
+     "x_median": 6.7
     },
     {
      "title": "Giving Gifts and Creating a Christmas Tank Full of Jerky?! | Tanked | Animal Planet",
-     "views": 5041,
-     "hours": 32.9,
-     "vph": 153.3,
+     "views": 6346,
+     "hours": 57.3,
+     "vph": 110.7,
      "seconds": 482,
-     "x_median": 1.0
-    },
-    {
-     "title": "A Hedgehogs Favorite SPORT! | Too Cute! | Animal Planet",
-     "views": 3854,
-     "hours": 30.9,
-     "vph": 124.8,
-     "seconds": 36,
-     "x_median": 0.8
+     "x_median": 1.2
     }
    ]
   },
@@ -628,38 +614,38 @@
    "name": "Smithsonian Channel",
    "kind": "wildlife",
    "subs": 4300000,
-   "median_views": 13998,
+   "median_views": 14001,
    "leaders": []
   },
   {
    "name": "Raj Shamani (Figuring Out)",
    "kind": "podcast",
    "subs": 23800000,
-   "median_views": 421000,
+   "median_views": 394872,
    "leaders": [
     {
      "title": "Peyush Bansal On Startup, IPO, Business, Money & India | Lenskart | FO604 Raj Shamani",
-     "views": 2130221,
-     "hours": 107.1,
-     "vph": 19893.2,
+     "views": 2250185,
+     "hours": 131.6,
+     "vph": 17105.0,
      "seconds": 14939,
-     "x_median": 5.1
-    },
-    {
-     "title": "How Credit Scores Shape Your Financial Future | Bhavesh Jain | FO605 Raj Shamani",
-     "views": 158165,
-     "hours": 11.2,
-     "vph": 14097.3,
-     "seconds": 3549,
-     "x_median": 0.4
+     "x_median": 5.7
     },
     {
      "title": "Build A Million-Dollar Business Using AI Agents & Automations | Vaibhav Sisinty | FO602 Raj Shamani",
-     "views": 2584419,
-     "hours": 227.2,
-     "vph": 11373.7,
+     "views": 2658873,
+     "hours": 251.7,
+     "vph": 10563.8,
      "seconds": 6651,
-     "x_median": 6.1
+     "x_median": 6.7
+    },
+    {
+     "title": "How Credit Scores Shape Your Financial Future | Bhavesh Jain | FO606 Raj Shamani",
+     "views": 332683,
+     "hours": 35.7,
+     "vph": 9321.9,
+     "seconds": 3549,
+     "x_median": 0.8
     }
    ]
   },
@@ -674,29 +660,29 @@
    "name": "The Diary Of A CEO",
    "kind": "podcast",
    "subs": 22600000,
-   "median_views": 690821,
+   "median_views": 692915,
    "leaders": [
     {
      "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
-     "views": 8488826,
-     "hours": 306.9,
-     "vph": 27662.6,
+     "views": 8672619,
+     "hours": 331.3,
+     "vph": 26174.4,
      "seconds": 8219,
-     "x_median": 12.3
+     "x_median": 12.5
     },
     {
      "title": "Passive Income Experts: Nobody Sees This 2027 Opportunity Yet! | Daniel Priestley & Chris Koerner",
-     "views": 3034891,
-     "hours": 138.9,
-     "vph": 21853.4,
+     "views": 3251602,
+     "hours": 163.3,
+     "vph": 19906.5,
      "seconds": 9919,
-     "x_median": 4.4
+     "x_median": 4.7
     },
     {
      "title": "Tyson Fury & Anthony Joshua: The Unfiltered Sit-Down They Thought Would Never Happen!",
-     "views": 6304697,
-     "hours": 426.9,
-     "vph": 14769.7,
+     "views": 6310295,
+     "hours": 451.3,
+     "vph": 13981.4,
      "seconds": 4360,
      "x_median": 9.1
     }
@@ -706,13 +692,13 @@
    "name": "Lex Fridman",
    "kind": "podcast",
    "subs": 5090000,
-   "median_views": 1284240,
+   "median_views": 1286038,
    "leaders": [
     {
      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-     "views": 1361851,
-     "hours": 149.5,
-     "vph": 9111.0,
+     "views": 1447693,
+     "hours": 173.9,
+     "vph": 8322.8,
      "seconds": 9229,
      "x_median": 1.1
     }
@@ -722,29 +708,29 @@
    "name": "Devdutt Pattanaik",
    "kind": "mythology",
    "subs": 132000,
-   "median_views": 35612,
+   "median_views": 35963,
    "leaders": [
     {
      "title": "Vedic Astrology, But The Greeks Have Entered The Chat And It's Complicated! @devduttmyth",
-     "views": 41766,
-     "hours": 62.5,
-     "vph": 668.6,
+     "views": 47123,
+     "hours": 86.9,
+     "vph": 542.0,
      "seconds": 1910,
-     "x_median": 1.2
+     "x_median": 1.3
     },
     {
      "title": "Why A Makar Around The Corners Of Buddha Temple? #shorts #devduttpattanaik",
-     "views": 15083,
-     "hours": 84.7,
-     "vph": 178.0,
+     "views": 15793,
+     "hours": 109.2,
+     "vph": 144.6,
      "seconds": 61,
      "x_median": 0.4
     },
     {
      "title": "The Ramayana You Know, But Not These Stories! @devduttmyth",
-     "views": 29010,
-     "hours": 229.5,
-     "vph": 126.4,
+     "views": 29318,
+     "hours": 254.0,
+     "vph": 115.4,
      "seconds": 831,
      "x_median": 0.8
     }
