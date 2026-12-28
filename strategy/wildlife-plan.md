@@ -11,6 +11,12 @@ Source: `strategy/sources/jim-corbett-omnibus.pdf` (page index in `strategy/sour
 - Videosly: `curiousdoc.JUNGLE_LOOK` with voice "Vikram Khanna"; videos are narration only (captions none, music none).
 - Upload PRIVATE (owner, 28 Dec 2026): every film is uploaded private (`"privacy": "private"` in film.json, no publishAt) and the owner decides when it goes public; the teaser Shorts and Facebook posts are made only after the owner releases a film.
 
+## jungleNama: the comic-novel twin of every film (owner, 28 Dec 2026)
+The owner created a second YouTube channel, **jungleNama** (channel key `junglenama`, own sign-in token `data/yt_token_junglenama.enc`, authorize with `ytauth.yml` and choose jungleNama on Google's account screen). It carries the SAME stories as Echoes of Time, drawn as a comic novel. So every story gets TWO films: (1) the photoreal cinematic film on Echoes of Time (`main`), (2) its comic twin on jungleNama.
+- The twin reuses the photoreal film's script, narration videos (links) and durations: copy the folder to `jobs/shadows-of-the-jungle/<n>-<slug>-comic/`, set `"visual_style": "graphic_novel"`, `clip_name` `<Name>_comic_part_{p}_clip{n:02d}_final.mp4`, `job_title` `<Name> comic part {p}` in script.json, `curiousdoc build`, validate, dispatch `videoexpress.yml` (one run at a time), the same 4-frame check of every clip, remake bad clips in one keep-all run, then `curiousdoc film` with the SAME narration links and durations, `voice_tempo` 0.92, `slowmo` 1.25, the same music bed, `privacy` private, title/description/tags written for jungleNama (comic novel wording), a comic-style thumbnail, and `docfilm.yml` with `yt_channel` `junglenama`. No new Videosly narration is needed.
+- Order each day (one VideoExpress run at a time, and `videoexpress-out` keeps only the last run's files): photoreal clips -> QA -> Videosly -> narration -> `docfilm.yml` for Echoes of Time -> THEN the comic clips -> QA -> `docfilm.yml` for jungleNama.
+- Both uploads are private; the owner decides when each goes public. First twin: The Temple Tiger (`jobs/shadows-of-the-jungle/013-temple-tiger-comic/`, branch docs/2026-12-28-temple-tiger-comic).
+
 ## Schedule
 | Release (IST) | Film | Book and PDF pages | Status |
 |---|---|---|---|
