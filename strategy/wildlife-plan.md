@@ -9,7 +9,7 @@ Source: `strategy/sources/jim-corbett-omnibus.pdf` (page index in `strategy/sour
 - Pictures: photoreal, VideoExpress image-to-video clips (animated), 10 s each. The shot-mix quotas of the old strict rules (60% wide, 12% close, tiny-speck people) are dropped. Still in force: no dead or wounded animal pictured, no blood, the mandatory 4-frame screen check of every clip, and a live tiger or leopard and a person never share a calm frame, until the owner lifts them.
 - Film settings in `film.json`: `voice_tempo` 0.92 (voice 8% slower), `slowmo` 1.25 (clips at 0.8x), music "Shadow of Kumaon" at 0.14, unchanged (the build now loops the 2:56 track across the whole film). Total length 10-15 minutes including the end screen.
 - Videosly: `curiousdoc.JUNGLE_LOOK` with voice "Vikram Khanna"; videos are narration only (captions none, music none).
-- Upload private first when a film changes an earlier decision; otherwise public at 18:30 IST.
+- Upload PRIVATE (owner, 28 Dec 2026): every film is uploaded private (`"privacy": "private"` in film.json, no publishAt) and the owner decides when it goes public; the teaser Shorts and Facebook posts are made only after the owner releases a film.
 
 ## Schedule
 | Release (IST) | Film | Book and PDF pages | Status |
@@ -17,7 +17,7 @@ Source: `strategy/sources/jim-corbett-omnibus.pdf` (page index in `strategy/sour
 | 20-26 Dec | Champawat, Chowgarh, Mohan, Thak, Kanda, Bachelor of Powalgarh | Book One | made |
 | 27 Dec | The Pipal Pani Tiger | Book One, p. 167 | made (old film live; v2 built, private `AdOo5nzklr8`, owner decides) |
 | 29 Dec | The Temple Tiger | Book Two, pp. 229-262 | made: SD1K0iSOgzg (uploaded PRIVATE on 28 Dec by owner request, not scheduled; teaser Shorts and Facebook posts not made; branch docs/2026-12-27-temple-tiger) |
-| 30 Dec | The Muktesar Man-Eater | Book Two, pp. 263-284 | planned |
+| 30 Dec | The Muktesar Man-Eater | Book Two, pp. 263-284 | in production (interactive session 28 Dec; branch docs/2026-12-28-muktesar; the daily run must skip it) |
 | 31 Dec | The Panar Man-Eater | Book Two, pp. 285-304 | planned |
 | 1 Jan | The Chuka Man-Eater | Book Two, pp. 305-330 | planned |
 | 2 Jan | The Talla Des Man-Eater | Book Two, pp. 331-389 (check the length; split in two if needed) | planned |
