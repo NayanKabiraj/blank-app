@@ -982,33 +982,71 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
         attach_network_log(page, net)
         r = Runner(page, sel)
         try:
-            r.open_creator(ratio, job, OUT / "refs")
-            r.configure(job, OUT / "refs")
-            r.set_named("shared", False)                         # a sample is not shared in the public gallery
-            r.set_ratio(ratio)
+            page.goto(START_URL, wait_until="domcontentloaded")
+            if r.present("login_page", 4000):
+                r.login()
+            r.dismiss_popups()
+            r.guard()
+            if not r.present("home_ready", 15000):
+                raise Blocked(f"the VideoExpress home page did not load as signed in. {r.shot('home')}")
+            r.click("create_with_ai")
+            page.wait_for_timeout(3000)
+            ta = page.locator("textarea[placeholder*='Jack and Jill']").first
+            card = page.locator("xpath=//*[normalize-space(text())='Text To Video']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col') or contains(@class,'item')][1]").first
+            card.wait_for(state="visible", timeout=10000)
+            opened = False
+            for frac in (0.7, 0.55, 0.85, 0.4):                    # the 2FA-reminder popup can swallow a click: dismiss it and click again until the form's prompt box shows
+                try:
+                    page.locator("button[class*='two-factor-reminder__dis']").first.click(timeout=2000)
+                except Exception:  # noqa: BLE001
+                    pass
+                bb = card.bounding_box()
+                page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] * frac)
+                try:
+                    ta.wait_for(state="visible", timeout=5000)
+                    opened = True
+                    break
+                except Exception:  # noqa: BLE001
+                    log.error("T2V form not open after click at %.2f", frac)
+            if not opened:
+                r.dump("t2v_form_never_opened")
+                raise StepError("the Text To Video form did not open. " + r.shot("t2v_not_open"))
+            root = ta.locator("xpath=ancestor::*[.//button[contains(normalize-space(.),'Create Video')]][1]")
+            log.error("T2V FORM: %s", json.dumps(root.inner_text()[:600], ensure_ascii=False))
+            try:
+                page.get_by_text("Advanced", exact=True).first.click(timeout=3000)     # the Advanced tab (as in the owner's screenshot)
+            except Exception:  # noqa: BLE001
+                pass
+            ta.fill(job["prompt"])
+            def tick(label: str, want: bool):
+                try:
+                    box = root.locator(f"label:has-text('{label}') input[type=checkbox]").first
+                    if box.is_checked() != want:
+                        root.locator(f"label:has-text('{label}')").first.click(timeout=3000)
+                    log.error("T2V box %s -> %s", label, box.is_checked())
+                except Exception as e:  # noqa: BLE001
+                    log.error("T2V box %s failed: %s", label, str(e)[:120])
+            tick("public gallery", False)
+            tick("Manual Video Length", True)
+            page.evaluate("""(v) => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); if (r) { r.value = Math.min(v, r.max || v); r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); } }""", int(job.get("seconds") or 10))
             before = page.evaluate(LIB, 3)
             log.error("T2V library before: %s", json.dumps(before))
-            r.find("video_prompt_box").fill(job["prompt"])
-            for k, v in (("narration_video", False), ("talking_video", False), ("manual_video_length", True), ("enhance_video_prompt", True)):
-                r.set_named(k, v)
-            r.set_length(int(job.get("seconds") or 10))
             r.shot("t2v_form")
-            r.modal_dump("t2v_before_click")
+            btn = root.locator("button:has-text('Create Video')").first
             for attempt in range(1, 4):
                 LAST_I2V.clear()
-                r.click("create_video_button")
+                btn.click(timeout=5000)
                 page.wait_for_timeout(12000)
                 after = page.evaluate(LIB, 3)
-                log.error("T2V after click %d: library %s | last i2v %s", attempt, json.dumps(after), json.dumps(LAST_I2V))
+                log.error("T2V after click %d: library %s", attempt, json.dumps(after))
                 try:
                     toasts = page.evaluate("""() => [...document.querySelectorAll('[class*=toast],[class*=alert],[class*=swal],[class*=noty],[role=alert]')].filter(e => e.offsetParent !== null).map(e => (e.innerText || '').trim().slice(0, 160))""")
                     log.error("T2V toasts: %s", json.dumps(toasts, ensure_ascii=False))
                 except Exception:  # noqa: BLE001
                     pass
                 r.shot(f"t2v_after_click{attempt}")
-                if after and (not before or after[0][0] != before[0][0]):
+                if after and (not before or after[0][0] != before[0][0]) or any(i[1] for i in after):
                     break
-                r.modal_dump(f"t2v_click{attempt}_no_effect")
             old = before[0][0] if before else 0
             end = time.time() + int(job.get("wait_minutes", 14)) * 60
             while time.time() < end:
