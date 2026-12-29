@@ -1047,10 +1047,12 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
         try:
             ids: list[int] = []
             for k, it in enumerate(items, 1):
-                before = page.evaluate(LIB, 8)
-                top = max([b[0] for b in before] + ([max(ids)] if ids else []) + [0])
+                top = None
                 for attempt in range(1, 13):
                     open_dialog()
+                    if top is None:                                                 # the library is only reachable on the site's own page
+                        before = page.evaluate(LIB, 8)
+                        top = max([b[0] for b in before] + ([max(ids)] if ids else []) + [0])
                     fill_and_click(it["prompt"], it.get("seconds", 10))
                     page.wait_for_timeout(9000)
                     after = page.evaluate(LIB, 8)
