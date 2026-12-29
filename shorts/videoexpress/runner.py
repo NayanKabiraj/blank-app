@@ -991,7 +991,8 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
                 raise Blocked(f"the VideoExpress home page did not load as signed in. {r.shot('home')}")
             r.click("create_with_ai")
             page.wait_for_timeout(3000)
-            ta = page.locator("textarea[placeholder*='Jack and Jill']").first
+            head = page.locator("xpath=//*[normalize-space(text())='Text to Video']").first          # the dialog's own heading (the card says 'Text To Video')
+            ta = page.locator("textarea[placeholder*='Jack and Jill']").first                         # the Advanced tab's prompt box
             card = page.locator("xpath=//*[normalize-space(text())='Text To Video']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col') or contains(@class,'item')][1]").first
             card.wait_for(state="visible", timeout=10000)
             opened = False
@@ -1005,7 +1006,7 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
                 bb = card.bounding_box()
                 page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] * frac)
                 try:
-                    ta.wait_for(state="visible", timeout=5000)
+                    head.wait_for(state="visible", timeout=5000)
                     opened = True
                     break
                 except Exception:  # noqa: BLE001
@@ -1013,12 +1014,17 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             if not opened:
                 r.dump("t2v_form_never_opened")
                 raise StepError("the Text To Video form did not open. " + r.shot("t2v_not_open"))
-            root = ta.locator("xpath=ancestor::*[.//button[contains(normalize-space(.),'Create Video')]][1]")
-            log.error("T2V FORM: %s", json.dumps(root.inner_text()[:600], ensure_ascii=False))
             try:
-                page.get_by_text("Advanced", exact=True).first.click(timeout=3000)     # the Advanced tab (as in the owner's screenshot)
+                page.get_by_text("Advanced", exact=True).first.click(timeout=3000)     # the Advanced tab (as in the owner's screenshot): the single prompt box
+            except Exception as e:  # noqa: BLE001
+                log.error("T2V Advanced tab click failed: %s", str(e)[:120])
+            try:
+                page.get_by_text("Landscape 16:9", exact=False).last.click(timeout=3000) if ratio == "16:9" else None
             except Exception:  # noqa: BLE001
                 pass
+            ta.wait_for(state="visible", timeout=8000)
+            root = ta.locator("xpath=ancestor::*[.//button[contains(normalize-space(.),'Create Video')]][1]")
+            log.error("T2V FORM: %s", json.dumps(root.inner_text()[:600], ensure_ascii=False))
             ta.fill(job["prompt"])
             def tick(label: str, want: bool):
                 try:
