@@ -1028,11 +1028,16 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             ta.wait_for(state="visible", timeout=8000)
             root = ta.locator("xpath=ancestor::*[.//button[contains(normalize-space(.),'Create Video')]][1]")
             ta.fill(prompt)
-            boxes = page.evaluate("""() => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); return m.map((e, i) => ({i, on: e.checked, text: ((e.closest('label') || e.parentElement || {}).innerText || '').trim().slice(0, 50)})); }""")
-            for word, want in (("public gallery", False), ("Manual Video Length", True)):
+            BOXES_JS = """() => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); return m.map((e, i) => ({i, on: e.checked, text: ((e.closest('label') || e.parentElement || {}).innerText || '').trim().slice(0, 50)})); }"""
+            SET_JS = """([i, want]) => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); const e = m[i]; if (e.checked !== want) { (e.closest('label') || e).click(); } }"""
+            boxes: list = []
+            for word, want in (("public gallery", False), ("Advanced Mode", True), ("enhance my video prompt", True), ("Manual Video Length", True)):   # Advanced Mode first: it reveals the video options
+                boxes = page.evaluate(BOXES_JS)
                 for bx in boxes:
                     if word.lower() in (bx["text"] or "").lower():
-                        page.evaluate("""([i, want]) => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); const e = m[i]; if (e.checked !== want) { (e.closest('label') || e).click(); } }""", [bx["i"], want])
+                        page.evaluate(SET_JS, [bx["i"], want])
+                page.wait_for_timeout(700)
+            boxes = page.evaluate(BOXES_JS)
             page.wait_for_timeout(600)
             page.evaluate("""(v) => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); if (r) { r.disabled = false; r.value = Math.min(v, r.max || v); r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); } }""", int(seconds or 10))
             log.error("T2V form: slider %s, boxes %s", page.evaluate("() => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); return r ? [r.value, r.disabled] : null; }"),
