@@ -185,6 +185,8 @@ jobs:
           path: |
             output_videoexpress/**/*.png
             output_videoexpress/*_final.mp4
+            output_videoexpress/*_sample.mp4
+            output_videoexpress/network.json
             output_videoexpress/qa/*
             output_videoexpress/*_recipe.md
             output_videoexpress/jobs/*.json

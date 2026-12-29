@@ -965,12 +965,83 @@ def probe(job: dict, storage_state: str, headless: bool = True) -> None:
             browser.close()
 
 
+def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
+    """One TEXT-TO-VIDEO sample (owner, 29 Dec 2026): no image step. Fills only the "Video and Audio Prompt" box, clicks Create Video, logs every request the site sends (NET lines)
+    and the page's messages, waits for a new clip in My AI Videos and saves it as <title>_sample.mp4 (kept as a workflow artifact only: the videoexpress-out branch is not touched)."""
+    from playwright.sync_api import sync_playwright
+    OUT.mkdir(parents=True, exist_ok=True)
+    sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
+    ratio = job.get("ratio", "16:9")
+    LIB = """async (n) => { const c = await (await fetch('/library/get_categories/4', {credentials: 'same-origin'})).json(); const v = c.data.find(x => x.name === 'my_ai_videos'); if (!v) return []; const r = await (await fetch('/api/library/get_media/4?categoryId=' + v.id + '&page=1&start=0&limit=' + n + '&query=&orderBy=id&orderDir=desc&filter=', {credentials: 'same-origin'})).json(); return (r.results || []).map(i => [i.id, i.isPending, i.duration, i.status]); }"""
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=headless)
+        kw = {"storage_state": storage_state} if storage_state and os.path.exists(storage_state) else {}
+        ctx = browser.new_context(viewport={"width": 1440, "height": 900}, accept_downloads=True, **kw)
+        page = ctx.new_page()
+        net: list = []
+        attach_network_log(page, net)
+        r = Runner(page, sel)
+        try:
+            r.open_creator(ratio, job, OUT / "refs")
+            r.configure(job, OUT / "refs")
+            r.set_named("shared", False)                         # a sample is not shared in the public gallery
+            r.set_ratio(ratio)
+            before = page.evaluate(LIB, 3)
+            log.error("T2V library before: %s", json.dumps(before))
+            r.find("video_prompt_box").fill(job["prompt"])
+            for k, v in (("narration_video", False), ("talking_video", False), ("manual_video_length", True), ("enhance_video_prompt", True)):
+                r.set_named(k, v)
+            r.set_length(int(job.get("seconds") or 10))
+            r.shot("t2v_form")
+            r.modal_dump("t2v_before_click")
+            for attempt in range(1, 4):
+                LAST_I2V.clear()
+                r.click("create_video_button")
+                page.wait_for_timeout(12000)
+                after = page.evaluate(LIB, 3)
+                log.error("T2V after click %d: library %s | last i2v %s", attempt, json.dumps(after), json.dumps(LAST_I2V))
+                try:
+                    toasts = page.evaluate("""() => [...document.querySelectorAll('[class*=toast],[class*=alert],[class*=swal],[class*=noty],[role=alert]')].filter(e => e.offsetParent !== null).map(e => (e.innerText || '').trim().slice(0, 160))""")
+                    log.error("T2V toasts: %s", json.dumps(toasts, ensure_ascii=False))
+                except Exception:  # noqa: BLE001
+                    pass
+                r.shot(f"t2v_after_click{attempt}")
+                if after and (not before or after[0][0] != before[0][0]):
+                    break
+                r.modal_dump(f"t2v_click{attempt}_no_effect")
+            old = before[0][0] if before else 0
+            end = time.time() + int(job.get("wait_minutes", 14)) * 60
+            while time.time() < end:
+                items = page.evaluate(LIB, 3)
+                log.error("T2V poll: %s", json.dumps(items))
+                new = [i for i in items if i[0] != old and (not before or i[0] > old) and not i[1] and i[2]]
+                if new:
+                    cid = new[0][0]
+                    resp = page.context.request.get(f"https://app.videoexpress.ai/library/download/{cid}", max_redirects=3)
+                    dest = OUT / f"{job['title'].replace(' ', '_')}_sample.mp4"
+                    dest.write_bytes(resp.body())
+                    log.error("T2V SAMPLE: library id %s, %d bytes -> %s", cid, dest.stat().st_size, dest)
+                    raise Blocked(f"text-to-video sample saved as {dest.name}: take it from the workflow artifact videoexpress-output (nothing is exported or published)")
+                time.sleep(20)
+            raise StepError("T2V: no new finished clip appeared in the library. " + r.shot("t2v_timeout"))
+        finally:
+            r.shot("final")
+            try:
+                (OUT / "network.json").write_text(json.dumps(net, ensure_ascii=False, indent=1))
+            except Exception:  # noqa: BLE001
+                pass
+            ctx.close()
+            browser.close()
+
+
 def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
     from playwright.sync_api import sync_playwright          # imported here so validation works without Playwright
     OUT.mkdir(parents=True, exist_ok=True)
     if job.get("kind") == "probe":
         probe(job, storage_state, headless)
         raise Blocked("probe finished (read-only): read the PROBE lines in the log")
+    if job.get("kind") == "t2v":
+        return t2v_probe(job, storage_state, headless)
     scenes = list(job["scenes"]) + ([outro_scene(job)] if job.get("outro", True) else [])
     scenes = [dict(sc) for sc in scenes]
     voice = job.get("voice", "own")

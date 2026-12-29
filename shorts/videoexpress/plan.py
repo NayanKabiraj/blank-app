@@ -195,7 +195,7 @@ def validate_drama(job: dict) -> list[str]:
 
 def validate(job: dict) -> list[str]:
     """Every problem found, as readable sentences. Empty = the job may be run."""
-    if job.get("kind") == "probe":                     # a read-only look at the site (menus, libraries); nothing is created
+    if job.get("kind") in ("probe", "t2v"):            # a read-only look at the site (menus, libraries), or one text-to-video sample clip (shorts/videoexpress/runner.py t2v_probe)
         return []
     if job.get("kind") == "drama":
         return validate_drama(job)
