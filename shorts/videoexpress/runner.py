@@ -1065,24 +1065,20 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
 
         try:
             ids: list[int] = []
-            if job.get("direct", True):                                             # the call the Text To Video dialog makes, sent straight to the site (captured 29 Dec 2026)
-                open_dialog()                                                       # opening the dialog once puts the CSRF token on the page
+            CSRF.pop("t", None)                                                     # the page's token is only known after one of its own /ai/api calls: the first clip goes through the dialog, the rest are sent directly (captured call, 29 Dec 2026)
             for k, it in enumerate(items, 1):
                 top = None
                 for attempt in range(1, 13):
-                    if job.get("direct", True):
+                    if job.get("direct", True) and CSRF.get("t"):
                         if top is None:
                             top = max([b[0] for b in page.evaluate(LIB, 8)] + ([max(ids)] if ids else []) + [0])
                         try:
-                            r.post("/ai/api/generate_text2video_dialog", {"_csrf_token": r.csrf_token(), "prompt": it["prompt"], "aspect": ratio, "isShared": "0", "generatorName": "video_from_text",
+                            r.post("/ai/api/generate_text2video_dialog", {"_csrf_token": CSRF["t"], "prompt": it["prompt"], "aspect": ratio, "isShared": "0", "generatorName": "video_from_text",
                                                                            "mode": "advanced", "videoLength": str(int(it.get("seconds") or 10)), "enhanceVideoPrompt": "1"})
                         except StepError as e:
                             log.error("T2V direct call %d refused (try %d): %s", k, attempt, str(e)[:200])
                             if "csrf" in str(e).lower():
-                                try:
-                                    open_dialog()                                   # a fresh page brings a fresh token
-                                except Exception as e2:  # noqa: BLE001
-                                    log.error("T2V reopen for a new token failed: %s", str(e2)[:120])
+                                CSRF.pop("t", None)                                 # the token is stale: this clip goes through the dialog again, which brings a fresh one
                                 continue
                             page.wait_for_timeout(30000)                            # the site is busy with earlier videos (or a hiccup): wait and ask again
                             continue
