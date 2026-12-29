@@ -93,6 +93,9 @@ def check(film: dict) -> list[str]:
             out.append(f"music file not found: {m.get('file')}")
         if not 0 < float(m.get("volume", 0)) <= 0.4:
             out.append("music volume must be above 0 and at most 0.4 (the narration must stay audible)")
+    ca = film.get("clip_audio")
+    if ca and not 0 < float(ca.get("volume", 0.07)) <= 0.15:
+        out.append("clip_audio volume must be above 0 and at most 0.15 (the narration must stay audible)")
     chapters = chapter_lines(film)
     if len(chapters) < 3 or not chapters[0].startswith("0:00 "):
         out.append("at least 3 chapters, the first on beat 1 (YouTube shows chapters only then)")
@@ -161,8 +164,29 @@ def _ff(*args):
             time.sleep(30 * (attempt + 1))
 
 
+def clip_seconds(url: str) -> float:
+    """Length of a clip (ffprobe, also over http); 10 s when it cannot be read (every VideoExpress image clip is 10 s)."""
+    try:
+        return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", url], capture_output=True, text=True, timeout=120).stdout.strip())
+    except Exception:  # noqa: BLE001
+        return 10.0
+
+
+def slow_factor(url: str, L: float, slow: float) -> float:
+    return max(slow, L / max(clip_seconds(url) - 0.1, 1.0))      # slow the clip just enough that it lasts the whole line (text-to-video clips are 6-10 s)
+
+
+def segment_audio(url: str, L: float, f: float, out: Path) -> Path:
+    """The clip's own sound (film.json `clip_audio`), slowed like its picture and cut to L seconds; silence when the clip has no sound."""
+    try:
+        _ff("-i", url, "-vn", "-ac", "2", "-ar", "48000", "-af", f"atempo={1 / f:.4f},apad,atrim=0:{L:.3f},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.3,afade=t=out:st={max(L - 0.4, 0):.2f}:d=0.4", "-c:a", "pcm_s16le", out)
+    except subprocess.CalledProcessError:
+        _ff("-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{L:.3f}", "-c:a", "pcm_s16le", out)
+    return out
+
+
 def segment(i: int, url: str, L: float, out: Path, static: bool = False, slow: float = 1.0) -> Path:
-    f = max(slow, L / 9.9)                       # slow the clip just enough that it lasts the whole line
+    f = slow_factor(url, L, slow)
     # static: film.json "motion": "none" (owner, 20 Dec 2026, CuriousLoop: no zoom or pan added in the cut)
     mv = f"scale={W}:{H}" if static else f"scale={W * 3 // 2}:{H * 3 // 2},{motion(i, L)}"
     vf = (f"setpts=PTS*{f:.4f},fps={FPS},{mv},"
@@ -197,10 +221,13 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
     work.mkdir(parents=True, exist_ok=True)
     d, S, beats = film["durations"], starts(film), film["beats"]
     total = sum(d)
-    segs = []
+    segs, ca_parts = [], []
+    cam = film.get("clip_audio")                                  # {"volume": 0.07}: the clips' own sound (water, wind, birds) mixed far under the narration
     for i, b in enumerate(beats):
         L = d[i] + (T / 2 if i == 0 else T * 1.5 if i == len(d) - 1 else T)
         segs.append(segment(i, b["clip"], L, work / f"s{i:02d}.mp4", film.get("motion") == "none", float(film.get("slowmo", 1.0))))
+        if cam:
+            ca_parts.append(segment_audio(b["clip"], d[i], slow_factor(b["clip"], L, float(film.get("slowmo", 1.0))), work / f"a{i:02d}.wav"))
         print(f"segment {i + 1}/{len(beats)}", flush=True)
     end = film["end"]
     (work / "end.ass").write_text(_ass([
@@ -263,14 +290,24 @@ def build(film: dict, out: str | Path, work: Path | None = None) -> Path:
         prev = f"[x{k}]"
     mus = film.get("music")
     fc.append(f"{prev}ass={work / 'labels.ass'}[vo]")
+    mix = [f"[{len(chunks)}:a]"]
+    dur = total + END
     if mus:          # owner's music bed (26 Dec 2026): mixed under the narration BEFORE loudnorm, so its level relative to the voice is the one the samples had
-        dur = total + END
         fc.append(f"[{len(chunks) + 1}:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,volume={float(mus['volume'])},afade=t=in:st=0:d={float(mus.get('fade_in', 3))},"
                   f"afade=t=out:st={dur - float(mus.get('fade_out', 4)):.2f}:d={float(mus.get('fade_out', 4))}[mus]")
-        fc.append(f"[{len(chunks)}:a][mus]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
+        mix.append("[mus]")
+    camb = None
+    if cam:          # owner, 29 Dec 2026: the text-to-video clips carry their own sound; it stays far below the narration (default 0.07)
+        camb = work / "clip_audio.wav"
+        _ff(*sum((["-i", str(p)] for p in ca_parts), []), "-filter_complex", "".join(f"[{j}:a]" for j in range(len(ca_parts))) + f"concat=n={len(ca_parts)}:v=0:a=1", "-c:a", "pcm_s16le", camb)
+        ci = len(chunks) + 1 + (1 if mus else 0)
+        fc.append(f"[{ci}:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,volume={float(cam.get('volume', 0.07))}[cam]")
+        mix.append("[cam]")
+    if len(mix) > 1:
+        fc.append("".join(mix) + f"amix=inputs={len(mix)}:duration=longest:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
     else:
         fc.append(f"[{len(chunks)}:a]loudnorm=I=-16:TP=-1.5:LRA=11,apad[ao]")
-    _ff(*sum((["-i", cf] for _, cf in chunks), []), "-i", voice, *(["-i", str(_loop_bed(REPO / mus["file"], total + END, work))] if mus else []),
+    _ff(*sum((["-i", cf] for _, cf in chunks), []), "-i", voice, *(["-i", str(_loop_bed(REPO / mus["file"], total + END, work))] if mus else []), *(["-i", str(camb)] if camb else []),
         "-filter_complex", ";".join(fc), "-map", "[vo]", "-map", "[ao]",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
         "-t", f"{total + END:.2f}", out)
