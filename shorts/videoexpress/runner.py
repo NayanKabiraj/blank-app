@@ -1042,6 +1042,11 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             page.evaluate("""(v) => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); if (r) { r.disabled = false; r.value = Math.min(v, r.max || v); r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); } }""", int(seconds or 10))
             log.error("T2V form: slider %s, boxes %s", page.evaluate("() => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); return r ? [r.value, r.disabled] : null; }"),
                       json.dumps([(b['text'][:20], b['on']) for b in boxes], ensure_ascii=False))
+            r.shot("t2v_form_filled")
+            try:
+                log.error("T2V DIALOG HTML: %s", root.inner_html()[:3500])
+            except Exception:  # noqa: BLE001
+                pass
             root.locator("button:has-text('Create Video')").first.click(timeout=5000)
 
         try:
