@@ -1054,37 +1054,63 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
                 pass
             root.locator("button:has-text('Create Video')").first.click(timeout=5000)
 
+        def home():
+            page.goto(START_URL, wait_until="domcontentloaded")
+            if r.present("login_page", 4000):
+                r.login()
+            r.dismiss_popups()
+            r.guard()
+            if not r.present("home_ready", 25000):
+                raise Blocked(f"the VideoExpress home page did not load as signed in. {r.shot('home')}")
+
         try:
             ids: list[int] = []
+            if job.get("direct", True):                                             # the call the Text To Video dialog makes, sent straight to the site (captured 29 Dec 2026)
+                home()
             for k, it in enumerate(items, 1):
                 top = None
                 for attempt in range(1, 13):
-                    for reopen in range(1, 5):                                      # the home page sometimes loads slowly: open the dialog again (up to 4 times)
+                    if job.get("direct", True):
+                        if top is None:
+                            top = max([b[0] for b in page.evaluate(LIB, 8)] + ([max(ids)] if ids else []) + [0])
                         try:
-                            open_dialog()
-                            break
-                        except (StepError, Blocked):
-                            raise
-                        except Exception as e:  # noqa: BLE001
-                            log.error("T2V open dialog failed (try %d): %s", reopen, str(e)[:160])
-                            page.wait_for_timeout(8000)
+                            r.post("/ai/api/generate_text2video_dialog", {"_csrf_token": r.csrf_token(), "prompt": it["prompt"], "aspect": ratio, "isShared": "0", "generatorName": "video_from_text",
+                                                                           "mode": "advanced", "videoLength": str(int(it.get("seconds") or 10)), "enhanceVideoPrompt": "1"})
+                        except StepError as e:
+                            log.error("T2V direct call %d refused (try %d): %s", k, attempt, str(e)[:200])
+                            page.wait_for_timeout(30000)                            # the site is busy with earlier videos (or a hiccup): wait and ask again
+                            continue
+                        new = []
+                        for _ in range(6):
+                            page.wait_for_timeout(2500)
+                            new = [i for i in page.evaluate(LIB, 8) if i[0] > top]
+                            if new:
+                                break
+                        toasts = []
                     else:
-                        raise StepError("the Text To Video dialog did not open after 4 tries. " + r.shot("t2v_open_failed"))
-                    if top is None:                                                 # the library is only reachable on the site's own page
-                        before = page.evaluate(LIB, 8)
-                        top = max([b[0] for b in before] + ([max(ids)] if ids else []) + [0])
-                    fill_and_click(it["prompt"], it.get("seconds", 10))
-                    page.wait_for_timeout(9000)
-                    after = page.evaluate(LIB, 8)
-                    new = [i for i in after if i[0] > top]
-                    toasts = page.evaluate("""() => [...document.querySelectorAll('[class*=toast],[class*=alert],[class*=swal],[class*=noty],[role=alert]')].filter(e => e.offsetParent !== null).map(e => (e.innerText || '').trim().slice(0, 160))""")
-                    log.error("T2V submit %d/%d try %d: new ids %s toasts %s", k, len(items), attempt, json.dumps([n[0] for n in new]), json.dumps(toasts, ensure_ascii=False)[:300])
+                        for reopen in range(1, 5):                                  # the home page sometimes loads slowly: open the dialog again (up to 4 times)
+                            try:
+                                open_dialog()
+                                break
+                            except (StepError, Blocked):
+                                raise
+                            except Exception as e:  # noqa: BLE001
+                                log.error("T2V open dialog failed (try %d): %s", reopen, str(e)[:160])
+                                page.wait_for_timeout(8000)
+                        else:
+                            raise StepError("the Text To Video dialog did not open after 4 tries. " + r.shot("t2v_open_failed"))
+                        if top is None:
+                            top = max([b[0] for b in page.evaluate(LIB, 8)] + ([max(ids)] if ids else []) + [0])
+                        fill_and_click(it["prompt"], it.get("seconds", 10))
+                        page.wait_for_timeout(9000)
+                        new = [i for i in page.evaluate(LIB, 8) if i[0] > top]
+                        toasts = []
+                    log.error("T2V submit %d/%d try %d: new ids %s", k, len(items), attempt, json.dumps([n[0] for n in new]))
                     if new:
                         ids.append(min(n[0] for n in new))
                         it["id"] = ids[-1]
                         break
-                    r.shot(f"t2v_retry_{k}_{attempt}")
-                    page.wait_for_timeout(30000)                                    # the site is busy with earlier videos: wait and ask again
+                    page.wait_for_timeout(20000)
                 else:
                     raise StepError(f"T2V clip {k}: the site did not accept the request after 12 tries. " + r.shot("t2v_refused"))
             end = time.time() + int(job.get("wait_minutes", 14 + 3 * len(items))) * 60
