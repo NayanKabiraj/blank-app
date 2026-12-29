@@ -1036,6 +1036,11 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
                     log.error("T2V box %s failed: %s", label, str(e)[:120])
             tick("public gallery", False)
             tick("Manual Video Length", True)
+            try:                                                   # fallback: click the words themselves
+                if not root.locator("input[type=range]").first.is_enabled():
+                    page.get_by_text("Manual Video Length", exact=False).first.click(timeout=3000)
+            except Exception:  # noqa: BLE001
+                pass
             page.evaluate("""(v) => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); if (r) { r.value = Math.min(v, r.max || v); r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); } }""", int(job.get("seconds") or 10))
             before = page.evaluate(LIB, 3)
             log.error("T2V library before: %s", json.dumps(before))
