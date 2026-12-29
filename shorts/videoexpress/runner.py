@@ -996,10 +996,12 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             card.wait_for(state="visible", timeout=10000)
             opened = False
             for frac in (0.7, 0.55, 0.85, 0.4):                    # the 2FA-reminder popup can swallow a click: dismiss it and click again until the form's prompt box shows
-                try:
-                    page.locator("button[class*='two-factor-reminder__dis']").first.click(timeout=2000)
-                except Exception:  # noqa: BLE001
-                    pass
+                for sel_close in ("button[class*='two-factor-reminder__dis']", "xpath=//*[contains(normalize-space(.),'Latest News and Updates')]//button[normalize-space()='Close']", "button:has-text('Not today')"):
+                    try:
+                        page.locator(sel_close).first.click(timeout=2000)     # also the "Latest News and Updates" side panel, which covers the cards
+                        page.wait_for_timeout(1200)
+                    except Exception:  # noqa: BLE001
+                        pass
                 bb = card.bounding_box()
                 page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] * frac)
                 try:
