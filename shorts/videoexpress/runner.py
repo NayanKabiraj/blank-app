@@ -996,7 +996,7 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             page.wait_for_timeout(3000)
             head = page.locator("xpath=//*[normalize-space(text())='Text to Video']").first          # the dialog's own heading (the card says 'Text To Video')
             card = page.locator("xpath=//*[normalize-space(text())='Text To Video']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col') or contains(@class,'item')][1]").first
-            card.wait_for(state="visible", timeout=10000)
+            card.wait_for(state="visible", timeout=25000)
             for frac in (0.7, 0.55, 0.85, 0.4):
                 for sel_close in ("button[class*='two-factor-reminder__dis']", "xpath=//*[contains(normalize-space(.),'Latest News and Updates')]//button[normalize-space()='Close']", "button:has-text('Not today')"):
                     try:
@@ -1059,7 +1059,17 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             for k, it in enumerate(items, 1):
                 top = None
                 for attempt in range(1, 13):
-                    open_dialog()
+                    for reopen in range(1, 5):                                      # the home page sometimes loads slowly: open the dialog again (up to 4 times)
+                        try:
+                            open_dialog()
+                            break
+                        except (StepError, Blocked):
+                            raise
+                        except Exception as e:  # noqa: BLE001
+                            log.error("T2V open dialog failed (try %d): %s", reopen, str(e)[:160])
+                            page.wait_for_timeout(8000)
+                    else:
+                        raise StepError("the Text To Video dialog did not open after 4 tries. " + r.shot("t2v_open_failed"))
                     if top is None:                                                 # the library is only reachable on the site's own page
                         before = page.evaluate(LIB, 8)
                         top = max([b[0] for b in before] + ([max(ids)] if ids else []) + [0])
