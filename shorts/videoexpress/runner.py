@@ -1034,14 +1034,21 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
                     log.error("T2V box %s -> %s", label, box.is_checked())
                 except Exception as e:  # noqa: BLE001
                     log.error("T2V box %s failed: %s", label, str(e)[:120])
-            tick("public gallery", False)
-            tick("Manual Video Length", True)
-            try:                                                   # fallback: click the words themselves
-                if not root.locator("input[type=range]").first.is_enabled():
-                    page.get_by_text("Manual Video Length", exact=False).first.click(timeout=3000)
-            except Exception:  # noqa: BLE001
-                pass
-            page.evaluate("""(v) => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); if (r) { r.value = Math.min(v, r.max || v); r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); } }""", int(job.get("seconds") or 10))
+            boxes = page.evaluate("""() => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); return m.map((e, i) => ({i, name: e.name, id: e.id, on: e.checked, text: ((e.closest('label') || e.parentElement || {}).innerText || '').trim().slice(0, 50)})); }""")
+            log.error("T2V checkboxes: %s", json.dumps(boxes, ensure_ascii=False))
+            def set_box(word: str, want: bool):
+                for bx in boxes:
+                    if word.lower() in (bx["text"] or "").lower():
+                        loc = page.locator("input[type=checkbox]").nth(0)
+                        res = page.evaluate("""([i, want, word]) => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); const e = m[i]; if (e.checked !== want) { (e.closest('label') || e).click(); } return e.checked; }""", [bx["i"], want, word])
+                        log.error("T2V box %s -> %s", word, res)
+                        return
+                log.error("T2V box %s not found", word)
+            set_box("public gallery", False)
+            set_box("Manual Video Length", True)
+            page.wait_for_timeout(800)
+            page.evaluate("""(v) => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); if (r) { r.disabled = false; r.value = Math.min(v, r.max || v); r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); } }""", int(job.get("seconds") or 10))
+            log.error("T2V slider now %s", page.evaluate("() => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); return r ? [r.value, r.min, r.max, r.disabled] : null; }"))
             before = page.evaluate(LIB, 3)
             log.error("T2V library before: %s", json.dumps(before))
             r.shot("t2v_form")
