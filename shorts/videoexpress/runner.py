@@ -1031,6 +1031,11 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             BOXES_JS = """() => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); return m.map((e, i) => ({i, on: e.checked, text: ((e.closest('label') || e.parentElement || {}).innerText || '').trim().slice(0, 50)})); }"""
             SET_JS = """([i, want]) => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); const e = m[i]; if (e.checked !== want) { (e.closest('label') || e).click(); } }"""
             boxes: list = []
+            try:                                                                   # a real mouse click on the words: the options below only appear after the page's own click handler ran
+                page.get_by_text("Advanced Mode", exact=True).last.click(timeout=4000)
+                page.wait_for_timeout(1500)
+            except Exception as e:  # noqa: BLE001
+                log.error("T2V Advanced Mode click failed: %s", str(e)[:120])
             for word, want in (("public gallery", False), ("Advanced Mode", True), ("enhance my video prompt", True), ("Manual Video Length", True)):   # Advanced Mode first: it reveals the video options
                 boxes = page.evaluate(BOXES_JS)
                 for bx in boxes:
