@@ -46,13 +46,13 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "ChukaK_k03",
+     "clip": "ChukaK_m03",
      "in": 0,
      "duration_s": 6.4
     },
     {
-     "clip": "ChukaK_k04",
-     "in": 0,
+     "clip": "ChukaK_m04",
+     "in": 1.2,
      "duration_s": 6.2
     }
    ],
@@ -66,19 +66,19 @@
    "music_off_from": 10.4,
    "shots": [
     {
-     "clip": "ChukaK_k05",
-     "in": 0,
-     "duration_s": 5.6
+     "clip": "ChukaK_m05",
+     "in": 0.6,
+     "duration_s": 6.2
     },
     {
      "clip": "ChukaK_k06",
      "in": 0,
-     "duration_s": 4.8
+     "duration_s": 4.6
     },
     {
      "clip": "ChukaK_k07",
      "in": 0,
-     "duration_s": 4.4
+     "duration_s": 4.2
     }
    ],
    "voice_from": 20.6
@@ -125,12 +125,12 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "ChukaK_k08",
+     "clip": "ChukaK_m08",
      "in": 0,
      "duration_s": 8.0
     },
     {
-     "clip": "ChukaK_k09",
+     "clip": "ChukaK_m09",
      "in": 0,
      "duration_s": 8.0
     }
@@ -145,12 +145,12 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "ChukaK_k10",
+     "clip": "ChukaK_m10",
      "in": 0,
      "duration_s": 7.6
     },
     {
-     "clip": "ChukaK_k11",
+     "clip": "ChukaK_m11",
      "in": 0,
      "duration_s": 7.4
     }
@@ -185,7 +185,7 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "ChukaK_k14",
+     "clip": "ChukaK_m14",
      "in": 0,
      "duration_s": 7.8
     },
@@ -212,17 +212,22 @@
     {
      "clip": "ChukaK_k16",
      "in": 0,
-     "duration_s": 3.4
+     "duration_s": 2.4
     },
     {
-     "clip": "ChukaK_k17",
+     "clip": "ChukaK_m17",
      "in": 0,
-     "duration_s": 4.4
+     "duration_s": 2.8
     },
     {
-     "clip": "ChukaK_k18",
+     "clip": "ChukaK_m17b",
      "in": 0,
-     "duration_s": 6.8
+     "duration_s": 3.8
+    },
+    {
+     "clip": "ChukaK_m18",
+     "in": 2.4,
+     "duration_s": 5.6
     }
    ],
    "voice_from": 77.7
@@ -230,19 +235,19 @@
   {
    "scene_id": "K9",
    "act": "paint",
-   "lead_s": 0.8,
+   "lead_s": 0.4,
    "voice_s": 12.9,
    "music_off_from": null,
    "shots": [
     {
      "clip": "ChukaK_k19",
      "in": 0,
-     "duration_s": 7.9
+     "duration_s": 8.0
     },
     {
      "clip": "ChukaK_k20",
      "in": 0,
-     "duration_s": 7.1
+     "duration_s": 5.6
     }
    ],
    "voice_from": 93.2
@@ -255,9 +260,9 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "ChukaK_k21",
+     "clip": "ChukaK_m21",
      "in": 0,
-     "duration_s": 3.4
+     "duration_s": 3.6
     },
     {
      "clip": "ChukaK_k22",
@@ -265,7 +270,7 @@
      "duration_s": 5.8
     },
     {
-     "clip": "ChukaK_k23",
+     "clip": "ChukaK_m23",
      "in": 0,
      "duration_s": 5.2
     }
@@ -280,7 +285,7 @@
    "music_off_from": 14.0,
    "shots": [
     {
-     "clip": "ChukaK_k24",
+     "clip": "ChukaK_m24",
      "in": 0,
      "duration_s": 8.0
     },
