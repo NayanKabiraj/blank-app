@@ -1,0 +1,37 @@
+# Owner lessons for the wildlife films (read first, before every film; newest wins)
+
+Each correction the owner gives is written here the same day and applies to every later film on Echoes of Time and jungleNama. Where this file and another file (the plan, the production system, a task prompt) disagree, this file wins. If two lessons disagree, the later date wins. Add a line; do not delete one without the owner's word.
+
+## Picture and continuity
+1. **Never replay footage** (30 Dec 2026: "why glitchy in continuity"). No shot may show seconds of a clip that were already shown, also not zoomed in. Plan enough clips: runtime in seconds divided by about 6. `episodes/scripts/validate.py` rejects a replay.
+2. **No dead stops** (30 Dec). A held comic panel must keep moving slowly, one or two in a film, and never in the middle of an action.
+3. **Show what the voice is saying** (30 Dec: "the attack has no tiger"). Every line gets a picture of its own event. An attack shows the tiger and the person it attacks, without blood or wounds. A torn sack or an empty path is not a stand-in.
+4. **When the story puts a person and the animal together, show both** (30 Dec: "the 10 foot person ... only shows the tiger"). The hunter above a sleeping tiger is one frame with both. This replaces the old ban for moments that the story itself contains. Still banned: friendly or posed pairs that never happened, blood, a dead or wounded animal.
+5. **Show the big cat often** (30 Dec): at least a quarter of the clips, spread through the film, from the first minute.
+6. **One colour mood per act**, no cold shot inside a warm scene (30 Dec).
+7. **The right place and things** (30 Dec): Kumaoni houses (whitewashed stone and mud, slate roofs, carved wooden doors), Indian tools, clothes and faces, and one fixed description per person and animal, word for word in every prompt.
+8. **Night scenes must be readable** (30 Dec): ask for moonlight or lamps; remake a near-black clip.
+
+## Making the clips
+9. **VideoExpress Text To Video**, 8 s, Manual Video Length on, **enhance OFF** (29 and 30 Dec). Use the site's own network call, not the screen, after the first clip.
+10. **No slow motion** (30 Dec).
+
+## Sound
+11. **Narrator Arjun** (`hin-arjun-male`), 30 Dec 2026.
+12. **Narration at normal speed and in time with the picture** (30 Dec: it felt slow and late). `voice_tempo` 1.0; each line starts with its own picture.
+13. **Clip sound stays well under the voice** (29 Dec): 0.07 in `docfilm`.
+14. **Background music:** muted by the owner on the comic Panar (30 Dec). His production document of the same day asks for music that drops under the voice. The Chuka sample follows the document; use no music in other films until he has judged that sample.
+
+## Story
+15. **One continuous story** with links between scenes, in our own Hindi words, 10 to 15 minutes, never cut to fit (27 Dec).
+16. **His production document** (`strategy/wildlife-production-system.md`, 30 Dec): a question in the first 30 seconds, acts, cliffhangers, silence before a reveal, a quality check.
+
+## Publishing
+17. **18:00 IST every day**, one long film and one Short on each channel (30 Dec). This replaces "private until released" (28 Dec) for films that passed every check.
+18. **Two teaser Shorts for every long film** (30 Dec). Check that each new Short is really private or scheduled: `echoshort.yml` uploads went public at once.
+19. **Hindi thumbnail**, no "?" in the big words (26 and 28 Dec), comic style for jungleNama.
+
+## Working with the owner
+20. **Check a film in motion before sending it**, not only still frames: cuts, replays, voice against picture (30 Dec).
+21. **Send a sample for a new style first**, and make the full film only after his yes.
+22. **Never leave a run idle**: start the next step when one ends, and pass `dry_run` false to `videoexpress.yml` (30 Dec: 80 minutes were lost).
