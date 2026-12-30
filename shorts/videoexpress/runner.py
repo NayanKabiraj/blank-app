@@ -1036,7 +1036,7 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
                 page.wait_for_timeout(1500)
             except Exception as e:  # noqa: BLE001
                 log.error("T2V Advanced Mode click failed: %s", str(e)[:120])
-            for word, want in (("public gallery", False), ("Advanced Mode", True), ("enhance my video prompt", True), ("Manual Video Length", True)):   # Advanced Mode first: it reveals the video options
+            for word, want in (("public gallery", False), ("Advanced Mode", True), ("enhance my video prompt", bool(job.get("enhance", True))), ("Manual Video Length", True)):   # Advanced Mode first: it reveals the video options
                 boxes = page.evaluate(BOXES_JS)
                 for bx in boxes:
                     if word.lower() in (bx["text"] or "").lower():
@@ -1074,7 +1074,7 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
                             top = max([b[0] for b in page.evaluate(LIB, 8)] + ([max(ids)] if ids else []) + [0])
                         try:
                             r.post("/ai/api/generate_text2video_dialog", {"_csrf_token": CSRF["t"], "prompt": it["prompt"], "aspect": ratio, "isShared": "0", "generatorName": "video_from_text",
-                                                                           "mode": "advanced", "videoLength": str(int(it.get("seconds") or 10)), "enhanceVideoPrompt": "1"})
+                                                                           "mode": "advanced", "videoLength": str(int(it.get("seconds") or 10)), "enhanceVideoPrompt": "1" if job.get("enhance", True) else "0"})
                         except StepError as e:
                             log.error("T2V direct call %d refused (try %d): %s", k, attempt, str(e)[:200])
                             if "csrf" in str(e).lower():
