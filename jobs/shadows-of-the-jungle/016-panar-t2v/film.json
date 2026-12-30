@@ -680,14 +680,7 @@
   2,
   2
  ],
- "music": {
-  "file": "assets/music/shadow-of-kumaon.mp3",
-  "volume": 0.14,
-  "fade_in": 3,
-  "fade_out": 4
- },
- "voice_tempo": 0.92,
- "slowmo": 1.25,
+ "voice_tempo": 1.0,
  "clip_audio": {
   "volume": 0.07
  }
