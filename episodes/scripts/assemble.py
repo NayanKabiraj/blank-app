@@ -68,7 +68,8 @@ def shot(a):
     if c.get("freeze"):                       # the held frame is redrawn as an inked comic panel with a black border
         raw, inked = tmp / (out.stem + "_f.png"), tmp / (out.stem + "_c.png")
         ff(*src, "-vf", f"{zoom}{fit},{GRADE[act]}", "-frames:v", 1, raw); comic(raw, inked)
-        ff("-loop", 1, "-r", FPS, "-i", inked, "-vf", "drawbox=0:0:iw:ih:black:14,setsar=1", *enc); return
+        # a slow push-in keeps the held panel alive, so it never looks like a stalled player
+        ff("-loop", 1, "-r", FPS, "-i", inked, "-vf", f"scale={W * 2}:{H * 2},zoompan=z='1+0.07*on/{n}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS},drawbox=0:0:iw:ih:black:14,setsar=1", *enc); return
     vf = f"{zoom}fps={FPS},{fit},{GRADE[act]},noise=alls=3:allf=t,setsar=1"
     if s.get("fact_card"):
         p = tmp / (out.stem + ".png"); fact(s["fact_card"], p)

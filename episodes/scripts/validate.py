@@ -19,6 +19,11 @@ def main(ep, target=None):
         p = x.get("image_prompt")
         if p and "tiger" in p.split("No person")[0].lower().split("colour plan")[0] and "Chuka tiger" in p and seeds[0] not in p: bad.append(f"{s['scene_id']} seed prompt missing")
         if p and not x.get("callback") and COL[s["act"]] not in p: bad.append(f"{s['scene_id']} colour plan")
+    seen = {}
+    for s, x in allsh:                                    # continuity (owner, 30 Dec 2026): no footage may be shown twice or run backwards
+        if x.get("clip"):
+            if x["in"] < seen.get(x["clip"], 0) - .05: bad.append(f"{s['scene_id']} {x['clip']} replays footage from {x['in']} s")
+            seen[x["clip"]] = max(seen.get(x["clip"], 0), x["in"] + (0 if x.get("comic", {}).get("freeze") else x["duration_s"]))
     fr = sum(bool(x.get("comic", {}).get("freeze")) for _, x in allsh); sp = sum(bool(x.get("comic", {}).get("split")) for _, x in allsh)
     if fr > 8 or sp > 4: bad.append("comic layer over its limit")
     free = 1 - sum(s["voice_s"] for s in S) / total
