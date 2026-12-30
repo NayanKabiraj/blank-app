@@ -1,0 +1,23 @@
+{
+ "title": "Chuka watercolour remake",
+ "kind": "t2v",
+ "ratio": "16:9",
+ "enhance": false,
+ "prompts": [
+  {
+   "name": "ChukaW_x05",
+   "prompt": "Two-dimensional watercolour picture-book illustration for a graphic novel, gently animated: simple drawn shapes, clear thin dark ink outlines around every figure, pale transparent watercolour washes on white textured paper, soft wet edges, flat 2D shading, simply drawn faces. Palette of leaf green, misty blue-green, golden yellow light and soft burnt orange. Medium close-up, very slow push-in. The hunter sits on a branch among green leaves, looking down, holding his breath, rifle ready in his hands. The hunter: a lean older man, tanned face drawn with a few ink lines, khaki shirt, wide-brim brown felt hat. Drawn and hand-painted by an illustrator in every frame, never a photograph, no 3D render, no realistic skin, cloth or fur. No text, no border, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "ChukaW_x13",
+   "prompt": "Two-dimensional watercolour picture-book illustration for a graphic novel, gently animated: simple drawn shapes, clear thin dark ink outlines around every figure, pale transparent watercolour washes on white textured paper, soft wet edges, flat 2D shading, simply drawn faces. Palette of leaf green, misty blue-green, golden yellow light and soft burnt orange. Side view on a rocky forest path. One tiger has a big brown jute sack in its jaws and pulls it backwards off the porter's back; the porter lets go of the sack and stumbles forward, away from the tiger, unhurt; leaves fly. The porter: an old hill man, simple drawn face, grey beard, dark blue cap, grey shawl. One single tiger with one head: a big heavy male Bengal tiger, soft burnt orange coat with bold black ink stripes, white cheeks and belly. Drawn and hand-painted by an illustrator in every frame, never a photograph, no 3D render, no realistic skin, cloth or fur. No text, no border, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "ChukaW_x13b",
+   "prompt": "Two-dimensional watercolour picture-book illustration for a graphic novel, gently animated: simple drawn shapes, clear thin dark ink outlines around every figure, pale transparent watercolour washes on white textured paper, soft wet edges, flat 2D shading, simply drawn faces. Palette of leaf green, misty blue-green, golden yellow light and soft burnt orange. Wide side view on a rocky forest path. Left: the porter runs away to the left without his sack, arms up, frightened. Right: one tiger bites and shakes a big brown jute sack on the ground, dust and leaves flying. The porter: an old hill man, simple drawn face, grey beard, dark blue cap, grey shawl. One single tiger with one head: a big heavy male Bengal tiger, soft burnt orange coat with bold black ink stripes, white cheeks and belly. Drawn and hand-painted by an illustrator in every frame, never a photograph, no 3D render, no realistic skin, cloth or fur. No text, no border, no blood, no gore.",
+   "seconds": 8
+  }
+ ]
+}
