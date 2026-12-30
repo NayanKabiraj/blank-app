@@ -1,0 +1,250 @@
+{
+ "music": {
+  "file": "assets/music/shadow-of-kumaon.mp3",
+  "db": -22
+ },
+ "scenes": [
+  {
+   "scene_id": "P0",
+   "act": "paint",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaW_w01",
+     "in": 0,
+     "duration_s": 4.4
+    }
+   ]
+  },
+  {
+   "scene_id": "P1",
+   "act": "paint",
+   "lead_s": 0.4,
+   "voice_s": 4.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaW_w02",
+     "in": 0,
+     "duration_s": 6.2
+    }
+   ],
+   "voice_from": 0
+  },
+  {
+   "scene_id": "P2",
+   "act": "paint",
+   "lead_s": 0.3,
+   "voice_s": 7.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaW_w03",
+     "in": 0,
+     "duration_s": 5.4
+    },
+    {
+     "clip": "ChukaW_w01",
+     "in": 4.4,
+     "duration_s": 3.4
+    }
+   ],
+   "voice_from": 4.9
+  },
+  {
+   "scene_id": "P3",
+   "act": "paint",
+   "lead_s": 0.3,
+   "voice_s": 9.8,
+   "music_off_from": 9.6,
+   "shots": [
+    {
+     "clip": "ChukaW_w04",
+     "in": 0,
+     "duration_s": 5.4
+    },
+    {
+     "clip": "ChukaW_w05",
+     "in": 0,
+     "duration_s": 3.4
+    },
+    {
+     "clip": "ChukaW_w06",
+     "in": 3.0,
+     "duration_s": 4.6
+    }
+   ],
+   "voice_from": 12.7
+  },
+  {
+   "scene_id": "T",
+   "act": "card",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 3.2,
+     "card": [
+      [
+       480,
+       "चूका का आदमख़ोर",
+       170,
+       [
+        250,
+        243,
+        222
+       ]
+      ],
+      [
+       640,
+       "SHADOWS OF THE JUNGLE",
+       54,
+       [
+        240,
+        176,
+        70
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "P5",
+   "act": "paint",
+   "lead_s": 0.3,
+   "voice_s": 8.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaW_w07",
+     "in": 0,
+     "duration_s": 7.8
+    },
+    {
+     "clip": "ChukaW_w08",
+     "in": 0,
+     "duration_s": 1.8
+    }
+   ],
+   "voice_from": 28.1
+  },
+  {
+   "scene_id": "P6",
+   "act": "paint",
+   "lead_s": 0.2,
+   "voice_s": 8.5,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaW_w08",
+     "in": 1.8,
+     "duration_s": 3.0
+    },
+    {
+     "clip": "ChukaW_w09",
+     "in": 0,
+     "duration_s": 6.0
+    }
+   ],
+   "voice_from": 36.9
+  },
+  {
+   "scene_id": "P7",
+   "act": "paint",
+   "lead_s": 0.2,
+   "voice_s": 7.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaW_w09",
+     "in": 6.0,
+     "duration_s": 1.9
+    },
+    {
+     "clip": "ChukaW_w10",
+     "in": 0,
+     "duration_s": 2.6
+    },
+    {
+     "clip": "ChukaW_w11",
+     "in": 0,
+     "duration_s": 4.0
+    }
+   ],
+   "voice_from": 45.4
+  },
+  {
+   "scene_id": "P8",
+   "act": "paint",
+   "lead_s": 0.3,
+   "voice_s": 8.7,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaW_w12",
+     "in": 0,
+     "duration_s": 3.4
+    },
+    {
+     "clip": "ChukaW_w13",
+     "in": 0,
+     "duration_s": 3.0
+    },
+    {
+     "clip": "ChukaW_w14",
+     "in": 0,
+     "duration_s": 4.0
+    }
+   ],
+   "voice_from": 53.2
+  },
+  {
+   "scene_id": "E",
+   "act": "card",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 4.5,
+     "card": [
+      [
+       440,
+       "फिर वह लौटा।",
+       150,
+       [
+        250,
+        243,
+        222
+       ]
+      ],
+      [
+       620,
+       "WATERCOLOUR SAMPLE",
+       50,
+       [
+        240,
+        176,
+        70
+       ]
+      ],
+      [
+       880,
+       "चित्र और आवाज़ एआई से बने हैं",
+       44,
+       [
+        170,
+        178,
+        160
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
