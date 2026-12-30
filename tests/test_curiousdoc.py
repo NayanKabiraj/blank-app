@@ -136,7 +136,7 @@ def test_jungle_compose_is_ambience_only():
     comp = curiousdoc.compose(s, ["lib:1", "lib:2"])[0]
     assert all([x["sound"] for x in seg["sounds"]] == [seg_s, "low-drone"] for seg, seg_s in zip(comp["segments"], ["night-crickets", "forest-morning"]))
     assert comp["segments"][0]["sounds"][0]["volume"] == 0.06 and comp["segments"][0]["sounds"][1]["volume"] == 0.03
-    assert curiousdoc.JUNGLE_LOOK["music"] == {"track": "none"} and curiousdoc.JUNGLE_LOOK["voice"] == "Sanjay Patel"
+    assert curiousdoc.JUNGLE_LOOK["music"] == {"track": "none"} and curiousdoc.JUNGLE_LOOK["voice"] == "hin-arjun-male"
 
 
 def _jungle_script(**extra):

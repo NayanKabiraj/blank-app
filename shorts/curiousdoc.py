@@ -243,7 +243,7 @@ def groups(n: int) -> list[tuple[int, int]]:
     return [(cuts[i], cuts[i + 1]) for i in range(k)]
 
 
-JUNGLE_LOOK = {"voice": "Sanjay Patel", "captions": {"preset": "none"}, "music": {"track": "none"}, "motion": "still", "soundEffects": False}   # videosly_generate_video `look` for every Shadows of the Jungle narration (owner, 24 Dec 2026)   # Sanjay Patel from 25 Dec 2026 (owner); Arjun before
+JUNGLE_LOOK = {"voice": "hin-arjun-male", "captions": {"preset": "none"}, "music": {"track": "none"}, "motion": "still", "soundEffects": False}   # videosly_generate_video `look` for every Shadows of the Jungle narration (owner, 24 Dec 2026)   # Arjun again from 30 Dec 2026 (owner); Sanjay Patel and Vikram Khanna before
 
 
 def compose(s: dict, ids: list[str]) -> list[dict]:
