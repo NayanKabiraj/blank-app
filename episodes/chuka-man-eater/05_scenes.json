@@ -1,0 +1,523 @@
+{
+ "music": {
+  "file": "assets/music/shadow-of-kumaon.mp3",
+  "db": -22
+ },
+ "scenes": [
+  {
+   "scene_id": "S01a",
+   "act": "cold_open",
+   "start": 0,
+   "duration_s": 7.9,
+   "characters": [
+    "HERO_01"
+   ],
+   "retention": [
+    "open_question"
+   ],
+   "lead_s": 1.0,
+   "voice_s": 4.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaS_c01",
+     "in": 0,
+     "duration_s": 7.9,
+     "type": "low-angle",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Low-angle shot, slow camera drift. a huge tiger asleep on a bed of dry sal leaves in deep shade at the foot of a leaning fig tree whose woven roots form a trellis, one ear twitching, flies drifting around its face, the tiger completely still, alone in the frame. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: deep shade with shafts of orange afternoon light, cool teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    }
+   ],
+   "accuracy": "dramatized"
+  },
+  {
+   "scene_id": "S01b",
+   "act": "cold_open",
+   "start": 7.9,
+   "duration_s": 8.9,
+   "characters": [
+    "HERO_01"
+   ],
+   "retention": [
+    "rising_stake"
+   ],
+   "lead_s": 0.3,
+   "voice_s": 7.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaS_c02",
+     "in": 0,
+     "duration_s": 5,
+     "type": "extreme macro",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Extreme close-up, shallow depth of field. the closed eye of a sleeping tiger on the ground, fur and whiskers in detail, the eyelid trembling as a fly lands, the eye opens a crack and blinks slowly. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft orange rim light, teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c01",
+     "in": 4,
+     "duration_s": 3.9,
+     "type": "medium",
+     "zoom": 1.5,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Low-angle shot, slow camera drift. a huge tiger asleep on a bed of dry sal leaves in deep shade at the foot of a leaning fig tree whose woven roots form a trellis, one ear twitching, flies drifting around its face, the tiger completely still, alone in the frame. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: deep shade with shafts of orange afternoon light, cool teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "S01c",
+   "act": "cold_open",
+   "start": 16.8,
+   "duration_s": 12.3,
+   "characters": [
+    "HERO_01"
+   ],
+   "retention": [
+    "central_question",
+    "panel_freeze"
+   ],
+   "lead_s": 0.3,
+   "voice_s": 9.8,
+   "music_off_from": 9.6,
+   "shots": [
+    {
+     "clip": "ChukaS_c03",
+     "in": 0,
+     "duration_s": 7.4,
+     "type": "pov",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Over-the-shoulder point of view from a tree branch, slow camera push-in. looking down through a trellis of woven fig roots at the dry leaves ten feet below where the tail and one hind leg of a tiger lie in the shade; the roots and the branch tremble very slightly as if the watcher is holding his breath. Lighting: dappled orange light, teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c02",
+     "in": 4.6,
+     "duration_s": 2.7,
+     "type": "extreme macro",
+     "zoom": 1.2,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Extreme close-up, shallow depth of field. the closed eye of a sleeping tiger on the ground, fur and whiskers in detail, the eyelid trembling as a fly lands, the eye opens a crack and blinks slowly. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft orange rim light, teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c02",
+     "in": 7.3,
+     "duration_s": 2.2,
+     "type": "panel freeze",
+     "zoom": 1.2,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Extreme close-up, shallow depth of field. the closed eye of a sleeping tiger on the ground, fur and whiskers in detail, the eyelid trembling as a fly lands, the eye opens a crack and blinks slowly. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft orange rim light, teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {
+      "freeze": true
+     }
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "TITLE",
+   "act": "card",
+   "start": 29.1,
+   "duration_s": 3.5,
+   "characters": [],
+   "retention": [
+    "title"
+   ],
+   "lead_s": 0,
+   "voice_s": 0,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 3.5,
+     "type": "card",
+     "card": [
+      [
+       480,
+       "चूका का आदमख़ोर",
+       170,
+       [
+        244,
+        238,
+        222
+       ]
+      ],
+      [
+       640,
+       "SHADOWS OF THE JUNGLE",
+       54,
+       [
+        240,
+        176,
+        50
+       ]
+      ]
+     ]
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "S02a",
+   "act": "act1",
+   "start": 32.6,
+   "duration_s": 7.4,
+   "characters": [
+    "LAND_01"
+   ],
+   "retention": [
+    "change_of_scale"
+   ],
+   "lead_s": 0.8,
+   "voice_s": 5.6,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaS_c04",
+     "in": 0,
+     "duration_s": 7.4,
+     "type": "aerial",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Wide aerial shot, slow forward flight. a wide river valley in the Kumaon foothills at dawn, the Sarda river braided over pale boulders with a mist-covered sal forest on both banks, a tiny cluster of ten stone houses on the right bank. Lighting: pale gold first light through low mist. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "S02b",
+   "act": "act1",
+   "start": 40.0,
+   "duration_s": 9.6,
+   "characters": [
+    "LAND_01"
+   ],
+   "retention": [],
+   "lead_s": 0.2,
+   "voice_s": 8.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaS_c05",
+     "in": 0,
+     "duration_s": 5.2,
+     "type": "high-angle",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "High-angle shot, slow descent. a small hill village of about ten stone-and-slate houses with terraced fields on the right bank of a river, a narrow fire track running from the village corner into the forest, smoke rising from cooking fires, no people. Lighting: golden hour sun low over the hills. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c05",
+     "in": 3.5,
+     "duration_s": 4.4,
+     "type": "medium",
+     "zoom": 1.7,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "High-angle shot, slow descent. a small hill village of about ten stone-and-slate houses with terraced fields on the right bank of a river, a narrow fire track running from the village corner into the forest, smoke rising from cooking fires, no people. Lighting: golden hour sun low over the hills. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "S02c",
+   "act": "act1",
+   "start": 49.6,
+   "duration_s": 9.3,
+   "characters": [
+    "HERO_01"
+   ],
+   "retention": [
+    "split_panel"
+   ],
+   "lead_s": 0.2,
+   "voice_s": 8.5,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaS_c06",
+     "in": 0,
+     "duration_s": 5,
+     "type": "wide tracking",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Wide tracking shot at ground level, camera moving with the animals. two panicked bullocks galloping along a dusty forest fire track towards a village, ropes flying, dust glowing in the sunlight, the track behind them empty. Lighting: low golden backlight through dust. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c06",
+     "in": 3.6,
+     "duration_s": 4.3,
+     "type": "split panel",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Wide tracking shot at ground level, camera moving with the animals. two panicked bullocks galloping along a dusty forest fire track towards a village, ropes flying, dust glowing in the sunlight, the track behind them empty. Lighting: low golden backlight through dust. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {
+      "split": [
+       "ChukaS_c09",
+       0.5
+      ]
+     }
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "S02d",
+   "act": "act1",
+   "start": 58.9,
+   "duration_s": 9,
+   "characters": [
+    "HERO_01"
+   ],
+   "retention": [],
+   "lead_s": 0.2,
+   "voice_s": 7.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaS_c07",
+     "in": 0,
+     "duration_s": 5,
+     "type": "close-up",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Close-up, shallow depth of field, subtle camera movement. a heavy wooden plough and a torn cloth bag lying on a dusty forest path, deep claw scratches across the wood, grain and dust settling, a single sandal beside them. Lighting: golden hour light, long shadows. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c07",
+     "in": 3.8,
+     "duration_s": 4,
+     "type": "extreme macro",
+     "zoom": 1.6,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Close-up, shallow depth of field, subtle camera movement. a heavy wooden plough and a torn cloth bag lying on a dusty forest path, deep claw scratches across the wood, grain and dust settling, a single sandal beside them. Lighting: golden hour light, long shadows. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "S02e",
+   "act": "act1",
+   "start": 67.9,
+   "duration_s": 10.9,
+   "characters": [
+    "HERO_01"
+   ],
+   "retention": [
+    "humour",
+    "panel_freeze"
+   ],
+   "lead_s": 0.3,
+   "voice_s": 8.7,
+   "music_off_from": 8.9,
+   "shots": [
+    {
+     "clip": "ChukaS_c08",
+     "in": 0,
+     "duration_s": 4.7,
+     "type": "wide",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Wide shot, slow steady camera drift. a big tiger trotting down a grassy hillside with a large sack held in its jaws, the sack swaying, golden light, forest behind, the tiger looking faintly awkward and comical, alone in the frame. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: golden hour backlight. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c08",
+     "in": 3.6,
+     "duration_s": 4.2,
+     "type": "medium",
+     "zoom": 1.6,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Wide shot, slow steady camera drift. a big tiger trotting down a grassy hillside with a large sack held in its jaws, the sack swaying, golden light, forest behind, the tiger looking faintly awkward and comical, alone in the frame. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: golden hour backlight. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c08",
+     "in": 7.8,
+     "duration_s": 2,
+     "type": "panel freeze",
+     "zoom": 1.6,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Wide shot, slow steady camera drift. a big tiger trotting down a grassy hillside with a large sack held in its jaws, the sack swaying, golden light, forest behind, the tiger looking faintly awkward and comical, alone in the frame. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: golden hour backlight. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {
+      "freeze": true
+     }
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "S02f",
+   "act": "act1",
+   "start": 78.8,
+   "duration_s": 9.2,
+   "characters": [
+    "HERO_01"
+   ],
+   "retention": [
+    "fact_card"
+   ],
+   "lead_s": 0.3,
+   "voice_s": 7.7,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaS_c09",
+     "in": 0,
+     "duration_s": 5.2,
+     "type": "extreme macro",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Extreme close-up, shallow depth of field. the mouth of a snarling-calm tiger in profile, the lower right canine tooth visibly broken and short compared to the others, whiskers catching the light. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft golden side light, deep shadow behind. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c09",
+     "in": 3.9,
+     "duration_s": 4,
+     "type": "extreme macro",
+     "zoom": 1.5,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Extreme close-up, shallow depth of field. the mouth of a snarling-calm tiger in profile, the lower right canine tooth visibly broken and short compared to the others, whiskers catching the light. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft golden side light, deep shadow behind. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {},
+     "fact_card": [
+      "पहचान: टूटा हुआ दाँत",
+      "निचला दायाँ दाँत  |  स्रोत: जिम कॉर्बेट, 1954"
+     ]
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "S02g",
+   "act": "act1",
+   "start": 88.0,
+   "duration_s": 12.4,
+   "characters": [
+    "LAND_01"
+   ],
+   "retention": [
+    "mini_cliffhanger"
+   ],
+   "lead_s": 0.4,
+   "voice_s": 10.5,
+   "music_off_from": 10.2,
+   "shots": [
+    {
+     "clip": "ChukaS_c10",
+     "in": 0,
+     "duration_s": 7.8,
+     "type": "aerial",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Slow aerial push-in. a large hill village high on a ridge among terraced wheat fields with a small stone temple, clouds drifting below it, a thousand-metre drop to a river valley. Lighting: warm late-afternoon golden hour. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_c10",
+     "in": 3.2,
+     "duration_s": 4.6,
+     "type": "medium",
+     "zoom": 1.7,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Slow aerial push-in. a large hill village high on a ridge among terraced wheat fields with a small stone temple, clouds drifting below it, a thousand-metre drop to a river valley. Lighting: warm late-afternoon golden hour. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "comic": {}
+    }
+   ],
+   "accuracy": "verified (single source)"
+  },
+  {
+   "scene_id": "END",
+   "act": "card",
+   "start": 100.4,
+   "duration_s": 8,
+   "characters": [],
+   "retention": [
+    "next_question"
+   ],
+   "lead_s": 0,
+   "voice_s": 0,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 8,
+     "type": "card",
+     "card": [
+      [
+       400,
+       "थाक से कौन नहीं लौटा?",
+       150,
+       [
+        244,
+        238,
+        222
+       ]
+      ],
+      [
+       560,
+       "SAMPLE  |  ECHOES OF TIME",
+       50,
+       [
+        240,
+        176,
+        50
+       ]
+      ],
+      [
+       820,
+       "जिम कॉर्बेट की किताब पर आधारित, हमारे अपने शब्दों में",
+       44,
+       [
+        170,
+        170,
+        170
+       ]
+      ],
+      [
+       890,
+       "चित्र और आवाज़ एआई से बने हैं। कुछ दृश्य नाटकीय हैं।",
+       44,
+       [
+        170,
+        170,
+        170
+       ]
+      ]
+     ]
+    }
+   ],
+   "accuracy": "verified (single source)"
+  }
+ ]
+}
