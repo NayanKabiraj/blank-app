@@ -64,3 +64,11 @@ jobs:
       - name: Upload (private)
         if: inputs.publish
         run: python -m shorts.filmshort publish "$IN_SPEC" "$RUNNER_TEMP/short.mp4" "${IN_CHANNEL:-main}"
+      - name: Keep the built Short for review (artifact, 2 days; never committed)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: short
+          path: ${{ runner.temp }}/short.mp4
+          retention-days: 2
+          if-no-files-found: ignore
