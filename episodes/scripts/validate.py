@@ -2,7 +2,7 @@
 import json, re, sys
 from pathlib import Path
 RANGE = {"aerial": (4, 8), "wide tracking": (3, 6), "wide": (3, 8), "medium": (3, 5), "close-up": (2, 5), "extreme macro": (2.5, 5.3), "low-angle": (2, 8), "pov": (2, 8),
-         "panel freeze": (1.5, 3), "split panel": (3, 5), "high-angle": (4, 8), "card": (3, 20)}
+         "panel freeze": (1.5, 3), "split panel": (3, 5), "high-angle": (4, 8), "card": (3, 20), "impact": (1.5, 4), "comic panel": (2, 8), "group": (3, 6)}
 COL = {"cold_open": "teal and orange", "act1": "golden hour"}
 BAN = ["circle of life", "nature is brutal", "majestic creature"]
 
