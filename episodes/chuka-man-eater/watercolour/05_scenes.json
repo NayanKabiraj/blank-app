@@ -63,17 +63,17 @@
     {
      "clip": "ChukaW_w04",
      "in": 0,
-     "duration_s": 5.4
+     "duration_s": 3.9
     },
     {
-     "clip": "ChukaW_w05",
+     "clip": "ChukaW_x05",
      "in": 0,
-     "duration_s": 3.4
+     "duration_s": 4.4
     },
     {
      "clip": "ChukaW_w06",
-     "in": 3.0,
-     "duration_s": 4.6
+     "in": 0,
+     "duration_s": 5.1
     }
    ],
    "voice_from": 12.7
@@ -167,12 +167,12 @@
     {
      "clip": "ChukaW_w10",
      "in": 0,
-     "duration_s": 2.6
+     "duration_s": 2.2
     },
     {
      "clip": "ChukaW_w11",
-     "in": 0,
-     "duration_s": 4.0
+     "in": 2.0,
+     "duration_s": 4.4
     }
    ],
    "voice_from": 45.4
@@ -190,7 +190,7 @@
      "duration_s": 3.4
     },
     {
-     "clip": "ChukaW_w13",
+     "clip": "ChukaW_x13",
      "in": 0,
      "duration_s": 3.0
     },
