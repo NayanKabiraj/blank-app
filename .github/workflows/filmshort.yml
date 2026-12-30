@@ -1,0 +1,66 @@
+# Teaser Short cut from a finished film mp4 kept as the `film` artifact of a docfilm run (shorts/filmshort.py); uploaded PRIVATE, then scheduled with video-meta.yml.
+name: filmshort
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "path of the Short spec json"
+        type: string
+        required: true
+      spec_ref:
+        description: "branch that holds the spec and the film.json it names (empty = main)"
+        type: string
+        default: ""
+      source_run:
+        description: "id of the docfilm run whose `film` artifact holds the film mp4 (artifacts live 2 days)"
+        type: string
+        required: true
+      yt_channel:
+        description: "channel key (main = Echoes of Time, junglenama)"
+        type: string
+        default: "main"
+      publish:
+        description: "upload after the build"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: filmshort
+  cancel-in-progress: false
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IN_SPEC: ${{ inputs.spec }}
+      IN_REF: ${{ inputs.spec_ref }}
+      IN_RUN: ${{ inputs.source_run }}
+      IN_CHANNEL: ${{ inputs.yt_channel }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-inter
+      - run: pip install -q -r shorts/requirements.txt
+      - name: Take the film job folder from its branch (rule 7)
+        if: inputs.spec_ref != ''
+        run: |
+          git fetch -q --depth 1 origin "$IN_REF"
+          git checkout FETCH_HEAD -- "$(dirname "$IN_SPEC")"
+          git reset -q
+      - name: Fetch the film mp4 (artifact of the docfilm run)
+        run: gh run download "$IN_RUN" -n film -D "$RUNNER_TEMP/film"
+      - name: Check the Short
+        run: python -m shorts.filmshort check "$IN_SPEC"
+      - name: Build (vertical crop, captions, hook, end card)
+        run: python -m shorts.filmshort build "$IN_SPEC" "$RUNNER_TEMP/film/film.mp4" "$RUNNER_TEMP/short.mp4"
+      - name: Upload (private)
+        if: inputs.publish
+        run: python -m shorts.filmshort publish "$IN_SPEC" "$RUNNER_TEMP/short.mp4" "${IN_CHANNEL:-main}"
