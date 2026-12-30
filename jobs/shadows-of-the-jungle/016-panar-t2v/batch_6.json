@@ -1,0 +1,38 @@
+{
+ "title": "Panar T2V remake 2",
+ "kind": "t2v",
+ "ratio": "16:9",
+ "enhance": false,
+ "prompts": [
+  {
+   "name": "PanarT2V_c15",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Medium shot, gentle camera movement. a startled cook in a plain brown cotton cap with no tall hat with a ladle in his hand running across a courtyard towards the camera, firelight behind him, mouth open in surprise. Lighting: bright silver moonlight, everything clearly visible. Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c46",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Medium shot, gentle camera movement. a very short stocky man strapping a folded heavy dark coat to his back with a goat-hair cord, seen from behind in strong colour light, no other person. the guide: a very short stocky hill man about four and a half feet tall, big head with a mop of long hair, homespun clothes. Lighting: harsh white midday sun, full natural colour, warm golden-brown tones, not black and white. Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c74",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Wide shot, slow steady camera drift. a village far across a dark valley with a few anxious lamps lit in the doorways and nobody on the paths, no person in view. Lighting: a bright full moon and a clear deep-blue night sky lighting the whole scene, the landscape clearly visible in cool blue moonlight. Several bright orange lamps glow in doorways. Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c75",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Medium shot, gentle camera movement. a black terraced hillside at night split by a sudden orange muzzle flash in the dark near an oak tree, smoke curling, no animal and no person in view. Lighting: a bright full moon and a clear deep-blue night sky lighting the whole scene, the landscape clearly visible in cool blue moonlight. The orange muzzle flash lights the oak tree and the hillside. Mist drifts slowly, leaves sway a little and the figures breathe and shift gently. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c76",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. High-angle shot, slow camera descent. a dark empty terrace field edge at night with long grass bending as if something has just dropped over the edge, no person in view. Lighting: a bright full moon and a clear deep-blue night sky lighting the whole scene, the landscape clearly visible in cool blue moonlight. Wind moves the grass and branches softly, a few leaves fall and light shifts slowly. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c81",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Wide shot, slow steady camera drift. burning splinters of resin pine scattered on the dark ground flickering weakly as panicked villagers run away in different directions, motion blur, night. Lighting: a bright full moon and a clear deep-blue night sky lighting the whole scene, the landscape clearly visible in cool blue moonlight. The burning splinters glow brightly on the ground. Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements. No text, no blood, no gore.",
+   "seconds": 8
+  }
+ ]
+}

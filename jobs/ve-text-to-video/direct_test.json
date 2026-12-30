@@ -1,0 +1,17 @@
+{
+ "title": "Panar T2V direct test",
+ "kind": "t2v",
+ "ratio": "16:9",
+ "prompts": [
+  {
+   "name": "T2V_dtest1",
+   "prompt": "Photorealistic cinematic wildlife documentary footage, natural light. A tiger drinks at a quiet forest stream at dawn, mist on the water, slow steady camera. No people, no text.",
+   "seconds": 8
+  },
+  {
+   "name": "T2V_dtest2",
+   "prompt": "Photorealistic cinematic wildlife documentary footage, natural light. A pair of hill villagers' stone houses with smoke rising at dawn, mist in the valley, slow aerial push-in. No people, no text.",
+   "seconds": 8
+  }
+ ]
+}

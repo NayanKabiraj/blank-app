@@ -1,0 +1,53 @@
+{
+ "title": "Panar T2V remake 1",
+ "kind": "t2v",
+ "ratio": "16:9",
+ "prompts": [
+  {
+   "name": "PanarT2V_c01",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Slow aerial push-in. a remote Himalayan valley at dusk with a few slate-roofed stone houses and every door shut, a thin line of hearth smoke, no person and no animal in view, nothing on the walls. No animals anywhere in the frame. Lighting: dusk with the last orange light. Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c02",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Medium shot, gentle camera movement. a quiet village footpath at nightfall running between terraced fields towards a dark patch of scrub, an unlit lantern on a wall, no person in view. Lighting: deep night lit by a faint warm lantern or torch glow, with a bright warm lantern clearly lighting the path, every detail visible. Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c13",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Wide shot, slow steady camera drift. a leopard bounding across a moonlit country road with a sheet of paper flapping from its prey and vanishing into dark trees, no person in view. the Panar leopard: a big adult male leopard with a pale gold coat and dark rosettes. Lighting: very bright silver moonlight and pale blue sky, the leopard's coat and the road clearly lit for the whole shot, never dark. Mist drifts slowly, leaves sway a little and the figures breathe and shift gently. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c15",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Medium shot, gentle camera movement. a startled cook in a plain cotton cap (not a chef's hat, no tall hat) with a ladle in his hand running across a courtyard towards the camera, firelight behind him, mouth open in surprise. Lighting: bright silver moonlight, everything clearly visible. Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c22",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Medium shot, gentle camera movement. a small windowless stone room with one closed door and a thin streak of moonlight on the floor, a lamp burning low, completely empty room, no person, no figure and no animal in it, a plain stone floor. Lighting: lamplit interior glow. Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c26",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Silhouette against the light, slow camera move. a dark hill horizon with a faint pale glow behind it where the moon is about to rise, a lone house silhouette in the foreground, no person in view. Lighting: deep night lit by a faint warm lantern or torch glow, the pale glow of the rising moon lighting the hills and the house roof clearly, deep blue sky, details visible Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c27",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Wide shot, slow steady camera drift. an open yard of cultivated land under a brilliant full-looking moon with every stone and bush sharp in silver light, no person and no animal anywhere, only crops, stones and bushes. No animals anywhere in the frame. Lighting: bright silver moonlight, everything clearly visible. Mist drifts slowly, leaves sway a little and the figures breathe and shift gently. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c29",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Wide shot, slow steady camera drift. sunrise lighting the very sky where the moon rose twelve hours earlier, pink and gold over eastern hills, a quiet farmhouse below, no person and no animal anywhere, only sky and the farmhouse. No animals anywhere in the frame. Lighting: first light of dawn, soft gold. Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarT2V_c30",
+   "prompt": "Photorealistic cinematic wildlife documentary footage shot on a cinema camera, natural light, atmospheric depth, realistic anatomy and textures, authentic Kumaon Himalayan foothills. Close-up with shallow depth of field, subtle camera movement. a handful of wild raspberries on a green leaf beside a plain unmarked tin cup with no writing or pattern in early light, no person in view. Lighting: first light of dawn, soft gold. Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements. No text, no blood, no gore.",
+   "seconds": 8
+  }
+ ],
+ "enhance": false
+}

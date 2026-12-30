@@ -965,12 +965,195 @@ def probe(job: dict, storage_state: str, headless: bool = True) -> None:
             browser.close()
 
 
+def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
+    """TEXT-TO-VIDEO through the site's Text To Video card (owner, 29 Dec 2026): no image step. `prompt` (one clip, saved as <title>_sample.mp4) or `prompts` (a list of
+    {"name", "prompt", "seconds"}: several clips in one sign-in, saved as <name>_final.mp4 so the keep step can put them on videoexpress-out). Several requests may be in flight; when the
+    site says to wait the request is repeated. Logs the requests (NET lines), toasts and library state. Raises Blocked at the end (nothing is exported or published)."""
+    from playwright.sync_api import sync_playwright
+    OUT.mkdir(parents=True, exist_ok=True)
+    sel = json.loads((HERE / "selectors.json").read_text(encoding="utf-8"))
+    ratio = job.get("ratio", "16:9")
+    items = job.get("prompts") or [{"name": job["title"].replace(" ", "_") + "_sample", "prompt": job["prompt"], "seconds": job.get("seconds", 10), "sample": True}]
+    LIB = """async (n) => { const c = await (await fetch('/library/get_categories/4', {credentials: 'same-origin'})).json(); const v = c.data.find(x => x.name === 'my_ai_videos'); if (!v) return []; const r = await (await fetch('/api/library/get_media/4?categoryId=' + v.id + '&page=1&start=0&limit=' + n + '&query=&orderBy=id&orderDir=desc&filter=', {credentials: 'same-origin'})).json(); return (r.results || []).map(i => [i.id, i.isPending, i.duration, i.status]); }"""
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=headless)
+        kw = {"storage_state": storage_state} if storage_state and os.path.exists(storage_state) else {}
+        ctx = browser.new_context(viewport={"width": 1440, "height": 900}, accept_downloads=True, **kw)
+        page = ctx.new_page()
+        net: list = []
+        attach_network_log(page, net)
+        r = Runner(page, sel)
+
+        def open_dialog():
+            page.goto(START_URL, wait_until="domcontentloaded")
+            if r.present("login_page", 4000):
+                r.login()
+            r.dismiss_popups()
+            r.guard()
+            if not r.present("home_ready", 15000):
+                raise Blocked(f"the VideoExpress home page did not load as signed in. {r.shot('home')}")
+            r.click("create_with_ai")
+            page.wait_for_timeout(3000)
+            head = page.locator("xpath=//*[normalize-space(text())='Text to Video']").first          # the dialog's own heading (the card says 'Text To Video')
+            card = page.locator("xpath=//*[normalize-space(text())='Text To Video']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col') or contains(@class,'item')][1]").first
+            card.wait_for(state="visible", timeout=25000)
+            for frac in (0.7, 0.55, 0.85, 0.4):
+                for sel_close in ("button[class*='two-factor-reminder__dis']", "xpath=//*[contains(normalize-space(.),'Latest News and Updates')]//button[normalize-space()='Close']", "button:has-text('Not today')"):
+                    try:
+                        page.locator(sel_close).first.click(timeout=2000)
+                        page.wait_for_timeout(1200)
+                    except Exception:  # noqa: BLE001
+                        pass
+                bb = card.bounding_box()
+                page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] * frac)
+                try:
+                    head.wait_for(state="visible", timeout=5000)
+                    return
+                except Exception:  # noqa: BLE001
+                    log.error("T2V form not open after click at %.2f", frac)
+            r.dump("t2v_form_never_opened")
+            raise StepError("the Text To Video form did not open. " + r.shot("t2v_not_open"))
+
+        def fill_and_click(prompt: str, seconds: int) -> None:
+            try:
+                page.get_by_text("Advanced", exact=True).first.click(timeout=3000)     # the dialog opens on the Simple tab (two actors): the Advanced tab has the single prompt box
+            except Exception as e:  # noqa: BLE001
+                log.error("T2V Advanced tab click failed: %s", str(e)[:120])
+            try:
+                if ratio == "16:9":
+                    page.get_by_text("Landscape 16:9", exact=False).last.click(timeout=3000)
+            except Exception:  # noqa: BLE001
+                pass
+            ta = page.locator("textarea[placeholder*='Jack and Jill']").first
+            ta.wait_for(state="visible", timeout=8000)
+            root = ta.locator("xpath=ancestor::*[.//button[contains(normalize-space(.),'Create Video')]][1]")
+            ta.fill(prompt)
+            BOXES_JS = """() => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); return m.map((e, i) => ({i, on: e.checked, text: ((e.closest('label') || e.parentElement || {}).innerText || '').trim().slice(0, 50)})); }"""
+            SET_JS = """([i, want]) => { const m = [...document.querySelectorAll('input[type=checkbox]')].filter(e => e.offsetParent !== null || (e.closest('label') && e.closest('label').offsetParent !== null)); const e = m[i]; if (e.checked !== want) { (e.closest('label') || e).click(); } }"""
+            boxes: list = []
+            try:                                                                   # a real mouse click on the words: the options below only appear after the page's own click handler ran
+                page.get_by_text("Advanced Mode", exact=True).last.click(timeout=4000)
+                page.wait_for_timeout(1500)
+            except Exception as e:  # noqa: BLE001
+                log.error("T2V Advanced Mode click failed: %s", str(e)[:120])
+            for word, want in (("public gallery", False), ("Advanced Mode", True), ("enhance my video prompt", bool(job.get("enhance", False))), ("Manual Video Length", True)):   # Advanced Mode first: it reveals the video options
+                boxes = page.evaluate(BOXES_JS)
+                for bx in boxes:
+                    if word.lower() in (bx["text"] or "").lower():
+                        page.evaluate(SET_JS, [bx["i"], want])
+                page.wait_for_timeout(700)
+            boxes = page.evaluate(BOXES_JS)
+            page.wait_for_timeout(600)
+            page.evaluate("""(v) => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); if (r) { r.disabled = false; r.value = Math.min(v, r.max || v); r.dispatchEvent(new Event('input', {bubbles: true})); r.dispatchEvent(new Event('change', {bubbles: true})); } }""", int(seconds or 10))
+            log.error("T2V form: slider %s, boxes %s", page.evaluate("() => { const r = [...document.querySelectorAll('input[type=range]')].filter(e => e.offsetParent !== null).pop(); return r ? [r.value, r.disabled] : null; }"),
+                      json.dumps([(b['text'][:20], b['on']) for b in boxes], ensure_ascii=False))
+            r.shot("t2v_form_filled")
+            try:
+                log.error("T2V DIALOG HTML: %s", root.inner_html()[:3500])
+            except Exception:  # noqa: BLE001
+                pass
+            root.locator("button:has-text('Create Video')").first.click(timeout=5000)
+
+        def home():
+            page.goto(START_URL, wait_until="domcontentloaded")
+            if r.present("login_page", 4000):
+                r.login()
+            r.dismiss_popups()
+            r.guard()
+            if not r.present("home_ready", 25000):
+                raise Blocked(f"the VideoExpress home page did not load as signed in. {r.shot('home')}")
+
+        try:
+            ids: list[int] = []
+            CSRF.pop("t", None)                                                     # the page's token is only known after one of its own /ai/api calls: the first clip goes through the dialog, the rest are sent directly (captured call, 29 Dec 2026)
+            for k, it in enumerate(items, 1):
+                top = None
+                for attempt in range(1, 13):
+                    if job.get("direct", True) and CSRF.get("t"):
+                        if top is None:
+                            top = max([b[0] for b in page.evaluate(LIB, 8)] + ([max(ids)] if ids else []) + [0])
+                        try:
+                            r.post("/ai/api/generate_text2video_dialog", {"_csrf_token": CSRF["t"], "prompt": it["prompt"], "aspect": ratio, "isShared": "0", "generatorName": "video_from_text",
+                                                                           "mode": "advanced", "videoLength": str(int(it.get("seconds") or 10)), "enhanceVideoPrompt": "1" if job.get("enhance", False) else "0"})
+                        except StepError as e:
+                            log.error("T2V direct call %d refused (try %d): %s", k, attempt, str(e)[:200])
+                            if "csrf" in str(e).lower():
+                                CSRF.pop("t", None)                                 # the token is stale: this clip goes through the dialog again, which brings a fresh one
+                                continue
+                            page.wait_for_timeout(30000)                            # the site is busy with earlier videos (or a hiccup): wait and ask again
+                            continue
+                        new = []
+                        for _ in range(6):
+                            page.wait_for_timeout(2500)
+                            new = [i for i in page.evaluate(LIB, 8) if i[0] > top]
+                            if new:
+                                break
+                        toasts = []
+                    else:
+                        for reopen in range(1, 5):                                  # the home page sometimes loads slowly: open the dialog again (up to 4 times)
+                            try:
+                                open_dialog()
+                                break
+                            except (StepError, Blocked):
+                                raise
+                            except Exception as e:  # noqa: BLE001
+                                log.error("T2V open dialog failed (try %d): %s", reopen, str(e)[:160])
+                                page.wait_for_timeout(8000)
+                        else:
+                            raise StepError("the Text To Video dialog did not open after 4 tries. " + r.shot("t2v_open_failed"))
+                        if top is None:
+                            top = max([b[0] for b in page.evaluate(LIB, 8)] + ([max(ids)] if ids else []) + [0])
+                        fill_and_click(it["prompt"], it.get("seconds", 10))
+                        page.wait_for_timeout(9000)
+                        new = [i for i in page.evaluate(LIB, 8) if i[0] > top]
+                        toasts = []
+                    log.error("T2V submit %d/%d try %d: new ids %s", k, len(items), attempt, json.dumps([n[0] for n in new]))
+                    if new:
+                        ids.append(min(n[0] for n in new))
+                        it["id"] = ids[-1]
+                        break
+                    page.wait_for_timeout(20000)
+                else:
+                    raise StepError(f"T2V clip {k}: the site did not accept the request after 12 tries. " + r.shot("t2v_refused"))
+            end = time.time() + int(job.get("wait_minutes", 14 + 3 * len(items))) * 60
+            saved = 0
+            while time.time() < end and saved < len(items):
+                lib = {i[0]: i for i in page.evaluate(LIB, max(8, len(items) + 4))}
+                for it in items:
+                    if it.get("done") or it.get("id") not in lib:
+                        continue
+                    row = lib[it["id"]]
+                    if not row[1] and row[2]:
+                        resp = page.context.request.get(f"https://app.videoexpress.ai/library/download/{it['id']}", max_redirects=3)
+                        dest = OUT / (it["name"] + ("" if it.get("sample") else "_final") + ".mp4")
+                        dest.write_bytes(resp.body())
+                        it["done"] = True
+                        saved += 1
+                        log.error("T2V SAVED %s: library id %s, %.1f s, %d bytes", dest.name, it["id"], row[2] / 1000, dest.stat().st_size)
+                log.error("T2V waiting: %d of %d saved", saved, len(items))
+                if saved < len(items):
+                    time.sleep(20)
+            if saved < len(items):
+                raise StepError(f"T2V: only {saved} of {len(items)} clips finished in time. " + r.shot("t2v_timeout"))
+            raise Blocked(f"text-to-video: {saved} clip(s) saved ({'artifact videoexpress-output only' if items[0].get('sample') else 'named *_final.mp4'}); nothing is exported or published")
+        finally:
+            r.shot("final")
+            try:
+                (OUT / "network.json").write_text(json.dumps(net, ensure_ascii=False, indent=1))
+            except Exception:  # noqa: BLE001
+                pass
+            ctx.close()
+            browser.close()
+
+
 def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
     from playwright.sync_api import sync_playwright          # imported here so validation works without Playwright
     OUT.mkdir(parents=True, exist_ok=True)
     if job.get("kind") == "probe":
         probe(job, storage_state, headless)
         raise Blocked("probe finished (read-only): read the PROBE lines in the log")
+    if job.get("kind") == "t2v":
+        return t2v_probe(job, storage_state, headless)
     scenes = list(job["scenes"]) + ([outro_scene(job)] if job.get("outro", True) else [])
     scenes = [dict(sc) for sc in scenes]
     voice = job.get("voice", "own")

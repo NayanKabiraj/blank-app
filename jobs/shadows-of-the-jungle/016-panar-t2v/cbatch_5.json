@@ -1,0 +1,28 @@
+{
+ "title": "Panar comic remake 1",
+ "kind": "t2v",
+ "ratio": "16:9",
+ "enhance": false,
+ "prompts": [
+  {
+   "name": "PanarCmx_c09",
+   "prompt": "Animated graphic-novel comic-book scene: bold black ink outlines, hand-painted colours with halftone shading, dramatic illustrated panel composition, illustrated Kumaon Himalayan foothills, clearly a drawn comic, not photographic. Wide shot, slow steady camera drift. a full moon rising over pine hills above a lonely road, a small stone building with scribbles on its walls and torn paper blowing in the yard, no person in view. Colour and lighting: bright silver moonlight, everything clearly visible. Light drifts across the scene, dust or mist floats in the air and the subject makes tiny natural movements. Exactly ONE single leopard (only one animal, no second cat) sits in the moonlight on the road ahead, looking toward the small stone building. Leopard: the Panar leopard: a big adult male leopard with a pale gold coat and dark rosettes (the same animal in every shot). No person in the frame with the leopard. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarCmx_c46",
+   "prompt": "Animated graphic-novel comic-book scene: bold black ink outlines, hand-painted colours with halftone shading, dramatic illustrated panel composition, illustrated Kumaon Himalayan foothills, clearly a drawn comic, not photographic. Medium shot, gentle camera movement. a very short stocky man strapping a folded heavy dark coat to his back with a goat-hair cord, seen from behind in strong colour light, no other person. the guide: a very short stocky hill man about four and a half feet tall, big head with a mop of long hair, homespun clothes. Colour and lighting: harsh white midday sun, full natural colour, warm golden-brown tones, not black and white. Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly. The coat is a plain clean dark brown wool coat with no red, no stains and no patches. No text, no blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarCmx_c59",
+   "prompt": "Hand-drawn animated graphic-novel comic-book scene: bold black ink outlines, hand-painted colours with halftone shading, dramatic illustrated panel composition, illustrated Kumaon Himalayan foothills, clearly a drawn comic, not photographic. Medium shot, gentle camera movement. a bright clear morning after rain with every leaf and blade of grass sparkling with drops over a green valley, no person in view. Colour and lighting: quiet clear morning light. Wind moves the grass and branches softly, a few leaves fall and light shifts slowly. A leopard walks through the dewy grass in the morning light, alone in the frame. Leopard: the Panar leopard: a big adult male leopard with a pale gold coat and dark rosettes (the same animal in every shot). No person in the frame with the leopard. No text, no blood, no gore. Every frame is a drawn comic illustration with ink outlines from the very first frame, never photographic.",
+   "seconds": 8
+  },
+  {
+   "name": "PanarCmx_c73",
+   "prompt": "Animated graphic-novel comic-book scene: bold black ink outlines, hand-painted colours with halftone shading, dramatic illustrated panel composition, illustrated Kumaon Himalayan foothills, clearly a drawn comic, not photographic. Silhouette against the light, slow camera move. a pitch-dark terraced hillside with a single faint pale shape of a goat and the black outline of a leaning oak against a starless sky, no person in view. Colour and lighting: bright full moon and a deep-blue sky lighting the terraced hillside so the oak tree and the leopard shape are clearly visible, never black. deep night lit by a faint warm lantern or torch glow, subjects clearly visible. Branches sway, a bird crosses the far sky and the subject blinks and breathes slowly. No text, no blood, no gore.",
+   "seconds": 8
+  }
+ ]
+}
