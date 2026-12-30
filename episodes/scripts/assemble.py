@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from comic import comic
 HI, HL = str(ROOT / "assets/fonts/Khand-Devanagari-Bold.ttf"), str(ROOT / "assets/fonts/Khand-Latin-Bold.ttf")
 GRADE = {"cold_open": "eq=contrast=1.08:saturation=1.08,colorbalance=rs=-0.04:bs=0.06:rh=0.06:bh=-0.05",
-         "act1": "eq=contrast=1.04:saturation=1.06,colorbalance=rm=0.04:bm=-0.04:rh=0.03", "card": "null"}
+         "act1": "eq=contrast=1.04:saturation=1.06,colorbalance=rm=0.04:bm=-0.04:rh=0.03", "noir": "eq=contrast=1.06:saturation=0.92", "card": "null"}
 
 
 def ff(*a):
@@ -104,7 +104,7 @@ def main(scenes, clips, voice, out):
     V = pcm(voice, tmp); V *= 10 ** (-20 / 20) / rms(V)
     for sc, t0 in marks:
         if sc.get("voice_s"):
-            a = int((t0 + sc["lead_s"]) * SR); x = V[int(pos * SR):int((pos + sc["voice_s"]) * SR)]; pos += sc["voice_s"]
+            a = int((t0 + sc["lead_s"]) * SR); x = V[int(sc.get("voice_from", pos) * SR):int((sc.get("voice_from", pos) + sc["voice_s"]) * SR)]; pos = sc.get("voice_from", pos) + sc["voice_s"]
             k = 240; x = x.copy(); x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]
             vo[a:a + len(x)] += x[:N - a]; spans.append((a / SR, a / SR + sc["voice_s"])); env[max(0, a - SR // 4):a + len(x)] = 10 ** (-12 / 20)
         if sc.get("music_off_from") is not None:
