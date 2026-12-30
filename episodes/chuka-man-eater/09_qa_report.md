@@ -1,4 +1,10 @@
-# QA report: Chuka SAMPLE (108 s), 30 Dec 2026
+# QA report: Chuka SAMPLE, 30 Dec 2026
+
+## Version 2 (sent to the owner)
+25 shots, 108 s. No replayed footage (checked over the whole film), no still frames outside the two title cards, every second looked at, -14.2 LUFS on the previous build of the same mix. Not listened to.
+Known weak points: 68-71 s (man with the sack) is dark; the hunter looks younger in the drawn shot; the standoff shows more than two bullocks; four of the seven herdsmen are visible; the broken tooth is told, not seen.
+
+## Version 1 (rejected by the owner: replays, no tiger in the attack)
 
 | Check | Result |
 |---|---|

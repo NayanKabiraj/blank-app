@@ -11,6 +11,7 @@ Each correction the owner gives is written here the same day and applies to ever
 6. **One colour mood per act**, no cold shot inside a warm scene (30 Dec).
 7. **The right place and things** (30 Dec): Kumaoni houses (whitewashed stone and mud, slate roofs, carved wooden doors), Indian tools, clothes and faces, and one fixed description per person and animal, word for word in every prompt.
 8. **Night scenes must be readable** (30 Dec): ask for moonlight or lamps; remake a near-black clip.
+   Follow objects and people from shot to shot too: animals that ran away must not be back in the next shot (found while remaking the Chuka sample).
 
 ## Making the clips
 9. **VideoExpress Text To Video**, 8 s, Manual Video Length on, **enhance OFF** (29 and 30 Dec). Use the site's own network call, not the screen, after the first clip.
