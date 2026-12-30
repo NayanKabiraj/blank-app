@@ -12,6 +12,7 @@ Each correction the owner gives is written here the same day and applies to ever
 7. **The right place and things** (30 Dec): Kumaoni houses (whitewashed stone and mud, slate roofs, carved wooden doors), Indian tools, clothes and faces, and one fixed description per person and animal, word for word in every prompt.
 8. **Night scenes must be readable** (30 Dec): ask for moonlight or lamps; remake a near-black clip.
    Follow objects and people from shot to shot too: animals that ran away must not be back in the next shot (found while remaking the Chuka sample).
+8a. **One look per film** (30 Dec: "why are some scenes photorealistic and some comic"). Never mix photo and drawn shots. The style sentence is the same in every prompt and names one look only, never "photorealistic" together with "comic"; a clip that comes out in another look is remade. The owner asked for a **dark noir comic** sample (black ink, blue-black shadows, pale moonlight, amber eyes); its style sentence is in `episodes/chuka-man-eater/noir/clips_job.json`.
 
 ## Making the clips
 9. **VideoExpress Text To Video**, 8 s, Manual Video Length on, **enhance OFF** (29 and 30 Dec). Use the site's own network call, not the screen, after the first clip.
