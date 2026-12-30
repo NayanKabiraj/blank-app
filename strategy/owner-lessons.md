@@ -28,6 +28,8 @@ Each correction the owner gives is written here the same day and applies to ever
 15. **One continuous story** with links between scenes, in our own Hindi words, 10 to 15 minutes, never cut to fit (27 Dec).
 16. **His production document** (`strategy/wildlife-production-system.md`, 30 Dec): a question in the first 30 seconds, acts, cliffhangers, silence before a reveal, a quality check.
 
+16a. **Richer narration, and a reviewer** (30 Dec: "a bit more illustrative and longer, also add a narration reviewer"). Paint the place in a few words (light, wind, smoke, dust), then the event. Every script passes `episodes/scripts/narration_review.py text` before it is recorded and `... voice` on the recording (it listens with a speech recogniser and compares the words with the script); nothing is built while it says FIX. Each line is read against its book page and the note is kept in `narration.json`. The opening question ends inside 45 s and a quarter of the film has no voice.
+
 ## Publishing
 17. **18:00 IST every day**, one long film and one Short on each channel (30 Dec). This replaces "private until released" (28 Dec) for films that passed every check.
 18. **Two teaser Shorts for every long film** (30 Dec). Check that each new Short is really private or scheduled: `echoshort.yml` uploads went public at once.
