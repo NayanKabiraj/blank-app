@@ -1,0 +1,25 @@
+name: Documentary studio validate
+
+# Free checks only: validates the 86 skills and the studio scripts. Nothing here generates paid media or publishes.
+on:
+  pull_request:
+    paths: ["documentary-studio/**", ".claude/skills/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml pytest
+      - name: Skills are up to date and valid
+        run: |
+          python3 documentary-studio/automation/scripts/generate_skills.py --check
+          python3 documentary-studio/automation/scripts/validate_skills.py
+      - run: python3 -m pytest tests/test_docstudio.py -q

@@ -1,0 +1,23 @@
+# Production settings of the documentary studio. Owner choices of 20 Dec 2026 are recorded here.
+project:
+  languages: [hi, en]
+  default_language: hi
+  tiers_minutes: [10, 15, 20, 30, 45, 60]     # the 8-10 minute tier is "10"
+  aspect_ratio: "16:9"
+  channel: "Echoes of Time"
+approvals:                                    # nothing paid, exported or published without an explicit yes in approval.json
+  paid_generation: required
+  final_export: required
+  publishing: required
+quality_gates:
+  research: {min_sources: 8, min_publishers: 3, min_claims: 25, min_chronology: 12, min_uncertainties: 4, min_voices: 2}
+  script: {max_line_seconds: 11, max_shot_share: 0.34, min_hook_seconds: 30}
+  visuals: {image_prompt_words: [120, 220], video_prompt_min_words: 90, locked_camera: true}
+  audio: {music_volume_max: 0.06, clip_volume_max: 0.1, ambience_volume_max: 0.1}
+  final: {runtime_tolerance: 0.05, freeze_gate: true}
+rules:
+  invent_facts: never
+  quotations: paraphrase_only
+  reconstructions: label_as_reconstruction
+  gore: never
+  camera: locked

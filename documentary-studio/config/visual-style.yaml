@@ -1,0 +1,11 @@
+# Visual style bibles. The camera is always locked: no zoom, no pan, no tilt; only things inside the frame move.
+history:
+  look: "Cinematic 2D stickman animation, simple black stickman figures with round heads, detailed historical backgrounds, dramatic golden light, atmospheric depth."
+  guide_figure: "a black stickman with a round head wearing a red cloak and a bronze crested helmet"
+  kinds: [war, siege, map, city, court, portrait, artifact, sea, march]
+  maps: "painted parchment, no writing; place names are added as labels in the cut"
+wildlife:
+  look: "Photorealistic cinematic wildlife documentary footage, natural light, Kumaon sal forest and foothills."
+  kinds: [forest, tiger, tiger-close, village, hunter, river, night, track, artifact]
+  rules: ["one fixed animal identity sentence per episode, labelled a reconstruction", "hunters only from behind", "no gore"]
+negatives: "No text, letters or numbers anywhere in the picture. No gore. No modern objects."

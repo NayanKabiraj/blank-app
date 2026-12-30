@@ -1,0 +1,24 @@
+# Integration interfaces. Status is what this repository has actually used; nothing here is a claim that a service is connected right now.
+videoexpress:
+  use: "scene-wise image-to-video clips"
+  entry: ".github/workflows/videoexpress.yml (inputs: job_files, dry_run, publish)"
+  limits: ["one run at a time per account (concurrency error otherwise)", "the output branch keeps only the last run's files"]
+  status: used_in_production
+voice:
+  provider: videosly
+  entry: "mcp tool videosly_generate_video (composition, look)"
+  voices: {hi: hin-arjun-male}
+  interface_if_unavailable: "write compositions to <project>/audio/comp*.json and stop at BLOCKED"
+music_and_sound:
+  provider: videosly_catalog
+  history_track: {id: quiet-dawn, volume: 0.06}
+  wildlife_track: {id: hollow-corridor, volume: 0.06}
+image_provider:
+  provider: videoexpress
+  interface_if_other: "implement the same prompt JSON contract (image_prompt, video_prompt, seconds) in scene-template.json"
+editing:
+  entry: ".github/workflows/docfilm.yml (inputs: film, film_ref, yt_channel, publish)"
+seo:
+  entry: ".github/workflows/seo-research.yml"
+publishing:
+  policy: "manual approval only for studio projects; publish=false until approval.json says yes"
