@@ -41,8 +41,15 @@ def frame(rgb, lo, hi, g):
     return (out * (1 - am) + np.array([236, 158, 38], np.float32) * (.45 + .55 * v[..., None]) * am).clip(0, 255).astype(np.uint8)
 
 
+HUSH = {"ChukaN_d09": (.53, .67, .055, .11)}       # a stray small animal on the path: that spot is sunk into shadow (centre x, y, half width, half height)
+
+
 def clip(a):
     src, dst = a
+    hush = None
+    if src.stem in HUSH:
+        cx, cy, rx, ry = HUSH[src.stem]; yy, xx = np.mgrid[0:H, 0:W]
+        hush = np.clip(1.7 - np.sqrt(((xx / W - cx) / rx) ** 2 + ((yy / H - cy) / ry) ** 2), 0, 1).astype(np.float32)[..., None]
     rd = lambda *x: subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), *x, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
     s = np.frombuffer(rd("-vf", "fps=2,scale=320:180"), np.uint8).reshape(-1, 180, 320, 3).astype(np.float32) @ np.array([.3, .59, .11], np.float32)
     s = s[2:] if len(s) > 4 else s
@@ -52,7 +59,10 @@ def clip(a):
     q = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "24", "-i", "-", "-i", str(src), "-map", "0:v", "-map", "1:a?", "-vf", "scale=1920:1080:flags=lanczos",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "copy", str(dst)], stdin=subprocess.PIPE)
     while len(b := p.stdout.read(W * H * 3)) == W * H * 3:
-        q.stdin.write(frame(np.frombuffer(b, np.uint8).reshape(H, W, 3), lo, hi, g).tobytes())
+        im = np.frombuffer(b, np.uint8).reshape(H, W, 3)
+        if hush is not None:
+            im = (im * (1 - hush) + np.array([1, 9, 12], np.float32) * hush).astype(np.uint8)
+        q.stdin.write(frame(im, lo, hi, g).tobytes())
     q.stdin.close(); q.wait(); return dst.name
 
 
