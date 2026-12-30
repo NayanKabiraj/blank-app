@@ -44,6 +44,9 @@ def frame(rgb, lo, hi, g):
 HUSH = {"ChukaN_d09": (.53, .67, .055, .11)}       # a stray small animal on the path: that spot is sunk into shadow (centre x, y, half width, half height)
 
 
+LIFT = {"ChukaN_d04": (92, .82)}       # white level and gamma by hand: the hunter must be readable although the tiger below is much brighter
+
+
 def clip(a):
     src, dst = a
     hush = None
@@ -55,6 +58,8 @@ def clip(a):
     s = s[2:] if len(s) > 4 else s
     lo, hi = np.percentile(s, 4), max(np.percentile(s, 99.3), 40)        # one level per clip, so brightness never pumps
     m = np.clip((np.percentile(s, 80) - lo) / (hi - lo), .05, .9); g = float(np.clip(np.log(.42) / np.log(m), .55, 1.15))
+    if src.stem in LIFT:
+        hi, g = LIFT[src.stem]
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(src), "-vf", f"scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     q = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "24", "-i", "-", "-i", str(src), "-map", "0:v", "-map", "1:a?", "-vf", "scale=1920:1080:flags=lanczos",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "copy", str(dst)], stdin=subprocess.PIPE)
