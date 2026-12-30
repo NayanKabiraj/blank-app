@@ -1,0 +1,62 @@
+"""Ink pass for the dark noir comic look: every clip gets the same few tones (ink black, blue-teal, pale moon cream), ink lines, and amber only where the clip has a light or an eye.
+
+    python3 episodes/scripts/noir.py IN_DIR OUT_DIR name [name ...]      (names without .mp4; the clip's own sound is kept)
+"""
+import subprocess, sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageFilter
+
+W, H = 1280, 720
+STOPS = np.array([0, .16, .34, .56, .78, 1.0])
+COL = np.array([(5, 7, 11), (9, 22, 31), (20, 56, 70), (62, 104, 112), (176, 178, 152), (240, 230, 196)], np.float32)
+
+
+def lut():
+    """256 tones: flat steps with short soft edges, so the tone borders do not flicker."""
+    x = np.arange(256) / 255; n = 5; y = x * n; f = y - np.floor(y)
+    q = (np.floor(y) + np.clip((f - .5) / .34 + .5, 0, 1)) / n
+    x = .72 * q + .28 * x
+    return np.stack([np.interp(x, STOPS, COL[:, c]) for c in range(3)], 1).astype(np.float32)
+
+
+LUT = lut()
+
+
+def blur(a, r):
+    return np.asarray(Image.fromarray(a).filter(ImageFilter.GaussianBlur(r)), np.float32)
+
+
+def frame(rgb, lo, hi, g):
+    f = rgb.astype(np.float32); L = f @ np.array([.3, .59, .11], np.float32)
+    v = np.clip((L - lo) / (hi - lo), 0, 1) ** g; v8 = (v * 255).astype(np.uint8)
+    out = LUT[blur(v8, 1.1).astype(np.uint8)]
+    ink = np.clip((blur(v8, 2.4) - blur(v8, .8) - 5) / 12, 0, 1)[..., None]
+    out = out * (1 - .92 * ink)
+    r, gg, b = f[..., 0], f[..., 1], f[..., 2]; mx = np.maximum(f.max(2), 1)
+    am = np.clip((r - b) / mx * 2.4 - 1.15, 0, 1) * np.clip((gg - .28 * r) / mx * 5, 0, 1) * np.clip((mx / hi) * 1.8 - .75, 0, 1)
+    am = (blur((am * 255).astype(np.uint8), 1.0) / 255)[..., None]
+    return (out * (1 - am) + np.array([236, 158, 38], np.float32) * (.45 + .55 * v[..., None]) * am).clip(0, 255).astype(np.uint8)
+
+
+def clip(a):
+    src, dst = a
+    rd = lambda *x: subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), *x, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+    s = np.frombuffer(rd("-vf", "fps=2,scale=320:180"), np.uint8).reshape(-1, 180, 320, 3).astype(np.float32) @ np.array([.3, .59, .11], np.float32)
+    s = s[2:] if len(s) > 4 else s
+    lo, hi = np.percentile(s, 4), max(np.percentile(s, 99.3), 40)        # one level per clip, so brightness never pumps
+    m = np.clip((np.percentile(s, 80) - lo) / (hi - lo), .05, .9); g = float(np.clip(np.log(.42) / np.log(m), .55, 1.15))
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(src), "-vf", f"scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    q = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "24", "-i", "-", "-i", str(src), "-map", "0:v", "-map", "1:a?", "-vf", "scale=1920:1080:flags=lanczos",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "copy", str(dst)], stdin=subprocess.PIPE)
+    while len(b := p.stdout.read(W * H * 3)) == W * H * 3:
+        q.stdin.write(frame(np.frombuffer(b, np.uint8).reshape(H, W, 3), lo, hi, g).tobytes())
+    q.stdin.close(); q.wait(); return dst.name
+
+
+if __name__ == "__main__":
+    a, b = Path(sys.argv[1]), Path(sys.argv[2]); b.mkdir(parents=True, exist_ok=True)
+    with ProcessPoolExecutor(4) as ex:
+        print(*ex.map(clip, [(a / f"{n}.mp4", b / f"{n}.mp4") for n in sys.argv[3:]]))
