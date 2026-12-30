@@ -266,7 +266,7 @@
     {
      "clip": "ChukaS_a02",
      "in": 0,
-     "duration_s": 3.4,
+     "duration_s": 3.8,
      "type": "wide",
      "zoom": 1,
      "zx": 0.5,
@@ -277,7 +277,7 @@
     {
      "clip": "ChukaS_c06",
      "in": 1.2,
-     "duration_s": 3.0,
+     "duration_s": 2.6,
      "type": "wide tracking",
      "zoom": 1,
      "zx": 0.5,
@@ -304,14 +304,14 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "ChukaS_a02",
-     "in": 3.6,
+     "clip": "ChukaS_n06",
+     "in": 3.3,
      "duration_s": 2.0,
-     "type": "impact",
+     "type": "low-angle",
      "zoom": 1,
      "zx": 0.5,
      "zy": 0.5,
-     "image_prompt": "Wide shot from the side, tense standoff. On a dusty forest path a farmer stands with arms spread and a stick raised, shouting, shielding two brown bullocks behind him, a long wooden plough across his shoulders; ten metres in front of him a tiger crouches low, ears flat, snarling, ready to spring. The farmer: a lean Kumaoni hill farmer of about forty, brown skin, short black moustache, off-white cotton turban, faded brown wool waistcoat over a cream kurta (the same man in every shot). the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: low golden sun, long soft shadows, dust in the air. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No blood, no gore, no wounds.",
+     "image_prompt": "Low-angle shot at ground level, camera still. A tiger steps out of tall grass onto an empty dusty forest path and stops in the middle, head low, staring ahead. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: low golden sun, long soft shadows. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
      "comic": {}
     },
     {
@@ -462,14 +462,25 @@
      "comic": {}
     },
     {
-     "clip": "ChukaS_r10",
+     "clip": "ChukaS_s10",
      "in": 0,
-     "duration_s": 7.8,
+     "duration_s": 4.6,
+     "type": "medium",
+     "zoom": 1,
+     "zx": 0.5,
+     "zy": 0.5,
+     "image_prompt": "Medium shot, slow sideways drift. Four Indian village men, human faces clearly visible, sit on the ground leaning back against a wide tree trunk, fast asleep, heads tilted, mouths slightly open, cream turbans, brown waistcoats, long cream shirts, bare feet stretched out, wooden staffs across their laps, sunny green meadow behind. Lighting: bright warm afternoon sun, faces clearly lit. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No animals. No blood, no gore.",
+     "comic": {}
+    },
+    {
+     "clip": "ChukaS_n10",
+     "in": 0,
+     "duration_s": 3.2,
      "type": "wide",
      "zoom": 1,
      "zx": 0.5,
      "zy": 0.5,
-     "image_prompt": "Medium-wide shot, slow sideways drift. In the foreground five Kumaoni herdsmen lie fast asleep side by side on wool blankets in the shade of a big tree, white and cream turbans pulled over their eyes, wooden staffs beside them, chests rising slowly; far behind them on the sunny grass a few brown cows walk away towards a dark forest. Lighting: low golden sun, long soft shadows. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No blood, no gore.",
+     "image_prompt": "Wide shot, slow sideways drift. Seven Kumaoni herdsmen in turbans and wool shawls sleep in the shade of a big tree on an open grassy hillside at midday, their brown cows grazing and drifting slowly towards a dark forest edge. Lighting: bright warm afternoon sun. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No wild animal in the frame. No blood, no gore.",
      "comic": {}
     }
    ],
