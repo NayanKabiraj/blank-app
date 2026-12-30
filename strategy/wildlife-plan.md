@@ -25,8 +25,8 @@ The owner created a second YouTube channel, **jungleNama** (channel key `junglen
 | 20-26 Dec | Champawat, Chowgarh, Mohan, Thak, Kanda, Bachelor of Powalgarh | Book One | made |
 | 27 Dec | The Pipal Pani Tiger | Book One, p. 167 | made (old film live; v2 built, private `AdOo5nzklr8`, owner decides) |
 | 29 Dec | The Temple Tiger | Book Two, pp. 229-262 | made: SD1K0iSOgzg (uploaded PRIVATE on 28 Dec by owner request, not scheduled; teaser Shorts and Facebook posts not made; branch docs/2026-12-27-temple-tiger) |
-| 30 Dec | The Muktesar Man-Eater | Book Two, pp. 263-284 | made: Echoes of Time tFSxnithN_I (uploaded PRIVATE 28 Dec, not scheduled; branch docs/2026-12-28-muktesar). jungleNama comic twin: not made yet |
-| 31 Dec | The Panar Man-Eater | Book Two, pp. 285-304 | planned |
+| 30 Dec | The Muktesar Man-Eater | Book Two, pp. 263-284 | made: Echoes of Time tFSxnithN_I (uploaded PRIVATE 28 Dec, not scheduled; branch docs/2026-12-28-muktesar). jungleNama comic twin ZDXsu6mjeuA (private, 29 Dec; branch docs/2026-12-29-muktesar-comic) |
+| 31 Dec | The Panar Man-Eater | Book Two, pp. 285-304 | made (30 Dec, text-to-video clips): Echoes of Time aBkwcxgosLo (PRIVATE; has the music and slow motion, kept as is by the owner's choice; branch docs/2026-12-30-panar-t2v). jungleNama comic twin fE7bygCe4s0 (PRIVATE; no music, no slow motion, leopard in 25 of 86 clips; branch docs/2026-12-30-panar-comic) |
 | 1 Jan | The Chuka Man-Eater | Book Two, pp. 305-330 | planned |
 | 2 Jan | The Talla Des Man-Eater | Book Two, pp. 331-389 (check the length; split in two if needed) | planned |
 | 3 Jan | Rudraprayag leopard, part 1: The Pilgrim Road, Terror, Arrival, Investigation, The First and Second Kill | Book Three, pp. 394-432 | planned |
