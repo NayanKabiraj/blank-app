@@ -1,0 +1,5 @@
+provider: videosly
+voice: hin-arjun-male      # Arjun (owner, 30 Dec 2026)
+language: hi
+person: present tense, warm, close, curious
+pace_map: {slow: 0.94, normal: 1.0, fast: 1.05}

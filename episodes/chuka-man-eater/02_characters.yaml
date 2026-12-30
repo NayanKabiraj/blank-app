@@ -1,0 +1,26 @@
+- id: HERO_01
+  name: "चूका का बाघ"
+  species: Panthera tigris tigris
+  role: hero          # central animal; dangerous, never a villain
+  look: {marks: "broken lower right canine, thick neck ruff", size: "very large male", colours: "deep orange, bold black stripes"}
+  personality: [patient, careful, silent]
+  want: "food without risk"
+  need: "a quiet place to eat"
+  arc: "thief of ploughs and sugar → feared man-eater → asleep under the wrong tree"
+  signature_behaviour: "carries a kill far to one chosen hollow"
+  seed_prompt: "the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot)"
+- id: RIVAL_01
+  name: "कॉर्बेट"
+  species: human
+  role: rival
+  look: {marks: "battered felt hat", size: "lean", colours: "khaki"}
+  seed_prompt: "Jim Corbett: a lean fit man with a weathered tanned face, khaki shirt and trousers, a battered wide-brim felt hat"
+- id: ALLY_01
+  name: "बाघिन और दो शावक"
+  species: Panthera tigris tigris
+  role: ally          # the midpoint: a mother teaching
+  seed_prompt: "a slim adult Bengal tigress followed by two small cubs"
+- id: LAND_01
+  name: "लधिया घाटी"
+  role: the_land
+  seed_prompt: "the Ladhya and Sarda valleys, sal forest, boulder ravines, terraced hill villages"
