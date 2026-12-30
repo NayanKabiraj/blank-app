@@ -99,7 +99,13 @@ def voice(nar, mp4, dur):
     py = os.environ.get("ASR_PY")
     if not py: return fix + ["spoken words NOT checked (set ASR_PY)"], warn
     (tmp / "asr.py").write_text(ASR)
-    heard = json.loads(subprocess.run([py, str(tmp / "asr.py"), os.environ.get("ASR_MODEL", "small"), *files], capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1])
+    listen = lambda model, fs: json.loads(subprocess.run([py, str(tmp / "asr.py"), model, *fs], capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1])
+    like = lambda l, h: difflib.SequenceMatcher(None, "".join(norm(l["text"])), "".join(norm(h)), autojunk=False).ratio()
+    loop = lambda h: any(a == b == c for a, b, c in zip(norm(h), norm(h)[1:], norm(h)[2:]))
+    heard = listen("small", files); again = [i for i, h in enumerate(heard) if loop(h) or like(L[i], h) < .82]        # the small model sometimes loops: a stronger one hears those lines again
+    for i, h in zip(again, listen("medium", [files[i] for i in again]) if again else []):
+        print(f"{L[i]['id']} heard a second time by the stronger recogniser")
+        if like(L[i], h) > like(L[i], heard[i]) or loop(heard[i]): heard[i] = h
     for l, h in zip(L, heard):
         s, q = norm(l["text"]), norm(h); r = difflib.SequenceMatcher(None, "".join(s), "".join(q), autojunk=False).ratio()
         odd = [f"{' '.join(s[i:j])} → {' '.join(q[k:m2]) or '(not heard)'}" for op, i, j, k, m2 in difflib.SequenceMatcher(None, s, q, autojunk=False).get_opcodes() if op != "equal" and difflib.SequenceMatcher(None, "".join(s[i:j]), "".join(q[k:m2])).ratio() < .5]
