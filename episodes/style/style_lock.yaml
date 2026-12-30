@@ -1,0 +1,20 @@
+style_suffix: >
+  cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines,
+  dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade,
+  35mm film grain, shallow depth of field, 16:9, no text, no watermark
+negative_prompt: >
+  extra limbs, deformed anatomy, human features on animals, cartoon eyes, text, letters, logo,
+  watermark, blurry, low detail, gore, blood
+act_colours:
+  cold_open: "high-contrast teal and orange"
+  act1: "warm golden hour"
+  act2: "neutral, harsh midday light"
+  midpoint: "cool blue-green"
+  act3: "desaturated, stormy"
+  climax: "deep amber and red, or moonlit silver"
+  ending: "soft dawn pastels"
+comic_layer_rules:
+  panel_freeze: {min_s: 1.5, max_s: 3, max_per_film: 8, border_px: 14}
+  split_panel: {max_per_film: 4}
+  caption_box: "mode B only"
+  sound_words: {max_per_film: 3}
