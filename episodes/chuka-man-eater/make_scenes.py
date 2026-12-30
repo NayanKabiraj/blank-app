@@ -19,7 +19,7 @@ S = [
  ("TITLE", "card", [], 0, 0, None, [card(3.5, (480, "चूका का आदमख़ोर", 170, W), (640, "SHADOWS OF THE JUNGLE", 54, Y))], ["title"]),
  ("S02a", "act1", ["LAND_01"], .8, 5.6, None, [sh("c04", 0, 7.4, "aerial")], ["change_of_scale"]),
  ("S02b", "act1", ["LAND_01"], .2, 8.8, None, [sh("n04", 0, 4.2, "high-angle"), sh("n05", 0, 5.2, "wide tracking")], []),
- ("S02c", "act1", ["HERO_01"], .2, 8.5, None, [sh("n06", 0, 3.2, "low-angle"), sh("a02", 0, 3.8, "wide"), sh("c06", 1.2, 2.6, "wide tracking")], ["rising_stake"]),
+ ("S02c", "act1", ["HERO_01"], .2, 8.5, None, [sh("n06", 0, 3.2, "low-angle"), sh("a02", 0, 3.4, "wide"), sh("c06", 1.2, 3.0, "wide tracking")], ["rising_stake"]),
  ("S02d", "act1", ["HERO_01"], .2, 7.8, None, [sh("n06", 3.3, 2.0, "low-angle"), sh("a03", 0, 3.4, "impact"), sh("n07", 1.0, 3.6, "medium")], ["attack"]),
  ("S02e", "act1", ["HERO_01"], .3, 8.7, None, [sh("n08", 0, 3.2, "wide tracking"), sh("a04", 0, 2.9, "impact"), sh("c08", 0, 4.3, "wide")], ["attack", "humour"]),
  ("S02f", "act1", ["HERO_01"], .3, 7.7, None, [sh("c09", 2, 3.4, "extreme macro"), sh("r09", 0, 5.8, "group", fact_card=["पहचान: टूटा हुआ दाँत", "निचला दायाँ दाँत  |  स्रोत: जिम कॉर्बेट, 1954"])], ["fact_card"]),
