@@ -112,8 +112,8 @@ def main(scenes, clips, voice, out):
     for s, *_ in jobs:
         if not s.get("clip") or (s.get("comic") or {}).get("freeze"):
             continue
-        x = pcm(clips / f"{s['clip']}.mp4", tmp, s["in"], s["duration_s"]); a = int(s["_t"] * SR); x = x[:N - a]
-        x = np.clip(x * min(10 ** (-27 / 20) / rms(x), 8), -.25, .25); k = 2400
+        lead = min(.3, s["in"], s["_t"]); x = pcm(clips / f"{s['clip']}.mp4", tmp, s["in"] - lead, s["duration_s"] + lead + .3); a = int((s["_t"] - lead) * SR); x = x[:N - a].copy()
+        x = np.clip(x * min(10 ** (-27 / 20) / rms(x), 8), -.25, .25); k = SR * 3 // 10     # the sound of neighbouring shots overlaps, so the bed never cuts out
         x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]; am[a:a + len(x)] += x
     k = SR // 2; env = np.convolve(np.pad(env, (k // 2, k // 2), "edge"), np.ones(k) / k, "valid")[:N] if N < 1e5 else _smooth(env, k)
     M = pcm(ROOT / F["music"]["file"], tmp, 0, t); M = np.pad(M, ((0, max(0, N - len(M))), (0, 0)))[:N]
