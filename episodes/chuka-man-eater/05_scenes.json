@@ -60,14 +60,14 @@
      "comic": {}
     },
     {
-     "clip": "ChukaS_c01",
+     "clip": "ChukaS_c02",
      "in": 4,
      "duration_s": 3.9,
-     "type": "medium",
+     "type": "extreme macro",
      "zoom": 1.5,
-     "zx": 0.5,
-     "zy": 0.5,
-     "image_prompt": "Low-angle shot, slow camera drift. a huge wild tiger fast asleep on its side on dry brown leaves on a wild forest floor, eyes closed, chin resting flat on the ground, flank rising and falling slowly, one ear twitching, beside the thick mossy trunk of a giant wild fig tree with hanging aerial roots, dense sal forest and ferns behind, open wilderness. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: deep forest shade with shafts of orange afternoon light, cool teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "zx": 0.45,
+     "zy": 0.35,
+     "image_prompt": "Extreme close-up, shallow depth of field. the closed eye of a sleeping tiger on the ground, fur and whiskers in detail, the eyelid trembling as a fly lands, the eye opens a crack and blinks slowly. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft orange rim light, teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
      "comic": {}
     }
    ],
@@ -92,7 +92,7 @@
     {
      "clip": "ChukaS_c03",
      "in": 0,
-     "duration_s": 7.4,
+     "duration_s": 5.3,
      "type": "pov",
      "zoom": 1,
      "zx": 0.5,
@@ -101,25 +101,25 @@
      "comic": {}
     },
     {
-     "clip": "ChukaS_c02",
-     "in": 4.6,
-     "duration_s": 2.7,
-     "type": "extreme macro",
-     "zoom": 1.2,
-     "zx": 0.5,
-     "zy": 0.5,
-     "image_prompt": "Extreme close-up, shallow depth of field. the closed eye of a sleeping tiger on the ground, fur and whiskers in detail, the eyelid trembling as a fly lands, the eye opens a crack and blinks slowly. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft orange rim light, teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "clip": "ChukaS_c01",
+     "in": 3,
+     "duration_s": 4.8,
+     "type": "medium",
+     "zoom": 1.8,
+     "zx": 0.1,
+     "zy": 0.6,
+     "image_prompt": "Low-angle shot, slow camera drift. a huge wild tiger fast asleep on its side on dry brown leaves on a wild forest floor, eyes closed, chin resting flat on the ground, flank rising and falling slowly, one ear twitching, beside the thick mossy trunk of a giant wild fig tree with hanging aerial roots, dense sal forest and ferns behind, open wilderness. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: deep forest shade with shafts of orange afternoon light, cool teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
      "comic": {}
     },
     {
-     "clip": "ChukaS_c02",
-     "in": 7.3,
+     "clip": "ChukaS_c01",
+     "in": 7.8,
      "duration_s": 2.2,
      "type": "panel freeze",
-     "zoom": 1.2,
-     "zx": 0.5,
-     "zy": 0.5,
-     "image_prompt": "Extreme close-up, shallow depth of field. the closed eye of a sleeping tiger on the ground, fur and whiskers in detail, the eyelid trembling as a fly lands, the eye opens a crack and blinks slowly. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft orange rim light, teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "zoom": 1.8,
+     "zx": 0.1,
+     "zy": 0.6,
+     "image_prompt": "Low-angle shot, slow camera drift. a huge wild tiger fast asleep on its side on dry brown leaves on a wild forest floor, eyes closed, chin resting flat on the ground, flank rising and falling slowly, one ear twitching, beside the thick mossy trunk of a giant wild fig tree with hanging aerial roots, dense sal forest and ferns behind, open wilderness. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: deep forest shade with shafts of orange afternoon light, cool teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
      "comic": {
       "freeze": true
      }
@@ -311,8 +311,8 @@
      "duration_s": 4,
      "type": "extreme macro",
      "zoom": 1.6,
-     "zx": 0.5,
-     "zy": 0.5,
+     "zx": 0.35,
+     "zy": 0.4,
      "image_prompt": "Close-up, shallow depth of field, subtle camera movement. a traditional Indian wooden bullock plough lying on its side on a dusty forest path: one long curved wooden beam, an upright handle and a pointed wooden share, four fresh parallel claw scratches cut across the pale wood, a torn cloth bag spilling grain beside it, dust settling. Lighting: golden hour light, long shadows. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
      "comic": {}
     }
@@ -390,8 +390,8 @@
    "shots": [
     {
      "clip": "ChukaS_c09",
-     "in": 0,
-     "duration_s": 5.2,
+     "in": 2,
+     "duration_s": 3.9,
      "type": "extreme macro",
      "zoom": 1,
      "zx": 0.5,
@@ -400,15 +400,16 @@
      "comic": {}
     },
     {
-     "clip": "ChukaS_c09",
-     "in": 3.9,
-     "duration_s": 4,
+     "clip": "ChukaS_c02",
+     "in": 1,
+     "duration_s": 5.3,
      "type": "extreme macro",
-     "zoom": 1.5,
-     "zx": 0.5,
-     "zy": 0.5,
-     "image_prompt": "Extreme close-up, shallow depth of field. the lower face of a calm wild tiger in profile with its mouth firmly closed, chin, lips, nose and long white whiskers filling the frame, breathing slowly, jaw muscles moving slightly under the fur. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft golden side light, deep shadow behind. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
+     "zoom": 1.9,
+     "zx": 0.85,
+     "zy": 0.85,
+     "image_prompt": "Extreme close-up, shallow depth of field. the closed eye of a sleeping tiger on the ground, fur and whiskers in detail, the eyelid trembling as a fly lands, the eye opens a crack and blinks slowly. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: soft orange rim light, teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No person in the frame. No blood, no gore.",
      "comic": {},
+     "callback": true,
      "fact_card": [
       "पहचान: टूटा हुआ दाँत",
       "निचला दायाँ दाँत  |  स्रोत: जिम कॉर्बेट, 1954"

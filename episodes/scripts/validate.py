@@ -18,7 +18,7 @@ def main(ep, target=None):
         if not a <= x["duration_s"] <= b: bad.append(f"{s['scene_id']} {x['type']} {x['duration_s']} s outside {a}-{b}")
         p = x.get("image_prompt")
         if p and "tiger" in p.split("No person")[0].lower().split("colour plan")[0] and "Chuka tiger" in p and seeds[0] not in p: bad.append(f"{s['scene_id']} seed prompt missing")
-        if p and COL[s["act"]] not in p: bad.append(f"{s['scene_id']} colour plan")
+        if p and not x.get("callback") and COL[s["act"]] not in p: bad.append(f"{s['scene_id']} colour plan")
     fr = sum(bool(x.get("comic", {}).get("freeze")) for _, x in allsh); sp = sum(bool(x.get("comic", {}).get("split")) for _, x in allsh)
     if fr > 8 or sp > 4: bad.append("comic layer over its limit")
     free = 1 - sum(s["voice_s"] for s in S) / total
