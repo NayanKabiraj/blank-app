@@ -1,0 +1,225 @@
+{
+ "music": {
+  "file": "assets/music/shadow-of-kumaon.mp3",
+  "db": -22
+ },
+ "scenes": [
+  {
+   "scene_id": "N0",
+   "act": "noir",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaN_d01",
+     "in": 1.2,
+     "duration_s": 4.0
+    }
+   ]
+  },
+  {
+   "scene_id": "N1",
+   "act": "noir",
+   "lead_s": 0.6,
+   "voice_s": 4.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaN_d02",
+     "in": 0,
+     "duration_s": 6.6
+    }
+   ],
+   "voice_from": 0
+  },
+  {
+   "scene_id": "N2",
+   "act": "noir",
+   "lead_s": 0.3,
+   "voice_s": 7.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaN_d03",
+     "in": 0,
+     "duration_s": 6.2
+    },
+    {
+     "clip": "ChukaN_d01",
+     "in": 5.2,
+     "duration_s": 2.7
+    }
+   ],
+   "voice_from": 4.9
+  },
+  {
+   "scene_id": "N3",
+   "act": "noir",
+   "lead_s": 0.3,
+   "voice_s": 9.8,
+   "music_off_from": 9.4,
+   "shots": [
+    {
+     "clip": "ChukaN_d04",
+     "in": 0,
+     "duration_s": 3.4
+    },
+    {
+     "clip": "ChukaN_e05",
+     "in": 0,
+     "duration_s": 4.4
+    },
+    {
+     "clip": "ChukaN_e06",
+     "in": 2.4,
+     "duration_s": 5.6
+    }
+   ],
+   "voice_from": 12.7
+  },
+  {
+   "scene_id": "T",
+   "act": "card",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 3.2,
+     "card": [
+      [
+       480,
+       "चूका का आदमख़ोर",
+       170,
+       [
+        236,
+        226,
+        196
+       ]
+      ],
+      [
+       640,
+       "SHADOWS OF THE JUNGLE",
+       54,
+       [
+        232,
+        176,
+        60
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "N5",
+   "act": "noir",
+   "lead_s": 0.3,
+   "voice_s": 8.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaN_d07",
+     "in": 0,
+     "duration_s": 7.9
+    },
+    {
+     "clip": "ChukaN_e08",
+     "in": 0,
+     "duration_s": 1.8
+    }
+   ],
+   "voice_from": 28.1
+  },
+  {
+   "scene_id": "N6",
+   "act": "noir",
+   "lead_s": 0.2,
+   "voice_s": 8.5,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaN_e08",
+     "in": 1.8,
+     "duration_s": 3.2
+    },
+    {
+     "clip": "ChukaN_d09",
+     "in": 0,
+     "duration_s": 6.0
+    }
+   ],
+   "voice_from": 36.9
+  },
+  {
+   "scene_id": "N7",
+   "act": "noir",
+   "lead_s": 0.2,
+   "voice_s": 7.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaN_d09",
+     "in": 6.0,
+     "duration_s": 1.9
+    },
+    {
+     "clip": "ChukaN_e10",
+     "in": 0,
+     "duration_s": 2.6
+    },
+    {
+     "clip": "ChukaN_e11",
+     "in": 0,
+     "duration_s": 5.0
+    }
+   ],
+   "voice_from": 45.4
+  },
+  {
+   "scene_id": "E",
+   "act": "card",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 4.5,
+     "card": [
+      [
+       440,
+       "फिर वह लौटा।",
+       150,
+       [
+        236,
+        226,
+        196
+       ]
+      ],
+      [
+       620,
+       "NOIR COMIC SAMPLE",
+       50,
+       [
+        232,
+        176,
+        60
+       ]
+      ],
+      [
+       880,
+       "चित्र और आवाज़ एआई से बने हैं",
+       44,
+       [
+        150,
+        158,
+        160
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

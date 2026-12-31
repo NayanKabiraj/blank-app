@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from comic import comic
 HI, HL = str(ROOT / "assets/fonts/Khand-Devanagari-Bold.ttf"), str(ROOT / "assets/fonts/Khand-Latin-Bold.ttf")
 GRADE = {"cold_open": "eq=contrast=1.08:saturation=1.08,colorbalance=rs=-0.04:bs=0.06:rh=0.06:bh=-0.05",
-         "act1": "eq=contrast=1.04:saturation=1.06,colorbalance=rm=0.04:bm=-0.04:rh=0.03", "card": "null"}
+         "act1": "eq=contrast=1.04:saturation=1.06,colorbalance=rm=0.04:bm=-0.04:rh=0.03", "noir": "eq=contrast=1.06:saturation=0.92", "paint": "eq=gamma=1.16:saturation=1.03", "card": "null"}
 
 
 def ff(*a):
@@ -70,7 +70,7 @@ def shot(a):
         ff(*src, "-vf", f"{zoom}{fit},{GRADE[act]}", "-frames:v", 1, raw); comic(raw, inked)
         # a slow push-in keeps the held panel alive, so it never looks like a stalled player
         ff("-loop", 1, "-r", FPS, "-i", inked, "-vf", f"scale={W * 2}:{H * 2},zoompan=z='1+0.07*on/{n}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS},drawbox=0:0:iw:ih:black:14,setsar=1", *enc); return
-    vf = f"{zoom}fps={FPS},{fit},{GRADE[act]},noise=alls=3:allf=t,setsar=1"
+    vf = f"{zoom}fps={FPS},{fit},{GRADE[act]},noise=alls=3:allf=t{',drawbox=0:0:iw:ih:black:14' if c.get('border') else ''},setsar=1"
     if s.get("fact_card"):
         p = tmp / (out.stem + ".png"); fact(s["fact_card"], p)
         ff(*src, "-i", p, "-filter_complex", f"[0:v]{vf}[v];[v][1:v]overlay=enable='between(t,0.4,{s['duration_s'] - .2})'", *enc)
@@ -83,6 +83,14 @@ def pcm(path, tmp, ss=0, t=None):
     ff("-ss", ss, *(["-t", t] if t else []), "-i", path, "-vn", "-ac", 2, "-ar", SR, o)
     with wave.open(str(o)) as w:
         return np.frombuffer(w.readframes(w.getnframes()), np.int16).reshape(-1, 2).astype(np.float32) / 32768
+
+
+def looped(m, n, x=4 * SR):
+    """The track repeated to the film's length, each join a 4 s equal-power crossfade."""
+    q = np.abs(m).max(1) > .004; e = len(m) - int(np.argmax(q[::-1])); m = m[int(np.argmax(q)):e]; out = m.copy(); r = np.linspace(0, np.pi / 2, x)[:, None]
+    while len(out) < n:
+        out = np.concatenate([out[:-x], out[-x:] * np.cos(r) + m[:x] * np.sin(r), m[x:]])
+    return out[:n].astype(np.float32)
 
 
 def rms(x):
@@ -104,19 +112,19 @@ def main(scenes, clips, voice, out):
     V = pcm(voice, tmp); V *= 10 ** (-20 / 20) / rms(V)
     for sc, t0 in marks:
         if sc.get("voice_s"):
-            a = int((t0 + sc["lead_s"]) * SR); x = V[int(pos * SR):int((pos + sc["voice_s"]) * SR)]; pos += sc["voice_s"]
+            a = int((t0 + sc["lead_s"]) * SR); x = V[int(sc.get("voice_from", pos) * SR):int((sc.get("voice_from", pos) + sc["voice_s"]) * SR)]; pos = sc.get("voice_from", pos) + sc["voice_s"]
             k = 240; x = x.copy(); x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]
             vo[a:a + len(x)] += x[:N - a]; spans.append((a / SR, a / SR + sc["voice_s"])); env[max(0, a - SR // 4):a + len(x)] = 10 ** (-12 / 20)
         if sc.get("music_off_from") is not None:
             env[int((t0 + sc["music_off_from"]) * SR):int((t0 + sum(s["duration_s"] for s in sc["shots"])) * SR)] = 0
-    for s, *_ in jobs:
+    for s, *_ in jobs if F.get("clip_sound") else []:        # muted unless the film asks for it (owner, 31 Dec 2026: only narration and music)
         if not s.get("clip") or (s.get("comic") or {}).get("freeze"):
             continue
-        x = pcm(clips / f"{s['clip']}.mp4", tmp, s["in"], s["duration_s"]); a = int(s["_t"] * SR); x = x[:N - a]
-        x = np.clip(x * min(10 ** (-27 / 20) / rms(x), 8), -.25, .25); k = 2400
+        lead = min(.3, s["in"], s["_t"]); x = pcm(clips / f"{s['clip']}.mp4", tmp, s["in"] - lead, s["duration_s"] + lead + .3); a = int((s["_t"] - lead) * SR); x = x[:N - a].copy()
+        x = np.clip(x * min(10 ** (-27 / 20) / rms(x), 8), -.25, .25); k = SR * 3 // 10     # the sound of neighbouring shots overlaps, so the bed never cuts out
         x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]; am[a:a + len(x)] += x
     k = SR // 2; env = np.convolve(np.pad(env, (k // 2, k // 2), "edge"), np.ones(k) / k, "valid")[:N] if N < 1e5 else _smooth(env, k)
-    M = pcm(ROOT / F["music"]["file"], tmp, 0, t); M = np.pad(M, ((0, max(0, N - len(M))), (0, 0)))[:N]
+    M = pcm(ROOT / F["music"]["file"], tmp, 0, t); M = looped(M, N)
     mu = M * (10 ** (F["music"]["db"] / 20) / rms(M)) * env[:, None]; mu[-SR * 2:] *= np.linspace(1, 0, SR * 2)[:, None]
     mix = np.clip(vo + am + mu, -1, 1)
     with wave.open(str(tmp / "m.wav"), "wb") as w:

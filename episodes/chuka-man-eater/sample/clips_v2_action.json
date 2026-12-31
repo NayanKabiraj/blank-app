@@ -1,0 +1,28 @@
+{
+ "title": "Chuka sample v2 action",
+ "kind": "t2v",
+ "ratio": "16:9",
+ "enhance": false,
+ "prompts": [
+  {
+   "name": "ChukaS_a01",
+   "prompt": "Wide side view, slow downward camera tilt, both clearly visible in one frame. In the upper part of the frame a hunter sits frozen on a thick branch of a leaning fig tree, holding a rifle; directly below him, ten feet down on the leafy forest floor in the lower part of the frame, a huge tiger lies on its side fast asleep, eyes closed, unaware of him. The hunter does not move. The hunter: a lean man of about sixty with a weathered tanned face, khaki shirt, battered wide-brim felt hat (the same man in every shot). the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: deep forest shade with shafts of orange afternoon light, cool teal shadows. Colour plan: high-contrast teal and orange. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No blood, no gore, no wounds.",
+   "seconds": 8
+  },
+  {
+   "name": "ChukaS_a02",
+   "prompt": "Wide shot from the side, tense standoff. On a dusty forest path a farmer stands with arms spread and a stick raised, shouting, shielding two brown bullocks behind him, a long wooden plough across his shoulders; ten metres in front of him a tiger crouches low, ears flat, snarling, ready to spring. The farmer: a lean Kumaoni hill farmer of about forty, brown skin, short black moustache, off-white cotton turban, faded brown wool waistcoat over a cream kurta (the same man in every shot). the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: low golden sun, long soft shadows, dust in the air. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No blood, no gore, no wounds.",
+   "seconds": 8
+  },
+  {
+   "name": "ChukaS_a03",
+   "prompt": "Medium action shot, fast camera shake, dust everywhere. A tiger leaps and slams both front paws onto the long wooden plough carried across a farmer's shoulders, wood splinters fly, the farmer stumbles forward out from under the falling plough and starts to run; the tiger's claws are on the wood, not on the man. The farmer: a lean Kumaoni hill farmer of about forty, brown skin, short black moustache, off-white cotton turban, faded brown wool waistcoat over a cream kurta (the same man in every shot). the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: low golden sun, long soft shadows, dust in the air. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No blood, no gore, no wounds.",
+   "seconds": 8
+  },
+  {
+   "name": "ChukaS_a04",
+   "prompt": "Medium action shot, fast. On a steep rocky forest path a tiger bursts out of the bushes and clamps its jaws on the big brown jute sack carried on the back of a hill man with a grey beard, dark blue cap and grey wool shawl; the sack tears away from him, the man drops to his knees unhurt, the tiger pulls the sack backwards. the Chuka tiger: a very large adult male Bengal tiger with a heavy muscular build and a broken lower right canine tooth, deep orange coat with bold black stripes, a thick ruff of fur around the neck (the same animal in every shot). Lighting: low golden sun, long soft shadows, dust in the air. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No blood, no gore, no wounds.",
+   "seconds": 8
+  }
+ ]
+}

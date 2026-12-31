@@ -1,0 +1,18 @@
+{
+ "title": "Chuka sample v2 remake",
+ "kind": "t2v",
+ "ratio": "16:9",
+ "enhance": false,
+ "prompts": [
+  {
+   "name": "ChukaS_r09",
+   "prompt": "Medium shot, slow push-in. Four worried elderly Kumaoni village men squat close together in a stone courtyard, talking quietly; the oldest, with a white beard, cream turban and brown wool shawl, slowly shows a small distance between his thumb and finger while the others stare at his hand and one shakes his head. Whitewashed stone house with a carved dark wooden door behind them. Only four human men in the shot. Lighting: low golden sun, long soft shadows. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No animals. No blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "ChukaS_r10",
+   "prompt": "Medium-wide shot, slow sideways drift. In the foreground five Kumaoni herdsmen lie fast asleep side by side on wool blankets in the shade of a big tree, white and cream turbans pulled over their eyes, wooden staffs beside them, chests rising slowly; far behind them on the sunny grass a few brown cows walk away towards a dark forest. Lighting: low golden sun, long soft shadows. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No blood, no gore.",
+   "seconds": 8
+  }
+ ]
+}

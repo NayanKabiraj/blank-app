@@ -11,6 +11,9 @@ Each correction the owner gives is written here the same day and applies to ever
 6. **One colour mood per act**, no cold shot inside a warm scene (30 Dec).
 7. **The right place and things** (30 Dec): Kumaoni houses (whitewashed stone and mud, slate roofs, carved wooden doors), Indian tools, clothes and faces, and one fixed description per person and animal, word for word in every prompt.
 8. **Night scenes must be readable** (30 Dec): ask for moonlight or lamps; remake a near-black clip.
+   Follow objects and people from shot to shot too: animals that ran away must not be back in the next shot (found while remaking the Chuka sample).
+8a. **One look per film** (30 Dec: "why are some scenes photorealistic and some comic"). Never mix photo and drawn shots. The style sentence is the same in every prompt and names one look only, never "photorealistic" together with "comic"; a clip that comes out in another look is remade. The owner asked for a **dark noir comic** sample (black ink, blue-black shadows, pale moonlight, amber eyes); its style sentence is in `episodes/chuka-man-eater/noir/clips_job.json`. He then asked for a **2D watercolour graphic novel** sample (leaf green, golden mist, burnt orange tiger, ink outlines): `episodes/chuka-man-eater/watercolour/clips_job.json`, with the finish of `episodes/scripts/watercolour.py`. Fourth sample: **animated cinematic concept art** (stylised 3D animated feature look): `episodes/chuka-man-eater/cinematic/`. **Rejected by the owner on 31 Dec: "looks very cartoonist and for kids, I don't want to go in that direction".** Never again: "animated feature film", "stylised character", "large expressive eyes", round or funny faces. The films are serious thrillers for adults: realistic adult anatomy, small natural eyes, weathered grave faces, in every style. The look for the full films waits for his choice.
+8b. **Keep place and light out of the shared style sentence** (30 Dec, found while making the fourth sample): "lush jungle, golden god rays" put palm trees and sunbeams into every shot, even at night. The style sentence names only the look; each shot names its own light, and the setting line says "Himalayan foothills of Kumaon, sal and oak forest, no palm trees".
 
 ## Making the clips
 9. **VideoExpress Text To Video**, 8 s, Manual Video Length on, **enhance OFF** (29 and 30 Dec). Use the site's own network call, not the screen, after the first clip.
@@ -26,6 +29,8 @@ Each correction the owner gives is written here the same day and applies to ever
 15. **One continuous story** with links between scenes, in our own Hindi words, 10 to 15 minutes, never cut to fit (27 Dec).
 16. **His production document** (`strategy/wildlife-production-system.md`, 30 Dec): a question in the first 30 seconds, acts, cliffhangers, silence before a reveal, a quality check.
 
+16a. **Richer narration, and a reviewer** (30 Dec: "a bit more illustrative and longer, also add a narration reviewer"). Paint the place in a few words (light, wind, smoke, dust), then the event. Every script passes `episodes/scripts/narration_review.py text` before it is recorded and `... voice` on the recording (it listens with a speech recogniser and compares the words with the script); nothing is built while it says FIX. Each line is read against its book page and the note is kept in `narration.json`. The opening question ends inside 45 s and a quarter of the film has no voice.
+
 ## Publishing
 17. **18:00 IST every day**, one long film and one Short on each channel (30 Dec). This replaces "private until released" (28 Dec) for films that passed every check.
 18. **Two teaser Shorts for every long film** (30 Dec). Check that each new Short is really private or scheduled: `echoshort.yml` uploads went public at once.
@@ -35,3 +40,9 @@ Each correction the owner gives is written here the same day and applies to ever
 20. **Check a film in motion before sending it**, not only still frames: cuts, replays, voice against picture (30 Dec).
 21. **Send a sample for a new style first**, and make the full film only after his yes.
 22. **Never leave a run idle**: start the next step when one ends, and pass `dry_run` false to `videoexpress.yml` (30 Dec: 80 minutes were lost).
+- **31 Dec 2026, look approved ('Make it')**: the realistic painted look (`episodes/chuka-man-eater/film/make_clips.py`, `ST` + `EN`) for the whole film, and noir ink only when the man-eater brings death: the colour drains out (`drain.py`) and returns after it. In the ink the only colour left is the tiger's eyes and lamps. Night shots must be readable on a phone.
+- **Before recording**: read every fact in the narration against the book pages themselves, not against notes, and check that each person is introduced before the story uses their name.
+- **Do not write 'no palm trees' in a prompt**: naming a thing makes the generator draw it. Name the trees that belong there instead.
+- **Mute the clips' own sound** (owner, 31 Dec 2026): the film carries only the narration and the background music. No ambience, no clip audio (`docfilm`: `clip_audio` left out; `assemble.py`: `clip_sound` not set). The music therefore never stops completely inside the film.
+- **The closing sentence must fit the picture** (31 Dec): 'adult faces, weathered' on every prompt grew a man's face out of a still life and made two boys old. Shots with people, with children and without people each get their own closing sentence (`end()` in the Chuka `make_clips.py`). For a view from behind, start with 'The back of ...' and give no face description.
+- Say what villagers wear in every shot that shows them (31 Dec: men without a stated costume came out bare-chested).

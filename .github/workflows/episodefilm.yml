@@ -1,0 +1,62 @@
+# Build an episode film (episodes/<slug>/film) from its text-to-video clips and recordings, check it, and upload it PRIVATE; the 18:00 IST release is set afterwards with video-meta.yml. No video is committed.
+name: episodefilm
+on:
+  workflow_dispatch:
+    inputs:
+      film_dir:
+        description: "e.g. episodes/chuka-man-eater/film"
+        type: string
+        required: true
+      yt_channel:
+        description: "channel key"
+        type: string
+        default: "main"
+      publish:
+        description: "upload after the build (false = build and check only)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: episodefilm
+  cancel-in-progress: false
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_PRIVACY: private
+      IN_DIR: ${{ inputs.film_dir }}
+      IN_CHANNEL: ${{ inputs.yt_channel }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core libraqm0
+      - run: pip install -q -r shorts/requirements.txt numpy pillow
+      - name: Build
+        run: python episodes/scripts/build_film.py "$IN_DIR" "$RUNNER_TEMP/w" "$RUNNER_TEMP/film.mp4"
+      - name: Quality gate (frozen picture, loudness, length)
+        run: python episodes/scripts/check_film.py "$IN_DIR" "$RUNNER_TEMP/film.mp4"
+      - name: Keep the film for review and for its teaser Shorts (artifact, 2 days; never committed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: film
+          path: ${{ runner.temp }}/film.mp4
+          retention-days: 2
+      - name: Upload private
+        if: inputs.publish
+        run: python -m shorts.docfilm publish "$IN_DIR/film.json" "$RUNNER_TEMP/film.mp4" "$IN_CHANNEL"
+      - name: Commit the upload record
+        if: inputs.publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/upload_slots.json data/docfilm/ 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: episode film upload record [skip ci]"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i * 7)); done

@@ -1,0 +1,18 @@
+{
+ "title": "Chuka sample v2 herdsmen",
+ "kind": "t2v",
+ "ratio": "16:9",
+ "enhance": false,
+ "prompts": [
+  {
+   "name": "ChukaS_s10",
+   "prompt": "Medium shot, slow sideways drift. Four Indian village men, human faces clearly visible, sit on the ground leaning back against a wide tree trunk, fast asleep, heads tilted, mouths slightly open, cream turbans, brown waistcoats, long cream shirts, bare feet stretched out, wooden staffs across their laps, sunny green meadow behind. Lighting: bright warm afternoon sun, faces clearly lit. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No animals. No blood, no gore.",
+   "seconds": 8
+  },
+  {
+   "name": "ChukaS_s11",
+   "prompt": "Medium close-up, slow push-in. One Indian village herdsman of about fifty, grey moustache, cream turban slipping over his forehead, naps lying on his back on the grass with his hands folded on his chest, his face clearly visible in dappled sunlight; two more men sleep beside him the same way. Lighting: bright warm afternoon sun, faces clearly lit. Colour plan: warm golden hour. cinematic wildlife documentary, photorealistic anatomy and fur detail, graphic novel ink outlines, dramatic chiaroscuro lighting, subtle halftone shading in shadows, rich cinematic colour grade, 35mm film grain, shallow depth of field, 16:9, no text, no watermark. No animals. No blood, no gore.",
+   "seconds": 8
+  }
+ ]
+}

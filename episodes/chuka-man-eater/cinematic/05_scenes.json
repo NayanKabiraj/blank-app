@@ -1,0 +1,355 @@
+{
+ "music": {
+  "file": "assets/music/shadow-of-kumaon.mp3",
+  "db": -22
+ },
+ "scenes": [
+  {
+   "scene_id": "K0",
+   "act": "paint",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_k00",
+     "in": 0,
+     "duration_s": 6.0
+    }
+   ]
+  },
+  {
+   "scene_id": "K1",
+   "act": "paint",
+   "lead_s": 0.6,
+   "voice_s": 10.6,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_k01",
+     "in": 0,
+     "duration_s": 7.6
+    },
+    {
+     "clip": "ChukaK_k02",
+     "in": 0,
+     "duration_s": 5.8
+    }
+   ],
+   "voice_from": 0
+  },
+  {
+   "scene_id": "K2",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_s": 10,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_m03",
+     "in": 0,
+     "duration_s": 6.4
+    },
+    {
+     "clip": "ChukaK_m04",
+     "in": 1.2,
+     "duration_s": 6.2
+    }
+   ],
+   "voice_from": 10.6
+  },
+  {
+   "scene_id": "K3",
+   "act": "paint",
+   "lead_s": 0.4,
+   "voice_s": 10.2,
+   "music_off_from": 10.4,
+   "shots": [
+    {
+     "clip": "ChukaK_m05",
+     "in": 0.6,
+     "duration_s": 6.2
+    },
+    {
+     "clip": "ChukaK_k06",
+     "in": 0,
+     "duration_s": 4.6
+    },
+    {
+     "clip": "ChukaK_k07",
+     "in": 0,
+     "duration_s": 4.2
+    }
+   ],
+   "voice_from": 20.6
+  },
+  {
+   "scene_id": "T",
+   "act": "card",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 4.0,
+     "card": [
+      [
+       480,
+       "चूका का आदमख़ोर",
+       170,
+       [
+        250,
+        240,
+        214
+       ]
+      ],
+      [
+       640,
+       "SHADOWS OF THE JUNGLE",
+       54,
+       [
+        240,
+        176,
+        60
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "K4",
+   "act": "paint",
+   "lead_s": 1.4,
+   "voice_s": 13.4,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_m08",
+     "in": 0,
+     "duration_s": 8.0
+    },
+    {
+     "clip": "ChukaK_m09",
+     "in": 0,
+     "duration_s": 8.0
+    }
+   ],
+   "voice_from": 30.8
+  },
+  {
+   "scene_id": "K5",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_s": 13.3,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_m10",
+     "in": 0,
+     "duration_s": 7.6
+    },
+    {
+     "clip": "ChukaK_m11",
+     "in": 0,
+     "duration_s": 7.4
+    }
+   ],
+   "voice_from": 44.2
+  },
+  {
+   "scene_id": "K6",
+   "act": "paint",
+   "lead_s": 0.4,
+   "voice_s": 7.3,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_k12",
+     "in": 0,
+     "duration_s": 5.2
+    },
+    {
+     "clip": "ChukaK_k13",
+     "in": 0,
+     "duration_s": 5.2
+    }
+   ],
+   "voice_from": 57.5
+  },
+  {
+   "scene_id": "K7",
+   "act": "paint",
+   "lead_s": 0.3,
+   "voice_s": 12.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_m14",
+     "in": 0,
+     "duration_s": 7.8
+    },
+    {
+     "clip": "ChukaK_k15",
+     "in": 0,
+     "duration_s": 6.4
+    }
+   ],
+   "voice_from": 64.8
+  },
+  {
+   "scene_id": "K8",
+   "act": "paint",
+   "lead_s": 0.1,
+   "voice_s": 15.5,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_k13",
+     "in": 5.2,
+     "duration_s": 2.4
+    },
+    {
+     "clip": "ChukaK_k16",
+     "in": 0,
+     "duration_s": 2.4
+    },
+    {
+     "clip": "ChukaK_m17",
+     "in": 0,
+     "duration_s": 2.8
+    },
+    {
+     "clip": "ChukaK_m17b",
+     "in": 0,
+     "duration_s": 3.8
+    },
+    {
+     "clip": "ChukaK_m18",
+     "in": 2.4,
+     "duration_s": 5.6
+    }
+   ],
+   "voice_from": 77.7
+  },
+  {
+   "scene_id": "K9",
+   "act": "paint",
+   "lead_s": 0.4,
+   "voice_s": 12.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_k19",
+     "in": 0,
+     "duration_s": 8.0
+    },
+    {
+     "clip": "ChukaK_k20",
+     "in": 0,
+     "duration_s": 5.6
+    }
+   ],
+   "voice_from": 93.2
+  },
+  {
+   "scene_id": "K10",
+   "act": "paint",
+   "lead_s": 0.1,
+   "voice_s": 11.6,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaK_m21",
+     "in": 0,
+     "duration_s": 3.6
+    },
+    {
+     "clip": "ChukaK_k22",
+     "in": 0,
+     "duration_s": 5.8
+    },
+    {
+     "clip": "ChukaK_m23",
+     "in": 0,
+     "duration_s": 5.2
+    }
+   ],
+   "voice_from": 106.1
+  },
+  {
+   "scene_id": "K11",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_s": 13.7,
+   "music_off_from": 14.0,
+   "shots": [
+    {
+     "clip": "ChukaK_m24",
+     "in": 0,
+     "duration_s": 8.0
+    },
+    {
+     "clip": "ChukaK_k25",
+     "in": 0,
+     "duration_s": 8.0
+    }
+   ],
+   "voice_from": 117.7
+  },
+  {
+   "scene_id": "E",
+   "act": "card",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 6.5,
+     "card": [
+      [
+       420,
+       "थाक में उस दिन क्या हुआ?",
+       140,
+       [
+        250,
+        240,
+        214
+       ]
+      ],
+      [
+       600,
+       "CINEMATIC SAMPLE",
+       50,
+       [
+        240,
+        176,
+        60
+       ]
+      ],
+      [
+       820,
+       "जिम कॉर्बेट की किताब पर आधारित, हमारे अपने शब्दों में",
+       44,
+       [
+        170,
+        176,
+        160
+       ]
+      ],
+      [
+       890,
+       "चित्र और आवाज़ एआई से बने हैं। कुछ दृश्य नाटकीय हैं।",
+       44,
+       [
+        170,
+        176,
+        160
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
