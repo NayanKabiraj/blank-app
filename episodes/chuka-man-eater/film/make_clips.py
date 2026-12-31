@@ -92,7 +92,7 @@ L17
 042b | Dusty oak forest light, side view: one tiger backs away step by step to the right, body low, ears flat, teeth bared in a snarl, dry leaves flying under its paws. | T
 L18
 043b | Bright afternoon, wide high shot: a harvested field of golden stubble on a mountainside, two small boys in brown wool coats sit close together in the very middle, a few cows around them, dark bushes at the far edge, pine hills behind. |
-044b | Bright afternoon, medium shot: two young hill brothers, a boy of twelve in a red cap and a boy of ten, both in brown wool coats, sit side by side on golden stubble, watching the bushes, serious. |
+044c | Bright afternoon, medium shot: two hill brothers in brown wool coats sit side by side on golden stubble, watching the bushes, serious. The tall older boy wears a small round red woollen cap without a brim; the small younger boy is bareheaded. |
 131 | Bright afternoon, wide side view: a dark fringe of bushes at the edge of a golden stubble field, a steep forested mountain rising straight behind it, one cow grazing slowly towards the bushes. |
 L19
 045b | The backs of two small hill boys in brown wool coats and cream trousers, walking away from the viewer close together over golden stubble towards dark bushes, the taller one in front in a red cap, low afternoon sun. | | drain
@@ -191,7 +191,7 @@ L42
 114 | Late afternoon, wide shot: long golden light creeps up a wooded valley wall, shadow filling the valley below. |
 L43
 115 | Close-up, very slow push-in, low warm light: the hunter closes his eyes for a moment, deep lines in his face, then opens them. | H
-116 | Low warm light, slow push-in: a small red cloth cap hangs on a wooden peg beside a dark doorway of a stone house. |
+116 | Low warm light, slow push-in: a small round red woollen cap without a brim hangs on a wooden peg beside a dark doorway of a stone house. |
 117 | Night, clearly visible warm firelight: five villagers with grave faces, men in turbans and a woman in a shawl, sit close around a small fire in a stone courtyard, listening into the dark. |
 L44
 118 | Afternoon shade, side view, no rifle fired: the hunter leans far out from the leaning lattice trunk with both hands on his rifle, the barrel pointing down behind him. | H
