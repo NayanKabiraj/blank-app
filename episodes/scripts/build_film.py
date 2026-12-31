@@ -44,6 +44,9 @@ def ink(D, W, P):
         a, b = W / "raw" / f"{p['name']}.mp4", C / f"{p['name']}.mp4"
         if not p["fx"] and a.exists() and not b.exists(): b.symlink_to(a.resolve())
     todo = [p for p in P if p["fx"] and not (C / f"{p['name']}.mp4").exists()]
+    for p in [p for p in todo if p["fx"] == "reverse"]:        # a man walking away, played in reverse, steps backwards; used once only
+        run("ffmpeg", "-v", "error", "-y", "-i", W / "raw" / f"{p['name']}.mp4", "-an", "-vf", "reverse", "-c:v", "libx264", "-preset", "veryfast", "-crf", 17, C / f"{p['name']}.mp4")
+    todo = [p for p in todo if p["fx"] != "reverse"]
     if todo: run(sys.executable, HERE / "noir.py", W / "raw", I, *[p["name"] for p in todo])
     shots = {s["clip"]: s for sc in json.loads((D / "05_scenes.json").read_text())["scenes"] for s in sc["shots"] if s.get("clip")}
     for p in todo:

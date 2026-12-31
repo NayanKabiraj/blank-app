@@ -55,12 +55,12 @@
     {
      "clip": "ChukaF_005b",
      "in": 0,
-     "duration_s": 6.45
+     "duration_s": 8.0
     },
     {
      "clip": "ChukaF_006c",
-     "in": 0,
-     "duration_s": 6.45
+     "in": 4,
+     "duration_s": 4
     }
    ]
   },
@@ -178,7 +178,7 @@
     },
     {
      "clip": "ChukaF_015c",
-     "in": 0,
+     "in": 1.5,
      "duration_s": 4.767
     }
    ]
@@ -232,7 +232,7 @@
      "duration_s": 5.4
     },
     {
-     "clip": "ChukaF_134",
+     "clip": "ChukaF_134b",
      "in": 0,
      "duration_s": 5.4
     }
@@ -492,7 +492,7 @@
      "duration_s": 5.2
     },
     {
-     "clip": "ChukaF_049b",
+     "clip": "ChukaF_049c",
      "in": 0,
      "duration_s": 7.55
     },
@@ -542,7 +542,7 @@
     {
      "clip": "ChukaF_054b",
      "in": 0,
-     "duration_s": 5.35
+     "duration_s": 6.7
     },
     {
      "clip": "ChukaF_055",
@@ -552,7 +552,7 @@
     {
      "clip": "ChukaF_056b",
      "in": 0,
-     "duration_s": 5.35
+     "duration_s": 4
     }
    ]
   },
@@ -565,7 +565,7 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "ChukaF_057b",
+     "clip": "ChukaF_057c",
      "in": 0,
      "duration_s": 6.067
     },
@@ -642,7 +642,10 @@
     {
      "clip": "ChukaF_066b",
      "in": 0,
-     "duration_s": 4.733
+     "duration_s": 4.733,
+     "zoom": 1.4,
+     "zx": 1,
+     "zy": 0.4
     },
     {
      "clip": "ChukaF_067",
@@ -742,17 +745,17 @@
     {
      "clip": "ChukaF_078",
      "in": 0,
-     "duration_s": 4.8
+     "duration_s": 5.4
     },
     {
      "clip": "ChukaF_079",
      "in": 0,
-     "duration_s": 4.8
+     "duration_s": 5.4
     },
     {
      "clip": "ChukaF_080b",
      "in": 0,
-     "duration_s": 4.8
+     "duration_s": 3.6
     },
     {
      "clip": "ChukaF_081",
@@ -772,17 +775,17 @@
     {
      "clip": "ChukaF_082",
      "in": 0,
-     "duration_s": 5.533
+     "duration_s": 5.9
     },
     {
      "clip": "ChukaF_083b",
-     "in": 0,
-     "duration_s": 5.533
+     "in": 1.8,
+     "duration_s": 5.2
     },
     {
      "clip": "ChukaF_084b",
      "in": 0,
-     "duration_s": 5.533
+     "duration_s": 5.5
     }
    ]
   },

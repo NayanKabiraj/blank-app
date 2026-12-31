@@ -50,7 +50,7 @@ def frame(rgb, lo, hi, g, red=False):
 HUSH = {"ChukaN_d09": (.53, .67, .055, .11)}       # a stray small animal on the path: that spot is sunk into shadow (centre x, y, half width, half height)
 
 
-RED = {"ChukaF_050"}                              # clips whose red object keeps its colour in the ink
+RED = {"ChukaF_050", "ChukaF_045b"}                              # clips whose red object keeps its colour in the ink
 
 
 LIFT = {"ChukaN_d04": (92, .82)}       # white level and gamma by hand: the hunter must be readable although the tiger below is much brighter

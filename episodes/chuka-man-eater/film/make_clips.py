@@ -59,7 +59,7 @@ L08
 L09
 020b | Warm late afternoon, wide side view in an oak forest: two old hill men climb a steep stony path one behind the other, the first bent low under a big sack on his back. | S
 021b | Close shot in a shaded thicket of oak leaves: the face of one tiger half hidden by leaves, its amber eyes slowly follow something from left to right. | T
-134 | Late afternoon, seen from behind: two hill men with loads on their backs climb away from the viewer along a steep narrow path into dark oak forest. |
+134b | Late afternoon, seen from behind: one hill man with a big sack on his back and one hill man with a bundle, only these two, climb away from the viewer along a steep narrow path into dark oak forest. |
 L10
 22 | Dynamic side view on a steep forest path, late light: one tiger has clamped its jaws on a big sack and pulls it backwards to the right; on the left the porter has let go of the sack and falls back against the slope, unhurt. | S T
 023b | Wide side view on a steep oak hillside, late light: one tiger trots downhill from left to right with a big torn cloth sack hanging from its jaws, brown crumbs falling from it. | T
@@ -100,7 +100,7 @@ L19
 47 | The back of a small hill boy in a brown wool coat, standing completely alone in a large empty stubble field, wind bending the dark bushes ahead of him, wide shot. | | ink
 L20
 48 | Dusk: a small hill boy runs down a stony path between terraces towards a village, mouth open, crying out. | B
-049b | Night, clearly visible torchlight: a line of hill men with sticks and two burning torches walks into a dark densely wooded ravine, seen from the side, faces tense. |
+049c | The backs of eight hill men walking away from the viewer in single file up a narrow path into a dark wooded ravine at nightfall, two of them holding burning torches high, orange light on the tree trunks. |
 50 | Grey morning, slow push-in: a small red cloth cap lies on brown leaves among stones in a forest ravine, nothing else. | | ink
 L21
 51 | Blazing hot day, wide shot: the hunter and the officer climb with their hands along a sheer rock cliff above a fast green river. | H I
@@ -111,7 +111,7 @@ L22
 55 | Early morning, low close shot: the hunter crouches and studies one large tiger paw print pressed in wet sand. | H
 056b | Early morning mist, close low shot: a wooden stake in trampled grass with a torn rope end hanging from it, slow push-in, dark forest behind. |
 L23
-057b | Morning, close shot looking down at wet shining mud beside a pool: large round paw prints of a big cat lead across it, water slowly seeping into them. |
+057c | Morning beside a muddy pool, medium shot: the hunter crouches at the water's edge and touches the wet mud with his fingertips, two hill men in turbans stand behind him looking down at the ground. | H
 58 | Morning in a village yard: an old villager with a white beard speaks gravely and points at his own tooth while the hunter listens. | H
 59 | Dark cave-like shade, close-up: the face of one tiger, it slowly opens its mouth in a yawn, showing long teeth, one lower fang short and broken. | T
 L24
@@ -137,7 +137,7 @@ L28
 75 | Dim green light, close shot: dense dark bushes at the end of a narrow ravine shake, and behind the leaves one tiger's snarling face is half visible. | T
 L29
 76 | Dim green light, medium shot: the hunter walks slowly backwards down a rocky ravine, rifle held ready, eyes fixed ahead, not running. | H
-077b | The back of an old hunter in a khaki shirt and wide-brim hat fills the left of the frame as he steps slowly backwards down a rocky ravine towards the viewer, rifle pointed ahead at dark shaking bushes, dim green light. |
+077b | The back of an old hunter in a khaki shirt and wide-brim hat fills the left of the frame as he steps slowly backwards down a rocky ravine towards the viewer, rifle pointed ahead at dark shaking bushes, dim green light. | | reverse
 L30
 78 | Bright forest light, wide side view: the hunter and three hill men sit in a row at the edge of a steep bank and look across a ravine. | H
 79 | Dappled light, across a ravine: a slope covered with brown dry leaves, two round tiger ears move slightly behind a small bush. | T
