@@ -2,10 +2,10 @@
 import json, re
 from pathlib import Path
 D = Path(__file__).parent
-ST = "Cinematic painted concept art for a serious historical thriller for adults: semi-realistic digital oil painting in motion, visible brush strokes, dramatic lighting, deep shadows, muted earthy colours, epic wide-screen composition, tense and grave mood. Setting: Himalayan foothills of Kumaon, India, 1930s, sal and oak forest, no palm trees."
+ST = "Cinematic painted concept art for a serious historical thriller for adults: semi-realistic digital oil painting in motion, visible brush strokes, dramatic lighting, deep shadows, muted earthy colours, epic wide-screen composition, tense and grave mood. Setting: Himalayan foothills of Kumaon, India, 1930s, only tall sal trees, oaks and pines on steep hills."
 EN = "Realistic adult human anatomy, normal head size, small natural eyes, weathered serious faces. Not a cartoon, not a children's film, no big eyes, no exaggerated features, no comic expression, no photograph. No text, no border, no blood, no gore."
 C = {
-"T": "One single tiger with one head, realistic anatomy: a massive scarred male Bengal tiger, deep orange coat, black stripes, cold amber eyes, thick neck ruff.",
+"T": "One single tiger with one head, realistic anatomy: a massive scarred male Bengal tiger, deep orange coat, black stripes, cold amber eyes, short natural cheek fur, no mane.",
 "F": "The farmer: a gaunt Kumaoni hill farmer of about forty-five, dark sun-beaten skin, deep wrinkles, grey-black stubble and moustache, worn off-white turban, patched brown wool coat over a long cream kurta.",
 "H": "The hunter: a lean man of about sixty, sun-worn lined face, grey hair, khaki shirt, sweat-stained wide-brim felt hat.",
 "S": "The porter: a wiry old Kumaoni hill man, lined dark face, short grey beard, dark cap, rough grey blanket over his shoulders.",
