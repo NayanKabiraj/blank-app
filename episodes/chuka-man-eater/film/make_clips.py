@@ -37,7 +37,7 @@ L02
 004b | Moonlit blue night, clearly visible: one tiger walks slowly out of tall dark grass at the edge of an oak forest into a moonlit clearing. | T
 L03
 005b | Slow downward camera tilt along the trunk of a leaning old fig tree in afternoon shade. First the hunter sits still in the fork of the trunk with a long rifle, looking down; then on the ground directly below him one tiger sleeps. | H Z
-006b | Extreme close-up, soft shade: the shut eye and orange cheek fur of a sleeping tiger fill the picture, a small fly lands beside the closed eyelid, the eyelid trembles but stays shut. |
+006c | Extreme close-up filling the whole frame: the head of one tiger asleep on dry leaves, chin on the ground, nostrils moving with slow breath, a small fly walking across its cheek. | Z
 L04
 007b | Epic high view in the morning: a white foaming mountain river joins a broad green river between steep hills covered with oak and pine, mist rising, slow forward glide. |
 008b | Dawn, wide shot: a very small village of ten stone houses with slate roofs on a river terrace, thin blue smoke rising from the hearths, steep pine and oak hills behind. |
@@ -49,8 +49,8 @@ L06
 12 | Misty morning light: tall yellow grass parts beside a forest path and one tiger steps out onto the path, head low, shoulders rolling, staring at the viewer. | T
 L07
 013b | Low morning sun and dust among oak trees, medium close shot of one man alone: the farmer shouts with wide open mouth and swings a long stick over his head. | F
-014b | Low morning sun and dust among oak trees, tense wide side view. On the left the farmer alone shouts and swings a long stick. On the right, ten steps away, one tiger crouches flat to the ground, facing left towards him, ears back, snarling. | F T
-015b | Golden dust among oak trees: exactly two brown bullocks gallop away from the viewer along a forest path towards distant stone houses. No people. |
+014c | Low morning sun and dust. Exactly one man and one tiger face each other across an empty forest path. On the left the farmer raises a long stick with both hands and shouts. On the right one tiger crouches flat to the ground facing him, ears back, snarling. | F T
+015c | Golden dust, seen from behind: a pair of brown bullocks, two animals side by side, gallops away along a forest path towards distant stone houses. |
 L08
 016b | Fast tracking shot, the camera races alongside: one tiger sprints from right to left between oak trunks, legs stretching and gathering under its body, leaves and dust flying, the background blurred by speed. | T | drain
 017b | Dynamic side view in an oak forest, everything moves from right to left. The farmer runs away towards the left edge, looking back in terror, a big wooden plough falling from his shoulders behind his back. From the right one tiger is in mid-leap behind him, front paws reaching for the falling plough. | F T | ink
@@ -59,6 +59,7 @@ L08
 L09
 020b | Warm late afternoon, wide side view in an oak forest: two old hill men climb a steep stony path one behind the other, the first bent low under a big sack on his back. | S
 021b | Close shot in a shaded thicket of oak leaves: the face of one tiger half hidden by leaves, its amber eyes slowly follow something from left to right. | T
+134 | Late afternoon, seen from behind: two hill men with loads on their backs climb away from the viewer along a steep narrow path into dark oak forest. |
 L10
 22 | Dynamic side view on a steep forest path, late light: one tiger has clamped its jaws on a big sack and pulls it backwards to the right; on the left the porter has let go of the sack and falls back against the slope, unhurt. | S T
 023b | Wide side view on a steep oak hillside, late light: one tiger trots downhill from left to right with a big torn cloth sack hanging from its jaws, brown crumbs falling from it. | T
