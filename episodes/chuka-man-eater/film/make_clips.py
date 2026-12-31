@@ -209,7 +209,7 @@ L47
 L48
 127 | Warm night: a small hill village glows with hearth fires, doors stand open, warm light falls on the stone lanes. |
 128 | Warm night: a family of Kumaoni villagers sits in an open doorway beside a hearth fire, an old man smiles faintly. |
-129b | Moonlit blue night, clearly visible, side view: one adult tigress walks along a river bank from left to right, and two small tiger cubs of the same size walk close behind her tail, one after the other. | G
+129c | Moonlit blue night, clearly visible, wide shot: two tiny tiger cubs walk side by side in front along a sandy river bank, clearly apart from each other, and one adult tigress walks a few steps behind them, watching over both. | G
 130 | Moonlit blue night, slow rise: a tigress stands on a river rock and looks across the water at distant village lights, then turns away into the forest. | G
 """
 
