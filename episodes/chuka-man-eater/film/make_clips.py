@@ -4,6 +4,19 @@ from pathlib import Path
 D = Path(__file__).parent
 ST = "Cinematic painted concept art for a serious historical thriller for adults: semi-realistic digital oil painting in motion, visible brush strokes, dramatic lighting, deep shadows, muted earthy colours, epic wide-screen composition, tense and grave mood. Setting: Himalayan foothills of Kumaon, India, 1930s, only tall sal trees, oaks and pines on steep hills."
 EN = "Realistic adult human anatomy, normal head size, small natural eyes, weathered serious faces. Not a cartoon, not a children's film, no big eyes, no exaggerated features, no comic expression, no photograph. No text, no border, no blood, no gore."
+KID = "Realistic child, natural proportions, thin serious face, warm wool clothes. Not a cartoon, no big eyes. Oil painting, no text, no border."
+WILD = "Realistic animals and landscape with natural proportions. Not a cartoon. Oil painting, no text, no border."
+MAN = re.compile(r"\b(man|men|villagers?|hunter|officer|official|farmer|porter|mother|crowd|people sit|family|hand|fingers|finger|boot|knee)\b")
+
+
+def end(pic, who):
+    """The closing sentence names only what is in the picture: "weathered adult faces" once grew a man's face out of a still life and made two boys old."""
+    p = pic.replace("No people", "").replace("no people", "")
+    if "B" in who: return KID
+    if set(who) & set("FHSIW") or MAN.search(p): return EN
+    return KID if "B" in who or "boy" in p or "brothers" in p else WILD
+
+
 C = {
 "T": "One single tiger with one head, realistic anatomy: a massive scarred male Bengal tiger, deep orange coat, black stripes, cold amber eyes, short natural cheek fur, no mane.",
 "Z": "One single tiger with one head, fast asleep, both eyes shut tight, head lying on the ground: a big male Bengal tiger, deep orange coat, black stripes, realistic anatomy.",
@@ -48,42 +61,42 @@ L09
 021b | Close shot in a shaded thicket of oak leaves: the face of one tiger half hidden by leaves, its amber eyes slowly follow something from left to right. | T
 L10
 22 | Dynamic side view on a steep forest path, late light: one tiger has clamped its jaws on a big sack and pulls it backwards to the right; on the left the porter has let go of the sack and falls back against the slope, unhurt. | S T
-23 | Wide shot from above, late light: one tiger trots down a steep forested hillside carrying a big torn sack in its jaws, brown sugar lumps rolling behind it. No people. | T
+023b | Wide side view on a steep oak hillside, late light: one tiger trots downhill from left to right with a big torn cloth sack hanging from its jaws, brown crumbs falling from it. | T
 24 | Evening, medium shot: the porter sits on a rock, breathing hard, slowly looks at his own empty hands, then down the dark slope. | S
 L11
-25 | Dusk, still life, slow push-in: a broken wooden plough and a torn empty sack lie side by side on a dark forest floor. |
-26 | Blazing hot summer noon, wide shot: a dry grassy hillside shimmers in the heat below dark forest, cicada stillness, slow drift. |
+025b | Dusk, still life on a dark forest floor of oak leaves, slow push-in: a broken wooden plough beam and an empty torn cloth sack lie side by side. |
+026b | Blazing white noon: a steep dry grass slope shimmers with heat below a dark oak forest, slow drift, grass heads trembling. |
 L12
-27 | Bright hot morning, wide high view: a large hill village with solid stone houses and terraced fields on a mountainside, thousands of feet above a shining river. |
+027b | Bright hot morning, wide high view: a large mountain village of solid stone houses with slate roofs and terraced fields on a high ridge, pine and oak forest around it, a thin silver river far below. |
 28 | Bright morning: seven hill men in turbans sit talking on an open grassy slope while a herd of brown and white cattle grazes around them, dark forest edge behind. |
-29 | Bright morning, seen from behind: a teenage hill boy with a stick walks away over open grass towards a dark forest edge where three cows are wandering. | B
+029b | The back of a teenage hill boy in a brown wool coat, holding a stick, walking away from the viewer over open grass towards a dark oak forest where three cows wander, bright morning. |
 L13
-30 | Hot white noon, slow push-in: several hill men sleep in the shade of a big tree, turbans over their eyes, a stick fallen in the grass. |
-31 | Hot afternoon, low shot: long shadows creep across an empty grassy slope towards a dark forest edge, no people, no animals, grass moving in slow wind. | | drain
+030b | Hot white noon, medium shot: three bearded hill men in turbans lie asleep on the grass in the shade of a big oak, one with his turban cloth over his eyes, a herding stick beside him. |
+031b | Hot afternoon, low wide shot: long shadows of oak trees creep across an empty grassy slope towards a dark forest edge, grass moving in slow wind. | | drain
 L14
-32 | Afternoon forest edge, medium shot: one small reddish brown barking deer stands stiff at the edge of trees, head up, barking in alarm. |
-33 | Late afternoon, medium shot: hill men in turbans jump to their feet on a grassy slope and look around in alarm, the slope behind them empty. |
-34 | Seen from behind, late afternoon: a teenage hill boy walks alone into a dark wall of forest, the leaves close behind him. | B | drain
+032b | Afternoon at the edge of an oak forest, medium shot: one small reddish brown barking deer stands stiff between tree trunks, head up, mouth open, calling in alarm. |
+033b | Late afternoon, medium shot on a grassy slope below an oak forest: four hill men in turbans scramble to their feet, startled from sleep, looking around for their cattle. |
+034b | The back of a teenage hill boy in a brown wool coat, walking away from the viewer into a dark wall of oak forest, branches closing behind him, late afternoon. | | drain
 L15
-35 | Wide shot, dust: a herd of brown and white cattle bursts out of dark forest and gallops down towards a stony ravine in panic. | | ink
-36 | Wide shot, dust: one tiger bounds out of dark forest after fleeing cattle, seen from the side, great leaping strides across a stony ravine. | T | ink
+035b | Wide shot, dust: a herd of brown and white cattle bursts out of a dark oak forest and gallops down a stony slope in panic towards the viewer. | | ink
+036b | Fast tracking shot from the side, dust: one tiger races down a stony slope out of a dark oak forest in great bounding leaps, all four paws off the ground. | T | ink
 37 | Late afternoon: the mother pushes through a crowd of villagers on high ground, one hand raised, her face full of fear, calling out. | W
 L16
-38 | Seen from behind, low light: the mother walks alone into a dark dense forest, a crowd of men standing far behind at the edge. | W | ink
+038b | The back of a thin hill woman with a grey shawl over her head, walking away from the viewer alone into a dark dense oak forest, low light between the trunks. | | ink
 39 | Dark forest, medium shot from the side: the mother kneels on the forest floor in a single shaft of light, head bowed, shawl over her face, only leaves around her. | W | ink
-40 | Night, slow drift: a stone house in a hill village with one small oil lamp in the doorway, a shepherd's stick leaning on the wall, no people. | | ink
+040b | Night, slow drift: one stone house with a slate roof on a mountain ridge under pines, one small oil lamp burning in its open doorway, a herding stick leaning on the wall. | | ink
 L17
 133 | Evening firelight, medium shot: hill villagers sit around the hunter in a stone courtyard, an old man tells him something with his hands, the hunter listens gravely. | H
-41 | Dusty forest light, powerful side view: five cows and bulls stand shoulder to shoulder with lowered horns and charge forward together. |
-42 | Dusty forest light: one tiger, ears flat, snarling, gives ground and backs away to the right through dry leaves. | T
+041b | Dusty oak forest light, powerful low view: five brown and white hill cattle with short horns charge forward shoulder to shoulder, heads lowered, dust exploding under their hooves. |
+042b | Dusty oak forest light, side view: one tiger backs away step by step to the right, body low, ears flat, teeth bared in a snarl, dry leaves flying under its paws. | T
 L18
-43 | Bright afternoon, wide high shot: a harvested wheat field of golden stubble on a hillside, exactly two small boys sit close together in the very middle, a few cows around, a dark fringe of bushes at the far edge. |
-44 | Bright afternoon, medium shot: two hill brothers, about twelve and ten, serious faces, sit back to back on golden stubble, the older one wears a red cap. |
+043b | Bright afternoon, wide high shot: a harvested field of golden stubble on a mountainside, two small boys in brown wool coats sit close together in the very middle, a few cows around them, dark bushes at the far edge, pine hills behind. |
+044b | Bright afternoon, medium shot: two young hill brothers, a boy of twelve in a red cap and a boy of ten, both in brown wool coats, sit side by side on golden stubble, watching the bushes, serious. |
 131 | Bright afternoon, wide side view: a dark fringe of bushes at the edge of a golden stubble field, a steep forested mountain rising straight behind it, one cow grazing slowly towards the bushes. |
 L19
-45 | Low afternoon sun, seen from behind: two hill boys walk close together over golden stubble towards a fringe of dark bushes, the taller one in front wears a red cap. | | drain
+45 | The backs of two hill boys in brown wool coats walking away from the viewer close together over golden stubble towards a fringe of dark bushes, the taller one in front in a red cap, low afternoon sun. | | drain
 46 | Close shot of dark bushes at a field's edge: the leaves tremble, and two cold amber eyes of a tiger open in the shadow between them. | T | ink
-47 | Wide shot: a small boy stands completely alone in the middle of a large empty stubble field, back to the viewer, wind bending the dark bushes ahead. | B | ink
+47 | The back of a small hill boy in a brown wool coat, standing completely alone in a large empty stubble field, wind bending the dark bushes ahead of him, wide shot. | | ink
 L20
 48 | Dusk: a small hill boy runs down a stony path between terraces towards a village, mouth open, crying out. | B
 49 | Dusk turning to night, wide shot: a line of unarmed hill men with sticks and two burning torches walks into a dark densely wooded ravine. |
@@ -132,7 +145,7 @@ L30
 L31
 82 | Dappled light: one tiger struggles free from a tangle of thick hanging creepers on a forest slope. | T
 83 | Dappled light, seen from behind: one tiger gallops away uphill between big tree trunks, leaves flying. | T
-84 | Close-up, dappled light: weathered fingers of an old hunter hold up a few long orange and white hairs, a splintered rock behind. |
+84 | Close-up, dappled light: one weathered hand holds up a few long orange and white hairs, a splintered rock behind. |
 L32
 85 | Very hot afternoon, forest of tall straight sal trunks with a floor of dry leaves: the hunter sits on a small platform high in a tree and wipes his neck. | H
 86 | Hot afternoon: a small stone rolls and bounces down a steep dry hillside, a little dust, no animals. |
@@ -160,7 +173,7 @@ L38
 101 | Afternoon: two hill men high in a tree shake its branches hard, leaves rain down, the officer stands below. | I
 102 | Afternoon shade: the hunter climbs silently onto the leaning lattice trunk of an old fig tree, rifle slung on his back. | H
 L39
-103 | Afternoon, seen from high above: the officer and two hill men walk away on a forest path, growing smaller. | I
+103 | Afternoon, seen from high above: three men with their backs to the viewer walk away on a forest path between oaks, growing smaller. |
 104 | Afternoon: one red-faced brown monkey on a high branch across a valley screams a warning, mouth wide, staring down. |
 105 | Close-up, afternoon shade: the hunter turns only his eyes to the side, his face tense, dark lattice wood behind him. | H
 L40
@@ -173,7 +186,7 @@ L41
 111 | High view straight down through a lattice of dark roots: far below one tiger sleeps on its side on dry leaves. | Z
 L42
 112 | Close shot, afternoon shade: a rifle barrel pushes slowly between thick tangled roots and stops, stuck at a wrong angle. |
-113 | Extreme close-up: brittle brown leaves under an old hunter's knee on a tree seat, one leaf slowly cracking. |
+113 | Extreme close-up: brittle brown leaves on the hollow seat of an old tree, one leaf slowly bends and cracks. |
 114 | Late afternoon, wide shot: long golden light creeps up a wooded valley wall, shadow filling the valley below. |
 L43
 115 | Close-up, very slow push-in, low warm light: the hunter closes his eyes for a moment, deep lines in his face, then opens them. | H
@@ -207,7 +220,7 @@ def build():
             cur = r.strip(); lines[cur] = []; continue
         n, pic, who, *fx = [x.strip() for x in r.split("|")] + ([""] if r.count("|") < 2 else [])
         who = who.split(); i = re.sub(r"\d+", lambda m: f"{int(m[0]):03d}", n); lines[cur].append(i)
-        out.append({"name": f"ChukaF_{i}", "prompt": " ".join([ST, pic, *(C[w] for w in who), EN]), "seconds": 8, "cat": "T" in who or "Z" in who or "G" in who or "tiger cubs" in pic, "fx": fx[0] if fx else ""})
+        out.append({"name": f"ChukaF_{i}", "prompt": " ".join([ST, pic, *(C[w] for w in who), end(pic, who)]), "seconds": 8, "cat": "T" in who or "Z" in who or "G" in who or "tiger cubs" in pic, "fx": fx[0] if fx else ""})
     return out, lines
 
 
