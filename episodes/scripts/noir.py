@@ -42,7 +42,7 @@ def frame(rgb, lo, hi, g, red=False):
     am = (blur((am * 255).astype(np.uint8), 1.0) / 255)[..., None]
     out = out * (1 - am) + np.array([236, 158, 38], np.float32) * (.45 + .55 * v[..., None]) * am
     if red:                                               # the one red thing of the shot stays red
-        m = np.clip((r - np.maximum(gg, b)) / mx * 5 - 2.4, 0, 1) * np.clip(mx / 40 - .6, 0, 1); m = (blur((m * 255).astype(np.uint8), 1.6) / 255)[..., None]
+        m = np.clip((r - np.maximum(gg, b)) / mx * 5 - 2.4, 0, 1) * np.clip(mx / 40 - .6, 0, 1); m = m * np.clip(blur((m * 255).astype(np.uint8), 9) / 255 * 6 - 1.6, 0, 1); m = (blur((m * 255).astype(np.uint8), 1.6) / 255)[..., None]
         out = out * (1 - m) + np.array([205, 24, 26], np.float32) * (.4 + .8 * np.sqrt(v[..., None])) * m
     return out.clip(0, 255).astype(np.uint8)
 
