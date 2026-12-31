@@ -216,8 +216,8 @@ if __name__ == "__main__":
     (D / "clips_job.json").write_text(J(P))
     k = 22
     S = sorted(P, key=lambda p: p["name"])
-    for j in range(0, len(S), k):
-        (D / f"clips_{j // k + 1}.json").write_text(J(S[j:j + k]))
+    for j in range(6):
+        (D / f"clips_{j + 1}.json").write_text(J(S[j * k:(j + 1) * k if j < 5 else None]))
     N = json.loads((D / "narration.json").read_text())
     for l in N["lines"]: l["shots"] = lines[l["id"]]
     (D / "narration.json").write_text(json.dumps(N, ensure_ascii=False, indent=1))

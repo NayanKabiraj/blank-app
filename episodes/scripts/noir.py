@@ -37,6 +37,8 @@ def frame(rgb, lo, hi, g):
     out = out * (1 - .92 * ink)
     r, gg, b = f[..., 0], f[..., 1], f[..., 2]; mx = np.maximum(f.max(2), 1)
     am = np.clip((r - b) / mx * 2.4 - 1.15, 0, 1) * np.clip((gg - .28 * r) / mx * 5, 0, 1) * np.clip((mx / hi) * 1.8 - .75, 0, 1)
+    wide = blur((am * 255).astype(np.uint8), 26) / 255           # a tiger's coat is a big orange area, an eye or a lamp is a small spot in the dark
+    am = am * np.clip(1.5 - wide * 9, 0, 1) * (mx / hi > .5)
     am = (blur((am * 255).astype(np.uint8), 1.0) / 255)[..., None]
     return (out * (1 - am) + np.array([236, 158, 38], np.float32) * (.45 + .55 * v[..., None]) * am).clip(0, 255).astype(np.uint8)
 
