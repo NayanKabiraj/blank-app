@@ -1,0 +1,316 @@
+{
+ "music": {
+  "file": "assets/music/shadow-of-kumaon.mp3",
+  "db": -22
+ },
+ "sfx_dir": "/tmp/claude-0/s/462806774021/scratchpad/sfx",
+ "sfx": {
+  "Chuka2_012": [
+   [
+    "steps",
+    0.2,
+    -17,
+    3.6
+   ],
+   [
+    "growl2",
+    2.6,
+    -9
+   ]
+  ],
+  "Chuka2_013b": [
+   [
+    "heart",
+    0.1,
+    -9,
+    3.6
+   ]
+  ],
+  "Chuka2_014c": [
+   [
+    "beast",
+    0.2,
+    -9,
+    4.4
+   ],
+   [
+    "heart",
+    1.0,
+    -11,
+    3.4
+   ]
+  ],
+  "Chuka2_015c": [
+   [
+    "hooves",
+    0,
+    -10,
+    4.3
+   ]
+  ],
+  "Chuka2_016b": [
+   [
+    "run",
+    0.4,
+    -12
+   ],
+   [
+    "run",
+    2.3,
+    -9
+   ],
+   [
+    "growl2",
+    1.6,
+    -12,
+    2.6
+   ],
+   [
+    "riser",
+    1.0,
+    -13,
+    3.4
+   ]
+  ],
+  "Chuka2_017c": [
+   [
+    "whoosh2",
+    0.5,
+    -8
+   ],
+   [
+    "roar",
+    1.0,
+    -6
+   ]
+  ],
+  "Chuka2_018b": [
+   [
+    "boom",
+    0,
+    -4
+   ],
+   [
+    "snap2",
+    0.12,
+    -6
+   ],
+   [
+    "snap",
+    0.9,
+    -9
+   ],
+   [
+    "growl",
+    1.6,
+    -9
+   ]
+  ],
+  "Chuka2_019b": [
+   [
+    "heart",
+    0.3,
+    -13,
+    3.6
+   ]
+  ],
+  "Chuka2_078": [
+   [
+    "steps",
+    0.4,
+    -19,
+    3.5
+   ]
+  ],
+  "Chuka2_079": [
+   [
+    "growl2",
+    1.4,
+    -12
+   ],
+   [
+    "heart",
+    2.2,
+    -11,
+    3.0
+   ]
+  ],
+  "Chuka2_080b": [
+   [
+    "heart",
+    0,
+    -9,
+    3.5
+   ],
+   [
+    "rifle",
+    3.75,
+    -2.5
+   ],
+   [
+    "boom",
+    3.76,
+    -6
+   ]
+  ],
+  "Chuka2_081": [
+   [
+    "roar",
+    0.5,
+    -7
+   ],
+   [
+    "run",
+    1.2,
+    -11
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "scene_id": "L06",
+   "act": "paint",
+   "lead_s": 0.9,
+   "voice_from": 57.5,
+   "voice_s": 7.3,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Chuka2_011b",
+     "in": 0,
+     "duration_s": 3.7
+    },
+    {
+     "clip": "Chuka2_012",
+     "in": 0,
+     "duration_s": 5.3
+    }
+   ]
+  },
+  {
+   "scene_id": "L07",
+   "act": "paint",
+   "lead_s": 0.4,
+   "voice_from": 64.8,
+   "voice_s": 12.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Chuka2_013b",
+     "in": 0,
+     "duration_s": 4.4
+    },
+    {
+     "clip": "Chuka2_014c",
+     "in": 0,
+     "duration_s": 4.7
+    },
+    {
+     "clip": "Chuka2_015c",
+     "in": 0,
+     "duration_s": 4.6
+    }
+   ]
+  },
+  {
+   "scene_id": "L08",
+   "act": "paint",
+   "lead_s": 0.2,
+   "voice_from": 77.7,
+   "voice_s": 15.5,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Chuka2_016b",
+     "in": 0.6,
+     "duration_s": 4.5
+    },
+    {
+     "clip": "Chuka2_017c",
+     "in": 0,
+     "duration_s": 2.7
+    },
+    {
+     "clip": "Chuka2_018b",
+     "in": 0,
+     "duration_s": 3.7
+    },
+    {
+     "clip": "Chuka2_019b",
+     "in": 0,
+     "duration_s": 5.9
+    }
+   ]
+  },
+  {
+   "scene_id": "L30",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 392.5,
+   "voice_s": 16.7,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Chuka2_078",
+     "in": 0,
+     "duration_s": 4.9,
+     "zoom": 1.12,
+     "zx": 1,
+     "zy": 0.3
+    },
+    {
+     "clip": "Chuka2_079",
+     "in": 0,
+     "duration_s": 5.1,
+     "zoom": 1.25,
+     "zx": 1,
+     "zy": 0.2
+    },
+    {
+     "clip": "Chuka2_080b",
+     "in": 1.92,
+     "duration_s": 4.3
+    },
+    {
+     "clip": "Chuka2_081",
+     "in": 0.9,
+     "duration_s": 4.6
+    }
+   ]
+  },
+  {
+   "scene_id": "E",
+   "act": "card",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 3.5,
+     "card": [
+      [
+       470,
+       "चूका का आदमख़ोर",
+       160,
+       [
+        250,
+        240,
+        214
+       ]
+      ],
+      [
+       640,
+       "2D + SOUND EFFECTS SAMPLE",
+       50,
+       [
+        240,
+        176,
+        60
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
