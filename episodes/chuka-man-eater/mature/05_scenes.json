@@ -1,0 +1,112 @@
+{
+ "music": {
+  "file": "assets/music/shadow-of-kumaon.mp3",
+  "db": -22
+ },
+ "scenes": [
+  {
+   "scene_id": "A",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 10.6,
+   "voice_s": 9.45,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaP_p05",
+     "in": 0,
+     "duration_s": 5.2
+    },
+    {
+     "clip": "ChukaP_p06",
+     "in": 0,
+     "duration_s": 7.9
+    }
+   ]
+  },
+  {
+   "scene_id": "B",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 44.2,
+   "voice_s": 6.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaP_p01",
+     "in": 0,
+     "duration_s": 7.9
+    }
+   ]
+  },
+  {
+   "scene_id": "C",
+   "act": "paint",
+   "lead_s": 0.4,
+   "voice_from": 77.7,
+   "voice_s": 10.4,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaP_p03",
+     "in": 0,
+     "duration_s": 7.2
+    },
+    {
+     "clip": "ChukaP_p04",
+     "in": 1.9,
+     "duration_s": 4.6
+    }
+   ]
+  },
+  {
+   "scene_id": "D",
+   "act": "paint",
+   "lead_s": 0.1,
+   "voice_from": 24.25,
+   "voice_s": 6.15,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "ChukaP_p02",
+     "in": 1.6,
+     "duration_s": 6.4
+    }
+   ]
+  },
+  {
+   "scene_id": "E",
+   "act": "card",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 3.5,
+     "card": [
+      [
+       470,
+       "चूका का आदमख़ोर",
+       160,
+       [
+        236,
+        226,
+        196
+       ]
+      ],
+      [
+       640,
+       "PAINTED + NOIR TEST",
+       50,
+       [
+        232,
+        176,
+        60
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
