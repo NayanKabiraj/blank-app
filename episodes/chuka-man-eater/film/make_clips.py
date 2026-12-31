@@ -186,8 +186,8 @@ L41
 110 | Close-up in soft shade: one tiger lies with its chin on the ground, sleepy, blinks slowly, flies circle, then its eyes close and stay shut. | T
 111 | High view straight down through a lattice of dark roots: far below one tiger sleeps on its side on dry leaves. | Z
 L42
-112 | Close shot, afternoon shade: a rifle barrel pushes slowly between thick tangled roots and stops, stuck at a wrong angle. |
-113 | Extreme close-up: brittle brown leaves on the hollow seat of an old tree, one leaf slowly bends and cracks. |
+112b | Afternoon shade, medium close shot: the hunter sits in the fork of an old tree and peers down through a gap between thick tangled branches, his rifle barrel caught among them, and slowly draws it back. | H
+113b | Afternoon shade, medium shot: the hunter, sitting in the fork of an old tree on a bed of dry leaves, begins to rise, then freezes halfway, jaw clenched, listening. | H
 114 | Late afternoon, wide shot: long golden light creeps up a wooded valley wall, shadow filling the valley below. |
 L43
 115 | Close-up, very slow push-in, low warm light: the hunter closes his eyes for a moment, deep lines in his face, then opens them. | H
@@ -195,7 +195,7 @@ L43
 117 | Night, clearly visible warm firelight: five villagers with grave faces, men in turbans and a woman in a shawl, sit close around a small fire in a stone courtyard, listening into the dark. |
 L44
 118 | Afternoon shade, side view, no rifle fired: the hunter leans far out from the leaning lattice trunk with both hands on his rifle, the barrel pointing down behind him. | H
-119 | Extreme close-up in warm shade: an old hunter's finger rests on a rifle trigger, a drop of sweat falls from his wrist. |
+119b | Extreme close-up in warm low light: the hunter's face pressed beside his rifle stock, a drop of sweat runs down his temple, he looks sharply downwards and holds his breath. | H
 120 | Close-up in warm shade: the sleeping face of one tiger, breath moving a dry leaf in front of its nose. | Z
 L45
 121 | Wide shot, late afternoon: a flock of dark birds bursts out of the treetops above a forested valley. |
@@ -205,11 +205,11 @@ L46
 124 | Morning light, close shot: the hunter crouches and looks down thoughtfully at three small lead pellets in his open palm. | H
 L47
 125 | Morning light, slow push-in: a small hill boy of ten stands completely still in a crowd of grown men, looking down at something out of frame, his face quiet. | B
-126 | Morning light, medium shot: an old villager lays his hand gently on the shoulder of a small hill boy. | B
+126b | Morning light, medium shot: an old bearded villager stands behind a small standing boy in a brown wool coat and lays one hand gently on his shoulder, both looking down quietly. |
 L48
 127 | Warm night: a small hill village glows with hearth fires, doors stand open, warm light falls on the stone lanes. |
 128 | Warm night: a family of Kumaoni villagers sits in an open doorway beside a hearth fire, an old man smiles faintly. |
-129 | Moonlit blue night, clearly visible: across a silver river, one tigress walks along the bank with exactly two small cubs behind her. | G
+129b | Moonlit blue night, clearly visible, side view: one adult tigress walks along a river bank from left to right, and two small tiger cubs of the same size walk close behind her tail, one after the other. | G
 130 | Moonlit blue night, slow rise: a tigress stands on a river rock and looks across the water at distant village lights, then turns away into the forest. | G
 """
 

@@ -5,7 +5,7 @@ D = Path(__file__).parent; N = json.loads((D / "narration.json").read_text()); V
 TRIM = json.loads((D / "trim.json").read_text()) if (D / "trim.json").exists() else {}
 LEAD = {"L01": 1.6, "L04": 1.6, "L09": 1.0, "L11": .6, "L12": 1.2, "L18": 1.4, "L21": 1.6, "L25": 1.4, "L27": 1.6, "L28": 1.2, "L32": 1.4, "L36": 1.4, "L42": 1.0, "L46": 1.8, "L48": 1.2}
 TAIL = {"L03": 2.2, "L08": 2.0, "L10": 1.4, "L16": 3.0, "L19": 2.6, "L20": 2.4, "L23": 1.6, "L27": 3.0, "L28": 1.6, "L30": 1.6, "L35": 2.4, "L41": 2.8, "L43": 1.6, "L44": 3.0, "L45": 4.0, "L47": 2.2, "L48": 4.0}
-ZOOM = {"066b": {"zoom": 1.4, "zx": 1, "zy": .4}, "104": {"zoom": 1.6, "zx": .2, "zy": .35}, "050": {"zoom": 1.55, "zx": .56, "zy": .95}}           # moves in on the thing the line is about
+ZOOM = {"130": {"zoom": 1.32, "zx": .85, "zy": 1}, "066b": {"zoom": 1.4, "zx": 1, "zy": .4}, "104": {"zoom": 1.6, "zx": .2, "zy": .35}, "050": {"zoom": 1.55, "zx": .56, "zy": .95}}           # moves in on the thing the line is about
 HUSH = set()                                                 # clip sound is muted, so the music plays through: a stop would be dead silence
 W, G, Y = (250, 240, 214), (170, 176, 160), (240, 176, 60)
 card = lambda i, d, *r: {"scene_id": i, "act": "card", "lead_s": 0, "voice_s": None, "music_off_from": None, "shots": [{"duration_s": d, "card": r}]}
