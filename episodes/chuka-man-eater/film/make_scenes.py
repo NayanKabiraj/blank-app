@@ -27,5 +27,6 @@ S = [x for s in out for x in s["shots"]]; t = sum(x["duration_s"] for x in S)
 print(f"{t / 60:.1f} min, {len(S)} shots, average {t / len(S):.1f} s, silence {1 - sum(V) / t:.0%}, little air at", short)
 CH = {"L01": "दस फ़ुट नीचे सोता बाघ", "L04": "हल वाला आदमी", "L09": "गुड़ की बोरी", "L12": "थाक का दिन", "L18": "दो भाई और लाल टोपी", "L21": "कॉर्बेट घाटी में", "L24": "जामुन के पेड़ पर रात", "L28": "नाले की गुर्राहट", "L32": "बाघिन और दो शावक", "L36": "झुका हुआ पेड़", "L42": "एक मुश्किल फ़ैसला", "L46": "अगली सुबह"}
 M = json.loads((D / "meta.json").read_text())             # what shorts/docfilm.py publish needs: one beat per scene, so the chapters carry the real times
-M |= {"beats": [{"chapter": CH[s["scene_id"]]} if s["scene_id"] in CH else {} for s in out], "durations": [round(sum(x["duration_s"] for x in s["shots"]), 3) for s in out]}
+TX = {l["id"]: l["text"] for l in N["lines"]}
+M |= {"beats": [({"chapter": CH[s["scene_id"]]} if s["scene_id"] in CH else {}) | ({"text": TX[s["scene_id"]], "voice": [s["lead_s"], s["voice_s"]]} if s["scene_id"] in TX else {}) for s in out], "durations": [round(sum(x["duration_s"] for x in s["shots"]), 3) for s in out]}
 (D / "film.json").write_text(json.dumps(M, ensure_ascii=False, indent=1))
