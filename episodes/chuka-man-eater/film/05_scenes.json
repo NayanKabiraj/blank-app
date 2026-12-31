@@ -50,7 +50,7 @@
    "lead_s": 0.5,
    "voice_from": 20.6,
    "voice_s": 10.2,
-   "music_off_from": 10.7,
+   "music_off_from": null,
    "shots": [
     {
      "clip": "ChukaF_005",
@@ -379,7 +379,7 @@
    "lead_s": 0.5,
    "voice_from": 189.5,
    "voice_s": 14.6,
-   "music_off_from": 15.1,
+   "music_off_from": null,
    "shots": [
     {
      "clip": "ChukaF_038",
@@ -479,7 +479,7 @@
    "lead_s": 0.5,
    "voice_from": 246.4,
    "voice_s": 17.4,
-   "music_off_from": 17.9,
+   "music_off_from": null,
    "shots": [
     {
      "clip": "ChukaF_048",
@@ -1004,7 +1004,7 @@
    "lead_s": 0.5,
    "voice_from": 550.8,
    "voice_s": 7,
-   "music_off_from": 7.5,
+   "music_off_from": null,
    "shots": [
     {
      "clip": "ChukaF_110",
@@ -1074,7 +1074,7 @@
    "lead_s": 0.5,
    "voice_from": 584.8,
    "voice_s": 8.6,
-   "music_off_from": 9.1,
+   "music_off_from": null,
    "shots": [
     {
      "clip": "ChukaF_118",
@@ -1099,7 +1099,7 @@
    "lead_s": 0.5,
    "voice_from": 593.4,
    "voice_s": 6.6,
-   "music_off_from": 7.1,
+   "music_off_from": null,
    "shots": [
     {
      "clip": "ChukaF_121",

@@ -117,7 +117,7 @@ def main(scenes, clips, voice, out):
             vo[a:a + len(x)] += x[:N - a]; spans.append((a / SR, a / SR + sc["voice_s"])); env[max(0, a - SR // 4):a + len(x)] = 10 ** (-12 / 20)
         if sc.get("music_off_from") is not None:
             env[int((t0 + sc["music_off_from"]) * SR):int((t0 + sum(s["duration_s"] for s in sc["shots"])) * SR)] = 0
-    for s, *_ in jobs:
+    for s, *_ in jobs if F.get("clip_sound") else []:        # muted unless the film asks for it (owner, 31 Dec 2026: only narration and music)
         if not s.get("clip") or (s.get("comic") or {}).get("freeze"):
             continue
         lead = min(.3, s["in"], s["_t"]); x = pcm(clips / f"{s['clip']}.mp4", tmp, s["in"] - lead, s["duration_s"] + lead + .3); a = int((s["_t"] - lead) * SR); x = x[:N - a].copy()
