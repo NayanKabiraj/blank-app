@@ -137,22 +137,22 @@ L28
 75 | Dim green light, close shot: dense dark bushes at the end of a narrow ravine shake, and behind the leaves one tiger's snarling face is half visible. | T
 L29
 76 | Dim green light, medium shot: the hunter walks slowly backwards down a rocky ravine, rifle held ready, eyes fixed ahead, not running. | H
-77 | Extreme close-up in dim light: a boot steps carefully backwards onto a flat stone between loose rocks. |
+077b | The back of an old hunter in a khaki shirt and wide-brim hat fills the left of the frame as he steps slowly backwards down a rocky ravine towards the viewer, rifle pointed ahead at dark shaking bushes, dim green light. |
 L30
 78 | Bright forest light, wide side view: the hunter and three hill men sit in a row at the edge of a steep bank and look across a ravine. | H
 79 | Dappled light, across a ravine: a slope covered with brown dry leaves, two round tiger ears move slightly behind a small bush. | T
-80 | Dappled light: the hunter stands up, puts the rifle to his shoulder and fires, a puff of smoke from the barrel. | H
+080b | Dappled light, side view: the hunter kneels with the rifle at his shoulder, aims to the right and fires once, a flash and white smoke burst from the barrel, his shoulder jerks back. | H
 81 | Dappled light, dynamic side view: one tiger springs straight up into the air above a leaf-covered slope, dry leaves and dust exploding under it. | T
 L31
 82 | Dappled light: one tiger struggles free from a tangle of thick hanging creepers on a forest slope. | T
-83 | Dappled light, seen from behind: one tiger gallops away uphill between big tree trunks, leaves flying. | T
-84 | Close-up, dappled light: one weathered hand holds up a few long orange and white hairs, a splintered rock behind. |
+083b | Dappled light, seen from behind: one tiger bounds away from the viewer uphill between big tree trunks, growing smaller until the forest hides it, leaves flying. | T
+084b | Close-up, dappled light: a few long orange and white animal hairs caught on a freshly splintered grey rock tremble in the breeze, torn creeper leaves around. |
 L32
 85 | Very hot afternoon, forest of tall straight sal trunks with a floor of dry leaves: the hunter sits on a small platform high in a tree and wipes his neck. | H
 86 | Hot afternoon: a small stone rolls and bounces down a steep dry hillside, a little dust, no animals. |
 87 | Hot afternoon, wide shot: one adult tigress walks down a forest slope and behind her walk exactly two small tiger cubs in a line. | G
 L33
-88 | Low shot at ground level, golden light: exactly two small tiger cubs walk carefully one behind the other over big dry leaves. |
+088b | Low shot at ground level, golden light: two small tiger cubs, side by side and nearly the same size, walk carefully over big dry leaves towards the viewer, placing their paws slowly. |
 89 | Golden light: one adult tigress stops with one paw raised and listens, behind her exactly two small cubs freeze motionless. | G
 132 | Golden light, close shot: a big soft striped paw of a tigress is set down slowly and silently on dry leaves, then a second, tiny paw steps into the same place. |
 L34
