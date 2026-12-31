@@ -72,6 +72,7 @@ L16
 39 | Dark forest, medium shot from the side: the mother kneels on the forest floor in a single shaft of light, head bowed, shawl over her face, only leaves around her. | W | ink
 40 | Night, slow drift: a stone house in a hill village with one small oil lamp in the doorway, a shepherd's stick leaning on the wall, no people. | | ink
 L17
+133 | Evening firelight, medium shot: hill villagers sit around the hunter in a stone courtyard, an old man tells him something with his hands, the hunter listens gravely. | H
 41 | Dusty forest light, powerful side view: five cows and bulls stand shoulder to shoulder with lowered horns and charge forward together. |
 42 | Dusty forest light: one tiger, ears flat, snarling, gives ground and backs away to the right through dry leaves. | T
 L18
@@ -214,8 +215,9 @@ if __name__ == "__main__":
     J = lambda ps: json.dumps({"title": "Chuka film", "kind": "t2v", "ratio": "16:9", "enhance": False, "prompts": [{k: p[k] for k in ("name", "prompt", "seconds")} for p in ps]}, ensure_ascii=False, indent=1)
     (D / "clips_job.json").write_text(J(P))
     k = 22
-    for j in range(0, len(P), k):
-        (D / f"clips_{j // k + 1}.json").write_text(J(P[j:j + k]))
+    S = sorted(P, key=lambda p: p["name"])
+    for j in range(0, len(S), k):
+        (D / f"clips_{j // k + 1}.json").write_text(J(S[j:j + k]))
     N = json.loads((D / "narration.json").read_text())
     for l in N["lines"]: l["shots"] = lines[l["id"]]
     (D / "narration.json").write_text(json.dumps(N, ensure_ascii=False, indent=1))
