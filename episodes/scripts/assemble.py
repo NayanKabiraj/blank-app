@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from comic import comic
 HI, HL = str(ROOT / "assets/fonts/Khand-Devanagari-Bold.ttf"), str(ROOT / "assets/fonts/Khand-Latin-Bold.ttf")
 GRADE = {"cold_open": "eq=contrast=1.08:saturation=1.08,colorbalance=rs=-0.04:bs=0.06:rh=0.06:bh=-0.05",
-         "act1": "eq=contrast=1.04:saturation=1.06,colorbalance=rm=0.04:bm=-0.04:rh=0.03", "noir": "eq=contrast=1.06:saturation=0.92", "paint": "null", "card": "null"}
+         "act1": "eq=contrast=1.04:saturation=1.06,colorbalance=rm=0.04:bm=-0.04:rh=0.03", "noir": "eq=contrast=1.06:saturation=0.92", "paint": "eq=gamma=1.16:saturation=1.03", "card": "null"}
 
 
 def ff(*a):
