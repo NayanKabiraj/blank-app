@@ -153,12 +153,12 @@ L32
 87 | Hot afternoon, wide shot: one adult tigress walks down a forest slope and behind her walk exactly two small tiger cubs in a line. | G
 L33
 088b | Low shot at ground level, golden light: two small tiger cubs, side by side and nearly the same size, walk carefully over big dry leaves towards the viewer, placing their paws slowly. |
-89 | Golden light: one adult tigress stops with one paw raised and listens, behind her exactly two small cubs freeze motionless. | G
+089b | Golden light, wide side view: one adult tigress stands completely still with all four paws on the ground, head turned, listening; right behind her tail two very small tiger cubs stand frozen like statues. | G
 132 | Golden light, close shot: a big soft striped paw of a tigress is set down slowly and silently on dry leaves, then a second, tiny paw steps into the same place. |
 L34
 90 | Golden light: one tigress lies down on flat ground among dry leaves and looks calmly ahead. | G
 91 | Golden light, wide shot: exactly two small tiger cubs search with lowered heads around a large heap of dry leaves in a forest. |
-92 | Golden light, close shot: a cloud of dark flies circles above a big heap of dry leaves, exactly two tiger cubs lift their heads and look at it. |
+092b | Golden light, close low shot: two tiny fluffy tiger cubs with round ears sniff at a big heap of dry leaves, a cloud of small dark flies buzzing above it. |
 L35
 93 | Golden light, close shot through leaves: the hunter high in a tree has lowered his rifle and watches quietly, his lined face softened. | H
 94 | Evening, wide shot from behind: one tigress and exactly two small cubs wade through a shallow shining river towards dark hills. | G
@@ -167,16 +167,16 @@ L36
 96 | Dawn mist, side view: one tiger strides down a steep forest slope, a heavy dark shape dragging beside it half hidden by ferns. | T
 L37
 97 | Hot noon, wide shot: the hunter and the officer climb over huge fallen trees and boulders down a dark overgrown valley. | H I
-98 | Hot noon, medium shot: the hunter pushes through tall stinging nettles with his rifle held above them. | H
-99 | Shaded hollow, slow push-in: a small sunken place on a steep wooded slope under a low umbrella-shaped tree, flattened fern, a dark shape hidden under leaves, still air. |
+098b | Hot noon, medium shot: the hunter wades chest-deep through tall green stinging nettles, holding his old wooden double-barrelled rifle high above his head with both hands. | H
+099b | Shaded hollow on a steep wooded slope, slow push-in: a low dense dark-leaved tree with a wide round crown hangs over a small sunken place filled with flattened ferns and dead leaves, still air. |
 L38
 100 | Afternoon shade, wide shot, slow tilt up: a strange old fig tree with a lattice of roots for a trunk leans far out over a steep grassy slope, no people. |
 101 | Afternoon: two hill men high in a tree shake its branches hard, leaves rain down, the officer stands below. | I
 102 | Afternoon shade: the hunter climbs silently onto the leaning lattice trunk of an old fig tree, rifle slung on his back. | H
 L39
-103 | Afternoon, seen from high above: three men with their backs to the viewer walk away on a forest path between oaks, growing smaller. |
+103b | Afternoon, high view down through leaves: two hill men in turbans and an officer in a sun helmet walk away along a forest path between oaks, seen from behind, growing smaller. |
 104 | Afternoon: one red-faced brown monkey on a high branch across a valley screams a warning, mouth wide, staring down. |
-105 | Close-up, afternoon shade: the hunter turns only his eyes to the side, his face tense, dark lattice wood behind him. | H
+105b | Close-up, afternoon shade: the hunter sits pressed against a thick grey tree trunk, holding his breath, and turns only his eyes slowly to the side. | H
 L40
 106 | Afternoon, through a lattice of dark roots in the foreground: far down the slope one tiger stands in tall grass and looks up. | T
 107 | Afternoon side light, low side view: one tiger creeps up a steep slope with its belly to the ground, every muscle tight, placing one paw silently. | T

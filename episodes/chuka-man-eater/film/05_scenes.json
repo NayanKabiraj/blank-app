@@ -825,7 +825,7 @@
      "duration_s": 5.133
     },
     {
-     "clip": "ChukaF_089",
+     "clip": "ChukaF_089b",
      "in": 0,
      "duration_s": 5.133
     },
@@ -855,7 +855,7 @@
      "duration_s": 4.867
     },
     {
-     "clip": "ChukaF_092",
+     "clip": "ChukaF_092b",
      "in": 0,
      "duration_s": 4.867
     }
@@ -872,12 +872,12 @@
     {
      "clip": "ChukaF_093",
      "in": 0,
-     "duration_s": 5.65
+     "duration_s": 6.5
     },
     {
      "clip": "ChukaF_094",
      "in": 0,
-     "duration_s": 5.65
+     "duration_s": 4.8
     }
    ]
   },
@@ -915,12 +915,12 @@
      "duration_s": 6.0
     },
     {
-     "clip": "ChukaF_098",
+     "clip": "ChukaF_098b",
      "in": 0,
      "duration_s": 6.0
     },
     {
-     "clip": "ChukaF_099",
+     "clip": "ChukaF_099b",
      "in": 0,
      "duration_s": 6.0
     }
@@ -960,17 +960,20 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "ChukaF_103",
+     "clip": "ChukaF_103b",
      "in": 0,
      "duration_s": 4.167
     },
     {
      "clip": "ChukaF_104",
      "in": 0,
-     "duration_s": 4.167
+     "duration_s": 4.167,
+     "zoom": 1.6,
+     "zx": 0.2,
+     "zy": 0.35
     },
     {
-     "clip": "ChukaF_105",
+     "clip": "ChukaF_105b",
      "in": 0,
      "duration_s": 4.167
     }
@@ -996,7 +999,7 @@
     },
     {
      "clip": "ChukaF_108",
-     "in": 0,
+     "in": 1.8,
      "duration_s": 4.55
     },
     {
