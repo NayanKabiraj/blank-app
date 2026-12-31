@@ -123,10 +123,17 @@ def main(scenes, clips, voice, out):
         lead = min(.3, s["in"], s["_t"]); x = pcm(clips / f"{s['clip']}.mp4", tmp, s["in"] - lead, s["duration_s"] + lead + .3); a = int((s["_t"] - lead) * SR); x = x[:N - a].copy()
         x = np.clip(x * min(10 ** (-27 / 20) / rms(x), 8), -.25, .25); k = SR * 3 // 10     # the sound of neighbouring shots overlaps, so the bed never cuts out
         x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]; am[a:a + len(x)] += x
+    fx = np.zeros((N, 2), np.float32)                         # sound effects on the action (owner, 31 Dec 2026): F["sfx"] = {clip: [[file, second of the shot, peak dB, fade-out s (optional)]]}
+    for s, *_ in jobs:
+        for name, at, db, *cutoff in F.get("sfx", {}).get(s.get("clip"), []):
+            x = pcm(Path(F["sfx_dir"]) / f"{name}.wav", tmp); x = x[max(0, int(np.argmax(np.abs(x).max(1) > .02)) - 200):]
+            if cutoff: x = x[:int(cutoff[0] * SR)].copy(); k = min(len(x), SR // 2); x[-k:] *= np.linspace(1, 0, k)[:, None]
+            a = int((s["_t"] + at) * SR); x = x[:max(0, N - a)] * 10 ** (db / 20) / max(np.abs(x).max(), 1e-6); fx[a:a + len(x)] += x
+            if db > -8: env[max(0, a - SR // 10):a + min(len(x), SR)] = np.minimum(env[max(0, a - SR // 10):a + min(len(x), SR)], .35)   # the music makes room for a big hit
     k = SR // 2; env = np.convolve(np.pad(env, (k // 2, k // 2), "edge"), np.ones(k) / k, "valid")[:N] if N < 1e5 else _smooth(env, k)
     M = pcm(ROOT / F["music"]["file"], tmp, 0, t); M = looped(M, N)
     mu = M * (10 ** (F["music"]["db"] / 20) / rms(M)) * env[:, None]; mu[-SR * 2:] *= np.linspace(1, 0, SR * 2)[:, None]
-    mix = np.clip(vo + am + mu, -1, 1)
+    mix = vo + am + mu + fx; mix = np.tanh(mix * .9) / .9 if len(F.get('sfx', {})) else np.clip(mix, -1, 1); mix = np.clip(mix, -1, 1)
     with wave.open(str(tmp / "m.wav"), "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(tmp / "m.wav"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
