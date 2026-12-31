@@ -29,7 +29,7 @@ def blur(a, r):
     return np.asarray(Image.fromarray(a).filter(ImageFilter.GaussianBlur(r)), np.float32)
 
 
-def frame(rgb, lo, hi, g):
+def frame(rgb, lo, hi, g, red=False):
     f = rgb.astype(np.float32); L = f @ np.array([.3, .59, .11], np.float32)
     v = np.clip((L - lo) / (hi - lo), 0, 1) ** g; v8 = (v * 255).astype(np.uint8)
     out = LUT[blur(v8, 1.1).astype(np.uint8)]
@@ -40,10 +40,17 @@ def frame(rgb, lo, hi, g):
     wide = blur((am * 255).astype(np.uint8), 26) / 255           # a tiger's coat is a big orange area, an eye or a lamp is a small spot in the dark
     am = am * np.clip(1.5 - wide * 9, 0, 1) * (mx / hi > .5)
     am = (blur((am * 255).astype(np.uint8), 1.0) / 255)[..., None]
-    return (out * (1 - am) + np.array([236, 158, 38], np.float32) * (.45 + .55 * v[..., None]) * am).clip(0, 255).astype(np.uint8)
+    out = out * (1 - am) + np.array([236, 158, 38], np.float32) * (.45 + .55 * v[..., None]) * am
+    if red:                                               # the one red thing of the shot stays red
+        m = np.clip((r - np.maximum(gg, b)) / mx * 5 - 2.4, 0, 1) * np.clip(mx / 40 - .6, 0, 1); m = (blur((m * 255).astype(np.uint8), 1.6) / 255)[..., None]
+        out = out * (1 - m) + np.array([205, 24, 26], np.float32) * (.4 + .8 * np.sqrt(v[..., None])) * m
+    return out.clip(0, 255).astype(np.uint8)
 
 
 HUSH = {"ChukaN_d09": (.53, .67, .055, .11)}       # a stray small animal on the path: that spot is sunk into shadow (centre x, y, half width, half height)
+
+
+RED = {"ChukaF_050"}                              # clips whose red object keeps its colour in the ink
 
 
 LIFT = {"ChukaN_d04": (92, .82)}       # white level and gamma by hand: the hunter must be readable although the tiger below is much brighter
@@ -69,7 +76,7 @@ def clip(a):
         im = np.frombuffer(b, np.uint8).reshape(H, W, 3)
         if hush is not None:
             im = (im * (1 - hush) + np.array([1, 9, 12], np.float32) * hush).astype(np.uint8)
-        q.stdin.write(frame(im, lo, hi, g).tobytes())
+        q.stdin.write(frame(im, lo, hi, g, src.stem in RED).tobytes())
     q.stdin.close(); q.wait(); return dst.name
 
 

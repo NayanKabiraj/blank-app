@@ -5,6 +5,7 @@ D = Path(__file__).parent; N = json.loads((D / "narration.json").read_text()); V
 TRIM = json.loads((D / "trim.json").read_text()) if (D / "trim.json").exists() else {}
 LEAD = {"L01": 1.6, "L04": 1.6, "L09": 1.0, "L11": .6, "L12": 1.2, "L18": 1.4, "L21": 1.6, "L25": 1.4, "L27": 1.6, "L28": 1.2, "L32": 1.4, "L36": 1.4, "L42": 1.0, "L46": 1.8, "L48": 1.2}
 TAIL = {"L03": 2.2, "L08": 2.0, "L10": 1.4, "L16": 3.0, "L19": 2.6, "L20": 2.4, "L23": 1.6, "L27": 3.0, "L28": 1.6, "L30": 1.6, "L35": 2.4, "L41": 2.8, "L43": 1.6, "L44": 3.0, "L45": 4.0, "L47": 2.2, "L48": 4.0}
+ZOOM = {"050": {"zoom": 1.55, "zx": .56, "zy": .95}}           # moves in on the thing the line is about
 HUSH = set()                                                 # clip sound is muted, so the music plays through: a stop would be dead silence
 W, G, Y = (250, 240, 214), (170, 176, 160), (240, 176, 60)
 card = lambda i, d, *r: {"scene_id": i, "act": "card", "lead_s": 0, "voice_s": None, "music_off_from": None, "shots": [{"duration_s": d, "card": r}]}
@@ -17,7 +18,7 @@ for l, v in zip(N["lines"], V):
     todo = sorted(range(len(have)), key=lambda k: have[k])
     for n, k in enumerate(todo): d[k] = min(have[k], left / (len(todo) - n)); left -= d[k]
     out.append({"scene_id": i, "act": "paint", "lead_s": lead, "voice_from": round(pos, 3), "voice_s": v, "music_off_from": round(lead + v, 2) if i in HUSH else None,
-                "shots": [{"clip": f"ChukaF_{s}", "in": r[0], "duration_s": round(x, 3)} for s, r, x in zip(l["shots"], rng, d)]})
+                "shots": [{"clip": f"ChukaF_{s}", "in": r[0], "duration_s": round(x, 3), **ZOOM.get(s, {})} for s, r, x in zip(l["shots"], rng, d)]})
     pos += v
     if i == "L03": out.append(card("T", 4.0, (480, "चूका का आदमख़ोर", 170, W), (640, "SHADOWS OF THE JUNGLE", 54, Y)))
 out.append(card("E", 8.0, (400, "क्या आप वह गोली चलाते?", 130, W), (560, "अपना जवाब लिखिए, और अगली कहानी के लिए साथ बने रहिए", 60, Y), (820, "जिम कॉर्बेट की किताब पर आधारित, हमारे अपने शब्दों में", 44, G), (890, "चित्र और आवाज़ एआई से बने हैं। कुछ दृश्य नाटकीय हैं।", 44, G)))
