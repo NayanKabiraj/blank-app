@@ -273,13 +273,13 @@
    "shots": [
     {
      "clip": "ChukaF_025b",
-     "in": 0,
-     "duration_s": 7.6
+     "in": 0.8,
+     "duration_s": 7.2
     },
     {
      "clip": "ChukaF_026b",
      "in": 0,
-     "duration_s": 7.6
+     "duration_s": 8.0
     }
    ]
   },
@@ -939,18 +939,18 @@
    "shots": [
     {
      "clip": "ChukaF_100",
-     "in": 0,
-     "duration_s": 6.533
+     "in": 1.6,
+     "duration_s": 6.4
     },
     {
      "clip": "ChukaF_101",
      "in": 0,
-     "duration_s": 6.533
+     "duration_s": 6.6
     },
     {
      "clip": "ChukaF_102",
      "in": 0,
-     "duration_s": 6.533
+     "duration_s": 6.6
     }
    ]
   },
@@ -1192,7 +1192,7 @@
     },
     {
      "clip": "ChukaF_130",
-     "in": 0,
+     "in": 2.75,
      "duration_s": 5.15,
      "zoom": 1.32,
      "zx": 0.85,
