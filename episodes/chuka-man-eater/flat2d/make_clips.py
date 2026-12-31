@@ -11,11 +11,19 @@ END = {"EN": "Realistic adult body proportions, normal head size, small natural 
 F = runpy.run_path(str(D.parent / "film/make_clips.py"))
 
 
+# shots that need another drawing than the painted film: id -> (new id, picture, who)
+NEW = {"017b": ("017c", "Fast violent action, camera shaking slightly: the farmer sprints to the left with a heavy wooden plough beam slipping off his shoulder; behind him one tiger bursts in from the right edge, rises high into the air with claws spread and slams down on the falling plough, dust exploding.", "FT"),
+       "018": ("018b", "Fast violent action: one tiger crashes down onto a heavy wooden plough beam on a forest path, bites into it and shakes its head hard from side to side, body twisting, splinters and dust flying in all directions. No people.", "T")}
+
+
 def build():
     P, L = F["build"](); out = []
     for p in P:
         t = p["prompt"].replace(F["ST"], ST)
         for k in END: t = t.replace(F[k], END[k])
+        if p["name"][7:] in NEW:
+            i, pic, who = NEW[p["name"][7:]]; p = {**p, "name": f"ChukaF_{i}"}
+            t = " ".join([ST, pic, *(F["C"][w] for w in who), END["EN" if "F" in who else "WILD"]])
         assert ST in t and any(e in t for e in END.values()), p["name"]
         out.append({**p, "name": p["name"].replace("ChukaF_", "Chuka2_"), "prompt": t})
     return out, L
