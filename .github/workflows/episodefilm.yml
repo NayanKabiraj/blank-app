@@ -11,12 +11,21 @@ on:
         description: "channel key"
         type: string
         default: "main"
+      film_json:
+        description: "file in film_dir with the title, description, tags and thumbnail for this channel"
+        type: string
+        default: "film.json"
+      source_run:
+        description: "reuse the checked film of an earlier episodefilm run (its `film` artifact, 2 days) instead of building it again"
+        type: string
+        default: ""
       publish:
         description: "upload after the build (false = build and check only)"
         type: boolean
         default: false
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: episodefilm
   cancel-in-progress: false
@@ -31,6 +40,9 @@ jobs:
       YT_PRIVACY: private
       IN_DIR: ${{ inputs.film_dir }}
       IN_CHANNEL: ${{ inputs.yt_channel }}
+      IN_JSON: ${{ inputs.film_json }}
+      IN_RUN: ${{ inputs.source_run }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,7 +50,11 @@ jobs:
           python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core libraqm0
       - run: pip install -q -r shorts/requirements.txt numpy pillow
+      - name: Reuse the film of an earlier run
+        if: inputs.source_run != ''
+        run: gh run download "$IN_RUN" -n film -D "$RUNNER_TEMP"
       - name: Build
+        if: inputs.source_run == ''
         run: python episodes/scripts/build_film.py "$IN_DIR" "$RUNNER_TEMP/w" "$RUNNER_TEMP/film.mp4"
       - name: Quality gate (frozen picture, loudness, length)
         run: python episodes/scripts/check_film.py "$IN_DIR" "$RUNNER_TEMP/film.mp4"
@@ -50,7 +66,7 @@ jobs:
           retention-days: 2
       - name: Upload private
         if: inputs.publish
-        run: python -m shorts.docfilm publish "$IN_DIR/film.json" "$RUNNER_TEMP/film.mp4" "$IN_CHANNEL"
+        run: python -m shorts.docfilm publish "$IN_DIR/$IN_JSON" "$RUNNER_TEMP/film.mp4" "$IN_CHANNEL"
       - name: Commit the upload record
         if: inputs.publish
         run: |
