@@ -4,7 +4,7 @@
 
 EPISODE_FILM_DIR holds make_clips.py (shot list with `ink` / `drain`), make_scenes.py, durations.json and recordings.json: [{"url", "lines"}] in order.
 """
-import json, runpy, subprocess, sys, urllib.request
+import json, runpy, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -31,7 +31,7 @@ def voice(D, W, P):
     dur, pos, lst = json.loads((D / "durations.json").read_text()), 0, ""
     for k, r in enumerate(json.loads((D / "recordings.json").read_text())):
         f, o = W / f"v{k}.mp4", W / f"v{k}.wav"
-        if not f.exists(): urllib.request.urlretrieve(r["url"], f)
+        if not f.exists(): run("curl", "-fsSL", "--retry", 3, "-o", f, r["url"])
         t = sum(dur[pos:pos + r["lines"]]); pos += r["lines"]
         run("ffmpeg", "-v", "error", "-y", "-i", f, "-vn", "-ac", 2, "-ar", 48000, "-af", f"apad,atrim=0:{t:.3f}", o); lst += f"file '{o.resolve()}'\n"
     assert pos == len(dur), f"{pos} recorded lines, {len(dur)} lengths"
