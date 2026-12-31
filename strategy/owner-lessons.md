@@ -40,3 +40,5 @@ Each correction the owner gives is written here the same day and applies to ever
 20. **Check a film in motion before sending it**, not only still frames: cuts, replays, voice against picture (30 Dec).
 21. **Send a sample for a new style first**, and make the full film only after his yes.
 22. **Never leave a run idle**: start the next step when one ends, and pass `dry_run` false to `videoexpress.yml` (30 Dec: 80 minutes were lost).
+- **31 Dec 2026, look approved ('Make it')**: the realistic painted look (`episodes/chuka-man-eater/film/make_clips.py`, `ST` + `EN`) for the whole film, and noir ink only when the man-eater brings death: the colour drains out (`drain.py`) and returns after it. In the ink the only colour left is the tiger's eyes and lamps. Night shots must be readable on a phone.
+- **Before recording**: read every fact in the narration against the book pages themselves, not against notes, and check that each person is introduced before the story uses their name.
