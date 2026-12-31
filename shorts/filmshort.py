@@ -12,6 +12,7 @@ caption, a hook title covers the first 3 s and an end card points to the full fi
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -29,6 +30,37 @@ def line_span(film: dict, i: int) -> tuple[float, float]:
     lb = film.get("line_beats") or [1] * len(d)
     k0 = sum(lb[:i])
     return round(sum(d[:k0]), 3), round(sum(d[k0:k0 + lb[i]]), 3)
+
+
+def framing(x: dict, dur: float) -> str:
+    """The 9:16 view of a line. "x" is one crop position for the whole line; "shots" is a list of [seconds, centre 0-1, width 0-1] in cut order: a width of 0.316 fills the
+    screen, a wider one (two subjects in one picture) stands in the middle over a blurred copy of itself."""
+    if not x.get("shots"):
+        return f"[0:v]scale=-2:{H},crop={W}:{H}:(iw-{W})*{x.get('x', 0.5)}:0,setsar=1,fps=30[o]"
+    flt, t = [f"[0:v]split={len(x['shots'])}" + "".join(f"[i{k}]" for k in range(len(x["shots"])))], 0.0
+    for k, (sec, c, w) in enumerate(x["shots"]):
+        e = t + sec if k < len(x["shots"]) - 1 else dur + 1
+        cut = f"[i{k}]trim={t:.3f}:{e:.3f},setpts=PTS-STARTPTS"
+        w = max(w, 0.3164)
+        left = min(max(c - w / 2, 0), 1 - w)
+        view = f"crop=iw*{w:.4f}:ih:iw*{left:.4f}:0,scale={W}:-2"
+        flt.append(f"{cut},{view},crop={W}:{H},setsar=1,fps=30[p{k}]" if w < 0.32 else
+                   f"{cut},split[a{k}][b{k}];[a{k}]scale=-2:{H},crop={W}:{H}:(iw-{W})*{c}:0,gblur=sigma=38,eq=brightness=-0.12[g{k}];[b{k}]{view}[f{k}];[g{k}][f{k}]overlay=0:(H-h)*0.42,setsar=1,fps=30[p{k}]")
+        t += sec
+    return ";".join(flt) + ";" + "".join(f"[p{k}]" for k in range(len(x["shots"]))) + f"concat=n={len(x['shots'])}:v=1[o]"
+
+
+def captions(film: dict, i: int, dur: float) -> list[tuple[str, float, float]]:
+    """(text, start, end) inside line i. A beat that knows its "voice" [lead, seconds] gets one sentence at a time, timed by its share of the letters; others show the whole line."""
+    lb = film.get("line_beats") or [1] * len(film["beats"])
+    beat = film["beats"][sum(lb[:i])]
+    if not beat.get("voice"):
+        return [(E.line_text(film, i), 0.0, dur)]
+    parts = [p.strip() for p in re.findall(r"[^।?]+[।?]?", beat["text"]) if p.strip()]
+    lead, v = beat["voice"]
+    w = [len(p) + 6 for p in parts]                 # the pause after a sentence counts as about six letters
+    ends = [lead + v * sum(w[:k + 1]) / sum(w) for k in range(len(w))]
+    return [(p, 0.0 if k == 0 else ends[k - 1], dur if k == len(parts) - 1 else ends[k]) for k, p in enumerate(parts)]
 
 
 def check(spec: dict, film: dict) -> list[str]:
@@ -58,15 +90,17 @@ def build(spec: dict, film_mp4: str | Path, out: str | Path) -> Path:
     segs, caps, t = [], [], 0.0
     for n, x in enumerate(spec["lines"]):
         start, dur = line_span(film, x["i"])
-        cx = x.get("x", 0.5)
+        if n == len(spec["lines"]) - 1:
+            dur = round(dur - 0.12, 3)              # never a frame of the next scene under the end card
         seg = tmp / f"s{n}.mp4"
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(start), "-t", f"{dur:.3f}", "-i", str(film_mp4),
-                        "-vf", f"scale=-2:{H},crop={W}:{H}:(iw-{W})*{cx}:0,setsar=1,fps=30",
-                        "-af", "aresample=48000", "-c:v", "libx264", "-crf", "22", "-preset", "veryfast", "-c:a", "aac", "-ar", "48000", str(seg)], check=True)
+                        "-filter_complex", framing(x, dur),
+                        "-map", "[o]", "-map", "0:a", "-af", "aresample=48000", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-c:a", "aac", "-ar", "48000", str(seg)], check=True)
         segs.append(seg)
-        cap = tmp / f"c{n}.png"
-        E.caption_png(E.line_text(film, x["i"]), cap)
-        caps.append((cap, t, t + dur))
+        for k, (text, a, b) in enumerate(captions(film, x["i"], dur)):
+            cap = tmp / f"c{n}_{k}.png"
+            E.caption_png(text, cap)
+            caps.append((cap, t + a, t + b))
         t += dur
     lst = tmp / "l.txt"
     lst.write_text("".join(f"file '{s}'\n" for s in segs))
@@ -89,7 +123,7 @@ def build(spec: dict, film_mp4: str | Path, out: str | Path) -> Path:
         last, k = f"v{k}", k + 1
     for cap, a, b in caps:
         inputs += ["-i", str(cap)]
-        flt.append(f"[{last}][{k}:v]overlay=0:0:enable='between(t,{a + (3.0 if hook and a == 0 else 0):.2f},{b:.2f})'[v{k}]")
+        flt.append(f"[{last}][{k}:v]overlay=0:0:enable='between(t,{a + (max(0, 3.0 - a) if hook else 0):.2f},{b:.2f})'[v{k}]")
         last, k = f"v{k}", k + 1
     if end:
         ep = tmp / "end.png"
