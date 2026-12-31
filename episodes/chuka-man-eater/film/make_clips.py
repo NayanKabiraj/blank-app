@@ -94,35 +94,35 @@ L18
 044b | Bright afternoon, medium shot: two young hill brothers, a boy of twelve in a red cap and a boy of ten, both in brown wool coats, sit side by side on golden stubble, watching the bushes, serious. |
 131 | Bright afternoon, wide side view: a dark fringe of bushes at the edge of a golden stubble field, a steep forested mountain rising straight behind it, one cow grazing slowly towards the bushes. |
 L19
-45 | The backs of two hill boys in brown wool coats walking away from the viewer close together over golden stubble towards a fringe of dark bushes, the taller one in front in a red cap, low afternoon sun. | | drain
+045b | The backs of two small hill boys in brown wool coats and cream trousers, walking away from the viewer close together over golden stubble towards dark bushes, the taller one in front in a red cap, low afternoon sun. | | drain
 46 | Close shot of dark bushes at a field's edge: the leaves tremble, and two cold amber eyes of a tiger open in the shadow between them. | T | ink
 47 | The back of a small hill boy in a brown wool coat, standing completely alone in a large empty stubble field, wind bending the dark bushes ahead of him, wide shot. | | ink
 L20
 48 | Dusk: a small hill boy runs down a stony path between terraces towards a village, mouth open, crying out. | B
-49 | Dusk turning to night, wide shot: a line of unarmed hill men with sticks and two burning torches walks into a dark densely wooded ravine. |
+049b | Night, clearly visible torchlight: a line of hill men with sticks and two burning torches walks into a dark densely wooded ravine, seen from the side, faces tense. |
 50 | Grey morning, slow push-in: a small red cloth cap lies on brown leaves among stones in a forest ravine, nothing else. | | ink
 L21
 51 | Blazing hot day, wide shot: the hunter and the officer climb with their hands along a sheer rock cliff above a fast green river. | H I
-52 | Hot day, close shot from above: a leather boot searches for a hold on wet rock, small stones fall into a fast green river far below. |
+052b | Hot day, close shot on a sheer rock cliff above a fast green river: a man's hand in a khaki sleeve grips a wet rock edge, small stones break off and fall into the water. |
 53 | Hot golden light, medium shot: the hunter and the officer stand on a river rock and look up at a dark forested mountain. | H I
 L22
-54 | Evening light: a hill man ties one young black water buffalo to a stake at the edge of dark forest and hurries away. |
+054b | Evening light at the edge of a dark oak forest: a hill man in a turban ties one young black water buffalo to a wooden stake with a rope, glancing nervously at the trees. |
 55 | Early morning, low close shot: the hunter crouches and studies one large tiger paw print pressed in wet sand. | H
-56 | Early morning mist: a cut rope lies beside a wooden stake at the edge of dark forest, the grass flattened, no animal, no person, slow push-in. |
+056b | Early morning mist, close low shot: a wooden stake in trampled grass with a torn rope end hanging from it, slow push-in, dark forest behind. |
 L23
-57 | Morning, close shot: a line of deep tiger paw prints in shining wet mud slowly fills with water. |
+057b | Morning, close shot looking down at wet shining mud beside a pool: large round paw prints of a big cat lead across it, water slowly seeping into them. |
 58 | Morning in a village yard: an old villager with a white beard speaks gravely and points at his own tooth while the hunter listens. | H
 59 | Dark cave-like shade, close-up: the face of one tiger, it slowly opens its mouth in a yawn, showing long teeth, one lower fang short and broken. | T
 L24
 60 | Bright noon, wide shot: one lonely round dark-leaved tree on top of a bare rocky knoll, dense forest all around below it. |
-61 | Noon, medium shot: a hill man sits high in a leafy tree and carefully bends a small twig until it breaks. |
+061b | Noon, medium shot up into a round leafy tree: a hill man in a turban sits high on a branch among dense leaves and carefully bends a small twig until it snaps. |
 62 | Shade under bushes, close shot: one tiger lies flat and motionless, only its amber eyes move upward, watching. | T
 L25
 63 | Red dusk, wide shot: the last red light fades from a line of dark mountains across a silver river. |
 64 | Deep blue dusk, clearly visible: the hunter sits motionless on a branch among leaves, rifle resting on a branch in front of him, listening. | H
 65 | Blue dusk: one tiger walks slowly out of dark forest across a muddy pool, its reflection moving in the water. | T
 L26
-66 | Moonlit blue night, clearly visible: at the foot of a lonely tree, one tiger stands behind a rock and looks up into the branches. | T
+066b | Moonlit blue night, clearly visible, view down from a branch through leaves: one tiger stands alone in the open below, head raised, staring straight up. | T
 67 | Moonlit blue night: a large sambar deer with antlers stands on a dark hillside, head up, one foreleg raised, calling in alarm. |
 68 | Moonlit blue night, seen from behind: one tiger walks away uphill between tree trunks and dissolves into darkness. | T
 L27
@@ -220,7 +220,8 @@ def build():
             cur = r.strip(); lines[cur] = []; continue
         n, pic, who, *fx = [x.strip() for x in r.split("|")] + ([""] if r.count("|") < 2 else [])
         who = who.split(); i = re.sub(r"\d+", lambda m: f"{int(m[0]):03d}", n); lines[cur].append(i)
-        out.append({"name": f"ChukaF_{i}", "prompt": " ".join([ST, pic, *(C[w] for w in who), end(pic, who)]), "seconds": 8, "cat": "T" in who or "Z" in who or "G" in who or "tiger cubs" in pic, "fx": fx[0] if fx else ""})
+        dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"hill m[ae]n|villagers|crowd", pic) else []
+        out.append({"name": f"ChukaF_{i}", "prompt": " ".join([ST, pic, *dress, *(C[w] for w in who), end(pic, who)]), "seconds": 8, "cat": "T" in who or "Z" in who or "G" in who or "tiger cubs" in pic, "fx": fx[0] if fx else ""})
     return out, lines
 
 
