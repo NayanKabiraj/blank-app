@@ -6,6 +6,7 @@ ST = "Cinematic painted concept art for a serious historical thriller for adults
 EN = "Realistic adult human anatomy, normal head size, small natural eyes, weathered serious faces. Not a cartoon, not a children's film, no big eyes, no exaggerated features, no comic expression, no photograph. No text, no border, no blood, no gore."
 C = {
 "T": "One single tiger with one head, realistic anatomy: a massive scarred male Bengal tiger, deep orange coat, black stripes, cold amber eyes, short natural cheek fur, no mane.",
+"Z": "One single tiger with one head, fast asleep, both eyes shut tight, head lying on the ground: a big male Bengal tiger, deep orange coat, black stripes, realistic anatomy.",
 "F": "The farmer: a gaunt Kumaoni hill farmer of about forty-five, dark sun-beaten skin, deep wrinkles, grey-black stubble and moustache, worn off-white turban, patched brown wool coat over a long cream kurta.",
 "H": "The hunter: a lean man of about sixty, sun-worn lined face, grey hair, khaki shirt, sweat-stained wide-brim felt hat.",
 "S": "The porter: a wiry old Kumaoni hill man, lined dark face, short grey beard, dark cap, rough grey blanket over his shoulders.",
@@ -16,35 +17,35 @@ C = {
 }
 SHOTS = """
 L01
-01 | Slow glide over dry leaves on a shaded forest floor, small patches of warm afternoon sun moving across them, the soft striped flank of a sleeping tiger in the shade behind. | T
-02 | Wide shot from the side, still hot afternoon: a leaning old fig tree with a lattice trunk on a steep slope, and in its deep shade one tiger lies asleep, chin on the ground, flank rising and falling. | T
+001b | Low close shot along a forest floor covered with dry brown leaves, small patches of warm sun moving over them; behind the leaves only the slowly breathing striped orange flank of a sleeping tiger in deep shade. |
+002b | Wide side view, still hot afternoon: a thick old fig tree with a lattice trunk leans far over a steep slope, and on the ground in its deep shade one tiger sleeps on its side. | Z
 L02
-03 | Night, moonlit blue: an official in a coat sits on a wooden platform high in a tree, lantern beside him, tired eyes staring down into dark forest. |
-04 | Night, moonlit blue and clearly visible: a tiger walks slowly out of tall dark grass into a moonlit clearing and stops, looking at the viewer. | T
+003b | Moonlit blue night, medium shot: a weary forest official in a khaki uniform and turban sits on a wooden platform in the crown of a big oak tree, a lantern beside him, staring down into the dark. |
+004b | Moonlit blue night, clearly visible: one tiger walks slowly out of tall dark grass at the edge of an oak forest into a moonlit clearing. | T
 L03
-05 | Slow downward camera tilt along a leaning tree in afternoon shade. First the hunter sits still in the fork of the trunk with a rifle, then on the ground right below him one tiger lies asleep. | H T
-06 | Extreme close-up, afternoon shade: the closed eye of a sleeping tiger, orange and white fur, a fly settles near it, the eyelid trembles. | T
+005b | Slow downward camera tilt along the trunk of a leaning old fig tree in afternoon shade. First the hunter sits still in the fork of the trunk with a long rifle, looking down; then on the ground directly below him one tiger sleeps. | H Z
+006b | Extreme close-up, soft shade: the shut eye and orange cheek fur of a sleeping tiger fill the picture, a small fly lands beside the closed eyelid, the eyelid trembles but stays shut. |
 L04
-07 | Epic wide morning view: a white foaming mountain river joins a broad green river between forested hills, mist rising, slow forward glide. |
-08 | Dawn, wide shot: a very small village of ten stone houses with slate roofs on a river terrace, thin blue smoke rising from the hearths, forested hills behind. |
+007b | Epic high view in the morning: a white foaming mountain river joins a broad green river between steep hills covered with oak and pine, mist rising, slow forward glide. |
+008b | Dawn, wide shot: a very small village of ten stone houses with slate roofs on a river terrace, thin blue smoke rising from the hearths, steep pine and oak hills behind. |
 L05
 09 | Cold misty winter morning, wide tracking shot from the side. The farmer walks behind exactly two lean brown bullocks on a narrow forest path, a long wooden plough across his shoulders. | F
-10 | Cold misty morning, medium shot from the front: the farmer walks towards the viewer with the heavy wooden plough on his shoulders and a cloth bag on his back, breath steaming. | F
+010b | Cold misty morning, medium shot from the front in a leafless oak forest: the farmer walks towards the viewer, a heavy wooden plough on his shoulders, a cloth bag on his back, breath steaming. | F
 L06
-11 | Misty morning, close shot: exactly two brown bullocks stop dead on a forest path, heads up, ears forward, nostrils wide, breath steaming. |
+011b | Misty morning in an oak forest, close side shot: exactly two brown bullocks stop dead on a narrow path, heads up, ears forward, nostrils wide, breath steaming. |
 12 | Misty morning light: tall yellow grass parts beside a forest path and one tiger steps out onto the path, head low, shoulders rolling, staring at the viewer. | T
 L07
-13 | Low morning sun and dust, medium shot of one man alone: the farmer shouts with wide open mouth and swings a long stick high above his head, standing on an empty forest path. | F
-14 | Low morning sun and dust, wide side view. On the left the farmer alone holds a long stick raised high. On the right, ten steps away, one tiger crouches low with ears flat and teeth bared. Nobody else. | F T
-15 | Golden dust, wide shot: exactly two brown bullocks gallop away along a forest path towards distant stone houses, dust flying from their hooves. No people. |
+013b | Low morning sun and dust among oak trees, medium close shot of one man alone: the farmer shouts with wide open mouth and swings a long stick over his head. | F
+014b | Low morning sun and dust among oak trees, tense wide side view. On the left the farmer alone shouts and swings a long stick. On the right, ten steps away, one tiger crouches flat to the ground, facing left towards him, ears back, snarling. | F T
+015b | Golden dust among oak trees: exactly two brown bullocks gallop away from the viewer along a forest path towards distant stone houses. No people. |
 L08
-16 | Side view, dusty light: one tiger runs at full speed along a forest path from right to left, muscles stretched, dust behind it. | T | drain
-17 | Dynamic side view, in mid-air. On the right one tiger leaps with stretched paws. On the left the farmer throws the big wooden plough off his shoulders behind him and runs away to the left. | F T | ink
+016b | Fast tracking shot, the camera races alongside: one tiger sprints from right to left between oak trunks, legs stretching and gathering under its body, leaves and dust flying, the background blurred by speed. | T | drain
+017b | Dynamic side view in an oak forest, everything moves from right to left. The farmer runs away towards the left edge, looking back in terror, a big wooden plough falling from his shoulders behind his back. From the right one tiger is in mid-leap behind him, front paws reaching for the falling plough. | F T | ink
 18 | Close dynamic shot: one tiger pounces on a big wooden plough lying across a forest path, claws and teeth in the wood, splinters flying, no person. | T | ink
-19 | Late afternoon: the farmer, exhausted, one hand holding his other arm wrapped in cloth, staggers alone between the first stone houses of a village and leans on a wall. | F
+019b | Late afternoon: the farmer, exhausted and bent, holds his bandaged arm with the other hand and staggers alone between the first stone houses of a mountain village, pine hills behind. | F
 L09
-20 | Warm late afternoon, wide side view: two old hill men climb a steep stony forest path one behind the other, the first bent under a big sack on his back. | S
-21 | Close shot through dark leaves in a shaded thicket: the face of one tiger, amber eyes following something slowly from left to right. | T
+020b | Warm late afternoon, wide side view in an oak forest: two old hill men climb a steep stony path one behind the other, the first bent low under a big sack on his back. | S
+021b | Close shot in a shaded thicket of oak leaves: the face of one tiger half hidden by leaves, its amber eyes slowly follow something from left to right. | T
 L10
 22 | Dynamic side view on a steep forest path, late light: one tiger has clamped its jaws on a big sack and pulls it backwards to the right; on the left the porter has let go of the sack and falls back against the slope, unhurt. | S T
 23 | Wide shot from above, late light: one tiger trots down a steep forested hillside carrying a big torn sack in its jaws, brown sugar lumps rolling behind it. No people. | T
@@ -114,7 +115,7 @@ L26
 L27
 69 | Midnight, wide shot: bright moon over a silent forested valley, silver mist lying between the hills, nothing moves. |
 70 | Moonlit night, soft silver light: a small herd of spotted deer lies resting in tall grass, ears relaxed, eyes half closed. |
-71 | Moonlit night under a rock ledge: one tiger sleeps curled on its side, breathing slowly. | T
+71 | Moonlit night under a rock ledge: one tiger sleeps curled on its side, breathing slowly. | Z
 72 | First grey light of dawn: the hunter, stiff and tired, climbs down from a lonely tree and rubs his neck. | H
 L28
 73 | Morning, wide shot: the hunter walks up a deep ravine full of boulders with a rifle, four hill men following far behind him. | H
@@ -166,10 +167,10 @@ L40
 106 | Afternoon, through a lattice of dark roots in the foreground: far down the slope one tiger stands in tall grass and looks up. | T
 107 | Afternoon side light, low side view: one tiger creeps up a steep slope with its belly to the ground, every muscle tight, placing one paw silently. | T
 108 | Afternoon shade: one tiger springs up over the edge of a bank onto flat ground covered with dry leaves. | T
-109 | Afternoon shade, side view: under a leaning tree one tiger slowly lowers its body and lies down on dry leaves. | T
+109 | Afternoon shade, side view: under a leaning tree one tiger slowly lowers its body and lies down on dry leaves. | Z
 L41
-110 | Close-up in soft shade: one tiger with its chin on the ground blinks slowly, flies circle, then its eyes close. | T
-111 | High view straight down through a lattice of dark roots: one tiger sleeps on dry leaves below. | T
+110 | Close-up in soft shade: one tiger lies with its chin on the ground, sleepy, blinks slowly, flies circle, then its eyes close and stay shut. | T
+111 | High view straight down through a lattice of dark roots: far below one tiger sleeps on its side on dry leaves. | Z
 L42
 112 | Close shot, afternoon shade: a rifle barrel pushes slowly between thick tangled roots and stops, stuck at a wrong angle. |
 113 | Extreme close-up: brittle brown leaves under an old hunter's knee on a tree seat, one leaf slowly cracking. |
@@ -181,7 +182,7 @@ L43
 L44
 118 | Afternoon shade, side view, no rifle fired: the hunter leans far out from the leaning lattice trunk with both hands on his rifle, the barrel pointing down behind him. | H
 119 | Extreme close-up in warm shade: an old hunter's finger rests on a rifle trigger, a drop of sweat falls from his wrist. |
-120 | Close-up in warm shade: the sleeping face of one tiger, breath moving a dry leaf in front of its nose. | T
+120 | Close-up in warm shade: the sleeping face of one tiger, breath moving a dry leaf in front of its nose. | Z
 L45
 121 | Wide shot, late afternoon: a flock of dark birds bursts out of the treetops above a forested valley. |
 122 | Late afternoon, wide shot: a silent forested valley, drifting gunsmoke thinning in golden light between the trees, no people, no animals. |
@@ -205,8 +206,8 @@ def build():
         if r.startswith("L"):
             cur = r.strip(); lines[cur] = []; continue
         n, pic, who, *fx = [x.strip() for x in r.split("|")] + ([""] if r.count("|") < 2 else [])
-        who = who.split(); i = f"{int(n):03d}"; lines[cur].append(i)
-        out.append({"name": f"ChukaF_{i}", "prompt": " ".join([ST, pic, *(C[w] for w in who), EN]), "seconds": 8, "cat": "T" in who or "G" in who or "tiger cubs" in pic, "fx": fx[0] if fx else ""})
+        who = who.split(); i = re.sub(r"\d+", lambda m: f"{int(m[0]):03d}", n); lines[cur].append(i)
+        out.append({"name": f"ChukaF_{i}", "prompt": " ".join([ST, pic, *(C[w] for w in who), EN]), "seconds": 8, "cat": "T" in who or "Z" in who or "G" in who or "tiger cubs" in pic, "fx": fx[0] if fx else ""})
     return out, lines
 
 
@@ -218,6 +219,8 @@ if __name__ == "__main__":
     S = sorted(P, key=lambda p: p["name"])
     for j in range(6):
         (D / f"clips_{j + 1}.json").write_text(J(S[j * k:(j + 1) * k if j < 5 else None]))
+    import sys                                          # make_clips.py r1 001b 002b ... writes one more job file with just those clips
+    if len(sys.argv) > 2: (D / f"clips_{sys.argv[1]}.json").write_text(J([p for p in P if p["name"][7:] in sys.argv[2:]]))
     N = json.loads((D / "narration.json").read_text())
     for l in N["lines"]: l["shots"] = lines[l["id"]]
     (D / "narration.json").write_text(json.dumps(N, ensure_ascii=False, indent=1))
