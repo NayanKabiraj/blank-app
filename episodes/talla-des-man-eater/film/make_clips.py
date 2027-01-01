@@ -182,9 +182,9 @@ L43
 L44
 114 | Bright moonlight, clearly visible: one tigress lies on short grass in an open glade, head raised, looking up at a tree. | T
 115b | Blue moonlight, wide shot from far behind: the dark back of a man in a wide-brim hat sitting against a tree on the left; a hundred metres away on the silver grass one tigress lies with raised head, small in the distance. | T
-116w | Bright blue moonlight, wide shot from behind: a man in a khaki shirt and wide-brim hat sits against an oak trunk and lifts his rifle; on the far side of the silver glade one tigress lies with raised head, small in the distance. | T
+116c | Blue moonlight, view from behind over the shoulder of a man in a khaki shirt and wide-brim hat sitting in the black shadow of a tree: he lifts an old wooden rifle slowly to his shoulder, then lowers it, the silver glade beyond. |
 L45
-117w | Bright blue moonlight, wide side view: a man in a khaki shirt and wide-brim hat runs bent from one oak trunk to the next across silver grass; far ahead one tigress walks away. | T
+117 | Bright moonlight, side tracking shot: the hunter slips bent from one oak trunk to the next, rifle in hand. | E
 118 | Bright moonlight, seen from behind: one tigress limps slowly across an open glade to the edge of a ravine. | T
 119 | Bright moonlight, close low shot: one tigress stands at the edge of a dark ravine, hesitates, then lowers herself over the edge. | T
 L46
@@ -220,7 +220,7 @@ L53
 141w | Dark cloudy light, wide shot from behind a man in a khaki shirt and wide-brim hat who crouches behind a flat rock with his rifle on it; sixty metres away on an earth bank one tigress sits beside a big pine. | T
 142 | Dark cloudy light, side view: one tigress stands up, takes three slow steps and stops on the edge of an earth bank, her whole side to the viewer, looking down. | T
 L54
-143w | Dark cloudy light, wide side view: a man in a khaki shirt and wide-brim hat behind a flat rock fires to the right across a grassy hollow, a burst of white smoke, echoing hills behind. The camera stays far away and does not move, the whole body is small in the picture. |
+143 | Dark cloudy light, side view: the hunter behind a flat rock fires his rifle to the right, flash and white smoke, he looks up in disbelief. | H
 144b | Dark cloudy light, very fast side tracking shot: one tigress gallops at full speed from left to right, body stretched flat in the air, all four paws off the ground, pine trunks streaking past in a blur. | T
 145b | Dark cloudy light, very fast side tracking shot: a man in a khaki shirt and wide-brim hat, seen in full profile, sprints from left to right through a pine forest, long strides, trunks streaking past in a blur, one hand holding a rifle. |
 L55
@@ -233,7 +233,7 @@ L56
 151b | Dim green light, close full profile from the side: the hunter stands frozen in waist-high ferns, rifle at his shoulder pointing to the right, one drop of sweat on his temple, not blinking. | H
 L57
 152 | Dim green light, powerful low front view: one tigress rises out of waist-high bracken, gathers herself to spring, ears flat, teeth bared. | T
-153w | Dim green light, wide side view: a man in a khaki shirt and wide-brim hat stands in waist-high brown bracken and fires his rifle to the right, flash and white smoke, dark pines behind him. The camera stays far away and does not move, the whole body is small in the picture. |
+153b | Dim green light, medium full profile from the side: the hunter in waist-high ferns fires his rifle to the right, a bright flash and white smoke, the kick pushes his shoulder back, he works the bolt and fires again. | H
 154 | Evening, wide slow shot: gunsmoke drifts away over a silent valley of pines and bracken, the clouds open and a pale ray of light falls in. |
 L58
 155 | Warm moonlight, medium side view: one young tigress faces one porcupine with long raised black and white quills on a forest path, she strikes with a front paw. | T
