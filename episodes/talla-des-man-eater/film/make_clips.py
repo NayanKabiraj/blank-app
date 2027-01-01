@@ -239,19 +239,19 @@ L54
 L55
 146b | Dynamic wide side view: a man in a khaki shirt and wide-brim hat slides down a long steep slope of loose grey stones sitting on his heels, one hand dragging behind him, a cloud of dust and rolling stones following him. |
 147 | View uphill under dark clouds: a big crowd of hill men and boys on a grassy saddle waves with both arms and points forward. |
-148 | Dramatic high view: the hunter hangs over the edge of a deep dark ravine with one arm hooked around a slender bent rhododendron tree with red flowers, feet kicking for a hold in the earth. | H
+148b | Dramatic side view of a steep crumbling earth bank above a deep dark ravine: a man in a khaki shirt and wide-brim hat hangs with one arm hooked around a thin bending rhododendron tree with red flowers, his body dangling over the drop, boots kicking at the earth, soil falling. |
 L56
-149 | Dim green light, view from behind the hunter: he walks one slow step at a time along a narrow path towards a thick wall of waist-high brown bracken fern, rifle at the ready. | H
+149b | Dim green light, seen from behind: the back of a man in a khaki shirt and wide-brim hat, rifle raised, takes one slow step after another along a narrow path into a wall of waist-high brown bracken fern. |
 150 | Dim green light, close shot of waist-high bracken: the fronds tremble, and between them two cold amber eyes of one tigress open. | T
-151 | Dim green light, close-up: the hunter stops, lifts one foot and sets it down without a sound, looking straight ahead. | H
+151b | Dim green light, close full profile from the side: the hunter stands frozen in waist-high ferns, rifle at his shoulder pointing to the right, one drop of sweat on his temple, not blinking. | H
 L57
 152 | Dim green light, powerful low front view: one tigress rises out of waist-high bracken, gathers herself to spring, ears flat, teeth bared. | T
-153 | Dim green light, close side shot: the hunter fires from the shoulder, flash and smoke, pulls the bolt and fires again. | H
+153b | Dim green light, medium full profile from the side: the hunter in waist-high ferns fires his rifle to the right, a bright flash and white smoke, the kick pushes his shoulder back, he works the bolt and fires again. | H
 154 | Evening, wide slow shot: gunsmoke drifts away over a silent valley of pines and bracken, the clouds open and a pale ray of light falls in. |
 L58
 155 | Warm moonlight, medium side view: one young tigress faces one porcupine with long raised black and white quills on a forest path, she strikes with a front paw. | T
 171 | Grey morning forest: one tigress limps on a front leg and stops, while a large deer with antlers runs away from her far between the trees. | T
-156 | Warm lantern light in front of a tent at night: the hunter sits and turns one long black and white porcupine quill between his fingers, thoughtful. | H
+156b | Warm lantern light at night before a white tent, close shot from the side: a fair-skinned man of fifty-three with greying brown hair bends over his open hand, on which lies one single long thin needle banded black and white, and turns it slowly in the light. |
 L59
 157 | Soft golden morning mist: one adult tigress lies on a flat rock and licks one tiny tiger cub while a second tiny cub leans against her. |
 158 | Grey evening light, medium shot: a hill woman in a grey shawl stands in an open doorway of a stone house with an oil lamp and looks into the distance, waiting. |
@@ -261,8 +261,8 @@ L60
 160 | Morning sun, wide shot from behind: the youth sits on a grassy saddle and looks down into a huge green valley where a herd of cows grazes in peace. | D
 L61
 161 | Soft golden early morning on a wooden veranda: the hunter sits with closed eyes, tilts his head and listens, a slow smile. | H
-162 | Golden morning light: one small dark bird with a chestnut belly sings with open beak on the top branch of an oak tree. |
-163 | Golden morning, wide slow rise: a mountain village of stone houses with all doors open, blue smoke from the hearths, women with sickles walk out to the terraced fields. |
+162b | Golden morning light, close shot: one small slate-blue bird with a chestnut belly sits on a mossy oak twig among leaves, lifts its head and sings with open beak, soft blurred hills behind. |
+163b | Golden morning, medium wide shot: village women in long dark skirts, long-sleeved blouses and thick shawls walk out of an open carved door of a long whitewashed house and down a stone path to green terraced fields, sickles in their hands, talking; blue smoke rises from the hearths. |
 """
 
 
