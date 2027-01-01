@@ -30,7 +30,9 @@ def dry_tools() -> Tools:
             return np.stack([np.ones(64, np.float32) / 8 for _ in ts])
 
         def choose(self, v, words):
-            return np.full(len(words), 1 / len(words))
+            p = np.full(len(words), .4 / max(len(words) - 1, 1))
+            p[0] = .6
+            return p / p.sum()
 
     class D:
         def boxes(self, im):

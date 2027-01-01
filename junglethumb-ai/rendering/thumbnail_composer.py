@@ -17,7 +17,7 @@ def fit(im: np.ndarray, box, concept: int, side: str) -> tuple[np.ndarray, tuple
     x0, y0 = (w - cw) / 2, (h - ch) / 2
     if box is not None and concept in (3, 4, 1):
         bh, bw = (box[3] - box[1]) * h, (box[2] - box[0]) * w
-        z = min(max(bh / .72, bw / .62 * 9 / 16, ch * .62), ch)
+        z = min(max(bh / (1.1 if concept == 1 else .72), bw / (.9 if concept == 1 else .62) * 9 / 16, ch * (.45 if concept == 1 else .62)), ch)
         cw, ch = z * 16 / 9, z
         cx = (box[0] + box[2]) / 2 * w
         x0 = min(max(cx - cw * (.64 if side == "left" else .36 if side == "right" else .5), 0), w - cw)
@@ -64,7 +64,7 @@ def compose(im: np.ndarray, c: dict, seen: dict, folder: Path, lang: str, taken:
                 keep.append(([q[0], q[1], q[2], q[1] + (q[3] - q[1]) * .45], 1.0))
     pic = grade(pic, c["concept"], b)
     free = 1 - (b[2] - b[0]) if b else 1
-    layer = block(c["headline"], lang, folder, c["colour"], int(W * (.56 if free > .35 else .5)), int(H * (.36 if attempt == 0 else .3)))
+    layer = block(c["headline"], lang, folder, c["colour"], int(W * (.6 if free > .35 else .5)), int(H * (.4 if attempt == 0 else .32)))
     x, y, spot, cover = place(pic, layer.size, keep, taken)
     im2 = Image.fromarray(cv2.cvtColor(pic, cv2.COLOR_BGR2RGB)).convert("RGBA")
     im2.alpha_composite(layer, (x, y))

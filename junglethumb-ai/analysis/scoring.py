@@ -63,6 +63,10 @@ def score(final, picture, c, seen, made, clip, cfg, source_size) -> dict:
         bad.append(f"the animal looks like a {seen['main']['species']}, not the right one")
     if c["concept"] == 5 and seen["animals"]:
         bad.append("an animal is in a picture that should only show traces")
+    if c["concept"] == 1 and b and seen["face_visible"] < .55:
+        bad.append("the face is not visible in a close-up")
+    if c["concept"] == 5 and float(clip.choose(v, ["a painting of an empty landscape with mountains", "a painting of a village", f"a painting of {c['what']}"])[2]) < .5:
+        bad.append("the trace the story speaks of is not visible")
     if c["concept"] in (1, 2, 4) and seen["people"] > (0 if c["concept"] == 1 else 2):
         bad.append("people in a picture that should show only the animal")
     if c["concept"] == 3 and not c["note"] and not seen["people"] and seen["animals"] < 2:

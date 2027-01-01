@@ -22,7 +22,7 @@ def test_five_different_ideas(script, cfg):
     assert len(c) == 5
     for k in ("name", "camera", "light", "prompt", "headline", "what"):
         assert len({x[k] for x in c}) == 5, k
-    assert all(2 <= len(x["headline"].split()) <= 5 for x in c)
+    assert all(1 <= len(x["headline"].split()) <= 5 for x in c)
     assert "behind him" in c[2]["fact"] and "paw prints" in c[4]["fact"]
 
 

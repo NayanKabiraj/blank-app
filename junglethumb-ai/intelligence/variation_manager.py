@@ -15,6 +15,15 @@ FIX = {"no animal": "the whole animal clearly visible", "looks like": "exactly t
        "people": "nobody in the picture", "anatomy": "correct natural anatomy, four legs, one head", "one side": "both the animal and the person fully visible", "cut off": "the whole head inside the frame"}
 
 
+def fitting(c: dict, vec, clip, used: set) -> str:
+    """The headline that says what this picture shows, among those the script supports and no other thumbnail has."""
+    free = [h for h in c["headlines"] if h[0] not in used] or c["headlines"]
+    if len(free) == 1:
+        return free[0][0]
+    p = clip.choose(vec, [f"a painting of {s}" for _, s in free])
+    return free[int(p.argmax())][0]
+
+
 def improve(c: dict, problems: list[str]) -> None:
     for p in problems:
         for k, words in FIX.items():
@@ -36,6 +45,7 @@ def run(pid: int, cons: list[dict], gen, tools, cfg: dict, folder, db, animal: s
             try:
                 im, source = gen.make(c, k, seed, [d["pick"] for d in done if d.get("pick")])
                 seen = look(im, tools.det, tools.clip, animal)
+                c["headline"] = row["headline"] = fitting(c, tools.clip.images([im])[0], tools.clip, {d["headline"] for d in done})
                 final, pic, made = compose(im, c, seen, at(cfg["fonts_dir"]), cfg["language"], taken, k)
                 s = score(final, pic, c, seen, made, tools.clip, cfg, im.shape[:2])
                 g, vec = grid(pic), s.pop("vec")

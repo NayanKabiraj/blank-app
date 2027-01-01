@@ -144,14 +144,14 @@ class FramesBackend:
     def fit(self, c, r, sim) -> float:
         """How well a still suits an idea: the meaning first, then what the idea needs to be visible."""
         k, lo, hi, L = c["concept"], *c["size"], r["look"]
-        s = 6 * sim + .5 * r["feel"]["cinematic"] + .4 * r["feel"]["intact"] + .3 * min(r["col"]["contrast"] / .6, 1)
+        s = (10 if k == 5 else 6) * sim + .5 * r["feel"]["cinematic"] + .4 * r["feel"]["intact"] + .3 * min(r["col"]["contrast"] / .6, 1)
         size = L["size"]
         if k == 5:
             s -= 2.0 * bool(L["animals"]) + 1.2 * min(L["people"], 2)
         else:
             s += .8 * (lo <= size <= hi) - 1.5 * (L["animals"] == 0) - .8 * (not L["right_animal"]) - .5 * max(L["animals"] - 1, 0)
         if k == 1:
-            s += 1.2 * L["face_visible"] - 1.5 * bool(L["people"]) + min(size, .6)
+            s += 6 * L["face_visible"] - 1.5 * bool(L["people"]) + min(size, .6)
         if k == 2:
             s -= .8 * bool(L["people"])
         if k == 3:

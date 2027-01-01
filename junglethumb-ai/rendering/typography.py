@@ -23,9 +23,9 @@ def font(folder: Path, lang: str, size: int):
 
 
 def split(text: str) -> list[str]:
-    """One line up to two words, otherwise two lines of about the same length."""
+    """One line when it is short, otherwise two lines of about the same length: one long line of small letters can not be read on a phone."""
     w = text.split()
-    if len(w) <= 2 and len(text) <= 14 or len(w) == 1:
+    if len(w) == 1 or len(text) <= (11 if text.isascii() else 13):
         return [text]
     k = min(range(1, len(w)), key=lambda i: abs(len(" ".join(w[:i])) - len(" ".join(w[i:]))))
     return [" ".join(w[:k]), " ".join(w[k:])]
