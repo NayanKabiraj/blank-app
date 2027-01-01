@@ -155,12 +155,12 @@ L33
 087 | Dark storm light, low shot: brown rainwater rushes over stones in a ravine and washes the sand smooth. |
 088 | Dark rain, medium shot: one tigress lies under an overhanging rock, wet fur, staring out through the curtain of rain. | T
 L34
-089 | Cool early morning in a rocky ravine: the hunter turns, one hand beside his mouth, and calls to hill men who kneel by a small smoking fire some way behind him. | H
+089b | Cool early morning in a rocky ravine, wide side view: on the left a man in a khaki shirt and wide-brim hat, seen in profile, calls with one hand beside his mouth; far to the right three hill men kneel around a small smoking fire with a black kettle. |
 090 | Cool early morning, close shot: behind a big grey rock one tigress lying on dead leaves snaps her head up, ears forward. | T
-091 | Cool early morning: the hunter bends over a hollow full of flattened dead leaves behind a big rock and touches them with his hand, alone. | H
+091b | Cool early morning, view over the shoulder of a man in a khaki shirt and wide-brim hat, seen from behind, kneeling behind a big grey rock: his hand presses into a round hollow of flattened dead leaves. |
 L35
-092 | Morning, view up into a tall oak: a Garhwali man sits on a high branch, two fingers in his mouth, whistling, and points with the other arm. | G
-093 | Green shade, medium shot: the hunter pushes slowly sideways through dense thin bamboo stems, rifle ready, eyes searching. | H
+092b | Morning, low view straight up into the crown of a big oak: exactly one Indian hill man in a brown wool coat and round black cap stands on a high branch, holds the trunk with one arm and points far away with the other. |
+093b | Green shade, seen from behind: the back of a man in a khaki shirt and wide-brim hat, rifle held low, pushes slowly forward through a dense thicket of thin bamboo stems that close behind him. |
 094 | Green shade: one tigress slips through knee-high ferns between tree trunks, low and silent, looking back over her shoulder. | T
 L36
 095 | Green forest light: one small reddish barking deer with short antlers stands stiff on a slope, barking in alarm. |
@@ -171,11 +171,11 @@ L37
 167 | Dappled light: the hunter bends aside leafy branches of a bush with one hand, looks in and finds nothing there. | H
 099 | Wide shot on an open grassy hilltop: on the left the hunter walks away from the viewer with his rifle towards distant bushes; in the near right foreground one tigress crouches hidden in bushes and watches his back. | H T
 L38
-100 | Hot noon, wide high shot: the hunter, very small, follows a maze of cattle paths through a broad valley of oak scrub and open glades. | H
-101 | Evening light under a big leafy tree: the hunter kneels beside a round bed of crushed dry leaves and lays his palm on it. | H
+100b | Hot noon, high wide shot from behind: the small figure of a man in a khaki shirt and wide-brim hat walks away along a narrow winding cattle path through a broad valley of oak scrub and open glades. |
+101b | Evening light under a big leafy tree, close side view: the hunter in profile kneels, head bent, and lays his palm on a round bed of crushed dry leaves. | H
 102 | Evening light, side tracking shot: one tigress limps along the bottom of a narrow dry water channel between high bushes. | T
 L39
-103 | Harsh midday sun, close-up: the hunter wipes his swollen face with a wet cloth, jaw clenched with pain, looking ahead with his one open eye. | E
+103b | Harsh midday sun, close profile view from the left: the hunter stands still, presses a wet cloth against his swollen cheek and sways a little, jaw clenched. | E
 168 | Harsh morning sun: the hunter kneels at a clear stream and splashes cold water on his swollen face with both hands. | E
 104 | Harsh midday sun, wide shot: the hunter walks unsteadily around a dark thicket on a hillside, one hand on his neck, rifle in the other. | E
 L40
