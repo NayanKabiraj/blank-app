@@ -1,0 +1,1833 @@
+{
+ "music": {
+  "file": "assets/music/shadow-of-kumaon.mp3",
+  "db": -22
+ },
+ "score": [
+  {
+   "scene": "L01",
+   "at": 0.0,
+   "file": "Darkest_Child.mp3",
+   "from": 4.0,
+   "db": -23.0,
+   "fade": 1.0,
+   "why": "a leopard nobody can kill: dread"
+  },
+  {
+   "scene": "L02",
+   "at": 0.0,
+   "file": "Oppressive_Gloom.mp3",
+   "from": 60.0,
+   "db": -22.0,
+   "fade": 1.5,
+   "why": "the storm, the man-eater under the straw"
+  },
+  {
+   "scene": "L04",
+   "at": 0.0,
+   "file": "Lost_Frontier.mp3",
+   "from": 40.0,
+   "db": -22.0,
+   "fade": 2.5,
+   "why": "the epidemic, the empty villages"
+  },
+  {
+   "scene": "L06",
+   "at": 0.0,
+   "file": "Gathering_Darkness.mp3",
+   "from": 10.0,
+   "db": -24.0,
+   "fade": 2.0,
+   "why": "every door shuts at sunset"
+  },
+  {
+   "scene": "L08",
+   "at": 5.0,
+   "file": "Unseen_Horrors.mp3",
+   "from": 136.0,
+   "db": -20.0,
+   "fade": 1.5,
+   "why": "the pipe falls, the friend is gone"
+  },
+  {
+   "scene": "L10",
+   "at": 0.0,
+   "file": "Heartbreaking.mp3",
+   "from": 0.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the friend remembers"
+  },
+  {
+   "scene": "L11",
+   "at": 0.0,
+   "file": "Ossuary_1_-_A_Beginning.mp3",
+   "from": 40.0,
+   "db": -23.0,
+   "fade": 2.0,
+   "why": "the boy and forty goats"
+  },
+  {
+   "scene": "L13",
+   "at": 0.0,
+   "file": "Night_of_Chaos.mp3",
+   "from": 40.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "it is an evil spirit, says the trader"
+  },
+  {
+   "scene": "L14",
+   "at": 0.0,
+   "file": "Hidden_Agenda.mp3",
+   "from": 0.0,
+   "db": -24.0,
+   "fade": 2.0,
+   "why": "rewards, traps, poison: nothing works"
+  },
+  {
+   "scene": "L15",
+   "at": 0.0,
+   "file": "Impending_Boom.mp3",
+   "from": 8.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "two months on the towers"
+  },
+  {
+   "scene": "L16",
+   "at": 3.0,
+   "file": "Grave_Blow.mp3",
+   "from": 40.0,
+   "db": -21.0,
+   "fade": 0.8,
+   "why": "seven shots on the bridge"
+  },
+  {
+   "scene": "L17",
+   "at": 0.0,
+   "file": "Unseen_Horrors.mp3",
+   "from": 20.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "remember this small scar"
+  },
+  {
+   "scene": "L18",
+   "at": 0.0,
+   "file": "Interloper.mp3",
+   "from": 0.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "walled up in the cave"
+  },
+  {
+   "scene": "L19",
+   "at": 1.0,
+   "file": "The_Descent.mp3",
+   "from": 78.0,
+   "db": -22.0,
+   "fade": 0.6,
+   "why": "through five hundred people"
+  },
+  {
+   "scene": "L20",
+   "at": 0.0,
+   "file": "Stormfront.mp3",
+   "from": 20.0,
+   "db": -23.0,
+   "fade": 1.5,
+   "why": "the angry crowd"
+  },
+  {
+   "scene": "L21",
+   "at": 0.0,
+   "file": "Decline.mp3",
+   "from": 36.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the innocent man"
+  },
+  {
+   "scene": "L22",
+   "at": 0.0,
+   "file": "Crypto.mp3",
+   "from": 0.0,
+   "db": -25.0,
+   "fade": 2.0,
+   "why": "nobody wants to go"
+  },
+  {
+   "scene": "L23",
+   "at": 0.0,
+   "file": "Majestic_Hills.mp3",
+   "from": 0.0,
+   "db": -23.0,
+   "fade": 2.0,
+   "why": "ten days on foot"
+  },
+  {
+   "scene": "L24",
+   "at": 0.0,
+   "file": "Night_of_Chaos.mp3",
+   "from": 120.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "do not stay there"
+  },
+  {
+   "scene": "L27",
+   "at": 0.0,
+   "file": "Lightless_Dawn.mp3",
+   "from": 60.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the twenty pilgrims"
+  },
+  {
+   "scene": "L29",
+   "at": 0.0,
+   "file": "Evening_of_Chaos.mp3",
+   "from": 20.0,
+   "db": -21.0,
+   "fade": 1.5,
+   "why": "the blanket in the middle"
+  },
+  {
+   "scene": "L30",
+   "at": 0.0,
+   "file": "Lost_Frontier.mp3",
+   "from": 196.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "two thousand men find nothing"
+  },
+  {
+   "scene": "L31",
+   "at": 0.0,
+   "file": "Long_Road_Ahead.mp3",
+   "from": 20.0,
+   "db": -23.0,
+   "fade": 2.0,
+   "why": "the river and the bridges"
+  },
+  {
+   "scene": "L34",
+   "at": 0.0,
+   "file": "Satiate.mp3",
+   "from": 20.0,
+   "db": -25.0,
+   "fade": 2.0,
+   "why": "alone on the path at dusk"
+  },
+  {
+   "scene": "L35",
+   "at": 4.0,
+   "file": "Unseen_Horrors.mp3",
+   "from": 138.0,
+   "db": -20.0,
+   "fade": 1.0,
+   "why": "he was followed"
+  },
+  {
+   "scene": "L36",
+   "at": 0.0,
+   "file": "Dark_Times.mp3",
+   "from": 4.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the warning"
+  },
+  {
+   "scene": "L37",
+   "at": 0.0,
+   "file": "Anguish.mp3",
+   "from": 60.0,
+   "db": -22.0,
+   "fade": 1.5,
+   "why": "a woman is dead"
+  },
+  {
+   "scene": "L39",
+   "at": 0.0,
+   "file": "Decline.mp3",
+   "from": 100.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "every door in the lane"
+  },
+  {
+   "scene": "L40",
+   "at": 0.0,
+   "file": "Gathering_Darkness.mp3",
+   "from": 120.0,
+   "db": -24.0,
+   "fade": 2.0,
+   "why": "the same scar"
+  },
+  {
+   "scene": "L42",
+   "at": 0.0,
+   "file": "Rites.mp3",
+   "from": 0.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the seat in the straw"
+  },
+  {
+   "scene": "L44",
+   "at": 0.0,
+   "file": "Impending_Boom.mp3",
+   "from": 40.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the strings and the white stone"
+  },
+  {
+   "scene": "L46",
+   "at": 0.0,
+   "file": "Majestic_Hills.mp3",
+   "from": 150.0,
+   "db": -24.0,
+   "fade": 2.0,
+   "why": "pink snow, then night"
+  },
+  {
+   "scene": "L47",
+   "at": 0.0,
+   "file": "Stormfront.mp3",
+   "from": 150.0,
+   "db": -22.0,
+   "fade": 1.2,
+   "why": "lightning, a stone rolls"
+  },
+  {
+   "scene": "L48",
+   "at": 3.0,
+   "file": "Oppressive_Gloom.mp3",
+   "from": 100.0,
+   "db": -22.0,
+   "fade": 1.5,
+   "why": "he is under the straw"
+  },
+  {
+   "scene": "L49",
+   "at": 0.0,
+   "file": "Long_Road_Ahead.mp3",
+   "from": 40.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the man with the lantern, too late"
+  },
+  {
+   "scene": "L50",
+   "at": 0.0,
+   "file": "Lightless_Dawn.mp3",
+   "from": 100.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the stone disappears"
+  },
+  {
+   "scene": "L52",
+   "at": 0.0,
+   "file": "Night_of_Chaos.mp3",
+   "from": 140.0,
+   "db": -21.0,
+   "fade": 2.0,
+   "why": "like silk in the dark"
+  },
+  {
+   "scene": "L53",
+   "at": 0.0,
+   "file": "Impending_Boom.mp3",
+   "from": 84.0,
+   "db": -21.0,
+   "fade": 1.5,
+   "why": "the arms give way"
+  },
+  {
+   "scene": "L55",
+   "at": 0.0,
+   "file": "Unseen_Horrors.mp3",
+   "from": 40.0,
+   "db": -21.0,
+   "fade": 1.0,
+   "why": "he comes the fourth time"
+  },
+  {
+   "scene": "L55",
+   "at": 7.5,
+   "file": "Five_Armies.mp3",
+   "from": 84.0,
+   "db": -21.0,
+   "fade": 0.5,
+   "why": "the shot"
+  },
+  {
+   "scene": "L56",
+   "at": 0.0,
+   "file": "Lost_Frontier.mp3",
+   "from": 0.0,
+   "db": -21.0,
+   "fade": 1.5,
+   "why": "silence till morning"
+  },
+  {
+   "scene": "L57",
+   "at": 0.0,
+   "file": "At_Rest.mp3",
+   "from": 76.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the hairs in the morning light"
+  },
+  {
+   "scene": "L59",
+   "at": 0.0,
+   "file": "Dark_Times.mp3",
+   "from": 90.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "fourteen more"
+  },
+  {
+   "scene": "L60",
+   "at": 0.0,
+   "file": "Grave_Blow.mp3",
+   "from": 10.0,
+   "db": -22.0,
+   "fade": 1.5,
+   "why": "the next part"
+  }
+ ],
+ "score_source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/",
+ "duck_db": 12,
+ "scenes": [
+  {
+   "scene_id": "L01",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 0.0,
+   "voice_s": 9.61,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_001b",
+     "in": 0,
+     "duration_s": 3.703
+    },
+    {
+     "clip": "Rudra1F_002",
+     "in": 0,
+     "duration_s": 3.703
+    },
+    {
+     "clip": "Rudra1F_003",
+     "in": 0,
+     "duration_s": 3.703
+    }
+   ]
+  },
+  {
+   "scene_id": "L02",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 9.61,
+   "voice_s": 9.19,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_004b",
+     "in": 0,
+     "duration_s": 5.295
+    },
+    {
+     "clip": "Rudra1F_005",
+     "in": 0,
+     "duration_s": 5.295
+    }
+   ]
+  },
+  {
+   "scene_id": "L03",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 18.8,
+   "voice_s": 5.38,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_006b",
+     "in": 0,
+     "duration_s": 6.58
+    }
+   ]
+  },
+  {
+   "scene_id": "T",
+   "act": "paint",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_007",
+     "in": 2.0,
+     "duration_s": 3.4,
+     "title": [
+      [
+       500,
+       "रुद्रप्रयाग का आदमख़ोर",
+       150,
+       [
+        255,
+        214,
+        10
+       ]
+      ],
+      [
+       650,
+       "भाग एक",
+       90,
+       [
+        250,
+        240,
+        214
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "L04",
+   "act": "paint",
+   "lead_s": 0.6,
+   "voice_from": 24.18,
+   "voice_s": 9.22,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_008",
+     "in": 0,
+     "duration_s": 3.573
+    },
+    {
+     "clip": "Rudra1F_009",
+     "in": 0,
+     "duration_s": 3.573
+    },
+    {
+     "clip": "Rudra1F_010",
+     "in": 0,
+     "duration_s": 3.573
+    }
+   ]
+  },
+  {
+   "scene_id": "L05",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 33.4,
+   "voice_s": 5.87,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_011",
+     "in": 0,
+     "duration_s": 3.635
+    },
+    {
+     "clip": "Rudra1F_012b",
+     "in": 0,
+     "duration_s": 3.635
+    }
+   ]
+  },
+  {
+   "scene_id": "L06",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 39.27,
+   "voice_s": 9.95,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_013",
+     "in": 0,
+     "duration_s": 3.783
+    },
+    {
+     "clip": "Rudra1F_014b",
+     "in": 0,
+     "duration_s": 3.783
+    },
+    {
+     "clip": "Rudra1F_015",
+     "in": 0,
+     "duration_s": 3.783
+    }
+   ]
+  },
+  {
+   "scene_id": "L07",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 49.22,
+   "voice_s": 9.38,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_016",
+     "in": 0,
+     "duration_s": 5.54
+    },
+    {
+     "clip": "Rudra1F_017",
+     "in": 0,
+     "duration_s": 5.54
+    }
+   ]
+  },
+  {
+   "scene_id": "L08",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 58.6,
+   "voice_s": 10.45,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_018b",
+     "in": 0,
+     "duration_s": 3.95
+    },
+    {
+     "clip": "Rudra1F_019b",
+     "in": 0,
+     "duration_s": 3.95
+    },
+    {
+     "clip": "Rudra1F_020b",
+     "in": 0,
+     "duration_s": 3.95
+    }
+   ]
+  },
+  {
+   "scene_id": "L09",
+   "act": "paint",
+   "lead_s": 0.9,
+   "voice_from": 69.05,
+   "voice_s": 8.72,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_021",
+     "in": 0,
+     "duration_s": 5.81
+    },
+    {
+     "clip": "Rudra1F_022b",
+     "in": 0,
+     "duration_s": 5.81
+    }
+   ]
+  },
+  {
+   "scene_id": "L10",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 77.77,
+   "voice_s": 8.16,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_023",
+     "in": 0,
+     "duration_s": 4.78
+    },
+    {
+     "clip": "Rudra1F_024b",
+     "in": 0,
+     "duration_s": 4.78
+    }
+   ]
+  },
+  {
+   "scene_id": "L11",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 85.93,
+   "voice_s": 10.39,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_025b",
+     "in": 0,
+     "duration_s": 4.03
+    },
+    {
+     "clip": "Rudra1F_026b",
+     "in": 0,
+     "duration_s": 4.03
+    },
+    {
+     "clip": "Rudra1F_147",
+     "in": 0,
+     "duration_s": 4.03
+    }
+   ]
+  },
+  {
+   "scene_id": "L12",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 96.32,
+   "voice_s": 9.63,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_027b",
+     "in": 0,
+     "duration_s": 3.843
+    },
+    {
+     "clip": "Rudra1F_028b",
+     "in": 0,
+     "duration_s": 3.843
+    },
+    {
+     "clip": "Rudra1F_029",
+     "in": 0,
+     "duration_s": 3.843
+    }
+   ]
+  },
+  {
+   "scene_id": "L13",
+   "act": "paint",
+   "lead_s": 0.7,
+   "voice_from": 105.95,
+   "voice_s": 12.44,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_030",
+     "in": 0,
+     "duration_s": 4.68
+    },
+    {
+     "clip": "Rudra1F_031",
+     "in": 0,
+     "duration_s": 4.68
+    },
+    {
+     "clip": "Rudra1F_032",
+     "in": 0,
+     "duration_s": 4.68
+    }
+   ]
+  },
+  {
+   "scene_id": "L14",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 118.39,
+   "voice_s": 11.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_033",
+     "in": 0,
+     "duration_s": 4.433
+    },
+    {
+     "clip": "Rudra1F_034",
+     "in": 0,
+     "duration_s": 4.433
+    },
+    {
+     "clip": "Rudra1F_035",
+     "in": 0,
+     "duration_s": 4.433
+    }
+   ]
+  },
+  {
+   "scene_id": "L15",
+   "act": "paint",
+   "lead_s": 0.6,
+   "voice_from": 130.29,
+   "voice_s": 8.89,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_036",
+     "in": 0,
+     "duration_s": 5.195
+    },
+    {
+     "clip": "Rudra1F_037",
+     "in": 0,
+     "duration_s": 5.195
+    }
+   ]
+  },
+  {
+   "scene_id": "L16",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 139.18,
+   "voice_s": 9.07,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_038",
+     "in": 0,
+     "duration_s": 3.657
+    },
+    {
+     "clip": "Rudra1F_039b",
+     "in": 0,
+     "duration_s": 3.657
+    },
+    {
+     "clip": "Rudra1F_040b",
+     "in": 0,
+     "duration_s": 3.657
+    }
+   ]
+  },
+  {
+   "scene_id": "L17",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 148.25,
+   "voice_s": 8.4,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_041",
+     "in": 0,
+     "duration_s": 4.9
+    },
+    {
+     "clip": "Rudra1F_042",
+     "in": 0,
+     "duration_s": 4.9
+    }
+   ]
+  },
+  {
+   "scene_id": "L18",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 156.65,
+   "voice_s": 12.48,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_043",
+     "in": 0,
+     "duration_s": 4.627
+    },
+    {
+     "clip": "Rudra1F_044",
+     "in": 0,
+     "duration_s": 4.627
+    },
+    {
+     "clip": "Rudra1F_045",
+     "in": 0,
+     "duration_s": 4.627
+    }
+   ]
+  },
+  {
+   "scene_id": "L19",
+   "act": "paint",
+   "lead_s": 0.7,
+   "voice_from": 169.13,
+   "voice_s": 5.13,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_046",
+     "in": 0,
+     "duration_s": 3.715
+    },
+    {
+     "clip": "Rudra1F_047",
+     "in": 0,
+     "duration_s": 3.715
+    }
+   ]
+  },
+  {
+   "scene_id": "L20",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 174.26,
+   "voice_s": 11.61,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_048",
+     "in": 0,
+     "duration_s": 4.337
+    },
+    {
+     "clip": "Rudra1F_049",
+     "in": 0,
+     "duration_s": 4.337
+    },
+    {
+     "clip": "Rudra1F_142",
+     "in": 0,
+     "duration_s": 4.337
+    }
+   ]
+  },
+  {
+   "scene_id": "L21",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 185.87,
+   "voice_s": 10.66,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_050",
+     "in": 0,
+     "duration_s": 4.12
+    },
+    {
+     "clip": "Rudra1F_051",
+     "in": 0,
+     "duration_s": 4.12
+    },
+    {
+     "clip": "Rudra1F_052",
+     "in": 0,
+     "duration_s": 4.12
+    }
+   ]
+  },
+  {
+   "scene_id": "L22",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 196.53,
+   "voice_s": 12.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_053",
+     "in": 0,
+     "duration_s": 4.833
+    },
+    {
+     "clip": "Rudra1F_054",
+     "in": 0,
+     "duration_s": 4.833
+    },
+    {
+     "clip": "Rudra1F_143",
+     "in": 0,
+     "duration_s": 4.833
+    }
+   ]
+  },
+  {
+   "scene_id": "L23",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 209.33,
+   "voice_s": 7.91,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_055",
+     "in": 0,
+     "duration_s": 4.655
+    },
+    {
+     "clip": "Rudra1F_056",
+     "in": 0,
+     "duration_s": 4.655
+    }
+   ]
+  },
+  {
+   "scene_id": "L24",
+   "act": "paint",
+   "lead_s": 0.7,
+   "voice_from": 217.24,
+   "voice_s": 9.99,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_057",
+     "in": 0,
+     "duration_s": 5.795
+    },
+    {
+     "clip": "Rudra1F_058",
+     "in": 0,
+     "duration_s": 5.795
+    }
+   ]
+  },
+  {
+   "scene_id": "L25",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 227.23,
+   "voice_s": 8.43,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_059",
+     "in": 0,
+     "duration_s": 4.915
+    },
+    {
+     "clip": "Rudra1F_060",
+     "in": 0,
+     "duration_s": 4.915
+    }
+   ]
+  },
+  {
+   "scene_id": "L26",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 235.66,
+   "voice_s": 5.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_061",
+     "in": 0,
+     "duration_s": 3.8
+    },
+    {
+     "clip": "Rudra1F_062",
+     "in": 0,
+     "duration_s": 3.8
+    }
+   ]
+  },
+  {
+   "scene_id": "L27",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 241.56,
+   "voice_s": 12.34,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_063",
+     "in": 0,
+     "duration_s": 4.68
+    },
+    {
+     "clip": "Rudra1F_064",
+     "in": 0,
+     "duration_s": 4.68
+    },
+    {
+     "clip": "Rudra1F_144",
+     "in": 0,
+     "duration_s": 4.68
+    }
+   ]
+  },
+  {
+   "scene_id": "L28",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 253.9,
+   "voice_s": 7.85,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_065",
+     "in": 0,
+     "duration_s": 4.625
+    },
+    {
+     "clip": "Rudra1F_066",
+     "in": 0,
+     "duration_s": 4.625
+    }
+   ]
+  },
+  {
+   "scene_id": "L29",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 261.75,
+   "voice_s": 8.82,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_067",
+     "in": 0,
+     "duration_s": 3.707
+    },
+    {
+     "clip": "Rudra1F_068",
+     "in": 0,
+     "duration_s": 3.707
+    },
+    {
+     "clip": "Rudra1F_069",
+     "in": 0,
+     "duration_s": 3.707
+    }
+   ]
+  },
+  {
+   "scene_id": "L30",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 270.57,
+   "voice_s": 7.49,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_070",
+     "in": 0,
+     "duration_s": 4.445
+    },
+    {
+     "clip": "Rudra1F_071",
+     "in": 0,
+     "duration_s": 4.445
+    }
+   ]
+  },
+  {
+   "scene_id": "L31",
+   "act": "paint",
+   "lead_s": 0.7,
+   "voice_from": 278.06,
+   "voice_s": 12.65,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_072",
+     "in": 0,
+     "duration_s": 4.75
+    },
+    {
+     "clip": "Rudra1F_073",
+     "in": 0,
+     "duration_s": 4.75
+    },
+    {
+     "clip": "Rudra1F_074",
+     "in": 0,
+     "duration_s": 4.75
+    }
+   ]
+  },
+  {
+   "scene_id": "L32",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 290.71,
+   "voice_s": 11.57,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_075",
+     "in": 0,
+     "duration_s": 4.323
+    },
+    {
+     "clip": "Rudra1F_076",
+     "in": 0,
+     "duration_s": 4.323
+    },
+    {
+     "clip": "Rudra1F_145",
+     "in": 0,
+     "duration_s": 4.323
+    }
+   ]
+  },
+  {
+   "scene_id": "L33",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 302.28,
+   "voice_s": 8.47,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_077",
+     "in": 0,
+     "duration_s": 4.935
+    },
+    {
+     "clip": "Rudra1F_078",
+     "in": 0,
+     "duration_s": 4.935
+    }
+   ]
+  },
+  {
+   "scene_id": "L34",
+   "act": "paint",
+   "lead_s": 0.7,
+   "voice_from": 310.75,
+   "voice_s": 12.2,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_079",
+     "in": 0,
+     "duration_s": 4.6
+    },
+    {
+     "clip": "Rudra1F_080",
+     "in": 0,
+     "duration_s": 4.6
+    },
+    {
+     "clip": "Rudra1F_081",
+     "in": 0,
+     "duration_s": 4.6
+    }
+   ]
+  },
+  {
+   "scene_id": "L35",
+   "act": "paint",
+   "lead_s": 1.0,
+   "voice_from": 322.95,
+   "voice_s": 7.95,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_082",
+     "in": 0,
+     "duration_s": 3.65
+    },
+    {
+     "clip": "Rudra1F_083",
+     "in": 0,
+     "duration_s": 3.65
+    },
+    {
+     "clip": "Rudra1F_084",
+     "in": 0,
+     "duration_s": 3.65
+    }
+   ]
+  },
+  {
+   "scene_id": "L36",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 330.9,
+   "voice_s": 8.63,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_085",
+     "in": 0,
+     "duration_s": 5.015
+    },
+    {
+     "clip": "Rudra1F_086",
+     "in": 0,
+     "duration_s": 5.015
+    }
+   ]
+  },
+  {
+   "scene_id": "L37",
+   "act": "paint",
+   "lead_s": 0.7,
+   "voice_from": 339.53,
+   "voice_s": 8.8,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_087",
+     "in": 0,
+     "duration_s": 5.2
+    },
+    {
+     "clip": "Rudra1F_088",
+     "in": 0,
+     "duration_s": 5.2
+    }
+   ]
+  },
+  {
+   "scene_id": "L38",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 348.33,
+   "voice_s": 9.5,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_089",
+     "in": 0,
+     "duration_s": 3.8
+    },
+    {
+     "clip": "Rudra1F_090",
+     "in": 0,
+     "duration_s": 3.8
+    },
+    {
+     "clip": "Rudra1F_091",
+     "in": 0,
+     "duration_s": 3.8
+    }
+   ]
+  },
+  {
+   "scene_id": "L39",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 357.83,
+   "voice_s": 9.48,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_092",
+     "in": 0,
+     "duration_s": 5.69
+    },
+    {
+     "clip": "Rudra1F_093",
+     "in": 0,
+     "duration_s": 5.69
+    }
+   ]
+  },
+  {
+   "scene_id": "L40",
+   "act": "paint",
+   "lead_s": 0.7,
+   "voice_from": 367.31,
+   "voice_s": 9.9,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_094",
+     "in": 0,
+     "duration_s": 5.75
+    },
+    {
+     "clip": "Rudra1F_095",
+     "in": 0,
+     "duration_s": 5.75
+    }
+   ]
+  },
+  {
+   "scene_id": "L41",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 377.21,
+   "voice_s": 10.37,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_096",
+     "in": 0,
+     "duration_s": 5.885
+    },
+    {
+     "clip": "Rudra1F_097",
+     "in": 0,
+     "duration_s": 5.885
+    }
+   ]
+  },
+  {
+   "scene_id": "L42",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 387.58,
+   "voice_s": 9.87,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_098",
+     "in": 0,
+     "duration_s": 5.635
+    },
+    {
+     "clip": "Rudra1F_099",
+     "in": 0,
+     "duration_s": 5.635
+    }
+   ]
+  },
+  {
+   "scene_id": "L43",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 397.45,
+   "voice_s": 5.89,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_100",
+     "in": 0,
+     "duration_s": 3.895
+    },
+    {
+     "clip": "Rudra1F_148",
+     "in": 0,
+     "duration_s": 3.895
+    }
+   ]
+  },
+  {
+   "scene_id": "L44",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 403.34,
+   "voice_s": 8.19,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_101",
+     "in": 0,
+     "duration_s": 4.795
+    },
+    {
+     "clip": "Rudra1F_102",
+     "in": 0,
+     "duration_s": 4.795
+    }
+   ]
+  },
+  {
+   "scene_id": "L45",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 411.53,
+   "voice_s": 7.78,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_103",
+     "in": 0,
+     "duration_s": 4.59
+    },
+    {
+     "clip": "Rudra1F_104",
+     "in": 0,
+     "duration_s": 4.59
+    }
+   ]
+  },
+  {
+   "scene_id": "L46",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 419.31,
+   "voice_s": 7.91,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_105",
+     "in": 0,
+     "duration_s": 3.503
+    },
+    {
+     "clip": "Rudra1F_106",
+     "in": 0,
+     "duration_s": 3.503
+    },
+    {
+     "clip": "Rudra1F_107",
+     "in": 0,
+     "duration_s": 3.503
+    }
+   ]
+  },
+  {
+   "scene_id": "L47",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 427.22,
+   "voice_s": 8.59,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_108",
+     "in": 0,
+     "duration_s": 5.145
+    },
+    {
+     "clip": "Rudra1F_109",
+     "in": 0,
+     "duration_s": 5.145
+    }
+   ]
+  },
+  {
+   "scene_id": "L48",
+   "act": "paint",
+   "lead_s": 1.0,
+   "voice_from": 435.81,
+   "voice_s": 10.42,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_110",
+     "in": 0,
+     "duration_s": 4.473
+    },
+    {
+     "clip": "Rudra1F_111",
+     "in": 0,
+     "duration_s": 4.473
+    },
+    {
+     "clip": "Rudra1F_112",
+     "in": 0,
+     "duration_s": 4.473
+    }
+   ]
+  },
+  {
+   "scene_id": "L49",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 446.23,
+   "voice_s": 11.23,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_113",
+     "in": 0,
+     "duration_s": 4.21
+    },
+    {
+     "clip": "Rudra1F_114",
+     "in": 0,
+     "duration_s": 4.21
+    },
+    {
+     "clip": "Rudra1F_146",
+     "in": 0,
+     "duration_s": 4.21
+    }
+   ]
+  },
+  {
+   "scene_id": "L50",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 457.46,
+   "voice_s": 7.13,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_115",
+     "in": 0,
+     "duration_s": 3.243
+    },
+    {
+     "clip": "Rudra1F_116",
+     "in": 0,
+     "duration_s": 3.243
+    },
+    {
+     "clip": "Rudra1F_117",
+     "in": 0,
+     "duration_s": 3.243
+    }
+   ]
+  },
+  {
+   "scene_id": "L51",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 464.59,
+   "voice_s": 9.51,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_118",
+     "in": 0,
+     "duration_s": 5.455
+    },
+    {
+     "clip": "Rudra1F_119",
+     "in": 0,
+     "duration_s": 5.455
+    }
+   ]
+  },
+  {
+   "scene_id": "L52",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 474.1,
+   "voice_s": 9.93,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_120",
+     "in": 0,
+     "duration_s": 5.915
+    },
+    {
+     "clip": "Rudra1F_121",
+     "in": 0,
+     "duration_s": 5.915
+    }
+   ]
+  },
+  {
+   "scene_id": "L53",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 484.03,
+   "voice_s": 11.53,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_122",
+     "in": 0,
+     "duration_s": 4.477
+    },
+    {
+     "clip": "Rudra1F_123",
+     "in": 0,
+     "duration_s": 4.477
+    },
+    {
+     "clip": "Rudra1F_124",
+     "in": 0,
+     "duration_s": 4.477
+    }
+   ]
+  },
+  {
+   "scene_id": "L54",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 495.56,
+   "voice_s": 4.44,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_125",
+     "in": 0,
+     "duration_s": 3.17
+    },
+    {
+     "clip": "Rudra1F_126",
+     "in": 0,
+     "duration_s": 3.17
+    }
+   ]
+  },
+  {
+   "scene_id": "L55",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 500.0,
+   "voice_s": 11.3,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_127",
+     "in": 0,
+     "duration_s": 4.9
+    },
+    {
+     "clip": "Rudra1F_128",
+     "in": 0,
+     "duration_s": 4.9
+    },
+    {
+     "clip": "Rudra1F_129",
+     "in": 0,
+     "duration_s": 4.9
+    }
+   ]
+  },
+  {
+   "scene_id": "L56",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 511.3,
+   "voice_s": 4.04,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_130",
+     "in": 0,
+     "duration_s": 3.27
+    },
+    {
+     "clip": "Rudra1F_131",
+     "in": 0,
+     "duration_s": 3.27
+    }
+   ]
+  },
+  {
+   "scene_id": "L57",
+   "act": "paint",
+   "lead_s": 1.2,
+   "voice_from": 515.34,
+   "voice_s": 9.48,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_132",
+     "in": 0,
+     "duration_s": 6.14
+    },
+    {
+     "clip": "Rudra1F_133",
+     "in": 0,
+     "duration_s": 6.14
+    }
+   ]
+  },
+  {
+   "scene_id": "L58",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 524.82,
+   "voice_s": 10.58,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_134",
+     "in": 0,
+     "duration_s": 4.393
+    },
+    {
+     "clip": "Rudra1F_135",
+     "in": 0,
+     "duration_s": 4.393
+    },
+    {
+     "clip": "Rudra1F_136",
+     "in": 0,
+     "duration_s": 4.393
+    }
+   ]
+  },
+  {
+   "scene_id": "L59",
+   "act": "paint",
+   "lead_s": 0.5,
+   "voice_from": 535.4,
+   "voice_s": 7.49,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_137",
+     "in": 0,
+     "duration_s": 4.445
+    },
+    {
+     "clip": "Rudra1F_138",
+     "in": 0,
+     "duration_s": 4.445
+    }
+   ]
+  },
+  {
+   "scene_id": "L60",
+   "act": "paint",
+   "lead_s": 0.8,
+   "voice_from": 542.89,
+   "voice_s": 7.3,
+   "music_off_from": null,
+   "shots": [
+    {
+     "clip": "Rudra1F_139",
+     "in": 0,
+     "duration_s": 3.567
+    },
+    {
+     "clip": "Rudra1F_140",
+     "in": 0,
+     "duration_s": 3.567
+    },
+    {
+     "clip": "Rudra1F_141",
+     "in": 0,
+     "duration_s": 3.567
+    }
+   ]
+  },
+  {
+   "scene_id": "E",
+   "act": "card",
+   "lead_s": 0,
+   "voice_s": null,
+   "music_off_from": null,
+   "shots": [
+    {
+     "duration_s": 8.0,
+     "card": [
+      [
+       400,
+       "क्या आप उस पुआल पर रात बिताते?",
+       130,
+       [
+        250,
+        240,
+        214
+       ]
+      ],
+      [
+       560,
+       "अपना जवाब लिखिए, भाग दो जल्द आ रहा है",
+       60,
+       [
+        240,
+        176,
+        60
+       ]
+      ],
+      [
+       820,
+       "जिम कॉर्बेट की किताब पर आधारित, हमारे अपने शब्दों में",
+       44,
+       [
+        170,
+        176,
+        160
+       ]
+      ],
+      [
+       890,
+       "चित्र और आवाज़ एआई से बने हैं। कुछ दृश्य नाटकीय हैं।",
+       44,
+       [
+        170,
+        176,
+        160
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

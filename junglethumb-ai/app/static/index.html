@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JungleThumb</title>
+<style>
+:root{--bg:#10170f;--card:#1b2519;--line:#33422f;--ink:#edf0e6;--dim:#a9b6a2;--sun:#e7ac3c;--leaf:#7fb069;--bad:#ef9f86}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{padding:18px 16px 0;max-width:1240px;margin:auto}h1{margin:0;font-size:26px}h2{font-size:19px;margin:28px 0 10px}h1,h2,h3{text-wrap:balance}
+main{max-width:1240px;margin:auto;padding:16px;display:grid;gap:20px;grid-template-columns:330px minmax(0,1fr)}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+form,.card{background:var(--card);border-radius:8px;padding:14px}label{display:block;margin:10px 0 4px;font-size:14px;color:var(--dim)}
+input,select,textarea,button{width:100%;font:inherit;color:inherit;background:#121a11;border:1px solid var(--line);border-radius:6px;padding:10px}textarea{min-height:120px;resize:vertical}
+input[type=checkbox]{width:auto;margin-right:8px}button{cursor:pointer;background:var(--sun);color:#1c1503;border:0;font-weight:650;margin-top:14px}button.q{background:none;color:var(--ink);border:1px solid var(--line);font-weight:400;margin:0 0 6px;text-align:left}
+:focus-visible{outline:2px solid var(--sun);outline-offset:2px}.dim{color:var(--dim);font-size:14px}.bad{color:var(--bad)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}.grid .card{padding:0;overflow:hidden}.grid .in{padding:12px}img{display:block;max-width:100%}.grid img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--leaf);transition:width .4s}
+.sc{display:grid;grid-template-columns:150px 1fr 62px;gap:8px;align-items:center;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}.sc .bar{height:6px}.sc .bar i{background:var(--sun)}.sc.j .bar i{background:#6fa3c8}
+.acts{display:flex;gap:10px;flex-wrap:wrap}.acts a,a{color:var(--sun)}.others{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.others a{color:var(--ink);text-decoration:none;font-size:13px}.others img{border-radius:6px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.side{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}.side img{width:min(46vw,300px);flex:none;border-radius:6px}summary{cursor:pointer}details p{overflow-wrap:anywhere}
+</style>
+<header><h1>JungleThumb</h1><p class="dim" id="hw">Five thumbnail ideas from one documentary script. Nothing is published.</p></header>
+<main>
+<section>
+<form id="f">
+<label for="title">Documentary title</label><input id="title" name="title" required>
+<label for="file">Narration, Markdown or text file</label><input id="file" name="file" type="file" accept=".md,.txt,text/*">
+<label for="script">or paste it here</label><textarea id="script" name="script"></textarea>
+<label for="animal">Main animal</label><select id="animal" name="animal"><option value="">find it in the script</option></select>
+<label for="location">Place</label><input id="location" name="location" placeholder="Rudraprayag, India">
+<label for="frames">Folder with the film's clips or stills (optional)</label><input id="frames" name="frames">
+<label for="backend">Where pictures come from</label><select id="backend" name="backend"><option value="auto">choose for me</option><option value="frames">the film's own clips</option><option value="comfyui">ComfyUI on this computer</option><option value="diffusers">open model on this computer</option></select>
+<label for="language">Headlines</label><select id="language" name="language"><option value="en">English</option><option value="hi">Hindi</option></select>
+<label><input type="checkbox" name="dry" value="true">Test run with test cards, no models</label>
+<button>Make five thumbnails</button><p id="msg" class="bad" role="alert"></p>
+</form>
+<h2>Projects</h2><div id="list" class="dim">None yet.</div>
+</section>
+<section id="view"><div class="card dim">Fill in the form, or open an earlier project. The thumbnails appear here, best first.</div></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),J=async u=>{const r=await fetch(u);if(!r.ok)throw Error((await r.json()).detail);return r.json()};
+let W={},open=null,timer;const judged=['emotional_impact','story_relevance'],base=p=>String(p||'').split(/[\\/]/).pop();
+async function list(){const L=await J('/api/projects');if(L.length)$('#list').innerHTML=L.map(p=>`<button class="q" data-id="${p.id}">${esc(p.title)}<br><span class="dim">${esc(p.status)}${p.status=='running'?' '+Math.round(p.progress*100)+'%':''}</span></button>`).join('')}
+function bar(k,v){return `<div class="sc ${judged.includes(k)?'j':''}"><span>${k.replaceAll('_',' ')}</span><div class="bar"><i style="width:${100*v/W[k]}%"></i></div><span>${v} / ${W[k]}</span></div>`}
+async function show(id){clearTimeout(timer);open=id;let p;try{p=await J('/api/projects/'+id)}catch(e){$('#view').innerHTML=`<div class="card bad">${esc(e.message)}</div>`;return}
+const u=n=>`/api/projects/${id}/file/${encodeURIComponent(n)}`,busy=['running','waiting'].includes(p.status),T=p.thumbnails,R=p.research;
+let h=`<h2 style="margin-top:0">${esc(p.title)}</h2>`;
+if(busy)h+=`<div class="card"><div class="bar" role="progressbar" aria-valuenow="${Math.round(p.progress*100)}"><i style="width:${p.progress*100}%"></i></div><p>${esc(p.stage)}</p></div>`;
+if(p.error)h+=`<div class="card bad">${esc(p.error).replaceAll('\n','<br>')}</div>`;
+if(!busy&&T.length){h+=`<p class="acts"><a href="${u('thumbnails.zip')}" download>All five as ZIP</a><a href="${u('report.html')}" target="_blank">Full report</a></p><div class="grid">`+T.map(t=>`<div class="card"><a href="${u(base(t.path))}" target="_blank"><img src="${u(base(t.path))}" alt="${esc(t.headline)}"></a><div class="in"><b>${t.rank}. ${esc(t.name)}: ${t.total} of 100</b><p class="dim">${esc(t.source)}</p>${Object.entries(t.scores).map(([k,v])=>bar(k,v)).join('')}${t.problems?.length?`<p class="bad">${esc(t.problems.join('; '))}</p>`:''}<details><summary>Prompt</summary><p class="dim">${esc(t.prompt)}</p></details><p><a href="${u(base(t.path))}" download>Download</a></p></div></div>`).join('')+`</div><p class="dim">Yellow is measured in the picture, blue is a model's opinion. Neither predicts click-through rate.</p><h2>Side by side</h2><div class="side">${T.map(t=>`<img src="${u(base(t.path))}" alt="">`).join('')}</div>`}
+if(R)h+=`<h2>Research</h2><div class="card"><p>${R.found} videos, source: ${esc(R.source)}. ${esc(R.analysis?.note||'')}</p>${(R.analysis?.advice||[]).map(a=>`<div class="dim">${esc(a)}</div>`).join('')}${(R.errors||[]).map(a=>`<div class="bad">${esc(a)}</div>`).join('')}</div>`;
+if(p.videos.length)h+=`<h2>Thumbnails of others</h2><div class="others">${p.videos.slice(0,24).map(v=>`<a href="${esc(v.url)}" target="_blank" rel="noreferrer"><img loading="lazy" src="${esc(v.thumbnail_url)}" alt="">${esc(v.title)}<br><span class="dim">${v.views==null?'views unknown':v.views.toLocaleString()+' views'}</span></a>`).join('')}</div>`;
+$('#view').innerHTML=h;list();if(busy)timer=setTimeout(()=>open==id&&show(id),2000)}
+$('#list').onclick=e=>{const b=e.target.closest('[data-id]');if(b)show(+b.dataset.id)};
+$('#f').onsubmit=async e=>{e.preventDefault();$('#msg').textContent='';const r=await fetch('/api/projects',{method:'POST',body:new FormData(e.target)}),j=await r.json();if(!r.ok){$('#msg').textContent=typeof j.detail=='string'?j.detail:'Please fill in the title.';return}show(j.id)};
+J('/api/options').then(o=>{W=o.weights;$('#animal').innerHTML+=o.animals.map(a=>`<option>${a}</option>`).join('');$('#language').value=o.language;list()});
+J('/api/hardware').then(h=>$('#hw').textContent+=` This computer: ${h.gpu?h.gpu+', '+h.vram_gb+' GB':'no graphics card, '+h.cpu_cores+' processor cores'}.`);
+</script>
+</html>

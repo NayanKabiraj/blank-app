@@ -1,0 +1,402 @@
+{
+ "duck_db": 12,
+ "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/",
+ "cues": [
+  {
+   "scene": "L01",
+   "at": 0.0,
+   "file": "Darkest_Child.mp3",
+   "from": 4.0,
+   "db": -23.0,
+   "fade": 1.0,
+   "why": "a leopard nobody can kill: dread"
+  },
+  {
+   "scene": "L02",
+   "at": 0.0,
+   "file": "Oppressive_Gloom.mp3",
+   "from": 60.0,
+   "db": -22.0,
+   "fade": 1.5,
+   "why": "the storm, the man-eater under the straw"
+  },
+  {
+   "scene": "L04",
+   "at": 0.0,
+   "file": "Lost_Frontier.mp3",
+   "from": 40.0,
+   "db": -22.0,
+   "fade": 2.5,
+   "why": "the epidemic, the empty villages"
+  },
+  {
+   "scene": "L06",
+   "at": 0.0,
+   "file": "Gathering_Darkness.mp3",
+   "from": 10.0,
+   "db": -24.0,
+   "fade": 2.0,
+   "why": "every door shuts at sunset"
+  },
+  {
+   "scene": "L08",
+   "at": 5.0,
+   "file": "Unseen_Horrors.mp3",
+   "from": 136.0,
+   "db": -20.0,
+   "fade": 1.5,
+   "why": "the pipe falls, the friend is gone"
+  },
+  {
+   "scene": "L10",
+   "at": 0.0,
+   "file": "Heartbreaking.mp3",
+   "from": 0.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the friend remembers"
+  },
+  {
+   "scene": "L11",
+   "at": 0.0,
+   "file": "Ossuary_1_-_A_Beginning.mp3",
+   "from": 40.0,
+   "db": -23.0,
+   "fade": 2.0,
+   "why": "the boy and forty goats"
+  },
+  {
+   "scene": "L13",
+   "at": 0.0,
+   "file": "Night_of_Chaos.mp3",
+   "from": 40.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "it is an evil spirit, says the trader"
+  },
+  {
+   "scene": "L14",
+   "at": 0.0,
+   "file": "Hidden_Agenda.mp3",
+   "from": 0.0,
+   "db": -24.0,
+   "fade": 2.0,
+   "why": "rewards, traps, poison: nothing works"
+  },
+  {
+   "scene": "L15",
+   "at": 0.0,
+   "file": "Impending_Boom.mp3",
+   "from": 8.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "two months on the towers"
+  },
+  {
+   "scene": "L16",
+   "at": 3.0,
+   "file": "Grave_Blow.mp3",
+   "from": 40.0,
+   "db": -21.0,
+   "fade": 0.8,
+   "why": "seven shots on the bridge"
+  },
+  {
+   "scene": "L17",
+   "at": 0.0,
+   "file": "Unseen_Horrors.mp3",
+   "from": 20.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "remember this small scar"
+  },
+  {
+   "scene": "L18",
+   "at": 0.0,
+   "file": "Interloper.mp3",
+   "from": 0.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "walled up in the cave"
+  },
+  {
+   "scene": "L19",
+   "at": 1.0,
+   "file": "The_Descent.mp3",
+   "from": 78.0,
+   "db": -22.0,
+   "fade": 0.6,
+   "why": "through five hundred people"
+  },
+  {
+   "scene": "L20",
+   "at": 0.0,
+   "file": "Stormfront.mp3",
+   "from": 20.0,
+   "db": -23.0,
+   "fade": 1.5,
+   "why": "the angry crowd"
+  },
+  {
+   "scene": "L21",
+   "at": 0.0,
+   "file": "Decline.mp3",
+   "from": 36.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the innocent man"
+  },
+  {
+   "scene": "L22",
+   "at": 0.0,
+   "file": "Crypto.mp3",
+   "from": 0.0,
+   "db": -25.0,
+   "fade": 2.0,
+   "why": "nobody wants to go"
+  },
+  {
+   "scene": "L23",
+   "at": 0.0,
+   "file": "Majestic_Hills.mp3",
+   "from": 0.0,
+   "db": -23.0,
+   "fade": 2.0,
+   "why": "ten days on foot"
+  },
+  {
+   "scene": "L24",
+   "at": 0.0,
+   "file": "Night_of_Chaos.mp3",
+   "from": 120.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "do not stay there"
+  },
+  {
+   "scene": "L27",
+   "at": 0.0,
+   "file": "Lightless_Dawn.mp3",
+   "from": 60.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the twenty pilgrims"
+  },
+  {
+   "scene": "L29",
+   "at": 0.0,
+   "file": "Evening_of_Chaos.mp3",
+   "from": 20.0,
+   "db": -21.0,
+   "fade": 1.5,
+   "why": "the blanket in the middle"
+  },
+  {
+   "scene": "L30",
+   "at": 0.0,
+   "file": "Lost_Frontier.mp3",
+   "from": 196.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "two thousand men find nothing"
+  },
+  {
+   "scene": "L31",
+   "at": 0.0,
+   "file": "Long_Road_Ahead.mp3",
+   "from": 20.0,
+   "db": -23.0,
+   "fade": 2.0,
+   "why": "the river and the bridges"
+  },
+  {
+   "scene": "L34",
+   "at": 0.0,
+   "file": "Satiate.mp3",
+   "from": 20.0,
+   "db": -25.0,
+   "fade": 2.0,
+   "why": "alone on the path at dusk"
+  },
+  {
+   "scene": "L35",
+   "at": 4.0,
+   "file": "Unseen_Horrors.mp3",
+   "from": 138.0,
+   "db": -20.0,
+   "fade": 1.0,
+   "why": "he was followed"
+  },
+  {
+   "scene": "L36",
+   "at": 0.0,
+   "file": "Dark_Times.mp3",
+   "from": 4.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the warning"
+  },
+  {
+   "scene": "L37",
+   "at": 0.0,
+   "file": "Anguish.mp3",
+   "from": 60.0,
+   "db": -22.0,
+   "fade": 1.5,
+   "why": "a woman is dead"
+  },
+  {
+   "scene": "L39",
+   "at": 0.0,
+   "file": "Decline.mp3",
+   "from": 100.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "every door in the lane"
+  },
+  {
+   "scene": "L40",
+   "at": 0.0,
+   "file": "Gathering_Darkness.mp3",
+   "from": 120.0,
+   "db": -24.0,
+   "fade": 2.0,
+   "why": "the same scar"
+  },
+  {
+   "scene": "L42",
+   "at": 0.0,
+   "file": "Rites.mp3",
+   "from": 0.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the seat in the straw"
+  },
+  {
+   "scene": "L44",
+   "at": 0.0,
+   "file": "Impending_Boom.mp3",
+   "from": 40.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the strings and the white stone"
+  },
+  {
+   "scene": "L46",
+   "at": 0.0,
+   "file": "Majestic_Hills.mp3",
+   "from": 150.0,
+   "db": -24.0,
+   "fade": 2.0,
+   "why": "pink snow, then night"
+  },
+  {
+   "scene": "L47",
+   "at": 0.0,
+   "file": "Stormfront.mp3",
+   "from": 150.0,
+   "db": -22.0,
+   "fade": 1.2,
+   "why": "lightning, a stone rolls"
+  },
+  {
+   "scene": "L48",
+   "at": 3.0,
+   "file": "Oppressive_Gloom.mp3",
+   "from": 100.0,
+   "db": -22.0,
+   "fade": 1.5,
+   "why": "he is under the straw"
+  },
+  {
+   "scene": "L49",
+   "at": 0.0,
+   "file": "Long_Road_Ahead.mp3",
+   "from": 40.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the man with the lantern, too late"
+  },
+  {
+   "scene": "L50",
+   "at": 0.0,
+   "file": "Lightless_Dawn.mp3",
+   "from": 100.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the stone disappears"
+  },
+  {
+   "scene": "L52",
+   "at": 0.0,
+   "file": "Night_of_Chaos.mp3",
+   "from": 140.0,
+   "db": -21.0,
+   "fade": 2.0,
+   "why": "like silk in the dark"
+  },
+  {
+   "scene": "L53",
+   "at": 0.0,
+   "file": "Impending_Boom.mp3",
+   "from": 84.0,
+   "db": -21.0,
+   "fade": 1.5,
+   "why": "the arms give way"
+  },
+  {
+   "scene": "L55",
+   "at": 0.0,
+   "file": "Unseen_Horrors.mp3",
+   "from": 40.0,
+   "db": -21.0,
+   "fade": 1.0,
+   "why": "he comes the fourth time"
+  },
+  {
+   "scene": "L55",
+   "at": 7.5,
+   "file": "Five_Armies.mp3",
+   "from": 84.0,
+   "db": -21.0,
+   "fade": 0.5,
+   "why": "the shot"
+  },
+  {
+   "scene": "L56",
+   "at": 0.0,
+   "file": "Lost_Frontier.mp3",
+   "from": 0.0,
+   "db": -21.0,
+   "fade": 1.5,
+   "why": "silence till morning"
+  },
+  {
+   "scene": "L57",
+   "at": 0.0,
+   "file": "At_Rest.mp3",
+   "from": 76.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "the hairs in the morning light"
+  },
+  {
+   "scene": "L59",
+   "at": 0.0,
+   "file": "Dark_Times.mp3",
+   "from": 90.0,
+   "db": -22.0,
+   "fade": 2.0,
+   "why": "fourteen more"
+  },
+  {
+   "scene": "L60",
+   "at": 0.0,
+   "file": "Grave_Blow.mp3",
+   "from": 10.0,
+   "db": -22.0,
+   "fade": 1.5,
+   "why": "the next part"
+  }
+ ]
+}

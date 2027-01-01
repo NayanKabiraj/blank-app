@@ -94,6 +94,8 @@ Paper UI, chalkboard, line art, claymation, storybook, cinematic 3D, generated a
 
 55. **Learn from the owner's corrections** (owner, 30 Dec 2026: "whatever changes I suggest, learn from them and keep for future implementation"): read `strategy/owner-lessons.md` before every wildlife film and apply all of it; it wins over older rules, the plan and task prompts. When the owner corrects something, add it there the same day with its date, through a pull request, and where possible add an automatic check.
 
+56. **JungleThumb makes the thumbnail ideas** (owner, 1 Jan 2027): `junglethumb-ai/` (README there), run per film with `episodes/scripts/thumb_script.py` and `thumb_frames.py`, or the workflow `junglethumb.yml`. Open-source libraries only, never add an API key or a login; the YouTube numbers use the existing sign-in. Every thumbnail must be a different picture (`strategy/thumbnail-record.json`).
+
 ## Retired (history; do not follow)
 Rules 10, 11, 13, 24, 26-32, 35, 37, 39 described the removed engines and the Hindi twin workflow (generated animations, vox look, line art, anidoodle chalkboard, Paper UI, claymation, cinematic 3D, documentaries, EN+HI twins). The Hindi writing rule (28) applies only if Hindi is restored.
 

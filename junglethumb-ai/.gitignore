@@ -1,0 +1,6 @@
+data/*
+output/*
+models/*
+!data/.gitkeep
+!output/.gitkeep
+!models/.gitkeep
