@@ -132,19 +132,19 @@ L27
 166 | Late afternoon, extreme close side shot: the face of the hunter pressed to the wooden rifle stock, one eye narrowed, holding his breath, waiting. | H
 071 | Late afternoon, across a valley: a little puff of dust jumps from the grassy hillside just above one limping tigress, she lurches forward. | T
 L28
-072 | Late afternoon, backlit: one tigress stands for a moment on a knife-thin mountain ridge against the sky, then walks over it and is gone. | T
+072b | Late afternoon, medium wide side view: one tigress stands alone on a bare rocky mountain ridge against a glowing sky, pauses, then walks slowly down behind the ridge until only the sky is left. | T
 073 | Late afternoon, medium shot: the hunter holds the useless rifle in both hands and stares at the empty ridge, wind in his shirt. | H
 L29
-074 | Dusk, wide shot: the hunter and the youth stand with bowed heads at the edge of a green field on a mountainside, looking down at something hidden by tall grass. | H D
+074b | Dusk, medium shot from the side: the hunter, hat in his hand, and the youth stand close together with bowed heads at the edge of a green terrace. | H D
 075 | Dusk, close shot in dark bushes: the face of one tigress, breathing hard with open mouth, ears back, looking behind her. | T
 076 | Blue dusk, wide shot: one tigress walks slowly and alone down a long empty grassy slope into shadow. | T
 L30
-077 | Midday, low view uphill: a row of hill men on top of a steep hill push big stones over the edge, clapping and shouting. |
+077b | Midday, medium low view uphill: eight hill men in wool coats and turbans on top of a steep hill push big round stones over the edge with their hands, shouting. |
 078 | Midday: big stones bounce down a steep hillside and crash into thick scrub, dust rising, one small reddish barking deer shoots out and flees. |
 079 | Midday, medium shot: the hunter stands beside an enormous boulder below thick scrub, rifle ready, waiting, then lowers it. | H
 L31
 080 | Afternoon, very wide shot: the hunter walks along a knife-edge mountain ridge on a narrow animal track, a grassy slope on one side, a sheer drop on the other. | H
-081 | Afternoon, low shot: the hunter crouches on a dusty ridge track beside one large tiger paw print and looks down a grey slope of loose stones. | H
+081b | Afternoon, close low side shot: the hunter crouches on a narrow dusty ridge track, looks down at the dust before his boots and then out over the steep drop beside him. | H
 082 | Dynamic side view: one tigress slides down a steep slope of grey loose stones, legs spread wide, claws tearing at the ground, stones pouring down around her. | T
 L32
 083 | Shade in a deep rocky ravine, low wide shot: the hunter stands among big boulders and looks up at a high sheer cliff above him. | H
