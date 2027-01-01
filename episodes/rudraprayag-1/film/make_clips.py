@@ -119,22 +119,22 @@ L25
 059 | Deep night, dark picture, firelight, medium shot: Madho Singh sits by the fire and speaks calmly, he points to a burning lantern, the hunter beside him listens with a rifle across his knees. | M H
 060b | Night, high wide shot on a mountain road: a small camp of seven men wrapped in blankets around one burning lantern, a low ring of cut thorn bushes around them, black mountains behind. |
 L26
-061 | Dawn, wide shot: a lantern still burns with a pale flame on the ground, hill men wake under their blankets inside a thin ring of thorn bushes, mist on the road. |
+061b | Dawn mist on a mountain road, medium wide shot: a lantern still burns with a pale flame on the ground, five hill men sit up under grey blankets around it and look about, a low ring of cut thorn bushes behind them. |
 062 | Dawn, wide shot: on a high ridge far from any house one leopard walks along the skyline against a pink sky. | L
 L27
 063 | Evening, wide shot: a small one-room stone shop beside a steep mountain road, twenty tired Indian pilgrims in shawls with bundles stand before it, the shopkeeper in the doorway shakes his head and points up the road. |
-064 | Evening, medium shot: a thin worried Indian shopkeeper in a grey coat and cap speaks to a group of pilgrims and looks over his shoulder at the dark hillside. |
+064b | Evening, medium side shot before a small stone shop: a thin worried shopkeeper in a grey coat and cap talks to three pilgrims and points up at the dark hillside with his arm. |
 144 | Late afternoon, high wide shot: a long line of tired Indian pilgrims in thick shawls with staffs and bundles climbs a steep road cut into a mountainside. |
 L28
-065 | Evening, lamplight, medium wide shot: the sadhu steps forward between the pilgrims, strikes his staff on the ground and speaks with a proud raised chin. | S
+065b | Evening, lamplight, medium wide shot before a small stone shop: the sadhu steps forward from a group of pilgrims and strikes his staff on the ground, chin raised. | S
 066 | Night falls, wide shot: women pilgrims in long thick shawls go into the small stone shop and the door is closed behind them, men spread blankets on a stone platform outside. |
 L29
-067 | Deep night, dark blue picture, moonlight, wide shot from above: eleven men lie asleep in a straight row under blankets on a stone platform before a small shop, a faded orange robe in the middle. | | drain
-068 | Deep night, dark blue picture, moonlight, wide low shot: behind a row of sleeping men under blankets one leopard steps up silently onto a stone platform. | L | ink
-069 | Cold morning, wide shot: on a stone platform ten men sit up in their blankets and stare at one empty rumpled blanket in the middle of the row, a wooden staff beside it. |
+067b | Night, dark blue picture, moonlight, high side shot: eleven men sleep side by side in one straight row on a raised stone platform, all covered with plain grey wool blankets up to the chin, the man in the middle under an orange cloth. | | drain
+068b | Night, dark blue picture, moonlight, wide side view: a row of sleeping men under plain grey wool blankets on a stone platform; at the far end one leopard puts its front paws up on the edge of the platform, silent. | L | ink
+069b | Cold morning, medium wide shot on a stone platform: ten pilgrims sit up in a row and stare at a gap in the middle of the row, where only a flat crumpled grey blanket lies on the bare stone. |
 L30
 070 | Day, very wide shot: thousands of hill men in a long line climb up a huge steep mountainside, beating drums and sticks. |
-071 | Warm afternoon, wide shot: one leopard sleeps stretched out on a shady rock ledge high above a far valley. | L
+071b | Warm afternoon, wide side shot: on a shady flat rock high above a far valley one leopard sleeps alone, stretched out on its side, eyes shut, its tail hanging over the edge. | L
 L31
 072 | Evening lamplight, medium shot in a small bungalow room: the hunter bends over a large paper map on a wooden table and follows a river with his finger. | H
 073 | Day, high wide shot, slow drift: a wild icy grey-green river rushes between high rock walls, white foam, steep mountains on both sides. |
@@ -247,6 +247,7 @@ def build():
             cur = r.strip(); lines[cur] = []; continue
         i, pic, who, *fx = [x.strip() for x in r.split("|")]; who = who.split(); lines[cur].append(i)
         dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"\bhill m[ae]n|villager|crowd", pic) and "G" not in who else []
+        if "pilgrim" in pic: dress = dress + ["The pilgrims wear long cotton shirts, loose trousers, thick wool shawls and turbans."]
         gun = [GUN] if "rifle" in pic else []
         out.append({"name": PRE + i, "prompt": " ".join([ST, pic, HALL if "1920s" in pic else INSIDE if re.search(r"\binside an?\b|bungalow room", pic) else OUTSIDE, *(["The houses are old Garhwali mountain houses of whitewashed stone with grey slate roofs and small carved wooden doors."] if re.search(r"stone houses?\b|village of", pic) else []), *dress, *(C[w] for w in who), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("L")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
     return out, lines
