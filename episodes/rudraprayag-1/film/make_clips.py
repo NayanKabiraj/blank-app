@@ -89,17 +89,17 @@ L16
 040b | Grey morning, medium wide shot on a wooden suspension bridge: five hill men kneel and bend over the planks and look at something on the wood, one points along the bridge, white river far below. |
 L17
 041 | Night, low side shot: one leopard limps up a rocky slope above a river and stops to lick its left hind paw. | L
-042 | Morning, side light, close view straight down: one big round leopard paw print in soft grey dust, a thin line across the pad. |
+042b | Morning side light, close view straight down on a dusty footpath: one natural leopard paw print the size of a man's palm pressed into soft grey dust, a dry leaf and small pebbles beside it. |
 L18
 043 | Day, wide shot: hill men pile thorn bushes and heavy rocks over the dark mouth of a cave in a cliff. |
 044 | Bright day, high wide shot: a crowd of hundreds of hill men fills a rocky slope before a blocked cave mouth, all looking at it. |
 045 | Bright day, medium shot before a blocked cave mouth: a stout richly dressed Indian landowner with a big moustache, a fine coat and a red turban waves his hand and laughs with scorn at the crowd. |
 L19
-046 | Bright day, wide side shot: one leopard bursts out of a cave mouth in a shower of thorn branches, a stout man in a red turban falls back. | L
+046b | Bright day, wide side shot of a rocky hillside: one leopard leaps out of a dark cave mouth through flying thorn branches, in full stretch above the ground, a man in a red turban falls backwards on the grass far behind it. | L
 047 | Bright day, high wide shot from above: one leopard races straight through a huge crowd of hill men who jump aside to both sides and leave an open path. | L
 L20
 048 | Evening, torchlight, wide shot in a village square: an angry crowd of hill men with sticks and torches surrounds a lone calm sadhu in an orange robe. | S
-049 | Evening, torchlight, wide shot: a British official in a pale suit and sun helmet steps between the crowd of hill men and the sadhu and raises his open hand. | S
+049b | Evening, torchlight, medium wide shot: a British official in a pale suit and white sun helmet stands with raised open hand before a row of angry hill men with sticks, behind him a calm bearded man in an orange robe waits. |
 142 | Deep night, dark picture, torchlight, medium wide shot: a hill man with a grey beard in the front of an angry crowd shouts and shakes his stick, torches burning behind him. |
 L21
 050 | Deep night, dark picture, wide shot: the sadhu sits cross-legged before a small hut, two Indian policemen in khaki with long guns stand beside him, villagers sit around a fire and watch. | S
@@ -111,13 +111,13 @@ L22
 143 | Dusk, wide shot: a lake between steep forested hills, a long wooden theatre building with lit windows on the shore, men in dark coats with lanterns walk towards it. |
 L23
 055 | Early morning, wide shot from behind: a man in a khaki shirt and wide-brim hat with a rifle on his shoulder and six hill men with loads on their backs walk along a narrow mountain road, snow peaks far ahead. @@ |
-056 | Evening, very wide shot: a small line of walkers on a winding road cut into a huge dark mountainside above a river gorge. |
+056b | Evening, very wide shot: a man in a wide-brim hat and six porters in long wool coats with big loads walk in a line on a road cut into a huge dark mountainside above a river gorge. @@ |
 L24
 057 | Dusk, wide shot: beside a mountain road a small camp with a fire, a low fence of cut thorn bushes around it, six hill men cooking, the man in a wide-brim hat swings an axe at a thorn bush. @@ |
 058 | Dusk, wide shot from below: far up on a black mountainside a tiny figure stands before a stone house with a torch and calls down into the valley with a hand at his mouth. |
 L25
 059 | Deep night, dark picture, firelight, medium shot: Madho Singh sits by the fire and speaks calmly, he points to a burning lantern, the hunter beside him listens with a rifle across his knees. | M H
-060 | Deep night, dark picture, high wide shot: a tiny camp with one burning lantern inside a ring of thorn bushes, endless black mountains around it. |
+060b | Night, high wide shot on a mountain road: a small camp of seven men wrapped in blankets around one burning lantern, a low ring of cut thorn bushes around them, black mountains behind. |
 L26
 061 | Dawn, wide shot: a lantern still burns with a pale flame on the ground, hill men wake under their blankets inside a thin ring of thorn bushes, mist on the road. |
 062 | Dawn, wide shot: on a high ridge far from any house one leopard walks along the skyline against a pink sky. | L
