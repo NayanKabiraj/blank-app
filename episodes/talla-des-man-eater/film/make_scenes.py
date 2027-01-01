@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 D = Path(__file__).parent; N = json.loads((D / "narration.json").read_text()); V = json.loads((D / "durations.json").read_text())
 TRIM = json.loads((D / "trim.json").read_text()) if (D / "trim.json").exists() else {}
-LEAD = {"L01": 1.6, "L04": 1.4, "L08": 1.0, "L13": 1.0, "L18": 1.0, "L20": 1.2, "L22": .8, "L26": 1.4, "L30": 1.4, "L33": 1.0, "L34": 1.2, "L36": 1.0, "L39": 1.2, "L41": 1.4, "L43": 1.4, "L47": 1.0, "L48": 1.6, "L50": 1.0, "L52": 1.4, "L54": 1.0, "L56": 1.4, "L58": 1.8, "L60": 1.2}
+LEAD = {"L01": 1.6, "L04": 1.4, "L08": 1.0, "L13": 1.0, "L18": 1.0, "L20": 1.2, "L22": .8, "L26": .7, "L30": 1.4, "L33": 1.0, "L34": 1.2, "L36": 1.0, "L39": 1.2, "L41": 1.4, "L43": 1.4, "L47": 1.0, "L48": 1.6, "L50": 1.0, "L52": 1.4, "L54": 1.0, "L56": 1.4, "L58": 1.8, "L60": 1.2}
 TAIL = {"L03": 2.0, "L13": 2.0, "L20": 2.2, "L23": 2.2, "L25": 1.6, "L28": 2.4, "L29": 1.8, "L32": 1.4, "L37": 2.2, "L40": 1.8, "L42": 2.2, "L45": 1.4, "L47": 2.4, "L49": 1.4, "L53": 1.8, "L55": 1.6, "L56": 2.4, "L57": 4.0, "L59": 2.0, "L61": 4.0}
 ZOOM = {}                                                    # moves in on the thing the line is about
 HUSH = set()                                                 # clip sound is muted, so the music plays through: a stop would be dead silence
