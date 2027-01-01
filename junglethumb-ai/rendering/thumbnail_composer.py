@@ -108,7 +108,9 @@ def compose(im: np.ndarray, c: dict, seen: dict, folder: Path, lang: str, taken:
             q = to(p["box"])
             if (q[2] - q[0]) * (q[3] - q[1]) > .004:
                 keep.append(([q[0], q[1], q[2], q[1] + (q[3] - q[1]) * .45], 1.0))
-    pic = investigate(pic, b) if c.get("look") == "investigation" else grade(pic, c["concept"], b)
+    herd = [to(p["box"]) for p in seen["boxes"] if p["kind"] == "animal"] or ([b] if b else [])
+    light = [min(q[0] for q in herd), min(q[1] for q in herd), max(q[2] for q in herd), max(q[3] for q in herd)] if herd else None      # the beam covers every animal of the story
+    pic = investigate(pic, light) if c.get("look") == "investigation" else grade(pic, c["concept"], b)
     if c.get("words"):
         return with_stack(pic, {**c["words"], "tagline": c["words"].get("tagline") or c["headline"]}, keep, b, folder, c["concept"], attempt)
     free = 1 - (b[2] - b[0]) if b else 1
