@@ -1,0 +1,72 @@
+# Five thumbnail ideas for a film (junglethumb-ai/): research with the existing YouTube access, pictures from the film's own clips or an open model. Publishes and commits nothing; the result is an artifact.
+name: junglethumb
+on:
+  workflow_dispatch:
+    inputs:
+      title: {description: "documentary title", type: string, required: true}
+      film_dir: {description: "film folder with narration.json and make_clips.py (empty = use script)", type: string, default: ""}
+      script: {description: "Markdown script in the repository, when there is no film folder", type: string, default: "junglethumb-ai/input/documentary.md"}
+      animal: {description: "main animal", type: string, default: "leopard"}
+      location: {description: "place", type: string, default: ""}
+      language: {description: "headlines: en or hi", type: string, default: "en"}
+      backend: {description: "auto, frames or diffusers", type: string, default: "auto"}
+permissions:
+  contents: read
+concurrency:
+  group: junglethumb
+  cancel-in-progress: false
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IN_TITLE: ${{ inputs.title }}
+      IN_FILM: ${{ inputs.film_dir }}
+      IN_SCRIPT: ${{ inputs.script }}
+      IN_ANIMAL: ${{ inputs.animal }}
+      IN_PLACE: ${{ inputs.location }}
+      IN_LANG: ${{ inputs.language }}
+      IN_BACKEND: ${{ inputs.backend }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: junglethumb-ai/requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0
+      - run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r junglethumb-ai/requirements.txt
+      - name: Tests
+        run: cd junglethumb-ai && python -m pytest -q tests
+      - name: Fetch the film's own clips
+        if: inputs.film_dir != ''
+        run: |
+          python episodes/scripts/thumb_script.py "$IN_FILM" "$RUNNER_TEMP/script.md"
+          python - <<'P'
+          import os, runpy, sys
+          from pathlib import Path
+          sys.path.insert(0, "episodes/scripts")
+          import build_film as b
+          D, W = Path(os.environ["IN_FILM"]), Path(os.environ["RUNNER_TEMP"]) / "w"
+          (W / "clips").mkdir(parents=True)
+          b.fetch(D, W, runpy.run_path(str(D / "make_clips.py"))["build"]()[0])
+          P
+          python episodes/scripts/thumb_frames.py "$IN_FILM" "$RUNNER_TEMP/w/raw" "$RUNNER_TEMP/used"
+      - name: Five thumbnails
+        run: |
+          S="$IN_SCRIPT"; F=()
+          if [ -n "$IN_FILM" ]; then S="$RUNNER_TEMP/script.md"; F=(--frames "$RUNNER_TEMP/used"); fi
+          S="$(realpath "$S")"; cd junglethumb-ai
+          python main.py --title "$IN_TITLE" --script "$S" --animal "$IN_ANIMAL" --location "$IN_PLACE" --language "$IN_LANG" --backend "$IN_BACKEND" "${F[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: thumbnails
+          path: junglethumb-ai/output
+          retention-days: 14
+          if-no-files-found: ignore

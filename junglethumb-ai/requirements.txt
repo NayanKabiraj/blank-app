@@ -1,0 +1,28 @@
+# All open source. On a computer with an NVIDIA card install torch first from https://pytorch.org (CUDA build).
+torch>=2.4
+torchvision
+ultralytics>=8.3
+open_clip_torch>=2.26
+easyocr>=1.7
+diffusers>=0.31
+transformers>=4.44
+accelerate
+huggingface_hub
+opencv-python-headless
+pillow>=10
+numpy
+scikit-learn
+yt-dlp
+requests
+fastapi
+uvicorn
+python-multipart
+jinja2
+pyyaml
+psutil
+httpx
+pytest
+# only for the repository's existing YouTube API access (no new key)
+google-api-python-client
+google-auth-oauthlib
+cryptography
