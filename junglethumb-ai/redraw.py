@@ -35,6 +35,7 @@ def main() -> None:
     w, tools, gen = choose(story, {}, cfg["language"], b.get("words")), load(cfg), backend(cfg)
     for c in [c for c in cons if str(c["concept"]) in a.ideas.split(",")]:
         c["words"] = {**w, **num("words_for").get(c["concept"], {})}
+        c["look"] = b.get("look", "poster")
         for k in range(a.tries):
             im, src = gen.make(c, 0, a.seed + k, [])
             save(im, Path(a.out) / "plain" / f"{c['concept']}_{a.seed + k}.jpg", 95)

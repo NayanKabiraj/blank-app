@@ -9,7 +9,8 @@
  "words_for": {
   "2": {
    "a": "3 गोलियाँ",
-   "b": "3 बाघ"
+   "b": "3 बाघ",
+   "layout": "band"
   },
   "3": {
    "small": "तल्ला देस की",
@@ -27,8 +28,9 @@
   "4": "उसके शरीर में क्या था?"
  },
  "pictures": {
-  "2": "three separate Bengal tigers sleeping on a sunny green grass terrace on a Himalayan hillside, each lying alone with space between them, seen from above, pine forest, golden light",
+  "2": "three wild Bengal tigers resting in tall dry grass at the edge of a dark misty forest at dusk, wide shot from far away, each one apart, the sky dark and empty above them",
   "3": "a Bengal tiger walking past at night in the foreground, side view, behind it a small white canvas tent and men sitting around a campfire in a dark mountain forest, full moon",
-  "4": "a wounded Bengal tiger standing on a bare mountain ridge looking back over its shoulder, blood red sunset sky, dark mountains, silhouette rim light"
- }
+  "4": "a wild Bengal tigress walking out of a black misty forest at night, caught in the beam of a torch, wet leaves, bare trees, seen from the side, looking at the light"
+ },
+ "look": "investigation"
 }
