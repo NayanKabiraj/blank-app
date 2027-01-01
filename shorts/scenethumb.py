@@ -19,7 +19,7 @@ W, H = 1280, 720
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "strategy" / "thumbnail-record.json"
 FONT = {"dev": "Khand-Devanagari-Bold.ttf", "latin": "Anton-Latin.ttf", "osw": "Oswald-Latin-Bold.ttf"}
-LIKE = .55                                                   # the 13 look-alike thumbnails of Dec 2026 score about .6 against each other, a new idea .1 to .45
+LIKE = .5                                                    # each of the 13 look-alikes of Dec 2026 has a partner at .53 to .87; the new scene pictures stay under .45
 
 
 def picture(c: dict, base: Path) -> Image.Image:
@@ -78,10 +78,17 @@ def small(path) -> list:
 
 
 def like(a: list, b: list) -> float:
-    """1 = the same picture, 0 = nothing in common: correlation of brightness and colour over a 16x9 grid."""
-    ma, mb = sum(a) / len(a), sum(b) / len(b)
-    sa, sb = sum((x - ma) ** 2 for x in a) ** .5, sum((x - mb) ** 2 for x in b) ** .5
-    return sum((x - ma) * (y - mb) for x, y in zip(a, b)) / (sa * sb or 1)
+    """1 = the same picture, 0 = nothing in common: where things stand on a 16x9 grid. Each row loses its own mean first, because every landscape is light above and dark below."""
+    def flat(s: list) -> list:
+        o = list(s)
+        for r in range(27):                                  # 9 rows x 3 colours
+            i = range(r // 3 * 48 + r % 3, r // 3 * 48 + 48, 3)
+            m = sum(s[k] for k in i) / 16
+            for k in i:
+                o[k] = s[k] - m
+        return o
+    a, b = flat(a), flat(b)
+    return sum(x * y for x, y in zip(a, b)) / ((sum(x * x for x in a) * sum(y * y for y in b)) ** .5 or 1)
 
 
 def check(path: str, name: str = "", concept: str = "") -> float:
