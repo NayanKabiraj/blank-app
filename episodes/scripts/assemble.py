@@ -71,6 +71,12 @@ def shot(a):
         # a slow push-in keeps the held panel alive, so it never looks like a stalled player
         ff("-loop", 1, "-r", FPS, "-i", inked, "-vf", f"scale={W * 2}:{H * 2},zoompan=z='1+0.07*on/{n}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS},drawbox=0:0:iw:ih:black:14,setsar=1", *enc); return
     vf = f"{zoom}fps={FPS},{fit},{GRADE[act]},noise=alls=3:allf=t{',drawbox=0:0:iw:ih:black:14' if c.get('border') else ''},setsar=1"
+    if s.get("title"):                        # the film's title over a moving picture (owner, 1 Jan 2027: a black card loses viewers)
+        p = tmp / (out.stem + ".png"); im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); d.rectangle((0, 0, W, H), fill=(0, 0, 0, 70))
+        for dx, col in ((5, (0, 0, 0, 230)), (0, None)):
+            for y, t, size, fill in s["title"]: text(d, (W // 2 + dx, y + dx), t, size, col or tuple(fill))
+        im.save(p); e = s["duration_s"]
+        ff(*src, "-loop", 1, "-t", e, "-i", p, "-filter_complex", f"[0:v]{vf}[v];[1:v]format=rgba,fade=in:st=0.2:d=0.5:alpha=1,fade=out:st={e - .6:.2f}:d=0.5:alpha=1[t];[v][t]overlay=eof_action=pass", *enc); return
     if s.get("fact_card"):
         p = tmp / (out.stem + ".png"); fact(s["fact_card"], p)
         ff(*src, "-i", p, "-filter_complex", f"[0:v]{vf}[v];[v][1:v]overlay=enable='between(t,0.4,{s['duration_s'] - .2})'", *enc)

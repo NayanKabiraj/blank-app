@@ -29,6 +29,14 @@ def fetch(D, W, P):
 
 def voice(D, W, P):
     dur, pos, lst = json.loads((D / "durations.json").read_text()), 0, ""
+    if (D / "voice_map.json").exists():                      # lines taken from several recordings: [[recording, start, seconds], ...] in film order
+        R, M = json.loads((D / "recordings.json").read_text()), json.loads((D / "voice_map.json").read_text()); assert len(M) == len(dur)
+        for k, r in enumerate(R):
+            f = W / f"rec{k}.mp4"
+            if not f.exists(): run("curl", "-fsSL", "--retry", 3, "-o", f, r["url"])
+        for k, (r, a, n) in enumerate(M):
+            o = W / f"line{k:03d}.wav"; run("ffmpeg", "-v", "error", "-y", "-ss", a, "-i", W / f"rec{r}.mp4", "-vn", "-ac", 2, "-ar", 48000, "-af", f"apad,atrim=0:{n:.3f}", o); lst += f"file '{o.resolve()}'\n"
+        (W / "v.txt").write_text(lst); run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", 0, "-i", W / "v.txt", "-c", "copy", W / "voice.wav"); print("voice", sum(dur)); return
     for k, r in enumerate(json.loads((D / "recordings.json").read_text())):
         f, o = W / f"v{k}.mp4", W / f"v{k}.wav"
         if not f.exists(): run("curl", "-fsSL", "--retry", 3, "-o", f, r["url"])
