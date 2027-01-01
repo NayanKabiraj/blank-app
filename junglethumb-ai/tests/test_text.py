@@ -38,3 +38,9 @@ def test_each_script_gets_its_own_font(cfg):
     from rendering.title_stack import runs
     r = runs("125 मौतें", 100, at(cfg["fonts_dir"]), "num")
     assert [t.strip() for t, _ in r] == ["125", "मौतें"] and "Latin" in r[0][1].path and "Devanagari" in r[1][1].path
+
+
+def test_band_across_the_top(cfg):
+    from rendering.title_stack import band
+    im = band({"small": "तल्ला देस की आदमख़ोर", "a": "3 गोलियाँ", "b": "3 बाघ", "tagline": "एक फिर उठकर चल दी", "english": "TALLA DES MAN-EATER"}, at(cfg["fonts_dir"]))
+    assert im.width <= 1232 and im.height <= 326 and im.info["big"] > 90
