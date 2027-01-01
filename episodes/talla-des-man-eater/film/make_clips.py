@@ -41,6 +41,7 @@ L03
 008 | Evening, very wide high shot: one lone hunter with a rifle walks along a bare mountain ridge, tiny under a huge darkening sky, deep valleys on both sides. |
 L04
 009 | Crisp early morning light, wide shot: a long line of seven elephants with riders moves through tall yellow grass on a wide plain, blue mountains far behind. |
+164 | Early morning light, medium shot: the hunter sits high on the back of a walking elephant and looks out calmly over a sea of tall yellow grass, small birds fly up. | H
 010 | Morning light, medium side view on the back of an elephant in tall yellow grass: the hunter sits in front, behind him a younger guest in a sun helmet holds a rifle carelessly, a sudden flash and white smoke from the barrel, the hunter jerks forward and grabs his left ear. | H
 L05
 011 | Night, a lamp on a table, medium shot in a plain colonial bedroom: the hunter sits on the edge of his bed bent forward, one hand pressed to the side of his head. | H
@@ -78,6 +79,7 @@ L13
 035 | Hazy afternoon, fast low tracking shot: one tigress rushes downhill through tall grass in long bounds straight towards the viewer. | T | ink
 L14
 036 | Afternoon, wide shot: about twenty hill men with sticks climb slowly up a steep slope towards a village, heads down, silent. |
+165 | Afternoon, medium shot in a village lane: three older hill men sit on a low stone wall, grave and silent, one covers his face with his hand. |
 037 | Afternoon, medium shot: a crowd of hill men in turbans parts, and the youth steps forward alone, swallowing his grief, looking straight ahead. | D
 L15
 038 | Afternoon, wide shot from behind: the youth and the hunter stand side by side on a narrow grassy saddle between two hills, the youth stretches out his arm and points down into a huge deep valley. | D H
@@ -125,6 +127,7 @@ L26
 069 | Wide shot across a valley: far away one tigress limps up a steep grassy hillside, three steps, a stop, then three more. | T
 L27
 070 | Late afternoon, close side shot on a steep slope: the hunter grips a thin pine sapling with his left hand, rests the rifle on that wrist and aims far across the valley. | H
+166 | Late afternoon, extreme close side shot: the face of the hunter pressed to the wooden rifle stock, one eye narrowed, holding his breath, waiting. | H
 071 | Late afternoon, across a valley: a little puff of dust jumps from the grassy hillside just above one limping tigress, she lurches forward. | T
 L28
 072 | Late afternoon, backlit: one tigress stands for a moment on a knife-thin mountain ridge against the sky, then walks over it and is gone. | T
@@ -163,6 +166,7 @@ L36
 097 | Green forest light, close shot with slow circling camera: the hunter stands still and turns his head left, then right, confused, unable to tell where a sound comes from. | H
 L37
 098 | Dappled light at the edge of dense bushes: one tigress lies flat and ready to spring among leaves, tail tip twitching, eyes fixed. | T
+167 | Dappled light: the hunter bends aside leafy branches of a bush with one hand, looks in and finds nothing there. | H
 099 | Wide shot on an open grassy hilltop: on the left the hunter walks away from the viewer with his rifle towards distant bushes; in the near right foreground one tigress crouches hidden in bushes and watches his back. | H T
 L38
 100 | Hot noon, wide high shot: the hunter, very small, follows a maze of cattle paths through a broad valley of oak scrub and open glades. | H
@@ -170,12 +174,14 @@ L38
 102 | Evening light, side tracking shot: one tigress limps along the bottom of a narrow dry water channel between high bushes. | T
 L39
 103 | Harsh midday sun, close-up: the hunter wipes his swollen face with a wet cloth, jaw clenched with pain, looking ahead with his one open eye. | E
+168 | Harsh morning sun: the hunter kneels at a clear stream and splashes cold water on his swollen face with both hands. | E
 104 | Harsh midday sun, wide shot: the hunter walks unsteadily around a dark thicket on a hillside, one hand on his neck, rifle in the other. | E
 L40
 105 | Hot afternoon on a sandy stream bed between bushes: one tigress sniffs the sand, licks her nose and walks on hungrily. | T
 106 | Long evening light, very wide shot: a broad valley, far on the left one tigress limps along a path, far behind on the right one tiny man with a rifle follows. | T
 L41
 107 | Bright moonlight, clearly visible, medium shot beside a small white tent: the hunter stands and drinks tea from a metal mug, a lantern behind him. | E
+169 | Moonlight and lantern glow, close shot: an old Garhwali man holds up a small lantern and looks straight ahead, worried, lips pressed together. | G
 108 | Bright moonlight, medium shot: eight hill men stand close together beside a white tent and listen in silence, grave faces, one lowers his head. | G
 L42
 109 | Bright moonlight, seen from behind: the back of a man in a khaki shirt and wide-brim hat walks away alone down a silver grassy valley with a rifle. |
@@ -202,6 +208,7 @@ L47
 125 | Moonlight, side view: one tigress walks slowly through mist between tree trunks and disappears. | T
 L48
 126 | First golden dawn light, close shot: the hunter among oak branches lifts his head, both eyes open, turns his head freely and looks at the sunrise in wonder. | H
+170 | First golden dawn light: the hunter wades out of a shallow stream with wet clothes, standing upright and strong, rifle on his shoulder. | H
 127 | Dawn, medium shot: hill men wrapped in blankets sit around a small fire with a black kettle beside a white tent, they look up and jump to their feet with joy. | G
 L49
 128 | Night, clearly visible firelight: in the foreground one tigress passes silently behind bushes, in the background a few men sit around a campfire beside a tent. | T
@@ -241,10 +248,12 @@ L57
 154 | Evening, wide slow shot: gunsmoke drifts away over a silent valley of pines and bracken, the clouds open and a pale ray of light falls in. |
 L58
 155 | Warm moonlight, medium side view: one young tigress faces one porcupine with long raised black and white quills on a forest path, she strikes with a front paw. | T
+171 | Grey morning forest: one tigress limps on a front leg and stops, while a large deer with antlers runs away from her far between the trees. | T
 156 | Warm lantern light in front of a tent at night: the hunter sits and turns one long black and white porcupine quill between his fingers, thoughtful. | H
 L59
 157 | Soft golden morning mist: one adult tigress lies on a flat rock and licks one tiny tiger cub while a second tiny cub leans against her. |
 158 | Grey evening light, medium shot: a hill woman in a grey shawl stands in an open doorway of a stone house with an oil lamp and looks into the distance, waiting. |
+172 | Blue dusk, high wide shot, slow drift: a small mountain village of stone houses on a dark ridge, only three small oil lamps burning in the windows. |
 L60
 159 | Bright day in an open square of a hill town: the youth and his younger brother stand straight before a British official in a suit, who shakes his hand, a crowd of villagers watches. | D
 160 | Morning sun, wide shot from behind: the youth sits on a grassy saddle and looks down into a huge green valley where a herd of cows grazes in peace. | D
