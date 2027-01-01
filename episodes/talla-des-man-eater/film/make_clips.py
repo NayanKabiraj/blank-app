@@ -28,7 +28,7 @@ C = {
 "P": "The official: a stout Kumaoni village official of about forty, black moustache, dark coat, white turban, heavy boots.",
 "G": "The Garhwali men: sturdy Indian hill men with lined brown faces, round black wool caps, grey-brown wool coats, loose cream trousers.",
 }
-GUN = "The rifle is a slim antique wooden rifle with a bare smooth barrel and plain iron sights."   # naming a scope draws one
+GUN = "His gun is a plain antique wooden rifle of the year 1900, a smooth empty barrel."   # naming a scope or sights draws one
 SHOTS = """
 L01
 001 | Late afternoon, medium side shot on a steep grassy mountainside: the hunter sits on the slope beside a slender young pine, slowly lowers his rifle and stares across a deep valley. | H
@@ -93,29 +93,29 @@ L16
 043 | Afternoon, medium shot: the youth stands at the top of a goat track with empty hands, looks back and nods, ready to go down. | D
 L17
 044 | Afternoon on a steep goat track between bushes, close two-shot: the youth leans close and whispers into the right ear of the hunter, who bends down to him. | D H
-045 | Afternoon, wide side view: the youth leads and the hunter follows with a rifle down a steep goat track through scattered bushes. | D H
+045b | Afternoon, wide shot from behind: the backs of a hill youth in a long brown wool coat with empty swinging hands, walking in front, and a man in a khaki shirt and wide-brim hat behind him, both going down a steep goat track between bushes. |
 L18
-046 | Afternoon, low view uphill: a row of hill men stands on a grassy saddle against the sky, one of them cups his hands around his mouth and shouts down. |
+046b | Afternoon, low view uphill: a row of hill men in wool coats and turbans stands on a grassy ridge against the sky, one of them cups his hands around his mouth and shouts down. |
 047 | Afternoon, medium close shot: the youth holds one hand cupped behind his ear, the other hand raised for silence, listening, then his eyes widen. | D
 048 | Strong sunlight, high view down a hillside: an old overgrown terraced field with one bright green patch of grass, and on the green patch something orange-red lies in the sun, slow zoom in. |
 L19
 049 | Afternoon, medium shot: the official in heavy boots and one villager sit high in a small leafy tree, both hugging the trunk with arms and legs, looking down nervously. | P
 050 | Strong sunlight, low side shot in tall oat grass: the hunter and the youth crawl forward on their stomachs, the hunter pushes his rifle ahead of him. | H D
 L20
-051 | Strong sunlight, close front shot: two hands part tall dry grass and the faces of the hunter and the youth appear between the stalks, holding their breath, looking down. | H D
+051b | Strong sunlight, low side view: the hunter and the youth lie side by side on their stomachs in tall dry grass at the edge of a terrace, gently push the stalks apart and look down into the valley. | H D
 052 | Strong sunlight, high wide view down onto a small terraced field: on a patch of bright green grass exactly two tigers lie asleep about three metres apart. | Z
 053 | Strong sunlight, low close shot: the big head of a tiger asleep on green grass, its flank rising and falling slowly, a second sleeping tiger blurred behind it. | Z
 L21
-054 | Strong sunlight, side close shot in tall grass: the hunter lies flat, cheek on the rifle stock, one hand resting on the edge of the field, squeezes the trigger, a flash and smoke. | H
+054b | Strong sunlight, wide side view: the hunter lies flat in tall grass at the edge of a terrace and fires his rifle down to the right, a flash and a puff of white smoke. | H
 055 | Strong sunlight: one young tiger bolts up from green grass and in one huge leap lands on top of a high earth bank. | Y
-056 | Strong sunlight, medium close shot: the hunter lying in tall grass works the bolt of his rifle fast, his eyes never leaving the target. | H
+056b | Strong sunlight, side view in tall grass: the hunter, lying on his stomach, jerks the bolt of his rifle back and forward with one fast hand, looking to the right. | H
 L22
-057 | High view down onto a field of tall weeds with white-backed leaves: a line of shaking leaves races straight through the weeds from left to right as something big runs hidden below. |
+057b | Strong sunlight, close low tracking shot inside tall green weeds: stalks with white-backed leaves are thrown violently aside and bend in a long line as something heavy races through them, pollen and dust flying. |
 058 | Strong sunlight, fast tracking side shot: one tigress bursts out of tall weeds and gallops at full speed across a steep grassy slope, body stretched low. | T
 L23
 059 | Strong sunlight, side view: one tigress stumbles in full run and slides sideways down a steep slope of short dry grass, dust and grass flying. | T
-060 | Wide distant shot in strong sunlight: a steep grassy slope ends at a high rock cliff, and at the very edge one tigress hangs limp over the trunk of a small oak tree, motionless, grass moving in the wind. | T
-061 | Close side shot: the hunter with the rifle at his shoulder watches without blinking, then slowly breathes out. | H
+060b | Wide distant shot in strong sunlight: the brink of a high bare rock cliff with one small crooked oak growing right at the edge; one tigress lies on her side against the foot of the little trunk, eyes closed, not moving, grass waving around her. | T
+061b | Side view in tall grass: the hunter on one knee with the rifle at his shoulder stays motionless, then slowly lowers it and breathes out, looking down the slope to the right. | H
 L24
 062 | Afternoon, low view uphill: a big crowd of hill men and boys on a grassy saddle against the sky throws up their arms and cheers. |
 063 | Afternoon sunlight: the youth jumps to his feet in tall grass and dances with raised arms, laughing and crying at once. | D
@@ -272,7 +272,7 @@ def build():
         if r.startswith("L"):
             cur = r.strip(); lines[cur] = []; continue
         i, pic, who, *fx = [x.strip() for x in r.split("|")]; who = who.split(); lines[cur].append(i)
-        dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"(?<!of )\bhill m[ae]n|villager|crowd", pic) and "G" not in who else []
+        dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"\bhill m[ae]n|villager|crowd", pic) and "G" not in who else []
         gun = [GUN] if "rifle" in pic else []
         out.append({"name": PRE + i, "prompt": " ".join([ST, INSIDE if re.search(r"\b(bedroom|room)\b", pic) else OUTSIDE, pic, *(["The houses are long low Kumaoni houses of whitewashed stone and mud with grey slate roofs and small carved wooden doors."] if re.search(r"stone houses?\b|village of", pic) else []), *dress, *(C[w] for w in who), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("TYZ")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
     return out, lines

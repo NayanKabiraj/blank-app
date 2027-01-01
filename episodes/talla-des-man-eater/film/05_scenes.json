@@ -212,7 +212,7 @@
      "duration_s": 4.435
     },
     {
-     "clip": "TallaF_019b",
+     "clip": "TallaF_019",
      "in": 0,
      "duration_s": 4.435
     },
@@ -242,7 +242,7 @@
      "duration_s": 4.96
     },
     {
-     "clip": "TallaF_023",
+     "clip": "TallaF_023b",
      "in": 0,
      "duration_s": 4.96
     }
@@ -258,16 +258,16 @@
    "shots": [
     {
      "clip": "TallaF_024",
+     "in": 2.2,
+     "duration_s": 5.2
+    },
+    {
+     "clip": "TallaF_025b",
      "in": 0,
      "duration_s": 5.2
     },
     {
-     "clip": "TallaF_025",
-     "in": 0,
-     "duration_s": 5.2
-    },
-    {
-     "clip": "TallaF_026",
+     "clip": "TallaF_026b",
      "in": 0,
      "duration_s": 5.2
     }
@@ -282,7 +282,7 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "TallaF_027",
+     "clip": "TallaF_027b",
      "in": 0,
      "duration_s": 5.343
     },
@@ -307,12 +307,12 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "TallaF_030",
+     "clip": "TallaF_030b",
      "in": 0,
      "duration_s": 5.43
     },
     {
-     "clip": "TallaF_031",
+     "clip": "TallaF_031b",
      "in": 0,
      "duration_s": 5.43
     }
@@ -332,7 +332,7 @@
      "duration_s": 4.285
     },
     {
-     "clip": "TallaF_033",
+     "clip": "TallaF_033b",
      "in": 0,
      "duration_s": 4.285
     },
@@ -343,7 +343,7 @@
     },
     {
      "clip": "TallaF_035",
-     "in": 0,
+     "in": 2.6,
      "duration_s": 4.285
     }
    ]
@@ -382,7 +382,7 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "TallaF_038",
+     "clip": "TallaF_038b",
      "in": 0,
      "duration_s": 4.507
     },
@@ -392,7 +392,7 @@
      "duration_s": 4.507
     },
     {
-     "clip": "TallaF_040",
+     "clip": "TallaF_040b",
      "in": 0,
      "duration_s": 4.507
     }
@@ -408,18 +408,18 @@
    "shots": [
     {
      "clip": "TallaF_041",
-     "in": 0,
-     "duration_s": 5.177
+     "in": 4.2,
+     "duration_s": 3.8
     },
     {
      "clip": "TallaF_042",
-     "in": 0,
-     "duration_s": 5.177
+     "in": 4.2,
+     "duration_s": 3.8
     },
     {
      "clip": "TallaF_043",
      "in": 0,
-     "duration_s": 5.177
+     "duration_s": 7.93
     }
    ]
   },
