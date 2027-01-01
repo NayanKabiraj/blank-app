@@ -67,6 +67,7 @@ L10
 L11
 025 | Dusk, wide shot: a hill boy of fourteen in a long brown wool coat drives a big flock of goats up a village lane towards a low dark stable door. |
 026 | Evening lamplight, wide shot inside a low stone stable: a hill boy of fourteen in a long brown wool coat rolls a round stone against the closed wooden door, goats standing close together around him. |
+147 | Night, wide shot inside a low stone stable: a hill boy of fourteen in a long brown wool coat sleeps on straw in a corner behind a low fence of sticks, goats resting around him, moonlight through a crack in the door. |
 L12
 027 | Night, wide shot outside: one leopard stands on its hind legs against an old wooden stable door and drags its claws down the boards. | L | ink
 028 | Early morning, medium shot: an old wooden door stands half open, long deep claw marks in the grey boards, an overturned stone on the ground. |
@@ -99,6 +100,7 @@ L19
 L20
 048 | Evening, torchlight, wide shot in a village square: an angry crowd of hill men with sticks and torches surrounds a lone calm sadhu in an orange robe. | S
 049 | Evening, torchlight, wide shot: a British official in a pale suit and sun helmet steps between the crowd of hill men and the sadhu and raises his open hand. | S
+142 | Night, torchlight, medium wide shot: a hill man with a grey beard in the front of an angry crowd shouts and shakes his stick, torches burning behind him. |
 L21
 050 | Night, wide shot: the sadhu sits cross-legged before a small hut, two Indian policemen in khaki with long guns stand beside him, villagers sit around a fire and watch. | S
 051 | Dawn, wide shot: a hill man runs down a mountain path towards a village, waving one arm, people turn towards him. @@ |
@@ -106,6 +108,7 @@ L21
 L22
 053 | Evening, warm lamplight, wide shot in a 1920s wooden theatre bar: British men in dark evening suits stand around a bar with glasses, one grey-haired man speaks gravely to them, the others look away. |
 054 | Evening, warm lamplight, medium side shot in a 1920s bar: a lean clean-shaven British man of fifty with short greying brown hair in a dark evening suit turns his head and listens, a glass in his hand. |
+143 | Dusk, wide shot: a lake between steep forested hills, a long wooden theatre building with lit windows on the shore, men in dark coats with lanterns walk towards it. |
 L23
 055 | Early morning, wide shot from behind: a man in a khaki shirt and wide-brim hat with a rifle on his shoulder and six hill men with loads on their backs walk along a narrow mountain road, snow peaks far ahead. @@ |
 056 | Evening, very wide shot: a small line of walkers on a winding road cut into a huge dark mountainside above a river gorge. |
@@ -121,6 +124,7 @@ L26
 L27
 063 | Evening, wide shot: a small one-room stone shop beside a steep mountain road, twenty tired Indian pilgrims in shawls with bundles stand before it, the shopkeeper in the doorway shakes his head and points up the road. |
 064 | Evening, medium shot: a thin worried Indian shopkeeper in a grey coat and cap speaks to a group of pilgrims and looks over his shoulder at the dark hillside. |
+144 | Late afternoon, high wide shot: a long line of tired Indian pilgrims in thick shawls with staffs and bundles climbs a steep road cut into a mountainside. |
 L28
 065 | Evening, lamplight, medium wide shot: the sadhu steps forward between the pilgrims, strikes his staff on the ground and speaks with a proud raised chin. | S
 066 | Night falls, wide shot: women pilgrims in long thick shawls go into the small stone shop and the door is closed behind them, men spread blankets on a stone platform outside. |
@@ -138,6 +142,7 @@ L31
 L32
 075 | Day, wide shot: a thin sagging rope bridge of twisted grass cables and crooked sticks hangs high over a foaming river, a man in a khaki shirt and wide-brim hat stands at its end beside an old hill man. @@ |
 076 | Day, wide side shot: a man in a khaki shirt and wide-brim hat crosses a swaying grass rope bridge step by step, holding both ropes, white water deep below. @@ |
+145 | Day, wide shot straight along a grass rope bridge from its end: crooked sticks tied with grass, one side sagging, white water deep below, mist drifting over it. |
 L33
 077 | Day, medium shot: an old hill man in a turban sits at the end of a rope bridge, a few coins in his palm, and shrugs with a dry smile. |
 078 | Day, very high wide shot, slow drift: a river divides a wide mountain land into two halves, one long suspension bridge crossing it. |
@@ -173,6 +178,7 @@ L42
 099 | Late afternoon, wide side shot: a man in a khaki coat and wide-brim hat sits down on top of a big round straw stack in a low bare walnut tree and heaps straw around himself. @@ |
 L43
 100 | Evening, wide side shot: a low earth bank stands right beside a round straw stack in a bare tree, only one step between the bank and the stack, a man in a wide-brim hat looks at the gap. |
+148 | Blue dusk, wide shot from behind: the back of a man in a wide-brim hat sitting deep in yellow straw high on a straw stack, before him a narrow dark field and a black bushy ravine. |
 L44
 101 | Evening, medium wide shot: two old shotguns are tied to bamboo posts beside a narrow path, thin strings stretched across the path at knee height, grass moving in the wind. |
 102 | Evening, wide shot: a man in a khaki coat and wide-brim hat puts one large white stone down at the edge of a narrow terraced field and steps back. |
@@ -193,6 +199,7 @@ L48
 L49
 113 | Stormy night, wide shot: far away on a black mountainside a single lantern moves slowly along a path through heavy rain. |
 114 | Stormy night, medium wide shot: a hill man in a wet wool cloak bends into the rain with a lantern in one hand and a wooden box under his arm, climbing a steep path. |
+146 | Stormy night, wide shot: a hill man in a wet wool cloak with a lantern knocks at the shut door of a stone house in a dark village, rain streaming from the roof. |
 L50
 115 | Night after rain, clouds opening, starlight on puddles, wide shot: a white stone glows pale at the edge of a dark wet field. |
 116 | Night, medium side shot: the hunter on the straw stack leans forward, water dripping from his hat, eyes fixed on the field. | H
