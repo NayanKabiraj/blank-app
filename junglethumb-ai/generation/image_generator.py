@@ -52,49 +52,67 @@ class ComfyBackend:
 
     def make(self, c, attempt, seed, avoid):
         xl = "xl" in self.g["checkpoint"].lower()
-        size = self.g["size"] if not xl or max(self.g["size"]) >= 1152 else [1344, 768]
+        size = self.g["size"] or ([1344, 768] if xl else [768, 432])
         b = self.c.run(wm.fill(self.w, c["prompt"], c["negative"], seed, size, checkpoint=self.g["checkpoint"]))
         return cv2.imdecode(np.frombuffer(b, np.uint8), cv2.IMREAD_COLOR), f"ComfyUI, {self.g['checkpoint']}, seed {seed}"
+
+
+BIG, SMALL = "SG161222/RealVisXL_V5.0_Lightning", "Lykon/dreamshaper-8-lcm"
+
+
+def pick_model(name: str, h: dict) -> str:
+    """auto = the better open model (SDXL family, 7 GB) when this computer can hold it, else the small one (2 GB)."""
+    if name != "auto":
+        return name
+    room = h["vram_gb"] >= 8 if h["gpu"] else (h["ram_gb"] or 0) >= 14
+    return BIG if room else SMALL
 
 
 class DiffusersBackend:
     name = "diffusers"
 
     def __init__(self, cfg):
-        g = self.g = cfg["generation"]
-        h = hardware()
-        ok, why = verdict(g["diffusers_model"], h)
+        import torch
+        from diffusers import AutoPipelineForText2Image, EulerDiscreteScheduler, LCMScheduler
+        g, h = cfg["generation"], hardware()
+        m = self.model = pick_model(g["diffusers_model"], h)
+        ok, why = verdict("sd1" if m == SMALL else m, h) if m != BIG or h["gpu"] else (True, f"no graphics card was found: {m} runs on the CPU, about two minutes per picture")
         log().info(why)
         if not ok:
             raise CannotRun(why)
-        import torch
-        from diffusers import AutoPipelineForText2Image, LCMScheduler
-        cuda = bool(h["gpu"])
-        self.torch, self.cuda = torch, cuda
-        kw = {"torch_dtype": torch.float16 if cuda else torch.float32, "safety_checker": None, "requires_safety_checker": False}
+        xl, cuda = "xl" in m.lower(), bool(h["gpu"])
+        self.torch, self.cuda, self.xl = torch, cuda, xl
+        # half precision halves the memory; on a processor only bfloat16 is exact enough, and for the small model full precision is as fast
+        kind = torch.float16 if cuda else torch.bfloat16 if xl else torch.float32
+        kw = {"torch_dtype": kind} | ({} if xl else {"safety_checker": None, "requires_safety_checker": False})
         try:
-            self.p = AutoPipelineForText2Image.from_pretrained(g["diffusers_model"], variant="fp16", use_safetensors=True, **kw)
+            self.p = AutoPipelineForText2Image.from_pretrained(m, variant="fp16", use_safetensors=True, **kw)
         except (OSError, ValueError):
-            self.p = AutoPipelineForText2Image.from_pretrained(g["diffusers_model"], **kw)
-        if "lcm" in g["diffusers_model"].lower():
+            self.p = AutoPipelineForText2Image.from_pretrained(m, **kw)
+        low = m.lower()
+        if "lcm" in low:
             self.p.scheduler = LCMScheduler.from_config(self.p.scheduler.config)
-        self.p.enable_attention_slicing()
+        elif "lightning" in low:
+            self.p.scheduler = EulerDiscreteScheduler.from_config(self.p.scheduler.config, timestep_spacing="trailing")
+        fast = "lcm" in low or "lightning" in low or "turbo" in low
+        self.steps, self.guide = g["steps"] or (7 if "lcm" in low else 6 if fast else 28), g["guidance"] or (1.5 if fast else 6.5)
+        self.size = g["size"] or ([1152, 648] if xl else [768, 432])
         self.p.set_progress_bar_config(disable=True)
         if cuda and h["vram_gb"] < g["low_vram_gb"]:
+            self.p.enable_attention_slicing()
             self.p.enable_model_cpu_offload()
         elif cuda:
             self.p.to("cuda")
 
     def make(self, c, attempt, seed, avoid):
-        w, h = self.g["size"]
-        # this text model reads about 75 tokens: the idea comes first, the look last
-        prompt = f"{c['what']}, {c['camera']}, {c['light']}, wildlife photo, sharp focus"
-        im = self.p(prompt=prompt, negative_prompt=c["negative"], width=w - w % 8, height=h - h % 8, num_inference_steps=self.g["steps"], guidance_scale=self.g["guidance"],
-                    generator=self.torch.Generator("cpu").manual_seed(seed)).images[0]
+        w, h = (v - v % 8 for v in self.size)
+        # the text model reads about 75 tokens: the idea comes first, the look last
+        prompt = f"{c['what'].rstrip('. ')}, cinematic wildlife film still, dramatic light, highly detailed, photo"
+        im = self.p(prompt=prompt, negative_prompt=c["negative"], width=w, height=h, num_inference_steps=self.steps, guidance_scale=self.guide, generator=self.torch.Generator("cpu").manual_seed(seed)).images[0]
         gc.collect()
         if self.cuda:
             self.torch.cuda.empty_cache()
-        return cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR), f"{self.g['diffusers_model']} on this computer, seed {seed}"
+        return cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR), f"drawn by {self.model.split('/')[-1]} on this computer, seed {seed}"
 
 
 def moments(f: Path, n: int) -> list[float]:

@@ -7,6 +7,7 @@ from PIL import Image
 
 from analysis.composition_analysis import saliency
 from rendering.color_grading import grade
+from rendering import title_stack
 from rendering.typography import CLOCK, H, W, block
 
 
@@ -25,6 +26,39 @@ def fit(im: np.ndarray, box, concept: int, side: str) -> tuple[np.ndarray, tuple
     out = cv2.resize(im[int(y0):int(y0 + ch), int(x0):int(x0 + cw)], (W, H), interpolation=cv2.INTER_AREA if cw > W else cv2.INTER_LANCZOS4)
     to = lambda b: [min(max((b[0] * w - x0) / cw, 0), 1), min(max((b[1] * h - y0) / ch, 0), 1), min(max((b[2] * w - x0) / cw, 0), 1), min(max((b[3] * h - y0) / ch, 0), 1)]
     return out, to, to(box) if box is not None else None
+
+
+def make_room(pic: np.ndarray, b, side: str) -> tuple[np.ndarray, int]:
+    """Moves the picture away from the words until the animal is free; the strip that opens is its own soft edge and lies under the dark shade."""
+    if b is None:
+        return pic, 0
+    dx = int(max(0, .50 - b[0]) * W) if side == "left" else -int(max(0, b[2] - .50) * W)
+    room = int((1 - b[2]) * W + .22 * (b[2] - b[0]) * W) if side == "left" else int(b[0] * W + .22 * (b[2] - b[0]) * W)
+    dx = int(np.clip(dx, -min(room, 340), min(room, 340)))
+    if abs(dx) < 12:
+        return pic, 0
+    out = np.roll(pic, dx, axis=1)
+    if dx > 0:
+        out[:, :dx] = cv2.GaussianBlur(pic[:, :dx][:, ::-1], (0, 0), 14)
+    else:
+        out[:, dx:] = cv2.GaussianBlur(pic[:, dx:][:, ::-1], (0, 0), 14)
+    return out, dx
+
+
+def with_stack(pic: np.ndarray, words: dict, keep: list, b, folder: Path, concept: int, attempt: int) -> tuple[np.ndarray, np.ndarray, dict]:
+    """The channel's title design on the free side of the picture."""
+    mid = (b[0] + b[2]) / 2 if b else .5
+    side = "left" if mid > .56 else "right" if mid < .44 else ("left", "right")[(concept + attempt) % 2]
+    pic, dx = make_room(pic, b, side)
+    move = lambda q: [q[0] + dx / W, q[1], q[2] + dx / W, q[3]]
+    b, keep = move(b) if b else None, [(move(q), k) for q, k in keep]
+    layer = title_stack.stack(words, folder, int(W * .5), H - 44 if side == "left" else H - 110)
+    x, y = (26 if side == "left" else W - layer.width - 30), 20
+    im = title_stack.shade(Image.fromarray(cv2.cvtColor(pic, cv2.COLOR_BGR2RGB)), side).convert("RGBA")
+    im.alpha_composite(layer, (x, y))
+    r = (x / W, y / H, (x + layer.width) / W, (y + layer.height) / H)
+    heads = sum(k * over(q, r) for q, k in keep[1:2]) / 2 if b else 0
+    return cv2.cvtColor(np.array(im.convert("RGB")), cv2.COLOR_RGB2BGR), pic, {"text_box": list(r), "text_spot": side, "text_covers_subject": round(heads, 3), "box": [min(max(v, 0), 1) for v in b] if b else None, "letter": round(layer.info["big"] / H, 3)}
 
 
 def over(a, b) -> float:
@@ -63,6 +97,8 @@ def compose(im: np.ndarray, c: dict, seen: dict, folder: Path, lang: str, taken:
             if (q[2] - q[0]) * (q[3] - q[1]) > .004:
                 keep.append(([q[0], q[1], q[2], q[1] + (q[3] - q[1]) * .45], 1.0))
     pic = grade(pic, c["concept"], b)
+    if c.get("words"):
+        return with_stack(pic, {**c["words"], "tagline": c["words"].get("tagline") or c["headline"]}, keep, b, folder, c["concept"], attempt)
     free = 1 - (b[2] - b[0]) if b else 1
     layer = block(c["headline"], lang, folder, c["colour"], int(W * (.6 if free > .35 else .5)), int(H * (.4 if attempt == 0 else .32)))
     x, y, spot, cover = place(pic, layer.size, keep, taken)

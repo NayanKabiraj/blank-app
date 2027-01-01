@@ -5,6 +5,7 @@ resolution: [1280, 720]
 language: en                     # en | hi (headlines)
 output_dir: output
 database: data/junglethumb.sqlite
+lettering: stack                 # stack = the channel's own title design (yellow word, red word, brush stroke, gold search phrase) | headline = one short headline
 fonts_dir: ../assets/fonts        # Anton, Oswald, Khand (SIL OFL)
 
 research:
@@ -21,10 +22,10 @@ generation:
   workflow: workflows/sdxl_api.json
   checkpoint: sd_xl_base_1.0.safetensors
   timeout_s: 900
-  diffusers_model: Lykon/dreamshaper-8-lcm   # open weights (CreativeML OpenRAIL-M), runs on a CPU
-  size: [768, 432]               # native size, then upscaled and cropped; use [1344, 768] for SDXL
-  steps: 7
-  guidance: 1.5
+  diffusers_model: auto           # auto = RealVisXL Lightning (SDXL, 7 GB, OpenRAIL++) when this computer can hold it, else dreamshaper-8-lcm (2 GB)
+  size:                          # empty = the model's own size (SDXL 1152x648, SD 1.5 768x432); it is enlarged and cropped to the final size
+  steps:                         # empty = what the model needs
+  guidance:                      # empty = what the model needs
   batch_size: 1
   low_vram_gb: 8                 # below this: half precision, slicing and CPU offload
   frames_per_clip: 4             # backend "frames": how many moments of each clip are looked at

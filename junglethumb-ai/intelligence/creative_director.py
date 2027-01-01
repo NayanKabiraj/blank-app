@@ -20,9 +20,9 @@ def first(items, *need, avoid=None):
     return None
 
 
-def concepts(story: dict, cfg: dict, given: dict | None = None, patterns: dict | None = None) -> list[dict]:
+def concepts(story: dict, cfg: dict, given: dict | None = None, pictures: dict | None = None) -> list[dict]:
     a, place, pics, ev = story["animal"], story["location"], story["pictures"], story["evidence"]
-    given, out = given or {}, []
+    given, pictures, out = given or {}, pictures or {}, []
     for i, name, camera, light, size, where, colour in SPEC:
         note = None
         if i == 1:
@@ -46,6 +46,7 @@ def concepts(story: dict, cfg: dict, given: dict | None = None, patterns: dict |
             if not fact:
                 note, fact = "the script names no trace, so the empty place itself is shown", (ev["scale"] or [story["visual"]])[0]
             what = fact if re.search(r"[a-z]{4}", fact) else "tracks of a big cat in soft earth on a forest path"
+        what = pictures.get(i) or what                       # a picture described by a person wins; the fact it belongs to stays on record
         h = [(given[i], "")] if given.get(i) else headlines(story, i, cfg["language"])
         out.append({"concept": i, "animal": a, "name": name, "camera": camera, "light": light, "size": size, "where": where, "colour": colour, "what": what, "fact": fact, "note": note, "headlines": h,
                     "prompt": picture_prompt(what, camera, light, place), "negative": NEGATIVE + (", person, people" if i in (1, 2, 4, 5) else "") + (", animal" if i == 5 else "")})
