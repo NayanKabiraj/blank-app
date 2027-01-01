@@ -58,7 +58,13 @@ def ink(D, W, P):
 
 
 def cut(D, W, P):
-    run(sys.executable, HERE / "assemble.py", D / "05_scenes.json", W / "clips", W / "voice.wav", W / "out.mp4")
+    J, src = json.loads((D / "05_scenes.json").read_text()), D / "05_scenes.json"
+    if J.get("score_source"):                                # a film score of cues: the tracks are fetched, not kept in git
+        (W / "score").mkdir(exist_ok=True)
+        for f in {c["file"] for c in J["score"]}:
+            if not (W / "score" / f).exists(): run("curl", "-fsSL", "--retry", 3, "-o", W / "score" / f, J["score_source"] + f[:-4].replace("_", "%20") + ".mp3")
+        J["score_dir"] = str((W / "score").resolve()); src = W / "scenes.json"; src.write_text(json.dumps(J, ensure_ascii=False))
+    run(sys.executable, HERE / "assemble.py", src, W / "clips", W / "voice.wav", W / "out.mp4")
 
 
 if __name__ == "__main__":

@@ -22,7 +22,8 @@ for l, v in zip(N["lines"], V):
     pos += v
     if i == "L03": out.append(card("T", 4.0, (480, "तल्ला देस का आदमख़ोर", 140, W), (640, "SHADOWS OF THE JUNGLE", 54, Y)))
 out.append(card("E", 8.0, (400, "क्या आप अकेले उसके पीछे जाते?", 130, W), (560, "अपना जवाब लिखिए, और अगली कहानी के लिए साथ बने रहिए", 60, Y), (820, "जिम कॉर्बेट की किताब पर आधारित, हमारे अपने शब्दों में", 44, G), (890, "चित्र और आवाज़ एआई से बने हैं। कुछ दृश्य नाटकीय हैं।", 44, G)))
-(D / "05_scenes.json").write_text(json.dumps({"music": {"file": "assets/music/shadow-of-kumaon.mp3", "db": -22}, "scenes": out}, ensure_ascii=False, indent=1))
+Q = json.loads((D / "score.json").read_text()) if (D / "score.json").exists() else None; SCORE = {"score": Q["cues"], "score_source": Q["source"], "duck_db": Q["duck_db"]} if Q else {}     # the film score: one cue per story beat
+(D / "05_scenes.json").write_text(json.dumps({"music": {"file": "assets/music/shadow-of-kumaon.mp3", "db": -22}, **SCORE, "scenes": out}, ensure_ascii=False, indent=1))
 S = [x for s in out for x in s["shots"]]; t = sum(x["duration_s"] for x in S)
 print(f"{t / 60:.1f} min, {len(S)} shots, average {t / len(S):.1f} s, silence {1 - sum(V) / t:.0%}, little air at", short)
 CH = {"L01": "ख़ाली राइफ़ल", "L04": "कान के पास चली गोली", "L08": "तल्ला देस का रास्ता", "L13": "तल्ला कोट और डूंगर सिंह", "L18": "धूप में कुछ लाल", "L21": "तीन गोलियाँ, तीन बाघ", "L26": "वह उठकर चल दी", "L30": "चाकू जैसी धार", "L34": "चाय की ग़लती", "L39": "एक आँख, आधा कान", "L43": "चाँदनी में लंगूर", "L49": "छह बकरियाँ", "L54": "आख़िरी दौड़", "L58": "साही के काँटे"}
