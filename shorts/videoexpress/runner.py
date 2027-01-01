@@ -1146,125 +1146,52 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             browser.close()
 
 
+VOICES = {"kunal": "hi-IN-KunalNeural", "swara": "hi-IN-SwaraNeural", "madhur": "hi-IN-MadhurNeural", "aarav": "hi-IN-AaravNeural", "rehaan": "hi-IN-RehaanNeural"}
+
+
 def tts_run(job: dict, storage_state: str, headless: bool = True) -> Path:
-    """NARRATION through the site's Import Media > Text to Speech panel (owner, 1 Jan 2027): {"kind": "tts", "language": "Hindi (India)", "voice": "Kunal", "speed": 1, "pitch": 0,
-    "lines": [{"name", "text"}]}. The first line goes through the panel, and the request the page sends is learned; the other lines repeat that request directly with their own text.
-    Every line is saved as <name>_voice.mp3 (kept on videoexpress-out). Raises Blocked at the end: nothing is exported or published."""
-    from urllib.parse import parse_qsl
+    """NARRATION with the site's Text to Speech (Import Media panel; owner, 1 Jan 2027), as direct calls: POST /import/text_to_speech answers with the finished library item at once (about 3 s a line).
+    Job: {"kind": "tts", "lang": "hi-IN", "voice": "Kunal" or a full voice id, "speed": 1, "pitch": 0, "lines": [{"name", "text" up to 2400 characters}]}.
+    Every line is saved as <name>_voice.mp3 and its length goes into <title>_voice.json (both kept on videoexpress-out). Raises Blocked at the end: nothing is exported or published."""
     from playwright.sync_api import sync_playwright
     OUT.mkdir(parents=True, exist_ok=True)
     sel, lines = json.loads((HERE / "selectors.json").read_text(encoding="utf-8")), job["lines"]
-    PANEL = """() => [...document.querySelectorAll('select')].filter(e => e.options.length).map(e => ({id: e.id, name: e.name, n: e.options.length, now: (e.selectedOptions[0] || {}).text, opts: [...e.options].slice(0, 400).map(o => [o.value.slice(0, 60), o.text.trim().slice(0, 40)]).filter(o => /hindi|hi-in|kunal/i.test(o.join(' ')))}))"""
-    PICK = """([want]) => { const w = want.toLowerCase(); for (const s of document.querySelectorAll('select')) for (const o of s.options) if (o.text.trim().toLowerCase().startsWith(w)) { s.value = o.value; s.dispatchEvent(new Event('input', {bubbles: true})); s.dispatchEvent(new Event('change', {bubbles: true})); if (window.jQuery) window.jQuery(s).trigger('change'); return [s.id || s.name, o.value, o.text.trim()]; } return null; }"""
-    seen: list = []
+    voice = job.get("voice", "Kunal")
+    voice = VOICES.get(voice.lower(), voice)
+    form = {"lang": job.get("lang", "hi-IN"), "voice": voice, "emotion": job.get("emotion", ""), "translate": "0", "project_id": "0", "gender": "", "type": "microsoft",
+            "option_speed": str(job.get("speed", 1)), "option_pitch": str(job.get("pitch", 0))}
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=headless)
         kw = {"storage_state": storage_state} if storage_state and os.path.exists(storage_state) else {}
-        ctx = browser.new_context(viewport={"width": 1440, "height": 900}, accept_downloads=True, **kw)
+        ctx = browser.new_context(viewport={"width": 1440, "height": 900}, **kw)
         page = ctx.new_page()
-        net: list = []
-        attach_network_log(page, net)
-        r = Runner(page, sel)
-
-        def learn(resp):
-            q = resp.request
-            if q.method == "POST" and q.post_data and resp.url.startswith("https://app.videoexpress.ai"):
-                try:
-                    seen.append((q.url, q.headers.get("content-type", ""), q.post_data, resp.status, resp.text()))
-                except Exception:  # noqa: BLE001
-                    pass
-
-        def save(name: str, answer: str) -> bool:
-            """The audio of an answer: a link in it, or the library id of the new item."""
-            log.error("TTS ANSWER %s: %s", name, answer[:1500])
-            m = re.findall(r'https?:[^"\\s]*?\.(?:mp3|wav|ogg|m4a)[^"\\s]*', answer.replace("\\/", "/"))
-            m += ["https://app.videoexpress.ai" + u for u in re.findall(r'"(/[^"]+?\.(?:mp3|wav|ogg|m4a)[^"]*)"', answer.replace("\\/", "/"))]
-            m += [f"https://app.videoexpress.ai/library/download/{i}" for i in re.findall(r'"(?:mediaId|media_id|id)"\s*:\s*"?(\d{3,})', answer)]
-            for u in m:
-                a = page.context.request.get(u, max_redirects=3)
-                b = a.body()
-                log.error("TTS TRY %s -> HTTP %s, %d bytes, %s", re.sub(r"[?].*", "", u)[:160], a.status, len(b), a.headers.get("content-type", ""))
-                if a.status == 200 and len(b) > 3000 and b[:1] not in (b"<", b"{"):
-                    (OUT / f"{name}_voice.mp3").write_bytes(b)
-                    log.error("TTS SAVED %s_voice.mp3: %d bytes", name, len(b))
-                    return True
-            return False
+        r, done = Runner(page, sel), {}
         try:
             page.goto(START_URL, wait_until="domcontentloaded")
             if r.present("login_page", 4000):
                 r.login()
-            r.dismiss_popups()
             r.guard()
             if not r.present("home_ready", 25000):
                 raise Blocked(f"the VideoExpress home page did not load as signed in. {r.shot('home')}")
-            for close in ("button[class*='two-factor-reminder__dis']", "xpath=//*[contains(normalize-space(.),'Latest News and Updates')]//button[normalize-space()='Close']", "button:has-text('Not today')"):
-                try:
-                    page.locator(close).first.click(timeout=1500)
-                except Exception:  # noqa: BLE001
-                    pass
-            CARD = """() => { const side = [...document.querySelectorAll('a')].find(a => /Import Media/.test(a.innerText)); const c = [...document.querySelectorAll('body *')].filter(e => e.offsetParent !== null && !side.contains(e) && e.children.length === 0 && (e.innerText || '').trim() === 'Text to Speech').map(e => { const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2, r.width]; }).filter(r => r[2] > 0); return c[0] || null; }"""
-            for attempt in range(4):                               # the sidebar button toggles the panel: click it only while the panel's own card is not there
-                spot = page.evaluate(CARD)
-                if spot:
-                    page.mouse.click(spot[0], spot[1])
-                    page.wait_for_timeout(3000)
-                    if page.locator("textarea[placeholder*='Enter text']").locator("visible=true").count():
+            for it in lines:
+                for attempt in range(3):
+                    try:
+                        d = r.post("/import/text_to_speech", {"text": it["text"], **form})["data"]
+                        a = page.context.request.get(f"https://app.videoexpress.ai/library/download/{d['id']}", max_redirects=3)
+                        if a.status != 200 or len(a.body()) < 3000:
+                            raise StepError(f"download of speech {d['id']}: HTTP {a.status}, {len(a.body())} bytes")
+                        (OUT / f"{it['name']}_voice.mp3").write_bytes(a.body())
+                        done[it["name"]] = round(d["duration"] / 1000, 3)
+                        log.error("TTS SAVED %s_voice.mp3: %.1f s, voice %s", it["name"], done[it["name"]], voice)
                         break
-                bb = page.locator("a:has-text('Import Media')").first.bounding_box()
-                if not page.evaluate(CARD) and bb:
-                    page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + 20)
-                    page.wait_for_timeout(3000)
-                r.shot(f"tts_open_{attempt}")
-            box = page.locator("textarea[placeholder*='Enter text']").locator("visible=true").first
-            if not box.count():
-                r.dump("tts_panel_missing")
-                raise StepError("the Text to Speech panel did not open. " + r.shot("tts_not_open"))
-            log.error("TTS SELECTS before: %s", json.dumps(page.evaluate(PANEL), ensure_ascii=False)[:3000])
-            log.error("TTS LANGUAGE %s", page.evaluate(PICK, [job.get("language", "Hindi (India)")]))
-            page.wait_for_timeout(3500)
-            log.error("TTS VOICE %s", page.evaluate(PICK, [job.get("voice", "Kunal")]))
-            page.wait_for_timeout(1500)
-            log.error("TTS SELECTS after: %s", json.dumps(page.evaluate(PANEL), ensure_ascii=False)[:3000])
-            try:
-                log.error("TTS PANEL HTML: %s", re.sub(r"<option.*?</option>", "", box.locator("xpath=ancestor::*[.//button][1]").inner_html(), flags=re.S)[:6000])
-            except Exception:  # noqa: BLE001
-                pass
-            box.fill(lines[0]["text"])
-            r.shot("tts_filled")
-            page.on("response", learn)
-            page.locator("button:has-text('Import Speech'), a:has-text('Import Speech')").locator("visible=true").first.click(timeout=6000)
-            key, end = lines[0]["text"][:25], time.time() + 120
-            hit = None
-            while time.time() < end and not hit:
-                page.wait_for_timeout(1500)
-                for s in seen:
-                    form = dict(parse_qsl(s[2], keep_blank_values=True)) if "json" not in s[1] else {}
-                    field = next((k for k, v in form.items() if key in v), None)
-                    if field or ("json" in s[1] and key in json.dumps(json.loads(s[2]), ensure_ascii=False)) or key in s[2]:
-                        hit = (*s, form, field)
-            r.shot("tts_after_import")
-            if not hit:
-                log.error("TTS other posts: %s", [(x[0], x[3]) for x in seen])
-                raise StepError("no request with the text was seen after Import Speech. " + r.shot("tts_no_request"))
-            url, ctype, _, status, answer, form, field = hit
-            log.error("TTS LEARNED %s (%s) status %s, text field %r, form %s", url, ctype, status, field, json.dumps({k: ("<csrf>" if "csrf" in k or "token" in k else v[:60]) for k, v in form.items()}, ensure_ascii=False))
-            ok = save(lines[0]["name"], answer)
-            if not ok:
-                page.wait_for_timeout(8000)
-                log.error("TTS later answers: %s", [(x[0][:120], x[3], x[4][:300]) for x in seen[-5:]])
-            for it in lines[1:] if field and ok else []:
-                res = page.evaluate(Runner.POST_JS.replace("text: t.slice(0, 300)", "text: t.slice(0, 3000)"), [url, {**form, field: it["text"]}])
-                if not save(it["name"], json.dumps(res.get("json") or res.get("text") or res, ensure_ascii=False)):
-                    raise StepError(f"direct speech call for {it['name']} gave no audio")
-            n = len(list(OUT.glob("*_voice.mp3")))
-            raise (Blocked if n == len(lines) else StepError)(f"text to speech: {n} of {len(lines)} lines saved as *_voice.mp3; nothing is exported or published")
+                    except StepError as e:
+                        log.error("TTS %s try %d: %s", it["name"], attempt + 1, str(e)[:300])
+                        page.wait_for_timeout(4000)
+                else:
+                    raise StepError(f"text to speech gave no audio for {it['name']} after 3 tries")
+            raise Blocked(f"text to speech: {len(done)} of {len(lines)} lines saved as *_voice.mp3; nothing is exported or published")
         finally:
-            r.shot("final")
-            (OUT / "network.json").write_text(json.dumps(net, ensure_ascii=False, indent=1))
-            try:
-                ctx.storage_state(path=storage_state) if storage_state else None
-            except Exception:  # noqa: BLE001
-                pass
+            (OUT / (re.sub(r"\W+", "_", job["title"]) + "_voice.json")).write_text(json.dumps({"voice": voice, "seconds": done}, ensure_ascii=False, indent=1))
             ctx.close()
             browser.close()
 

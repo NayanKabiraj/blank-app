@@ -1,7 +1,6 @@
 {
  "title": "Kunal narration sample",
  "kind": "tts",
- "language": "Hindi (India)",
  "voice": "Kunal",
  "speed": 1,
  "pitch": 0,
@@ -18,5 +17,6 @@
    "name": "KunalS_L03",
    "text": "और आज, इससे सिर्फ़ दस फ़ुट ऊपर, कोई साँस थामे बैठा है। क्या वह गोली चला पाएगा, इससे पहले कि बाघ आँख खोल दे?"
   }
- ]
+ ],
+ "lang": "hi-IN"
 }

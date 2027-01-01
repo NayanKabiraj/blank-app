@@ -166,7 +166,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           shopt -s nullglob
-          files=(output_videoexpress/qa/* output_videoexpress/*_recipe.md output_videoexpress/*_final.mp4 output_videoexpress/*_voice.mp3)   # published videos were deleted above: only QA sheets, recipe cards and videos NOT published (samples) remain
+          files=(output_videoexpress/qa/* output_videoexpress/*_recipe.md output_videoexpress/*_final.mp4 output_videoexpress/*_voice.mp3 output_videoexpress/*_voice.json)   # published videos were deleted above: only QA sheets, recipe cards and videos NOT published (samples) remain
           [ ${#files[@]} -gt 0 ] || { echo "nothing to keep"; exit 0; }
           d=$(mktemp -d); url="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
           if [ "${{ inputs.keep_mode }}" = "add" ] && git clone -q --single-branch --branch videoexpress-out "$url" "$d" 2>/dev/null; then
