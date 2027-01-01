@@ -213,15 +213,15 @@ L48
 170 | First golden dawn light: the hunter wades out of a shallow stream with wet clothes, standing upright and strong, rifle on his shoulder. | H
 127 | Dawn, medium shot: hill men wrapped in blankets sit around a small fire with a black kettle beside a white tent, they look up and jump to their feet with joy. | G
 L49
-128 | Night, clearly visible firelight: in the foreground one tigress passes silently behind bushes, in the background a few men sit around a campfire beside a tent. | T
+128b | Night, clearly visible, wide side view: one tigress walks past low behind dark bushes from right to left; far behind her a small campfire glows beside a white tent with a few seated men. | T
 129 | Moonlit night, clearly visible: one tigress walks down a narrow stone lane between closed stone houses and sniffs at a wooden door. | T
 130 | Cloudy noon, dynamic wide shot: one tigress leaps into a flock of brown and white goats in a grassy hollow, goats scatter in all directions, dust. | T
 L50
-131 | Cloudy daylight, tracking shot from behind: the youth runs barefoot down a steep goat track and the hunter runs close behind him with a rifle. | D H
-132 | Cloudy daylight: one dark blue-black pheasant with a white crest and red face stands on a rock in a ravine, neck stretched, calling in alarm. |
+131b | Cloudy daylight, seen from behind: the back of a hill youth in a long brown wool coat running down a steep goat track between bushes, a few steps behind him the back of a man in a khaki shirt and wide-brim hat running. |
+132b | Cloudy daylight, close shot: one slender blue-black forest pheasant with bright red skin around the eye, a thin white crest and a long drooping tail stands on a mossy rock, stretches its neck and calls with open beak. |
 133 | Cloudy daylight, wide shot: in front the hunter stands with his rifle raised towards a ravine, behind him the youth runs away up a steep path towards a village. | H D
 L51
-134 | Cloudy daylight among tall bare pine trunks: the hunter sits down on the ground behind a big flat rock, lays his rifle on it and pulls his hat low. | H
+134b | Cloudy daylight among tall bare pine trunks, side view: a big flat-topped grey rock as high as a table; behind it the hunter crouches down on the ground, pulls his hat low and lays his rifle across the top of the rock. | H
 135 | Cloudy daylight: exactly two blue magpies with very long tails and red beaks land on a grey rock and look around. |
 136 | Cloudy daylight: one black vulture with a bare red head sits still on a dead pine branch and looks down. |
 L52
@@ -230,14 +230,14 @@ L52
 139 | Dark cloudy light, side view: one tigress sits down behind the thick trunk of a big pine, her head visible on one side and her tail on the other. | T
 L53
 140 | Dark cloudy light, close shot: one tigress sitting on the ground turns her head and snaps her teeth at flies buzzing around her shoulder. | T
-141 | Dark cloudy light, close front shot: only the eyes and hat of the hunter show above a flat rock, his cheek against the rifle, holding his breath. | H
+141b | Dark cloudy light, close profile view from the side: the hunter crouches behind a big flat rock, rifle resting on the stone and pointing to the right, cheek on the wooden stock, holding his breath. | H
 142 | Dark cloudy light, side view: one tigress stands up, takes three slow steps and stops on the edge of an earth bank, her whole side to the viewer, looking down. | T
 L54
 143 | Dark cloudy light, side view: the hunter behind a flat rock fires his rifle to the right, flash and white smoke, he looks up in disbelief. | H
-144 | Dark cloudy light, fast tracking side shot: one tigress sprints at full speed along a flat ledge between pine trunks, legs stretching, pine needles flying. | T
-145 | Dark cloudy light, fast tracking side shot: the hunter runs at full speed between tall pine trunks with a rifle in one hand. | H
+144b | Dark cloudy light, very fast side tracking shot: one tigress gallops at full speed from left to right, body stretched flat in the air, all four paws off the ground, pine trunks streaking past in a blur. | T
+145b | Dark cloudy light, very fast side tracking shot: a man in a khaki shirt and wide-brim hat, seen in full profile, sprints from left to right through a pine forest, long strides, trunks streaking past in a blur, one hand holding a rifle. |
 L55
-146 | Dynamic side view: the hunter slides sitting down a steep slope of loose grey stones, one hand on the ground, rifle held up, dust behind him. | H
+146b | Dynamic wide side view: a man in a khaki shirt and wide-brim hat slides down a long steep slope of loose grey stones sitting on his heels, one hand dragging behind him, a cloud of dust and rolling stones following him. |
 147 | View uphill under dark clouds: a big crowd of hill men and boys on a grassy saddle waves with both arms and points forward. |
 148 | Dramatic high view: the hunter hangs over the edge of a deep dark ravine with one arm hooked around a slender bent rhododendron tree with red flowers, feet kicking for a hold in the earth. | H
 L56
