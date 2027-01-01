@@ -7,6 +7,28 @@ LOOKS = {  # tint (b, g, r) for shadows and highlights, target brightness. One p
     4: ((1.02, 1.08, .88), (.96, 1.05, 1.0), .30), 5: ((1.05, 1.0, .95), (1.0, 1.0, 1.04), .40)}
 
 
+def investigate(im: np.ndarray, box=None) -> np.ndarray:
+    """The look of a night investigation (owner, 1 Jan 2027): cold, quiet colours, black edges, a soft torch beam on the subject, fine film grain. The animal keeps some of its warm coat."""
+    h, w = im.shape[:2]
+    x = im.astype(np.float32) / 255
+    a, b = np.percentile(x, 1), np.percentile(x, 99.7)
+    x = np.clip((x - a) / max(b - a, .2), 0, 1)
+    x = x ** np.clip(np.log(.30) / np.log(max(float(x.mean()), .02)), .6, 1.5)
+    grey = x.mean(axis=2, keepdims=True)
+    cold = np.clip((grey + (x - grey) * .5) * np.array([1.12, 1.03, .86], np.float32), 0, 1)
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    cx, cy, rx, ry = .55 * w, .5 * h, .42 * w, .55 * h
+    if box is not None:
+        cx, cy, rx, ry = (box[0] + box[2]) / 2 * w, (box[1] + box[3]) / 2 * h, max((box[2] - box[0]) * w * .75, .22 * w), max((box[3] - box[1]) * h * .75, .3 * h)
+    beam = np.exp(-(((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2) * .8)[..., None]
+    x = cold * (1 - beam) + np.clip(grey + (x - grey) * .95, 0, 1) * beam
+    x = np.clip(x * (.5 + .75 * beam) + .02, 0, 1)
+    x = np.clip(.5 + (x - .5) * 1.12, 0, 1)
+    grain = cv2.GaussianBlur(np.random.default_rng(3).normal(0, 1, (h, w)).astype(np.float32), (0, 0), .8)[..., None]
+    out = (np.clip(x + grain * .022, 0, 1) * 255).astype(np.uint8)
+    return cv2.addWeighted(out, 1.35, cv2.GaussianBlur(out, (0, 0), 2), -.35, 0)
+
+
 def grade(im: np.ndarray, concept: int, box=None) -> np.ndarray:
     lo, hi, want = LOOKS[concept]
     x = im.astype(np.float32) / 255

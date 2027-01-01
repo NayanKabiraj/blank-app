@@ -57,6 +57,8 @@ class ComfyBackend:
         return cv2.imdecode(np.frombuffer(b, np.uint8), cv2.IMREAD_COLOR), f"ComfyUI, {self.g['checkpoint']}, seed {seed}"
 
 
+STYLE = {"poster": "cinematic wildlife film still, dramatic light, highly detailed, photo",
+         "investigation": "raw wildlife documentary photograph, telephoto lens, low light, mist, muted natural colours, film grain, candid, realistic"}
 BIG, SMALL = "SG161222/RealVisXL_V5.0_Lightning", "Lykon/dreamshaper-8-lcm"
 
 
@@ -107,7 +109,7 @@ class DiffusersBackend:
     def make(self, c, attempt, seed, avoid):
         w, h = (v - v % 8 for v in self.size)
         # the text model reads about 75 tokens: the idea comes first, the look last
-        prompt = f"{c['what'].rstrip('. ')}, cinematic wildlife film still, dramatic light, highly detailed, photo"
+        prompt = f"{c['what'].rstrip('. ')}, {STYLE[c.get('look', 'poster')]}"
         im = self.p(prompt=prompt, negative_prompt=c["negative"], width=w, height=h, num_inference_steps=self.steps, guidance_scale=self.guide, generator=self.torch.Generator("cpu").manual_seed(seed)).images[0]
         gc.collect()
         if self.cuda:

@@ -6,7 +6,7 @@ import numpy as np
 from PIL import Image
 
 from analysis.composition_analysis import saliency
-from rendering.color_grading import grade
+from rendering.color_grading import grade, investigate
 from rendering import title_stack
 from rendering.typography import CLOCK, H, W, block
 
@@ -45,10 +45,22 @@ def make_room(pic: np.ndarray, b, side: str) -> tuple[np.ndarray, int]:
     return out, dx
 
 
+def with_band(pic: np.ndarray, words: dict, b, folder: Path) -> tuple[np.ndarray, np.ndarray, dict]:
+    """The same letters across the top, for pictures whose subjects fill the lower half."""
+    layer = title_stack.band(words, folder)
+    ramp = np.clip(1 - np.arange(H) / 420, 0, 1)[:, None, None] * .72
+    im = Image.fromarray(cv2.cvtColor((pic * (1 - ramp)).astype(np.uint8), cv2.COLOR_BGR2RGB)).convert("RGBA")
+    im.alpha_composite(layer, (26, 14))
+    r = [26 / W, 14 / H, (26 + layer.width) / W, (14 + layer.height) / H]
+    return cv2.cvtColor(np.array(im.convert("RGB")), cv2.COLOR_RGB2BGR), pic, {"text_box": r, "text_spot": "top", "text_covers_subject": round(over([b[0], b[1], b[2], b[1] + (b[3] - b[1]) * .5], r), 3) if b else 0, "box": b, "letter": round(layer.info["big"] / H, 3)}
+
+
 def with_stack(pic: np.ndarray, words: dict, keep: list, b, folder: Path, concept: int, attempt: int) -> tuple[np.ndarray, np.ndarray, dict]:
     """The channel's title design on the free side of the picture."""
     mid = (b[0] + b[2]) / 2 if b else .5
     side = "left" if mid > .56 else "right" if mid < .44 else ("left", "right")[(concept + attempt) % 2]
+    if words.get("layout") == "band":
+        return with_band(pic, words, b, folder)
     pic, dx = make_room(pic, b, side)
     move = lambda q: [q[0] + dx / W, q[1], q[2] + dx / W, q[3]]
     b, keep = move(b) if b else None, [(move(q), k) for q, k in keep]
@@ -96,7 +108,9 @@ def compose(im: np.ndarray, c: dict, seen: dict, folder: Path, lang: str, taken:
             q = to(p["box"])
             if (q[2] - q[0]) * (q[3] - q[1]) > .004:
                 keep.append(([q[0], q[1], q[2], q[1] + (q[3] - q[1]) * .45], 1.0))
-    pic = grade(pic, c["concept"], b)
+    herd = [to(p["box"]) for p in seen["boxes"] if p["kind"] == "animal"] or ([b] if b else [])
+    light = [min(q[0] for q in herd), min(q[1] for q in herd), max(q[2] for q in herd), max(q[3] for q in herd)] if herd else None      # the beam covers every animal of the story
+    pic = investigate(pic, light) if c.get("look") == "investigation" else grade(pic, c["concept"], b)
     if c.get("words"):
         return with_stack(pic, {**c["words"], "tagline": c["words"].get("tagline") or c["headline"]}, keep, b, folder, c["concept"], attempt)
     free = 1 - (b[2] - b[0]) if b else 1
