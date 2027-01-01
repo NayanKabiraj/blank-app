@@ -1146,12 +1146,64 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             browser.close()
 
 
+VOICES = {"kunal": "hi-IN-KunalNeural", "swara": "hi-IN-SwaraNeural", "madhur": "hi-IN-MadhurNeural", "aarav": "hi-IN-AaravNeural", "rehaan": "hi-IN-RehaanNeural"}
+
+
+def tts_run(job: dict, storage_state: str, headless: bool = True) -> Path:
+    """NARRATION with the site's Text to Speech (Import Media panel; owner, 1 Jan 2027), as direct calls: POST /import/text_to_speech answers with the finished library item at once (about 3 s a line).
+    Job: {"kind": "tts", "lang": "hi-IN", "voice": "Kunal" or a full voice id, "speed": 1, "pitch": 0, "lines": [{"name", "text" up to 2400 characters}]}.
+    Every line is saved as <name>_voice.mp3 and its length goes into <title>_voice.json (both kept on videoexpress-out). Raises Blocked at the end: nothing is exported or published."""
+    from playwright.sync_api import sync_playwright
+    OUT.mkdir(parents=True, exist_ok=True)
+    sel, lines = json.loads((HERE / "selectors.json").read_text(encoding="utf-8")), job["lines"]
+    voice = job.get("voice", "Kunal")
+    voice = VOICES.get(voice.lower(), voice)
+    form = {"lang": job.get("lang", "hi-IN"), "voice": voice, "emotion": job.get("emotion", ""), "translate": "0", "project_id": "0", "gender": "", "type": "microsoft",
+            "option_speed": str(job.get("speed", 1)), "option_pitch": str(job.get("pitch", 0))}
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=headless)
+        kw = {"storage_state": storage_state} if storage_state and os.path.exists(storage_state) else {}
+        ctx = browser.new_context(viewport={"width": 1440, "height": 900}, **kw)
+        page = ctx.new_page()
+        r, done = Runner(page, sel), {}
+        try:
+            page.goto(START_URL, wait_until="domcontentloaded")
+            if r.present("login_page", 4000):
+                r.login()
+            r.guard()
+            if not r.present("home_ready", 25000):
+                raise Blocked(f"the VideoExpress home page did not load as signed in. {r.shot('home')}")
+            for it in lines:
+                for attempt in range(3):
+                    try:
+                        d = r.post("/import/text_to_speech", {"text": it["text"], **form})["data"]
+                        a = page.context.request.get(f"https://app.videoexpress.ai/library/download/{d['id']}", max_redirects=3)
+                        if a.status != 200 or len(a.body()) < 3000:
+                            raise StepError(f"download of speech {d['id']}: HTTP {a.status}, {len(a.body())} bytes")
+                        (OUT / f"{it['name']}_voice.mp3").write_bytes(a.body())
+                        done[it["name"]] = round(d["duration"] / 1000, 3)
+                        log.error("TTS SAVED %s_voice.mp3: %.1f s, voice %s", it["name"], done[it["name"]], voice)
+                        break
+                    except StepError as e:
+                        log.error("TTS %s try %d: %s", it["name"], attempt + 1, str(e)[:300])
+                        page.wait_for_timeout(4000)
+                else:
+                    raise StepError(f"text to speech gave no audio for {it['name']} after 3 tries")
+            raise Blocked(f"text to speech: {len(done)} of {len(lines)} lines saved as *_voice.mp3; nothing is exported or published")
+        finally:
+            (OUT / (re.sub(r"\W+", "_", job["title"]) + "_voice.json")).write_text(json.dumps({"voice": voice, "seconds": done}, ensure_ascii=False, indent=1))
+            ctx.close()
+            browser.close()
+
+
 def run(job: dict, storage_state: str = "", headless: bool = True) -> Path:
     from playwright.sync_api import sync_playwright          # imported here so validation works without Playwright
     OUT.mkdir(parents=True, exist_ok=True)
     if job.get("kind") == "probe":
         probe(job, storage_state, headless)
         raise Blocked("probe finished (read-only): read the PROBE lines in the log")
+    if job.get("kind") == "tts":
+        return tts_run(job, storage_state, headless)
     if job.get("kind") == "t2v":
         return t2v_probe(job, storage_state, headless)
     scenes = list(job["scenes"]) + ([outro_scene(job)] if job.get("outro", True) else [])

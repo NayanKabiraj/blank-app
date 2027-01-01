@@ -75,6 +75,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Resolve the jobs
+        id: jobs
         run: |
           mkdir -p output_videoexpress/jobs
           n=0
@@ -89,6 +90,8 @@ jobs:
             n=1; cp "$JOB_FILE" output_videoexpress/jobs/01.json
           fi
           echo "$n job(s)"
+          own=0; for f in output_videoexpress/jobs/*.json; do python3 -c "import json,sys; sys.exit(json.load(open(sys.argv[1])).get('kind') not in ('t2v','tts','probe'))" "$f" || own=1; done
+          echo "own_voice=$own" >> "$GITHUB_OUTPUT"      # clip and speech jobs do not need the repository's own narrator
       - name: Validate the jobs
         run: |
           for f in output_videoexpress/jobs/*.json; do python -m shorts.videoexpress validate "$f" | tail -1; python -m shorts.videoexpress validate "$f" >/dev/null || exit 1; done
@@ -105,10 +108,12 @@ jobs:
           key: chatterbox-v1-${{ github.run_id }}
           restore-keys: chatterbox-v1-
           save-always: true
-      - name: Install the repository packages and Chatterbox (the narrator)
+      - name: Install the repository packages
         if: ${{ !inputs.dry_run }}
+        run: pip install -q -r shorts/requirements.txt
+      - name: Install Chatterbox (the narrator)
+        if: ${{ !inputs.dry_run && steps.jobs.outputs.own_voice == '1' }}
         run: |
-          pip install -q -r shorts/requirements.txt
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q chatterbox-tts==0.1.7 "setuptools<81"
           python -c "from chatterbox.tts import ChatterboxTTS; import perth; assert perth.PerthImplicitWatermarker; print('chatterbox ok')"
@@ -161,7 +166,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           shopt -s nullglob
-          files=(output_videoexpress/qa/* output_videoexpress/*_recipe.md output_videoexpress/*_final.mp4)   # published videos were deleted above: only QA sheets, recipe cards and videos NOT published (samples) remain
+          files=(output_videoexpress/qa/* output_videoexpress/*_recipe.md output_videoexpress/*_final.mp4 output_videoexpress/*_voice.mp3 output_videoexpress/*_voice.json)   # published videos were deleted above: only QA sheets, recipe cards and videos NOT published (samples) remain
           [ ${#files[@]} -gt 0 ] || { echo "nothing to keep"; exit 0; }
           d=$(mktemp -d); url="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
           if [ "${{ inputs.keep_mode }}" = "add" ] && git clone -q --single-branch --branch videoexpress-out "$url" "$d" 2>/dev/null; then

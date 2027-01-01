@@ -195,6 +195,9 @@ def validate_drama(job: dict) -> list[str]:
 
 def validate(job: dict) -> list[str]:
     """Every problem found, as readable sentences. Empty = the job may be run."""
+    if job.get("kind") == "tts":                       # VideoExpress Text to Speech (runner.tts_run)
+        bad = [] if job.get("lines") else ["no lines"]
+        return bad + [f"{x.get('name', '?')}: {len(x.get('text', ''))} characters (1-2400)" for x in job.get("lines", []) if not 0 < len(x.get("text", "")) <= 2400]
     if job.get("kind") in ("probe", "t2v"):            # a read-only look at the site (menus, libraries), or one text-to-video sample clip (shorts/videoexpress/runner.py t2v_probe)
         return []
     if job.get("kind") == "drama":
