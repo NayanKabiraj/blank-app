@@ -180,7 +180,7 @@ L39
 104 | Harsh midday sun, wide shot: the hunter walks unsteadily around a dark thicket on a hillside, one hand on his neck, rifle in the other. | E
 L40
 105 | Hot afternoon on a sandy stream bed between bushes: one tigress sniffs the sand, licks her nose and walks on hungrily. | T
-106 | Long evening light, very wide shot: a broad valley, far on the left one tigress limps along a path, far behind on the right one tiny man with a rifle follows. | T
+106b | Long evening light, very wide side view: one tigress limps from left to right along a dusty path through a broad empty valley, long shadow beside her. | T
 L41
 107 | Bright moonlight, clearly visible, medium shot beside a small white tent: the hunter stands and drinks tea from a metal mug, a lantern behind him. | E
 169 | Moonlight and lantern glow, close shot: an old Garhwali man holds up a small lantern and looks straight ahead, worried, lips pressed together. | G
@@ -189,13 +189,13 @@ L42
 109 | Bright moonlight, seen from behind: the back of a man in a khaki shirt and wide-brim hat walks away alone down a silver grassy valley with a rifle. |
 110 | Bright moonlight, wide shot: eight hill men stand motionless in a row beside a white tent and a small lantern, looking into the distance, slow pull back. | G
 L43
-111 | Bright moonlight, wide shot: a glade of short grass with big oak trees, the hunter sits at the foot of one oak with his back against the trunk, in its black shadow. | E
+111b | Blue moonlight, wide side view: a man in a khaki shirt and wide-brim hat, seen in profile, sits on the ground with his back against a huge oak trunk in deep shadow, a silver glade before him. |
 112 | Bright moonlight, view up into an oak: a troop of grey langur monkeys sleeps on the branches, one old langur wakes and stares down. |
 113 | Bright moonlight, clearly visible: one tigress steps out of dark bushes into an open silver glade. | T
 L44
 114 | Bright moonlight, clearly visible: one tigress lies on short grass in an open glade, head raised, looking up at a tree. | T
-115 | Bright moonlight, wide shot over the shoulder of a man in a wide-brim hat sitting in shadow in the near left foreground; far away in the middle of the moonlit glade one tigress lies with raised head. | T
-116 | Moonlight, close shot: the hunter in the shadow of a tree lifts his rifle a little, squints with one eye, then lowers it again. | E
+115b | Blue moonlight, wide shot from far behind: the dark back of a man in a wide-brim hat sitting against a tree on the left; a hundred metres away on the silver grass one tigress lies with raised head, small in the distance. | T
+116b | Blue moonlight, close side profile: the hunter in the black shadow of a trunk slowly raises his rifle towards the right, holds it a moment, then lowers it again. | E
 L45
 117 | Bright moonlight, side tracking shot: the hunter slips bent from one oak trunk to the next, rifle in hand. | E
 118 | Bright moonlight, seen from behind: one tigress limps slowly across an open glade to the edge of a ravine. | T
@@ -203,9 +203,9 @@ L45
 L46
 120 | Moonlight, fast low tracking shot: the hunter runs bent forward over grass between oaks, head down, then staggers. | E
 121 | Moonlight, dizzy slowly turning camera: looking up at black oak crowns and the bright moon spinning. |
-122 | Moonlight, medium shot: the hunter sits among the branches of two slender young oaks a few metres above the ground, arms crossed on a branch, head resting on his arms. | E
+122b | Blue moonlight, medium low view up into a young oak: a man in a khaki shirt sits in the fork between branches several metres above the ground, arms crossed over a branch, his head sunk on his arms, leaves moving around him. |
 L47
-123 | Soft moonlight, close shot: the hunter's face resting on his crossed arms among leaves, the pain leaves his face, his features relax, eyes closed. | H
+123b | Soft moonlight among oak leaves, close side profile: a fair-skinned man of fifty-three with greying brown hair, no hat, sleeps with his cheek resting on his crossed arms on a branch, eyes closed, face calm. |
 124 | Moonlight and silver mist, very wide slow shot: a silent mountain valley under the moon, oak woods, nothing moves. |
 125 | Moonlight, side view: one tigress walks slowly through mist between tree trunks and disappears. | T
 L48
