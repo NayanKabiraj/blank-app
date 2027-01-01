@@ -1,0 +1,5 @@
+{"concept": "gold daylight, one wide scene: the hunter aims the wrong way while the tigress watches from the bush in front", "frame": "thumb_a.jpg", "crop": [0.1, 0.16, 0.84],
+ "grade": {"gamma": 0.72, "bright": 1.12, "contrast": 1.15, "color": 1.3, "tint": [1.08, 1.02, 0.86]},
+ "dark": [[0, -60, 1280, 130, 0.35]],
+ "text": [{"t": "वह पीछे थी", "xy": [52, 112], "size": 170, "rgb": [255, 255, 255], "stroke": 9},
+          {"t": "TALLA DES MAN-EATER", "xy": [52, 672], "size": 40, "font": "osw", "rgb": [20, 16, 10], "plate": [255, 205, 40]}]}
