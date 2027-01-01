@@ -6,8 +6,8 @@ D = Path(__file__).parent; PRE = "TallaF_"
 ST = "Cinematic painted concept art for a serious historical thriller for adults: semi-realistic digital oil painting in motion, visible brush strokes, dramatic lighting, deep shadows, muted earthy colours, epic wide-screen composition, tense and grave mood."
 OUTSIDE = "Setting: Himalayan foothills of Kumaon, India, 1929, only oaks and pines on steep grassy hills."
 INSIDE = "Setting: inside a closed room with plaster walls and a wooden ceiling, 1929."
-EN = "Realistic adult human anatomy, normal head size, small natural eyes, weathered serious faces. Not a cartoon, not a children's film, no big eyes, no exaggerated features, no comic expression, no photograph. No text, no border, no blood, no gore."
-YOU = "Realistic human anatomy, natural proportions, small natural eyes, serious faces. Not a cartoon, no big eyes, no comic expression. Oil painting, no text, no border, no blood."
+EN = "Realistic adult human anatomy, normal head size, small natural eyes, weathered serious faces, eyes on what they are doing, nobody looks at the viewer. Not a cartoon, not a children's film, no big eyes, no exaggerated features, no comic expression, no photograph. No text, no border, no blood, no gore."
+YOU = "Realistic human anatomy, natural proportions, small natural eyes, serious faces, nobody looks at the viewer. Everyone fully dressed in long thick winter wool clothes. Not a cartoon, no big eyes, no comic expression. Oil painting, no text, no border, no blood."
 WILD = "Realistic animals and landscape with natural proportions. Not a cartoon. Oil painting, no text, no border, no blood."
 MAN = re.compile(r"\b(man|men|woman|women|villagers?|hunter|official|crowd|hand|doctor|guest)\b")
 
@@ -57,26 +57,26 @@ L07
 017 | Last evening light, medium shot: an old hill man in a turban looks around in fear, pulls shut a heavy carved wooden door and drops the bar behind it. |
 L08
 018 | Bright morning, wide side view: the hunter walks in front, behind him six hill men in single file carry bundles on their backs along a mountain path. | H G
-019b | Afternoon, medium wide shot: the back of a hill boy of twelve, fully dressed in a long brown wool coat, cream trousers and a round wool cap, holding a stick, standing at the edge of a terraced field before dark bushes. | | drain
+019 | Afternoon, medium wide shot: the back of a hill boy of twelve, fully dressed in a long brown wool coat, cream trousers and a round wool cap, holding a stick, standing at the edge of a terraced field before dark bushes. | | drain
 020 | Afternoon, slow push-in: dark bushes at the edge of a terraced field tremble, and the face of one tigress appears between the leaves, staring. | T | ink
 L09
 021 | Hot daylight, wide shot: a line of small men with loads walks along a narrow ledge cut into a sheer rock wall above a green river in a deep gorge. |
 022 | Burning sun, wide low shot: the hunter and hill men with loads climb a bare, treeless, very steep mountain slope, bent forward, sweating, dust under their feet. | H G
-023 | Red sunset, wide shot: exactly two small stone houses with slate roofs stand alone on a huge dark mountainside. |
+023b | Red sunset, wide shot: two long low whitewashed stone houses stand side by side on a narrow terrace of a huge dark mountainside, one thin line of smoke. |
 L10
 024 | Night, clearly visible lantern light: the hunter lies on a simple camp bed in the open under a tree, eyes open, a rifle beside him, a lantern burning on the ground. | H
-025 | Deep blue night, wide shot: the small yellow light of one lantern under a tree on a dark mountainside, and in the tall grass far below one tigress walks past. | T
-026 | First golden sunlight, medium close shot: the hunter sits on a stone wall and pushes cartridges one by one into his rifle. | H
+025b | Deep blue night, medium wide side view: one tigress walks past in tall grass from right to left; high on the dark slope behind her glows the small yellow light of one lantern under a tree. | T
+026b | First golden sunlight, side close shot: the hunter sits on a stone wall, head bent, and pushes a brass cartridge with his thumb into the open breech of his rifle. | H
 L11
-027 | Morning, medium wide shot in a mountain village: a crowd of villagers in wool coats and turbans stands around the seated hunter, an old man hands him a round brass pot of milk with both hands. | H
+027b | Morning in a mountain village, medium side shot: the hunter sits on a low stool and bends his head to drink from a round brass pot, an old bearded villager stands beside him, other villagers watch with hope. | H
 028 | Hazy afternoon, wide shot: four hill women in dark skirts and headscarves work bent over in a terraced field below a village, a dark oak forest close behind them. | | drain
 029 | Hazy afternoon, medium shot: one tigress crouches flat behind a low stone terrace wall at the edge of a field, only her head and shoulders visible, watching. | T | ink
 L12
-030 | Cool green morning light, wide shot: the hunter walks alone on a forest path between giant mossy oak trees standing in deep ferns. | H
-031 | Cool morning light, low shot: the hunter kneels on a forest path and runs his fingertips along long claw scratches in the earth. | H
+030b | Cool soft morning light, wide side view: the hunter walks from left to right along a forest path between giant mossy oak trunks standing in deep ferns, rifle on his shoulder. | H
+031b | Cool morning light, close side shot: the hunter crouches on a forest path, head bent down, and traces long parallel claw scratches in the earth with his fingertips. | H
 L13
-032 | Bright noon, wide shot: three hill girls with brass water pots stand on a path above a clear stream, they wave and call, a mountain village of stone houses on the slope behind them. |
-033 | Noon, medium shot in front of a stone house: the official speaks gravely to the hunter and points towards the valley, villagers stand around them. | P H
+032 | Bright noon, wide shot: three adult Kumaoni village women in ankle-length dark wool skirts, long-sleeved high-necked blouses and thick shawls over their heads carry brass water pots down a path above a clear stream; the first one turns and calls back to the village on the slope. |
+033b | Noon in front of a whitewashed stone house, medium two-shot from the side: the official speaks gravely to the hunter and points down into the valley, the hunter follows his finger with his eyes. | P H
 034 | Hazy afternoon, wide shot: on a steep open grassy slope one hill woman in a dark skirt and grey headscarf cuts grass with a sickle, alone, far below the others. | | drain
 035 | Hazy afternoon, fast low tracking shot: one tigress rushes downhill through tall grass in long bounds straight towards the viewer. | T | ink
 L14
@@ -84,9 +84,9 @@ L14
 165 | Afternoon, medium shot in a village lane: three older hill men sit on a low stone wall, grave and silent, one covers his face with his hand. |
 037 | Afternoon, medium shot: a crowd of hill men in turbans parts, and the youth steps forward alone, swallowing his grief, looking straight ahead. | D
 L15
-038 | Afternoon, wide shot from behind: the youth and the hunter stand side by side on a narrow grassy saddle between two hills, the youth stretches out his arm and points down into a huge deep valley. | D H
+038b | Afternoon, wide shot from behind: the backs of a hill youth in a long brown wool coat and a taller man in a khaki shirt and wide-brim hat, side by side on a narrow grassy saddle, the youth points down into a huge deep valley. |
 039 | Bright light: one small grey-brown Himalayan goat-antelope with short horns stands on a rocky cliff edge, head up, alarmed, then leaps away. |
-040 | Bright light: one grey langur monkey with a black face sits high in an oak tree, mouth wide open, calling in alarm and staring down. |
+040b | Bright light, close shot among oak leaves: one slender silver-grey langur monkey with a jet-black face and long tail sits on a branch, opens its mouth wide and barks an alarm, staring down. |
 L16
 041 | Afternoon, medium shot on a grassy saddle: the hunter lifts his head, turns his right ear towards the valley and listens with narrowed eyes. | H
 042 | Shaded forest floor: one tigress walks slowly past between bushes, stops, and looks up the hill. | T

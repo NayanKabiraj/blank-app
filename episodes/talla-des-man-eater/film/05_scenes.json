@@ -33,7 +33,7 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "TallaF_003",
+     "clip": "TallaF_003b",
      "in": 0,
      "duration_s": 4.4
     },
@@ -43,7 +43,7 @@
      "duration_s": 4.4
     },
     {
-     "clip": "TallaF_005",
+     "clip": "TallaF_005b",
      "in": 0,
      "duration_s": 4.4
     }
@@ -64,11 +64,11 @@
     },
     {
      "clip": "TallaF_007",
-     "in": 0,
+     "in": 2.8,
      "duration_s": 4.95
     },
     {
-     "clip": "TallaF_008",
+     "clip": "TallaF_008b",
      "in": 0,
      "duration_s": 4.95
     }
@@ -127,7 +127,7 @@
      "duration_s": 5.543
     },
     {
-     "clip": "TallaF_010",
+     "clip": "TallaF_010b",
      "in": 0,
      "duration_s": 5.543
     }
@@ -142,12 +142,12 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "TallaF_011",
+     "clip": "TallaF_011b",
      "in": 0,
      "duration_s": 6.635
     },
     {
-     "clip": "TallaF_012",
+     "clip": "TallaF_012b",
      "in": 0,
      "duration_s": 6.635
     }
@@ -162,7 +162,7 @@
    "music_off_from": null,
    "shots": [
     {
-     "clip": "TallaF_013",
+     "clip": "TallaF_013b",
      "in": 0,
      "duration_s": 5.75
     },
@@ -183,7 +183,7 @@
    "shots": [
     {
      "clip": "TallaF_015",
-     "in": 0,
+     "in": 2.2,
      "duration_s": 4.44
     },
     {
@@ -209,17 +209,17 @@
     {
      "clip": "TallaF_018",
      "in": 0,
-     "duration_s": 4.423
+     "duration_s": 4.435
     },
     {
-     "clip": "TallaF_019",
+     "clip": "TallaF_019b",
      "in": 0,
-     "duration_s": 4.423
+     "duration_s": 4.435
     },
     {
      "clip": "TallaF_020",
-     "in": 0,
-     "duration_s": 4.423
+     "in": 3.6,
+     "duration_s": 4.4
     }
    ]
   },
