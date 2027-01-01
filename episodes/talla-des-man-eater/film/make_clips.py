@@ -93,7 +93,7 @@ L16
 043 | Afternoon, medium shot: the youth stands at the top of a goat track with empty hands, looks back and nods, ready to go down. | D
 L17
 044 | Afternoon on a steep goat track between bushes, close two-shot: the youth leans close and whispers into the right ear of the hunter, who bends down to him. | D H
-045b | Afternoon, wide shot from behind: the backs of a hill youth in a long brown wool coat with empty swinging hands, walking in front, and a man in a khaki shirt and wide-brim hat behind him, both going down a steep goat track between bushes. |
+045c | Afternoon, wide shot from behind: the back of an Indian hill youth in a rough brown wool coat, loose cream trousers and bare feet walking down a steep goat track between bushes, his empty hands swinging; a few steps behind him the back of a taller man in a khaki shirt and wide-brim hat. |
 L18
 046b | Afternoon, low view uphill: a row of hill men in wool coats and turbans stands on a grassy ridge against the sky, one of them cups his hands around his mouth and shouts down. |
 047 | Afternoon, medium close shot: the youth holds one hand cupped behind his ear, the other hand raised for silence, listening, then his eyes widen. | D
@@ -135,7 +135,7 @@ L28
 072b | Late afternoon, medium wide side view: one tigress stands alone on a bare rocky mountain ridge against a glowing sky, pauses, then walks slowly down behind the ridge until only the sky is left. | T
 073 | Late afternoon, medium shot: the hunter holds the useless rifle in both hands and stares at the empty ridge, wind in his shirt. | H
 L29
-074b | Dusk, medium shot from the side: the hunter, hat in his hand, and the youth stand close together with bowed heads at the edge of a green terrace. | H D
+074c | Dusk, wide shot from behind: the backs of a tall man in a khaki shirt and wide-brim hat and a seventeen-year-old hill youth in a brown wool coat, almost as tall, standing side by side with bowed heads at the edge of a green terrace, purple hills beyond. |
 075 | Dusk, close shot in dark bushes: the face of one tigress, breathing hard with open mouth, ears back, looking behind her. | T
 076 | Blue dusk, wide shot: one tigress walks slowly and alone down a long empty grassy slope into shadow. | T
 L30
