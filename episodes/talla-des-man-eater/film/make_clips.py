@@ -3,7 +3,9 @@ make_clips.py r1 001b 002b ... writes one more job with just those clips."""
 import json, re, sys
 from pathlib import Path
 D = Path(__file__).parent; PRE = "TallaF_"
-ST = "Cinematic painted concept art for a serious historical thriller for adults: semi-realistic digital oil painting in motion, visible brush strokes, dramatic lighting, deep shadows, muted earthy colours, epic wide-screen composition, tense and grave mood. Setting: Himalayan foothills of Kumaon, India, 1929, only oaks and pines on steep grassy hills."
+ST = "Cinematic painted concept art for a serious historical thriller for adults: semi-realistic digital oil painting in motion, visible brush strokes, dramatic lighting, deep shadows, muted earthy colours, epic wide-screen composition, tense and grave mood."
+OUTSIDE = "Setting: Himalayan foothills of Kumaon, India, 1929, only oaks and pines on steep grassy hills."
+INSIDE = "Setting: inside a closed room with plaster walls and a wooden ceiling, 1929."
 EN = "Realistic adult human anatomy, normal head size, small natural eyes, weathered serious faces. Not a cartoon, not a children's film, no big eyes, no exaggerated features, no comic expression, no photograph. No text, no border, no blood, no gore."
 YOU = "Realistic human anatomy, natural proportions, small natural eyes, serious faces. Not a cartoon, no big eyes, no comic expression. Oil painting, no text, no border, no blood."
 WILD = "Realistic animals and landscape with natural proportions. Not a cartoon. Oil painting, no text, no border, no blood."
@@ -20,34 +22,34 @@ C = {
 "T": "One single tigress with one head, realistic anatomy: a lean adult Bengal tigress, deep orange coat, black stripes, cold amber eyes.",
 "Y": "One single young, nearly full-grown Bengal tiger with one head, slim, bright orange coat, black stripes, realistic anatomy.",
 "Z": "Tigers fast asleep, eyes shut tight, heads lying on the grass, deep orange coats, black stripes, realistic anatomy.",
-"H": "The hunter: a lean British man of fifty-three, sun-worn lined face, clean-shaven, short greying brown hair, khaki shirt, khaki shorts, sweat-stained wide-brim felt hat.",
-"E": "The hunter: a lean British man of fifty-three, sun-worn lined face, clean-shaven, left side of the face swollen, left eye closed, exhausted, khaki shirt, khaki shorts, sweat-stained wide-brim felt hat.",
+"H": "The hunter: a lean fair-skinned British man of fifty-three, lined face, clean-shaven, grey-blue eyes, short greying brown hair, khaki shirt, khaki shorts, sweat-stained wide-brim felt hat.",
+"E": "The hunter: a lean fair-skinned British man of fifty-three, lined face, clean-shaven, grey-blue eyes, left side of the face swollen, left eye closed, exhausted, khaki shirt, khaki shorts, sweat-stained wide-brim felt hat.",
 "D": "The youth: a thin serious Kumaoni hill youth of seventeen, short black hair, rough brown wool coat, loose cream trousers, bare feet.",
 "P": "The official: a stout Kumaoni village official of about forty, black moustache, dark coat, white turban, heavy boots.",
 "G": "The Garhwali men: sturdy Indian hill men with lined brown faces, round black wool caps, grey-brown wool coats, loose cream trousers.",
 }
-GUN = "The rifle is an old wooden bolt-action hunting rifle without a scope."
+GUN = "The rifle is a slim antique wooden rifle with a bare smooth barrel and plain iron sights."   # naming a scope draws one
 SHOTS = """
 L01
 001 | Late afternoon, medium side shot on a steep grassy mountainside: the hunter sits on the slope beside a slender young pine, slowly lowers his rifle and stares across a deep valley. | H
 002 | Late afternoon, wide side view: one tigress climbs slowly and painfully up a steep grassy hillside towards a bare ridge, limping on a front leg, a few steps at a time. | T
 L02
-003 | Dusk, wide shot, slow push-in: a silent mountain village of stone houses with slate roofs, every door shut, no smoke, no people. |
+003b | Blue dusk, wide shot, slow push-in: an empty village lane between closed houses, every carved door shut, a fallen brass pot on the ground, nobody there. |
 004 | Dim dusk light, close low shot: one tigress walks straight towards the viewer along a narrow stone lane between closed houses, shoulders rolling. | T
-005 | Late afternoon on a grassy mountainside, medium shot: the hunter pulls back the bolt of his rifle, looks down into the empty breech, and his face falls. | H
+005b | Late afternoon on a grassy mountainside, medium side shot: the hunter pulls back the bolt of his rifle, looks down into the open empty chamber, and his face falls. | H
 L03
 006 | Blue evening, close side shot: the hunter presses his palm against his left ear, eyes narrowed in pain, hills dark behind him. | H
 007 | Evening, wide shot: one tigress stands on a bare mountain ridge against a red sky and slowly turns her head to look back. | T
-008 | Evening, very wide high shot: one lone hunter with a rifle walks along a bare mountain ridge, tiny under a huge darkening sky, deep valleys on both sides. |
+008b | Evening, wide side view from a little above: the hunter walks alone with a rifle along the bare top of a mountain ridge against a huge darkening sky. | H
 L04
 009 | Crisp early morning light, wide shot: a long line of seven elephants with riders moves through tall yellow grass on a wide plain, blue mountains far behind. |
 164 | Early morning light, medium shot: the hunter sits high on the back of a walking elephant and looks out calmly over a sea of tall yellow grass, small birds fly up. | H
-010 | Morning light, medium side view on the back of an elephant in tall yellow grass: the hunter sits in front, behind him a younger guest in a sun helmet holds a rifle carelessly, a sudden flash and white smoke from the barrel, the hunter jerks forward and grabs his left ear. | H
+010b | Morning light, medium side view: two riders sit one behind the other high on the back of a big grey elephant walking through tall yellow grass. The hunter in front claps his hand over his left ear and bends forward in pain; behind him a younger man in a sun helmet stares in horror at the rifle in his own hands, smoke drifting from it. | H
 L05
-011 | Night, a lamp on a table, medium shot in a plain colonial bedroom: the hunter sits on the edge of his bed bent forward, one hand pressed to the side of his head. | H
-012 | Dim lamplight in a 1920s hospital room, medium shot: an old doctor in a dark suit examines the ear of the seated hunter and slowly shakes his head. | H
+011b | Night, medium shot in a small bedroom lit by one oil lamp: a fair-skinned British man of fifty-three with greying brown hair, in a white nightshirt, sits on the edge of his bed bent forward, one hand pressed to the side of his head. |
+012b | Dim lamplight, medium shot in a 1920s hospital room: an old doctor in a dark suit looks into the ear of a seated fair-skinned British man of fifty-three with greying brown hair and a white shirt, then slowly shakes his head. |
 L06
-013 | Soft grey morning on the veranda of a wooden hill bungalow: two British women in long plain 1920s dresses stand with worried faces, one holds out a hand to the hunter, who shoulders his rifle. | H
+013b | Soft grey morning, medium shot on the wooden veranda of a hill bungalow: two British women in long plain 1920s dresses with worried faces plead with the hunter, who stands before them with a canvas bag on his shoulder and lowers his eyes. | H
 014 | Cold dawn, seen from behind: the back of a man in a khaki coat and wide-brim hat walks away down a misty mountain road between tall trees, a rifle on his shoulder. |
 L07
 015 | Epic high view in the morning, slow forward glide: range after range of steep forested mountains above a deep blue river gorge, mist between the ridges. |
@@ -55,7 +57,7 @@ L07
 017 | Last evening light, medium shot: an old hill man in a turban looks around in fear, pulls shut a heavy carved wooden door and drops the bar behind it. |
 L08
 018 | Bright morning, wide side view: the hunter walks in front, behind him six hill men in single file carry bundles on their backs along a mountain path. | H G
-019 | Afternoon, medium shot: a small hill boy with a stick stands at the edge of a terraced field and looks up at dark bushes, village houses on the slope behind him. | | drain
+019b | Afternoon, medium wide shot: the back of a hill boy of twelve, fully dressed in a long brown wool coat, cream trousers and a round wool cap, holding a stick, standing at the edge of a terraced field before dark bushes. | | drain
 020 | Afternoon, slow push-in: dark bushes at the edge of a terraced field tremble, and the face of one tigress appears between the leaves, staring. | T | ink
 L09
 021 | Hot daylight, wide shot: a line of small men with loads walks along a narrow ledge cut into a sheer rock wall above a green river in a deep gorge. |
@@ -272,7 +274,7 @@ def build():
         i, pic, who, *fx = [x.strip() for x in r.split("|")]; who = who.split(); lines[cur].append(i)
         dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"(?<!of )\bhill m[ae]n|villager|crowd", pic) and "G" not in who else []
         gun = [GUN] if "rifle" in pic else []
-        out.append({"name": PRE + i, "prompt": " ".join([ST, pic, *dress, *(C[w] for w in who), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("TYZ")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
+        out.append({"name": PRE + i, "prompt": " ".join([ST, INSIDE if re.search(r"\b(bedroom|room)\b", pic) else OUTSIDE, pic, *(["The houses are long low Kumaoni houses of whitewashed stone and mud with grey slate roofs and small carved wooden doors."] if re.search(r"stone houses?\b|village of", pic) else []), *dress, *(C[w] for w in who), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("TYZ")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
     return out, lines
 
 
