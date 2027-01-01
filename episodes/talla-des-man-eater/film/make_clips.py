@@ -38,7 +38,7 @@ L02
 002 | Late afternoon, wide side view: one tigress climbs slowly and painfully up a steep grassy hillside towards a bare ridge, limping on a front leg, a few steps at a time. | T
 005b | Late afternoon on a grassy mountainside, medium side shot: the hunter pulls back the bolt of his rifle, looks down into the open empty chamber, and his face falls. | H
 L03
-006w | Blue evening, very wide shot: a man in a khaki shirt and wide-brim hat stands bent on a bare mountain ridge, one hand pressed to his left ear, huge dark hills and a last red line of sky around him. The camera stays far away and does not move, the whole body is small in the picture. |
+006 | Blue evening, close side shot: the hunter presses his palm against his left ear, eyes narrowed in pain, hills dark behind him. | H
 173w | Evening, very wide high shot from behind: a man in a khaki shirt and wide-brim hat with a rifle on his shoulder walks away along a narrow bare ridge, deep valleys on both sides, a huge darkening sky. The camera stays far away and does not move, the whole body is small in the picture. |
 T
 015 | Epic high view in the morning, slow forward glide: range after range of steep forested mountains above a deep blue river gorge, mist between the ridges. |
@@ -57,7 +57,7 @@ L08
 020 | Afternoon, slow push-in: dark bushes at the edge of a terraced field tremble, and the face of one tigress appears between the leaves, staring. | T | ink
 L10
 023b | Red sunset, wide shot: two long low whitewashed stone houses stand side by side on a narrow terrace of a huge dark mountainside, one thin line of smoke. |
-024w | Night, wide shot: a simple camp bed stands under a big tree on a dark mountainside, a man lies on it beside a burning lantern, two small houses with shut doors behind him. The camera stays far away and does not move, the whole body is small in the picture. |
+024x | Night, clearly visible, wide shot: a small lantern burns on the grass under a big tree on a dark mountainside, beside it a man wrapped up to the chin in a grey wool blanket sleeps on the ground, a hat and an old rifle next to him, two small houses with shut doors behind. |
 026b | First golden sunlight, side close shot: the hunter sits on a stone wall, head bent, and pushes a brass cartridge with his thumb into the open breech of his rifle. | H
 L11
 027w | Morning, wide shot of a mountain village square: a man in a khaki shirt and wide-brim hat sits on a low stool, thirty villagers in wool coats and shawls stand around him, an old man pleads with folded hands. The camera stays far away and does not move, the whole body is small in the picture. |
@@ -77,7 +77,7 @@ L15
 039 | Bright light: one small grey-brown Himalayan goat-antelope with short horns stands on a rocky cliff edge, head up, alarmed, then leaps away. |
 040b | Bright light, close shot among oak leaves: one slender silver-grey langur monkey with a jet-black face and long tail sits on a branch, opens its mouth wide and barks an alarm, staring down. |
 L16
-041w | Afternoon, very wide shot: a man in a khaki shirt and wide-brim hat and a hill youth in a brown wool coat stand on a grassy saddle between two hills and look down into an immense valley, hawks circling. The camera stays far away and does not move, the whole body is small in the picture. |
+041x | Afternoon, very wide shot from behind: a man in a buttoned khaki shirt and wide-brim hat and a hill youth in a long brown wool coat stand on foot, side by side, on a grassy ridge and look down into an immense valley, two hawks circling far away. |
 042 | Shaded forest floor: one tigress walks slowly past between bushes, stops, and looks up the hill. | T
 043 | Afternoon, medium shot: the youth stands at the top of a goat track with empty hands, looks back and nods, ready to go down. | D
 L17
@@ -92,9 +92,9 @@ L20
 052 | Strong sunlight, high wide view down onto a small terraced field: on a patch of bright green grass exactly two tigers lie asleep about three metres apart. | Z
 053 | Strong sunlight, low close shot: the big head of a tiger asleep on green grass, its flank rising and falling slowly, a second sleeping tiger blurred behind it. | Z
 L21
-054w | Strong sunlight, high wide shot from behind: two figures, a man in a khaki shirt and hat and a youth in a brown coat, lie flat in tall dry grass at the edge of a terrace; far below them in the sun two tigers sleep on a bright green patch. A puff of white smoke jumps from the rifle. | Z
+054x | Strong sunlight, wide shot from behind and above: a man in a buttoned khaki shirt and wide-brim hat lies flat on his stomach in tall dry grass at the edge of a high terrace, legs stretched towards the viewer, and fires his rifle down into the valley, a puff of white smoke rising. |
 055 | Strong sunlight: one young tiger bolts up from green grass and in one huge leap lands on top of a high earth bank. | Y
-056w | Strong sunlight, wide side view: a man in a khaki shirt and wide-brim hat lies full length in tall grass on a terrace edge and fires down to the right, white smoke drifts over the valley, a hill youth lies beside him. The camera stays far away and does not move, the whole body is small in the picture. |
+056x | Strong sunlight, wide full side view: a man in a buttoned khaki shirt and wide-brim hat lies on his stomach in tall dry grass and works the bolt of his rifle, the sunny valley and a bright green terrace far below him. |
 L22
 057b | Strong sunlight, close low tracking shot inside tall green weeds: stalks with white-backed leaves are thrown violently aside and bend in a long line as something heavy races through them, pollen and dust flying. |
 058 | Strong sunlight, fast tracking side shot: one tigress bursts out of tall weeds and gallops at full speed across a steep grassy slope, body stretched low. | T
@@ -108,7 +108,7 @@ L24
 064w | Afternoon, wide shot: a man in a khaki shirt and wide-brim hat sits on the edge of a terraced field with dangling legs and the rifle across his knees, a youth beside him, the sunny valley below them. The camera stays far away and does not move, the whole body is small in the picture. |
 L25
 065 | Wide distant shot: at the edge of a high rock cliff one tigress slowly slips head first from the trunk of a small oak tree and falls over the edge towards the treetops below. | T
-066w | Afternoon, wide side view: a man in a khaki shirt and wide-brim hat springs up at the edge of a terrace and fires downwards to the right over the valley, smoke blowing, a youth beside him throws up his arms. The camera stays far away and does not move, the whole body is small in the picture. |
+066 | Afternoon, low side shot: the hunter, sitting on the edge of a field, throws his rifle up to his shoulder and fires downwards to the right, white smoke. | H
 067 | View down from a high cliff: the crown of a big tree below shakes violently, branches break, leaves whirl up. |
 L26
 068 | Afternoon, medium shot: the youth shouts in alarm and points with his whole arm across a wide valley. | D
