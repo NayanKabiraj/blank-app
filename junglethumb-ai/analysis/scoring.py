@@ -32,7 +32,7 @@ def score(final, picture, c, seen, made, clip, cfg, source_size) -> dict:
     feel = feelings(clip, v)
     want = clip.text([c["what"]])[0]
     sim = float(v @ want)
-    tc, th = text_contrast(final, tb), (tb[3] - tb[1]) / (2 if len(c["headline"].split()) > 2 else 1)
+    tc, th = text_contrast(final, tb), made.get("letter") or (tb[3] - tb[1]) / (2 if len(c["headline"].split()) > 2 else 1)
     b, lo, hi = made["box"], *c["size"]
     size = (b[2] - b[0]) * (b[3] - b[1]) if b else 0
     if c["concept"] == 5:
@@ -75,7 +75,7 @@ def score(final, picture, c, seen, made, clip, cfg, source_size) -> dict:
         bad.append("the headline covers the animal")
     if "top" in seen["touches"] and c["concept"] in (2, 3, 4):
         bad.append("the animal's head may be cut off")
-    if (tb[2] - tb[0]) * (tb[3] - tb[1]) > .38 or len(c["headline"].split()) > 5:
+    if (tb[2] - tb[0]) * (tb[3] - tb[1]) > (.5 if c.get("words") else .38) or len(c["headline"].split()) > 5:
         bad.append("too much text")
     if com["complexity"] > .3:
         bad.append("visual clutter")

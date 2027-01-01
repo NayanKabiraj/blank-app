@@ -83,3 +83,11 @@ def test_command_line(tmp_path, script, capsys):
     assert main.main(["--title", "T", "--script", str(f), "--animal", "leopard", "--config", str(y), "--dry-run"]) == 0
     assert "5 thumbnails" in capsys.readouterr().out
     assert main.main(["--title", "T", "--script", str(f), "--animal", "whale", "--config", str(y), "--dry-run"]) == 1
+
+
+def test_stack_leaves_the_face_free(scene, cfg, script):
+    c = concepts(extract("x", script, "leopard"), cfg)[0] | {"words": {"small": "THE", "a": "LEOPARD", "b": "1925", "english": "", "chip": ""}}
+    for box in ([.35, .2, .75, .95], [.05, .2, .45, .95]):
+        seen = {"main": {"box": box}, "boxes": [], "animals": 1}
+        out, pic, made = compose(scene, c, seen, at(cfg["fonts_dir"]), "en", set())
+        assert out.shape == (720, 1280, 3) and made["text_covers_subject"] < .5 and made["letter"] > .1

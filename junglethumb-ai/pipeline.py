@@ -10,7 +10,7 @@ from generation.image_generator import CannotRun, backend
 from intelligence import creative_director, story_extractor, variation_manager
 from rendering.export import bundle
 from reports import html_report
-from research import competitor_analysis, performance_analysis, thumbnail_downloader, youtube_search
+from research import competitor_analysis, performance_analysis, text_research, thumbnail_downloader, youtube_search
 from settings import at, log
 
 STAGES = ["story", "research", "competitors", "concepts", "pictures", "report"]
@@ -40,7 +40,8 @@ def dry_tools() -> Tools:
     return Tools(C(), D(), None)
 
 
-def run(title: str, script: str, cfg: dict, animal="", location="", background="", frames=None, headlines=None, dry=False, tools=None, db=None, pid=None, search=None) -> dict:
+def run(title: str, script: str, cfg: dict, animal="", location="", background="", frames=None, headlines=None, dry=False, tools=None, db=None, pid=None, search=None, brief=None) -> dict:
+    """brief (optional): {"words": {...}, "promises": {"1": ...}, "pictures": {"1": ...}} written by a person; everything else is found by the program."""
     lg, db = log(), db or DB(at(cfg["database"]))
     slug = re.sub(r"[^\w-]+", "-", title.lower()).strip("-")[:50] or "project"
     pid = pid or db.put("projects", {"title": title, "animal": animal, "location": location, "language": cfg["language"], "status": "running"})
@@ -73,7 +74,14 @@ def run(title: str, script: str, cfg: dict, animal="", location="", background="
                                                                        "views_per_sub", "engagement", "relative", "query", "source", "thumb_path", "features", "style")}})
         (folder / "research.json").write_text(json.dumps({"research": note, "videos": vids}, ensure_ascii=False, indent=1), encoding="utf-8")
         tell("concepts", 0, "choosing five ideas")
-        cons = creative_director.concepts(story, cfg, headlines, note["analysis"].get("patterns"))[:cfg["variations"]]
+        cons = creative_director.concepts(story, cfg, {**(headlines or {}), **{int(k): v for k, v in (brief or {}).get("promises", {}).items()}}, {int(k): v for k, v in (brief or {}).get("pictures", {}).items()})[:cfg["variations"]]
+        seeds = [] if dry else [s for s in (f"{location.split(',')[0]} {animal}".strip(), f"man eating {animal}", title) if s]
+        note["text"] = text_research.study(vids, seeds, hl="hi" if cfg["language"] == "hi" else "en")
+        if cfg["lettering"] == "stack":
+            w = text_research.choose(story, note["text"], cfg["language"], (brief or {}).get("words"))
+            for c in cons:
+                c["words"] = dict(w)
+            note["words"] = w
         tell("pictures", 0, "preparing the pictures")
         errors = []
         try:

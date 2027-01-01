@@ -1,6 +1,7 @@
 """python main.py --title "The Leopard of Rudraprayag" --script input/documentary.md --animal leopard --location "Rudraprayag, India"
 python main.py serve        opens the dashboard at http://127.0.0.1:8000"""
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -28,6 +29,7 @@ def main(argv=None) -> int:
     p.add_argument("--backend", choices=["auto", "frames", "comfyui", "diffusers"])
     p.add_argument("--language", choices=["en", "hi"])
     p.add_argument("--headline", action="append", default=[], metavar="N=TEXT", help="your own headline for idea N")
+    p.add_argument("--brief", help="JSON with your own words, promises and picture ideas (see README)")
     p.add_argument("--config")
     p.add_argument("--dry-run", action="store_true", help="no network, no models: test cards instead of pictures")
     a = p.parse_args(argv)
@@ -35,7 +37,7 @@ def main(argv=None) -> int:
     import pipeline
     try:
         r = pipeline.run(a.title, Path(a.script).read_text(encoding="utf-8"), cfg, a.animal, a.location, Path(a.background).read_text(encoding="utf-8") if a.background else "", a.frames,
-                         {int(k): v.strip() for k, v in (h.split("=", 1) for h in a.headline)}, a.dry_run)
+                         {int(k): v.strip() for k, v in (h.split("=", 1) for h in a.headline)}, a.dry_run, brief=json.loads(Path(a.brief).read_text(encoding="utf-8")) if a.brief else None)
     except (ValueError, RuntimeError, OSError) as e:
         print(f"STOPPED: {e}", file=sys.stderr)
         return 1
