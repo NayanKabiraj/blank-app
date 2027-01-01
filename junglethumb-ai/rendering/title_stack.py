@@ -112,3 +112,26 @@ def shade(pic: Image.Image, side: str, strength: float = .78) -> Image.Image:
         u = x if side == "left" else W - x
         m.putpixel((x, 0), int(255 * strength * max(0, 1 - u / (W * .62)) ** 1.1))
     return Image.composite(Image.new("RGB", (W, H), (3, 6, 5)), pic.convert("RGB"), m.resize((W, H)))
+
+
+def band(words: dict, folder: Path, max_w: int = W - 52, max_h: int = 320) -> Image.Image:
+    """The same letters laid across the top, for pictures whose subjects fill the lower half: small line and English phrase, then the two big words and the brush stroke side by side."""
+    k = 1.0
+    while True:
+        top = [line(words[i], int(z * k), folder, c, f, t) for i, z, c, f, t in (("small", 74, WHITE, "num", 5), ("english", 60, GOLD, "osw", 4)) if words.get(i)]
+        big = [line(words[i], int(250 * k), folder, c, "num" if re.search(r"[^\x00-\x7f]", words[i]) else "cap", 9, True, .16, s) for i, c, s in (("a", YELLOW, 5), ("b", RED, 11)) if words.get(i)]
+        tall = max((p.height for p in big), default=0)
+        rows = [r for r in (top, big + ([brush(words["tagline"], int(60 * k), folder)] if words.get("tagline") else [])) if r]
+        w, h = max(sum(p.width for p in r) + 34 * (len(r) - 1) for r in rows), sum(max(p.height for p in r) for r in rows) + 8 * (len(rows) - 1)
+        if w <= max_w and h <= max_h or k < .5:
+            break
+        k -= .04
+    im, y = Image.new("RGBA", (w + 4, h + 4)), 0
+    for r in rows:
+        x, rh = 0, max(p.height for p in r)
+        for p in r:
+            im.alpha_composite(p, (x, y + (rh - p.height) // 2))
+            x += p.width + 34
+        y += rh + 8
+    im.info["big"] = tall
+    return im
