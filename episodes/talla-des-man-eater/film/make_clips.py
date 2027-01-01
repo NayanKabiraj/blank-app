@@ -183,7 +183,7 @@ L40
 106b | Long evening light, very wide side view: one tigress limps from left to right along a dusty path through a broad empty valley, long shadow beside her. | T
 L41
 107 | Bright moonlight, clearly visible, medium shot beside a small white tent: the hunter stands and drinks tea from a metal mug, a lantern behind him. | E
-169 | Moonlight and lantern glow, close shot: an old Garhwali man holds up a small lantern and looks straight ahead, worried, lips pressed together. | G
+169b | Moonlight and lantern glow, close side profile of exactly one old Indian man with a lined brown face, grey moustache and round black wool cap: he holds up a small lantern and looks into the dark to the right, worried. |
 108 | Bright moonlight, medium shot: eight hill men stand close together beside a white tent and listen in silence, grave faces, one lowers his head. | G
 L42
 109 | Bright moonlight, seen from behind: the back of a man in a khaki shirt and wide-brim hat walks away alone down a silver grassy valley with a rifle. |
