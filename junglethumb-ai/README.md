@@ -74,3 +74,16 @@ Yellow parts are measured in the picture (subject, contrast, composition, size o
 ## Tests
 
 `python -m pytest -q tests` uses stand-ins for YouTube, the models and ComfyUI, so it proves the logic, not the quality of a picture model.
+
+## Your own words and picture ideas
+
+`--brief brief.json` takes words and pictures written by a person (all keys optional; the numbers are the five ideas):
+
+```json
+{"words": {"small": "...", "a": "125 मौतें", "b": "8 साल", "english": "LEOPARD OF RUDRAPRAYAG", "chip": "1925"},
+ "words_for": {"3": {"a": "आदमख़ोर", "b": "पीछे था"}},
+ "promises": {"1": "text on the red brush stroke"},
+ "pictures": {"3": "what the picture shows, in English"}}
+```
+
+Without a brief the program takes the words from the script and from `research/text_research.py`: which hooks (number, place, man-eater, name) the videos that ran ahead use, and what people type into YouTube's search.

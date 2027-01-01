@@ -1,7 +1,43 @@
-{"words": {"small": "रुद्रप्रयाग का आदमख़ोर", "a": "125 मौतें", "b": "8 साल", "english": "LEOPARD OF RUDRAPRAYAG", "chip": "जिम कॉर्बेट | गढ़वाल 1925"},
- "promises": {"1": "तेंदुआ या कुछ और?", "2": "पुल पर सात गोलियाँ", "3": "वह पीछे चल रहा था", "4": "बंद दरवाज़े भी बेकार", "5": "दरवाज़े पर पंजे"},
- "pictures": {"1": "a huge old leopard staring out of total darkness, half of its scarred face lit by warm lantern light, pale yellow eyes, black background, close portrait on the right side",
+{
+ "words": {
+  "small": "रुद्रप्रयाग का आदमख़ोर",
+  "a": "125 मौतें",
+  "b": "8 साल",
+  "english": "LEOPARD OF RUDRAPRAYAG",
+  "chip": "जिम कॉर्बेट | गढ़वाल 1925"
+ },
+ "promises": {
+  "1": "तेंदुआ या कुछ और?",
+  "2": "रुद्रप्रयाग का पुल, 1921",
+  "3": "वह पीछे चल रहा था",
+  "4": "बंद दरवाज़े भी बेकार",
+  "5": "40 बकरियाँ, 1 लड़का"
+ },
+ "pictures": {
+  "1": "a huge old leopard staring out of total darkness, half of its scarred face lit by warm lantern light, pale yellow eyes, black background, close portrait on the right side",
   "2": "a leopard walking across a narrow rope suspension bridge high above a misty Himalayan gorge at night, huge full moon behind it, side view",
   "3": "back view of a 1920s British hunter with wide brim hat and old rifle holding a lantern on a dark forest path, a leopard with glowing eyes standing in front of him in the fog",
   "4": "a leopard looking through a half open old wooden door of a stone Himalayan house at night, moonlight behind it, dark room, glowing eyes",
-  "5": "an old wooden door of a stone mountain house with deep claw scratches across the boards, door half open, black inside, one burning lantern on the doorstep, blue night"}}
+  "5": "an old wooden door of a stone mountain house with deep claw scratches across the boards, door half open, black inside, one burning lantern on the doorstep, blue night"
+ },
+ "words_for": {
+  "2": {
+   "a": "7 गोलियाँ",
+   "b": "फिर भी ज़िंदा"
+  },
+  "3": {
+   "small": "रुद्रप्रयाग का तेंदुआ",
+   "a": "आदमख़ोर",
+   "b": "पीछे था"
+  },
+  "4": {
+   "small": "रुद्रप्रयाग का",
+   "a": "आदमख़ोर",
+   "b": "तेंदुआ"
+  },
+  "5": {
+   "a": "आदमख़ोर",
+   "b": "अंदर था"
+  }
+ }
+}

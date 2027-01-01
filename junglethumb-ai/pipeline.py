@@ -80,7 +80,7 @@ def run(title: str, script: str, cfg: dict, animal="", location="", background="
         if cfg["lettering"] == "stack":
             w = text_research.choose(story, note["text"], cfg["language"], (brief or {}).get("words"))
             for c in cons:
-                c["words"] = dict(w)
+                c["words"] = {**w, **(brief or {}).get("words_for", {}).get(str(c["concept"]), {})}
             note["words"] = w
         tell("pictures", 0, "preparing the pictures")
         errors = []
