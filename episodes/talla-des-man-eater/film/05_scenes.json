@@ -831,7 +831,7 @@
    "shots": [
     {
      "clip": "TallaF_062",
-     "in": 0,
+     "in": 0.9,
      "duration_s": 3.417
     },
     {
@@ -1312,17 +1312,17 @@
     {
      "clip": "TallaF_114",
      "in": 0,
-     "duration_s": 4.29
+     "duration_s": 4.735
     },
     {
      "clip": "TallaF_115b",
-     "in": 3.6,
-     "duration_s": 4.29
+     "in": 4.6,
+     "duration_s": 3.4
     },
     {
      "clip": "TallaF_116c",
      "in": 0,
-     "duration_s": 4.29
+     "duration_s": 4.735
     }
    ]
   },
