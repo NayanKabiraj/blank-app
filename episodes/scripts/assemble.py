@@ -93,6 +93,21 @@ def looped(m, n, x=4 * SR):
     return out[:n].astype(np.float32)
 
 
+def score(F, starts, n, tmp):
+    """A film score of cues: F["score"] = [{"scene", "at" (s into it), "file", "from" (s into the track), "db", "fade" (s, crossfade with the cue before)}]. Each cue is levelled over the part that is heard."""
+    out, C = np.zeros((n, 2), np.float32), F["score"]
+    T = [max(0, int((starts[c["scene"]] + c.get("at", 0)) * SR)) for c in C] + [n]
+    for k, c in enumerate(C):
+        nxt = C[k + 1].get("fade", 2.5) if k + 1 < len(C) else 0
+        a, b = T[k], min(n, T[k + 1] + int(nxt * SR)); x = pcm(Path(F.get("score_dir", ROOT)) / c["file"], tmp, c.get("from", 0))
+        x = looped(x, b - a) if len(x) < b - a else x[:b - a].copy(); x *= 10 ** (c.get("db", -20) / 20) / rms(x)
+        i, o = int(c.get("fade", 2.5) * SR), int(nxt * SR)
+        if k and i: x[:i] *= np.sin(np.linspace(0, np.pi / 2, i))[:, None]
+        if o: x[-o:] *= np.cos(np.linspace(0, np.pi / 2, o))[:, None]
+        out[a:b] += x
+    return out
+
+
 def rms(x):
     return float(np.sqrt((x ** 2).mean()) + 1e-9)
 
@@ -114,7 +129,7 @@ def main(scenes, clips, voice, out):
         if sc.get("voice_s"):
             a = int((t0 + sc["lead_s"]) * SR); x = V[int(sc.get("voice_from", pos) * SR):int((sc.get("voice_from", pos) + sc["voice_s"]) * SR)]; pos = sc.get("voice_from", pos) + sc["voice_s"]
             k = 240; x = x.copy(); x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]
-            vo[a:a + len(x)] += x[:N - a]; spans.append((a / SR, a / SR + sc["voice_s"])); env[max(0, a - SR // 4):a + len(x)] = 10 ** (-12 / 20)
+            vo[a:a + len(x)] += x[:N - a]; spans.append((a / SR, a / SR + sc["voice_s"])); env[max(0, a - SR // 4):a + len(x)] = 10 ** (-F.get("duck_db", 12) / 20)
         if sc.get("music_off_from") is not None:
             env[int((t0 + sc["music_off_from"]) * SR):int((t0 + sum(s["duration_s"] for s in sc["shots"])) * SR)] = 0
     for s, *_ in jobs if F.get("clip_sound") else []:        # muted unless the film asks for it (owner, 31 Dec 2026: only narration and music)
@@ -124,8 +139,11 @@ def main(scenes, clips, voice, out):
         x = np.clip(x * min(10 ** (-27 / 20) / rms(x), 8), -.25, .25); k = SR * 3 // 10     # the sound of neighbouring shots overlaps, so the bed never cuts out
         x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]; am[a:a + len(x)] += x
     k = SR // 2; env = np.convolve(np.pad(env, (k // 2, k // 2), "edge"), np.ones(k) / k, "valid")[:N] if N < 1e5 else _smooth(env, k)
-    M = pcm(ROOT / F["music"]["file"], tmp, 0, t); M = looped(M, N)
-    mu = M * (10 ** (F["music"]["db"] / 20) / rms(M)) * env[:, None]; mu[-SR * 2:] *= np.linspace(1, 0, SR * 2)[:, None]
+    if F.get("score"):
+        M = score(F, {sc["scene_id"]: x for sc, x in marks}, N, tmp)
+    else:
+        M = looped(pcm(ROOT / F["music"]["file"], tmp, 0, t), N); M = M * 10 ** (F["music"]["db"] / 20) / rms(M)
+    mu = M * env[:, None]; mu[-SR * 2:] *= np.linspace(1, 0, SR * 2)[:, None]
     mix = np.clip(vo + am + mu, -1, 1)
     with wave.open(str(tmp / "m.wav"), "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
