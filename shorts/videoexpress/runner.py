@@ -1202,17 +1202,19 @@ def tts_run(job: dict, storage_state: str, headless: bool = True) -> Path:
                     page.locator(close).first.click(timeout=1500)
                 except Exception:  # noqa: BLE001
                     pass
-            for label in ("Import Media", "Text to Speech"):
-                loc = page.locator(f"xpath=//*[contains(normalize-space(text()),'{label}')]").locator("visible=true").first
-                try:
-                    loc.click(timeout=8000)
-                except Exception as e:  # noqa: BLE001
-                    log.error("TTS click %s: %s", label, str(e)[:160])
-                    bb = loc.bounding_box()
-                    if bb:
-                        page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] / 2)
-                page.wait_for_timeout(2500)
-                r.shot("tts_" + label.replace(" ", "_"))
+            CARD = """() => { const side = [...document.querySelectorAll('a')].find(a => /Import Media/.test(a.innerText)); const c = [...document.querySelectorAll('body *')].filter(e => e.offsetParent !== null && !side.contains(e) && e.children.length === 0 && (e.innerText || '').trim() === 'Text to Speech').map(e => { const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2, r.width]; }).filter(r => r[2] > 0); return c[0] || null; }"""
+            for attempt in range(4):                               # the sidebar button toggles the panel: click it only while the panel's own card is not there
+                spot = page.evaluate(CARD)
+                if spot:
+                    page.mouse.click(spot[0], spot[1])
+                    page.wait_for_timeout(3000)
+                    if page.locator("textarea[placeholder*='Enter text']").locator("visible=true").count():
+                        break
+                bb = page.locator("a:has-text('Import Media')").first.bounding_box()
+                if not page.evaluate(CARD) and bb:
+                    page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + 20)
+                    page.wait_for_timeout(3000)
+                r.shot(f"tts_open_{attempt}")
             box = page.locator("textarea[placeholder*='Enter text']").locator("visible=true").first
             if not box.count():
                 r.dump("tts_panel_missing")
