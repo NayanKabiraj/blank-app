@@ -39,3 +39,14 @@ def test_hindi_script_and_headlines(cfg):
 
 def test_own_headline_wins(script, cfg):
     assert concepts(extract("x", script, "leopard"), cfg, {1: "MY WORDS"})[0]["headline"] == "MY WORDS"
+
+
+def test_headline_follows_the_picture():
+    import numpy as np
+    from intelligence.variation_manager import fitting
+
+    class C:
+        def choose(self, v, w):
+            return np.array([.9 if "bridge" in x else .01 if "roof" in x else .09 for x in w])
+    c = {"animal": "leopard", "headlines": [("ROOF", "an animal on a roof"), ("BRIDGE", "an animal on a bridge"), ("HUNTER", "a big cat outside")]}
+    assert fitting(c, None, C(), set()) == "BRIDGE" and fitting(c, None, C(), {"BRIDGE"}) == "HUNTER"

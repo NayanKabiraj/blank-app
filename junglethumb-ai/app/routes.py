@@ -36,9 +36,14 @@ def work(pid, title, script, animal, location, background, frames, language, bac
 
 @router.get("/options")
 def options():
-    from generation.model_manager import hardware
     c = settings.load()
-    return {"animals": list(ANIMALS), "weights": c["scoring"], "hardware": hardware(), "language": c["language"]}
+    return {"animals": list(ANIMALS), "weights": c["scoring"], "language": c["language"]}
+
+
+@router.get("/hardware")
+def hardware():
+    from generation.model_manager import hardware as h       # slow the first time: it loads torch
+    return h()
 
 
 @router.post("/projects")

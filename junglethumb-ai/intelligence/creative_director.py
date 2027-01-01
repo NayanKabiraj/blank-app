@@ -47,7 +47,7 @@ def concepts(story: dict, cfg: dict, given: dict | None = None, patterns: dict |
                 note, fact = "the script names no trace, so the empty place itself is shown", (ev["scale"] or [story["visual"]])[0]
             what = fact if re.search(r"[a-z]{4}", fact) else "tracks of a big cat in soft earth on a forest path"
         h = [(given[i], "")] if given.get(i) else headlines(story, i, cfg["language"])
-        out.append({"concept": i, "name": name, "camera": camera, "light": light, "size": size, "where": where, "colour": colour, "what": what, "fact": fact, "note": note, "headlines": h,
+        out.append({"concept": i, "animal": a, "name": name, "camera": camera, "light": light, "size": size, "where": where, "colour": colour, "what": what, "fact": fact, "note": note, "headlines": h,
                     "prompt": picture_prompt(what, camera, light, place), "negative": NEGATIVE + (", person, people" if i in (1, 2, 4, 5) else "") + (", animal" if i == 5 else "")})
     used = set()                                             # five different headlines
     for c in out:

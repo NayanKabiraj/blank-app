@@ -54,6 +54,7 @@ if(p.videos.length)h+=`<h2>Thumbnails of others</h2><div class="others">${p.vide
 $('#view').innerHTML=h;list();if(busy)timer=setTimeout(()=>open==id&&show(id),2000)}
 $('#list').onclick=e=>{const b=e.target.closest('[data-id]');if(b)show(+b.dataset.id)};
 $('#f').onsubmit=async e=>{e.preventDefault();$('#msg').textContent='';const r=await fetch('/api/projects',{method:'POST',body:new FormData(e.target)}),j=await r.json();if(!r.ok){$('#msg').textContent=typeof j.detail=='string'?j.detail:'Please fill in the title.';return}show(j.id)};
-J('/api/options').then(o=>{W=o.weights;$('#animal').innerHTML+=o.animals.map(a=>`<option>${a}</option>`).join('');$('#language').value=o.language;const h=o.hardware;$('#hw').textContent+=` This computer: ${h.gpu?h.gpu+', '+h.vram_gb+' GB':'no graphics card, '+h.cpu_cores+' processor cores'}.`});list();
+J('/api/options').then(o=>{W=o.weights;$('#animal').innerHTML+=o.animals.map(a=>`<option>${a}</option>`).join('');$('#language').value=o.language;list()});
+J('/api/hardware').then(h=>$('#hw').textContent+=` This computer: ${h.gpu?h.gpu+', '+h.vram_gb+' GB':'no graphics card, '+h.cpu_cores+' processor cores'}.`);
 </script>
 </html>

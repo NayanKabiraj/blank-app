@@ -17,11 +17,12 @@ FIX = {"no animal": "the whole animal clearly visible", "looks like": "exactly t
 
 def fitting(c: dict, vec, clip, used: set) -> str:
     """The headline that says what this picture shows, among those the script supports and no other thumbnail has."""
-    free = [h for h in c["headlines"] if h[0] not in used] or c["headlines"]
-    if len(free) == 1:
-        return free[0][0]
-    p = clip.choose(vec, [f"a painting of {s}" for _, s in free])
-    return free[int(p.argmax())][0]
+    p = clip.choose(vec, [f"a painting of {s}" for _, s in c["headlines"]])
+    order = [int(i) for i in p.argsort()[::-1]]
+    free = [i for i in order if c["headlines"][i][0] not in used] or order
+    plain = [i for i in free if c["headlines"][i][1].startswith(("a big cat", "a dangerous", f"a {c.get('animal', '')} in a", "a leopard", "a tiger"))]
+    i = free[0] if p[free[0]] > .15 * p.max() or not plain else plain[0]      # when the right words are taken, neutral words are better than wrong ones ("on the roof" over a bridge)
+    return c["headlines"][i][0]
 
 
 def improve(c: dict, problems: list[str]) -> None:

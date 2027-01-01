@@ -18,6 +18,7 @@ RULES = [
     (r"on the (slate |stone )?roof|छत पर", "ON THE ROOF", "छत पर कौन", "2 4 1", "an animal on a roof"),
     (r"crowd|पाँच सौ लोग", "STRAIGHT THROUGH THEM", "सबके बीच से", "3", "an animal between crowds of people"),
     (r"storm|तूफ़ान", "THE STORM NIGHT", "तूफ़ान की रात", "2 3", "rain and storm at night"),
+    (r"night|रात", "THE NIGHT HUNTER", "रात का शिकारी", "1 2 4", "a big cat outside"),
     (r"night|रात", "EYES IN THE DARK", "अँधेरे में आँखें", "4 1", "the glowing eyes of an animal in the dark"),
 ]
 
