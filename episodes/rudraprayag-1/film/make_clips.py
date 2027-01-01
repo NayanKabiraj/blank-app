@@ -49,7 +49,7 @@ L05
 012b | Early morning, medium side shot: one leopard lies flat on a high rock ledge in the foreground, seen from behind, and looks down at a small village of stone houses with smoking roofs far below. | L
 L06
 013 | Red sunset, wide shot: hill men and women with bundles of grass hurry down a steep path towards a village, looking back over their shoulders, long shadows. |
-014 | Dusk, medium shot: a hill woman in a dark shawl pulls a boy in a long brown wool coat in through a small carved wooden door and shuts it. |
+014b | Dusk, medium side shot at a house wall: a hill woman in a long dark shawl stands in a small carved wooden doorway, pulls one boy in a long brown wool coat in by the hand and shuts the door behind them. |
 015 | Night, wide shot of a low open grass-roofed shelter beside a mountain road: about twenty Indian pilgrims in thick shawls sit huddled close together in the light of one small lamp, wide awake. |
 L07
 016 | Night, wide shot of a narrow stone lane in moonlight: one leopard walks along the closed doors of stone houses, stops at one door and lowers its head to it. | L | drain
@@ -60,17 +60,17 @@ L08
 020b | Night, medium side shot inside a dark room: one single hill man with a black beard kneels alone on the floor and sweeps glowing red embers together with his hand, an empty rumpled blanket lies beside him. | | drain
 L09
 021 | Night, wide shot from inside a black room towards the open door: in the bright doorway stands the dark outline of one leopard against a huge low moon, its head turned back into the room. | L | ink
-022 | Night, wide shot of a moonlit village lane: one leopard slips away around the corner of a stone house, a door standing open behind it, a blanket lying on the stone step. | L | ink
+022b | Night, dark blue picture, moonlight, medium wide shot at the corner of a stone house: one leopard walks away from the viewer down a narrow stone lane, an open door and a dropped blanket beside it. | L | ink
 L10
 023 | Morning light, medium shot on a stone terrace: a bearded hill man in a wool coat sits on a low wall and speaks with his eyes on the ground, the hunter sits beside him and listens. | H
-024 | Night, wide shot inside a dark room: a bearded hill man pushes a wooden door shut with his whole body and leans against it, moonlight through the cracks. |
+024b | Night, medium side shot inside a dark room: one single hill man with a black beard leans his whole back against a shut wooden door, breathing hard, thin moonlight through the cracks between the boards. |
 L11
-025 | Dusk, wide shot: a hill boy of fourteen in a long brown wool coat drives a big flock of goats up a village lane towards a low dark stable door. |
-026 | Evening lamplight, wide shot inside a low stone stable: a hill boy of fourteen in a long brown wool coat rolls a round stone against the closed wooden door, goats standing close together around him. |
+025b | Dusk, medium wide shot in a stone village lane: one single boy of fourteen in a long brown wool coat walks behind a flock of white and brown goats and drives them with a stick into a low dark doorway. |
+026b | Evening lamplight, medium wide shot inside a low stone stable full of white and brown goats: one single boy of fourteen in a long brown wool coat pushes a round stone with both hands against the shut wooden door. |
 147 | Deep night, dark picture, wide shot inside a low stone stable: a hill boy of fourteen in a long brown wool coat sleeps on straw in a corner behind a low fence of sticks, goats resting around him, moonlight through a crack in the door. |
 L12
-027 | Night, wide shot outside: one leopard stands on its hind legs against an old wooden stable door and drags its claws down the boards. | L | ink
-028 | Early morning, medium shot: an old wooden door stands half open, long deep claw marks in the grey boards, an overturned stone on the ground. |
+027b | Night, dark blue picture, moonlight, medium side shot at a stone wall: one leopard stands upright on its hind legs against a closed old wooden door and drags its front claws down the boards. | L | ink
+028b | Early morning light, close medium shot of an old grey wooden stable door in a stone wall: it stands half open, four long deep claw scratches run down the boards, straw lies on the threshold. |
 029 | Sunrise, wide shot: a flock of white and brown goats walks unharmed out of an open stable door into an empty village lane. |
 L13
 030 | Morning sun, wide shot beside a mountain road: an old bearded trader in a grey cloak and the hunter sit on two rocks facing each other, a big flock of sheep resting behind a thorn fence. | R H
@@ -85,8 +85,8 @@ L15
 037 | Night, moonlight, medium side shot on top of a stone tower: a young British officer in a khaki coat leans on the parapet with his rifle, tired, looking down at the empty bridge. |
 L16
 038 | Moonlit night, high wide shot from above: one leopard walks out of a stone archway onto the planks of a long suspension bridge. | L
-039 | Night, wide side shot: a bright muzzle flash from the top of a stone bridge tower, one leopard bounds in long leaps across the suspension bridge. | L
-040 | Grey morning, wide shot: a dozen hill men and two British officers in khaki stand on a suspension bridge and look down at the planks, white river far below. |
+039b | Night, dark blue picture, side view at the level of the deck: one leopard runs at full speed across the wooden planks of a suspension bridge, its paws on the planks, small sparks and splinters fly up behind it, a muzzle flash from a stone tower behind. | L
+040b | Grey morning, medium wide shot on a wooden suspension bridge: five hill men kneel and bend over the planks and look at something on the wood, one points along the bridge, white river far below. |
 L17
 041 | Night, low side shot: one leopard limps up a rocky slope above a river and stops to lick its left hind paw. | L
 042 | Morning, side light, close view straight down: one big round leopard paw print in soft grey dust, a thin line across the pad. |
