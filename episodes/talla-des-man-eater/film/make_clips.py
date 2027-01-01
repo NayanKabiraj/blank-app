@@ -159,7 +159,7 @@ L34
 090 | Cool early morning, close shot: behind a big grey rock one tigress lying on dead leaves snaps her head up, ears forward. | T
 091b | Cool early morning, view over the shoulder of a man in a khaki shirt and wide-brim hat, seen from behind, kneeling behind a big grey rock: his hand presses into a round hollow of flattened dead leaves. |
 L35
-092b | Morning, low view straight up into the crown of a big oak: exactly one Indian hill man in a brown wool coat and round black cap stands on a high branch, holds the trunk with one arm and points far away with the other. |
+092c | Morning, medium side view: an Indian hill man in a brown wool coat and round black cap sits astride a thick oak branch high above a valley, one arm around the trunk, and shades his eyes with the other hand, searching the slope below. |
 093b | Green shade, seen from behind: the back of a man in a khaki shirt and wide-brim hat, rifle held low, pushes slowly forward through a dense thicket of thin bamboo stems that close behind him. |
 094 | Green shade: one tigress slips through knee-high ferns between tree trunks, low and silent, looking back over her shoulder. | T
 L36
@@ -195,7 +195,7 @@ L43
 L44
 114 | Bright moonlight, clearly visible: one tigress lies on short grass in an open glade, head raised, looking up at a tree. | T
 115b | Blue moonlight, wide shot from far behind: the dark back of a man in a wide-brim hat sitting against a tree on the left; a hundred metres away on the silver grass one tigress lies with raised head, small in the distance. | T
-116b | Blue moonlight, close side profile: the hunter in the black shadow of a trunk slowly raises his rifle towards the right, holds it a moment, then lowers it again. | E
+116c | Blue moonlight, view from behind over the shoulder of a man in a khaki shirt and wide-brim hat sitting in the black shadow of a tree: he lifts an old wooden rifle slowly to his shoulder, then lowers it, the silver glade beyond. |
 L45
 117 | Bright moonlight, side tracking shot: the hunter slips bent from one oak trunk to the next, rifle in hand. | E
 118 | Bright moonlight, seen from behind: one tigress limps slowly across an open glade to the edge of a ravine. | T
@@ -205,7 +205,7 @@ L46
 121 | Moonlight, dizzy slowly turning camera: looking up at black oak crowns and the bright moon spinning. |
 122b | Blue moonlight, medium low view up into a young oak: a man in a khaki shirt sits in the fork between branches several metres above the ground, arms crossed over a branch, his head sunk on his arms, leaves moving around him. |
 L47
-123b | Soft moonlight among oak leaves, close side profile: a fair-skinned man of fifty-three with greying brown hair, no hat, sleeps with his cheek resting on his crossed arms on a branch, eyes closed, face calm. |
+123c | Soft blue moonlight among oak leaves, close side profile: a greying man in a buttoned khaki shirt with long sleeves and a wool scarf sleeps in the fork of a tree, cheek resting on his folded sleeves, eyes closed, face calm. |
 124 | Moonlight and silver mist, very wide slow shot: a silent mountain valley under the moon, oak woods, nothing moves. |
 125 | Moonlight, side view: one tigress walks slowly through mist between tree trunks and disappears. | T
 L48
@@ -241,7 +241,7 @@ L55
 147 | View uphill under dark clouds: a big crowd of hill men and boys on a grassy saddle waves with both arms and points forward. |
 148b | Dramatic side view of a steep crumbling earth bank above a deep dark ravine: a man in a khaki shirt and wide-brim hat hangs with one arm hooked around a thin bending rhododendron tree with red flowers, his body dangling over the drop, boots kicking at the earth, soil falling. |
 L56
-149b | Dim green light, seen from behind: the back of a man in a khaki shirt and wide-brim hat, rifle raised, takes one slow step after another along a narrow path into a wall of waist-high brown bracken fern. |
+149c | Dim green light, wide full side view: a man in a khaki shirt and wide-brim hat walks bent and very slowly from left to right along a narrow path, rifle pointed ahead, into waist-high brown bracken fern that closes around him. |
 150 | Dim green light, close shot of waist-high bracken: the fronds tremble, and between them two cold amber eyes of one tigress open. | T
 151b | Dim green light, close full profile from the side: the hunter stands frozen in waist-high ferns, rifle at his shoulder pointing to the right, one drop of sweat on his temple, not blinking. | H
 L57
@@ -251,7 +251,7 @@ L57
 L58
 155 | Warm moonlight, medium side view: one young tigress faces one porcupine with long raised black and white quills on a forest path, she strikes with a front paw. | T
 171 | Grey morning forest: one tigress limps on a front leg and stops, while a large deer with antlers runs away from her far between the trees. | T
-156b | Warm lantern light at night before a white tent, close shot from the side: a fair-skinned man of fifty-three with greying brown hair bends over his open hand, on which lies one single long thin needle banded black and white, and turns it slowly in the light. |
+156 | Warm lantern light in front of a tent at night: the hunter sits and turns one long black and white porcupine quill between his fingers, thoughtful. | H
 L59
 157 | Soft golden morning mist: one adult tigress lies on a flat rock and licks one tiny tiger cub while a second tiny cub leans against her. |
 158 | Grey evening light, medium shot: a hill woman in a grey shawl stands in an open doorway of a stone house with an oil lamp and looks into the distance, waiting. |
