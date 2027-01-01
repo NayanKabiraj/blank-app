@@ -4,7 +4,7 @@ import json, re, sys
 from pathlib import Path
 D = Path(__file__).parent; PRE = "Rudra1F_"
 ST = "Cinematic painted concept art for a serious historical thriller for adults: semi-realistic digital oil painting in motion, visible brush strokes, dramatic lighting, deep shadows, muted earthy colours, epic wide-screen composition, tense and grave mood."
-OUTSIDE = "Setting: steep high mountains of Garhwal in the Himalayas, India, 1925, pines and oaks, narrow terraced fields, deep river gorges."
+OUTSIDE = "Setting: the Garhwal Himalayas in India, 1925."
 HALL = "Setting: inside a warm wooden theatre bar in a hill town, 1925."
 INSIDE = "Setting: inside an old stone mountain house with plaster walls and a low wooden ceiling, 1925."
 EN = "Realistic adult human anatomy, normal head size, small natural eyes, weathered serious faces, eyes on what they are doing, nobody looks at the viewer. Not a cartoon, not a children's film, no big eyes, no exaggerated features, no comic expression, no photograph. No text, no border, no blood, no gore."
@@ -30,14 +30,14 @@ GUN = "His gun is a plain antique wooden rifle of the year 1900, a smooth empty 
 FAR = " The camera stays far away and does not move, the whole body is small in the picture."
 SHOTS = """
 L01
-001 | Night, clearly visible in cold moonlight, wide shot: one leopard walks slowly across a long narrow suspension bridge high above a foaming white river, two stone towers, black mountains. | L
+001b | Night, cold moonlight, very wide side view: a long narrow suspension bridge hangs high above a foaming white river between black cliffs, and one leopard, small against the huge bridge, walks slowly across its planks. | L
 002 | Dusk, wide high shot: a small mountain village of stone houses, one after another the lamps go out and the doors close, a dark ridge above it. |
 003 | Night, moonlight, wide shot: one leopard stands on the slate roof of a stone house, its dark outline against a huge pale moon, tail swaying slowly. | L
 L02
-004 | Stormy night lit by lightning, clearly visible, wide side view: a man in a khaki coat and wide-brim hat sits on top of a big round straw stack built in a low bare walnut tree, rain pours down, and on the ground right underneath the stack one leopard crouches in the dry loose straw. @@ | L
+004b | Black night in a storm, dark blue picture, rain pours down in streaks and lightning flashes: a round straw stack in a low bare tree, a man in a khaki coat and wide-brim hat sits hunched on top, and on the ground close under him one leopard crouches in the dry loose straw. @@ | L
 005 | Stormy night, blue light, medium side shot: the hunter sits waist-deep in wet straw high on a straw stack, soaked by rain, a rifle across his knees, looking down. | H
 L03
-006 | Night, low side shot under a straw stack: one leopard lies in dry yellow straw, half in shadow, lifts its head and listens, rain falling behind it like a curtain. | L
+006b | Night, dark picture, low side shot from inside the hollow space under a straw stack: one leopard lies in dry yellow straw, half in black shadow, lifts its head and listens, rain falls like a curtain behind it. | L
 T
 007 | Epic high view at blue dawn, slow forward glide over a deep gorge where two mountain rivers meet, one green and one grey, mist between the cliffs, tiny houses on the slope. |
 L04
@@ -46,7 +46,7 @@ L04
 010 | Evening, wide shot: thin smoke rises from small fires on the stony bank of a wide grey river between dark mountains, seen from far above. |
 L05
 011 | Foggy dusk, wide shot: one leopard steps out of dark bushes at the foot of a high cliff, sniffs the air and walks into the mist. | L
-012 | Sunny morning, wide shot: a mountain village wakes, smoke from the roofs, hill women carry water pots up a path; high above on a rock one leopard lies and watches them. | L
+012b | Early morning, medium side shot: one leopard lies flat on a high rock ledge in the foreground, seen from behind, and looks down at a small village of stone houses with smoking roofs far below. | L
 L06
 013 | Red sunset, wide shot: hill men and women with bundles of grass hurry down a steep path towards a village, looking back over their shoulders, long shadows. |
 014 | Dusk, medium shot: a hill woman in a dark shawl pulls a boy in a long brown wool coat in through a small carved wooden door and shuts it. |
@@ -55,9 +55,9 @@ L07
 016 | Night, wide shot of a narrow stone lane in moonlight: one leopard walks along the closed doors of stone houses, stops at one door and lowers its head to it. | L | drain
 017 | Night, wide shot inside a dark room: two bearded hill men wrapped in blankets sit side by side on the floor against the wall, a tall brass hookah pipe between them, red glow of charcoal on their faces. | | drain
 L08
-018 | Night, medium side shot inside a dark room: a hill man in a blanket holds out the mouthpiece of a hookah to the friend beside him, smoke curling in the red glow. | | drain
-019 | Night, low wide shot inside a dark room: a tall brass hookah pipe tips over on the floor and glowing red charcoal scatters over the boards. | | drain
-020 | Night, medium shot inside a dark room: one bearded hill man in a blanket bends forward and sweeps glowing embers together on the floor with his hand, the place beside him is empty. | | drain
+018b | Night, medium side shot inside a dark room: two bearded hill men sit close side by side on the floor under blankets, one passes the long hose of a brass hookah to the other, smoke curls in the red glow of charcoal. | | drain
+019b | Night, low side shot inside a dark room: a brass hookah pipe lies overturned on the wooden floor, glowing red charcoal has rolled out over the boards, smoke rises. | | drain
+020b | Night, medium side shot inside a dark room: one single hill man with a black beard kneels alone on the floor and sweeps glowing red embers together with his hand, an empty rumpled blanket lies beside him. | | drain
 L09
 021 | Night, wide shot from inside a black room towards the open door: in the bright doorway stands the dark outline of one leopard against a huge low moon, its head turned back into the room. | L | ink
 022 | Night, wide shot of a moonlit village lane: one leopard slips away around the corner of a stone house, a door standing open behind it, a blanket lying on the stone step. | L | ink
@@ -248,7 +248,7 @@ def build():
         i, pic, who, *fx = [x.strip() for x in r.split("|")]; who = who.split(); lines[cur].append(i)
         dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"\bhill m[ae]n|villager|crowd", pic) and "G" not in who else []
         gun = [GUN] if "rifle" in pic else []
-        out.append({"name": PRE + i, "prompt": " ".join([ST, HALL if "1920s" in pic else INSIDE if re.search(r"\binside an?\b|bungalow room", pic) else OUTSIDE, pic, *(["The houses are old Garhwali mountain houses of whitewashed stone with grey slate roofs and small carved wooden doors."] if re.search(r"stone houses?\b|village of", pic) else []), *dress, *(C[w] for w in who), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("L")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
+        out.append({"name": PRE + i, "prompt": " ".join([ST, pic, HALL if "1920s" in pic else INSIDE if re.search(r"\binside an?\b|bungalow room", pic) else OUTSIDE, *(["The houses are old Garhwali mountain houses of whitewashed stone with grey slate roofs and small carved wooden doors."] if re.search(r"stone houses?\b|village of", pic) else []), *dress, *(C[w] for w in who), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("L")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
     return out, lines
 
 
