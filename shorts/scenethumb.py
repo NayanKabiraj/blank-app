@@ -77,28 +77,28 @@ def small(path) -> list:
     return list(Image.open(path).convert("RGB").resize((16, 9), Image.BOX).tobytes())
 
 
-def like(a: list, b: list) -> float:
+def like(a: list, b: list, cols: int = 16) -> float:
     """1 = the same picture, 0 = nothing in common: where things stand on a 16x9 grid. Each row loses its own mean first, because every landscape is light above and dark below."""
     def flat(s: list) -> list:
-        o = list(s)
-        for r in range(27):                                  # 9 rows x 3 colours
-            i = range(r // 3 * 48 + r % 3, r // 3 * 48 + 48, 3)
-            m = sum(s[k] for k in i) / 16
-            for k in i:
-                o[k] = s[k] - m
+        o = []
+        for r in range(27):                                  # 9 rows x 3 colours, the first cols columns
+            v = [s[k] for k in range(r // 3 * 48 + r % 3, r // 3 * 48 + cols * 3, 3)]
+            m = sum(v) / cols
+            o += [x - m for x in v]
         return o
     a, b = flat(a), flat(b)
     return sum(x * y for x, y in zip(a, b)) / ((sum(x * x for x in a) * sum(y * y for y in b)) ** .5 or 1)
 
 
-def check(path: str, name: str = "", concept: str = "") -> float:
+def check(path: str, name: str = "", concept: str = "", kind: str = "") -> float:
+    """kind "hero": made by junglethumb-ai/rendering/hero_poster.py. Its words and dark right side stand in the same place by the owner's wish, so two of them are compared by the picture half (9 columns)."""
     rec = json.loads(REC.read_text()) if REC.exists() else []
     s = small(path)
-    near = sorted(((round(like(s, r["small"]), 2), r["name"]) for r in rec if r["name"] != name), reverse=True)[:3]
+    near = sorted(((round(like(s, r["small"], 9 if kind == "hero" and r.get("kind") == "hero" else 16), 2), r["name"]) for r in rec if r["name"] != name), reverse=True)[:3]
     top = near[0][0] if near else 0
     print("closest:", near, "-> DIFFERENT" if top < LIKE else "-> TOO ALIKE, choose another picture idea")
     if name and top < LIKE:
-        rec = [r for r in rec if r["name"] != name] + [{"name": name, "concept": concept, "small": s}]
+        rec = [r for r in rec if r["name"] != name] + [{"name": name, "concept": concept, **({"kind": kind} if kind else {}), "small": s}]
         REC.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rec) + "\n]\n")
     return top
 
