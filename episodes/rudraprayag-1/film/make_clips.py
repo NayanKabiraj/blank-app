@@ -89,7 +89,7 @@ L16
 040b | Grey morning, medium wide shot on a wooden suspension bridge: five hill men kneel and bend over the planks and look at something on the wood, one points along the bridge, white river far below. |
 L17
 041 | Night, low side shot: one leopard limps up a rocky slope above a river and stops to lick its left hind paw. | L
-042b | Morning side light, close view straight down on a dusty footpath: one natural leopard paw print the size of a man's palm pressed into soft grey dust, a dry leaf and small pebbles beside it. |
+042c | The ground fills the whole picture, seen straight from above in low morning light: soft grey dust with one clear leopard track, four round toe marks above one broad pad mark, tiny pebbles and a dry leaf, dust drifts across in the wind. |
 L18
 043 | Day, wide shot: hill men pile thorn bushes and heavy rocks over the dark mouth of a cave in a cliff. |
 044 | Bright day, high wide shot: a crowd of hundreds of hill men fills a rocky slope before a blocked cave mouth, all looking at it. |
@@ -149,27 +149,27 @@ L33
 L34
 079 | Late afternoon, wide shot: a man in a khaki shirt and wide-brim hat sits in the branches of a small tree at the edge of dense bushes, a goat lies on the path fifty yards away. @@ |
 080 | Dusk, wide shot from behind: a man in a khaki coat and wide-brim hat walks alone along a narrow forest path with a rifle in both hands, looking to the side. @@ |
-081 | Dusk, wide shot: a man in a khaki coat and wide-brim hat walks away along a forest path, and behind him, at the bend he has just passed, one leopard steps out of the bushes onto the path. @@ | L
+081b | Dusk, medium wide side view along a forest path: on the left a man in a khaki coat and wide-brim hat walks away to the left without noticing, on the right one solid leopard with its whole body on the path walks after him, low and silent, a few steps behind. | L
 L35
 082 | Early morning, wide shot: a small stone bungalow with a veranda and a wooden gate, a man in a khaki shirt and wide-brim hat kneels at the gate and looks at the ground. @@ |
-083 | Early morning, side light, low shot: a line of big round leopard paw prints in the grey dust beside the prints of a man's boots, leading to a wooden gate. |
-084 | Blue night, wide shot: behind the wooden gate of a small bungalow with one lit window one leopard sits motionless and watches the house. | L
+083b | The ground fills the whole picture, seen from above at an angle in low morning light: a row of leopard tracks, each with four round toe marks above one broad pad mark, crosses soft grey dust towards the bottom bar of a wooden gate, grass moves at the edge. |
+084b | Blue night, wide side view: one leopard sits outside a closed wooden gate with its back to us and looks at a small stone bungalow with one lit window, nothing else moves. | L
 L36
 085 | Day, wide shot: in a village square a man in a khaki shirt and wide-brim hat speaks to a group of hill men and women and points to the forest. @@ |
-086 | Deep night, dark blue picture, moonlight, high wide shot: a mountain village with all doors shut, one leopard walks down between the houses. | L
+086b | Deep night, dark blue picture, moonlight, high wide shot over slate roofs: far below in the empty stone lane of a mountain village one leopard walks past shut doors, small and alone. | L
 L37
 087 | Morning, wide shot: a hill man runs up the steps of a small stone bungalow, out of breath, the hunter rises from a breakfast table on the veranda. | H
 088 | Noon heat, wide shot: a man in a khaki shirt and wide-brim hat and three hill men climb a very steep stony path, a deep valley behind them. @@ |
 L38
 089 | Day, medium wide shot in front of a stone house: a young hill man with a hollow face sits on a doorstep and tells his story, brass pots lie scattered on the stones, the hunter stands before him, hat in hand. | H
 090 | Deep night, dark picture, warm firelight, wide shot inside a room: a hill woman in a dark shawl carries brass pots to the open door, outside it is black, her husband sits by the fire. | | drain
-091 | Deep night, dark picture, low shot: brass pots and plates fall and roll over a stone doorstep in firelight, the open doorway behind them is black and empty. | | ink
+091b | Night, medium side shot inside a dark room towards the open front door: brass pots and plates fall and roll over the stone doorstep in firelight, outside the door only black night. | | ink
 L39
-092 | Deep night, dark picture, medium shot inside a room: a young hill man throws himself against a wooden door and drops the heavy bar. | | ink
+092b | Night, medium wide side shot inside a dark room: a young hill man pushes a heavy wooden door shut with both arms, his whole body leaning against it, firelight on the floor. | | ink
 093 | Deep night, dark picture, wide shot of a narrow moonlit village lane between two rows of stone houses: one door after another is slammed shut, the light disappears. | | ink
 L40
 094 | Afternoon, wide shot: a man in a khaki shirt and wide-brim hat kneels on a narrow path between terraced fields below a village and studies the ground. @@ |
-095 | Afternoon light, close view straight down: a line of big round leopard paw prints in soft brown earth, one print with a thin scar line across the pad, a man's finger points at it. |
+095b | The ground fills the whole picture, seen straight from above in warm afternoon light: damp brown earth with two clear leopard tracks, each with four round toe marks above one broad pad mark, a thin straight line across one pad, the shadow of a hat brim slides over them. |
 L41
 096 | Afternoon, medium side shot: the hunter rises slowly from one knee on a narrow field path and looks down into a dark bushy ravine. | H
 097 | Dusk, wide shot: in a dark bushy ravine below terraced fields one leopard lies among ferns and lifts its head. | L
