@@ -213,20 +213,20 @@ L52
 L53
 122 | Deep night, dark picture, medium side shot: the hunter on a straw stack holds his rifle to his shoulder, aiming down into the dark field, jaw tight, arms trembling. | H
 123 | Deep night, dark picture, medium side shot: the hunter slowly lowers the rifle onto his knees and rubs his aching arm. | H
-124 | Deep night, dark blue picture, starlight, wide shot: a white stone at the edge of a dark field; one leopard with lowered head steps before it from the side. | L
+124b | Deep night, dark blue picture, starlight, medium shot low over the ground: one plain white stone the size of a loaf of bread lies at the edge of a dark field, and one leopard with lowered head walks past behind it. | L
 L54
 125b | Deep night, dark blue picture, starlight, wide side view: a man in a buttoned khaki coat, long trousers and wide-brim hat sits on top of a round straw stack, and on the ground below one leopard sits upright and looks up at the straw. | L
-126 | Deep night, dark picture, high wide shot: clouds race past the moon above a tiny field with one straw stack on a huge mountainside. |
+126b | Deep night, dark blue picture, high wide shot: clouds race past the moon above one small terraced field on a steep mountainside with one round straw stack in it, everything else is black forest. |
 L55
 127b | Deep night, dark blue picture, wide side view: one leopard walks along a narrow strip of ground close to a round straw stack, a man in a buttoned khaki coat, long trousers and wide-brim hat on top bends over with his rifle. | L
 128 | Deep night, dark picture, medium side shot: the hunter leans far over the edge of the straw stack and points his rifle straight down. | H
-129 | Deep night, dark picture, wide side shot: a bright flash and white smoke from a rifle fired straight down from a straw stack, straw flies, one leopard leaps away into the dark. | L
+129b | Deep night, dark blue picture, wide shot: a round straw stack at the edge of a field, a short bright flash bursts out of its top, white smoke and loose straw fly into the air and drift down. |
 L56
 130 | Deep night, dark picture, very wide shot: thin gunsmoke drifts over a silent dark mountain valley under the stars. |
-131 | First grey dawn, wide shot: a man in a wide-brim hat still sits on a straw stack in a bare tree, mist over the fields, snow peaks turn pale. @@ |
+131b | First grey dawn, wide shot from behind: the back of a man in a buttoned khaki coat and wide-brim hat who sits on top of a round straw stack, mist over the fields, the snow peaks turn pale. |
 L57
 132 | Sunrise, wide shot: a man in a khaki coat and wide-brim hat kneels on a narrow strip of field beneath a straw stack and looks at the ground. @@ |
-133 | Sunrise, side light, close view down: a small round hole in damp brown earth, a few short pale yellow hairs scattered around it, a man's fingers pick up one hair. |
+133b | The ground fills the whole picture, seen from above in low golden morning light: damp brown earth with one small round bullet hole in the middle and a few short pale yellow hairs scattered around it. |
 L58
 134 | Golden sunrise, medium side shot: the hunter stands at the edge of a field and holds a few pale hairs up to the light between two fingers, mountains behind him. | H
 135 | Morning, wide shot: one leopard runs up a steep grassy slope, stops, breathing hard, and looks back down into the valley. | L
@@ -236,7 +236,7 @@ L59
 138 | Dusk, wide shot: a long row of small oil lamps burns on a stone wall above a dark river valley, hill people in shawls stand behind it in silence. |
 L60
 139 | Dusk, wide shot: hill men wedge big thorn bushes into the archway of a stone bridge tower until it is closed. |
-140 | Deep night, dark blue picture, moonlight, wide shot from behind: a man in a khaki coat and wide-brim hat walks along a white mountain road with a rifle, and far behind him one leopard follows in the middle of the road. @@ | L
+140b | Deep night, dark blue picture, moonlight, wide shot from high above: a white mountain road winds through black forest, one leopard walks along the middle of the road with lowered head. | L
 141 | Deep night, dark blue picture, moonlight, wide shot: one leopard stands in the middle of a white mountain road, looks ahead, and walks on into the dark. | L
 """
 
