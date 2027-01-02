@@ -214,12 +214,12 @@ L52
 L53
 122 | Deep night, dark picture, medium side shot: the hunter on a straw stack holds his rifle to his shoulder, aiming down into the dark field, jaw tight, arms trembling. | H
 123 | Deep night, dark picture, medium side shot: the hunter slowly lowers the rifle onto his knees and rubs his aching arm. | H
-124c | Deep night, dark blue picture, low shot at the edge of a field: the big spotted body of an old leopard walks past very near from right to left and fills the picture from side to side, behind it only black bushes. |
+124d | Deep night, black sky full of stars, everything in dark blue moonlight: the big spotted body of an old leopard walks past very near from right to left and fills the picture from side to side, behind it only black bushes and a black hill. | Z
 L54
 125c | Deep night, dark blue picture, starlight, low side view: an old leopard with a scarred muzzle sits at the foot of a tall round straw stack and looks straight up at the straw above its head, ears forward, mountains behind. |
 126b | Deep night, dark blue picture, high wide shot: clouds race past the moon above one small terraced field on a steep mountainside with one round straw stack in it, everything else is black forest. |
 L55
-127c | Deep night, dark blue picture, wide side view: an old leopard slinks along the foot of a tall round straw stack with its belly low and brushes the hanging straw with its shoulder, black field behind. |
+127d | Deep night, dark blue moonlight, low side shot close to the ground: an old leopard with lowered head steps softly through loose straw on the ground, close behind it stands a high wall of straw, black field in front. | Z
 128 | Deep night, dark picture, medium side shot: the hunter leans far over the edge of the straw stack and points his rifle straight down. | H
 129b | Deep night, dark blue picture, wide shot: a round straw stack at the edge of a field, a short bright flash bursts out of its top, white smoke and loose straw fly into the air and drift down. |
 L56
