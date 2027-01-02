@@ -206,19 +206,19 @@ L50
 117b | Deep night, dark blue picture, medium shot low over the ground: the black shape of one leopard walks slowly from the right in front of a plain white stone at the edge of a wet field and hides it with its body. | L
 L51
 118 | Deep night, dark picture, wide side view: a man in a wide-brim hat sits motionless on a straw stack, a rifle half raised, the dark field before him. @@ |
-119b | Deep night, dark blue picture, medium shot low over the ground: the dark legs and tail of one leopard move out of the picture to the left, and a plain white stone at the edge of a wet field can be seen again. | L
+119c | Deep night after rain, dark blue picture, low shot: one plain white stone the size of a loaf of bread lies alone at the edge of a wet field, a cloud moves off and pale starlight slowly brightens the stone, grass drips. |
 L52
 120 | Deep night, dark blue picture, starlight, wide high shot: one pale yellow leopard walks softly over a narrow wet field towards the foot of a straw stack. | L
 121 | Deep night, dark picture, low side shot: the legs and long tail of one pale leopard pass slowly through loose straw under a straw stack. | L
 L53
 122 | Deep night, dark picture, medium side shot: the hunter on a straw stack holds his rifle to his shoulder, aiming down into the dark field, jaw tight, arms trembling. | H
 123 | Deep night, dark picture, medium side shot: the hunter slowly lowers the rifle onto his knees and rubs his aching arm. | H
-124b | Deep night, dark blue picture, starlight, medium shot low over the ground: one plain white stone the size of a loaf of bread lies at the edge of a dark field, and one leopard with lowered head walks past behind it. | L
+124c | Deep night, dark blue picture, low shot at the edge of a field: the big spotted body of an old leopard walks past very near from right to left and fills the picture from side to side, behind it only black bushes. |
 L54
-125b | Deep night, dark blue picture, starlight, wide side view: a man in a buttoned khaki coat, long trousers and wide-brim hat sits on top of a round straw stack, and on the ground below one leopard sits upright and looks up at the straw. | L
+125c | Deep night, dark blue picture, starlight, low side view: an old leopard with a scarred muzzle sits at the foot of a tall round straw stack and looks straight up at the straw above its head, ears forward, mountains behind. |
 126b | Deep night, dark blue picture, high wide shot: clouds race past the moon above one small terraced field on a steep mountainside with one round straw stack in it, everything else is black forest. |
 L55
-127b | Deep night, dark blue picture, wide side view: one leopard walks along a narrow strip of ground close to a round straw stack, a man in a buttoned khaki coat, long trousers and wide-brim hat on top bends over with his rifle. | L
+127c | Deep night, dark blue picture, wide side view: an old leopard slinks along the foot of a tall round straw stack with its belly low and brushes the hanging straw with its shoulder, black field behind. |
 128 | Deep night, dark picture, medium side shot: the hunter leans far over the edge of the straw stack and points his rifle straight down. | H
 129b | Deep night, dark blue picture, wide shot: a round straw stack at the edge of a field, a short bright flash bursts out of its top, white smoke and loose straw fly into the air and drift down. |
 L56
@@ -226,7 +226,7 @@ L56
 131b | First grey dawn, wide shot from behind: the back of a man in a buttoned khaki coat and wide-brim hat who sits on top of a round straw stack, mist over the fields, the snow peaks turn pale. |
 L57
 132 | Sunrise, wide shot: a man in a khaki coat and wide-brim hat kneels on a narrow strip of field beneath a straw stack and looks at the ground. @@ |
-133b | The ground fills the whole picture, seen from above in low golden morning light: damp brown earth with one small round bullet hole in the middle and a few short pale yellow hairs scattered around it. |
+133c | Golden sunrise, close shot of the open palm of a man's hand with a few short pale yellow hairs on it, the cuff of a khaki coat at the wrist, a field and mountains out of focus behind, a light wind moves the hairs. |
 L58
 134 | Golden sunrise, medium side shot: the hunter stands at the edge of a field and holds a few pale hairs up to the light between two fingers, mountains behind him. | H
 135 | Morning, wide shot: one leopard runs up a steep grassy slope, stops, breathing hard, and looks back down into the valley. | L
