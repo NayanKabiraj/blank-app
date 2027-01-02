@@ -996,7 +996,18 @@ def t2v_probe(job: dict, storage_state: str, headless: bool = True) -> Path:
             page.wait_for_timeout(3000)
             head = page.locator("xpath=//*[normalize-space(text())='Text to Video']").first          # the dialog's own heading (the card says 'Text To Video')
             card = page.locator("xpath=//*[normalize-space(text())='Text To Video']/ancestor::div[contains(@class,'panel') or contains(@class,'card') or contains(@class,'col') or contains(@class,'item')][1]").first
-            card.wait_for(state="visible", timeout=25000)
+            for again in range(4):                               # the first click is ignored while the page is still starting (2 Jan 2027): click again with the real mouse, like open_creator
+                try:
+                    card.wait_for(state="visible", timeout=8000)
+                    break
+                except Exception:  # noqa: BLE001
+                    if again == 3:
+                        raise
+                    log.error("the Create with AI cards did not show (click %d)", again + 1)
+                    r.dismiss_popups()
+                    bb = page.locator("span:text-is('Create with AI')").first.bounding_box()
+                    if bb:
+                        page.mouse.click(bb["x"] + bb["width"] / 2, bb["y"] + bb["height"] / 2)
             for frac in (0.7, 0.55, 0.85, 0.4):
                 for sel_close in ("button[class*='two-factor-reminder__dis']", "xpath=//*[contains(normalize-space(.),'Latest News and Updates')]//button[normalize-space()='Close']", "button:has-text('Not today')"):
                     try:
