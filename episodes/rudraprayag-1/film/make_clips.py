@@ -14,6 +14,7 @@ MAN = re.compile(r"\b(man|men|woman|women|villagers?|hunter|official|crowd|hand|
 
 
 def end(pic, who):
+    if "Z" in who: return "Realistic anatomy and natural proportions. Not a cartoon. Oil painting, no text, no border, no blood."   # plain: a second sentence about people or the leopard makes the model draw them twice
     """The closing sentence names only what is in the picture."""
     if "D" in who or re.search(r"\b(youth|boy|girls)\b", pic): return YOU
     return EN if set(who) & set("HMSR") or MAN.search(pic) else WILD
@@ -56,7 +57,7 @@ L07
 017 | Night, wide shot inside a dark room: two bearded hill men wrapped in blankets sit side by side on the floor against the wall, a tall brass hookah pipe between them, red glow of charcoal on their faces. | | drain
 L08
 018b | Night, medium side shot inside a dark room: two bearded hill men sit close side by side on the floor under blankets, one passes the long hose of a brass hookah to the other, smoke curls in the red glow of charcoal. | | drain
-019c | Dark wooden floorboards fill the whole picture, seen from above at night: a brass hookah pipe lies on its side, glowing red charcoal rolls out of its bowl over the boards, smoke rises. | | drain
+019d | Night, close low shot inside a dark room with a plank floor and a plaster wall: a brass hookah pipe lies on its side on the boards, red glowing charcoal has rolled out of it, thin smoke rises in the dark. | Z | drain
 020b | Night, medium side shot inside a dark room: one single hill man with a black beard kneels alone on the floor and sweeps glowing red embers together with his hand, an empty rumpled blanket lies beside him. | | drain
 L09
 021 | Night, wide shot from inside a black room towards the open door: in the bright doorway stands the dark outline of one leopard against a huge low moon, its head turned back into the room. | L | ink
@@ -65,8 +66,8 @@ L10
 023 | Morning light, medium shot on a stone terrace: a bearded hill man in a wool coat sits on a low wall and speaks with his eyes on the ground, the hunter sits beside him and listens. | H
 024b | Night, medium side shot inside a dark room: one single hill man with a black beard leans his whole back against a shut wooden door, breathing hard, thin moonlight through the cracks between the boards. |
 L11
-025c | Dusk, wide shot: a flock of white and brown goats crowds through the low dark doorway of a small stone hut on a hillside, and behind the goats walks one slim boy with a stick, wrapped in a brown shawl, seen from behind. |
-026c | Night, warm lamplight, medium side shot at a shut wooden door: one slim boy of fourteen wrapped in a brown shawl kneels on a straw floor and rolls a heavy round stone against the foot of the door. |
+025d | Dusk, wide shot of a small stone hut on a green mountain slope: a flock of white and brown goats trots in through its low dark doorway, and one slim Indian boy in a long brown shawl and long trousers drives them from behind with a stick. | Z
+026d | Night, medium side shot inside a small stone stable in warm lamplight: one slim Indian boy in a long brown shawl and long trousers kneels alone on the straw floor and rolls a heavy round stone against a shut wooden door, two white goats lie behind him. | Z
 147 | Deep night, dark picture, wide shot inside a low stone stable: a hill boy of fourteen in a long brown wool coat sleeps on straw in a corner behind a low fence of sticks, goats resting around him, moonlight through a crack in the door. |
 L12
 027b | Night, dark blue picture, moonlight, medium side shot at a stone wall: one leopard stands upright on its hind legs against a closed old wooden door and drags its front claws down the boards. | L | ink
@@ -95,7 +96,7 @@ L18
 044 | Bright day, high wide shot: a crowd of hundreds of hill men fills a rocky slope before a blocked cave mouth, all looking at it. |
 045 | Bright day, medium shot before a blocked cave mouth: a stout richly dressed Indian landowner with a big moustache, a fine coat and a red turban waves his hand and laughs with scorn at the crowd. |
 L19
-046c | Bright day, wide side shot: one leopard bounds in full stretch down a steep grassy hillside, loose dry thorn branches fly up behind its back paws, grey rocks above. | L
+046d | Bright day, wide side shot of a rocky green hillside: an old leopard runs at full speed down the slope away from a dark cave mouth, all four paws off the ground, dust and dry thorn twigs fly up behind it. | Z
 047 | Bright day, high wide shot from above: one leopard races straight through a huge crowd of hill men who jump aside to both sides and leave an open path. | L
 L20
 048 | Evening, torchlight, wide shot in a village square: an angry crowd of hill men with sticks and torches surrounds a lone calm sadhu in an orange robe. | S
@@ -149,7 +150,7 @@ L33
 L34
 079 | Late afternoon, wide shot: a man in a khaki shirt and wide-brim hat sits in the branches of a small tree at the edge of dense bushes, a goat lies on the path fifty yards away. @@ |
 080 | Dusk, wide shot from behind: a man in a khaki coat and wide-brim hat walks alone along a narrow forest path with a rifle in both hands, looking to the side. @@ |
-081c | Dusk, wide side view along a forest path: a man in a buttoned khaki coat and wide-brim hat walks along the path to the left with a rifle on his shoulder, and a long way behind him one leopard walks the same path with lowered head. | L
+081b | Dusk, medium wide side view along a forest path: on the left a man in a khaki coat and wide-brim hat walks away to the left without noticing, on the right one solid leopard with its whole body on the path walks after him, low and silent, a few steps behind. | L
 L35
 082 | Early morning, wide shot: a small stone bungalow with a veranda and a wooden gate, a man in a khaki shirt and wide-brim hat kneels at the gate and looks at the ground. @@ |
 083c | Early morning, wide shot from behind: a man in a buttoned khaki coat, long trousers and wide-brim hat stands at an open wooden garden gate and looks back along a long empty dusty road that runs into a dark forest, mist over the road. |
@@ -194,7 +195,7 @@ L47
 109 | Black stormy night, dark blue picture, rain in streaks, wide low shot: one leopard climbs up out of a dark ravine, a loose stone rolls away under its paw, first raindrops. | L
 L48
 110c | Black stormy night, dark blue picture, rain in streaks, wide side view: one leopard creeps through the rain with lowered head towards the foot of a big round straw stack and slips into the dry hollow under it. | L
-111c | Black stormy night, dark blue picture, rain in streaks, low side view at the foot of a tall straw stack: one leopard lies dry in the loose straw in front, and high above it on top of the stack sits the small dark figure of a man in a wide-brim hat, bent against the rain. | L
+111d | Black stormy night, dark blue picture, rain in streaks, low side shot: an old leopard lies dry in the loose straw at the foot of a tall straw stack, its eyes open, ears turned up, rain falls behind it. | Z
 112 | Black stormy night, dark blue picture, medium side shot: the hunter, soaked, hat dripping, holds his breath and looks straight down between his knees into the straw. | H
 L49
 113 | Black stormy night, dark blue picture, wide shot: far away on a black mountainside a single lantern moves slowly along a path through heavy rain. |
@@ -246,10 +247,10 @@ def build():
         if r.startswith("L") or r.strip() == "T":
             cur = r.strip(); lines[cur] = []; continue
         i, pic, who, *fx = [x.strip() for x in r.split("|")]; who = who.split(); lines[cur].append(i)
-        dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"\bhill m[ae]n|villager|crowd", pic) and "G" not in who else []
+        dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"\bhill m[ae]n|villager|crowd", pic) and not {"G", "Z"} & set(who) else []
         if "pilgrim" in pic: dress = dress + ["The pilgrims wear long cotton shirts, loose trousers, thick wool shawls and turbans."]
         gun = [GUN] if "rifle" in pic else []
-        out.append({"name": PRE + i, "prompt": " ".join([ST, pic, HALL if "1920s" in pic else INSIDE if re.search(r"\binside an?\b|bungalow room", pic) else OUTSIDE, *(["The houses are old Garhwali mountain houses of whitewashed stone with grey slate roofs and small carved wooden doors."] if re.search(r"stone houses?\b|village of", pic) else []), *dress, *(C[w] for w in who), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("L")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
+        out.append({"name": PRE + i, "prompt": " ".join([ST, pic, HALL if "1920s" in pic else INSIDE if re.search(r"\binside an?\b|bungalow room", pic) else OUTSIDE, *(["The houses are old Garhwali mountain houses of whitewashed stone with grey slate roofs and small carved wooden doors."] if re.search(r"stone houses?\b|village of", pic) else []), *dress, *(C[w] for w in who if w != "Z"), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("L")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
     return out, lines
 
 
