@@ -56,7 +56,7 @@ L07
 017 | Night, wide shot inside a dark room: two bearded hill men wrapped in blankets sit side by side on the floor against the wall, a tall brass hookah pipe between them, red glow of charcoal on their faces. | | drain
 L08
 018b | Night, medium side shot inside a dark room: two bearded hill men sit close side by side on the floor under blankets, one passes the long hose of a brass hookah to the other, smoke curls in the red glow of charcoal. | | drain
-019c | Dark wooden floorboards fill the whole picture, seen from above at night: a brass hookah pipe lies on its side, glowing red charcoal rolls out of its bowl over the boards, smoke rises. |
+019c | Dark wooden floorboards fill the whole picture, seen from above at night: a brass hookah pipe lies on its side, glowing red charcoal rolls out of its bowl over the boards, smoke rises. | | drain
 020b | Night, medium side shot inside a dark room: one single hill man with a black beard kneels alone on the floor and sweeps glowing red embers together with his hand, an empty rumpled blanket lies beside him. | | drain
 L09
 021 | Night, wide shot from inside a black room towards the open door: in the bright doorway stands the dark outline of one leopard against a huge low moon, its head turned back into the room. | L | ink
