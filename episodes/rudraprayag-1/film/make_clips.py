@@ -14,6 +14,7 @@ MAN = re.compile(r"\b(man|men|woman|women|villagers?|hunter|official|crowd|hand|
 
 
 def end(pic, who):
+    if "Z" in who: return "Realistic anatomy and natural proportions. Not a cartoon. Oil painting, no text, no border, no blood."   # plain: a second sentence about people or the leopard makes the model draw them twice
     """The closing sentence names only what is in the picture."""
     if "D" in who or re.search(r"\b(youth|boy|girls)\b", pic): return YOU
     return EN if set(who) & set("HMSR") or MAN.search(pic) else WILD
@@ -49,14 +50,14 @@ L05
 012b | Early morning, medium side shot: one leopard lies flat on a high rock ledge in the foreground, seen from behind, and looks down at a small village of stone houses with smoking roofs far below. | L
 L06
 013 | Red sunset, wide shot: hill men and women with bundles of grass hurry down a steep path towards a village, looking back over their shoulders, long shadows. |
-014b | Dusk, medium side shot at a house wall: a hill woman in a long dark shawl stands in a small carved wooden doorway, pulls one boy in a long brown wool coat in by the hand and shuts the door behind them. |
+014c | Dusk, wide shot along an empty stone village lane: heavy carved wooden doors in white stone houses swing shut one after another, last red light on the walls, thin smoke from the slate roofs. |
 015 | Night, wide shot of a low open grass-roofed shelter beside a mountain road: about twenty Indian pilgrims in thick shawls sit huddled close together in the light of one small lamp, wide awake. |
 L07
 016 | Night, wide shot of a narrow stone lane in moonlight: one leopard walks along the closed doors of stone houses, stops at one door and lowers its head to it. | L | drain
 017 | Night, wide shot inside a dark room: two bearded hill men wrapped in blankets sit side by side on the floor against the wall, a tall brass hookah pipe between them, red glow of charcoal on their faces. | | drain
 L08
 018b | Night, medium side shot inside a dark room: two bearded hill men sit close side by side on the floor under blankets, one passes the long hose of a brass hookah to the other, smoke curls in the red glow of charcoal. | | drain
-019b | Night, low side shot inside a dark room: a brass hookah pipe lies overturned on the wooden floor, glowing red charcoal has rolled out over the boards, smoke rises. | | drain
+019d | Night, close low shot inside a dark room with a plank floor and a plaster wall: a brass hookah pipe lies on its side on the boards, red glowing charcoal has rolled out of it, thin smoke rises in the dark. | Z | drain
 020b | Night, medium side shot inside a dark room: one single hill man with a black beard kneels alone on the floor and sweeps glowing red embers together with his hand, an empty rumpled blanket lies beside him. | | drain
 L09
 021 | Night, wide shot from inside a black room towards the open door: in the bright doorway stands the dark outline of one leopard against a huge low moon, its head turned back into the room. | L | ink
@@ -65,8 +66,8 @@ L10
 023 | Morning light, medium shot on a stone terrace: a bearded hill man in a wool coat sits on a low wall and speaks with his eyes on the ground, the hunter sits beside him and listens. | H
 024b | Night, medium side shot inside a dark room: one single hill man with a black beard leans his whole back against a shut wooden door, breathing hard, thin moonlight through the cracks between the boards. |
 L11
-025b | Dusk, medium wide shot in a stone village lane: one single boy of fourteen in a long brown wool coat walks behind a flock of white and brown goats and drives them with a stick into a low dark doorway. |
-026b | Evening lamplight, medium wide shot inside a low stone stable full of white and brown goats: one single boy of fourteen in a long brown wool coat pushes a round stone with both hands against the shut wooden door. |
+025d | Dusk, wide shot of a small stone hut on a green mountain slope: a flock of white and brown goats trots in through its low dark doorway, and one slim Indian boy in a long brown shawl and long trousers drives them from behind with a stick. | Z
+026d | Night, medium side shot inside a small stone stable in warm lamplight: one slim Indian boy in a long brown shawl and long trousers kneels alone on the straw floor and rolls a heavy round stone against a shut wooden door, two white goats lie behind him. | Z
 147 | Deep night, dark picture, wide shot inside a low stone stable: a hill boy of fourteen in a long brown wool coat sleeps on straw in a corner behind a low fence of sticks, goats resting around him, moonlight through a crack in the door. |
 L12
 027b | Night, dark blue picture, moonlight, medium side shot at a stone wall: one leopard stands upright on its hind legs against a closed old wooden door and drags its front claws down the boards. | L | ink
@@ -89,13 +90,13 @@ L16
 040b | Grey morning, medium wide shot on a wooden suspension bridge: five hill men kneel and bend over the planks and look at something on the wood, one points along the bridge, white river far below. |
 L17
 041 | Night, low side shot: one leopard limps up a rocky slope above a river and stops to lick its left hind paw. | L
-042b | Morning side light, close view straight down on a dusty footpath: one natural leopard paw print the size of a man's palm pressed into soft grey dust, a dry leaf and small pebbles beside it. |
+042f | Early morning, low side view: the hind legs of one leopard stand on a grey rock above a river, the left hind paw lifted a little off the stone, then the leopard limps away over the rocks. | L
 L18
 043 | Day, wide shot: hill men pile thorn bushes and heavy rocks over the dark mouth of a cave in a cliff. |
 044 | Bright day, high wide shot: a crowd of hundreds of hill men fills a rocky slope before a blocked cave mouth, all looking at it. |
 045 | Bright day, medium shot before a blocked cave mouth: a stout richly dressed Indian landowner with a big moustache, a fine coat and a red turban waves his hand and laughs with scorn at the crowd. |
 L19
-046b | Bright day, wide side shot of a rocky hillside: one leopard leaps out of a dark cave mouth through flying thorn branches, in full stretch above the ground, a man in a red turban falls backwards on the grass far behind it. | L
+046d | Bright day, wide side shot of a rocky green hillside: an old leopard runs at full speed down the slope away from a dark cave mouth, all four paws off the ground, dust and dry thorn twigs fly up behind it. | Z
 047 | Bright day, high wide shot from above: one leopard races straight through a huge crowd of hill men who jump aside to both sides and leave an open path. | L
 L20
 048 | Evening, torchlight, wide shot in a village square: an angry crowd of hill men with sticks and torches surrounds a lone calm sadhu in an orange robe. | S
@@ -129,8 +130,8 @@ L28
 065b | Evening, lamplight, medium wide shot before a small stone shop: the sadhu steps forward from a group of pilgrims and strikes his staff on the ground, chin raised. | S
 066 | Night falls, wide shot: women pilgrims in long thick shawls go into the small stone shop and the door is closed behind them, men spread blankets on a stone platform outside. |
 L29
-067b | Night, dark blue picture, moonlight, high side shot: eleven men sleep side by side in one straight row on a raised stone platform, all covered with plain grey wool blankets up to the chin, the man in the middle under an orange cloth. | | drain
-068b | Night, dark blue picture, moonlight, wide side view: a row of sleeping men under plain grey wool blankets on a stone platform; at the far end one leopard puts its front paws up on the edge of the platform, silent. | L | ink
+067c | Night, moonlight, view from high above looking down on a flat stone platform: eleven men lie asleep on their backs side by side, grey wool blankets over them, in the middle one man under an orange blanket, long shadows, nothing moves. | | drain
+068c | Night, dark blue picture, moonlight, wide side view: one leopard creeps with its belly close to the ground along the foot of a low stone platform, on the platform above it lie long bundles of grey blankets. | L | ink
 069b | Cold morning, medium wide shot on a stone platform: ten pilgrims sit up in a row and stare at a gap in the middle of the row, where only a flat crumpled grey blanket lies on the bare stone. |
 L30
 070 | Day, very wide shot: thousands of hill men in a long line climb up a huge steep mountainside, beating drums and sticks. |
@@ -149,27 +150,27 @@ L33
 L34
 079 | Late afternoon, wide shot: a man in a khaki shirt and wide-brim hat sits in the branches of a small tree at the edge of dense bushes, a goat lies on the path fifty yards away. @@ |
 080 | Dusk, wide shot from behind: a man in a khaki coat and wide-brim hat walks alone along a narrow forest path with a rifle in both hands, looking to the side. @@ |
-081 | Dusk, wide shot: a man in a khaki coat and wide-brim hat walks away along a forest path, and behind him, at the bend he has just passed, one leopard steps out of the bushes onto the path. @@ | L
+081b | Dusk, medium wide side view along a forest path: on the left a man in a khaki coat and wide-brim hat walks away to the left without noticing, on the right one solid leopard with its whole body on the path walks after him, low and silent, a few steps behind. | L
 L35
 082 | Early morning, wide shot: a small stone bungalow with a veranda and a wooden gate, a man in a khaki shirt and wide-brim hat kneels at the gate and looks at the ground. @@ |
-083 | Early morning, side light, low shot: a line of big round leopard paw prints in the grey dust beside the prints of a man's boots, leading to a wooden gate. |
-084 | Blue night, wide shot: behind the wooden gate of a small bungalow with one lit window one leopard sits motionless and watches the house. | L
+083c | Early morning, wide shot from behind: a man in a buttoned khaki coat, long trousers and wide-brim hat stands at an open wooden garden gate and looks back along a long empty dusty road that runs into a dark forest, mist over the road. |
+084b | Blue night, wide side view: one leopard sits outside a closed wooden gate with its back to us and looks at a small stone bungalow with one lit window, nothing else moves. | L
 L36
 085 | Day, wide shot: in a village square a man in a khaki shirt and wide-brim hat speaks to a group of hill men and women and points to the forest. @@ |
-086 | Deep night, dark blue picture, moonlight, high wide shot: a mountain village with all doors shut, one leopard walks down between the houses. | L
+086b | Deep night, dark blue picture, moonlight, high wide shot over slate roofs: far below in the empty stone lane of a mountain village one leopard walks past shut doors, small and alone. | L
 L37
 087 | Morning, wide shot: a hill man runs up the steps of a small stone bungalow, out of breath, the hunter rises from a breakfast table on the veranda. | H
 088 | Noon heat, wide shot: a man in a khaki shirt and wide-brim hat and three hill men climb a very steep stony path, a deep valley behind them. @@ |
 L38
 089 | Day, medium wide shot in front of a stone house: a young hill man with a hollow face sits on a doorstep and tells his story, brass pots lie scattered on the stones, the hunter stands before him, hat in hand. | H
 090 | Deep night, dark picture, warm firelight, wide shot inside a room: a hill woman in a dark shawl carries brass pots to the open door, outside it is black, her husband sits by the fire. | | drain
-091 | Deep night, dark picture, low shot: brass pots and plates fall and roll over a stone doorstep in firelight, the open doorway behind them is black and empty. | | ink
+091c | Night, low shot at floor level: round brass pots and plates fall and roll over a stone doorstep in warm firelight, the black empty night stands in the open doorway behind them, the room is empty. | | ink
 L39
-092 | Deep night, dark picture, medium shot inside a room: a young hill man throws himself against a wooden door and drops the heavy bar. | | ink
+092b | Night, medium wide side shot inside a dark room: a young hill man pushes a heavy wooden door shut with both arms, his whole body leaning against it, firelight on the floor. | | ink
 093 | Deep night, dark picture, wide shot of a narrow moonlit village lane between two rows of stone houses: one door after another is slammed shut, the light disappears. | | ink
 L40
 094 | Afternoon, wide shot: a man in a khaki shirt and wide-brim hat kneels on a narrow path between terraced fields below a village and studies the ground. @@ |
-095 | Afternoon light, close view straight down: a line of big round leopard paw prints in soft brown earth, one print with a thin scar line across the pad, a man's finger points at it. |
+095c | Afternoon, low side view on a field path: the legs and heavy paws of one leopard step slowly through soft damp earth, one after another, grass blades bend. | L
 L41
 096 | Afternoon, medium side shot: the hunter rises slowly from one knee on a narrow field path and looks down into a dark bushy ravine. | H
 097 | Dusk, wide shot: in a dark bushy ravine below terraced fields one leopard lies among ferns and lifts its head. | L
@@ -178,55 +179,55 @@ L42
 099 | Late afternoon, wide side shot: a man in a khaki coat and wide-brim hat sits down on top of a big round straw stack in a low bare walnut tree and heaps straw around himself. @@ |
 L43
 100 | Evening, wide side shot: a low earth bank stands right beside a round straw stack in a bare tree, only one step between the bank and the stack, a man in a wide-brim hat looks at the gap. |
-148 | Blue dusk, wide shot from behind: the back of a man in a wide-brim hat sitting deep in yellow straw high on a straw stack, before him a narrow dark field and a black bushy ravine. |
+148b | Blue dusk, wide shot from behind: the back of a man in a buttoned khaki coat and wide-brim hat who sits deep in yellow straw on top of a straw stack and watches a narrow dark field and a black bushy ravine. |
 L44
 101 | Evening, medium wide shot: two old shotguns are tied to bamboo posts beside a narrow path, thin strings stretched across the path at knee height, grass moving in the wind. |
 102 | Evening, wide shot: a man in a khaki coat and wide-brim hat puts one large white stone down at the edge of a narrow terraced field and steps back. |
 L45
-103 | Deep night, dark blue picture, starlight, wide shot: a single white stone glows pale at the edge of a dark field, black bushes behind it. |
+103b | Deep night, dark blue picture, starlight, medium shot low over the ground: one plain white stone the size of a loaf of bread lies at the edge of a dark ploughed field, dull and pale, black bushes behind it, grass moves in the wind. |
 104 | Deep night, dark blue picture, starlight, wide shot: the dark outline of one leopard walks slowly in front of a pale white stone at the edge of a field and hides it. | L
 L46
 105 | Sunset, wide shot from behind: three hill men walk away up a field path to a village, a man in a wide-brim hat on a straw stack looks after them. @@ |
 106 | Sunset, epic wide shot: a long chain of snow peaks glows pink above a deep blue river valley. |
-107 | Blue nightfall, wide shot: a lone man in a wide-brim hat on a round straw stack in a bare tree, the first stars over black mountains and pale snow peaks. |
+107b | Blue nightfall, wide side shot: a man in a buttoned khaki coat, long trousers and wide-brim hat sits on a big round straw stack beside a bare tree, seen from behind, the first stars over black mountains and pale snow peaks. |
 L47
 108 | Deep night, dark picture, wide shot: a bright fork of lightning over black mountains lights up a deep valley, storm clouds roll in and cover the stars. |
 109 | Black stormy night, dark blue picture, rain in streaks, wide low shot: one leopard climbs up out of a dark ravine, a loose stone rolls away under its paw, first raindrops. | L
 L48
-110 | Black stormy night, dark blue picture, lightning flashes, rain in streaks, wide side view: heavy rain on a round straw stack in a bare tree, a man in a wide-brim hat sits hunched on top, one leopard creeps in under the stack from the field. | L
-111 | Black stormy night, dark blue picture, rain in streaks, wide side view: a man in a wide-brim hat sits soaked on top of a straw stack, bent against the wind, and below him in the dry straw one leopard lies with open eyes. | L
+110c | Black stormy night, dark blue picture, rain in streaks, wide side view: one leopard creeps through the rain with lowered head towards the foot of a big round straw stack and slips into the dry hollow under it. | L
+111d | Black stormy night, dark blue picture, rain in streaks, low side shot: an old leopard lies dry in the loose straw at the foot of a tall straw stack, its eyes open, ears turned up, rain falls behind it. | Z
 112 | Black stormy night, dark blue picture, medium side shot: the hunter, soaked, hat dripping, holds his breath and looks straight down between his knees into the straw. | H
 L49
 113 | Black stormy night, dark blue picture, wide shot: far away on a black mountainside a single lantern moves slowly along a path through heavy rain. |
 114 | Black stormy night, dark blue picture, medium wide shot: a hill man in a wet wool cloak bends into the rain with a lantern in one hand and a wooden box under his arm, climbing a steep path. |
 146 | Black stormy night, dark blue picture, wide shot: a hill man in a wet wool cloak with a lantern knocks at the shut door of a stone house in a dark village, rain streaming from the roof. |
 L50
-115 | Night after rain, clouds opening, starlight on puddles, wide shot: a white stone glows pale at the edge of a dark wet field. |
+115b | Deep night after rain, dark blue picture, medium shot low over the ground: one plain white stone the size of a loaf of bread lies at the edge of a wet dark field, starlight in the puddles around it. |
 116 | Deep night, dark picture, medium side shot: the hunter on the straw stack leans forward, water dripping from his hat, eyes fixed on the field. | H
-117 | Deep night, dark picture, wide shot from above over the straw: at the edge of a dark wet field the black shape of one leopard moves over a pale white stone until it is hidden. | L
+117b | Deep night, dark blue picture, medium shot low over the ground: the black shape of one leopard walks slowly from the right in front of a plain white stone at the edge of a wet field and hides it with its body. | L
 L51
 118 | Deep night, dark picture, wide side view: a man in a wide-brim hat sits motionless on a straw stack, a rifle half raised, the dark field before him. @@ |
-119 | Deep night, dark blue picture, starlight, wide shot: at the edge of a dark field a black shape moves away and a pale white stone appears behind it. |
+119c | Deep night after rain, dark blue picture, low shot: one plain white stone the size of a loaf of bread lies alone at the edge of a wet field, a cloud moves off and pale starlight slowly brightens the stone, grass drips. |
 L52
 120 | Deep night, dark blue picture, starlight, wide high shot: one pale yellow leopard walks softly over a narrow wet field towards the foot of a straw stack. | L
 121 | Deep night, dark picture, low side shot: the legs and long tail of one pale leopard pass slowly through loose straw under a straw stack. | L
 L53
 122 | Deep night, dark picture, medium side shot: the hunter on a straw stack holds his rifle to his shoulder, aiming down into the dark field, jaw tight, arms trembling. | H
 123 | Deep night, dark picture, medium side shot: the hunter slowly lowers the rifle onto his knees and rubs his aching arm. | H
-124 | Deep night, dark blue picture, starlight, wide shot: a white stone at the edge of a dark field; one leopard with lowered head steps before it from the side. | L
+124d | Deep night, black sky full of stars, everything in dark blue moonlight: the big spotted body of an old leopard walks past very near from right to left and fills the picture from side to side, behind it only black bushes and a black hill. | Z
 L54
-125 | Deep night, dark blue picture, blue starlight, wide side view: on top of a straw stack sits a man in a wide-brim hat, below the stack one leopard sits upright and looks up at the straw above its head. | L
-126 | Deep night, dark picture, high wide shot: clouds race past the moon above a tiny field with one straw stack on a huge mountainside. |
+125c | Deep night, dark blue picture, starlight, low side view: an old leopard with a scarred muzzle sits at the foot of a tall round straw stack and looks straight up at the straw above its head, ears forward, mountains behind. |
+126b | Deep night, dark blue picture, high wide shot: clouds race past the moon above one small terraced field on a steep mountainside with one round straw stack in it, everything else is black forest. |
 L55
-127 | Deep night, dark picture, wide side view: one leopard walks along a narrow strip of ground close to a straw stack, a man in a wide-brim hat on top bends over it with his rifle. | L
+127d | Deep night, dark blue moonlight, low side shot close to the ground: an old leopard with lowered head steps softly through loose straw on the ground, close behind it stands a high wall of straw, black field in front. | Z
 128 | Deep night, dark picture, medium side shot: the hunter leans far over the edge of the straw stack and points his rifle straight down. | H
-129 | Deep night, dark picture, wide side shot: a bright flash and white smoke from a rifle fired straight down from a straw stack, straw flies, one leopard leaps away into the dark. | L
+129b | Deep night, dark blue picture, wide shot: a round straw stack at the edge of a field, a short bright flash bursts out of its top, white smoke and loose straw fly into the air and drift down. |
 L56
 130 | Deep night, dark picture, very wide shot: thin gunsmoke drifts over a silent dark mountain valley under the stars. |
-131 | First grey dawn, wide shot: a man in a wide-brim hat still sits on a straw stack in a bare tree, mist over the fields, snow peaks turn pale. @@ |
+131b | First grey dawn, wide shot from behind: the back of a man in a buttoned khaki coat and wide-brim hat who sits on top of a round straw stack, mist over the fields, the snow peaks turn pale. |
 L57
 132 | Sunrise, wide shot: a man in a khaki coat and wide-brim hat kneels on a narrow strip of field beneath a straw stack and looks at the ground. @@ |
-133 | Sunrise, side light, close view down: a small round hole in damp brown earth, a few short pale yellow hairs scattered around it, a man's fingers pick up one hair. |
+133c | Golden sunrise, close shot of the open palm of a man's hand with a few short pale yellow hairs on it, the cuff of a khaki coat at the wrist, a field and mountains out of focus behind, a light wind moves the hairs. |
 L58
 134 | Golden sunrise, medium side shot: the hunter stands at the edge of a field and holds a few pale hairs up to the light between two fingers, mountains behind him. | H
 135 | Morning, wide shot: one leopard runs up a steep grassy slope, stops, breathing hard, and looks back down into the valley. | L
@@ -236,7 +237,7 @@ L59
 138 | Dusk, wide shot: a long row of small oil lamps burns on a stone wall above a dark river valley, hill people in shawls stand behind it in silence. |
 L60
 139 | Dusk, wide shot: hill men wedge big thorn bushes into the archway of a stone bridge tower until it is closed. |
-140 | Deep night, dark blue picture, moonlight, wide shot from behind: a man in a khaki coat and wide-brim hat walks along a white mountain road with a rifle, and far behind him one leopard follows in the middle of the road. @@ | L
+140b | Deep night, dark blue picture, moonlight, wide shot from high above: a white mountain road winds through black forest, one leopard walks along the middle of the road with lowered head. | L
 141 | Deep night, dark blue picture, moonlight, wide shot: one leopard stands in the middle of a white mountain road, looks ahead, and walks on into the dark. | L
 """
 
@@ -246,10 +247,10 @@ def build():
         if r.startswith("L") or r.strip() == "T":
             cur = r.strip(); lines[cur] = []; continue
         i, pic, who, *fx = [x.strip() for x in r.split("|")]; who = who.split(); lines[cur].append(i)
-        dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"\bhill m[ae]n|villager|crowd", pic) and "G" not in who else []
+        dress = ["The hill men wear worn wool coats, long cream shirts, loose cream trousers and turbans."] if re.search(r"\bhill m[ae]n|villager|crowd", pic) and not {"G", "Z"} & set(who) else []
         if "pilgrim" in pic: dress = dress + ["The pilgrims wear long cotton shirts, loose trousers, thick wool shawls and turbans."]
         gun = [GUN] if "rifle" in pic else []
-        out.append({"name": PRE + i, "prompt": " ".join([ST, pic, HALL if "1920s" in pic else INSIDE if re.search(r"\binside an?\b|bungalow room", pic) else OUTSIDE, *(["The houses are old Garhwali mountain houses of whitewashed stone with grey slate roofs and small carved wooden doors."] if re.search(r"stone houses?\b|village of", pic) else []), *dress, *(C[w] for w in who), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("L")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
+        out.append({"name": PRE + i, "prompt": " ".join([ST, pic, HALL if "1920s" in pic else INSIDE if re.search(r"\binside an?\b|bungalow room", pic) else OUTSIDE, *(["The houses are old Garhwali mountain houses of whitewashed stone with grey slate roofs and small carved wooden doors."] if re.search(r"stone houses?\b|village of", pic) else []), *dress, *(C[w] for w in who if w != "Z"), *gun, end(pic, who)]), "seconds": 8, "cat": bool(set(who) & set("L")) or "tiger cub" in pic, "fx": fx[0] if fx else ""})
     return out, lines
 
 
