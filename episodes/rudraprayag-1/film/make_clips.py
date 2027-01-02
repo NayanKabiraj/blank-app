@@ -49,14 +49,14 @@ L05
 012b | Early morning, medium side shot: one leopard lies flat on a high rock ledge in the foreground, seen from behind, and looks down at a small village of stone houses with smoking roofs far below. | L
 L06
 013 | Red sunset, wide shot: hill men and women with bundles of grass hurry down a steep path towards a village, looking back over their shoulders, long shadows. |
-014b | Dusk, medium side shot at a house wall: a hill woman in a long dark shawl stands in a small carved wooden doorway, pulls one boy in a long brown wool coat in by the hand and shuts the door behind them. |
+014c | Dusk, wide shot along an empty stone village lane: heavy carved wooden doors in white stone houses swing shut one after another, last red light on the walls, thin smoke from the slate roofs. |
 015 | Night, wide shot of a low open grass-roofed shelter beside a mountain road: about twenty Indian pilgrims in thick shawls sit huddled close together in the light of one small lamp, wide awake. |
 L07
 016 | Night, wide shot of a narrow stone lane in moonlight: one leopard walks along the closed doors of stone houses, stops at one door and lowers its head to it. | L | drain
 017 | Night, wide shot inside a dark room: two bearded hill men wrapped in blankets sit side by side on the floor against the wall, a tall brass hookah pipe between them, red glow of charcoal on their faces. | | drain
 L08
 018b | Night, medium side shot inside a dark room: two bearded hill men sit close side by side on the floor under blankets, one passes the long hose of a brass hookah to the other, smoke curls in the red glow of charcoal. | | drain
-019b | Night, low side shot inside a dark room: a brass hookah pipe lies overturned on the wooden floor, glowing red charcoal has rolled out over the boards, smoke rises. | | drain
+019c | Dark wooden floorboards fill the whole picture, seen from above at night: a brass hookah pipe lies on its side, glowing red charcoal rolls out of its bowl over the boards, smoke rises. |
 020b | Night, medium side shot inside a dark room: one single hill man with a black beard kneels alone on the floor and sweeps glowing red embers together with his hand, an empty rumpled blanket lies beside him. | | drain
 L09
 021 | Night, wide shot from inside a black room towards the open door: in the bright doorway stands the dark outline of one leopard against a huge low moon, its head turned back into the room. | L | ink
@@ -65,8 +65,8 @@ L10
 023 | Morning light, medium shot on a stone terrace: a bearded hill man in a wool coat sits on a low wall and speaks with his eyes on the ground, the hunter sits beside him and listens. | H
 024b | Night, medium side shot inside a dark room: one single hill man with a black beard leans his whole back against a shut wooden door, breathing hard, thin moonlight through the cracks between the boards. |
 L11
-025b | Dusk, medium wide shot in a stone village lane: one single boy of fourteen in a long brown wool coat walks behind a flock of white and brown goats and drives them with a stick into a low dark doorway. |
-026b | Evening lamplight, medium wide shot inside a low stone stable full of white and brown goats: one single boy of fourteen in a long brown wool coat pushes a round stone with both hands against the shut wooden door. |
+025c | Dusk, wide shot: a flock of white and brown goats crowds through the low dark doorway of a small stone hut on a hillside, and behind the goats walks one slim boy with a stick, wrapped in a brown shawl, seen from behind. |
+026c | Night, warm lamplight, medium side shot at a shut wooden door: one slim boy of fourteen wrapped in a brown shawl kneels on a straw floor and rolls a heavy round stone against the foot of the door. |
 147 | Deep night, dark picture, wide shot inside a low stone stable: a hill boy of fourteen in a long brown wool coat sleeps on straw in a corner behind a low fence of sticks, goats resting around him, moonlight through a crack in the door. |
 L12
 027b | Night, dark blue picture, moonlight, medium side shot at a stone wall: one leopard stands upright on its hind legs against a closed old wooden door and drags its front claws down the boards. | L | ink
@@ -89,13 +89,13 @@ L16
 040b | Grey morning, medium wide shot on a wooden suspension bridge: five hill men kneel and bend over the planks and look at something on the wood, one points along the bridge, white river far below. |
 L17
 041 | Night, low side shot: one leopard limps up a rocky slope above a river and stops to lick its left hind paw. | L
-042c | The ground fills the whole picture, seen straight from above in low morning light: soft grey dust with one clear leopard track, four round toe marks above one broad pad mark, tiny pebbles and a dry leaf, dust drifts across in the wind. |
+042d | Wet brown mud fills the whole picture, seen from above: the round paw print of a big cat pressed deep into the mud, water slowly fills it, one dry leaf blows past. |
 L18
 043 | Day, wide shot: hill men pile thorn bushes and heavy rocks over the dark mouth of a cave in a cliff. |
 044 | Bright day, high wide shot: a crowd of hundreds of hill men fills a rocky slope before a blocked cave mouth, all looking at it. |
 045 | Bright day, medium shot before a blocked cave mouth: a stout richly dressed Indian landowner with a big moustache, a fine coat and a red turban waves his hand and laughs with scorn at the crowd. |
 L19
-046b | Bright day, wide side shot of a rocky hillside: one leopard leaps out of a dark cave mouth through flying thorn branches, in full stretch above the ground, a man in a red turban falls backwards on the grass far behind it. | L
+046c | Bright day, wide side shot: one leopard bounds in full stretch down a steep grassy hillside, loose dry thorn branches fly up behind its back paws, grey rocks above. | L
 047 | Bright day, high wide shot from above: one leopard races straight through a huge crowd of hill men who jump aside to both sides and leave an open path. | L
 L20
 048 | Evening, torchlight, wide shot in a village square: an angry crowd of hill men with sticks and torches surrounds a lone calm sadhu in an orange robe. | S
