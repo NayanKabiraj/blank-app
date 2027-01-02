@@ -13,7 +13,7 @@ log = logging.getLogger(__name__)
 SCOPES = ["https://www.googleapis.com/auth/youtube"]
 
 
-def add(video_id: str, title: str, channel: str = "storybook", description: str = "") -> dict:
+def add(video_id: str, title: str, channel: str = "storybook", description: str = "", position: int | None = None) -> dict:
     """{"playlist_id", "created"} when the video was added; {"error", "reason"} otherwise (never raises)."""
     try:
         from googleapiclient.discovery import build
@@ -30,7 +30,7 @@ def add(video_id: str, title: str, channel: str = "storybook", description: str 
             pid = yt.playlists().insert(part="snippet,status", body=body).execute()["id"]
             created = True
             log.warning("PLAYLIST created: %s (%s)", title, pid)
-        yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
+        yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, **({} if position is None else {"position": position}), "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
         log.warning("PLAYLIST: %s added to %s", video_id, title)
         return {"playlist_id": pid, "created": created}
     except Exception as e:  # noqa: BLE001
@@ -46,15 +46,15 @@ def add(video_id: str, title: str, channel: str = "storybook", description: str 
 
 
 def main() -> int:
-    """python -m shorts.playlist <channel> "<video_id>|<playlist title>" ...  (adds each video; prints one JSON line per item)."""
+    """python -m shorts.playlist <channel> "<video_id>|<playlist title>[|<position from 0>]" ...  (adds each video; prints one JSON line per item)."""
     import json
     import sys
     logging.basicConfig(level=logging.WARNING)
     channel, items = sys.argv[1], sys.argv[2:]
     bad = 0
     for it in items:
-        vid, _, title = it.partition("|")
-        res = add(vid.strip(), title.strip(), channel) if vid.strip() and title.strip() else {"error": "expected <video_id>|<playlist title>"}
+        vid, title, pos = (it.split("|") + ["", ""])[:3]
+        res = add(vid.strip(), title.strip(), channel, position=int(pos) if pos.strip() else None) if vid.strip() and title.strip() else {"error": "expected <video_id>|<playlist title>"}
         bad += "error" in res
         print(json.dumps({"video_id": vid.strip(), "playlist": title.strip(), **res}, ensure_ascii=False))
     return 1 if bad else 0
