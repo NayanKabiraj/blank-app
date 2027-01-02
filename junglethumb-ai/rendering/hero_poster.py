@@ -115,12 +115,12 @@ def paper(parts: list, size: int, folder: Path, seed=4) -> Image.Image:
     return out.rotate(1.0, resample=Image.BICUBIC, expand=True)
 
 
-def golden(im: np.ndarray, colour: float = 1.22) -> np.ndarray:
+def golden(im: np.ndarray, colour: float = 1.22, bright: float = .40) -> np.ndarray:
     """Warm light, full colour, crisp fur. BGR in and out."""
     x = im.astype(np.float32) / 255
     a, b = np.percentile(x, .5), np.percentile(x, 99.6)
     x = np.clip((x - a) / max(b - a, .2), 0, 1)
-    x = x ** np.clip(np.log(.40) / np.log(max(float(x.mean()), .02)), .7, 1.35)
+    x = x ** np.clip(np.log(bright) / np.log(max(float(x.mean()), .02)), .7, 1.35)
     g = x.mean(axis=2, keepdims=True)
     x = np.clip(g + (x - g) * colour, 0, 1)
     x = x * (1 - g) * np.array([.97, 1, 1.0], np.float32) + x * g * np.array([.9, 1.0, 1.07], np.float32)
@@ -142,7 +142,7 @@ def apart(im: np.ndarray, box: list) -> np.ndarray:
     return np.clip(cv2.GaussianBlur(cv2.resize(f.astype(np.float32), (im.shape[1], im.shape[0])), (0, 0), 5), 0, 1)
 
 
-def deep(im: np.ndarray, fg: np.ndarray, light: list, dark: float) -> np.ndarray:
+def deep(im: np.ndarray, fg: np.ndarray, light: list, dark: float, sunny: float = .8) -> np.ndarray:
     """A dark, crisp place around a bright animal: haze taken out, local contrast up, deep greens, the sun only near light [x, y, radius]."""
     lab = cv2.cvtColor(im, cv2.COLOR_BGR2LAB)
     lab[..., 0] = cv2.createCLAHE(1.8, (6, 4)).apply(lab[..., 0])
@@ -157,6 +157,9 @@ def deep(im: np.ndarray, fg: np.ndarray, light: list, dark: float) -> np.ndarray
     cool = b * np.array([.84, .98, .88], np.float32) * dark
     warm = np.clip(b * np.array([.74, 1.0, 1.16], np.float32) * 1.05, 0, 1)
     b = cool * (1 - sun) + warm * sun
+    ang = np.arctan2(yy - light[1] + .25, xx - light[0] + .12)             # sunbeams from above that corner, only on the place behind the animal
+    beam = (.62 + .38 * np.sin(ang * 23) * np.sin(ang * 9 + 1))[..., None] * np.exp(-(((xx - light[0]) / (light[2] * 1.25)) ** 2 + ((yy - light[1]) / (light[2] * 1.7)) ** 2))[..., None]
+    b = 1 - (1 - b) * (1 - np.clip(beam * np.array([.16, .52, .80], np.float32) * sunny, 0, 1))
     f = fg[..., None]
     a = im.astype(np.float32) / 255
     a = np.clip(.5 + (a - .5) * 1.1, 0, 1)
@@ -181,9 +184,9 @@ def render(c: dict, base: Path, folder: Path) -> Image.Image:
         p = cv2.copyMakeBorder(p, 0, 0, 0, more, cv2.BORDER_REFLECT)
     ph = int(pw * H / W)
     x0, y0 = p.shape[1] - pw if more > 0 else int(p.shape[1] * x), min(int(p.shape[0] * y), max(p.shape[0] - ph, 0))
-    p = golden(cv2.resize(p[y0:y0 + ph, x0:x0 + pw], (W, H), interpolation=cv2.INTER_LANCZOS4), c.get("colour", 1.22))
+    p = golden(cv2.resize(p[y0:y0 + ph, x0:x0 + pw], (W, H), interpolation=cv2.INTER_LANCZOS4), c.get("colour", 1.22), c.get("bright", .40))
     if c.get("animal"):
-        p = deep(p, apart(p, c["animal"]), c.get("light", [.1, .05, .3]), c.get("dark", .62))
+        p = deep(p, apart(p, c["animal"]), c.get("light", [.1, .05, .3]), c.get("dark", .62), c.get("sunny", .8))
     p = p.astype(np.float32)
     xx, yy = np.meshgrid(np.linspace(0, 1, W), np.linspace(0, 1, H))
     e = c.get("dark_from", .5)
