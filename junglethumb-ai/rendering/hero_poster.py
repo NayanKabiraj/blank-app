@@ -41,7 +41,7 @@ def brushed(mask: Image.Image, seed: int, wear: float = 1.0) -> Image.Image:
 
 def letters(parts: list, size: int, folder: Path, latin="num", depth=7, outline=7, wear=1.0, slant=.13, seed=3) -> Image.Image:
     """One line of several colours: outline, depth to the lower right, worn face."""
-    pad, gap = outline + depth + 14, int(size * .2)
+    pad, gap = outline + depth + 14 + int(size * .12), int(size * .2)          # room for marks that reach past the letters: offset() wraps around
     w = sum(width(t, size, folder, latin) for t, _ in parts) + gap * (len(parts) - 1)
     box = (w + 2 * pad, int(size * 1.5) + 2 * pad)
     full, im, x = Image.new("L", box), Image.new("RGBA", box), pad
@@ -115,14 +115,14 @@ def paper(parts: list, size: int, folder: Path, seed=4) -> Image.Image:
     return out.rotate(1.0, resample=Image.BICUBIC, expand=True)
 
 
-def golden(im: np.ndarray) -> np.ndarray:
+def golden(im: np.ndarray, colour: float = 1.22) -> np.ndarray:
     """Warm light, full colour, crisp fur. BGR in and out."""
     x = im.astype(np.float32) / 255
     a, b = np.percentile(x, .5), np.percentile(x, 99.6)
     x = np.clip((x - a) / max(b - a, .2), 0, 1)
     x = x ** np.clip(np.log(.40) / np.log(max(float(x.mean()), .02)), .7, 1.35)
     g = x.mean(axis=2, keepdims=True)
-    x = np.clip(g + (x - g) * 1.22, 0, 1)
+    x = np.clip(g + (x - g) * colour, 0, 1)
     x = x * (1 - g) * np.array([.97, 1, 1.0], np.float32) + x * g * np.array([.9, 1.0, 1.07], np.float32)
     x = np.clip(.5 + (np.clip(x, 0, 1) - .5) * 1.12 + .01, 0, 1)
     o = (x * 255).astype(np.uint8)
@@ -142,9 +142,12 @@ def render(c: dict, base: Path, folder: Path) -> Image.Image:
     p = p[:, ::-1] if c.get("flip") else p
     x, y, w = c.get("crop", [0, 0, 1])
     pw = int(p.shape[1] * w)
+    more = int(p.shape[1] * x) + pw - p.shape[1]
+    if more > 0:                                             # the crop may reach past the right edge: that side lies in the dark behind the words
+        p = cv2.copyMakeBorder(p, 0, 0, 0, more, cv2.BORDER_REFLECT)
     ph = int(pw * H / W)
-    x0, y0 = int(p.shape[1] * x), min(int(p.shape[0] * y), max(p.shape[0] - ph, 0))
-    p = golden(cv2.resize(p[y0:y0 + ph, x0:x0 + pw], (W, H), interpolation=cv2.INTER_LANCZOS4)).astype(np.float32)
+    x0, y0 = p.shape[1] - pw if more > 0 else int(p.shape[1] * x), min(int(p.shape[0] * y), max(p.shape[0] - ph, 0))
+    p = golden(cv2.resize(p[y0:y0 + ph, x0:x0 + pw], (W, H), interpolation=cv2.INTER_LANCZOS4), c.get("colour", 1.22)).astype(np.float32)
     xx, yy = np.meshgrid(np.linspace(0, 1, W), np.linspace(0, 1, H))
     e = c.get("dark_from", .5)
     dark = np.clip((xx - e) / .2, 0, 1)[..., None] ** 1.2 * .93
@@ -163,54 +166,60 @@ def render(c: dict, base: Path, folder: Path) -> Image.Image:
         if c.get("keep"):                                    # the live animal stands in front of its ghost: [cx, cy, rx, ry]
             for cx, cy, rx, ry in c["keep"]:
                 alp *= np.clip((((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2) ** .5 * 3 - 2.6, 0, 1)
-        p = p * (1 - alp[..., None]) + lay[..., None] ** 1.15 * np.array([150, 176, 156], np.float32) * alp[..., None]
+        p = p * (1 - alp[..., None]) + lay[..., None] ** 1.15 * np.array([172, 196, 178], np.float32) * alp[..., None]
     vig = np.clip(1.12 - ((xx - .45) ** 2 * 1.0 + (yy - .5) ** 2 * 1.2), .55, 1)[..., None]
     im = Image.fromarray(np.clip(p * vig, 0, 255).astype(np.uint8)[..., ::-1]).convert("RGBA")
     L, RR = c.get("text_from", 706), W - 22
-    lab = paper(c["label"], largest(c["label"], folder, RR - L - 150, 62), folder)
-    a = letters([[c["a"], "y"]], largest([[c["a"], "y"]], folder, RR - L - 20, 210), folder, depth=10, outline=7, seed=3)
-    b = letters(c["b"], largest(c["b"], folder, RR - L - 20, 150), folder, depth=8, outline=6, seed=12)
-    t = letters([[c["tagline"], "w"]], largest([[c["tagline"], "w"]], folder, RR - L - 150, 54), folder, depth=3, outline=3, wear=0, slant=.06, seed=20)
-    n = letters([[c["english"], "y"]], largest([[c["english"], "y"]], folder, RR - L - 40, 54, "osw"), folder, "osw", depth=3, outline=4, wear=0, slant=.16, seed=30)
-    gaps, hs = [0, 2, 8, 6], [lab.height, a.height, b.height, t.height + 30, n.height + 16]
-    room = H - 30 - sum(hs)
-    gap = max(min(room // 4, 14), -16)
-    yy0 = 12
+    k, low = 1.0, c.get("text_to", 704)                      # the English line ends left of the lower right corner, where YouTube lays the running time
+    sz = lambda parts, want, top, latin="num": int(largest(parts, folder, want, top, latin) * k)
+    air = 46 if c.get("bullet") else 0
+    while True:
+        lab = paper(c["label"], sz(c["label"], RR - L - 150, 62), folder)
+        a = letters([[c["a"], "y"]], sz([[c["a"], "y"]], RR - L - 20, 210), folder, depth=10, outline=7, seed=3)
+        b = letters(c["b"], sz(c["b"], RR - L - 20, 150), folder, depth=8, outline=6, seed=12)
+        t = letters([[c["tagline"], "w"]], sz([[c["tagline"], "w"]], RR - L - 150, 54), folder, depth=3, outline=3, wear=0, slant=.06, seed=20)
+        n = letters([[c["english"], "y"]], sz([[c["english"], "y"]], W - 130 - L, 54, "osw"), folder, "osw", depth=3, outline=4, wear=0, slant=.16, seed=30)
+        need = 8 + lab.height + air + a.height + b.height + t.height + 8 + n.height + 14
+        if need - 4 * 27 <= low or k < .7:          # the soft shadows of two lines may overlap
+            break
+        k -= .02
+    gap = max(min((low - need) // 4, 10), -27)
+    yy0 = 8
     im.alpha_composite(lab, (RR - lab.width + 6, yy0))
-    yy0 += lab.height + gap
+    yy0 += lab.height + gap + air
     cx = lambda q: L + (RR - L - q.width) // 2
     im.alpha_composite(stroke(min(a.width + 130, W - L + 90), int(a.height * .36), 5), (max(cx(a) - 90, 0), yy0 + int(a.height * .6)))
     im.alpha_composite(a, (cx(a), yy0))
     if c.get("bullet"):
-        q = read(c["bullet"]).astype(np.float32)
-        bx, by, bw = c.get("bullet_at", [W - 360, yy0 - 6, 300])
+        q = read(c["bullet"])
+        bx, by, bw = c.get("bullet_at", [W - 330, yy0 - 22, 230])
         bh = int(bw * q.shape[0] / q.shape[1])
-        q = cv2.resize(q, (bw, bh))
-        glow = np.zeros((H, W, 3), np.float32)
-        ty = by + bh // 2
-        for k in range(-7, 8):                               # the hot trail behind it
-            x1 = bx + int(bw * .15)
-            ln = np.zeros((H, W), np.float32)
-            ln[max(ty + k, 0), max(x1 - 250 + abs(k) * 18, 0):x1 + 30] = np.linspace(0, 1, x1 + 30 - max(x1 - 250 + abs(k) * 18, 0)) * (1 - abs(k) / 9)
-            glow += ln[..., None] * np.array([30, 120, 255], np.float32)
-        glow = cv2.GaussianBlur(glow, (0, 0), sigmaX=5, sigmaY=1.6) * 1.3
-        arr = np.asarray(im.convert("RGB"), np.float32)[..., ::-1].copy()
-        arr = 255 - (255 - arr) * (1 - np.clip(glow, 0, 255) / 255)
-        m = np.clip((cv2.GaussianBlur(q.max(axis=2), (0, 0), 1.2) - 16) / 26, 0, 1)[..., None]
-        yb, xb = slice(max(by, 0), min(by + bh, H)), slice(bx, min(bx + bw, W))
-        qq, mm = q[yb.start - by:yb.stop - by, :xb.stop - bx], m[yb.start - by:yb.stop - by, :xb.stop - bx]
-        arr[yb, xb] = arr[yb, xb] * (1 - mm) + np.clip(qq * 1.25, 0, 255) * mm
-        im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)[..., ::-1]).convert("RGBA")
+        pad, trail = 60, 260                                  # drawn level with its hot trail, then tilted as one piece
+        lay = np.zeros((bh + 2 * pad, bw + trail + 2 * pad, 3), np.float32)
+        al = np.zeros(lay.shape[:2], np.float32)
+        q = cv2.resize(q, (bw, bh), interpolation=cv2.INTER_AREA).astype(np.float32)
+        m = np.clip((cv2.GaussianBlur(q.max(axis=2), (0, 0), 1) - 10) / 24, 0, 1)
+        yy1, xx1 = np.mgrid[0:lay.shape[0], 0:lay.shape[1]].astype(np.float32)
+        far = np.clip((xx1 - pad) / trail, 0, 1) * np.clip((pad + trail + bw * .2 - xx1) / (bw * .2), 0, 1)
+        hot = np.exp(-((yy1 - pad - bh / 2) / (2 + far * bh * .3)) ** 2) * far ** 1.4
+        lay += np.array([40, 150, 255], np.float32) * (.75 + .25 * noise(lay.shape[1], lay.shape[0], 30, .8, 6)[..., None])
+        al = np.maximum(al, hot * .95)
+        r = (slice(pad, pad + bh), slice(pad + trail, pad + trail + bw))
+        lay[r] = lay[r] * (1 - m[..., None]) + np.clip(q * 1.3, 0, 255) * m[..., None]
+        al[r] = np.maximum(al[r] * (1 - m), m)
+        piece = Image.fromarray(np.dstack([np.clip(lay, 0, 255)[..., ::-1], al * 255]).astype(np.uint8), "RGBA").rotate(c.get("tilt", 5), resample=Image.BICUBIC, expand=True)
+        at = (bx - trail - pad, by - (piece.height - bh) // 2)
+        cut = piece.crop((max(-at[0], 0), max(-at[1], 0), min(piece.width, W - at[0]), min(piece.height, H - at[1])))
+        im.alpha_composite(cut, (max(at[0], 0), max(at[1], 0)))
     yy0 += a.height + gap
     im.alpha_composite(b, (cx(b), yy0))
-    yy0 += b.height + gap + 4
-    s = stroke(min(t.width + 150, W - L), t.height + 30, 9)
+    yy0 += b.height + gap
+    s = stroke(min(t.width + 150, W - L), t.height + 8, 9)
     im.alpha_composite(s, (cx(s), yy0))
-    im.alpha_composite(t, (cx(t), yy0 + 13))
-    yy0 += s.height + gap + 2
-    yy0 = min(yy0, H - n.height - 22)
-    im.alpha_composite(n, (cx(n), yy0))
-    im.alpha_composite(stroke(int(n.width * .86), 12, 14, (255, 217, 12)), (cx(n) + int(n.width * .07), yy0 + n.height))
+    im.alpha_composite(t, (cx(t), yy0 + 3))
+    yy0 += s.height + gap
+    im.alpha_composite(n, (L, yy0))
+    im.alpha_composite(stroke(int(n.width * .86), 12, 14, (255, 217, 12)), (L + int(n.width * .05), yy0 + n.height - 4))
     return im.convert("RGB")
 
 
