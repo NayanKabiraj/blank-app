@@ -129,6 +129,40 @@ def golden(im: np.ndarray, colour: float = 1.22) -> np.ndarray:
     return cv2.addWeighted(o, 1.45, cv2.GaussianBlur(o, (0, 0), 1.6), -.45, 0)
 
 
+def apart(im: np.ndarray, box: list) -> np.ndarray:
+    """How much each pixel belongs to the animal (0-1), found inside its box [x0, y0, x1, y1] 0-1 with GrabCut."""
+    h, w = 360, 640
+    sm = cv2.resize(im, (w, h), interpolation=cv2.INTER_AREA)
+    m = np.zeros((h, w), np.uint8)
+    x0, y0, x1, y1 = (int(v * k) for v, k in zip(box, (w, h, w, h)))
+    a, b = np.zeros((1, 65)), np.zeros((1, 65))
+    cv2.grabCut(sm, m, (x0, y0, max(x1 - x0, 2), max(y1 - y0, 2)), a, b, 6, cv2.GC_INIT_WITH_RECT)
+    f = np.isin(m, (1, 3)).astype(np.uint8)
+    f = cv2.morphologyEx(cv2.morphologyEx(f, cv2.MORPH_CLOSE, np.ones((11, 11))), cv2.MORPH_OPEN, np.ones((5, 5)))
+    return np.clip(cv2.GaussianBlur(cv2.resize(f.astype(np.float32), (im.shape[1], im.shape[0])), (0, 0), 5), 0, 1)
+
+
+def deep(im: np.ndarray, fg: np.ndarray, light: list, dark: float) -> np.ndarray:
+    """A dark, crisp place around a bright animal: haze taken out, local contrast up, deep greens, the sun only near light [x, y, radius]."""
+    lab = cv2.cvtColor(im, cv2.COLOR_BGR2LAB)
+    lab[..., 0] = cv2.createCLAHE(1.8, (6, 4)).apply(lab[..., 0])
+    b = cv2.cvtColor(lab, cv2.COLOR_LAB2BGR)
+    b = cv2.addWeighted(b, 1.7, cv2.GaussianBlur(b, (0, 0), 1.8), -.7, 0).astype(np.float32) / 255
+    b = np.clip((b - .08) / .92, 0, 1) ** 1.3
+    g = b.mean(axis=2, keepdims=True)
+    b = np.clip(g + (b - g) * 1.02, 0, 1)
+    h, w = b.shape[:2]
+    xx, yy = np.meshgrid(np.linspace(0, 1, w), np.linspace(0, 1, h))
+    sun = np.exp(-(((xx - light[0]) / light[2]) ** 2 + ((yy - light[1]) / (light[2] * 1.3)) ** 2))[..., None]
+    cool = b * np.array([.84, .98, .88], np.float32) * dark
+    warm = np.clip(b * np.array([.74, 1.0, 1.16], np.float32) * 1.05, 0, 1)
+    b = cool * (1 - sun) + warm * sun
+    f = fg[..., None]
+    a = im.astype(np.float32) / 255
+    a = np.clip(.5 + (a - .5) * 1.1, 0, 1)
+    return np.clip((a * f + b * (1 - f)) * 255, 0, 255).astype(np.uint8)
+
+
 def largest(parts, folder, want, top, latin="num") -> int:
     for s in range(top, 30, -2):
         if sum(width(t, s, folder, latin) for t, _ in parts) + int(s * .2) * (len(parts) - 1) + .13 * s * 1.5 <= want:
@@ -147,7 +181,10 @@ def render(c: dict, base: Path, folder: Path) -> Image.Image:
         p = cv2.copyMakeBorder(p, 0, 0, 0, more, cv2.BORDER_REFLECT)
     ph = int(pw * H / W)
     x0, y0 = p.shape[1] - pw if more > 0 else int(p.shape[1] * x), min(int(p.shape[0] * y), max(p.shape[0] - ph, 0))
-    p = golden(cv2.resize(p[y0:y0 + ph, x0:x0 + pw], (W, H), interpolation=cv2.INTER_LANCZOS4), c.get("colour", 1.22)).astype(np.float32)
+    p = golden(cv2.resize(p[y0:y0 + ph, x0:x0 + pw], (W, H), interpolation=cv2.INTER_LANCZOS4), c.get("colour", 1.22))
+    if c.get("animal"):
+        p = deep(p, apart(p, c["animal"]), c.get("light", [.1, .05, .3]), c.get("dark", .62))
+    p = p.astype(np.float32)
     xx, yy = np.meshgrid(np.linspace(0, 1, W), np.linspace(0, 1, H))
     e = c.get("dark_from", .5)
     dark = np.clip((xx - e) / .2, 0, 1)[..., None] ** 1.2 * .93
