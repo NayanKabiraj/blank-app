@@ -178,35 +178,35 @@ L42
 099 | Late afternoon, wide side shot: a man in a khaki coat and wide-brim hat sits down on top of a big round straw stack in a low bare walnut tree and heaps straw around himself. @@ |
 L43
 100 | Evening, wide side shot: a low earth bank stands right beside a round straw stack in a bare tree, only one step between the bank and the stack, a man in a wide-brim hat looks at the gap. |
-148 | Blue dusk, wide shot from behind: the back of a man in a wide-brim hat sitting deep in yellow straw high on a straw stack, before him a narrow dark field and a black bushy ravine. |
+148b | Blue dusk, wide shot from behind: the back of a man in a buttoned khaki coat and wide-brim hat who sits deep in yellow straw on top of a straw stack and watches a narrow dark field and a black bushy ravine. |
 L44
 101 | Evening, medium wide shot: two old shotguns are tied to bamboo posts beside a narrow path, thin strings stretched across the path at knee height, grass moving in the wind. |
 102 | Evening, wide shot: a man in a khaki coat and wide-brim hat puts one large white stone down at the edge of a narrow terraced field and steps back. |
 L45
-103 | Deep night, dark blue picture, starlight, wide shot: a single white stone glows pale at the edge of a dark field, black bushes behind it. |
+103b | Deep night, dark blue picture, starlight, medium shot low over the ground: one plain white stone the size of a loaf of bread lies at the edge of a dark ploughed field, dull and pale, black bushes behind it, grass moves in the wind. |
 104 | Deep night, dark blue picture, starlight, wide shot: the dark outline of one leopard walks slowly in front of a pale white stone at the edge of a field and hides it. | L
 L46
 105 | Sunset, wide shot from behind: three hill men walk away up a field path to a village, a man in a wide-brim hat on a straw stack looks after them. @@ |
 106 | Sunset, epic wide shot: a long chain of snow peaks glows pink above a deep blue river valley. |
-107 | Blue nightfall, wide shot: a lone man in a wide-brim hat on a round straw stack in a bare tree, the first stars over black mountains and pale snow peaks. |
+107b | Blue nightfall, wide side shot: a man in a buttoned khaki coat, long trousers and wide-brim hat sits on a big round straw stack beside a bare tree, seen from behind, the first stars over black mountains and pale snow peaks. |
 L47
 108 | Deep night, dark picture, wide shot: a bright fork of lightning over black mountains lights up a deep valley, storm clouds roll in and cover the stars. |
 109 | Black stormy night, dark blue picture, rain in streaks, wide low shot: one leopard climbs up out of a dark ravine, a loose stone rolls away under its paw, first raindrops. | L
 L48
-110 | Black stormy night, dark blue picture, lightning flashes, rain in streaks, wide side view: heavy rain on a round straw stack in a bare tree, a man in a wide-brim hat sits hunched on top, one leopard creeps in under the stack from the field. | L
-111 | Black stormy night, dark blue picture, rain in streaks, wide side view: a man in a wide-brim hat sits soaked on top of a straw stack, bent against the wind, and below him in the dry straw one leopard lies with open eyes. | L
+110b | Black stormy night, dark blue picture, rain in streaks, wide side view: a man in a buttoned khaki coat, long trousers and wide-brim hat sits hunched on top of a round straw stack; on the ground in front of the stack one leopard creeps close to the straw with lowered head. | L
+111b | Black stormy night, dark blue picture, rain in streaks, wide side view: a man in a plain brown buttoned coat, long trousers and wide-brim hat sits bent forward on top of a straw stack, and below him at the foot of the stack one leopard lies in dry straw with open eyes. | L
 112 | Black stormy night, dark blue picture, medium side shot: the hunter, soaked, hat dripping, holds his breath and looks straight down between his knees into the straw. | H
 L49
 113 | Black stormy night, dark blue picture, wide shot: far away on a black mountainside a single lantern moves slowly along a path through heavy rain. |
 114 | Black stormy night, dark blue picture, medium wide shot: a hill man in a wet wool cloak bends into the rain with a lantern in one hand and a wooden box under his arm, climbing a steep path. |
 146 | Black stormy night, dark blue picture, wide shot: a hill man in a wet wool cloak with a lantern knocks at the shut door of a stone house in a dark village, rain streaming from the roof. |
 L50
-115 | Night after rain, clouds opening, starlight on puddles, wide shot: a white stone glows pale at the edge of a dark wet field. |
+115b | Deep night after rain, dark blue picture, medium shot low over the ground: one plain white stone the size of a loaf of bread lies at the edge of a wet dark field, starlight in the puddles around it. |
 116 | Deep night, dark picture, medium side shot: the hunter on the straw stack leans forward, water dripping from his hat, eyes fixed on the field. | H
-117 | Deep night, dark picture, wide shot from above over the straw: at the edge of a dark wet field the black shape of one leopard moves over a pale white stone until it is hidden. | L
+117b | Deep night, dark blue picture, medium shot low over the ground: the black shape of one leopard walks slowly from the right in front of a plain white stone at the edge of a wet field and hides it with its body. | L
 L51
 118 | Deep night, dark picture, wide side view: a man in a wide-brim hat sits motionless on a straw stack, a rifle half raised, the dark field before him. @@ |
-119 | Deep night, dark blue picture, starlight, wide shot: at the edge of a dark field a black shape moves away and a pale white stone appears behind it. |
+119b | Deep night, dark blue picture, medium shot low over the ground: the dark legs and tail of one leopard move out of the picture to the left, and a plain white stone at the edge of a wet field can be seen again. | L
 L52
 120 | Deep night, dark blue picture, starlight, wide high shot: one pale yellow leopard walks softly over a narrow wet field towards the foot of a straw stack. | L
 121 | Deep night, dark picture, low side shot: the legs and long tail of one pale leopard pass slowly through loose straw under a straw stack. | L
@@ -215,10 +215,10 @@ L53
 123 | Deep night, dark picture, medium side shot: the hunter slowly lowers the rifle onto his knees and rubs his aching arm. | H
 124 | Deep night, dark blue picture, starlight, wide shot: a white stone at the edge of a dark field; one leopard with lowered head steps before it from the side. | L
 L54
-125 | Deep night, dark blue picture, blue starlight, wide side view: on top of a straw stack sits a man in a wide-brim hat, below the stack one leopard sits upright and looks up at the straw above its head. | L
+125b | Deep night, dark blue picture, starlight, wide side view: a man in a buttoned khaki coat, long trousers and wide-brim hat sits on top of a round straw stack, and on the ground below one leopard sits upright and looks up at the straw. | L
 126 | Deep night, dark picture, high wide shot: clouds race past the moon above a tiny field with one straw stack on a huge mountainside. |
 L55
-127 | Deep night, dark picture, wide side view: one leopard walks along a narrow strip of ground close to a straw stack, a man in a wide-brim hat on top bends over it with his rifle. | L
+127b | Deep night, dark blue picture, wide side view: one leopard walks along a narrow strip of ground close to a round straw stack, a man in a buttoned khaki coat, long trousers and wide-brim hat on top bends over with his rifle. | L
 128 | Deep night, dark picture, medium side shot: the hunter leans far over the edge of the straw stack and points his rifle straight down. | H
 129 | Deep night, dark picture, wide side shot: a bright flash and white smoke from a rifle fired straight down from a straw stack, straw flies, one leopard leaps away into the dark. | L
 L56
